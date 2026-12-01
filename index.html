@@ -50,7 +50,18 @@ td:first-child,th:first-child{text-align:left}tr.tot td{font-weight:bold;backgro
 #scopebar select{font-size:13px;padding:4px 6px;border:1px solid #b9c7b9;border-radius:6px;background:#fff;max-width:32%}
 #scopeMethod{max-width:148px;flex:0 0 auto}
 #scopebar button{font-size:12px;padding:4px 9px;border:1px solid #2E5E3A;background:#2E5E3A;color:#fff;border-radius:6px;cursor:pointer;flex:0 0 auto}
+#scopebar .placewrap{position:relative;flex:1 1 168px;min-width:148px;max-width:250px}
+#placeSearch{width:100%;box-sizing:border-box;font:13px Arial;padding:4px 8px;border:1px solid #b9c7b9;border-radius:6px;background:#fff;color:#1d3f27}
+#placeResults{display:none;position:absolute;z-index:5;top:calc(100% + 4px);left:0;min-width:240px;max-width:320px;background:#fff;border:1px solid #cdd8cd;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.18);max-height:280px;overflow:auto}
+#scopebar #placeResults button{display:block;width:100%;text-align:left;background:#fff;color:#1d3f27;border:0;border-radius:0;border-bottom:1px solid #eef3ee;padding:8px 10px;font:13px Arial;font-weight:normal;cursor:pointer}
+#scopebar #placeResults button small{display:block;color:#777;font-weight:normal;font-size:11px}
+#scopebar #placeResults button:hover,#scopebar #placeResults button.on{background:#eef6ee}
 #scopebar .sn{color:#666;font-size:12px;margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto}
+#embedCredit{display:none;position:absolute;left:8px;bottom:18px;z-index:450;background:rgba(255,255,255,.94);border-radius:6px;padding:3px 8px;font:12px Arial;color:#1d3f27;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+html.embed #nav,html.embed #donateBubble,html.embed #newBubble,html.embed #homeview{display:none!important}
+html.embed #scopebar{top:0}
+html.embed #embedCredit{display:block}
+html.embed #embedBtn{display:none}
 .bars{margin:6px 0}
 .bar{display:flex;align-items:center;gap:8px;margin:3px 0;font-size:12.5px}
 .bar .bl{flex:0 0 32%;text-align:left;color:#333;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-transform:capitalize}
@@ -59,7 +70,7 @@ td:first-child,th:first-child{text-align:left}tr.tot td{font-weight:bold;backgro
 .bar .bv{flex:0 0 96px;text-align:right;color:#444;font-variant-numeric:tabular-nums}
 .bar .bsub{color:#9a9a9a;font-size:11px}
 .om1{color:#8a8a8a;font-size:11px;display:block}
-@media(max-width:560px){#scopebar .sl{display:none}#scopebar select{max-width:46%}#scopeMethod{max-width:46%}}
+@media(max-width:560px){#scopebar .sl{display:none}#scopebar select{max-width:46%}#scopeMethod{max-width:46%}#scopebar .placewrap{flex:1 1 100%;max-width:none}#placeResults{min-width:0;max-width:none;right:0}}
 .wfgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.wfgrid{grid-template-columns:1fr}}.wfbox{border:1px solid #dcdcdc;border-radius:8px;padding:10px;font-size:13px;line-height:1.45}.wfbox h3{margin:0 0 6px;font-size:14px;color:#1d3f27}.wfbox.bad{border-left:4px solid #bd0026}.wfbox.good{border-left:4px solid #2E5E3A}.wfbox ul{margin:6px 0 0 18px;padding:0}.tagpass{display:inline-block;background:#e8f5e9;color:#1d3f27;font-size:11px;font-weight:bold;padding:2px 6px;border-radius:4px}.tagfail{display:inline-block;background:#fdecea;color:#8a1c14;font-size:11px;font-weight:bold;padding:2px 6px;border-radius:4px}.tagunk{display:inline-block;background:#fff7e6;color:#8a5a00;font-size:11px;font-weight:bold;padding:2px 6px;border-radius:4px}</style><style>#ledgerview .ltitle{font-size:20px;color:#1d3f27;margin:2px 0 2px}#ledgerview .lsub{color:#777;font-size:13px;margin:0 0 12px}.bdg{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;color:#fff;white-space:nowrap}.bOperations{background:#2E5E3A}.bTesting{background:#2E8B8B}.bAdmin{background:#8a6d3b}#ledgerview td a,#ledgerview .src a{color:#0050b3}#ledgerview .src{color:#bbb}.lupd{font-size:12px;color:#888;margin:-6px 0 12px}</style><style>
 #newBubble{position:fixed;left:16px;bottom:74px;z-index:2400;border:0;cursor:pointer;max-width:min(360px,calc(100vw - 32px));
   background:#fff;color:#1d3f27;font:13px Arial;padding:8px 14px;border-radius:20px;text-align:left;
@@ -172,10 +183,11 @@ td:first-child,th:first-child{text-align:left}tr.tot td{font-weight:bold;backgro
 <script>/* Land on Home only for a bare visit; any deep link (?tab, ?county, ?region, ?ll, ?method, ?donate) goes straight to its view. */
 (function(){try{var q=new URLSearchParams(location.search),h=(location.hash&&location.hash.indexOf('=')>0)?new URLSearchParams(location.hash.slice(1)):new URLSearchParams('');
  function g(k){var v=q.get(k);return v==null?h.get(k):v;}
- var t=(g('tab')||'').toLowerCase(), deep=['county','region','ll','method','donate'].some(function(k){return g(k)!=null;});
- if(t==='home'||(!t&&!deep)){document.getElementById('homeview').style.display='block';document.getElementById('bhome').classList.add('active');document.getElementById('bmap').classList.remove('active');window._curTab='home';}
+ if((g('embed')||'')==='1') document.documentElement.classList.add('embed');
+ var t=(g('tab')||'').toLowerCase(), deep=['county','region','ll','method','donate','place','embed'].some(function(k){return g(k)!=null;});
+ if(!document.documentElement.classList.contains('embed')&&(t==='home'||(!t&&!deep))){document.getElementById('homeview').style.display='block';document.getElementById('bhome').classList.add('active');document.getElementById('bmap').classList.remove('active');window._curTab='home';}
 }catch(e){}})();</script>
-<div id="scopebar"><span class="sl">Showing:</span><select id="scopeRegion" onchange="onScopeRegion(this.value)" aria-label="Region"><option value="">All California</option></select><select id="scopeCounty" onchange="onScopeCounty(this.value)" aria-label="County"><option value="">All counties</option></select><span class="sl">Type:</span><select id="scopeMethod" onchange="onScopeMethod(this.value)" aria-label="Application type" title="How it was applied, from the California pesticide-use report: aerial, ground, fumigation, or other. Not reported means that field was left blank."><option value="">All</option><option value="aerial">Aerial</option><option value="ground">Ground</option><option value="fumigation">Fumigation</option><option value="other">Other</option><option value="unknown">Not reported</option></select><button type="button" onclick="onScopeRegion('')">Statewide</button><button type="button" id="shareBtn" onclick="shareView()" title="Copy a link that opens this exact view">&#128279; Share</button><span id="scopeNote" class="sn">Statewide — all 58 counties</span></div><div id="mapview"><div id="map" role="application" aria-label="Interactive map of reported pesticide applications across California. Use the Data & Trends tab for the same figures in table form."></div><div id="mapStat" style="position:absolute;left:50%;transform:translateX(-50%);top:8px;z-index:1500;background:rgba(255,255,255,.93);border-radius:8px;padding:5px 12px;font:13px Arial;color:#1d3f27;box-shadow:0 1px 5px rgba(0,0,0,.3);white-space:nowrap">Loading…</div></div>
+<div id="scopebar"><span class="sl">Showing:</span><select id="scopeRegion" onchange="onScopeRegion(this.value)" aria-label="Region"><option value="">All California</option></select><span class="placewrap"><input id="placeSearch" type="search" inputmode="search" placeholder="Place, e.g. Lake Tahoe" aria-label="Search for a place" autocomplete="off" spellcheck="false"><div id="placeResults" role="listbox"></div></span><select id="scopeCounty" onchange="onScopeCounty(this.value)" aria-label="County"><option value="">All counties</option></select><span class="sl">Type:</span><select id="scopeMethod" onchange="onScopeMethod(this.value)" aria-label="Application type" title="How it was applied, from the California pesticide-use report: aerial, ground, fumigation, or other. Not reported means that field was left blank."><option value="">All</option><option value="aerial">Aerial</option><option value="ground">Ground</option><option value="fumigation">Fumigation</option><option value="other">Other</option><option value="unknown">Not reported</option></select><button type="button" onclick="onScopeRegion('')">Statewide</button><button type="button" id="shareBtn" onclick="shareView()" title="Copy a link that opens this exact view">&#128279; Share</button><button type="button" id="embedBtn" onclick="embedView()" title="Copy HTML that puts this map on another site">Embed</button><span id="scopeNote" class="sn">Statewide — all 58 counties</span></div><div id="mapview"><div id="map" role="application" aria-label="Interactive map of reported pesticide applications across California. Use the Data & Trends tab for the same figures in table form."></div><div id="mapStat" style="position:absolute;left:50%;transform:translateX(-50%);top:8px;z-index:1500;background:rgba(255,255,255,.93);border-radius:8px;padding:5px 12px;font:13px Arial;color:#1d3f27;box-shadow:0 1px 5px rgba(0,0,0,.3);white-space:nowrap">Loading…</div><a id="embedCredit" href="/" target="_blank" rel="noopener">SprayMap California</a></div>
 <div id="dataview"><div class="wrap" id="dataWrap"><p style="color:#777;padding:24px 0">Loading statewide data…</p></div></div>
 <div id="sciview"><div class="wrap"><div class="card" id="sciScope" style="border-left:4px solid #2E5E3A"></div><div class="card sci"><h2>The short version</h2><p>If you read nothing else, here is the argument in order of what matters most <i>here</i>:</p><p><b>1. Use is large and rising.</b> Herbicide volume nearly quadrupled from 2021 to 2024, driven by replanting after the 2021 Dixie Fire (see <b>Data &amp; Trends</b>).</p><p><b>2. The dominant chemicals here are the water-mobile ones.</b> The most-used are <b>hexazinone</b> and <b>glyphosate</b>, with <b>imazapyr</b> third &mdash; and hexazinone and imazapyr are exactly the chemicals that leach and move through soil and water. They are going onto a forested watershed above a rural community on <b>wells and springs</b>.</p><p><b>3. The biggest unknowns are what isn&rsquo;t tested:</b> the surfactants and &lsquo;inert&rsquo; co-formulants (often more toxic than the active ingredient), real-world tank-mix synergy, and the cumulative, year-after-year load on one watershed.</p><p><b>4. The largest ecological effect is probably indirect:</b> removing plants removes the base of the food web &mdash; flowers for pollinators, host plants for insects, food for birds and fish.</p><p class="note">The contested glyphosate&ndash;cancer question (below) is one thread of this story, not the headline &mdash; it is the most dose-dependent and the least specific to Plumas. The chemical-by-chemical detail that follows is a reference appendix.</p></div><div class="card sci" id="waterMon" style="border-left:4px solid #3f7fe0"><h2>Is the water tested for these herbicides? Not yet.</h2><p>Point&nbsp;3 above &mdash; <i>the biggest unknowns are what isn&rsquo;t tested</i> &mdash; is not a hunch. We obtained the <b>Central Valley Regional Water Quality Control Board&rsquo;s</b> post&ndash;Dixie&nbsp;Fire water-quality monitoring records for the Greenville watershed by public-records request (July&nbsp;2026).</p><h3>What is monitored</h3><p>Three stations &mdash; <b>DF-1</b> (Setzer Camp Creek / Greenville&ndash;Wolf Creek Rd), <b>DF-2</b> (Spirit Springs Rd / Greenville WWTP) and <b>DF-3</b> (Stampfli Rd) &mdash; sampled roughly monthly. The panel covers the <b>fire-recovery indicators</b>: turbidity and sediment (TSS), nutrients (nitrate, phosphorus, ammonia), bacteria (E.&nbsp;coli, total coliform), major ions, and a full suite of <b>metals</b> (aluminum, arsenic, iron, manganese, mercury, lead and more).</p><h3>What is <u>not</u> monitored</h3><p><b>None of the roughly 20 herbicides applied in these same watersheds</b> &mdash; not hexazinone, not imazapyr, not glyphosate, not aminopyralid &mdash; appears anywhere in the sampling panel. The Forest Service <b>formally notifies</b> the Water Board of its herbicide operations (e.g. the Wildcat project&rsquo;s aminopyralid applications, per a 2023 notice in these records), and herbicide &amp; reforestation work is tracked for erosion-control (BMP) compliance &mdash; but the Dixie Fire stations are not screened for the compounds being sprayed.</p><p>One herbicide sampling event appears in the Water Board&rsquo;s CEDEN data for Plumas County, 2018&ndash;2026: <b>Benner Creek above Lake Almanor, 3&nbsp;October 2022</b>. The Region 5 Water Board has said this result came from research done independently by Sierra Pacific Industries, and that the Board cannot confirm a link to any program or permit (source: Region 5 Water Board PRA reply, 2026-11-10, logged in PR #23). Glyphosate, imazapyr and aminopyralid were not detected; <b>hexazinone</b> showed a trace of 0.0013&nbsp;&micro;g/L (detected, below the 0.005&nbsp;&micro;g/L reporting limit) &mdash; and it is <b>QA-flagged</b>: the lab batch&rsquo;s spike-recovery checks (matrix spike and lab control sample recoveries) were out of range, so the trace is low-confidence (source: <a href="data/water/ceden_pra633_benner_qa.csv">ceden_pra633_benner_qa.csv</a>, an extract of the Water Board&rsquo;s CPRA 633 CEDEN export). <b>Triclopyr and 2,4-D have never been tested.</b></p><h3>Why isn&rsquo;t it required?</h3><p>Public water systems test the state and federal <b>required</b> contaminant list. Of the herbicides used in these watersheds, only <b>glyphosate</b> has an enforceable drinking-water limit (a federal MCL of 700&nbsp;ppb) &mdash; and even then small systems are often granted monitoring waivers. <b>Hexazinone</b> carries only a non-enforceable health advisory (400&nbsp;ppb) and <b>no MCL</b>; <b>imazapyr</b>, <b>aminopyralid</b> and most of the others are <b>unregulated</b> in drinking water altogether. No required limit means no required test &mdash; so the water-mobile compounds applied across these watersheds fall through the gap.</p><h3>A second county, the same answer</h3><p>We put the same water-records question to <b>Sierra County</b> &mdash; the adjacent county that shares this forest and its watersheds. Through its County Counsel the county responded (August&nbsp;2026) that it <b>&ldquo;does not generally have regulatory jurisdiction over watersheds,&rdquo;</b> and pointed us instead to the State (the Water Board&rsquo;s Drinking Water Program and GeoTracker) and the Sierra&nbsp;Valley Groundwater Management District. Its only responsive water records are <b>State Small Water System</b> drinking-compliance files &mdash; which test the required contaminants (bacteria, nitrate), <b>not</b> the herbicides sprayed in the hills above them. Two counties, the same gap: the water is watched for many things, but never for what is deliberately applied to it.</p><h3>And the state&rsquo;s own well screen</h3><p>In August&nbsp;2026 the <b>Department of Pesticide Regulation</b> sent us the analyte list for its <b>Well Kit</b> sampling project &mdash; the compounds DPR itself screens for when it samples wells. The list runs to <b>94 compounds</b>. It <b>does</b> include <b>hexazinone</b>, and <b>triclopyr</b> marked &ldquo;marginal.&rdquo; It does <b>not</b> include <b>glyphosate</b>, its breakdown product <b>AMPA</b>, <b>imazapyr</b>, <b>aminopyralid</b>, <b>clopyralid</b> or <b>sulfometuron-methyl</b>. Glyphosate and imazapyr are the two the Forest Service names for roadside and reforestation treatment across roughly 217,000&nbsp;acres of the Plumas National Forest. This is the state pesticide regulator&rsquo;s own screen, and it arrives at the same place the water board and the two counties did.</p><h3>And the state&rsquo;s compliance records, 2019&ndash;2026</h3><p>In September&nbsp;2026 the State Water Board&rsquo;s Division of Drinking Water answered our records request by pointing us to its public bulk files, so we pulled them. For <b>every public water system in Plumas County</b> &mdash; 184 systems, reporting about 37,600 people served between them &mdash; the state holds <b>15,037 compliance results</b> from January&nbsp;2019 to July&nbsp;2026 across 174 analytes: nitrate, arsenic, lead and copper, iron and manganese, perchlorate, radionuclides, disinfection by-products. <b>Glyphosate was tested 14 times in seven years, all at one system</b> (Plumas Eureka CSD, two treated wells, 2019&ndash;2025), every result below the 25&nbsp;ppb reporting level. <b>No Plumas system was tested even once for hexazinone, imazapyr, aminopyralid, triclopyr, clopyralid or sulfometuron-methyl.</b> The systems we wrote to &mdash; Chester, Portola, Indian Valley, American Valley, Graeagle, Lake Almanor Country Club, Hamilton Branch &mdash; have hundreds of results each on file and not one for any herbicide. That is the same answer a fourth time, this time from the records that decide whether tap water is called safe. Every one of these systems is now on the map: the <b>Public water systems</b> layer in the map&rsquo;s layer control, with each system&rsquo;s test record in its popup (42 at the centre of their state-mapped service areas, the rest grouped at their town centre and marked approximate). Almost all of it is well water: 11,484 of the 15,037 results were drawn at wells, 791 at springs, and only 126 at surface intakes. The state&rsquo;s source table lists 490 groundwater sources against 42 surface sources for the county, most of the latter inactive; the systems still drinking from a creek or lake &mdash; Lake Davis at Portola, the Graeagle creek intake, the Indian Valley plant at Greenville, McKenzie Creek at Whitehawk Ranch, Thompson Lake, Jackass Creek at Tobin, and a surface-influenced spring at Johnsville &mdash; are shown in blue on the map, and so are the three Water Board creek stations at Greenville. The one system with any herbicide test on file, Plumas Eureka CSD near Graeagle, is orange. <b>Streams in the county are almost never tested for herbicides</b>: the surface intakes get the standard compliance panel, the three Water Board creek stations at Greenville test post-fire indicators only, and CEDEN holds a single herbicide sampling event (Benner Creek above Lake Almanor, Oct&nbsp;2022; research done independently by Sierra Pacific Industries, with no confirmed program or permit link).</p><h3>The county&rsquo;s only glyphosate results: Plumas Eureka CSD</h3><p><b>Well water, not a stream.</b> Plumas Eureka CSD, the community system near Graeagle and Johnsville (about 1,500 people), draws from four wells and tested the treated output of two of them. Fourteen glyphosate samples between November&nbsp;2019 and January&nbsp;2025, analysed by FGL Environmental (EPA Method 547 on the later runs). <b>Every one came back below the 25&nbsp;ppb reporting level</b>; the enforceable drinking-water limit is 700&nbsp;ppb. The same sample dates also carried atrazine, simazine and 2,4-D, all non-detect. A clean result at a deep well is what you would expect &mdash; groundwater is the least likely place to find a surface-applied herbicide &mdash; and it says nothing about the creeks and lakes above it, which nobody tests.</p><div style="overflow-x:auto"><table style="font-size:12px;border-collapse:collapse;margin:4px 0 10px"><tr><th>Sample date</th><th>Sampling point</th><th>Glyphosate</th></tr><tr><td>2019-11-12</td><td>Well 01B treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2019-11-12</td><td>Well 02 treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2020-01-07</td><td>Well 01B treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2020-01-07</td><td>Well 02 treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2020-04-07</td><td>Well 01B treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2020-04-07</td><td>Well 02 treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2023-12-26</td><td>Well 01B treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2024-04-30</td><td>Well 01B treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2024-07-24</td><td>Well 01B treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2024-07-24</td><td>Well 02 treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2024-10-23</td><td>Well 01B treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2024-10-23</td><td>Well 02 treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2025-01-27</td><td>Well 01B treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr><tr><td>2025-01-27</td><td>Well 02 treatment plant, treated</td><td>not detected (&lt;25 ppb)</td></tr></table></div><p class="refs">Sources: <a href="https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/EDTlibrary.html" target="_blank" rel="noopener">State Water Board EDT Library (SDWIS extracts)</a> &middot; <a href="data/incoming/2026-09/edt-plumas/summary.json" target="_blank" rel="noopener">our Plumas summary (JSON)</a> &middot; <a href="data/incoming/2026-09/edt-plumas/plumas_sdwis_2019_2026.tsv" target="_blank" rel="noopener">the 15,037 filtered rows (TSV)</a></p><p class="note">This is the monitoring gap at the heart of this project: the agency watching this watershed is measuring what a fire leaves behind, not what is being deliberately applied above the community&rsquo;s wells and springs. Source: California Regional Water Quality Control Board, Central Valley Region (R5) &mdash; Nonpoint Source Unit, records provided July&nbsp;2026 (Dixie Fire water-quality sampling results &amp; monitoring-location records; Plumas National Forest annual monitoring reports 2023&ndash;2025).</p></div><div class="card sci"><h2>Where this data comes from &mdash; and where it doesn&rsquo;t</h2><p>This map combines the public records that exist, and is honest about the gaps.</p><h3>Private land &mdash; full chemical detail</h3><p>California <b>Pesticide Use Reporting (PUR)</b>, filed with the County Agricultural Commissioner and DPR. Covers private timberland, ranches, golf courses and the like &mdash; with the actual product, <b>active ingredient, amount, and location</b>. This is the bulk of the map (the warm-colored dots).</p><h3>Federal land (Plumas National Forest) &mdash; activities, not chemicals</h3><p>USDA Forest Service <b>FACTS</b> activity records (the blue &lsquo;Federal&rsquo; layer): treatment activity, NEPA project, acres, year and location &mdash; but <b>not the chemical or quantity</b>. The Forest Service has said active-ingredient and amount data require a records request, so those show &lsquo;FOIA pending.&rsquo;</p><h3>What&rsquo;s still missing</h3><p>Federal chemical/quantity data (FOIA to USFS Region&nbsp;5), the most recent local permits/NOIs (county Ag Commissioner), and additional counties/years are being requested or added. The <b>Streams &amp; water</b> layer is always shown on the map, so you can see treatments relative to waterways.</p><p class="note">Coverage of these <b>Plumas map layers</b>: county PUR <b>2020&ndash;2024</b> (2023&ndash;2024 obtained from CDPR by public-records request); federal USFS FACTS <b>2020 onward</b>, including planned treatments. The statewide database behind the map and Data &amp; Trends is complete <b>2020&ndash;2023</b>, with the five Northern-Sierra counties (Butte, Tehama, Lassen, Plumas, Sierra) extended through <b>2024</b>. A historical snapshot, not real-time &mdash; coverage grows as new public-records / FOIA responses and California&rsquo;s annual PUR releases arrive. Full source inventory and draft records-requests are in the project repo.</p></div><div class="card sci"><h2>The chemicals actually being sprayed</h2>
 <p>This started with a concern about glyphosate &mdash; and glyphosate <i>is</i> the most-used herbicide here by volume. But the data show a mix of chemicals. By active-ingredient weight it very likely leads as well. The data are a mix, though &mdash; and the chemical that stands out for <i>local</i> risk is <b>hexazinone</b> (Velpar), applied as a dry solid and the dominant <b>soil-applied, water-mobile</b> herbicide here, notable for leaching into groundwater. (Liquid gallons and dry pounds measure different things and aren&rsquo;t added together, so we rank glyphosate first by volume and flag hexazinone as the key water-mover rather than calling either &lsquo;largest by weight&rsquo;.) The table is built from the EPA registration numbers in the dataset, so the active-ingredient identifications are reliable.</p>
@@ -357,8 +369,64 @@ td:first-child,th:first-child{text-align:left}tr.tot td{font-weight:bold;backgro
 var map=null, CELLS=null, JURIS=null, OVERLAYS=null;
 var SB_URL='https://aykhwsermojstiyrfcnv.supabase.co';
 var SB_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF5a2h3c2VybW9qc3RpeXJmY252Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzNTU3MDIsImV4cCI6MjA5NzkzMTcwMn0.XPBmdHPv0CswsHFynPwhjj3DatzlWIXY2DSPGJOz_WQ';
-var SCOPE={region:null,county:'Plumas',method:null};  /* default to Plumas to keep the first render small; user can widen */
-/* Shareable deep links: ?county=Plumas | ?region=northern-sierra | ?method=aerial | ?ll=40.05,-120.95&z=12 | ?tab=sci|data|work|raw|ledger | ?donate=1 (also accepted in the #hash). Invalid values fall back safely. */
+var SCOPE={region:null,county:'Plumas',method:null,place:null};  /* default to Plumas to keep the first render small; user can widen */
+/* Named places for the search box and for ?place= links. box is [south, west, north, east]
+   and, when set, limits the dots and the totals to that frame (Lake Tahoe crosses counties).
+   rank breaks ties so "tahoe" lands on the lake, not the first town whose name starts with it. */
+var PLACES=[
+  {name:'Lake Tahoe',lat:39.0968,lng:-120.0324,z:10,rank:0,box:[38.80,-120.30,39.42,-119.88],alias:'tahoe basin incline south shore north shore emerald bay'},
+  {name:'South Lake Tahoe',lat:38.9399,lng:-119.9772,z:13,county:'El Dorado',alias:'tahoe south shore'},
+  {name:'Tahoe City',lat:39.1677,lng:-120.1452,z:13,county:'Placer',alias:'tahoe west shore'},
+  {name:'Kings Beach',lat:39.2374,lng:-120.0263,z:13,county:'Placer',alias:'tahoe north shore'},
+  {name:'Meyers',lat:38.8566,lng:-120.0230,z:13,county:'El Dorado'},
+  {name:'Truckee',lat:39.3280,lng:-120.1833,z:12,county:'Nevada'},
+  {name:'Sierra Valley',lat:39.72,lng:-120.35,z:11,rank:1,box:[39.55,-120.55,39.88,-120.12],alias:'loyalton beckwourth vinton sierraville'},
+  {name:'Loyalton',lat:39.6763,lng:-120.2432,z:13,county:'Sierra'},
+  {name:'Sierraville',lat:39.5893,lng:-120.3677,z:13,county:'Sierra'},
+  {name:'Downieville',lat:39.5593,lng:-120.8277,z:13,county:'Sierra'},
+  {name:'Quincy',lat:39.9368,lng:-120.9472,z:12,county:'Plumas'},
+  {name:'Greenville',lat:40.1402,lng:-120.9516,z:12,county:'Plumas'},
+  {name:'Portola',lat:39.8105,lng:-120.4691,z:12,county:'Plumas'},
+  {name:'Chester',lat:40.3063,lng:-121.2316,z:12,county:'Plumas'},
+  {name:'Lake Almanor',lat:40.22,lng:-121.17,z:11,county:'Plumas',alias:'almanor'},
+  {name:'Graeagle',lat:39.7635,lng:-120.5194,z:13,county:'Plumas'},
+  {name:'Susanville',lat:40.4163,lng:-120.6530,z:12,county:'Lassen'},
+  {name:'Grass Valley',lat:39.2191,lng:-121.0611,z:12,county:'Nevada'},
+  {name:'Nevada City',lat:39.2616,lng:-121.0161,z:13,county:'Nevada'},
+  {name:'Auburn',lat:38.8966,lng:-121.0769,z:12,county:'Placer'},
+  {name:'Placerville',lat:38.7296,lng:-120.7986,z:12,county:'El Dorado'},
+  {name:'Chico',lat:39.7285,lng:-121.8375,z:12,county:'Butte'},
+  {name:'Oroville',lat:39.5138,lng:-121.5564,z:12,county:'Butte',alias:'lake oroville'},
+  {name:'Sacramento',lat:38.5816,lng:-121.4944,z:11,county:'Sacramento'},
+  {name:'San Francisco',lat:37.7749,lng:-122.4194,z:11,county:'San Francisco'},
+  {name:'Oakland',lat:37.8044,lng:-122.2712,z:12,county:'Alameda'},
+  {name:'San Jose',lat:37.3382,lng:-121.8863,z:11,county:'Santa Clara'},
+  {name:'Los Angeles',lat:34.0522,lng:-118.2437,z:10,county:'Los Angeles'},
+  {name:'San Diego',lat:32.7157,lng:-117.1611,z:10,county:'San Diego'},
+  {name:'Fresno',lat:36.7378,lng:-119.7871,z:11,county:'Fresno'},
+  {name:'Bakersfield',lat:35.3733,lng:-119.0187,z:11,county:'Kern'},
+  {name:'Stockton',lat:37.9577,lng:-121.2908,z:11,county:'San Joaquin'},
+  {name:'Modesto',lat:37.6391,lng:-120.9969,z:11,county:'Stanislaus'},
+  {name:'Redding',lat:40.5865,lng:-122.3917,z:11,county:'Shasta',alias:'shasta lake'},
+  {name:'Shasta Lake',lat:40.75,lng:-122.38,z:11,county:'Shasta'},
+  {name:'Clear Lake',lat:39.06,lng:-122.80,z:11,county:'Lake'},
+  {name:'Santa Rosa',lat:38.4404,lng:-122.7141,z:12,county:'Sonoma'},
+  {name:'Napa',lat:38.5025,lng:-122.2654,z:12,county:'Napa',alias:'napa valley'},
+  {name:'Santa Cruz',lat:36.9741,lng:-122.0308,z:12,county:'Santa Cruz'},
+  {name:'Monterey',lat:36.6002,lng:-121.8947,z:12,county:'Monterey'},
+  {name:'Salinas',lat:36.6777,lng:-121.6555,z:12,county:'Monterey'},
+  {name:'Santa Barbara',lat:34.4208,lng:-119.6982,z:12,county:'Santa Barbara'},
+  {name:'San Luis Obispo',lat:35.2828,lng:-120.6596,z:12,county:'San Luis Obispo'},
+  {name:'Eureka',lat:40.8021,lng:-124.1637,z:12,county:'Humboldt'},
+  {name:'Palm Springs',lat:33.8303,lng:-116.5453,z:12,county:'Riverside'},
+  {name:'Yosemite Valley',lat:37.7459,lng:-119.5936,z:11,alias:'yosemite'},
+  {name:'Mono Lake',lat:38.0170,lng:-119.0100,z:11,county:'Mono'},
+  {name:'Salton Sea',lat:33.30,lng:-115.84,z:10,county:'Imperial'}
+];
+function placeSlug(name){return String(name||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+var PLACE_BY={};
+PLACES.forEach(function(p){p.slug=placeSlug(p.name);PLACE_BY[p.slug]=p;});
+/* Shareable deep links: ?county=Plumas | ?region=northern-sierra | ?place=lake-tahoe | ?method=aerial | ?ll=40.05,-120.95&z=12 | ?embed=1 | ?tab=sci|data|raw|ledger | ?donate=1 (also accepted in the #hash). Invalid values fall back safely. */
 var DEEPLINK=(function(){
   try{
     var q=new URLSearchParams(location.search);
@@ -370,11 +438,20 @@ var DEEPLINK=(function(){
     var tab=(g('tab')||'').toLowerCase(); var ALIAS={science:'sci',sources:'raw',transparency:'ledger'};  /* 'forests'/'work' disabled while the tab is hidden */ tab=ALIAS[tab]||tab;
     if({home:1,map:1,data:1,sci:1,raw:1,ledger:1}[tab])out.tab=tab;
     if(g('donate')==='1'||(g('tab')||'').toLowerCase()==='donate')out.donate=true;
+    if((g('embed')||'')==='1'){out.embed=true;document.documentElement.classList.add('embed');}
     var ll=(g('ll')||'').split(','), z=parseInt(g('z'),10);
     if(ll.length===2&&isFinite(+ll[0])&&isFinite(+ll[1])){out.view={lat:+ll[0],lng:+ll[1],z:(z>=3&&z<=17)?z:10};}
     var meth=(g('method')||'').toLowerCase();
     if({aerial:1,ground:1,fumigation:1,other:1,unknown:1}[meth]){out.method=meth;SCOPE.method=meth;}
     if(out.county||out.region){SCOPE.county=out.county||null;SCOPE.region=out.region||null;}
+    var slug=(g('place')||'').trim().toLowerCase();
+    var pl=PLACE_BY[slug];
+    if(pl){
+      out.place=pl.slug; SCOPE.place=pl.slug;
+      if(pl.county){SCOPE.county=pl.county;SCOPE.region=null;}
+      else {SCOPE.county=null;SCOPE.region=null;}
+      if(!out.view) out.view={lat:pl.lat,lng:pl.lng,z:pl.z||11};
+    }
     return out;
   }catch(e){return {};}
 })();
@@ -399,12 +476,28 @@ function methodHtml(p){
   return bits.length?'<b>Application type:</b> '+bits.join(' · ')+'<br>':'';
 }
 function syncMethodSelect(){var el=document.getElementById('scopeMethod'); if(el) el.value=SCOPE.method||'';}
-function scopeQuery(){
+function pageQuery(opts){
+  opts=opts||{};
   var ps=[];
-  if(SCOPE.county) ps.push('county='+encodeURIComponent(SCOPE.county));
+  if(SCOPE.place) ps.push('place='+encodeURIComponent(SCOPE.place));
+  else if(SCOPE.county) ps.push('county='+encodeURIComponent(SCOPE.county));
   else if(SCOPE.region) ps.push('region='+encodeURIComponent(SCOPE.region));
   if(SCOPE.method) ps.push('method='+encodeURIComponent(SCOPE.method));
+  if(opts.ll&&map){var c=map.getCenter();ps.push('ll='+c.lat.toFixed(4)+','+c.lng.toFixed(4));ps.push('z='+map.getZoom());}
+  if(opts.tab){var t=window._curTab||'map'; if(t!=='map'&&t!=='home') ps.push('tab='+t);}
+  if(opts.embed) ps.push('embed=1');
   return ps.length?'?'+ps.join('&'):'';
+}
+function scopeQuery(){return pageQuery({embed:document.documentElement.classList.contains('embed')});}
+function scopeNoteText(){
+  if(SCOPE.place&&PLACE_BY[SCOPE.place]) return PLACE_BY[SCOPE.place].name;
+  if(SCOPE.county) return SCOPE.county+' County';
+  if(SCOPE.region) return regionLabel(SCOPE.region);
+  return 'Statewide — all 58 counties';
+}
+function syncEmbedCredit(){
+  var a=document.getElementById('embedCredit'); if(!a) return;
+  a.href=location.origin+location.pathname+pageQuery({});
 }
 function syncChromeTop(){
   var bar=document.getElementById('scopebar'); if(!bar) return;
@@ -855,8 +948,10 @@ function populateScopeBar(){
   rs.value=SCOPE.region||'';
   populateCountyOptions();
   var note=document.getElementById('scopeNote');
-  if(note) note.textContent=SCOPE.county?(SCOPE.county+' County'):SCOPE.region?regionLabel(SCOPE.region):'Statewide — all 58 counties';
+  if(note) note.textContent=scopeNoteText();
   syncMethodSelect();
+  var pbox=document.getElementById('placeSearch'); if(pbox&&SCOPE.place&&PLACE_BY[SCOPE.place]&&document.activeElement!==pbox) pbox.value=PLACE_BY[SCOPE.place].name;
+  syncEmbedCredit();
   if(window.renderNewBubble) renderNewBubble();  /* regions known now */
 }
 function populateCountyOptions(){
@@ -865,14 +960,16 @@ function populateCountyOptions(){
   cs.innerHTML='<option value="">'+(SCOPE.region?'All counties in region':'All counties')+'</option>'+list.map(function(c){return '<option value="'+c+'">'+c+'</option>';}).join('');
   cs.value=SCOPE.county||'';
 }
-function onScopeRegion(v){setScope(v||null,null);}
-function onScopeCounty(v){var r=v?(COUNTY_REGION[v]||SCOPE.region):SCOPE.region; setScope(r,v||null);}
+function clearPlacePick(){SCOPE.place=null; var b=document.getElementById('placeSearch'); if(b&&document.activeElement!==b) b.value='';}
+function onScopeRegion(v){clearPlacePick(); setScope(v||null,null);}
+function onScopeCounty(v){clearPlacePick(); var r=v?(COUNTY_REGION[v]||SCOPE.region):SCOPE.region; setScope(r,v||null);}
 function setScope(region,county){
   SCOPE.region=region||null; SCOPE.county=county||null;
   var rs=document.getElementById('scopeRegion'); if(rs) rs.value=SCOPE.region||'';
   populateCountyOptions();
   var note=document.getElementById('scopeNote');
-  if(note) note.textContent=SCOPE.county?(SCOPE.county+' County'):SCOPE.region?regionLabel(SCOPE.region):'Statewide — all 58 counties';
+  if(note) note.textContent=scopeNoteText();
+  syncEmbedCredit();
   if(map){fitScope(); rebuildLayers(); updateMapStat();}
   var dv=document.getElementById('dataview'); if(dv&&dv.style.display!=='none') renderData();
   var rv=document.getElementById('rawview'); if(rv&&rv.style.display!=='none'){RAW_ROWS=null; renderRaw();}
@@ -885,26 +982,160 @@ function onScopeMethod(v){
   if(map){rebuildLayers(); updateMapStat();}
   try{history.replaceState(null,'',location.pathname+scopeQuery());}catch(e){}
 }
-/* Build + copy a link that reopens this exact view (area scope; on the map tab also the precise center/zoom). */
+function copyLinkText(text,btnId,doneHtml){
+  function done(){var b=document.getElementById(btnId);if(!b)return;var old=b.innerHTML;b.innerHTML=doneHtml;setTimeout(function(){b.innerHTML=old;},2000);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){window.prompt('Copy this:',text);done();});}
+  else{window.prompt('Copy this:',text);done();}
+}
+/* Share copies a full-site link. Embed copies an iframe of the same frame, with the nav and donate button hidden. */
 function shareView(){
-  var ps=[];
-  if(SCOPE.county)ps.push('county='+encodeURIComponent(SCOPE.county));
-  else if(SCOPE.region)ps.push('region='+encodeURIComponent(SCOPE.region));
-  if(SCOPE.method)ps.push('method='+encodeURIComponent(SCOPE.method));
-  var t=window._curTab||'map';
-  if(t!=='map')ps.push('tab='+t);
-  else if(map){var c=map.getCenter();ps.push('ll='+c.lat.toFixed(4)+','+c.lng.toFixed(4));ps.push('z='+map.getZoom());}
-  var url=location.origin+location.pathname+(ps.length?'?'+ps.join('&'):'');
-  function done(){var b=document.getElementById('shareBtn');if(!b)return;var old=b.innerHTML;b.innerHTML='Link copied &#10003;';setTimeout(function(){b.innerHTML=old;},2000);}
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(done,function(){window.prompt('Copy this link:',url);done();});}
-  else{window.prompt('Copy this link:',url);done();}
+  var onMap=!window._curTab||window._curTab==='map'||window._curTab==='home';
+  var url=location.origin+location.pathname+pageQuery({ll:onMap,tab:!onMap});
+  copyLinkText(url,'shareBtn','Link copied &#10003;');
+}
+function embedView(){
+  var src=location.origin+location.pathname+pageQuery({ll:true,embed:true});
+  var title=SCOPE.place&&PLACE_BY[SCOPE.place]?('SprayMap — '+PLACE_BY[SCOPE.place].name):'SprayMap California';
+  var html='<iframe src="'+src+'" title="'+title.replace(/"/g,'')+'" style="width:100%;height:560px;border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+  copyLinkText(html,'embedBtn','Embed code copied &#10003;');
+}
+function countyKnown(name){
+  if(!name) return false;
+  if(COUNTY_REGION&&COUNTY_REGION[name]) return true;
+  for(var k in CA_COUNTY) if(CA_COUNTY[k]===name) return true;
+  return false;
+}
+function escHit(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function placeWords(s){return String(s||'').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);}
+function placeHits(q){
+  q=String(q||'').trim().toLowerCase();
+  if(q.length<2) return [];
+  var qw=placeWords(q), out=[];
+  function consider(item, name, alias){
+    var nw=placeWords(name), aw=placeWords(alias||'');
+    var all=qw.every(function(w){return nw.indexOf(w)>=0;});
+    var score=9;
+    if(name.toLowerCase()===q) score=0;
+    else if(all&&qw.length===nw.length) score=0;
+    else if(all) score=1;
+    else if(nw.join(' ').indexOf(q)===0) score=2;
+    else if(nw.join(' ').indexOf(q)>=0||aw.join(' ').indexOf(q)>=0) score=3;
+    if(score<9) out.push({item:item,score:score,rank:item.rank==null?5:item.rank,name:name});
+  }
+  PLACES.forEach(function(p){consider(p,p.name,p.alias);});
+  Object.keys(COUNTY_REGION).forEach(function(c){consider({kind:'county',county:c,name:c+' County'},c+' County','');});
+  SCOPE_REGIONS.forEach(function(r){var lab=regionLabel(r);consider({kind:'region',region:r,name:lab},lab,'');});
+  out.sort(function(a,b){return a.score-b.score||a.rank-b.rank||a.name.length-b.name.length;});
+  var items=[], seen={};
+  out.forEach(function(o){var k=(o.item.slug||o.item.kind||'')+':'+(o.item.county||o.item.region||o.name); if(seen[k])return; seen[k]=1; items.push(o.item);});
+  items=items.slice(0,8);
+  if(q.length>=3) items.push({kind:'geocode',q:q,name:'Search the map for “'+q+'”'});
+  return items;
+}
+/* A search can happen while only the first county is loaded. Pull just the place
+   (or its county) so the dots show before the statewide set finishes. */
+function ensurePlaceCells(p){
+  if(CELLS||!p) return;
+  var url=null;
+  if(p.box){var b=p.box; url=CELLS_URL+'&lat=gte.'+b[0]+'&lat=lte.'+b[2]+'&lon=gte.'+b[1]+'&lon=lte.'+b[3];}
+  else if(p.county) url=CELLS_URL+'&county=eq.'+encodeURIComponent(p.county);
+  if(!url) return;
+  fetch(url,{headers:{apikey:SB_KEY,Authorization:'Bearer '+SB_KEY}})
+    .then(function(r){if(!r.ok)throw 0;return r.json();})
+    .then(function(rows){ if(CELLS||!rows||!rows.length) return; CELLS_PARTIAL=rows; if(map){rebuildLayers();updateMapStat();} })
+    .catch(function(){});
+}
+function goPlace(p){
+  if(!p) return;
+  ensurePlaceCells(p);
+  if(p.kind==='county'){clearPlacePick(); var box=document.getElementById('placeSearch'); if(box) box.value=p.name; setScope(COUNTY_REGION[p.county]||null,p.county); showMapFromSearch(); return;}
+  if(p.kind==='region'){clearPlacePick(); var box2=document.getElementById('placeSearch'); if(box2) box2.value=p.name; setScope(p.region,null); showMapFromSearch(); return;}
+  if(p.kind==='geocode'){geocodePlace(p.q); return;}
+  SCOPE.place=p.slug||null;
+  DEEPLINK.view={lat:+p.lat,lng:+p.lng,z:p.z||12};
+  if(p.county) setScope(COUNTY_REGION[p.county]||null, p.county);
+  else setScope(null,null);
+  SCOPE.place=p.slug||null;
+  var box3=document.getElementById('placeSearch'); if(box3) box3.value=p.name;
+  var note=document.getElementById('scopeNote'); if(note) note.textContent=p.name||scopeNoteText();
+  syncEmbedCredit();
+  if(!p.slug&&map){try{history.replaceState(null,'',location.pathname+pageQuery({ll:true,embed:document.documentElement.classList.contains('embed')}));}catch(e){}}
+  showMapFromSearch();
+  if(window.hidePlaceResults) hidePlaceResults();
+}
+function showMapFromSearch(){ if(window.hidePlaceResults) hidePlaceResults(); if((window._curTab||'map')!=='map'){try{show('map');}catch(e){}} }
+var _geoToken=0;
+function geocodePlace(q){
+  q=String(q||'').trim(); if(q.length<2) return;
+  var token=++_geoToken, list=document.getElementById('placeResults');
+  if(list){list.style.display='block'; list.innerHTML='<div style="padding:8px 10px;color:#666;font:13px Arial">Searching…</div>';}
+  var url='https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=5&countrycodes=us&viewbox=-124.6,42.15,-114.0,32.4&bounded=0&q='+encodeURIComponent(q+', California');
+  fetch(url,{headers:{Accept:'application/json'}}).then(function(r){if(!r.ok) throw 0; return r.json();}).then(function(rows){
+    if(token!==_geoToken) return;
+    rows=(rows||[]).filter(function(r){var lat=+r.lat,lng=+r.lon; return lat>=32.4&&lat<=42.15&&lng>=-124.6&&lng<=-114.05;});
+    if(!rows.length){ if(list){list.style.display='block'; list.innerHTML='<div style="padding:8px 10px;color:#666;font:13px Arial">No California place matched. Try a county name.</div>';} return; }
+    var items=rows.map(function(r){
+      var county=r.address&&r.address.county?String(r.address.county).replace(/ County$/,''):null;
+      if(!countyKnown(county)) county=null;
+      var nm=(r.address&&(r.address.city||r.address.town||r.address.village||r.address.hamlet||r.address.lake||r.address.natural||r.address.county))||String(r.display_name||q).split(',')[0];
+      return {name:nm,lat:+r.lat,lng:+r.lon,z:(r.addresstype==='county'||r.type==='administrative')?10:12,county:county,slug:null,sub:String(r.display_name||'').split(',').slice(0,3).join(',')};
+    });
+    if(items.length===1){goPlace(items[0]); return;}
+    if(!list) return;
+    list._items=items;
+    list.innerHTML=items.map(function(p,i){return '<button type="button" data-i="'+i+'">'+escHit(p.name)+'<small>'+escHit(p.sub||'California')+'</small></button>';}).join('');
+    list.style.display='block';
+  }).catch(function(){ if(token!==_geoToken||!list) return; list.style.display='block'; list.innerHTML='<div style="padding:8px 10px;color:#666;font:13px Arial">Place search is unavailable right now. Try a county or a name like Lake Tahoe.</div>'; });
+}
+function initPlaceSearch(){
+  var box=document.getElementById('placeSearch'), list=document.getElementById('placeResults');
+  if(!box||!list) return;
+  if(SCOPE.place&&PLACE_BY[SCOPE.place]){box.value=PLACE_BY[SCOPE.place].name; var note0=document.getElementById('scopeNote'); if(note0) note0.textContent=PLACE_BY[SCOPE.place].name;}
+  var active=-1;
+  function hide(){list.style.display='none'; list.innerHTML=''; active=-1; list._items=[];}
+  window.hidePlaceResults=hide;
+  function paint(items){
+    list._items=items||[];
+    if(!items||!items.length){hide(); return;}
+    list.innerHTML=items.map(function(p,i){
+      var sub=p.kind==='county'?'County filter':p.kind==='region'?'Region filter':p.kind==='geocode'?'':(p.county?p.county+' County':'Shown across county lines');
+      return '<button type="button" role="option" data-i="'+i+'"'+(i===active?' class="on"':'')+'>'+escHit(p.name)+(sub?'<small>'+escHit(sub)+'</small>':'')+'</button>';
+    }).join('');
+    list.style.display='block';
+  }
+  function choose(p){ if(!p) return; if(p.kind==='geocode'){geocodePlace(p.q); return;} goPlace(p); hide(); }
+  box.addEventListener('input',function(){active=-1; paint(placeHits(box.value));});
+  box.addEventListener('focus',function(){ if(box.value.trim().length>=2) paint(placeHits(box.value)); });
+  box.addEventListener('keydown',function(e){
+    var items=list._items||[];
+    if(e.key==='Escape'){hide(); return;}
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+      if(list.style.display==='none') paint(placeHits(box.value));
+      items=list._items||[]; if(!items.length) return;
+      e.preventDefault();
+      active=e.key==='ArrowDown'?(active+1)%items.length:(active<=0?items.length-1:active-1);
+      paint(items); return;
+    }
+    if(e.key==='Enter'){
+      e.preventDefault();
+      items=list._items||[];
+      if(list.style.display!=='none'&&items.length) choose(items[active>=0?active:0]);
+      else {var hits=placeHits(box.value); if(hits.length) choose(hits[0]); else geocodePlace(box.value);}
+    }
+  });
+  list.addEventListener('mousedown',function(e){var b=e.target.closest?e.target.closest('button'):null; if(!b) return; e.preventDefault(); choose((list._items||[])[+b.getAttribute('data-i')]);});
+  document.addEventListener('click',function(e){ if(e.target===box||(list.contains&&list.contains(e.target))) return; hide(); });
 }
 function scopedCells(){
   var base=CELLS||CELLS_PARTIAL;   /* partial = scoped-first paint while statewide streams in */
   if(!base) return [];
-  if(SCOPE.county) return base.filter(function(p){return p.county===SCOPE.county;});
-  if(SCOPE.region) return base.filter(function(p){return p.region===SCOPE.region;});
-  return base;
+  var cs;
+  if(SCOPE.county) cs=base.filter(function(p){return p.county===SCOPE.county;});
+  else if(SCOPE.region) cs=base.filter(function(p){return p.region===SCOPE.region;});
+  else cs=base;
+  var pl=SCOPE.place&&PLACE_BY[SCOPE.place];
+  if(pl&&pl.box){var b=pl.box; cs=cs.filter(function(p){return +p.lat>=b[0]&&+p.lat<=b[2]&&+p.lon>=b[1]&&+p.lon<=b[3];});}
+  return cs;
 }
 /* Map drawing only. Data & Trends keeps the full county/region totals. */
 function methodReady(){var cs=CELLS||CELLS_PARTIAL; return rowsHaveMethod(cs);}
@@ -953,7 +1184,11 @@ function buildMap(){
   var carto=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, &copy; OpenStreetMap contributors'});
   var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{attribution:'Esri'});
   map=L.map('map',{center:[37.6,-119.6],zoom:6,preferCanvas:true,layers:[sat]});
-  var canvas=L.canvas({padding:0.5});
+  /* A finger that slides a few pixels was counted as a drag (threshold 3px), and the
+     canvas then discards the click. 22px still pans when someone means to pan. */
+  try{ if(map.dragging&&map.dragging._draggable) map.dragging._draggable.options.clickTolerance=22; }catch(e){}
+  /* tolerance widens the canvas hit target. Drawn dots bottom out near 4px, which a thumb cannot hit. */
+  var canvas=L.canvas({padding:0.5,tolerance:18});
   /* Streams & water live in their OWN pane at z-index 350 — above ANY basemap (tilePane=200,
      and Leaflet re-stacks the active base tile layer above sibling overlays in that pane, which
      was burying the hydrography under the satellite imagery) but below the dots (overlayPane=400).
@@ -1139,6 +1374,50 @@ function buildMap(){
     if(mapCells().length<=THIN_LIMIT) return;
     scheduleLOD();
   });
+  /* If the canvas click never arrives (some phones swallow it after a touch), open the
+     nearest drawn section ourselves. A click that already opened a popup is left alone. */
+  function nearestDrawn(containerPoint){
+    var cells=drawSet(), best=null, bestD=1e9;
+    var slop=(window.matchMedia&&window.matchMedia('(pointer:coarse)').matches)?32:16;
+    for(var i=0;i<cells.length;i++){
+      var p=cells[i];
+      var pt=map.latLngToContainerPoint([+p.lat,+p.lon]);
+      var d=pt.distanceTo(containerPoint);
+      var allow=rAmt(SCOPE.method?methStats(p,SCOPE.method)[1]:(+p.lbs||0))+slop;
+      if(d<=allow&&d<bestD){best=p;bestD=d;}
+    }
+    return best;
+  }
+  function openDrawn(p){
+    if(!p) return;
+    L.popup(POPUP_OPTS).setLatLng([+p.lat,+p.lon]).setContent(cellPopup(p)).openOn(map);
+  }
+  function tapBlocked(target){
+    return target&&target.closest&&target.closest('.leaflet-control,.leaflet-popup,.leaflet-marker-icon,#mapStat');
+  }
+  map.on('click',function(e){
+    if(_popupOpen) return;
+    if(tapBlocked(e.originalEvent&&e.originalEvent.target)) return;
+    var hit=nearestDrawn(e.containerPoint);
+    if(hit) openDrawn(hit);
+  });
+  (function(){
+    var start=null, el=map.getContainer();
+    el.addEventListener('touchstart',function(ev){
+      if(!ev.touches||ev.touches.length!==1){start=null;return;}
+      var t=ev.touches[0]; start={x:t.clientX,y:t.clientY};
+    },{passive:true});
+    el.addEventListener('touchend',function(ev){
+      if(!start||!ev.changedTouches||!ev.changedTouches.length) return;
+      var t=ev.changedTouches[0], dx=t.clientX-start.x, dy=t.clientY-start.y, moved=Math.sqrt(dx*dx+dy*dy);
+      start=null;
+      if(moved>24) return;
+      if(tapBlocked(ev.target)) return;
+      var rect=el.getBoundingClientRect();
+      var cp=L.point(t.clientX-rect.left, t.clientY-rect.top);
+      setTimeout(function(){ if(_popupOpen) return; var hit=nearestDrawn(cp); if(hit) openDrawn(hit); },450);
+    },{passive:true});
+  })();
   /* Rolled up to the tap/hover icon by default so it stays out of the way; expands on
      interaction (both desktop + mobile). */
   var lyrctl=L.control.layers({'Streets (Esri)':carto,'Topographic':topo,'Satellite':sat},overlays,{collapsed:true});
@@ -1158,7 +1437,7 @@ function buildMap(){
     h.addEventListener('click',function(){var open=b.style.display!=='none'; b.style.display=open?'none':'block'; car.textContent=open?'▸':'▾';});
     return d;};lg.addTo(map);
   var ms0=document.getElementById('mapStat');
-  if(ms0){ ms0.classList.add('msopen'); ms0.textContent='Loading '+(SCOPE.county?SCOPE.county+' County':'map')+'…'; ms0.addEventListener('click',function(){this.classList.toggle('msopen');}); }
+  if(ms0){ if(!(window.matchMedia&&window.matchMedia('(max-width:560px)').matches)) ms0.classList.add('msopen'); ms0.textContent='Loading '+(SCOPE.place&&PLACE_BY[SCOPE.place]?PLACE_BY[SCOPE.place].name:SCOPE.county?SCOPE.county+' County':'map')+'…'; ms0.addEventListener('click',function(){this.classList.toggle('msopen');}); }
   var firstPaint=false;
   function paint(){
     if(firstPaint){rebuildLayers();updateMapStat();return;}
@@ -1168,8 +1447,14 @@ function buildMap(){
     setTimeout(function(){syncChromeTop(); map.invalidateSize(true); fitScope();},150);
   }
   /* Stage 1: paint the default county from ONE small request while the statewide set streams. */
-  if(SCOPE.county){
-    fetch(CELLS_URL+'&county=eq.'+encodeURIComponent(SCOPE.county),{headers:{apikey:SB_KEY,Authorization:'Bearer '+SB_KEY}})
+  var earlyUrl=null;
+  if(SCOPE.county) earlyUrl=CELLS_URL+'&county=eq.'+encodeURIComponent(SCOPE.county);
+  else if(SCOPE.place&&PLACE_BY[SCOPE.place]&&PLACE_BY[SCOPE.place].box){
+    var bb=PLACE_BY[SCOPE.place].box;
+    earlyUrl=CELLS_URL+'&lat=gte.'+bb[0]+'&lat=lte.'+bb[2]+'&lon=gte.'+bb[1]+'&lon=lte.'+bb[3];
+  }
+  if(earlyUrl){
+    fetch(earlyUrl,{headers:{apikey:SB_KEY,Authorization:'Bearer '+SB_KEY}})
       .then(function(r){if(!r.ok)throw 0;return r.json();})
       .then(function(rows){if(!CELLS&&rows.length&&!firstPaint){CELLS_PARTIAL=rows;paint();}})
       .catch(function(){});
@@ -1191,6 +1476,8 @@ function rebuildLayers(){
 function fitScope(){
   if(!map) return;
   if(DEEPLINK&&DEEPLINK.view){var _v=DEEPLINK.view; DEEPLINK.view=null; _progView=true; setTimeout(function(){_progView=false;},400); map.setView([_v.lat,_v.lng],_v.z,{animate:false}); return;}
+  var pl=SCOPE.place&&PLACE_BY[SCOPE.place];
+  if(pl){_progView=true; setTimeout(function(){_progView=false;},400); map.setView([pl.lat,pl.lng],pl.z||11,{animate:false}); return;}
   _progView=true; setTimeout(function(){_progView=false;},400);  /* the one moveend this fit triggers is ours to skip */
   var cs=scopedCells();
   if((SCOPE.region||SCOPE.county)&&cs.length){
@@ -1202,7 +1489,7 @@ function scopeYears(cs){var mn=9999,mx=0;(cs||[]).forEach(function(p){var c=p.c|
 function updateMapStat(){
   var el=document.getElementById('mapStat'); if(!el) return;
   var cs=mapCells(), tot=cs.reduce(function(a,p){return a+methStats(p,SCOPE.method)[0];},0);
-  var where=SCOPE.county?SCOPE.county+' County':SCOPE.region?regionLabel(SCOPE.region):'statewide';
+  var where=SCOPE.place&&PLACE_BY[SCOPE.place]?PLACE_BY[SCOPE.place].name:SCOPE.county?SCOPE.county+' County':SCOPE.region?regionLabel(SCOPE.region):'statewide';
   var yrs=scopeYears(cs);
   var how=SCOPE.method?(methodReady()?(' · '+METHOD_LABEL[SCOPE.method]):' · application type is still loading'):'';
   el.innerHTML='<span class="msi" title="Map totals — tap to expand or collapse"></span><span class="msfull"> <b>'+tot.toLocaleString()+'</b> applications · <b>'+cs.length.toLocaleString()+'</b> mapped sections · '+where+how+(yrs?' · '+yrs:'')+(cs.length>THIN_LIMIT?DRAW_NOTE:'')+'</span>';
@@ -1257,7 +1544,7 @@ function renderData(){
 }
 function renderDataHtml(){
   var cs=scopedCells(), jr=jurisRow();
-  var where=SCOPE.county?SCOPE.county+' County':SCOPE.region?regionLabel(SCOPE.region)+' region':'All California';
+  var where=SCOPE.place&&PLACE_BY[SCOPE.place]?PLACE_BY[SCOPE.place].name:SCOPE.county?SCOPE.county+' County':SCOPE.region?regionLabel(SCOPE.region)+' region':'All California';
   var byYear={},byClass={},byLand={},bySrc={},totN=0,totLbs=0;
   cs.forEach(function(p){
     totN+=(+p.n||0); totLbs+=(+p.lbs||0);
@@ -1327,6 +1614,7 @@ function show(v){ if(v==='work')v='map';  /* Working Forests tab hidden for now 
  if(v==='sci'){renderSciScope(); collapsifyCards(document.getElementById('sciview'));}
  if(v==='work'){loadWfCosts(); loadPwfGeom(); collapsifyCards(document.getElementById('workview'));}
  if(v==='map'){if(!map)buildMap();setTimeout(function(){map.invalidateSize(true);},100);}}
+initPlaceSearch();
 buildMap();
 /* Tab renderers live in later <script> blocks, so apply a linked tab only once the whole page has parsed. */
 (function(){ function applyDeepTab(){ if(DEEPLINK&&DEEPLINK.tab&&DEEPLINK.tab!=='map'){try{show(DEEPLINK.tab);}catch(e){}} else if(window._curTab==='home'&&window.initHome){initHome();} }
@@ -1941,7 +2229,7 @@ function rawApply(){
   var rows=rawFiltered(), cap=2000, n=rows.length, show=Math.min(n,cap), out=[];
   for(var i=0;i<show;i++){var v=rawRowVals(rows[i]); out.push('<tr><td>'+_esc(v[0])+'</td><td>'+_esc(v[1])+'</td><td>'+_esc(v[2])+'</td><td>'+_esc(v[3])+'</td><td style="text-align:right">'+(v[4]!==''?(+v[4]).toLocaleString(undefined,{maximumFractionDigits:3}):'')+'</td><td>'+_esc(v[5])+'</td><td>'+_esc(v[6])+'</td><td>'+_esc(v[7])+'</td><td>'+_esc(v[8])+'</td></tr>');}
   var b=document.getElementById('rawbody'); if(b) b.innerHTML=out.join('')||'<tr><td colspan="9" style="padding:16px;color:#777">No records match.</td></tr>';
-  var where=SCOPE.county?SCOPE.county+' County':SCOPE.region?regionLabel(SCOPE.region):'statewide';
+  var where=SCOPE.place&&PLACE_BY[SCOPE.place]?PLACE_BY[SCOPE.place].name:SCOPE.county?SCOPE.county+' County':SCOPE.region?regionLabel(SCOPE.region):'statewide';
   var el=document.getElementById('rawcount'); if(el) el.innerHTML='Showing '+show.toLocaleString()+' of '+n.toLocaleString()+' sample records for '+where+' (largest applications per county by amount).'+nonagNote();
 }
 function rawCSV(){
