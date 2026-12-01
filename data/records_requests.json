@@ -539,11 +539,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-09-13",
-      "status": "acknowledged",
+      "status": "delivered",
       "received": "2026-09-17",
-      "outcome": null,
+      "outcome": "Board report of Priority 1 pesticide, herbicide, and asbestos results received 2026-11-30; the District reported no detections and that health-based drinking water standards were met.",
       "effect": null,
-      "notes": "General Manager replied 2026-09-17: the District draws from roughly 300-foot wells, is open to a baseline herbicide screen, and \"a map would be amazing.\" No records produced; this is now a testing conversation rather than a records request."
+      "notes": "General Manager replied 2026-09-17: the District draws from roughly 300-foot wells, is open to a baseline herbicide screen, and \"a map would be amazing.\" At that time no records had been produced; the exchange was a testing conversation rather than a records request. On 2026-11-30 the District emailed a Board report prepared for its 2026-12-15 regular meeting, covering Priority 1 pesticide, herbicide, and asbestos sampling of the District's wells and distribution system on 2026-10-21 (laboratory report dated 2026-11-20). The report states that no pesticide, herbicide, or asbestos was detected and that health-based drinking water standards were met. A thank-you asking permission to add the results to the Plumas water-monitoring layer, credited to the District, is queued as an unsent draft. Publication on SprayMap is on hold pending that confirmation. The District also noted it is seeking a laboratory estimate to test one well for asphalt-related chemicals, and that it is confirming the laboratory has uploaded the results to the State's Drinking Water Watch database."
     },
     {
       "id": "state-ddw-d62",
