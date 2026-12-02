@@ -1,0 +1,145 @@
+{
+ "counties": {
+  "Alpine": {
+   "county": "Alpine",
+   "systems": 43,
+   "results": 7315,
+   "date_range": [
+    "2019-01-03",
+    "2026-09-27"
+   ],
+   "systems_with_any_herbicide_test": 6,
+   "herbicides_tested": {
+    "2,4-D": 35,
+    "atrazine": 21,
+    "simazine": 21,
+    "glyphosate": 19,
+    "molinate": 18,
+    "thiobencarb": 18,
+    "picloram": 17,
+    "bentazon": 17,
+    "pentachlorophenol": 17,
+    "dalapon": 17,
+    "dinoseb": 17,
+    "bromacil": 16,
+    "metolachlor": 16,
+    "dicamba": 15
+   },
+   "detections": 0,
+   "file": "data/water/alpine.json"
+  },
+  "El Dorado": {
+   "county": "El Dorado",
+   "systems": 143,
+   "results": 57495,
+   "date_range": [
+    "2019-01-02",
+    "2026-10-05"
+   ],
+   "systems_with_any_herbicide_test": 24,
+   "herbicides_tested": {
+    "2,4-D": 222,
+    "pentachlorophenol": 135,
+    "simazine": 131,
+    "atrazine": 130,
+    "thiobencarb": 128,
+    "molinate": 126,
+    "dinoseb": 125,
+    "glyphosate": 125,
+    "dalapon": 125,
+    "bentazon": 125,
+    "picloram": 124,
+    "metolachlor": 96,
+    "bromacil": 95,
+    "dicamba": 89
+   },
+   "detections": 0,
+   "file": "data/water/el-dorado.json"
+  },
+  "Nevada": {
+   "county": "Nevada",
+   "systems": 88,
+   "results": 36179,
+   "date_range": [
+    "2019-01-02",
+    "2026-10-07"
+   ],
+   "systems_with_any_herbicide_test": 38,
+   "herbicides_tested": {
+    "2,4-D": 284,
+    "simazine": 213,
+    "glyphosate": 212,
+    "pentachlorophenol": 181,
+    "thiobencarb": 177,
+    "dalapon": 146,
+    "dinoseb": 146,
+    "bentazon": 146,
+    "picloram": 146,
+    "atrazine": 141,
+    "molinate": 140,
+    "dicamba": 82,
+    "metolachlor": 74,
+    "bromacil": 74
+   },
+   "detections": 0,
+   "file": "data/water/nevada.json"
+  },
+  "Placer": {
+   "county": "Placer",
+   "systems": 138,
+   "results": 58643,
+   "date_range": [
+    "2019-01-04",
+    "2026-10-06"
+   ],
+   "systems_with_any_herbicide_test": 53,
+   "herbicides_tested": {
+    "2,4-D": 204,
+    "glyphosate": 182,
+    "atrazine": 155,
+    "thiobencarb": 148,
+    "bentazon": 146,
+    "dalapon": 145,
+    "picloram": 145,
+    "pentachlorophenol": 144,
+    "dinoseb": 143,
+    "simazine": 142,
+    "molinate": 139,
+    "dicamba": 86,
+    "metolachlor": 83,
+    "bromacil": 82
+   },
+   "detections": 0,
+   "file": "data/water/placer.json"
+  }
+ },
+ "about": "Drinking-water compliance testing for the herbicides tracked on spraymapca.org, per county, from the State Water Board EDT Library. Built by build/edt_water.py. A county with an empty herbicides_tested map had no public-system result for any of them in the window pulled.",
+ "tracked_herbicides": [
+  "glyphosate",
+  "AMPA",
+  "hexazinone",
+  "imazapyr",
+  "aminopyralid",
+  "triclopyr",
+  "clopyralid",
+  "sulfometuron-methyl",
+  "indaziflam",
+  "oxyfluorfen",
+  "atrazine",
+  "simazine",
+  "2,4-D",
+  "diuron",
+  "bromacil",
+  "picloram",
+  "dicamba",
+  "alachlor",
+  "metolachlor",
+  "dalapon",
+  "dinoseb",
+  "pentachlorophenol",
+  "bentazon",
+  "molinate",
+  "thiobencarb"
+ ],
+ "updated": "2026-12-01"
+}

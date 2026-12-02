@@ -1,0 +1,167 @@
+{
+ "generated": "2026-12-01",
+ "about": "Tahoe Keys Lagoons Aquatic Weed Control Methods Test (CMT), South Lake Tahoe (El Dorado County). Public monitoring and compliance reports posted by the Tahoe Keys Property Owners Association, with a summary of the herbicide results those reports state. Every figure below is quoted from the cited report; nothing is estimated. Permit: Lahontan Water Board NPDES Order R6T-2022-0004 (CA6202201); TRPA project EIPC2018-0011.",
+ "index_pages": [
+  "https://www.keysweedsmanagement.org/permits-and-reports",
+  "https://tahoekeysweeds.org/project-details/"
+ ],
+ "herbicide_summary": {
+  "herbicides": [
+   "endothall (Aquathol K, EPA Reg. No. 70506-176)",
+   "triclopyr (Renovate 3, EPA Reg. No. 62719-37-67690; Renovate OTF granular, EPA Reg. No. 67690-42)"
+  ],
+  "years_applied": "2022 only (CMT Year 1). Years 2 and 3 (2023-2024) used non-herbicide methods (UVC light, laminar flow aeration, bottom barriers).",
+  "applications": {
+   "dates": "2022-05-25 to 2022-05-31",
+   "sites": 13,
+   "target_concentrations": "endothall 2.0 ppm; triclopyr 1.0 ppm",
+   "products_applied": {
+    "Aquathol K (gal)": 89.21,
+    "Renovate 3 (gal)": 29.16,
+    "Renovate OTF granular (lb)": 335.39
+   },
+   "treated_surface_acres": 15.22,
+   "note": "Product totals and acres are summed from the per-site tables in the Herbicide Application Report; dye (Rhodamine WT) was added to every application.",
+   "source": "https://uploads.strikinglycdn.com/files/97efdde4-5820-446e-83bb-cabaa632705b/Appendix%20U.%20Herbicide%20Application%20Report.pdf"
+  },
+  "water_results": [
+   {
+    "finding": "Endothall peaked at 940-970 ug/L in Sites 1-3 by June 3, 2022 (10 days after treatment) and fell below detection (<5 ug/L) by July 18 (45 days).",
+    "source": "https://uploads.strikinglycdn.com/files/21480b78-6085-4c5f-be1a-0e2e0eeee062/TKPOA%202022%20Annual%20Report%20for%20CMT%20(Order%20No.%20R6T-2022-0004)_Complete_reduced.pdf"
+   },
+   {
+    "finding": "Lake Tallac (Site 19) endothall peaked at 440 ug/L and stayed above the 100 ug/L receiving-water limit after the 21-day permit window: 360 ug/L on June 21 and 220 ug/L on June 28, 2022; non-detect by mid-August (75 days).",
+    "source": "https://uploads.strikinglycdn.com/files/21480b78-6085-4c5f-be1a-0e2e0eeee062/TKPOA%202022%20Annual%20Report%20for%20CMT%20(Order%20No.%20R6T-2022-0004)_Complete_reduced.pdf"
+   },
+   {
+    "finding": "Endothall exceeded the 100 ug/L receiving-water limit immediately outside the double turbidity curtains next to Site 2 on May 28, June 2, June 7, June 8 and June 10, 2022 (monitoring site ORW-RHC2), and in internal receiving waters of the West Lagoon and Lake Tallac at various times May 28 - June 28, 2022.",
+    "source": "https://uploads.strikinglycdn.com/files/21480b78-6085-4c5f-be1a-0e2e0eeee062/TKPOA%202022%20Annual%20Report%20for%20CMT%20(Order%20No.%20R6T-2022-0004)_Complete_reduced.pdf"
+   },
+   {
+    "finding": "Triclopyr maxima: Site 5 320 ug/L; Site 8 230 ug/L (June 1); Site 9 220 ug/L (June 1); Site 15 230 ug/L (June 1). Triclopyr never exceeded its 400 ug/L receiving-water limit; triclopyr was detected (below the limit) outside the double curtains at Site 15.",
+    "source": "https://uploads.strikinglycdn.com/files/21480b78-6085-4c5f-be1a-0e2e0eeee062/TKPOA%202022%20Annual%20Report%20for%20CMT%20(Order%20No.%20R6T-2022-0004)_Complete_reduced.pdf"
+   },
+   {
+    "finding": "Triclopyr took about 100 days to reach non-detect (1 ug/L), so curtains stayed in place until September 19-23, 2022; triclopyr migrated into endothall-only sites at up to 25 ug/L.",
+    "source": "https://uploads.strikinglycdn.com/files/21480b78-6085-4c5f-be1a-0e2e0eeee062/TKPOA%202022%20Annual%20Report%20for%20CMT%20(Order%20No.%20R6T-2022-0004)_Complete_reduced.pdf"
+   },
+   {
+    "finding": "No herbicides or degradants were detected at the contingency stations nearest the West Channel (CSTN 105, CSTN 106); the reports state no herbicide reached Lake Tahoe.",
+    "source": "https://uploads.strikinglycdn.com/files/21480b78-6085-4c5f-be1a-0e2e0eeee062/TKPOA%202022%20Annual%20Report%20for%20CMT%20(Order%20No.%20R6T-2022-0004)_Complete_reduced.pdf"
+   },
+   {
+    "finding": "Lagoon sediments were non-detect for triclopyr and its degradants in 2022 and for endothall and its degradants in 2024.",
+    "source": "https://uploads.strikinglycdn.com/files/5770cf2f-4f7a-4ea5-840f-482383664c69/3%20Report_TKPOA%20CMT%20Draft%20Final%20Report%20(AdminWorkingDraft)_Order%20No.%20R6T-2022-0004_04-30-2025.pdf"
+   }
+  ],
+  "regulatory_limits": "Receiving-water limits under the permit: endothall 100 ug/L, triclopyr 400 ug/L, Rhodamine WT dye 10 ug/L; non-detect for curtain removal: endothall <5 ug/L, triclopyr <1 ug/L in two samples 24 hours apart.",
+  "public_data_gap": "The CMT lab results are in the TKPOA report appendices (PDF tables), not in CEDEN or the Water Quality Portal (see data/water/tahoe_pesticide_monitoring.json). The machine-readable lab data would come from the Lahontan Water Board or TKPOA."
+ },
+ "reports": [
+  {
+   "year": "2025",
+   "title": "CMT Draft Final Report (Administrative Working Draft, 04/30/2025), Lahontan Order R6T-2022-0004",
+   "url": "https://uploads.strikinglycdn.com/files/5770cf2f-4f7a-4ea5-840f-482383664c69/3%20Report_TKPOA%20CMT%20Draft%20Final%20Report%20(AdminWorkingDraft)_Order%20No.%20R6T-2022-0004_04-30-2025.pdf"
+  },
+  {
+   "year": "2024",
+   "title": "CMT Annual Report - Year 3 (02/28/2025)",
+   "url": "https://uploads.strikinglycdn.com/files/b394e21b-bf33-4583-acab-d810f3b74fd2/Complete_TKPOA%202024%20Annual%20Report_Order%20No.%20R6T-2022-0004_02-28-2025.pdf"
+  },
+  {
+   "year": "2024",
+   "title": "Annual Macrophyte Control Efficacy Monitoring Report - Year 3",
+   "url": "https://uploads.strikinglycdn.com/files/437825d8-4650-47f5-84a6-d49bbd489658/Tahoe%20Keys%20CMT%20Macrophyte%20Efficacy_Year_3%20Final%202025%2002%2028%20v.2.pdf"
+  },
+  {
+   "year": "2024",
+   "title": "Summer 2024 CMT Implementation Special Report (10/29/2024)",
+   "url": "https://uploads.strikinglycdn.com/files/7dd5dc73-ec66-4d38-80b8-d6f7754024c5/CMT%20Year%203%20Interim%20Report%2010-29-2024%20Final.pdf"
+  },
+  {
+   "year": "2024",
+   "title": "Supplemental Interim CMT Year 3 Report: Bottom Barriers",
+   "url": "https://uploads.strikinglycdn.com/files/e4f2b6e1-4d64-434d-8802-97186ea5c10a/8%20CMT%20Year%203%20InterimReport_Bottom%20Barrier%20Supp%2001-10-2025%20Final.pdf"
+  },
+  {
+   "year": "2023",
+   "title": "CMT Annual Report - Year 2 (02/29/2024)",
+   "url": "https://uploads.strikinglycdn.com/files/d3a72de1-ce6e-458d-9b7a-5cf91c4eac1b/TKPOA%202023%20Annual%20Report_Order%20No.%20R6T-2022-0004_02-29-2024%20FINAL_Complete.pdf"
+  },
+  {
+   "year": "2023",
+   "title": "Annual Macrophyte Control Efficacy Monitoring Report - Year 2 (Appendix E)",
+   "url": "https://tahoekeysweeds.org/wp-content/uploads/2024/03/Tahoe-Keys-CMT-Macrophyte-Efficacy_Year_2_Final_Rev-03_and-attachment-A.pdf"
+  },
+  {
+   "year": "2023",
+   "title": "Summer 2023 CMT Implementation and Interim Results: Special Report",
+   "url": "https://uploads.strikinglycdn.com/files/c3c2ee76-6c9e-4d8b-a022-7e2bb84db250/CMT%20Year%202%20Interim%20Report%2010-16-2022%20FINAL.pdf"
+  },
+  {
+   "year": "2023",
+   "title": "2023 MMRP Compliance Report",
+   "url": "https://uploads.strikinglycdn.com/files/88139075-d429-48fa-9eaf-ac30a83f7ab1/1%20MMRP%20Compliance%20(Complete)%2006-19-2023.pdf"
+  },
+  {
+   "year": "2022",
+   "title": "CMT Annual Report - Year 1 (03/15/2023), herbicide monitoring results",
+   "url": "https://uploads.strikinglycdn.com/files/21480b78-6085-4c5f-be1a-0e2e0eeee062/TKPOA%202022%20Annual%20Report%20for%20CMT%20(Order%20No.%20R6T-2022-0004)_Complete_reduced.pdf"
+  },
+  {
+   "year": "2022",
+   "title": "Annual Macrophyte Control Efficacy Monitoring Report - Year 1 (Appendix E)",
+   "url": "https://uploads.strikinglycdn.com/files/ca5c61f4-104f-4306-a4ec-6de324f791d2/Appendix%20E.%20Efficacy%20Monitoring%20Report%20Year%201%20ZIP%20FOLDER.pdf"
+  },
+  {
+   "year": "2022",
+   "title": "CMT Year 1 Preliminary Results (02/10/2023)",
+   "url": "https://uploads.strikinglycdn.com/files/b9a13907-51da-4f6c-88bd-810a9ce9cf6a/CMT%20Year%201%20Prelim%20Results%20Final%2002-10-2023%20v3.pdf"
+  },
+  {
+   "year": "2022",
+   "title": "Summer 2022 CMT Implementation Special Report (09/30/2022)",
+   "url": "https://uploads.strikinglycdn.com/files/61e7db89-342c-4e05-bf7c-66ebf9b47841/CMT-Interim-Report-09-30-2022-FINALv5.pdf"
+  },
+  {
+   "year": "2022",
+   "title": "Herbicide Application Report (Appendix U; May 2022 spray report and PCA recommendation)",
+   "url": "https://uploads.strikinglycdn.com/files/97efdde4-5820-446e-83bb-cabaa632705b/Appendix%20U.%20Herbicide%20Application%20Report.pdf"
+  },
+  {
+   "year": "2025",
+   "title": "Sediment Sampling Report",
+   "url": "https://uploads.strikinglycdn.com/files/437825d8-4650-47f5-84a6-d49bbd489658/Sediment%20Sampling%20Report.pdf"
+  },
+  {
+   "year": "2025",
+   "title": "Quality Assurance Project Plan (QAPP v7, 02/27/2025)",
+   "url": "https://uploads.strikinglycdn.com/files/437825d8-4650-47f5-84a6-d49bbd489658/QAPP%20CMT%20v7%2002-27-2025%20Final.pdf"
+  },
+  {
+   "year": "2024",
+   "title": "Quality Assurance Project Plan (06/24/2024)",
+   "url": "https://uploads.strikinglycdn.com/files/90afb970-2979-4fde-9b7d-8e6c0ff36d60/CMT%20Updated%20Revised%20QAPP%2006-24-2024%20FINAL.pdf"
+  },
+  {
+   "year": "2022",
+   "title": "Quality Assurance Project Plan (Appendix F, 06/15/2022)",
+   "url": "https://uploads.strikinglycdn.com/files/97efdde4-5820-446e-83bb-cabaa632705b/Appendix%20F.%20Quality%20Assurance%20Project%20Plan%2006-15-2022.pdf"
+  },
+  {
+   "year": "2022",
+   "title": "Contingency Spill Report (Appendix M)",
+   "url": "https://uploads.strikinglycdn.com/files/97efdde4-5820-446e-83bb-cabaa632705b/Appendix%20M.%20Contingency%20Spill%20Report.pdf"
+  },
+  {
+   "year": "2017",
+   "title": "Application for Exemption to the Basin Plan Prohibition on the Use of Pesticides",
+   "url": "https://uploads.strikinglycdn.com/files/1adec732-d110-4289-8ce5-82ae9fb1aa3a/Exemption%20Application_7-20-17v2.pdf"
+  },
+  {
+   "year": "2022",
+   "title": "Final EIR/EIS",
+   "url": "https://uploads.strikinglycdn.com/files/01a926c3-5f51-447a-bd11-a4d19ab1d159/EIR_EIS%20FINAL.pdf"
+  }
+ ]
+}
