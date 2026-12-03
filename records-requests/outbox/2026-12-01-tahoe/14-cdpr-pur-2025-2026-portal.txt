@@ -1,0 +1,33 @@
+STATUS: PREPARED FOR PORTAL SUBMISSION — not yet submitted
+TO: California Department of Pesticide Regulation, Public Records Coordinator
+PORTAL: https://cdprca.nextrequest.com/
+SUBJECT: Public Records Act request - Pesticide Use Report data, calendar year 2025 and 2026 to date, all 58 counties
+TRACKER ROW: dpr-pur-2024-2025
+CHANNEL: NextRequest portal
+PREPARED: 2026-12-03
+NARROWED FROM: records-requests/outbox/cdpr-statewide-2026-09/01-cdpr-pur-2024-2025-statewide.txt, which also asked for 2024.
+WHY NARROWED: CDPR's public archive now lists pur2024.zip (https://files.cdpr.ca.gov/pub/outgoing/pur_archives/). Placer, El Dorado, Nevada and Alpine 2024 PUR (39,451 application rows) are loaded in the map database. This portal text asks only for 2025 and 2026 to date.
+PUBLIC REPO: agencies are named at office level; individual staff names are not used.
+
+--- paste body below ---
+
+To the Public Records Coordinator, California Department of Pesticide Regulation:
+
+We run spraymapca.org, a public, noncommercial map built from the Department's Pesticide Use Report (PUR) data. The Department's public PUR archive now includes calendar year 2024 (pur2024.zip). We have loaded the 2024 archive for Placer, El Dorado, Nevada and Alpine counties. We are not asking again for 2024.
+
+Under the California Public Records Act (Gov. Code section 7920.000 et seq.), please provide copies of the following records as they exist in the Department's PUR database on the date of your response:
+
+1. Pesticide Use Report data for calendar year 2025, all 58 counties.
+2. Pesticide Use Report data for January 1, 2026 to the date of your response, all 58 counties, to the extent it has been entered.
+
+Preferred record layout: the same layout as the Department's published annual PUR archives (the per-county comprehensive-use text files, "udcYY_CC.txt", with the standard fields), together with that year's product, chemical, site and county lookup tables. If that is not practical, the extract layout the Department produced for request #26-637 is equally useful, extended to all counties.
+
+We understand that 2025 and 2026 may still be in review or still being entered. We ask for the data as it currently exists, together with (a) the extraction date and (b) any note on counties, months, or record types known to be incomplete, so the map can label the data honestly.
+
+Format and delivery: machine-readable (tab- or comma-delimited text, or Excel) in a zip archive. A NextRequest upload or a download link is fine.
+
+This request serves the public interest in government transparency and is noncommercial. Please advise of any fees before they exceed $25. Under Gov. Code section 7922.535, please let us know within 10 days whether responsive records exist and when they will be produced.
+
+Thank you,
+SprayMap California
+spraymapca@gmail.com · spraymapca.org
