@@ -1,0 +1,2756 @@
+{
+ "generated": "2026-12-01",
+ "about": "Public pesticide/herbicide monitoring results found in CEDEN and the Water Quality Portal (USGS + EPA WQX) inside the SprayMap Tahoe place box [south 38.80, west -120.30, north 39.42, east -119.88]. The box is larger than the Tahoe Basin and includes Truckee-area stations (Martis Creek, Trout Creek, Truckee River). Counts are exactly what the sources returned on the generated date; nothing here is estimated.",
+ "findings": [
+  "CEDEN: 1581 pesticide results (lab QC rows excluded) at 5 stations, all sediment or sediment pore water (SWAMP stream-pollution trend sites plus a 2006 Tahoe Keys/Truckee River swale study); no water-column pesticide results. Herbicides tested: Dacthal and Oxadiazon only; no glyphosate, triclopyr, endothall, imazapyr or aminopyralid results.",
+  "Water Quality Portal: 10053 pesticide results (USGS-CA 7716, USGS-NV 2127, 21NEV1_WQX 180, CEDEN 14, OST_SHPD 14, NARS_WQX 2); most recent sample dates are 2022 (USGS-CA June-July 2022; NDEP January 2022). The WQX3 endpoint returned no rows dated 2024-03-11 or later.",
+  "Herbicides used by the Tahoe Keys Control Methods Test (endothall, triclopyr) have no public results in either system other than the January 2022 NDEP Nevada-tributary samples, where every analyte in the panel (including endothall and 2,4-D) is coded 'Present Below Quantification Limit' with no value, which reads as below the lab's limit rather than a confirmed detection. Triclopyr was last tested in 1998 (not detected).",
+  "Tahoe Keys CMT herbicide monitoring is reported to the Lahontan Water Board under the project permit rather than to CEDEN; see data/water/tahoe_keys_cmt_reports.json."
+ ],
+ "ceden": {
+  "source": "CEDEN Surface Water - Chemistry Results (data.ca.gov package surface-water-chemistry-results, all yearly resources 1990s-2026)",
+  "url": "https://data.ca.gov/dataset/surface-water-chemistry-results",
+  "pesticide_results": 1581,
+  "matrices": {
+   "sediment": 1577,
+   "sediment, interstitialwater": 4
+  },
+  "programs": {
+   "Surface Water Ambient Monitoring Program": 1747
+  },
+  "years": [
+   "2006",
+   "2008",
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2022"
+  ],
+  "result_codes": {
+   "=": 47,
+   "ND": 1505,
+   "DNQ": 29
+  },
+  "stations": [
+   {
+    "code": "634SUP091",
+    "name": "Truckee River Swale",
+    "lat": 38.922096,
+    "lon": -119.98704,
+    "matrix": "sediment",
+    "results": 45,
+    "years": [
+     "2006"
+    ]
+   },
+   {
+    "code": "634SUP092",
+    "name": "Tahoe Keys @ Venice 2",
+    "lat": 38.93396,
+    "lon": -120.01968,
+    "matrix": "sediment",
+    "results": 45,
+    "years": [
+     "2006"
+    ]
+   },
+   {
+    "code": "634UTRSED",
+    "name": "Upper Truckee River near inlet to Lake Tahoe",
+    "lat": 38.93439,
+    "lon": -120.00035,
+    "matrix": "sediment",
+    "results": 497,
+    "years": [
+     "2008",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2022"
+    ]
+   },
+   {
+    "code": "635MARSED",
+    "name": "Martis Creek near mouth",
+    "lat": 39.30211,
+    "lon": -120.12135,
+    "matrix": "sediment",
+    "results": 479,
+    "years": [
+     "2008",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2022"
+    ]
+   },
+   {
+    "code": "635TROSED",
+    "name": "Trout Creek (Truckee) near mouth",
+    "lat": 39.3324,
+    "lon": -120.16558,
+    "matrix": "sediment",
+    "results": 515,
+    "years": [
+     "2008",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2022"
+    ]
+   }
+  ],
+  "herbicide_analytes_tested": {
+   "Dacthal, Total": 12,
+   "Oxadiazon, Total": 12
+  },
+  "quantified_or_dnq": [
+   {
+    "date": "2022-09-20",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 1.7,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2022-09-20",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Permethrin, Total, Total",
+    "result": 0.22,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2022-09-20",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Permethrin, Total, Total",
+    "result": 0.46,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2022-09-20",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Cyhalothrin, Total lambda-, Total",
+    "result": 20.0,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2020-08-18",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 1.32,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2020-08-18",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.884,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2020-08-18",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.464,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2019-09-25",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 1.68,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2019-09-25",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Permethrin, trans-, Total",
+    "result": 12.0,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-26",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Fenpropathrin, Total",
+    "result": 0.554,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-26",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.268,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-26",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 2.1,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-26",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 1.9,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil, Total",
+    "result": 0.067,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil, Total",
+    "result": 0.133,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Desulfinyl, Total",
+    "result": 0.125,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Sulfone, Total",
+    "result": 0.289,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.547,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Desulfinyl, Total",
+    "result": 0.116,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Sulfide, Total",
+    "result": 0.116,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.378,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Sulfide, Total",
+    "result": 0.15,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2018-09-25",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Sulfone, Total",
+    "result": 0.147,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-07",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Chlordane, cis-, Total",
+    "result": 0.027,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2017-09-07",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Nonachlor, trans-, Total",
+    "result": 0.031,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-07",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Nonachlor, cis-, Total",
+    "result": 0.014,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2017-09-07",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Chlordane, trans-, Total",
+    "result": 0.024,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Chlordane, cis-, Total",
+    "result": 0.04,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Chlordane, cis-, Total",
+    "result": 0.148,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Cyhalothrin, Total lambda-, Total",
+    "result": 0.215,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.095,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Nonachlor, cis-, Total",
+    "result": 0.073,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Nonachlor, trans-, Total",
+    "result": 0.218,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Sulfide, Total",
+    "result": 0.012,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "DDE(p,p'), Total",
+    "result": 0.569,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Nonachlor, trans-, Total",
+    "result": 0.05,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Chlordane, trans-, Total",
+    "result": 0.11,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Deltamethrin, Total",
+    "result": 1.55,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Esfenvalerate, Total",
+    "result": 0.546,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Cyfluthrin, total, Total",
+    "result": 0.194,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2017-09-06",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Desulfinyl, Total",
+    "result": 0.014,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2016-09-14",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Sulfone, Total",
+    "result": 0.363,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2016-09-14",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Fipronil Sulfide, Total",
+    "result": 0.399,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2015-09-24",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.154,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2015-09-23",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "DDT(p,p'), Total",
+    "result": 0.55,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2015-09-23",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.061,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2015-09-23",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Dacthal, Total",
+    "result": 0.36,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2014-10-07",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.302,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2013-10-08",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Endrin, Total",
+    "result": 1.52,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2013-10-08",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.123,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2012-10-08",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.381,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2012-10-08",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Permethrin, cis-, Total",
+    "result": 2.6,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2012-10-08",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.147,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2010-10-06",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.23,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2010-10-06",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.113,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2010-10-05",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.422,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2010-10-05",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Cypermethrin, Total, Total",
+    "result": 0.346,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2010-10-05",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Permethrin, trans-, Total",
+    "result": 7.81,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2010-10-05",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Cypermethrin, Total, Total",
+    "result": 0.412,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2010-10-05",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Permethrin, trans-, Total",
+    "result": 7.08,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2010-10-05",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 0.555,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2008-09-22",
+    "station": "634UTRSED",
+    "matrix": "sediment",
+    "analyte": "Nonachlor, trans-, Total",
+    "result": 0.358,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2008-09-22",
+    "station": "635TROSED",
+    "matrix": "sediment",
+    "analyte": "Cypermethrin, Total, Total",
+    "result": 3.11,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2008-09-22",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Cypermethrin, Total, Total",
+    "result": 2.5,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2008-09-22",
+    "station": "635MARSED",
+    "matrix": "sediment",
+    "analyte": "Cyhalothrin, Total lambda-, Total",
+    "result": 1.16,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP092",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 11.0,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP091",
+    "matrix": "sediment",
+    "analyte": "Bifenthrin, Total",
+    "result": 3.78,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP091",
+    "matrix": "sediment",
+    "analyte": "Chlordane, trans-, Total",
+    "result": 10.1,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP092",
+    "matrix": "sediment",
+    "analyte": "DDT(p,p'), Total",
+    "result": 11.6,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP091",
+    "matrix": "sediment",
+    "analyte": "DDMU(p,p'), Total",
+    "result": 7.36,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP092",
+    "matrix": "sediment, interstitialwater",
+    "analyte": "Diazinon, Total",
+    "result": 0.064,
+    "unit": "ug/L",
+    "qual": "="
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP091",
+    "matrix": "sediment",
+    "analyte": "Nonachlor, trans-, Total",
+    "result": 12.7,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP092",
+    "matrix": "sediment",
+    "analyte": "Permethrin, Total, Total",
+    "result": 69.9,
+    "unit": "ng/g dw",
+    "qual": "="
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP091",
+    "matrix": "sediment, interstitialwater",
+    "analyte": "Diazinon, Total",
+    "result": 0.277,
+    "unit": "ug/L",
+    "qual": "="
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP091",
+    "matrix": "sediment",
+    "analyte": "DDT(p,p'), Total",
+    "result": 6.96,
+    "unit": "ng/g dw",
+    "qual": "DNQ"
+   },
+   {
+    "date": "2006-10-30",
+    "station": "634SUP091",
+    "matrix": "sediment",
+    "analyte": "Methoxychlor, Total",
+    "result": 8.48,
+    "unit": "ng/g dw",
+    "qual": "="
+   }
+  ],
+  "qc_rows_excluded": 166
+ },
+ "wqp": {
+  "source": "Water Quality Portal (USGS NWIS + EPA WQX/STORET, incl. NDEP and CEDEN-submitted data), characteristicType 'Organics, Pesticide'",
+  "query": "https://www.waterqualitydata.us/data/Result/search?bBox=-120.3,38.8,-119.88,39.42&characteristicType=Organics,%20Pesticide&mimeType=csv",
+  "wqx3_query_since_2024_03_11": "https://www.waterqualitydata.us/wqx3/Result/search?bBox=-120.3,38.8,-119.88,39.42&characteristicType=Organics,%20Pesticide&mimeType=csv&dataProfile=basicPhysChem&startDateLo=03-11-2024",
+  "wqx3_rows_since_2024_03_11": 0,
+  "pesticide_results": 10053,
+  "by_org": {
+   "USGS-CA": 7716,
+   "21NEV1_WQX": 180,
+   "USGS-NV": 2127,
+   "NARS_WQX": 2,
+   "CEDEN": 14,
+   "OST_SHPD": 14
+  },
+  "by_year": {
+   "1973": 49,
+   "1974": 31,
+   "1980": 102,
+   "1992": 65,
+   "1994": 340,
+   "1998": 2502,
+   "2002": 14,
+   "2006": 2,
+   "2007": 3784,
+   "2008": 472,
+   "2009": 185,
+   "2010": 278,
+   "2012": 730,
+   "2016": 17,
+   "2017": 940,
+   "2018": 184,
+   "2019": 25,
+   "2022": 333
+  },
+  "by_media": {
+   "Water": 9244,
+   "Tissue": 26,
+   "Sediment": 756,
+   "Biological Tissue": 27
+  },
+  "detection_condition": {
+   "Not Detected": 9612,
+   "value reported": 261,
+   "Present Below Quantification Limit": 180
+  },
+  "sites": [
+   {
+    "id": "21NEV1_WQX-3B",
+    "name": "Third Creek @ Lakeshore Drive",
+    "type": "River/Stream",
+    "org": "21NEV1_WQX",
+    "lat": 39.2402382,
+    "lon": -119.9459,
+    "results": 45,
+    "years": [
+     "2022"
+    ]
+   },
+   {
+    "id": "21NEV1_WQX-INCL",
+    "name": "Incline Creek @ Lakeshore Drive",
+    "type": "River/Stream",
+    "org": "21NEV1_WQX",
+    "lat": 39.23987,
+    "lon": -119.9448,
+    "results": 45,
+    "years": [
+     "2022"
+    ]
+   },
+   {
+    "id": "21NEV1_WQX-TAH21",
+    "name": "Glenbrook Creek near Glenbrook",
+    "type": "River/Stream",
+    "org": "21NEV1_WQX",
+    "lat": 39.08741,
+    "lon": -119.9399033,
+    "results": 45,
+    "years": [
+     "2022"
+    ]
+   },
+   {
+    "id": "21NEV1_WQX-TAH9",
+    "name": "Logan House Creek (Lower) above Highway 50 @ USGS Gage &[TAH03InclineTrib-1]",
+    "type": "River/Stream",
+    "org": "21NEV1_WQX",
+    "lat": 39.06644,
+    "lon": -119.937812,
+    "results": 45,
+    "years": [
+     "2022"
+    ]
+   },
+   {
+    "id": "CEDEN-634PFL180",
+    "name": "Fallen Leaf Lake",
+    "type": "Reservoir",
+    "org": "CEDEN",
+    "lat": 38.901,
+    "lon": -120.062,
+    "results": 2,
+    "years": [
+     "2008"
+    ]
+   },
+   {
+    "id": "CEDEN-634PTL040",
+    "name": "Lake Tahoe",
+    "type": "Reservoir",
+    "org": "CEDEN",
+    "lat": 39.0886,
+    "lon": -120.045,
+    "results": 7,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "CEDEN-634SUP091",
+    "name": "Truckee River Swale",
+    "type": "River/Stream",
+    "org": "CEDEN",
+    "lat": 38.9221,
+    "lon": -119.987,
+    "results": 1,
+    "years": [
+     "2006"
+    ]
+   },
+   {
+    "id": "CEDEN-634SUP092",
+    "name": "Tahoe Keys @ Venice 2",
+    "type": "River/Stream",
+    "org": "CEDEN",
+    "lat": 38.934,
+    "lon": -120.02,
+    "results": 1,
+    "years": [
+     "2006"
+    ]
+   },
+   {
+    "id": "CEDEN-635PDL028",
+    "name": "Donner Lake",
+    "type": "Reservoir",
+    "org": "CEDEN",
+    "lat": 39.3228,
+    "lon": -120.264,
+    "results": 1,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "CEDEN-635PPC084",
+    "name": "Prosser Creek Reservoir",
+    "type": "Reservoir",
+    "org": "CEDEN",
+    "lat": 39.3729,
+    "lon": -120.158,
+    "results": 1,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "CEDEN-636PBR140",
+    "name": "Boca Reservoir",
+    "type": "Reservoir",
+    "org": "CEDEN",
+    "lat": 39.4038,
+    "lon": -120.098,
+    "results": 1,
+    "years": [
+     "2008"
+    ]
+   },
+   {
+    "id": "NARS_WQX-NLA_CA-10017",
+    "name": "NLA_CA-10017",
+    "type": "Lake",
+    "org": "NARS_WQX",
+    "lat": 39.40384918,
+    "lon": -120.0976296,
+    "results": 1,
+    "years": [
+     "2012"
+    ]
+   },
+   {
+    "id": "NARS_WQX-NLA_NV-10159",
+    "name": "NLA_NV-10159",
+    "type": "Lake",
+    "org": "NARS_WQX",
+    "lat": 39.10754761,
+    "lon": -119.9072662,
+    "results": 1,
+    "years": [
+     "2012"
+    ]
+   },
+   {
+    "id": "OST_SHPD-1026",
+    "name": "Crag Lake",
+    "type": "Lake",
+    "org": "OST_SHPD",
+    "lat": 38.9911,
+    "lon": -120.1551,
+    "results": 14,
+    "years": [
+     "2002"
+    ]
+   },
+   {
+    "id": "USGS-10336610",
+    "name": "UPPER TRUCKEE RV AT SOUTH LAKE TAHOE, CA",
+    "type": "Stream",
+    "org": "USGS-NV",
+    "lat": 38.9224078,
+    "lon": -119.9915706,
+    "results": 625,
+    "years": [
+     "1992",
+     "1994",
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-10336628",
+    "name": "TAYLOR C A HWY 89 NR CAMP RICHARDSON (EPA 0608A1)",
+    "type": "Stream",
+    "org": "USGS-CA",
+    "lat": 38.9335189,
+    "lon": -120.056295,
+    "results": 220,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-10336645",
+    "name": "GENERAL C NR MEEKS BAY CA",
+    "type": "Stream",
+    "org": "USGS-CA",
+    "lat": 39.05185197,
+    "lon": -120.1185209,
+    "results": 220,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-10336660",
+    "name": "BLACKWOOD C NR TAHOE CITY CA",
+    "type": "Stream",
+    "org": "USGS-CA",
+    "lat": 39.10740708,
+    "lon": -120.1621352,
+    "results": 220,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-10336700",
+    "name": "INCLINE CK NR CRYSTAL BAY, NV",
+    "type": "Stream",
+    "org": "USGS-CA",
+    "lat": 39.2401855,
+    "lon": -119.9449106,
+    "results": 220,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-10336730",
+    "name": "GLENBROOK CK AT GLENBROOK, NV",
+    "type": "Stream",
+    "org": "USGS-NV",
+    "lat": 39.08740806,
+    "lon": -119.9399057,
+    "results": 172,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-10337500",
+    "name": "TRUCKEE R A TAHOE CITY CA",
+    "type": "Stream",
+    "org": "USGS-CA",
+    "lat": 39.16629577,
+    "lon": -120.1443586,
+    "results": 15,
+    "years": [
+     "1980"
+    ]
+   },
+   {
+    "id": "USGS-10338000",
+    "name": "TRUCKEE R NR TRUCKEE CA",
+    "type": "Stream",
+    "org": "USGS-CA",
+    "lat": 39.2962952,
+    "lon": -120.2054752,
+    "results": 12,
+    "years": [
+     "1980"
+    ]
+   },
+   {
+    "id": "USGS-10339000",
+    "name": "DONNER CK NR TRUCKEE, CA",
+    "type": "Stream",
+    "org": "USGS-NV",
+    "lat": 39.32073964,
+    "lon": -120.2038091,
+    "results": 15,
+    "years": [
+     "1980"
+    ]
+   },
+   {
+    "id": "USGS-10339250",
+    "name": "MARTIS C A HWY 267 NR TRUCKEE CA",
+    "type": "Stream",
+    "org": "USGS-CA",
+    "lat": 39.30212898,
+    "lon": -120.1213067,
+    "results": 16,
+    "years": [
+     "1973"
+    ]
+   },
+   {
+    "id": "USGS-10339380",
+    "name": "MARTIS C LK NR TRUCKEE CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-CA",
+    "lat": 39.3271291,
+    "lon": -120.1143629,
+    "results": 32,
+    "years": [
+     "1973",
+     "1974"
+    ]
+   },
+   {
+    "id": "USGS-10339400",
+    "name": "MARTIS C NR TRUCKEE CA",
+    "type": "Stream",
+    "org": "USGS-CA",
+    "lat": 39.32879577,
+    "lon": -120.1176964,
+    "results": 32,
+    "years": [
+     "1973",
+     "1974"
+    ]
+   },
+   {
+    "id": "USGS-10339405",
+    "name": "MARTIS CK NR MOUTH AT TRUCKEE RV NR TRCUKEE, CA",
+    "type": "Stream",
+    "org": "USGS-NV",
+    "lat": 39.34879584,
+    "lon": -120.1182526,
+    "results": 15,
+    "years": [
+     "1980"
+    ]
+   },
+   {
+    "id": "USGS-10344992",
+    "name": "TRUCKEE RV NR HIRSHDALE DUMP, CA",
+    "type": "Stream",
+    "org": "USGS-NV",
+    "lat": 39.3690742,
+    "lon": -120.0601966,
+    "results": 15,
+    "years": [
+     "1980"
+    ]
+   },
+   {
+    "id": "USGS-10344993",
+    "name": "TRUCKEE RV BLW HIRSHDALE DUMP, CA",
+    "type": "Stream",
+    "org": "USGS-NV",
+    "lat": 39.3690742,
+    "lon": -120.0593632,
+    "results": 15,
+    "years": [
+     "1980"
+    ]
+   },
+   {
+    "id": "USGS-10345909",
+    "name": "TRUCKEE RV AT FLORISTON DAM NR FLORISTON, CA",
+    "type": "Stream",
+    "org": "USGS-NV",
+    "lat": 39.39657479,
+    "lon": -120.0243637,
+    "results": 15,
+    "years": [
+     "1980"
+    ]
+   },
+   {
+    "id": "USGS-384800120010001",
+    "name": "011N018E08N001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.80738889,
+    "lon": -120.0196944,
+    "results": 74,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-384800120050001",
+    "name": "011N017E15M001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.80038889,
+    "lon": -120.096111,
+    "results": 257,
+    "years": [
+     "2008",
+     "2012",
+     "2018"
+    ]
+   },
+   {
+    "id": "USGS-384900120020001",
+    "name": "011N017E01HS01M",
+    "type": "Spring",
+    "org": "USGS-CA",
+    "lat": 38.83280556,
+    "lon": -120.0446944,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-384917120035001",
+    "name": "011N017E11A001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.82141667,
+    "lon": -120.0640278,
+    "results": 17,
+    "years": [
+     "2016"
+    ]
+   },
+   {
+    "id": "USGS-385000120040001",
+    "name": "012N017E35GS01M",
+    "type": "Spring",
+    "org": "USGS-CA",
+    "lat": 38.8483333,
+    "lon": -120.0686944,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385131120021601",
+    "name": "012N018E29E001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.8604722,
+    "lon": -120.0225278,
+    "results": 330,
+    "years": [
+     "2007",
+     "2008",
+     "2012",
+     "2018"
+    ]
+   },
+   {
+    "id": "USGS-385145120040301",
+    "name": "UPPER ANGORA LAKE SAMPLE POINT NR ANGORA PEAK, CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 38.86240757,
+    "lon": -120.0685178,
+    "results": 208,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-385157120005801",
+    "name": "090  N12 E18 20CDCC1 012N018E20P001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.86577778,
+    "lon": -120.0176667,
+    "results": 71,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385200120000001",
+    "name": "012N018E21E002M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.87594444,
+    "lon": -120.0004167,
+    "results": 184,
+    "years": [
+     "2007",
+     "2017",
+     "2022"
+    ]
+   },
+   {
+    "id": "USGS-385200120040001",
+    "name": "012N017E15RS01M",
+    "type": "Spring",
+    "org": "USGS-CA",
+    "lat": 38.88163889,
+    "lon": -120.0774722,
+    "results": 73,
+    "years": [
+     "2008"
+    ]
+   },
+   {
+    "id": "USGS-385238120015101",
+    "name": "090 N12 E18 19BADA1 Mountain View 012N018E19C001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.87652778,
+    "lon": -120.0318056,
+    "results": 276,
+    "years": [
+     "2007",
+     "2012",
+     "2017",
+     "2022"
+    ]
+   },
+   {
+    "id": "USGS-385423119593601",
+    "name": "090 N12 E18 09ABC 1 SLTPUDAirport2 012N018E09F001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.90280556,
+    "lon": -119.994861,
+    "results": 71,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385500119570001",
+    "name": "012N018E02E001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.93027778,
+    "lon": -119.9628333,
+    "results": 85,
+    "years": [
+     "2007",
+     "2008"
+    ]
+   },
+   {
+    "id": "USGS-385500120000001",
+    "name": "012N018E05B001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.9281111,
+    "lon": -120.0115556,
+    "results": 288,
+    "years": [
+     "2007",
+     "2008",
+     "2012",
+     "2017",
+     "2022"
+    ]
+   },
+   {
+    "id": "USGS-385500120030001",
+    "name": "013N017E35J001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.9273611,
+    "lon": -120.0615556,
+    "results": 71,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385522119580201",
+    "name": "090  N12 E18 03DAAB1    USGS TCF-1",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.92268548,
+    "lon": -119.9682368,
+    "results": 75,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385522119580202",
+    "name": "090  N12 E18 03DAAB2    USGS TCF-2",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.92268548,
+    "lon": -119.9682368,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385522119580203",
+    "name": "090  N12 E18 03DAAB3    USGS TCF-3",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.92268548,
+    "lon": -119.9682368,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385522119580204",
+    "name": "090  N12 E18 03DAAB4    USGS TCF-4",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.92268548,
+    "lon": -119.9682368,
+    "results": 75,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385522119580205",
+    "name": "090  N12 E18 03DAAB5    USGS",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.92268548,
+    "lon": -119.9682368,
+    "results": 71,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385532119590001",
+    "name": "090  N12 E18 03BCCA1 012N018E04J001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.92377778,
+    "lon": -119.9862778,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385600119580001",
+    "name": "013N018E32P003M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.94052778,
+    "lon": -119.9832222,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385627120034401",
+    "name": "090 N13 E17 26DDBA1 Baldwin Beach1 013N017E26R001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.94066667,
+    "lon": -120.0632778,
+    "results": 71,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385631120032001",
+    "name": "LAKE TAHOE SAMPLE POINT NR KIVA BEACH, CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 38.9418523,
+    "lon": -120.0565727,
+    "results": 122,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-385636120005701",
+    "name": "LAKE TAHOE SAMPLE POINT AT TAHOE KEYS MARINA, CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 38.94324128,
+    "lon": -120.016849,
+    "results": 122,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-385660119580401",
+    "name": "LAKE TAHOE SAMPLE SITE AT TIMBER COVE",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 38.94994444,
+    "lon": -119.9678139,
+    "results": 5,
+    "years": [
+     "2019"
+    ]
+   },
+   {
+    "id": "USGS-385700120060001",
+    "name": "013N017E21NS02M",
+    "type": "Spring",
+    "org": "USGS-CA",
+    "lat": 38.95219444,
+    "lon": -120.1124444,
+    "results": 331,
+    "years": [
+     "2007",
+     "2008",
+     "2012",
+     "2017"
+    ]
+   },
+   {
+    "id": "USGS-385729119565101",
+    "name": "090  N13 E18 27CACC1",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 38.95796345,
+    "lon": -119.9485142,
+    "results": 71,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-385734120054501",
+    "name": "LAKE TAHOE SAMPLE POINT AT EMERALD BAY BC, CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 38.95940278,
+    "lon": -120.0955778,
+    "results": 5,
+    "years": [
+     "2019"
+    ]
+   },
+   {
+    "id": "USGS-385758119570201",
+    "name": "LAKE TAHOE SAMPLE POINT NR EDGEWOOD CK, NV",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 38.96601908,
+    "lon": -119.9515698,
+    "results": 122,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-390026119570601",
+    "name": "LAKE TAHOE SAMPLE POINT AT ZEPHYR COVE, NV",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 39.00713045,
+    "lon": -119.952681,
+    "results": 5,
+    "years": [
+     "2019"
+    ]
+   },
+   {
+    "id": "USGS-390157120070501",
+    "name": "090  N14 E17 29ADC 1 014N017E29H002M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.03275,
+    "lon": -120.1190278,
+    "results": 72,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-390200120070001",
+    "name": "014N017E20K001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.04202778,
+    "lon": -120.1220833,
+    "results": 72,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-390300120090001",
+    "name": "014N017E18D001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.0652222,
+    "lon": -120.15275,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-390427120082201",
+    "name": "LAKE TAHOE SAMPLE POINT NR CHAMBERS LODGE, CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 39.07407399,
+    "lon": -120.1404668,
+    "results": 122,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-390519119563501",
+    "name": "LAKE TAHOE SAMPLE POINT AT GLENBROOK BAY, NV",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 39.08851915,
+    "lon": -119.9440725,
+    "results": 122,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-390600120090001",
+    "name": "015N016E25Q002M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.1134722,
+    "lon": -120.15775,
+    "results": 184,
+    "years": [
+     "2007",
+     "2017",
+     "2022"
+    ]
+   },
+   {
+    "id": "USGS-390809120045201",
+    "name": "LAKE TAHOE TRG BOUY NR TAHOE CITY, CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 39.13574058,
+    "lon": -120.0821335,
+    "results": 168,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-390859120104701",
+    "name": "POND AT PAGE MEADOWS NR TAHOE CITY, CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-CA",
+    "lat": 39.1497222,
+    "lon": -120.1797222,
+    "results": 463,
+    "years": [
+     "2009",
+     "2010"
+    ]
+   },
+   {
+    "id": "USGS-390900120140001",
+    "name": "015N016E08GS01M",
+    "type": "Spring",
+    "org": "USGS-CA",
+    "lat": 39.16352778,
+    "lon": -120.2338333,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391000120080001",
+    "name": "015N017E06L001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.17630556,
+    "lon": -120.1475,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391000120120001",
+    "name": "015N016E04HS01M",
+    "type": "Spring",
+    "org": "USGS-CA",
+    "lat": 39.1789722,
+    "lon": -120.2103333,
+    "results": 347,
+    "years": [
+     "2007",
+     "2008",
+     "2012",
+     "2017",
+     "2022"
+    ]
+   },
+   {
+    "id": "USGS-391006120080101",
+    "name": "LAKE TAHOE SAMPLE POINT AT TAHOE CITY, CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 39.16824024,
+    "lon": -120.1346362,
+    "results": 122,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-391050120071001",
+    "name": "LAKE TAHOE SAMPLE POINT AT LAKE FOREST, CA",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 39.18060278,
+    "lon": -120.1196417,
+    "results": 5,
+    "years": [
+     "2019"
+    ]
+   },
+   {
+    "id": "USGS-391100120070001",
+    "name": "016N017E32C001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.19755556,
+    "lon": -120.1175278,
+    "results": 72,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391206119555801",
+    "name": "LAKE TAHOE AT SAND HARBOR BOAT RAMP, NV",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 39.20166667,
+    "lon": -119.9327778,
+    "results": 5,
+    "years": [
+     "2019"
+    ]
+   },
+   {
+    "id": "USGS-391300120120001",
+    "name": "016N016E21H001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.2236111,
+    "lon": -120.201861,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391415119564901",
+    "name": "LAKE TAHOE SAMPLE POINT AT INCLINE BEACH, NV",
+    "type": "Lake, Reservoir, Impoundment",
+    "org": "USGS-NV",
+    "lat": 39.23740768,
+    "lon": -119.9479662,
+    "results": 122,
+    "years": [
+     "1998"
+    ]
+   },
+   {
+    "id": "USGS-391500120020001",
+    "name": "017N017E17H001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.25077778,
+    "lon": -120.0492778,
+    "results": 72,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391500120120001",
+    "name": "016N016E04Q002M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.25841667,
+    "lon": -120.2109167,
+    "results": 74,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391552120045101",
+    "name": "016N017E15N001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.23185119,
+    "lon": -120.0821366,
+    "results": 182,
+    "years": [
+     "2007",
+     "2017",
+     "2022"
+    ]
+   },
+   {
+    "id": "USGS-391700120070001",
+    "name": "017N017E29F001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.29741667,
+    "lon": -120.1177222,
+    "results": 184,
+    "years": [
+     "2007",
+     "2017",
+     "2022"
+    ]
+   },
+   {
+    "id": "USGS-391700120120001",
+    "name": "017N016E28M001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.29219444,
+    "lon": -120.215861,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391800120090001",
+    "name": "017N016E26A001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.30063889,
+    "lon": -120.1626944,
+    "results": 74,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391800120120001",
+    "name": "017N016E21Q001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.30427778,
+    "lon": -120.20525,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391900120070001",
+    "name": "017N017E17M001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.3200833,
+    "lon": -120.1234444,
+    "results": 71,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391900120080001",
+    "name": "017N016E13R001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.3180833,
+    "lon": -120.145361,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391900120100001",
+    "name": "017N016E14E001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.3254722,
+    "lon": -120.176,
+    "results": 276,
+    "years": [
+     "2007",
+     "2012",
+     "2017",
+     "2022"
+    ]
+   },
+   {
+    "id": "USGS-391900120120001",
+    "name": "017N016E16L002M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.32069444,
+    "lon": -120.2081944,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-391900120170001",
+    "name": "017N015E15H002M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.3248611,
+    "lon": -120.29175,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-392000120050001",
+    "name": "017N017E09A001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.34388889,
+    "lon": -120.0913889,
+    "results": 71,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-392000120080001",
+    "name": "017N016E01R001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.34738889,
+    "lon": -120.1433889,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-392000120100001",
+    "name": "017N016E11E001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.33716667,
+    "lon": -120.1795833,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-392000120150001",
+    "name": "017N016E06N001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.3449722,
+    "lon": -120.2503056,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-392100120080001",
+    "name": "017N016E01H001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.35513889,
+    "lon": -120.1440278,
+    "results": 72,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-392100120160001",
+    "name": "017N015E01E001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.3513611,
+    "lon": -120.2688333,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-392200120040001",
+    "name": "018N017E34F001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.36769444,
+    "lon": -120.0802222,
+    "results": 346,
+    "years": [
+     "2007",
+     "2008",
+     "2012",
+     "2017",
+     "2022"
+    ]
+   },
+   {
+    "id": "USGS-392200120110001",
+    "name": "018N016E27G001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.38205556,
+    "lon": -120.1861389,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-392400120100001",
+    "name": "018N016E14D001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.41616667,
+    "lon": -120.17625,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   },
+   {
+    "id": "USGS-392400120100002",
+    "name": "018N016E22A001M",
+    "type": "Well",
+    "org": "USGS-CA",
+    "lat": 39.40005556,
+    "lon": -120.1811389,
+    "results": 73,
+    "years": [
+     "2007"
+    ]
+   }
+  ],
+  "herbicide_results": 1216,
+  "herbicide_by_name": {
+   "Chlorthal-dimethyl": {
+    "results": 129,
+    "years": [
+     "1992",
+     "1994",
+     "1998",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2012",
+     "2017",
+     "2018",
+     "2022"
+    ],
+    "not_detected": 124
+   },
+   "Atrazine": {
+    "results": 111,
+    "years": [
+     "1994",
+     "1998",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2012",
+     "2017",
+     "2018"
+    ],
+    "not_detected": 107
+   },
+   "Simazine": {
+    "results": 109,
+    "years": [
+     "1994",
+     "1998",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2012",
+     "2017",
+     "2018"
+    ],
+    "not_detected": 108
+   },
+   "Prometon": {
+    "results": 109,
+    "years": [
+     "1994",
+     "1998",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2012",
+     "2017",
+     "2018"
+    ],
+    "not_detected": 108
+   },
+   "Metolachlor": {
+    "results": 109,
+    "years": [
+     "1994",
+     "1998",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2012",
+     "2017",
+     "2018"
+    ],
+    "not_detected": 109
+   },
+   "Trifluralin": {
+    "results": 109,
+    "years": [
+     "1994",
+     "1998",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2012",
+     "2017",
+     "2018"
+    ],
+    "not_detected": 108
+   },
+   "Pendimethalin": {
+    "results": 109,
+    "years": [
+     "1994",
+     "1998",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2012",
+     "2017",
+     "2018"
+    ],
+    "not_detected": 109
+   },
+   "Tebuthiuron": {
+    "results": 104,
+    "years": [
+     "1994",
+     "1998",
+     "2007",
+     "2008",
+     "2012",
+     "2017",
+     "2018"
+    ],
+    "not_detected": 104
+   },
+   "Hexazinone": {
+    "results": 83,
+    "years": [
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2012",
+     "2017",
+     "2018"
+    ],
+    "not_detected": 83
+   },
+   "2,4-D": {
+    "results": 36,
+    "years": [
+     "1973",
+     "1974",
+     "1994",
+     "1998",
+     "2022"
+    ],
+    "not_detected": 27
+   },
+   "Dicamba": {
+    "results": 31,
+    "years": [
+     "1994",
+     "1998",
+     "2022"
+    ],
+    "not_detected": 27
+   },
+   "Bromacil": {
+    "results": 27,
+    "years": [
+     "1994",
+     "1998"
+    ],
+    "not_detected": 27
+   },
+   "Triclopyr": {
+    "results": 27,
+    "years": [
+     "1994",
+     "1998"
+    ],
+    "not_detected": 27
+   },
+   "Picloram": {
+    "results": 27,
+    "years": [
+     "1994",
+     "1998"
+    ],
+    "not_detected": 27
+   },
+   "Diuron": {
+    "results": 27,
+    "years": [
+     "1994",
+     "1998"
+    ],
+    "not_detected": 27
+   },
+   "Chlorthal-Monomethyl": {
+    "results": 27,
+    "years": [
+     "1994",
+     "1998"
+    ],
+    "not_detected": 27
+   },
+   "Clopyralid": {
+    "results": 27,
+    "years": [
+     "1994",
+     "1998"
+    ],
+    "not_detected": 27
+   },
+   "Endothall": {
+    "results": 4,
+    "years": [
+     "2022"
+    ],
+    "not_detected": 0
+   },
+   "Diquat dibromide": {
+    "results": 4,
+    "years": [
+     "2022"
+    ],
+    "not_detected": 0
+   },
+   "2,4-DB": {
+    "results": 4,
+    "years": [
+     "2022"
+    ],
+    "not_detected": 0
+   },
+   "Glyphosate": {
+    "results": 3,
+    "years": [
+     "2009",
+     "2010"
+    ],
+    "not_detected": 3
+   }
+  },
+  "herbicide_not_nondetect": [
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-INCL",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Chlorthal-dimethyl",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-INCL",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Endothall",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "5.0000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH21",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Diquat dibromide",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.4000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-3B",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "2,4-DB",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "2.0000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-3B",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Endothall",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "5.0000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-3B",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Chlorthal-dimethyl",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-3B",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Diquat dibromide",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.4000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-3B",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Dicamba",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-INCL",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "2,4-D",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH21",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "2,4-D",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH9",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Chlorthal-dimethyl",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH9",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Diquat dibromide",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.4000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH21",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Chlorthal-dimethyl",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH9",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Dicamba",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-3B",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "2,4-D",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH9",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Endothall",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "5.0000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-INCL",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Diquat dibromide",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.4000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH9",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "2,4-D",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-INCL",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Dicamba",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-INCL",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "2,4-DB",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "2.0000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH9",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "2,4-DB",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "2.0000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH21",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Dicamba",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "0.1000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH21",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "Endothall",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "5.0000"
+   },
+   {
+    "date": "2022-01-26",
+    "site": "21NEV1_WQX-TAH21",
+    "org": "21NEV1_WQX",
+    "media": "Water",
+    "characteristic": "2,4-DB",
+    "condition": "Present Below Quantification Limit",
+    "value": null,
+    "unit": "ug/L",
+    "limit": "2.0000"
+   },
+   {
+    "date": "2012-07-23",
+    "site": "NARS_WQX-NLA_CA-10017",
+    "org": "NARS_WQX",
+    "media": "Water",
+    "characteristic": "Atrazine",
+    "condition": null,
+    "value": "0",
+    "unit": "ppb",
+    "limit": "0.1"
+   },
+   {
+    "date": "2012-06-26",
+    "site": "NARS_WQX-NLA_NV-10159",
+    "org": "NARS_WQX",
+    "media": "Water",
+    "characteristic": "Atrazine",
+    "condition": null,
+    "value": "0",
+    "unit": "ppb",
+    "limit": "0.1"
+   },
+   {
+    "date": "2010-06-24",
+    "site": "USGS-390859120104701",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "Trifluralin",
+    "condition": null,
+    "value": "0.20",
+    "unit": "ng/l",
+    "limit": "2.1"
+   },
+   {
+    "date": "2009-05-06",
+    "site": "USGS-390859120104701",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "Prometon",
+    "condition": null,
+    "value": "5.00",
+    "unit": "ng/l",
+    "limit": "2.5"
+   },
+   {
+    "date": "2007-07-10",
+    "site": "USGS-391900120120001",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "Atrazine",
+    "condition": null,
+    "value": "0.012",
+    "unit": "ug/l",
+    "limit": "0.007"
+   },
+   {
+    "date": "1998-05-13",
+    "site": "USGS-10336628",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "Chlorthal-dimethyl",
+    "condition": null,
+    "value": "0.0012",
+    "unit": "ug/l",
+    "limit": null
+   },
+   {
+    "date": "1998-05-12",
+    "site": "USGS-10336660",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "Simazine",
+    "condition": null,
+    "value": "0.004",
+    "unit": "ug/l",
+    "limit": null
+   },
+   {
+    "date": "1998-05-12",
+    "site": "USGS-10336660",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "Atrazine",
+    "condition": null,
+    "value": "0.003",
+    "unit": "ug/l",
+    "limit": null
+   },
+   {
+    "date": "1974-05-01",
+    "site": "USGS-10339400",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "2,4-D",
+    "condition": null,
+    "value": "0.00",
+    "unit": "ug/l",
+    "limit": null
+   },
+   {
+    "date": "1974-05-01",
+    "site": "USGS-10339380",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "2,4-D",
+    "condition": null,
+    "value": "0.00",
+    "unit": "ug/l",
+    "limit": null
+   },
+   {
+    "date": "1973-08-16",
+    "site": "USGS-10339380",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "2,4-D",
+    "condition": null,
+    "value": "0.00",
+    "unit": "ug/l",
+    "limit": null
+   },
+   {
+    "date": "1973-08-16",
+    "site": "USGS-10339250",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "2,4-D",
+    "condition": null,
+    "value": "0.00",
+    "unit": "ug/l",
+    "limit": null
+   },
+   {
+    "date": "1973-08-16",
+    "site": "USGS-10339400",
+    "org": "USGS-CA",
+    "media": "Water",
+    "characteristic": "2,4-D",
+    "condition": null,
+    "value": "0.00",
+    "unit": "ug/l",
+    "limit": null
+   }
+  ]
+ }
+}

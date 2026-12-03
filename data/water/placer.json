@@ -1,0 +1,4923 @@
+{
+ "county": "Placer",
+ "county_code": "31",
+ "generated": "2026-12-01",
+ "source": "State Water Resources Control Board, Division of Drinking Water - EDT Library SDWIS extracts (SDWIS3.zip, SDWIS4.zip, SDWIS5.zip), pulled 2026-12-01",
+ "rows": 58643,
+ "systems": 138,
+ "date_range": [
+  "2019-01-04",
+  "2026-10-06"
+ ],
+ "distinct_analytes": 264,
+ "top_analytes": [
+  [
+   "COPPER, FREE",
+   2075
+  ],
+  [
+   "LEAD",
+   1812
+  ],
+  [
+   "NITRATE",
+   1510
+  ],
+  [
+   "TTHM",
+   1181
+  ],
+  [
+   "DIBROMOCHLOROMETHANE",
+   1113
+  ],
+  [
+   "BROMODICHLOROMETHANE",
+   1112
+  ],
+  [
+   "BROMOFORM",
+   1112
+  ],
+  [
+   "CHLOROFORM",
+   1111
+  ],
+  [
+   "MONOCHLOROACETIC ACID",
+   1033
+  ],
+  [
+   "DICHLOROACETIC ACID",
+   1033
+  ],
+  [
+   "TOTAL HALOACETIC ACIDS (HAA5)",
+   1033
+  ],
+  [
+   "MONOBROMOACETIC ACID",
+   1033
+  ],
+  [
+   "DIBROMOACETIC ACID",
+   1033
+  ],
+  [
+   "TRICHLOROACETIC ACID",
+   1032
+  ],
+  [
+   "CARBON, TOTAL",
+   959
+  ],
+  [
+   "MANGANESE",
+   951
+  ],
+  [
+   "IRON",
+   726
+  ],
+  [
+   "ALKALINITY, TOTAL",
+   671
+  ],
+  [
+   "ALKALINITY, CARBONATE",
+   658
+  ],
+  [
+   "ALKALINITY, BICARBONATE",
+   658
+  ],
+  [
+   "HYDROXIDE AS CALCIUM CARBONATE",
+   658
+  ],
+  [
+   "NITRITE",
+   628
+  ],
+  [
+   "FLUORIDE",
+   532
+  ],
+  [
+   "PERCHLORATE",
+   452
+  ],
+  [
+   "ALUMINUM",
+   424
+  ]
+ ],
+ "herbicides": {
+  "glyphosate": {
+   "analyte_names": [
+    "GLYPHOSATE"
+   ],
+   "samples": 182,
+   "systems_tested": 53,
+   "first_sample": "2019-02-28",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "700"
+   ],
+   "dlr_values_seen": [
+    "25"
+   ]
+  },
+  "atrazine": {
+   "analyte_names": [
+    "ATRAZINE"
+   ],
+   "samples": 155,
+   "systems_tested": 50,
+   "first_sample": "2019-02-28",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "1"
+   ],
+   "dlr_values_seen": [
+    ".5"
+   ]
+  },
+  "simazine": {
+   "analyte_names": [
+    "SIMAZINE"
+   ],
+   "samples": 142,
+   "systems_tested": 50,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "4"
+   ],
+   "dlr_values_seen": [
+    "1"
+   ]
+  },
+  "2,4-D": {
+   "analyte_names": [
+    "2,4-D",
+    "2,4-DB",
+    "2,4-DINITROTOLUENE"
+   ],
+   "samples": 204,
+   "systems_tested": 52,
+   "first_sample": "2019-02-28",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "70"
+   ],
+   "dlr_values_seen": [
+    "10"
+   ]
+  },
+  "bromacil": {
+   "analyte_names": [
+    "BROMACIL"
+   ],
+   "samples": 82,
+   "systems_tested": 21,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-15",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [],
+   "dlr_values_seen": []
+  },
+  "picloram": {
+   "analyte_names": [
+    "PICLORAM"
+   ],
+   "samples": 145,
+   "systems_tested": 51,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "500"
+   ],
+   "dlr_values_seen": [
+    "1"
+   ]
+  },
+  "dicamba": {
+   "analyte_names": [
+    "DICAMBA"
+   ],
+   "samples": 86,
+   "systems_tested": 24,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-15",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [],
+   "dlr_values_seen": []
+  },
+  "metolachlor": {
+   "analyte_names": [
+    "METOLACHLOR"
+   ],
+   "samples": 83,
+   "systems_tested": 22,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-15",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [],
+   "dlr_values_seen": []
+  },
+  "dalapon": {
+   "analyte_names": [
+    "DALAPON"
+   ],
+   "samples": 145,
+   "systems_tested": 50,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "200"
+   ],
+   "dlr_values_seen": [
+    "10"
+   ]
+  },
+  "dinoseb": {
+   "analyte_names": [
+    "DINOSEB"
+   ],
+   "samples": 143,
+   "systems_tested": 51,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "7"
+   ],
+   "dlr_values_seen": [
+    "2"
+   ]
+  },
+  "pentachlorophenol": {
+   "analyte_names": [
+    "PENTACHLOROPHENOL"
+   ],
+   "samples": 144,
+   "systems_tested": 51,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "1"
+   ],
+   "dlr_values_seen": [
+    ".2"
+   ]
+  },
+  "bentazon": {
+   "analyte_names": [
+    "BENTAZON"
+   ],
+   "samples": 146,
+   "systems_tested": 51,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "18"
+   ],
+   "dlr_values_seen": [
+    "2"
+   ]
+  },
+  "molinate": {
+   "analyte_names": [
+    "MOLINATE"
+   ],
+   "samples": 139,
+   "systems_tested": 50,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "20"
+   ],
+   "dlr_values_seen": [
+    "2"
+   ]
+  },
+  "thiobencarb": {
+   "analyte_names": [
+    "THIOBENCARB (BOLERO)"
+   ],
+   "samples": 148,
+   "systems_tested": 50,
+   "first_sample": "2019-04-29",
+   "last_sample": "2026-09-16",
+   "detections_above_reporting_level": 0,
+   "detections": [],
+   "mcl_values_seen": [
+    "70"
+   ],
+   "dlr_values_seen": [
+    "1"
+   ]
+  }
+ },
+ "herbicides_never_tested": [
+  "AMPA",
+  "hexazinone",
+  "imazapyr",
+  "aminopyralid",
+  "triclopyr",
+  "clopyralid",
+  "sulfometuron-methyl",
+  "indaziflam",
+  "oxyfluorfen",
+  "diuron",
+  "alachlor"
+ ],
+ "system_list": [
+  {
+   "id": "CA3110008",
+   "name": "CITY OF ROSEVILLE",
+   "population": 165736.0,
+   "class": "C",
+   "status": "A",
+   "samples": 6019,
+   "distinct_analytes": 175,
+   "herbicides": {
+    "metolachlor": {
+     "samples": 22,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 22,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 23,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 23,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 23,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 23,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 23,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 22,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 23,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 22,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 23,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 23,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 22,
+     "last": "2026-08-12",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 22,
+     "last": "2026-08-12",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110025",
+   "name": "PLACER CWA - FOOTHILL",
+   "population": 93417.0,
+   "class": "C",
+   "status": "A",
+   "samples": 6524,
+   "distinct_analytes": 192,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 11,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 5,
+     "last": "2025-07-22",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110004",
+   "name": "CITY OF LINCOLN",
+   "population": 56268.0,
+   "class": "C",
+   "status": "A",
+   "samples": 2865,
+   "distinct_analytes": 172,
+   "herbicides": {
+    "2,4-D": {
+     "samples": 18,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 18,
+     "last": "2026-01-29",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 18,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 6,
+     "last": "2026-01-29",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 5,
+     "last": "2023-12-19",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110005",
+   "name": "PLACER CWA - AUBURN/BOWMAN",
+   "population": 27317.0,
+   "class": "C",
+   "status": "A",
+   "samples": 2897,
+   "distinct_analytes": 192,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 6,
+     "last": "2024-08-13",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 2,
+     "last": "2024-08-13",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 2,
+     "last": "2024-08-13",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 2,
+     "last": "2024-08-13",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 2,
+     "last": "2024-08-13",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 2,
+     "last": "2024-08-27",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 2,
+     "last": "2024-08-13",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 2,
+     "last": "2024-08-13",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2024-08-13",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2024-08-13",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2024-08-13",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110150",
+   "name": "CAL AM - WEST PLACER",
+   "population": 9547.0,
+   "class": "C",
+   "status": "A",
+   "samples": 259,
+   "distinct_analytes": 57,
+   "herbicides": {
+    "simazine": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 2,
+     "last": "2021-08-10",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110026",
+   "name": "NEVADA ID - NORTH AUBURN",
+   "population": 6870.0,
+   "class": "C",
+   "status": "A",
+   "samples": 2015,
+   "distinct_analytes": 206,
+   "herbicides": {
+    "simazine": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 8,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 7,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 10,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 8,
+     "last": "2026-07-27",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 9,
+     "last": "2026-07-27",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110003",
+   "name": "FORESTHILL PUBLIC UTILITY DIST",
+   "population": 6811.0,
+   "class": "C",
+   "status": "A",
+   "samples": 574,
+   "distinct_analytes": 147,
+   "herbicides": {
+    "picloram": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 3,
+     "last": "2025-05-20",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-12-23",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110010",
+   "name": "TAHOE CITY PUD - MAIN",
+   "population": 6411.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1274,
+   "distinct_analytes": 227,
+   "herbicides": {
+    "simazine": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 14,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 5,
+     "last": "2024-12-03",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110001",
+   "name": "NORTH TAHOE PUD - MAIN",
+   "population": 6321.0,
+   "class": "C",
+   "status": "A",
+   "samples": 821,
+   "distinct_analytes": 167,
+   "herbicides": {
+    "pentachlorophenol": {
+     "samples": 3,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 3,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 4,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 3,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 4,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 4,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 3,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 2,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 4,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 3,
+     "last": "2026-09-16",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 3,
+     "last": "2026-09-16",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110051",
+   "name": "NORTHSTAR CSD - MARTIS VALLEY",
+   "population": 4432.0,
+   "class": "C",
+   "status": "A",
+   "samples": 617,
+   "distinct_analytes": 149,
+   "herbicides": {
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2025-06-26",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 2,
+     "last": "2025-06-26",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 3,
+     "last": "2025-07-22",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 2,
+     "last": "2025-06-26",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 2,
+     "last": "2025-08-05",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 2,
+     "last": "2025-08-05",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2025-06-26",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 2,
+     "last": "2025-06-26",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 2,
+     "last": "2025-06-26",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 2,
+     "last": "2025-08-05",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2025-06-26",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110009",
+   "name": "MEADOW VISTA CWD",
+   "population": 4217.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1103,
+   "distinct_analytes": 159,
+   "herbicides": {
+    "bentazon": {
+     "samples": 4,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 4,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 4,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 2,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-03-18",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3103294",
+   "name": "PALISADES TAHOE 8200 WATER SYSTEM",
+   "population": 3500.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 711,
+   "distinct_analytes": 210,
+   "herbicides": {
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 3,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2022-03-23",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110028",
+   "name": "NORTHSTAR C.S.D.",
+   "population": 3165.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1350,
+   "distinct_analytes": 180,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 4,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 4,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 5,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 5,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 4,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 4,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 4,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 5,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 3,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 4,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 4,
+     "last": "2025-06-17",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2025-05-20",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110006",
+   "name": "PLACER CWA - COLFAX",
+   "population": 3073.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1184,
+   "distinct_analytes": 191,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 3,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110013",
+   "name": "TAHOE CITY PUD - TAHOE CEDARS",
+   "population": 2745.0,
+   "class": "C",
+   "status": "A",
+   "samples": 264,
+   "distinct_analytes": 219,
+   "herbicides": {
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 3,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2024-03-13",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110015",
+   "name": "FULTON WATER COMPANY",
+   "population": 2593.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1251,
+   "distinct_analytes": 150,
+   "herbicides": {
+    "dalapon": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 5,
+     "last": "2025-10-02",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 4,
+     "last": "2024-10-03",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110012",
+   "name": "AGATE BAY WATER COMPANY",
+   "population": 2500.0,
+   "class": "C",
+   "status": "A",
+   "samples": 415,
+   "distinct_analytes": 141,
+   "herbicides": {
+    "bentazon": {
+     "samples": 3,
+     "last": "2024-11-19",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 3,
+     "last": "2024-11-19",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 6,
+     "last": "2024-11-19",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 3,
+     "last": "2024-11-19",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 3,
+     "last": "2024-11-19",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 3,
+     "last": "2024-11-19",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 3,
+     "last": "2024-11-19",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 3,
+     "last": "2024-11-19",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3107311",
+   "name": "NORTHSTAR SUMMIT DECK & GRILL",
+   "population": 2000.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 37,
+   "distinct_analytes": 16,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110034",
+   "name": "CHRISTIAN VALLEY PARK CSD",
+   "population": 1800.0,
+   "class": "C",
+   "status": "A",
+   "samples": 676,
+   "distinct_analytes": 171,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 2,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2024-12-19",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110035",
+   "name": "PCWA - WEIMAR",
+   "population": 1689.0,
+   "class": "C",
+   "status": "A",
+   "samples": 782,
+   "distinct_analytes": 152,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 4,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-08-15",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110041",
+   "name": "MIDWAY HEIGHTS C. W. D.",
+   "population": 1491.0,
+   "class": "C",
+   "status": "A",
+   "samples": 343,
+   "distinct_analytes": 46,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110011",
+   "name": "TAHOE CITY PUD - MCKINNEY/QUAIL",
+   "population": 1245.0,
+   "class": "C",
+   "status": "A",
+   "samples": 704,
+   "distinct_analytes": 230,
+   "herbicides": {
+    "dinoseb": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 6,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2026-06-17",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110020",
+   "name": "OLYMPIC VALLEY PSD",
+   "population": 1165.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1157,
+   "distinct_analytes": 143,
+   "herbicides": {
+    "simazine": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 5,
+     "last": "2025-07-08",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110024",
+   "name": "PLACER CWA - ALTA",
+   "population": 1044.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1324,
+   "distinct_analytes": 191,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 3,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3103247",
+   "name": "LOOMIS COMMUNITY PARK",
+   "population": 1000.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 7,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3106501",
+   "name": "CISCO GROVE CAMPGROUND & RV PARK",
+   "population": 920.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 4,
+   "distinct_analytes": 1,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110022",
+   "name": "MCKINNEY WATER DISTRICT",
+   "population": 853.0,
+   "class": "C",
+   "status": "A",
+   "samples": 355,
+   "distinct_analytes": 141,
+   "herbicides": {
+    "picloram": {
+     "samples": 2,
+     "last": "2024-09-25",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 2,
+     "last": "2024-09-25",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 2,
+     "last": "2024-09-25",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 2,
+     "last": "2024-09-25",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2024-09-25",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 2,
+     "last": "2024-11-12",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-03-12",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2024-09-25",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-03-12",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2024-09-25",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-03-12",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110042",
+   "name": "TAHOE CITY PUD - TAHOE SWISS VILLAGE",
+   "population": 837.0,
+   "class": "C",
+   "status": "A",
+   "samples": 631,
+   "distinct_analytes": 184,
+   "herbicides": {
+    "picloram": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2023-10-09",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110018",
+   "name": "TAHOE PARK WATER COMPANY",
+   "population": 750.0,
+   "class": "C",
+   "status": "A",
+   "samples": 164,
+   "distinct_analytes": 101,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110048",
+   "name": "PLACER CSA - SHERIDAN",
+   "population": 653.0,
+   "class": "C",
+   "status": "A",
+   "samples": 814,
+   "distinct_analytes": 149,
+   "herbicides": {
+    "thiobencarb": {
+     "samples": 3,
+     "last": "2025-02-11",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 3,
+     "last": "2025-03-06",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 3,
+     "last": "2025-02-11",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 3,
+     "last": "2025-03-06",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 3,
+     "last": "2025-02-11",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 3,
+     "last": "2025-03-06",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 3,
+     "last": "2025-03-06",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 3,
+     "last": "2025-03-06",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 3,
+     "last": "2025-03-06",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 3,
+     "last": "2025-02-11",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 3,
+     "last": "2025-02-11",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110023",
+   "name": "NORTH TAHOE PUD - CARNELIAN WOODS",
+   "population": 524.0,
+   "class": "C",
+   "status": "A",
+   "samples": 280,
+   "distinct_analytes": 190,
+   "herbicides": {
+    "atrazine": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2023-10-12",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100062",
+   "name": "INDIAN CREEK GOLF COURSE",
+   "population": 512.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 17,
+   "distinct_analytes": 4,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110036",
+   "name": "NORTH TAHOE PUD - DOLLAR COVE",
+   "population": 507.0,
+   "class": "C",
+   "status": "A",
+   "samples": 132,
+   "distinct_analytes": 15,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100084",
+   "name": "USFS FRENCH MEADOWS SOUTH SHORE",
+   "population": 500.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 8,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100085",
+   "name": "USFS FRENCH MEADOWS NORTH SHORE",
+   "population": 500.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 51,
+   "distinct_analytes": 40,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103836",
+   "name": "HIDDEN VALLEY COMMUNITY ASSOCIATION",
+   "population": 499.0,
+   "class": "C",
+   "status": "A",
+   "samples": 254,
+   "distinct_analytes": 13,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103835",
+   "name": "LAKEVIEW HILLS COMMUNITY ASSOC",
+   "population": 499.0,
+   "class": "C",
+   "status": "A",
+   "samples": 94,
+   "distinct_analytes": 13,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110031",
+   "name": "WARD WELL WATER COMPANY",
+   "population": 425.0,
+   "class": "C",
+   "status": "A",
+   "samples": 848,
+   "distinct_analytes": 171,
+   "herbicides": {
+    "dinoseb": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 3,
+     "last": "2024-01-08",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100010",
+   "name": "MORNING STAR LAKE RESORT",
+   "population": 400.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 15,
+   "distinct_analytes": 4,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110043",
+   "name": "TAHOE CITY PUD - MADDEN CREEK",
+   "population": 397.0,
+   "class": "C",
+   "status": "A",
+   "samples": 279,
+   "distinct_analytes": 219,
+   "herbicides": {
+    "dicamba": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 3,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-02-22",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100058",
+   "name": "DUTCH FLAT MUTUAL",
+   "population": 350.0,
+   "class": "C",
+   "status": "I",
+   "samples": 537,
+   "distinct_analytes": 82,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107339",
+   "name": "FOLSOM LAKE MUTUAL WATER CO",
+   "population": 333.0,
+   "class": "C",
+   "status": "A",
+   "samples": 101,
+   "distinct_analytes": 13,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100029",
+   "name": "TAHOE CITY PUD - TIMBERLAND",
+   "population": 301.0,
+   "class": "C",
+   "status": "A",
+   "samples": 323,
+   "distinct_analytes": 147,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110047",
+   "name": "TALMONT RESORT IMPROVEMENT DISTRICT",
+   "population": 300.0,
+   "class": "C",
+   "status": "A",
+   "samples": 289,
+   "distinct_analytes": 153,
+   "herbicides": {
+    "2,4-D": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100027",
+   "name": "RAINBOW SPRINGS PUBLIC WATER SYSTEM",
+   "population": 300.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 40,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100011",
+   "name": "AUBURN VALLEY COMMUNITY SERVICE DIS",
+   "population": 290.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1575,
+   "distinct_analytes": 157,
+   "herbicides": {
+    "thiobencarb": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 5,
+     "last": "2026-09-15",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110033",
+   "name": "CASTLE CITY MHP",
+   "population": 280.0,
+   "class": "NP",
+   "status": "I",
+   "samples": 75,
+   "distinct_analytes": 43,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100083",
+   "name": "OPHIR ELEMENTARY SCHOOL WATER SYSTEM",
+   "population": 260.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 337,
+   "distinct_analytes": 167,
+   "herbicides": {
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100041",
+   "name": "ALPINE MEADOWS PROPERTY OWNERS ASSO",
+   "population": 250.0,
+   "class": "C",
+   "status": "A",
+   "samples": 624,
+   "distinct_analytes": 114,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100038",
+   "name": "HEATHER GLEN COMMUNITY SERVICE DIST",
+   "population": 250.0,
+   "class": "C",
+   "status": "A",
+   "samples": 896,
+   "distinct_analytes": 161,
+   "herbicides": {
+    "dicamba": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2026-07-14",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3105886",
+   "name": "ANTELOPE SPRINGS",
+   "population": 250.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 11,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103288",
+   "name": "SNOWFLOWER",
+   "population": 245.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 11,
+   "distinct_analytes": 4,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110044",
+   "name": "TAHOE CITY PUD - ALPINE PEAKS",
+   "population": 214.0,
+   "class": "C",
+   "status": "A",
+   "samples": 249,
+   "distinct_analytes": 220,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 3,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-05-14",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110017",
+   "name": "SIERRA LAKES COUNTY WATER DIST",
+   "population": 210.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1263,
+   "distinct_analytes": 235,
+   "herbicides": {
+    "dalapon": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 12,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 4,
+     "last": "2025-12-30",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100040",
+   "name": "SHADY GLEN COMM WATER SYSTEM",
+   "population": 200.0,
+   "class": "C",
+   "status": "I",
+   "samples": 384,
+   "distinct_analytes": 85,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110029",
+   "name": "ALPINE SPRINGS COUNTY WATER DISTRICT",
+   "population": 200.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1659,
+   "distinct_analytes": 199,
+   "herbicides": {
+    "2,4-D": {
+     "samples": 21,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 11,
+     "last": "2025-09-03",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100072",
+   "name": "LIVE OAK WALDORF SCHOOL",
+   "population": 200.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 247,
+   "distinct_analytes": 109,
+   "herbicides": {
+    "dinoseb": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3103218",
+   "name": "COMMUNITY OF THE GREAT COMMISSION",
+   "population": 200.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 3,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107321",
+   "name": "PALISADES WATER SYSTEM",
+   "population": 200.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 10,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107313",
+   "name": "AQUAPURE",
+   "population": 200.0,
+   "class": "NTNC",
+   "status": "I",
+   "samples": 17,
+   "distinct_analytes": 15,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110050",
+   "name": "PLACER CWA - APPLEGATE",
+   "population": 190.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1294,
+   "distinct_analytes": 191,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 3,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3107323",
+   "name": "JESUIT RETREAT CENTER OF THE SIERRA",
+   "population": 175.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 7,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103283",
+   "name": "ROLLINS LAKE RESORT, LONG RAVINE",
+   "population": 161.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 43,
+   "distinct_analytes": 14,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110019",
+   "name": "OLYMPIC VALLEY MWC",
+   "population": 151.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1076,
+   "distinct_analytes": 234,
+   "herbicides": {
+    "metolachlor": {
+     "samples": 8,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 8,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 8,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 6,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 10,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 6,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 6,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 6,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 6,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 6,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 8,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 6,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 8,
+     "last": "2025-10-06",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 8,
+     "last": "2025-10-06",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100014",
+   "name": "BAKER RANCH WATER CORP",
+   "population": 150.0,
+   "class": "C",
+   "status": "A",
+   "samples": 417,
+   "distinct_analytes": 126,
+   "herbicides": {
+    "thiobencarb": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 2,
+     "last": "2026-08-19",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3106491",
+   "name": "KINGDOM HALL OF JEHOVAH'S WITNESSES, BER",
+   "population": 150.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 13,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103209",
+   "name": "CAPITAL MOUNTAIN CHRISTIAN CAMP",
+   "population": 150.0,
+   "class": "NC",
+   "status": "I",
+   "samples": 9,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107346",
+   "name": "DANCE GALLERY 2",
+   "population": 126.0,
+   "class": "NC",
+   "status": "I",
+   "samples": 4,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103310",
+   "name": "EMIGRANT GAP MUTUAL WATER CO.",
+   "population": 125.0,
+   "class": "C",
+   "status": "A",
+   "samples": 387,
+   "distinct_analytes": 94,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107318",
+   "name": "SIERRA WOODS LODGE",
+   "population": 124.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 9,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110040",
+   "name": "PLACER CWA - BIANCHI ESTATES",
+   "population": 110.0,
+   "class": "C",
+   "status": "A",
+   "samples": 317,
+   "distinct_analytes": 18,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103261",
+   "name": "USFS SUGAR PINE RESERVOIR",
+   "population": 100.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 9,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107069",
+   "name": "APPLEGATE PARK",
+   "population": 100.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 9,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3104457",
+   "name": "SKY MOUNTAIN OUTDOOR EDUCATION CENTER",
+   "population": 100.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 7,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100048",
+   "name": "TRINITY PINES CATHOLIC CENTER",
+   "population": 100.0,
+   "class": "NP",
+   "status": "I",
+   "samples": 6,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3104449",
+   "name": "CAMP WINTHERS",
+   "population": 100.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 1,
+   "distinct_analytes": 1,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100528",
+   "name": "GOLDEN HILLS MUTUAL WATER CO",
+   "population": 84.0,
+   "class": "C",
+   "status": "A",
+   "samples": 46,
+   "distinct_analytes": 13,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3105918",
+   "name": "RIDE TO WALK",
+   "population": 80.0,
+   "class": "NC",
+   "status": "I",
+   "samples": 5,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100079",
+   "name": "SIERRA REACH MINISTRIES",
+   "population": 80.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 12,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107332",
+   "name": "BEAR VALLEY YMCA CAMP",
+   "population": 80.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 7,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100069",
+   "name": "AUBURN RIDGE WOODS",
+   "population": 75.0,
+   "class": "C",
+   "status": "A",
+   "samples": 688,
+   "distinct_analytes": 172,
+   "herbicides": {
+    "simazine": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2026-08-07",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100043",
+   "name": "GOLD HILL MOBILEHOME PARK",
+   "population": 75.0,
+   "class": "C",
+   "status": "A",
+   "samples": 257,
+   "distinct_analytes": 136,
+   "herbicides": {
+    "dinoseb": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2026-08-11",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3103666",
+   "name": "SILVER CREEK SUMMER HOME TRACT",
+   "population": 64.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 3,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100023",
+   "name": "AUBURN MOBILE HOME VILLAGE",
+   "population": 59.0,
+   "class": "C",
+   "status": "I",
+   "samples": 185,
+   "distinct_analytes": 90,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 1,
+     "last": "2021-09-09",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3107344",
+   "name": "PIONEER UNION BIBLE CHURCH",
+   "population": 53.0,
+   "class": "NC",
+   "status": "I",
+   "samples": 3,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100061",
+   "name": "MARIAH APARTMENTS",
+   "population": 52.0,
+   "class": "C",
+   "status": "I",
+   "samples": 166,
+   "distinct_analytes": 105,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107329",
+   "name": "ANTELOPE OAKS WATER SYSTEM",
+   "population": 50.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 410,
+   "distinct_analytes": 125,
+   "herbicides": {
+    "thiobencarb": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 2,
+     "last": "2024-09-12",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3103291",
+   "name": "NYACK WATER SYSTEM",
+   "population": 50.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 328,
+   "distinct_analytes": 117,
+   "herbicides": {
+    "atrazine": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2026-06-11",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3107084",
+   "name": "TURKEY CREEK GOLF CLUB",
+   "population": 50.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 256,
+   "distinct_analytes": 105,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 2,
+     "last": "2024-06-13",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2024-06-13",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3110049",
+   "name": "TAHOE PARK WATER CO - SKYLAND/NIELSEN",
+   "population": 50.0,
+   "class": "C",
+   "status": "A",
+   "samples": 237,
+   "distinct_analytes": 153,
+   "herbicides": {
+    "atrazine": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2025-06-03",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3103259",
+   "name": "PENRYN OAKS PRESCHOOL",
+   "population": 50.0,
+   "class": "NTNC",
+   "status": "I",
+   "samples": 58,
+   "distinct_analytes": 45,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107342",
+   "name": "LINCOLN HIGH SCHOOL FARM",
+   "population": 50.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 138,
+   "distinct_analytes": 80,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110124",
+   "name": "PLACER CWA - MONTE VISTA",
+   "population": 46.0,
+   "class": "C",
+   "status": "A",
+   "samples": 1065,
+   "distinct_analytes": 191,
+   "herbicides": {
+    "glyphosate": {
+     "samples": 3,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2024-08-14",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100106",
+   "name": "GOLD RUN RECREATION ENTERPRISES",
+   "population": 42.0,
+   "class": "NC",
+   "status": "I",
+   "samples": 5,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107310",
+   "name": "VETERINARY DEVELOPMENT COMPANY",
+   "population": 40.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 251,
+   "distinct_analytes": 67,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107324",
+   "name": "KILNER PARK",
+   "population": 40.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 11,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107328",
+   "name": "TAMARACK LODGE",
+   "population": 39.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 7,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100034",
+   "name": "DSPUD-BIG BEND",
+   "population": 38.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 182,
+   "distinct_analytes": 41,
+   "herbicides": {
+    "dalapon": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2021-11-02",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3103279",
+   "name": "MKS APPLEGATE",
+   "population": 35.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 10,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107315",
+   "name": "TAHOE VISTANA",
+   "population": 35.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 14,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100102",
+   "name": "APPLEGATE MOTEL WATER SYSTEM",
+   "population": 35.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 7,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3104519",
+   "name": "CALTRANS-WHITMORE MAINT. STATION",
+   "population": 34.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 11,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100538",
+   "name": "ROSECREST MUTUAL",
+   "population": 31.0,
+   "class": "C",
+   "status": "A",
+   "samples": 585,
+   "distinct_analytes": 150,
+   "herbicides": {
+    "2,4-D": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2026-05-27",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3107337",
+   "name": "WISE VILLA WINERY",
+   "population": 30.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 206,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3104508",
+   "name": "HUPPE MOORE LANDSCAPE",
+   "population": 30.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 174,
+   "distinct_analytes": 109,
+   "herbicides": {
+    "molinate": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2026-03-30",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3106937",
+   "name": "SENIOR CARE VILLA WATER",
+   "population": 30.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 150,
+   "distinct_analytes": 68,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100080",
+   "name": "USFS BIG BEND CAMPGROUND & ADMIN SITE",
+   "population": 30.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 18,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3105779",
+   "name": "EASTERN REGIONAL SANITARY LANDFILL WATER",
+   "population": 25.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 360,
+   "distinct_analytes": 144,
+   "herbicides": {
+    "bentazon": {
+     "samples": 2,
+     "last": "2026-07-21",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 2,
+     "last": "2026-07-21",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 2,
+     "last": "2026-07-21",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 2,
+     "last": "2026-07-21",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 2,
+     "last": "2026-07-28",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 2,
+     "last": "2026-07-28",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 2,
+     "last": "2026-07-28",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 2,
+     "last": "2026-07-28",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 2,
+     "last": "2026-07-21",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 2,
+     "last": "2026-07-21",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2026-07-21",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3103195",
+   "name": "APPLEGATE STATION",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 146,
+   "distinct_analytes": 42,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103234",
+   "name": "EVERYBODY'S INN",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 3,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107322",
+   "name": "NORTHSTAR AT TAHOE COMSTOCK WATER SYSTEM",
+   "population": 25.0,
+   "class": "NTNC",
+   "status": "A",
+   "samples": 133,
+   "distinct_analytes": 69,
+   "herbicides": {
+    "2,4-D": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "bentazon": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2026-09-09",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3107334",
+   "name": "KINGVALE H2O",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 160,
+   "distinct_analytes": 160,
+   "herbicides": {
+    "bentazon": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "dicamba": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "molinate": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "pentachlorophenol": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "dalapon": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "atrazine": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "picloram": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "thiobencarb": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "dinoseb": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "bromacil": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "2,4-D": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "simazine": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "metolachlor": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    },
+    "glyphosate": {
+     "samples": 1,
+     "last": "2019-04-29",
+     "detections": 0
+    }
+   }
+  },
+  {
+   "id": "CA3100105",
+   "name": "CLIPPER GAP HEAD START",
+   "population": 25.0,
+   "class": "NTNC",
+   "status": "I",
+   "samples": 96,
+   "distinct_analytes": 51,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100081",
+   "name": "USFS NORTH FORK CAMPGROUND",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 12,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3105446",
+   "name": "LODGEPOLE CAMPGROUND",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 12,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100114",
+   "name": "OLIVERS GROCERY",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 12,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103665",
+   "name": "USFS GRANITE FLAT CAMPGROUND",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 9,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100082",
+   "name": "USFS HAMPSHIRE ROCKS CAMPGROUND",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 15,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100120",
+   "name": "USFS HELL HOLE",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 4,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107327",
+   "name": "HIDDEN FALLS",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 9,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107338",
+   "name": "WAKE ISLAND WATER SYSTEM",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 9,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3105852",
+   "name": "BEAR VALLEY, SIERRA DISCOVERY TRAIL",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 12,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100088",
+   "name": "USFS SILVER CREEK CAMPGROUND",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 9,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107349",
+   "name": "HILLENBRAND FARMHAUS BREWERY",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 4,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100086",
+   "name": "USFS BIG TREES PICNIC GROUND",
+   "population": 25.0,
+   "class": "NC",
+   "status": "I",
+   "samples": 8,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100008",
+   "name": "CISCO GROVE HOLDINGS",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 12,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103664",
+   "name": "KASPIAN POINT PICNIC AREA",
+   "population": 25.0,
+   "class": "NP",
+   "status": "I",
+   "samples": 6,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3105853",
+   "name": "KIDD LAKE",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 12,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103309",
+   "name": "WASHOE HEIGHTS WATER ASSOCIATION",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 11,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103260",
+   "name": "USFS ROBINSON FLAT",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 6,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3103297",
+   "name": "USFS GOOSE MEADOWS",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 9,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107350",
+   "name": "CIOTTI CELLARS",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 2,
+   "distinct_analytes": 2,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107343",
+   "name": "STEPHENS RANCH LLC AQUA",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 1,
+   "distinct_analytes": 1,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107348",
+   "name": "MORGAN OAKS ETERNAL PRESERVE",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 9,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107347",
+   "name": "RIEGO MARKET",
+   "population": 25.0,
+   "class": "NC",
+   "status": "A",
+   "samples": 1,
+   "distinct_analytes": 1,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3107345",
+   "name": "KINGVALE SHELL",
+   "population": 24.0,
+   "class": "NP",
+   "status": "A",
+   "samples": 10,
+   "distinct_analytes": 3,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3100019",
+   "name": "NORTH EDEN VALLEY",
+   "population": 17.0,
+   "class": "NP",
+   "status": "I",
+   "samples": 620,
+   "distinct_analytes": 110,
+   "herbicides": {}
+  },
+  {
+   "id": "CA3110038",
+   "name": "ROCK CREEK MHP",
+   "population": 0.0,
+   "class": "NP",
+   "status": "I",
+   "samples": 58,
+   "distinct_analytes": 37,
+   "herbicides": {}
+  }
+ ]
+}

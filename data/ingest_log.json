@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-01",
   "about": "One row per data load that changed what the public site shows, newest first. Feeds the 'new data' bubble on the map (index.html loadIngestLog). Append with build/log_ingest.py after every load; 'date' is the day the data went live on the site. Numbers come from the load itself or the records-request tracker, never estimates. Started 2026-09-23 with that week's loads only; earlier loads are in git history and data/records_requests.json.",
   "kinds": {
     "applications": "New pesticide-use rows on the map",
@@ -8,6 +8,32 @@
     "fix": "A correction or filled-in field on rows already on the map"
   },
   "loads": [
+    {
+      "date": "2026-12-01",
+      "counties": [
+        "Placer",
+        "El Dorado",
+        "Nevada",
+        "Alpine"
+      ],
+      "kind": "applications",
+      "source": "CDPR Pesticide Use Report 2024 (pur2024.zip)",
+      "summary": "39,451 Placer, El Dorado, Nevada and Alpine 2024 application rows (Placer 20,315; El Dorado 14,542; Nevada 4,220; Alpine 374). 10,311 carry section coordinates and appear on the map; 100 of those in 2 lake-touching sections were placed on the section's land.",
+      "rows": 39451
+    },
+    {
+      "date": "2026-12-01",
+      "counties": [
+        "Placer",
+        "El Dorado",
+        "Nevada",
+        "Alpine"
+      ],
+      "kind": "names",
+      "source": "County permit rosters already on file (El Dorado, Nevada, Alpine, Placer)",
+      "summary": "Names attached to 449 operator IDs that first appear in the 2024 rows: every 2024 operator ID in El Dorado (194), Nevada (86) and Alpine (4) is named, and 172 of 185 in Placer.",
+      "rows": 449
+    },
     {
       "date": "2026-11-19",
       "counties": [
