@@ -11,19 +11,19 @@ lake and source-water testing, and herbicide-permit monitoring.
 | # | To | Covers | Recipient (where it came from) |
 |---|---|---|---|
 | 1 | Lahontan RWQCB (Region 6) | Tahoe basin, Truckee, Carson, Walker (east slope) | RB6S-PRA@waterboards.ca.gov (Board's public-records page) |
-| 2 | Tahoe Water Suppliers Association | Raw lake-intake testing; Tahoe Keys herbicide-test monitoring | drinktahoetap@ivgid.org (TWSA program materials; ED Madonna Dunbar) |
-| 3 | Central Valley RWQCB (Region 5) | West slope of Placer, Nevada, El Dorado, Alpine | Courtney.Kasich@Waterboards.ca.gov (answered our Plumas letter) |
+| 2 | Tahoe Water Suppliers Association | Raw lake-intake testing; Tahoe Keys herbicide-test monitoring | drinktahoetap@ivgid.org (TWSA program materials; [TWSA staff]) |
+| 3 | Central Valley RWQCB (Region 5) | West slope of Placer, Nevada, El Dorado, Alpine | [Region 5 records staff] (answered our Plumas letter) |
 | 4 | Placer County Water Agency | American River / canal intakes | clerk@pcwa.net (PCWA records-request form) |
 | 5 | Nevada Irrigation District | Yuba-Bear reservoirs and canals | customerservice@nidwater.com (**general inbox**; NID lists no records address) |
 | 6 | El Dorado Irrigation District | Jenkinson/Folsom, canals | PublicRecordsRequest@EID.org (EID records page; JustFOIA portal also works) |
-| 7 | South Tahoe PUD | Tahoe basin wells | mguttry@stpud.us (Clerk of the Board, per STPUD records policy; a staff address, may change) |
+| 7 | South Tahoe PUD | Tahoe basin wells | [District staff] (Clerk of the Board, per STPUD records policy; a staff address, may change) |
 
 **One-click drafts:** open `compose.html` in the Chrome profile where spraymapca@gmail.com is account u/1.
 Each link opens a filled Gmail compose window; closing it saves the draft. Check the tab title first.
-(The Gmail connector in Claude sessions is bound to ryan@mechanical-battery.com, so drafts were
+(The Gmail connector in Claude sessions is bound to [personal mailbox], so drafts were
 not created there.)
 
-Signed as Taylor Durgan, Executive Director, matching the Sep 19 Tahoe letters.
+Signed as SprayMap California, Executive Director, matching the Sep 19 Tahoe letters.
 
 ## Before sending: run the state pull
 ```

@@ -9,11 +9,11 @@ Create as **Gmail drafts from spraymapca@gmail.com** (do not send until reviewed
 
 | # | Entity | Type | To |
 |---|---|---|---|
-| 1 | American Valley CSD (Quincy) | local water/sewer | Katie@americanvalleycsd.com |
-| 2 | Indian Valley CSD (Greenville) | local water/sewer (runs Greenville WWTP) | ecutler@indianvalleycsd.com |
-| 3 | City of Portola | local water/wastewater | troberts@cityofportola.com |
-| 4 | Chester PUD (Lake Almanor) | local water/sewer | bmullaney@chesterpud.org |
-| 5 | Central Valley RWQCB (R5) | regulator — surface water | Courtney.Kasich@Waterboards.ca.gov |
+| 1 | American Valley CSD (Quincy) | local water/sewer | [District staff] |
+| 2 | Indian Valley CSD (Greenville) | local water/sewer (runs Greenville WWTP) | [District staff] |
+| 3 | City of Portola | local water/wastewater | [Public Works staff] |
+| 4 | Chester PUD (Lake Almanor) | local water/sewer | [District staff] |
+| 5 | Central Valley RWQCB (R5) | regulator — surface water | [Region 5 records staff] |
 | 6 | State Water Board — Division of Drinking Water (District 62) | aggregator — all public water systems | ddw-countyengagement@waterboards.ca.gov |
 | 7 | Plumas County Environmental Health | county — small systems + wells | quincyenv@countyofplumas.com |
 

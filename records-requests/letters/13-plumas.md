@@ -1,7 +1,7 @@
 # Public Records Act request — Plumas County Agricultural Commissioner
 
 **To:** Plumas County Agricultural Commissioner / Sealer of Weights & Measures
-**Send to:** willovieira@countyofplumas.com  ·  records method: Email the Agricultural Commissioner (Willo Vieira) directly (no online portal)  ·  source: plumascounty.us Pesticide Use Records page
+**Send to:** [Agricultural Commissioner]  ·  records method: Email the Agricultural Commissioner directly (no online portal)  ·  source: plumascounty.us Pesticide Use Records page
 
 **From:** SprayMap California — public pesticide-transparency project <spraymapca@gmail.com>
 **Date:** June 26, 2026
