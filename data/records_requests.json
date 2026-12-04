@@ -242,28 +242,28 @@
       "agency": "Solano County Agriculture/Weights & Measures",
       "county": "Solano",
       "program": "Operator names",
-      "channel": "form",
+      "channel": "email (county form)",
       "ref": null,
-      "sent": "2026-08-03",
-      "status": "awaiting_us",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "County requires its own PRA form. Email request sent 2026-08-03 to the Agricultural Commissioner. The office replied the same day with the county form and asked that the completed form be forwarded to the Pesticide Use Enforcement inbox (PUE@SolanoCounty.gov) for fulfillment. A 2026-08-07 reply said the form would be completed and forwarded. The county directory (https://www.solanocounty.gov/county-directory-contacts) lists that same Pesticide Use Enforcement inbox, and the Department of Agriculture forms page lists a Public Records Request Form. The tracker previously noted a form completed 2026-08-06, but no completed form is in committed files, and Sent mail has no message to that inbox. 2026-12-04: the form was not emailed, because the completed form is missing from the repository."
+      "notes": "County requires its own PRA form. Email request sent 2026-08-03 to the Agricultural Commissioner. The office replied the same day with the county form and asked that the completed form be forwarded to the Pesticide Use Enforcement inbox (PUE@SolanoCounty.gov) for fulfillment. A 2026-08-07 reply said the form would be completed and forwarded. 2026-12-04: the Department of Agriculture Public Records Request Form was completed (requester SprayMap California; signature line typed \"SprayMap California\") and emailed from the spraymapca inbox to PUE@SolanoCounty.gov, copying the Agricultural Commissioner (about 8:59 AM PT), with the request letter as the body. The form does not require a handwritten or wet signature, notarization, or an ID number. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
     },
     {
       "id": "san-luis-obispo",
       "agency": "San Luis Obispo County Agriculture/Weights & Measures",
       "county": "San Luis Obispo",
       "program": "Operator names",
-      "channel": "email (department form)",
+      "channel": "email (county form)",
       "ref": null,
-      "sent": "2026-08-03",
-      "status": "awaiting_us",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Email request sent 2026-08-03 to the Agricultural Commissioner (agcommslo@co.slo.ca.us). The office replied the same day asking that the county's public-records form be completed and emailed back to that address. A 2026-08-07 reply said the form would be completed. 2026-12-04: no second email was sent, because Sent mail already includes the 2026-08-03 request to that address. The Agriculture Request for Public Information page offers a PDF form and email to the Agricultural Commissioner, not an online filing portal. The completed form is not in this repository."
+      "notes": "Email request sent 2026-08-03 to the Agricultural Commissioner (agcommslo@co.slo.ca.us). The office replied the same day asking that the county's public-records form be completed and emailed back to that address. A 2026-08-07 reply said the form would be completed. 2026-12-04: the county's Request for Public Information form was completed (requester SprayMap California; electronic delivery) and emailed from the spraymapca inbox as a reply on the existing thread to the Agricultural Commissioner (about 8:59 AM PT), with the request letter as the body. The form has no signature line and does not require a handwritten signature, notarization, or an ID number. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
     },
     {
       "id": "ventura",
