@@ -731,15 +731,15 @@
       "id": "dpr-pur-2024-2025",
       "agency": "CA Dept of Pesticide Regulation (DPR)",
       "county": "Statewide (58 counties)",
-      "program": "PUR years 2024, 2025 and 2026-to-date (pre-publication extract)",
+      "program": "PUR years 2025 and 2026-to-date (pre-publication extract)",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "#26-1234",
+      "sent": "2026-12-03",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-23 (records-requests/outbox/cdpr-statewide-2026-09/01). Same channel and layout as #26-637, which released 2020-2024 for five counties on 2026-07-08 before the 2024 archive was published; this asks for the remaining counties and 2025/2026 as entered, with an extraction date and completeness note. Portal submission; not yet filed. 2026-12-03: CDPR public archive lists pur2024.zip. Placer, El Dorado, Nevada and Alpine 2024 PUR (39,451 rows) loaded (PR #36). Portal-ready copy narrowed to PUR 2025 and 2026 to date: records-requests/outbox/2026-12-01-tahoe/14-cdpr-pur-2025-2026-portal.txt. Not yet filed."
+      "notes": "Drafted 2026-09-23 (records-requests/outbox/cdpr-statewide-2026-09/01). Same channel and layout as #26-637, which released 2020-2024 for five counties on 2026-07-08 before the 2024 archive was published; this asks for the remaining counties and 2025/2026 as entered, with an extraction date and completeness note. 2026-12-03: CDPR public archive lists pur2024.zip. Placer, El Dorado, Nevada and Alpine 2024 PUR (39,451 rows) loaded (PR #36). Portal-ready copy narrowed to PUR 2025 and 2026 to date: records-requests/outbox/2026-12-01-tahoe/14-cdpr-pur-2025-2026-portal.txt. Filed through the CDPR NextRequest portal on 2026-12-03 (about 4:20 PM PT) as request #26-1234 (https://cdprca.nextrequest.com/requests/26-1234). 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
     },
     {
       "id": "kern-pur-current",
@@ -1013,13 +1013,13 @@
       "county": "El Dorado",
       "program": "Roadside herbicide application records, 2020-present",
       "channel": "email, then GovQA portal",
-      "ref": null,
-      "sent": "2026-12-01",
-      "status": "awaiting_us",
+      "ref": "P010477-120326",
+      "sent": "2026-12-03",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) to the Road Maintenance inbox. On 2026-12-02 (4:49 AM PT) the county said public records requests must be submitted on the County of El Dorado Public Records Center (https://eldoradocountyca.mycusthelp.com/), department Transportation. Email copy: records-requests/outbox/2026-12-01-tahoe/07-el-dorado-transportation-road-maintenance.txt. Portal-ready copy: records-requests/outbox/2026-12-01-tahoe/15-el-dorado-transportation-portal.txt. Portal not yet submitted."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) to the Road Maintenance inbox. On 2026-12-02 (4:49 AM PT) the county said public records requests must be submitted on the County of El Dorado Public Records Center (https://eldoradocountyca.mycusthelp.com/), department Transportation. Email copy: records-requests/outbox/2026-12-01-tahoe/07-el-dorado-transportation-road-maintenance.txt. Portal-ready copy: records-requests/outbox/2026-12-01-tahoe/15-el-dorado-transportation-portal.txt. Filed on the county Public Records Center (https://eldoradocountyca.mycusthelp.com/webapp/_rs/) on 2026-12-03 (about 4:18 PM PT); the portal assigned reference P010477-120326. The request was filed anonymously, so the county sends no emailed updates; status must be checked by reference number on the portal. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
     },
     {
       "id": "nv-agriculture-nrs239",
@@ -1055,13 +1055,13 @@
       "county": "El Dorado / Placer / Nevada (Lake Tahoe basin)",
       "program": "Roadside herbicide application records on US 50, SR 89 and SR 28 in the basin",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R056671-120326",
+      "sent": "2026-12-03",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/10-caltrans-d3-portal.txt. Submit at https://caltrans.mycusthelp.com/. Not submitted. Distinct from caltrans-d2, which covers Plumas, Lassen and Sierra."
+      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/10-caltrans-d3-portal.txt. Filed through the Caltrans GovQA portal (https://caltrans.mycusthelp.com/) on 2026-12-03; the portal assigned reference R056671-120326. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet. Distinct from caltrans-d2, which covers Plumas, Lassen and Sierra."
     },
     {
       "id": "trpa",
@@ -1069,13 +1069,13 @@
       "county": "Lake Tahoe basin (California and Nevada)",
       "program": "Herbicide and pesticide permits, approvals, and Tahoe Keys Control Methods Test compliance files",
       "channel": "Accela Citizen Access portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "ADMIN2026-0069",
+      "sent": "2026-12-03",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/11-trpa-portal.txt. Submit at https://aca-prod.accela.com/TRPA/Login.aspx (FOIA-subpoena). Not submitted."
+      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/11-trpa-portal.txt. Filed through Accela Citizen Access (https://aca-prod.accela.com/TRPA/Login.aspx, FOIA-subpoena) on 2026-12-03; the portal assigned reference ADMIN2026-0069. Requests are handled under Article 15 of the TRPA Rules of Procedure. Follow-up due 2026-12-14. No records produced yet."
     },
     {
       "id": "ivgid",
@@ -1083,13 +1083,13 @@
       "county": "Washoe County, Nevada",
       "program": "Raw and source-water monitoring for herbicides, 2018-present (NRS 239)",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "#26-163",
+      "sent": "2026-12-03",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/12-ivgid-portal.txt. Submit at https://ivgid.nextrequest.com/. Not submitted. Separate from the informal 2026-11-28 email to the Tahoe Water Suppliers Association."
+      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/12-ivgid-portal.txt. Filed as a guest through the IVGID NextRequest portal on 2026-12-03 (about 4:12 PM PT) as request #26-163 (https://ivgid.nextrequest.com/requests/26-163). Five-business-day response under NRS 239 due 2026-12-10. No records produced yet. Separate from the informal 2026-11-28 email to the Tahoe Water Suppliers Association."
     },
     {
       "id": "ndep",
@@ -1098,12 +1098,12 @@
       "program": "Pesticide and herbicide monitoring, 2018-present (NRS 239)",
       "channel": "online public-records form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-03",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/13-ndep-portal.txt. Submit at https://ndep.nv.gov/resources/public-records-request. Not submitted."
+      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/13-ndep-portal.txt. Filed through the NDEP online public-records form (https://ndep.nv.gov/resources/public-records-request) on 2026-12-03 (about 4:15 PM PT). The form did not display a reference number; replies are expected by email. Five-business-day response under NRS 239 due 2026-12-10. No records produced yet."
     }
   ]
 }
