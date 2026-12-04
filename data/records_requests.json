@@ -2805,13 +2805,13 @@
       "county": "Nevada",
       "program": "Roadside herbicide treatment records for about 255 miles of county roads, 2020-present",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "C008612-120426",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w4/20-nevada-pw-roadside-portal.txt. Official channel: https://nevadacountyca.govqa.us/WEBAPP/_rs/supporthome.aspx — Community Development Agency Records (Public Works). Nevada County takes Public Works records requests through the Community Development Agency category of its GovQA Public Records Center (https://www.nevadacountyca.gov/894/Public-Records-Request); our 2026 ag names request was logged there (C008183-092226). The Vegetation Management Projects page says about 255 miles of county roads are treated with herbicide. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed/Sent 2026-12-04 via GovQA portal (ref C008612-120426). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w4/20-nevada-pw-roadside-portal.txt. Official channel: https://nevadacountyca.govqa.us/WEBAPP/_rs/supporthome.aspx — Community Development Agency Records (Public Works). Nevada County takes Public Works records requests through the Community Development Agency category of its GovQA Public Records Center (https://www.nevadacountyca.gov/894/Public-Records-Request); our 2026 ag names request was logged there (C008183-092226). The Vegetation Management Projects page says about 255 miles of county roads are treated with herbicide. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
     },
     {
       "id": "calaveras-ag-names-sites",
