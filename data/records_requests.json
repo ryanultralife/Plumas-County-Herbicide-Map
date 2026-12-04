@@ -261,9 +261,9 @@
       "sent": "2026-12-04",
       "status": "delivered",
       "received": "2026-12-04",
-      "outcome": "Quarterly Active Permit, Site and Commodity reports (zip); the Q4 report of each year is the most complete. 2020 not available (county keeps records 5 years). No fee.",
+      "outcome": "Quarterly Active Permit, Site and Commodity reports: Q4 2021, Q4 2022, Q4 2023, Q4 2024, Q4 2025, and Q3 2026 (the office says the Q4 report of each year is the most complete; 2026 Q4 is not yet available). 2020 is unavailable under the county's 5-year retention; the office pointed to DPR's CalPIP portal for older pesticide-use data. No fee.",
       "effect": null,
-      "notes": "Email request sent 2026-08-03 to the Agricultural Commissioner (agcommslo@co.slo.ca.us). The office replied the same day asking that the county's public-records form be completed and emailed back to that address. A 2026-08-07 reply said the form would be completed. 2026-12-04: the county's Request for Public Information form was completed (requester SprayMap California; electronic delivery) and emailed from the spraymapca inbox as a reply on the existing thread to the Agricultural Commissioner (about 8:59 AM PT), with the request letter as the body. The form has no signature line and does not require a handwritten signature, notarization, or an ID number. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet. 2026-12-04: the county Agriculture/Weights & Measures office delivered the records the same day by email as quarterly Active Permit, Site and Commodity reports (zip). The office says the Q4 report for each year has the most complete data, offered additional quarters on request, and says 2020 is unavailable because records are kept only 5 years (it pointed to DPR's CalPIP portal for older pesticide use data). Thank-you reply drafted (records-requests/outbox/2026-12-04/02-slo-thanks.txt). Not yet loaded into the site."
+      "notes": "Email request sent 2026-08-03 to the Agricultural Commissioner (agcommslo@co.slo.ca.us). The office replied the same day asking that the county's public-records form be completed and emailed back to that address. A 2026-08-07 reply said the form would be completed. 2026-12-04: the county's Request for Public Information form was completed (requester SprayMap California; electronic delivery) and emailed from the spraymapca inbox as a reply on the existing thread to the Agricultural Commissioner (about 8:59 AM PT), with the request letter as the body. The form has no signature line and does not require a handwritten signature, notarization, or an ID number. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet. 2026-12-04: the county Agriculture/Weights & Measures office delivered the records the same day by email as quarterly Active Permit, Site and Commodity reports (zip). The office says the Q4 report for each year has the most complete data, offered additional quarters on request, and says 2020 is unavailable because records are kept only 5 years (it pointed to DPR's CalPIP portal for older pesticide use data). Thank-you reply drafted (records-requests/outbox/2026-12-04/02-slo-thanks.txt). Coverage in the zip is Q4 2021 through Q4 2025 and Q3 2026. Cleaned site/commodity CSVs (personal contact fields stripped) are in data/incoming/2026-12/san-luis-obispo/; the operator roster is data/incoming/2026-12/san-luis-obispo-2021-2026.csv (1,664 permits). These are permitted sites and commodities, not PUR application records (no chemicals, pounds, or application dates), so they are not mapped as applications. Operator names are not yet loaded into the site."
     },
     {
       "id": "ventura",
@@ -1043,11 +1043,11 @@
       "channel": "email (county form attached)",
       "ref": null,
       "sent": "2026-12-01",
-      "status": "acknowledged",
+      "status": "refused",
       "received": "2026-12-02",
-      "outcome": "County replied that Douglas County (Valley) does not use herbicide, and suggested contacting the Tahoe Regional Planning Agency about herbicide-use approvals.",
+      "outcome": "No records. The county replied that Douglas County (Valley) does not use herbicide, and referred us to the Tahoe Regional Planning Agency about herbicide-use approvals. TRPA is already filed as ADMIN2026-0069.",
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox, with the county form attached. Reply received 2026-12-02 (9:17 AM PT). The reply addresses the valley and does not separately address the Lake Tahoe basin portion of the county. Copy: records-requests/outbox/2026-12-01-tahoe/09-douglas-county-nv.txt. No reply sent."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox, with the county form attached. Reply received 2026-12-02 (9:17 AM PT). The reply addresses the valley and does not separately address the Lake Tahoe basin portion of the county. Copy: records-requests/outbox/2026-12-01-tahoe/09-douglas-county-nv.txt. No reply sent. TRPA request already on file as ADMIN2026-0069."
     },
     {
       "id": "caltrans-d3",
@@ -1099,11 +1099,11 @@
       "channel": "online public-records form",
       "ref": null,
       "sent": "2026-12-03",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/13-ndep-portal.txt. Filed through the NDEP online public-records form (https://ndep.nv.gov/resources/public-records-request) on 2026-12-03 (about 4:15 PM PT). The form did not display a reference number; replies are expected by email. Five-business-day response under NRS 239 due 2026-12-10. No records produced yet."
+      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/13-ndep-portal.txt. Filed through the NDEP online public-records form (https://ndep.nv.gov/resources/public-records-request) on 2026-12-03 (about 4:15 PM PT). The form did not display a reference number; replies are expected by email. Five-business-day response under NRS 239 due 2026-12-10. A confirmation was received; it included only a copy of our request form and no records. No records produced yet."
     }
   ]
 }
