@@ -777,11 +777,11 @@
       "channel": "published",
       "ref": null,
       "sent": null,
-      "status": "self_serve",
-      "received": null,
-      "outcome": null,
-      "effect": null,
-      "notes": "Self-serve REST: 626,240 rows including 2024=128,075, 2025=140,409, 2026=82,608 (to Jul 2026); carries chem_code, chem_name and pounds per active ingredient, the closest to CDPR layout of any county. Verified live 2026-09-23. URL: https://services.arcgis.com/EeYBJFxLdUojipYa/arcgis/rest/services/Pesticide_Use_Reports/FeatureServer/2"
+      "status": "ingested",
+      "received": "2026-12",
+      "outcome": "2025 and 2026 (to date) use reports downloaded from the county feature service on 2026-12-04",
+      "effect": "Loaded 2026-12-04: +262,379 applications (2025: 139,395; 2026: 122,984), all on the map. 2024 comes from CDPR PUR 2024.",
+      "notes": "Self-serve REST: 626,240 rows including 2024=128,075, 2025=140,409, 2026=82,608 (to Jul 2026); carries chem_code, chem_name and pounds per active ingredient, the closest to CDPR layout of any county. Verified live 2026-09-23. URL: https://services.arcgis.com/EeYBJFxLdUojipYa/arcgis/rest/services/Pesticide_Use_Reports/FeatureServer/2 2026-12-04: 2025 had 140,817 source rows (1,333 rejected and 89 draft reports left out); 2026 had 124,910 (1,655 rejected, 271 draft). Reproducer: data/incoming/2026-12/stanislaus-pur-2025-2026/. ON CONFLICT (app_id) DO NOTHING."
     },
     {
       "id": "contra-costa-pur-current",

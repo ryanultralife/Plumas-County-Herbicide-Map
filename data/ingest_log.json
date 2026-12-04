@@ -124,6 +124,28 @@
       "rows": 11423
     },
     {
+      "date": "2026-12-04",
+      "counties": [
+        "Stanislaus"
+      ],
+      "kind": "applications",
+      "source": "Stanislaus County Agricultural Commissioner PUR (ArcGIS open data)",
+      "summary": "262,379 Stanislaus application rows for 2025 (139,395) and 2026 to date (122,984), from the county's published use reports with pounds per active ingredient. Rejected and draft reports left out.",
+      "rows": 262379,
+      "request_id": "stanislaus-pur-current"
+    },
+    {
+      "date": "2026-12-04",
+      "counties": [
+        "Stanislaus"
+      ],
+      "kind": "names",
+      "source": "Stanislaus County permit roster on file",
+      "summary": "2,649 operator names added for 2025-2026 Stanislaus permits from the county roster already on file. Mapped Stanislaus applications with a named operator: 822,912 of 917,996 (89.6%).",
+      "rows": 2649,
+      "request_id": "stanislaus"
+    },
+    {
       "date": "2026-12-01",
       "counties": [
         "Placer",

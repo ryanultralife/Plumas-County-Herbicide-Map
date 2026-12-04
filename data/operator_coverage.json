@@ -1,9 +1,9 @@
 {
  "generated": null,
  "statewide": {
-  "apps": 16296226,
-  "named": 14024856,
-  "pct": 86.1,
+  "apps": 16558605,
+  "named": 14193446,
+  "pct": 85.7,
   "public_counties": [
    "Colusa",
    "Contra Costa",
@@ -369,9 +369,9 @@
    "access": "request"
   },
   "Stanislaus": {
-   "apps": 655617,
-   "named": 654322,
-   "pct": 99.8,
+   "apps": 917996,
+   "named": 822912,
+   "pct": 89.6,
    "region": "san-joaquin-valley",
    "access": "download"
   },
