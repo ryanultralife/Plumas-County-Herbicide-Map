@@ -1,7 +1,7 @@
 # Plumas County PUR export — 2024-01-01 to current (received 2026-07-22)
 
 Public-Records-Act response from the **Plumas-Sierra Counties Department of
-Agriculture / Weights & Measures** (Deputy Ag Commissioner **Dax Albrecht**),
+Agriculture / Weights & Measures** ([Deputy Ag Commissioner]),
 answering our request for pesticide use from 2024-current. Arrived in the
 spraymapca@gmail.com inbox on 2026-07-22.
 

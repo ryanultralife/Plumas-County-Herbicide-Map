@@ -707,7 +707,7 @@
   },
   "logging_sawtimber_tcsi_table": {
     "label": "Sawtimber stump-to-truck logging cost by removal intensity and system (Sierra study)",
-    "source": "MB&G TCSI Phase 1 (2020) Table 14; MB&G regional data / French Meadows Project (Robert Galliano pers. comm.)",
+    "source": "MB&G TCSI Phase 1 (2020) Table 14; MB&G regional data / French Meadows Project ([MB&G staff] pers. comm.)",
     "source_url": "https://www.scienceforconservation.org/assets/downloads/MBG_Tahoe_Central_Sierra_Initiative_v6.pdf",
     "confidence": "B",
     "year_context": "2020 study regional cost schedule",
