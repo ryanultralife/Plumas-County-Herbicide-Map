@@ -11,7 +11,7 @@ plus HOW those names are available for each county:
 Feeds the site's "Operator identification" panel (index.html renderDataHtml).
 Run AFTER enrich_operator_names.py. Usage: DBURL=... python build/gen_operator_coverage.py
 """
-import os, sys, json, subprocess
+import os, sys, json, subprocess, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -65,7 +65,7 @@ def main():
         }
 
     out = {
-        "generated": None,  # stamped by caller/git; scripts can't call Date.now()
+        "generated": datetime.date.today().isoformat(),
         "statewide": {
             "apps": tot_apps,
             "named": tot_named,
