@@ -1125,13 +1125,13 @@
       "county": "Orange",
       "program": "Herbicide application records for flood control channels and county-maintained roads, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "#26-8572",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/01-oc-public-works-portal.txt. Official channel is the county NextRequest portal (https://orangecounty.nextrequest.com/requests/new), department OC Public Works. OC Public Works reports its flood channel maintenance under an IPM program has included herbicide use; a countywide pause on herbicide spraying in flood control channels began 2026-04-30. Not submitted. 10-day follow-up due 10 days after sending."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/01-oc-public-works-portal.txt. Official channel is the county NextRequest portal (https://orangecounty.nextrequest.com/requests/new), department OC Public Works. OC Public Works reports its flood channel maintenance under an IPM program has included herbicide use; a countywide pause on herbicide spraying in flood control channels began 2026-04-30. Not submitted. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Orange County NextRequest portal (https://orangecounty.nextrequest.com/requests/26-8572), department OC Public Works, about 1:43 PM PT, as a guest. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "caltrans-d12",
@@ -1139,13 +1139,13 @@
       "county": "Orange",
       "program": "Roadside herbicide application records on state highways in Orange County, 2020-present",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R056701-120426",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/02-caltrans-d12-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 12 in the request. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 12 chemical usage of 15,676 lb active ingredient. Not submitted. Distinct from caltrans-d2 and caltrans-d3. 10-day follow-up due 10 days after sending."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/02-caltrans-d12-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 12 in the request. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 12 chemical usage of 15,676 lb active ingredient. Not submitted. Distinct from caltrans-d2 and caltrans-d3. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Caltrans GovQA portal about 1:49 PM PT (county field Orange). Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "orange-ag-sites",
@@ -1153,13 +1153,13 @@
       "county": "Orange",
       "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "#26-8573",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/03-oc-agricultural-commissioner-portal.txt. Official channel is the county NextRequest portal (https://orangecounty.nextrequest.com/requests/new), department OC Public Works. Not submitted. Complements orange (PRA #26-6410, ingested), which released operator names; this asks for site and location detail, because only 14,613 of 231,885 Orange County PUR rows for 2020-2023 have coordinates. 10-day follow-up due 10 days after sending."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/03-oc-agricultural-commissioner-portal.txt. Official channel is the county NextRequest portal (https://orangecounty.nextrequest.com/requests/new), department OC Public Works. Not submitted. Complements orange (PRA #26-6410, ingested), which released operator names; this asks for site and location detail, because only 14,613 of 231,885 Orange County PUR rows for 2020-2023 have coordinates. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Orange County NextRequest portal (https://orangecounty.nextrequest.com/requests/26-8573), department OC Public Works, about 1:43 PM PT, as a guest. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "humboldt-ag",
@@ -1167,13 +1167,13 @@
       "county": "Humboldt",
       "program": "Pesticide permits, sites with locations, notices of intent and operator names, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "#26-1935",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/04-humboldt-agricultural-commissioner-portal.txt. Official channel is the county NextRequest portal (https://humboldtgov.nextrequest.com/requests/new), department Agricultural Commissioner / Sealer of Weights & Measures. Modeled on mendocino (#26-2419). Not submitted. No earlier Humboldt request in the tracker. 10-day follow-up due 10 days after sending."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/04-humboldt-agricultural-commissioner-portal.txt. Official channel is the county NextRequest portal (https://humboldtgov.nextrequest.com/requests/new), department Agricultural Commissioner / Sealer of Weights & Measures. Modeled on mendocino (#26-2419). Not submitted. No earlier Humboldt request in the tracker. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Humboldt County NextRequest portal (https://humboldtgov.nextrequest.com/requests/26-1935), department Agricultural Commissioner, about 1:44 PM PT, as a guest. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "caltrans-d1",
@@ -1181,13 +1181,13 @@
       "county": "Humboldt",
       "program": "Roadside herbicide application records on state highways in Humboldt County, 2020-present",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R056697-120426",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/05-caltrans-d1-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 1 in the request. District 1 described its Humboldt roadside strategies in July 2026 as including severely limited, targeted herbicide applications; Humboldt County has long asked Caltrans not to spray state highways in the county, so a no-spray statement may fully answer it. Not submitted. 10-day follow-up due 10 days after sending."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/05-caltrans-d1-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 1 in the request. District 1 described its Humboldt roadside strategies in July 2026 as including severely limited, targeted herbicide applications; Humboldt County has long asked Caltrans not to spray state highways in the county, so a no-spray statement may fully answer it. Not submitted. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Caltrans GovQA portal about 1:46 PM PT (county field Humboldt; record type Highway Maintenance Logs). Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "stanislaus-pw-roadside",
@@ -1196,12 +1196,12 @@
       "program": "Roadside herbicide application records, 2020-present",
       "channel": "email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Unsent Gmail draft in the spraymapca inbox, draft ID r-3557739754791813630, to the department inbox (listed on https://www.stancounty.com/publicworks/bid-results.shtm). Copy: records-requests/outbox/2026-12-04-partner-counties/06-stanislaus-public-works.txt. No countywide online records portal found. Public Works annual report lists weed spraying among Roads Team activities; the county IPM policy covers rights-of-way. Not sent. 10-day follow-up due 10 days after sending."
+      "notes": "Unsent Gmail draft in the spraymapca inbox, draft ID r-3557739754791813630, to the department inbox (listed on https://www.stancounty.com/publicworks/bid-results.shtm). Copy: records-requests/outbox/2026-12-04-partner-counties/06-stanislaus-public-works.txt. No countywide online records portal found. Public Works annual report lists weed spraying among Roads Team activities; the county IPM policy covers rights-of-way. Not sent. 10-day follow-up due 10 days after sending. 2026-12-04: sent by email from the spraymapca inbox about 1:42 PM PT. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "caltrans-d10",
@@ -1209,13 +1209,13 @@
       "county": "Stanislaus",
       "program": "Roadside herbicide application records on state highways in Stanislaus County, 2020-present",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R056700-120426",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/07-caltrans-d10-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 10 in the request. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 10 chemical usage of 31,334 lb active ingredient. Not submitted. 10-day follow-up due 10 days after sending."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/07-caltrans-d10-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 10 in the request. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 10 chemical usage of 31,334 lb active ingredient. Not submitted. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Caltrans GovQA portal about 1:48 PM PT (county field Stanislaus). Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "tid-canal-herbicide",
@@ -1224,12 +1224,12 @@
       "program": "Canal, lateral and drain herbicide application records, 2020-present",
       "channel": "email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Unsent Gmail draft in the spraymapca inbox, draft ID r3645800276107584687, to the district records email listed on https://www.tid.org/news-resources/public-records-request/ (the page also offers an online form). Copy: records-requests/outbox/2026-12-04-partner-counties/08-turlock-irrigation-district.txt. TID 2025 Agricultural Water Management Plan reports aquatic herbicide applications (Magnacide-H, endothall) and glyphosate and imazamox for emergent weeds. Not sent. 10-day follow-up due 10 days after sending."
+      "notes": "Unsent Gmail draft in the spraymapca inbox, draft ID r3645800276107584687, to the district records email listed on https://www.tid.org/news-resources/public-records-request/ (the page also offers an online form). Copy: records-requests/outbox/2026-12-04-partner-counties/08-turlock-irrigation-district.txt. TID 2025 Agricultural Water Management Plan reports aquatic herbicide applications (Magnacide-H, endothall) and glyphosate and imazamox for emergent weeds. Not sent. 10-day follow-up due 10 days after sending. 2026-12-04: sent by email from the spraymapca inbox about 1:42 PM PT. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "mid-canal-herbicide",
@@ -1238,12 +1238,12 @@
       "program": "Canal, lateral and drain herbicide application records, 2020-present",
       "channel": "online public-records form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/09-modesto-irrigation-district-form.txt. Official channel is the district's online Public Records Act Request Form (https://www.mid.org/about-us/public-records-request/), its preferred method; no records email is published. CEQAnet SCH 2003122081 describes MID's aquatic pesticide application program, run since 1978. Not submitted. 10-day follow-up due 10 days after sending."
+      "notes": "Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/09-modesto-irrigation-district-form.txt. Official channel is the district's online Public Records Act Request Form (https://www.mid.org/about-us/public-records-request/), its preferred method; no records email is published. CEQAnet SCH 2003122081 describes MID's aquatic pesticide application program, run since 1978. Not submitted. 10-day follow-up due 10 days after sending. 2026-12-04: submitted through the district web form (https://www.mid.org/about-us/public-records-request/) about 1:44 PM PT; the form confirmed receipt but gives no request number; the district says it responds within 10 calendar days. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "caltrans-d6",
@@ -1251,13 +1251,13 @@
       "county": "Fresno / Kern",
       "program": "Roadside herbicide application records on state highways in Fresno and Kern counties, 2020-present",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R056698-120426",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/10-caltrans-d6-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 6 in the request. One request covers both Fresno and Kern counties. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 6 chemical usage of 27,060 lb active ingredient. Not submitted. 10-day follow-up due 10 days after sending."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/10-caltrans-d6-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 6 in the request. One request covers both Fresno and Kern counties. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 6 chemical usage of 27,060 lb active ingredient. Not submitted. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Caltrans GovQA portal about 1:47 PM PT (county field Fresno, since the form allows one county; the request text covers Fresno and Kern). Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "fid-canal-herbicide",
@@ -1266,12 +1266,12 @@
       "program": "Canal, lateral and basin herbicide application records, 2020-present",
       "channel": "email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Unsent Gmail draft in the spraymapca inbox, draft ID r5355051564993925231, to the district general inbox listed on https://www.fresnoirrigation.com/contact. Copy: records-requests/outbox/2026-12-04-partner-counties/11-fresno-irrigation-district.txt. CEQAnet SCH 2013091020 describes FID's use of aquatic herbicides containing acrolein and/or copper in canals, laterals, and regulation and recharge basins. Not sent. 10-day follow-up due 10 days after sending."
+      "notes": "Unsent Gmail draft in the spraymapca inbox, draft ID r5355051564993925231, to the district general inbox listed on https://www.fresnoirrigation.com/contact. Copy: records-requests/outbox/2026-12-04-partner-counties/11-fresno-irrigation-district.txt. CEQAnet SCH 2013091020 describes FID's use of aquatic herbicides containing acrolein and/or copper in canals, laterals, and regulation and recharge basins. Not sent. 10-day follow-up due 10 days after sending. 2026-12-04: sent by email from the spraymapca inbox about 1:42 PM PT. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "caltrans-d9",
@@ -1279,13 +1279,13 @@
       "county": "Kern (eastern)",
       "program": "Roadside herbicide application records on state highways in eastern Kern County, 2020-present",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R056699-120426",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/12-caltrans-d9-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 9 in the request. District 9 covers eastern Kern County. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 9 chemical usage of 1,635 lb active ingredient. Not submitted. 10-day follow-up due 10 days after sending."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/12-caltrans-d9-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 9 in the request. District 9 covers eastern Kern County. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 9 chemical usage of 1,635 lb active ingredient. Not submitted. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Caltrans GovQA portal about 1:48 PM PT (county field Kern). Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     },
     {
       "id": "kcwa-canal-herbicide",
@@ -1294,12 +1294,12 @@
       "program": "Cross Valley Canal and agency facility herbicide application records, 2020-present",
       "channel": "email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Unsent Gmail draft in the spraymapca inbox, draft ID r4065256696159116359, to the agency general inbox listed on https://www.kcwa.com/contact/. Copy: records-requests/outbox/2026-12-04-partner-counties/13-kern-county-water-agency.txt. A 2026 agency board packet lists post-emergent herbicide applications among Cross Valley Canal operations and maintenance activities. Not sent. 10-day follow-up due 10 days after sending."
+      "notes": "Unsent Gmail draft in the spraymapca inbox, draft ID r4065256696159116359, to the agency general inbox listed on https://www.kcwa.com/contact/. Copy: records-requests/outbox/2026-12-04-partner-counties/13-kern-county-water-agency.txt. A 2026 agency board packet lists post-emergent herbicide applications among Cross Valley Canal operations and maintenance activities. Not sent. 10-day follow-up due 10 days after sending. 2026-12-04: sent by email from the spraymapca inbox about 1:42 PM PT. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
     }
   ]
 }
