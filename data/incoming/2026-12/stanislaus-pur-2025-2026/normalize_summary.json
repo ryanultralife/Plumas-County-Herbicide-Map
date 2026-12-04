@@ -1,0 +1,20 @@
+{
+ "2025": {
+  "source_rows": 140817,
+  "rows": 139395,
+  "with_section": 139395,
+  "no_date": 0,
+  "excluded_rejected": 1333,
+  "excluded_draft": 89,
+  "lbs": 4847317.7
+ },
+ "2026": {
+  "source_rows": 124910,
+  "rows": 122984,
+  "with_section": 122984,
+  "no_date": 0,
+  "excluded_rejected": 1655,
+  "excluded_draft": 271,
+  "lbs": 4150861.4
+ }
+}
