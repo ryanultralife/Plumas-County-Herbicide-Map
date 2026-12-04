@@ -728,6 +728,20 @@
       "notes": "Loaded with build/ingest_pur_statewide.py, one row per application (largest-AI collapse), ON CONFLICT (app_id) DO NOTHING. 99.1% of the Northern-Sierra 2023 rows already existed from the CPRA extract and were correctly skipped; 723 were new. Re-check for pur2024.zip on each monthly run. [tracker note 2026-12-04] Checked the CDPR archive (https://files.cdpr.ca.gov/pub/outgoing/pur_archives/): pur2023.zip is published and downloadable (HTTP 200, 259,617,346 bytes, file dated 2025-11-21), so status ingested and channel published stand. The archive also lists pur2024.zip (285,219,705 bytes, posted 2026-11-09); the earlier effect text saying CDPR had not published 2024 was out of date and is corrected."
     },
     {
+      "id": "dpr-pur-2024",
+      "agency": "CA Dept of Pesticide Regulation (DPR)",
+      "county": "Statewide",
+      "program": "PUR year 2024",
+      "channel": "published",
+      "ref": null,
+      "sent": null,
+      "status": "ingested",
+      "received": "2026-11",
+      "outcome": "Statewide PUR 2024 (pur2024.zip, all 58 counties) published by CDPR as a free download on 2026-11-09 (285,219,705 bytes)",
+      "effect": "Loaded 2026-12-04: +3,881,280 applications for the 48 counties that had no 2024 rows (3,192,847 on the map), so 2024 now covers every county. Butte, Tehama, Lassen, Plumas and Sierra 2024 were already in from CPRA #26-637; Placer, El Dorado, Nevada and Alpine from PR #36; Alameda 2024 stays on the county's own export (request alameda-26-763).",
+      "notes": "pur2024.zip ships PUR2024.txt at product-line grain plus lookup tables instead of the udc files of earlier years; AI pounds rebuilt from PROD_CHEM percentages (checked against the udc-format Stanislaus file: every pound value matches). Reproducer: data/incoming/2026-12/pur2024-statewide/. ON CONFLICT (app_id) DO NOTHING. 2026-12-04: the rest of the 2024 archive (48 counties, 3,881,280 rows) loaded; see tracker row dpr-pur-2024. This request now covers only 2025 and 2026."
+    },
+    {
       "id": "dpr-pur-2024-2025",
       "agency": "CA Dept of Pesticide Regulation (DPR)",
       "county": "Statewide (58 counties)",

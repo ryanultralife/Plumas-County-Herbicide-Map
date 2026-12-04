@@ -1,0 +1,247 @@
+{
+ "Alameda": {
+  "rows": 31173,
+  "with_section": 6765,
+  "lbs": 303250.0
+ },
+ "Amador": {
+  "rows": 5871,
+  "with_section": 2847,
+  "lbs": 68392.7
+ },
+ "Calaveras": {
+  "rows": 4704,
+  "with_section": 1644,
+  "lbs": 55518.4
+ },
+ "Colusa": {
+  "rows": 49176,
+  "with_section": 46537,
+  "lbs": 1927718.0
+ },
+ "Contra Costa": {
+  "rows": 36360,
+  "with_section": 12894,
+  "lbs": 529134.4
+ },
+ "Del Norte": {
+  "rows": 2999,
+  "with_section": 2351,
+  "lbs": 132245.3
+ },
+ "Fresno": {
+  "rows": 353466,
+  "with_section": 330135,
+  "lbs": 22542122.9
+ },
+ "Glenn": {
+  "rows": 47759,
+  "with_section": 45020,
+  "lbs": 1817443.0
+ },
+ "Humboldt": {
+  "rows": 5291,
+  "with_section": 3720,
+  "lbs": 24092.7
+ },
+ "Imperial": {
+  "rows": 87975,
+  "with_section": 84314,
+  "lbs": 3465425.7
+ },
+ "Inyo": {
+  "rows": 758,
+  "with_section": 31,
+  "lbs": 5322.1
+ },
+ "Kern": {
+  "rows": 220876,
+  "with_section": 203588,
+  "lbs": 21071860.8
+ },
+ "Kings": {
+  "rows": 87954,
+  "with_section": 81197,
+  "lbs": 5702441.1
+ },
+ "Lake": {
+  "rows": 9933,
+  "with_section": 7663,
+  "lbs": 566519.6
+ },
+ "Los Angeles": {
+  "rows": 121688,
+  "with_section": 8634,
+  "lbs": 1985303.3
+ },
+ "Madera": {
+  "rows": 101299,
+  "with_section": 93019,
+  "lbs": 6402941.9
+ },
+ "Marin": {
+  "rows": 9776,
+  "with_section": 815,
+  "lbs": 80463.5
+ },
+ "Mariposa": {
+  "rows": 1545,
+  "with_section": 99,
+  "lbs": 6001.8
+ },
+ "Mendocino": {
+  "rows": 12995,
+  "with_section": 10489,
+  "lbs": 2301442.2
+ },
+ "Merced": {
+  "rows": 118921,
+  "with_section": 109003,
+  "lbs": 6642939.5
+ },
+ "Modoc": {
+  "rows": 4353,
+  "with_section": 3813,
+  "lbs": 96384.6
+ },
+ "Mono": {
+  "rows": 535,
+  "with_section": 125,
+  "lbs": 5964.0
+ },
+ "Monterey": {
+  "rows": 599186,
+  "with_section": 588543,
+  "lbs": 7675845.1
+ },
+ "Napa": {
+  "rows": 57564,
+  "with_section": 49311,
+  "lbs": 1216809.5
+ },
+ "Orange": {
+  "rows": 60743,
+  "with_section": 4472,
+  "lbs": 796254.7
+ },
+ "Riverside": {
+  "rows": 143181,
+  "with_section": 90936,
+  "lbs": 2749979.3
+ },
+ "Sacramento": {
+  "rows": 64355,
+  "with_section": 36168,
+  "lbs": 4211425.7
+ },
+ "San Benito": {
+  "rows": 52358,
+  "with_section": 49449,
+  "lbs": 521691.2
+ },
+ "San Bernardino": {
+  "rows": 44933,
+  "with_section": 6107,
+  "lbs": 610591.5
+ },
+ "San Diego": {
+  "rows": 141068,
+  "with_section": 88670,
+  "lbs": 1206993.6
+ },
+ "San Francisco": {
+  "rows": 11086,
+  "with_section": 582,
+  "lbs": 29861.7
+ },
+ "San Joaquin": {
+  "rows": 186583,
+  "with_section": 167643,
+  "lbs": 9977202.1
+ },
+ "San Luis Obispo": {
+  "rows": 92500,
+  "with_section": 82433,
+  "lbs": 2582402.5
+ },
+ "San Mateo": {
+  "rows": 19245,
+  "with_section": 3501,
+  "lbs": 181826.6
+ },
+ "Santa Barbara": {
+  "rows": 168217,
+  "with_section": 156218,
+  "lbs": 5028808.8
+ },
+ "Santa Clara": {
+  "rows": 60968,
+  "with_section": 34279,
+  "lbs": 706710.9
+ },
+ "Santa Cruz": {
+  "rows": 43084,
+  "with_section": 37587,
+  "lbs": 1263575.7
+ },
+ "Shasta": {
+  "rows": 9763,
+  "with_section": 4500,
+  "lbs": 192125.1
+ },
+ "Siskiyou": {
+  "rows": 8508,
+  "with_section": 7277,
+  "lbs": 1001132.8
+ },
+ "Solano": {
+  "rows": 37740,
+  "with_section": 24697,
+  "lbs": 1069945.7
+ },
+ "Sonoma": {
+  "rows": 93239,
+  "with_section": 81698,
+  "lbs": 2224306.9
+ },
+ "Stanislaus": {
+  "rows": 142229,
+  "with_section": 127247,
+  "lbs": 5294352.7
+ },
+ "Sutter": {
+  "rows": 43858,
+  "with_section": 37871,
+  "lbs": 1996793.1
+ },
+ "Trinity": {
+  "rows": 1289,
+  "with_section": 1031,
+  "lbs": 20174.8
+ },
+ "Tulare": {
+  "rows": 311015,
+  "with_section": 298593,
+  "lbs": 13522492.1
+ },
+ "Tuolumne": {
+  "rows": 3941,
+  "with_section": 1058,
+  "lbs": 43939.6
+ },
+ "Ventura": {
+  "rows": 124558,
+  "with_section": 106109,
+  "lbs": 5807361.3
+ },
+ "Yolo": {
+  "rows": 55840,
+  "with_section": 43776,
+  "lbs": 3117944.4
+ },
+ "Yuba": {
+  "rows": 19995,
+  "with_section": 15153,
+  "lbs": 742761.7
+ }
+}
