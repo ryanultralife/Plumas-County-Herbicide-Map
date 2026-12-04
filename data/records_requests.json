@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "about": "Public-records paper trail for SprayMap California. One row per request to a public agency: what we asked, when, what came back, and whether it is on the site yet. Agencies are named at office level; individual staff are not published. Dates are day-precise where confirmed from the spraymapca inbox, month-precise (YYYY-MM) where reconstructed. 'sent'/'acknowledged' rows with no reply after 30 days are shown as follow-up due. Maintained by the monthly data-asks task; humans commit.",
   "status_legend": {
     "drafted": "letter written, not yet sent",
@@ -249,49 +249,49 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "County requires its own PRA form; form completed 2026-08-06, must be emailed to the county's records inbox."
+      "notes": "County requires its own PRA form. Email request sent 2026-08-03 to the Agricultural Commissioner. The office replied the same day with the county form and asked that the completed form be forwarded to the Pesticide Use Enforcement inbox (PUE@SolanoCounty.gov) for fulfillment. A 2026-08-07 reply said the form would be completed and forwarded. The county directory (https://www.solanocounty.gov/county-directory-contacts) lists that same Pesticide Use Enforcement inbox, and the Department of Agriculture forms page lists a Public Records Request Form. The tracker previously noted a form completed 2026-08-06, but no completed form is in committed files, and Sent mail has no message to that inbox. 2026-12-04: the form was not emailed, because the completed form is missing from the repository."
     },
     {
       "id": "san-luis-obispo",
       "agency": "San Luis Obispo County Agriculture/Weights & Measures",
       "county": "San Luis Obispo",
       "program": "Operator names",
-      "channel": "web form",
+      "channel": "email (department form)",
       "ref": null,
       "sent": "2026-08-03",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "County requires submission through its website form."
+      "notes": "Email request sent 2026-08-03 to the Agricultural Commissioner (agcommslo@co.slo.ca.us). The office replied the same day asking that the county's public-records form be completed and emailed back to that address. A 2026-08-07 reply said the form would be completed. 2026-12-04: no second email was sent, because Sent mail already includes the 2026-08-03 request to that address. The Agriculture Request for Public Information page offers a PDF form and email to the Agricultural Commissioner, not an online filing portal. The completed form is not in this repository."
     },
     {
       "id": "ventura",
       "agency": "Ventura County Agriculture/Weights & Measures",
       "county": "Ventura",
       "program": "Operator names",
-      "channel": "portal",
-      "ref": null,
-      "sent": "2026-08-03",
-      "status": "awaiting_us",
+      "channel": "NextRequest portal",
+      "ref": "#26-5467",
+      "sent": "2026-12-04",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "County requires its public-records portal."
+      "notes": "Email request sent 2026-08-03; the county requires its public-records portal. Filed through the Ventura County NextRequest portal on 2026-12-04 (about 8:51 AM PT) as request #26-5467 (https://ventura.nextrequest.com/requests/26-5467). 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
     },
     {
       "id": "san-benito",
       "agency": "San Benito County Agricultural Commissioner",
       "county": "San Benito",
       "program": "Operator names",
-      "channel": "portal",
-      "ref": null,
-      "sent": "2026-08-03",
-      "status": "awaiting_us",
+      "channel": "NextRequest portal",
+      "ref": "#26-661",
+      "sent": "2026-12-04",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Directed to a NextRequest portal."
+      "notes": "Email request sent 2026-08-03; the county directed the request to a NextRequest portal. Filed through the San Benito County NextRequest portal on 2026-12-04 (about 8:52 AM PT) as request #26-661 (https://sanbenitocounty-ca.nextrequest.com/requests/26-661). 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
     },
     {
       "id": "los-angeles",
@@ -425,13 +425,13 @@
       "county": "Yuba",
       "program": "Operator names",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "#26-894",
+      "sent": "2026-12-04",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Letter written 2026-08-04; recipient address still to verify. 2026-09-23: the Agricultural Commissioner's page routes Public Records Act requests to yubacountyca.nextrequest.com and shows no department email, so the request is a portal submission; text drafted as a [PORTAL] note in Gmail Drafts (outbox/2026-09-23/08). 183 of 969 Yuba IDs are already named via Sutter's permit layer."
+      "notes": "Letter written 2026-08-04; recipient address still to verify. 2026-09-23: the Agricultural Commissioner's page routes Public Records Act requests to yubacountyca.nextrequest.com and shows no department email, so the request is a portal submission; text drafted as a [PORTAL] note in Gmail Drafts (outbox/2026-09-23/08). 183 of 969 Yuba IDs are already named via Sutter's permit layer. Filed as a guest through the Yuba County NextRequest portal on 2026-12-04 (about 8:45 AM PT) as request #26-894 (https://yubacountyca.nextrequest.com/requests/26-894). 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
     },
     {
       "id": "mendocino",
@@ -621,13 +621,13 @@
       "county": "Plumas / Lassen / Sierra",
       "program": "Pesticide Use Proposals + application records (FOIA)",
       "channel": "FOIA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "FOIA.gov 3374501",
+      "sent": "2026-12-04",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "FOIA text drafted 2026-09-05 (records-requests/outbox/new-agencies-2026-09/04). BLM takes FOIA electronically only, so this is a portal submission, not an email; not yet submitted."
+      "notes": "FOIA text drafted 2026-09-05 (records-requests/outbox/new-agencies-2026-09/04). BLM takes FOIA electronically only, so this is a portal submission, not an email. Submitted through FOIA.gov on 2026-12-04, addressed to the California State Office and routed to BLM FOIA. FOIA.gov confirmation 3374501, which is not the agency tracking number; BLM sends its own receipt later. Fee waiver requested; $25 cost limit. Federal FOIA 20-business-day response due 2027-01-05. No records produced yet."
     },
     {
       "id": "usfs-r5-foia",
@@ -676,14 +676,14 @@
       "agency": "CAL FIRE",
       "county": "Plumas",
       "program": "Forest-management unit costs (PRA)",
-      "channel": "GovQA portal or mail",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "channel": "GovQA portal",
+      "ref": "R029064-120426",
+      "sent": "2026-12-04",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-08.  Channel corrected 2026-12-03: CAL FIRE public-records guidelines direct requests to the CAL FIRE Public Records Center GovQA portal (https://calfire.govqa.us/) or by mail to the CAL FIRE Legal Office, not email."
+      "notes": "Drafted 2026-08. Channel corrected 2026-12-03: CAL FIRE public-records guidelines direct requests to the CAL FIRE Public Records Center GovQA portal (https://calfire.govqa.us/) or by mail to the CAL FIRE Legal Office, not email. Filed through the GovQA portal on 2026-12-04 (about 8:49 AM PT) as R029064-120426. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
     },
     {
       "id": "calfire-forest-health-grants",
@@ -691,13 +691,13 @@
       "county": "Plumas / Lassen",
       "program": "Forest Health grant records - four Dixie Fire reforestation grants: agreements, GHG Benefits Calculator inputs (site-prep vs herbicide acres), treated-unit maps",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R029065-120426",
+      "sent": "2026-12-04",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-14 (records-requests/outbox/carbon-2026-09/01). CAL FIRE accepts PRA requests only through its GovQA portal or by mail, so this is a portal submission; not yet submitted. Follows the carbon-angle memo: the state calculator debits understory carbon only against site-preparation acres, so the question is what each grantee entered."
+      "notes": "Drafted 2026-09-14 (records-requests/outbox/carbon-2026-09/01). CAL FIRE accepts PRA requests only through its GovQA portal or by mail, so this is a portal submission. Filed through the GovQA portal on 2026-12-04 (about 8:50 AM PT) as R029065-120426. Follows the carbon-angle memo: the state calculator debits understory carbon only against site-preparation acres, so the question is what each grantee entered. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
     },
     {
       "id": "carb-offsets-cci",
