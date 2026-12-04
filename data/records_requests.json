@@ -245,11 +245,11 @@
       "channel": "email (county form)",
       "ref": null,
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "County requires its own PRA form. Email request sent 2026-08-03 to the Agricultural Commissioner. The office replied the same day with the county form and asked that the completed form be forwarded to the Pesticide Use Enforcement inbox (PUE@SolanoCounty.gov) for fulfillment. A 2026-08-07 reply said the form would be completed and forwarded. 2026-12-04: the Department of Agriculture Public Records Request Form was completed (requester SprayMap California; signature line typed \"SprayMap California\") and emailed from the spraymapca inbox to PUE@SolanoCounty.gov, copying the Agricultural Commissioner (about 8:59 AM PT), with the request letter as the body. The form does not require a handwritten or wet signature, notarization, or an ID number. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
+      "notes": "County requires its own PRA form. Email request sent 2026-08-03 to the Agricultural Commissioner. The office replied the same day with the county form and asked that the completed form be forwarded to the Pesticide Use Enforcement inbox (PUE@SolanoCounty.gov) for fulfillment. A 2026-08-07 reply said the form would be completed and forwarded. 2026-12-04: the Department of Agriculture Public Records Request Form was completed (requester SprayMap California; signature line typed \"SprayMap California\") and emailed from the spraymapca inbox to PUE@SolanoCounty.gov, copying the Agricultural Commissioner (about 8:59 AM PT), with the request letter as the body. The form does not require a handwritten or wet signature, notarization, or an ID number. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet. 2026-12-04: acknowledged 2026-12-04; the agency expects 1-2 weeks to fulfill. No records produced yet."
     },
     {
       "id": "san-luis-obispo",
@@ -259,11 +259,11 @@
       "channel": "email (county form)",
       "ref": null,
       "sent": "2026-12-04",
-      "status": "sent",
-      "received": null,
-      "outcome": null,
+      "status": "delivered",
+      "received": "2026-12-04",
+      "outcome": "Quarterly Active Permit, Site and Commodity reports (zip); the Q4 report of each year is the most complete. 2020 not available (county keeps records 5 years). No fee.",
       "effect": null,
-      "notes": "Email request sent 2026-08-03 to the Agricultural Commissioner (agcommslo@co.slo.ca.us). The office replied the same day asking that the county's public-records form be completed and emailed back to that address. A 2026-08-07 reply said the form would be completed. 2026-12-04: the county's Request for Public Information form was completed (requester SprayMap California; electronic delivery) and emailed from the spraymapca inbox as a reply on the existing thread to the Agricultural Commissioner (about 8:59 AM PT), with the request letter as the body. The form has no signature line and does not require a handwritten signature, notarization, or an ID number. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
+      "notes": "Email request sent 2026-08-03 to the Agricultural Commissioner (agcommslo@co.slo.ca.us). The office replied the same day asking that the county's public-records form be completed and emailed back to that address. A 2026-08-07 reply said the form would be completed. 2026-12-04: the county's Request for Public Information form was completed (requester SprayMap California; electronic delivery) and emailed from the spraymapca inbox as a reply on the existing thread to the Agricultural Commissioner (about 8:59 AM PT), with the request letter as the body. The form has no signature line and does not require a handwritten signature, notarization, or an ID number. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet. 2026-12-04: the county Agriculture/Weights & Measures office delivered the records the same day by email as quarterly Active Permit, Site and Commodity reports (zip). The office says the Q4 report for each year has the most complete data, offered additional quarters on request, and says 2020 is unavailable because records are kept only 5 years (it pointed to DPR's CalPIP portal for older pesticide use data). Thank-you reply drafted (records-requests/outbox/2026-12-04/02-slo-thanks.txt). Not yet loaded into the site."
     },
     {
       "id": "ventura",
@@ -621,13 +621,13 @@
       "county": "Plumas / Lassen / Sierra",
       "program": "Pesticide Use Proposals + application records (FOIA)",
       "channel": "FOIA portal",
-      "ref": "FOIA.gov 3374501",
+      "ref": "DOI-2027-002519",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "FOIA text drafted 2026-09-05 (records-requests/outbox/new-agencies-2026-09/04). BLM takes FOIA electronically only, so this is a portal submission, not an email. Submitted through FOIA.gov on 2026-12-04, addressed to the California State Office and routed to BLM FOIA. FOIA.gov confirmation 3374501, which is not the agency tracking number; BLM sends its own receipt later. Fee waiver requested; $25 cost limit. Federal FOIA 20-business-day response due 2027-01-05. No records produced yet."
+      "notes": "FOIA text drafted 2026-09-05 (records-requests/outbox/new-agencies-2026-09/04). BLM takes FOIA electronically only, so this is a portal submission, not an email. Submitted through FOIA.gov on 2026-12-04, addressed to the California State Office and routed to BLM FOIA. FOIA.gov confirmation 3374501, which is not the agency tracking number; BLM sends its own receipt later. Fee waiver requested; $25 cost limit. Federal FOIA 20-business-day response due 2027-01-05. No records produced yet. 2026-12-04: DOI FOIA office confirmed receipt of the request and assigned control number DOI-2027-002519 (the agency tracking number)."
     },
     {
       "id": "usfs-r5-foia",
@@ -831,13 +831,13 @@
       "county": "Placer / El Dorado / Alpine / Nevada",
       "program": "Water monitoring",
       "channel": "email (RB6S-PRA@waterboards.ca.gov)",
-      "ref": null,
+      "ref": "PRA 261122",
       "sent": "2026-11-28",
-      "status": "sent",
+      "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-23 (records-requests/outbox/2026-09-23-tahoe-water/01). Tahoe basin, Truckee, Carson and Walker watersheds: any herbicide analyte in surface/lake/groundwater monitoring, Tahoe Keys aquatic-herbicide test monitoring, aquatic-weed permit notices. Recipient from the Board's public-records page. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08."
+      "notes": "Drafted 2026-09-23 (records-requests/outbox/2026-09-23-tahoe-water/01). Tahoe basin, Truckee, Carson and Walker watersheds: any herbicide analyte in surface/lake/groundwater monitoring, Tahoe Keys aquatic-herbicide test monitoring, aquatic-weed permit notices. Recipient from the Board's public-records page. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08. 2026-12-04: Board staff acknowledged under PRA 261122 and asked us to clarify item d) (ambient/SWAMP stations and analytes): whether it covers other programs (SPoT, bioassessment, HAB, bacteria) and whether it means routine stations only or also as-needed stations, including outside entities' data the Board holds. In-thread reply drafted (records-requests/outbox/2026-12-04/01-lahontan-clarify-item-d.txt): all ambient/SWAMP stations in the named watersheds, other programs included, routine and as-needed, including outside entities' data; links to CEDEN/GeoTracker would fully satisfy item d). Awaiting our reply to go out; status will return to acknowledged after it is sent."
     },
     {
       "id": "tahoe-water-suppliers",
@@ -1001,11 +1001,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-12-01",
-      "status": "sent",
-      "received": null,
-      "outcome": null,
+      "status": "acknowledged",
+      "received": "2026-12-04",
+      "outcome": "Informal reply: no county herbicide spraying, and no contractor spraying, in the Tahoe or Truckee area. No records produced.",
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. Asks for roadside spray logs, monthly PUR to the Agricultural Commissioner, vegetation-management policy, and contracts, with emphasis on Tahoe basin and Truckee roads. Copy: records-requests/outbox/2026-12-01-tahoe/06-placer-public-works.txt. 10-day follow-up due 2026-12-11."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. Asks for roadside spray logs, monthly PUR to the Agricultural Commissioner, vegetation-management policy, and contracts, with emphasis on Tahoe basin and Truckee roads. Copy: records-requests/outbox/2026-12-01-tahoe/06-placer-public-works.txt. 10-day follow-up due 2026-12-11. 2026-12-04: the Public Works Road Maintenance Division replied (forwarding our request) that Placer County does not spray herbicide in Tahoe and has no contractor doing herbicide spraying of vegetation in the Tahoe or Truckee area. No records were produced and no question was asked; the reply does not address county areas outside Tahoe/Truckee or items 2-4 (reports, policy, contracts). Status stays open until a formal determination arrives."
     },
     {
       "id": "eldorado-dot-roadside",
@@ -1057,11 +1057,11 @@
       "channel": "GovQA portal",
       "ref": "R056671-120326",
       "sent": "2026-12-03",
-      "status": "acknowledged",
-      "received": null,
-      "outcome": null,
+      "status": "refused",
+      "received": "2026-12-04",
+      "outcome": "No responsive records; District 3 states it does not spray any pesticides in the Tahoe Basin.",
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/10-caltrans-d3-portal.txt. Filed through the Caltrans GovQA portal (https://caltrans.mycusthelp.com/) on 2026-12-03; the portal assigned reference R056671-120326. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet. Distinct from caltrans-d2, which covers Plumas, Lassen and Sierra."
+      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/10-caltrans-d3-portal.txt. Filed through the Caltrans GovQA portal (https://caltrans.mycusthelp.com/) on 2026-12-03; the portal assigned reference R056671-120326. 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet. Distinct from caltrans-d2, which covers Plumas, Lassen and Sierra. 2026-12-04: the District's Public Information Officer replied through the portal that there are no records responsive to the request and that Caltrans does not spray any pesticides in the Tahoe Basin. No clarification was requested. Recorded as a no-records response."
     },
     {
       "id": "trpa",
