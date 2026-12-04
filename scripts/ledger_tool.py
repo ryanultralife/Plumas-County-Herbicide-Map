@@ -28,7 +28,7 @@ USAGE
 
   # add logged hours  (value = hours x rate is computed in the app)
   python scripts/ledger_tool.py add-hours --date 2026-08-03 \
-      --person "R. Vukich" --task "Map updates" --role Operations \
+      --person "mapper" --task "Map updates" --role Operations \
       --hours 4 --rate 50 --approved-by "Board 7/28" \
       --src data/receipts/2026-08-05-timesheet.pdf --src-label "Timesheet"
 

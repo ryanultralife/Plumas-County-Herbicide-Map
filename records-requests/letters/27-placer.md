@@ -1,13 +1,13 @@
 # Public Records Act request — Placer County Agricultural Commissioner
 
-**To:** Josh Huntsinger, Placer County Agricultural Commissioner / Sealer of Weights & Measures
+**To:** Placer County Agricultural Commissioner / Sealer of Weights & Measures
 **Send to:** PlacerAg@placer.ca.gov
 **Records method:** Email the Agriculture Department (Placer has no single countywide PRA portal for Ag records)
-**From:** Taylor Durgan, Executive Director, Plumas Grassroots Collective / SprayMap California <spraymapca@gmail.com>
+**From:** SprayMap California <spraymapca@gmail.com>
 **Date:** September 19, 2026
 **Re:** California Public Records Act request — pesticide permit holder names (Placer county code 31)
 
-Dear Commissioner Huntsinger,
+Dear Commissioner,
 
 Under the California Public Records Act (Gov. Code § 7920.000 *et seq.*), I request
 copies of the following public records held by your office:
@@ -39,8 +39,6 @@ cite the specific exemption.
 
 Thank you,
 
-Taylor Durgan
-Executive Director, Plumas Grassroots Collective
 SprayMap California
 spraymapca@gmail.com · https://www.spraymapca.org/
 

@@ -1,7 +1,7 @@
 # Public Records Act request — Tehama County Agricultural Commissioner
 
 **To:** Tehama County Agricultural Commissioner / Sealer of Weights & Measures
-**Send to:** tmoss@tehama.gov  ·  records method: Email to the Agricultural Commissioner  ·  source: CDFA commissioner directory
+**Send to:** [Agricultural Commissioner]  ·  records method: Email to the Agricultural Commissioner  ·  source: CDFA commissioner directory
 
 **From:** SprayMap California — public pesticide-transparency project <spraymapca@gmail.com>
 **Date:** August 2, 2026

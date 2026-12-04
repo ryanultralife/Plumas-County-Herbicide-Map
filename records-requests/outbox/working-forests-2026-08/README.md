@@ -6,11 +6,11 @@
 
 ## Why not Gmail MCP
 
-Grok/Gmail MCP is bound to **`ryan@mechanical-battery.com`**. FOIA/PRA must go from **spraymapca@gmail.com**.
+Grok/Gmail MCP is bound to **`[personal mailbox]`**. FOIA/PRA must go from **spraymapca@gmail.com**.
 
 ## Chrome procedure (Claude-in-Chrome)
 
-1. Open **https://mail.google.com/mail/u/1/** (u/0 is often ryanvukich; **verify tab title / avatar shows spraymapca**).
+1. Open **https://mail.google.com/mail/u/1/** (u/0 may be a personal account; **verify tab title / avatar shows spraymapca**).
 2. If frozen: reload the tab before each compose.
 3. Use **inline Compose** (not `?view=cm`).
 4. For each file below: To, Subject, body → **Save draft** (close compose or wait for “Draft saved”).

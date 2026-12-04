@@ -30,7 +30,7 @@ CONTACTS = {
  "Riverside":     {"email":"agdept@rivco.org",            "method":"Email, or county NextRequest portal https://riversidecountyca.nextrequest.com/",   "source":"CDFA directory + rivcoawm.org"},
  "Madera":        {"email":"MaderaPUE@maderacounty.com",  "method":"Email the Pesticide Use Enforcement division (no portal). Please re-confirm — county site blocks automated checks", "source":"maderacounty.com PUE pages + CalAgPermits"},
  "Imperial":      {"email":"pue@co.imperial.ca.us",       "method":"Email the Pesticide Use Enforcement division (general office: agcom@co.imperial.ca.us)", "source":"agcom.imperialcounty.org PUE page"},
- "Plumas":        {"email":"willovieira@countyofplumas.com", "method":"Email the Agricultural Commissioner (Willo Vieira) directly (no online portal)", "source":"plumascounty.us Pesticide Use Records page"},
+ "Plumas":        {"email":"[Agricultural Commissioner]", "method":"Email the Agricultural Commissioner directly (no online portal)", "source":"plumascounty.us Pesticide Use Records page"},
 }
 
 # CDPR county codes (leading 2 digits of every operator/permit ID)

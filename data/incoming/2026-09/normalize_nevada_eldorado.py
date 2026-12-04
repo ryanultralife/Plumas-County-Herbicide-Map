@@ -3,9 +3,9 @@
 
 Sources (all CalAgPermits 'Permits, Sites and Commodities' exports, sheet 'PermitSiteCommSearchResults'):
   nevada/PermitSearchResults__13_.xlsx        Nevada County Records Center C008183-092226, released 2026-09-23
-                                              (Luci Wilson, Deputy Ag Commissioner). 3,568 site rows, 2020-2026.
+                                              ([Deputy Ag Commissioner]). 3,568 site rows, 2020-2026.
   el-dorado/_P010066-092126_-_El_Dorado.xlsx  El Dorado County Public Records Center P010066-092126, released
-                                              2026-09-23 (Corrie Larsen, Assistant Ag Commissioner). 11,967 site rows.
+                                              2026-09-23 ([Assistant Ag Commissioner]). 11,967 site rows.
   el-dorado/_P010066-092126_-_Alpine.xlsx     Same request; the Alpine County (code 02) permits El Dorado issues.
                                               115 site rows.
 

@@ -6,7 +6,7 @@ Purpose: upgrade plant / herbicide / logging line items from practice bands (C) 
 **Ready-to-paste outbox (for Claude Chrome → spraymapca@gmail.com):**  
 `records-requests/outbox/working-forests-2026-08/` (README + three body files).
 
-**Gmail MCP cannot do this:** bound to `ryan@mechanical-battery.com`, not spraymapca.
+**Gmail MCP cannot do this:** bound to `[personal mailbox]`, not spraymapca.
 
 ---
 

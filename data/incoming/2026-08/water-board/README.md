@@ -2,7 +2,7 @@
 
 Public-Records-Act response from the **California Regional Water Quality Control
 Board, Central Valley Region (R5), Redding** — Nonpoint Source Unit (analyst
-**Courtney Kasich**). Delivered to spraymapca@gmail.com in several unit-by-unit
+[Region 5 records staff]). Delivered to spraymapca@gmail.com in several unit-by-unit
 emails; this folder holds the Nonpoint Source Unit's six documents (raw PDFs are
 **git-ignored** — 15 MB).
 

@@ -1,7 +1,7 @@
 # Public Records Act request — San Benito County Agricultural Commissioner
 
 **To:** San Benito County Agricultural Commissioner / Sealer of Weights & Measures
-**Send to:** kgriffin@cosb.us  ·  records method: Email to the Agricultural Commissioner  ·  source: CDFA commissioner directory
+**Send to:** [Agricultural Commissioner]  ·  records method: Email to the Agricultural Commissioner  ·  source: CDFA commissioner directory
 
 **From:** SprayMap California — public pesticide-transparency project <spraymapca@gmail.com>
 **Date:** August 2, 2026

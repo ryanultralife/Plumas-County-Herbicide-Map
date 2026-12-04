@@ -10,7 +10,7 @@ A single static **`index.html`** (Leaflet + 5 tabs) backed by **Supabase Postgre
 - **Vercel Web Analytics** is wired (first-party `<script defer src="/_vercel/insights/script.js">` + `window.va` stub, PR #2 → `4b1b12b`). ⚠️ It only collects once **Analytics is Enabled in the Vercel dashboard** — verify that.
 
 ## Backend — source of truth is Supabase, NOT git
-Connect with the DB connection string (held by Ryan, not in repo; **secret — never echo/commit**), e.g. `psql "$DBURL"`. Only the public anon key lives in `index.html` (read-only views).
+Connect with the DB connection string (held outside the repo; **secret — never echo/commit**), e.g. `psql "$DBURL"`. Only the public anon key lives in `index.html` (read-only views).
 
 | Object | State |
 |---|---|
@@ -65,7 +65,7 @@ Connect with the DB connection string (held by Ryan, not in repo; **secret — n
 - **Org rename** — Plumas Grassroots **Collective**; site says "a registered California nonprofit" and **deliberately makes no 501(c)(3) / tax-deductible claim**.
 
 ## Automation
-**`spraymap-data-asks-monthly`** (task definition held locally by Ryan, not in repo) runs the **1st of each month, 9am**. It finds coverage gaps, scans the spraymapca inbox via **Chrome** (verifying the account), and **DRAFTS** the next CPRA asks + a summary — **never sends, never mutates the DB, never ingests**. Falls back to `records-requests/outbox/`. Its July run produced the Tulare/Madera/San Joaquin deliveries. (The 4 older `scrape-*` tasks are unrelated grocery scrapers, disabled since April.)
+**`spraymap-data-asks-monthly`** (task definition held locally, not in repo) runs the **1st of each month, 9am**. It finds coverage gaps, scans the spraymapca inbox via **Chrome** (verifying the account), and **DRAFTS** the next CPRA asks + a summary — **never sends, never mutates the DB, never ingests**. Falls back to `records-requests/outbox/`. Its July run produced the Tulare/Madera/San Joaquin deliveries. (The 4 older `scrape-*` tasks are unrelated grocery scrapers, disabled since April.)
 
 ## Local files (gitignored — needed for re-loads)
 `data/raw/cpra/`: `dpr_data.csv` (108 MB, CDPR extract 2020–2024, 5 NS counties), `dpr_vukich_spraymap_26-637.xlsx`, `fresno_permits.csv`, `applications_dpr_2023_2024.csv`, `acres_backfill.csv`, the coord backups, `ns_plss_centroids.csv`. `data/incoming/2026-07/` keeps the **normalized CSVs + README + `normalize.py`** in git; the raw `.xlsx`/`.zip` are ignored.
@@ -98,7 +98,7 @@ Connect with the DB connection string (held by Ryan, not in repo; **secret — n
     only). Not site copy; publish only as an accounting-transparency piece, never a tonnage or dollar figure.
 
 ## Constraints (persist)
-DB connection string (held by Ryan, not in repo) — never commit or echo. Only the anon key in client HTML. **Never destructively mutate the shared DB; never duplicate data** (dedup by `app_id` / upsert on `operator_id`). The Transparency page stays honest — no fabricated figures, every ledger entry ties to a real receipt, and **no claim of tax-exempt status until it exists**. Sending email, submitting portals, and downloading files are **permission-gated** — prepare and ask.
+DB connection string (held outside the repo) — never commit or echo. Only the anon key in client HTML. **Never destructively mutate the shared DB; never duplicate data** (dedup by `app_id` / upsert on `operator_id`). The Transparency page stays honest — no fabricated figures, every ledger entry ties to a real receipt, and **no claim of tax-exempt status until it exists**. Sending email, submitting portals, and downloading files are **permission-gated** — prepare and ask.
 
 ## Plumas Working Forests (2026-08-02)
 - **Program docs:** `program/` (README, full program, prescription standard, economics with pass/fail tests, stakeholders, pilot, policy asks, sources).
@@ -281,17 +281,17 @@ Public Works, Sierra Valley GMD, Plumas Environmental Health, Central Valley Wat
 CSD and Caltrans D2 (all sent Sep 13, none answered); new Kings PRA (email verified) and Yuba PRA (portal
 note - Yuba routes PRAs to yubacountyca.nextrequest.com); a Region-wide USFS R5 FOIA for FS-2100-2
 proposals, annual pesticide-use reports and FACTS chemical records FY2023-2026; a second status request
-on 2026-FS-R5-05799-F; replies to Dante Gasser (Friends of Plumas Wilderness) and Willo Vieira (CAC,
-reply-all adding Kane Russell and Tracy Schohr of UCANR); close-out thanks to Nevada and El Dorado.
+on 2026-FS-R5-05799-F; replies to Friends of Plumas Wilderness and the Agricultural Commissioner
+(reply-all adding [UCANR staff]); close-out thanks to Nevada and El Dorado.
 
-Network contact list: a private CSV held by Ryan (not in repo), outside the repo on
+Network contact list: a private CSV held outside the repo on
 purpose (everything under `data/` is served by the site). Columns added, name, email, organization, role,
 lists, source, notes. The site's Join form is a mailto to spraymapca with subject "Add me to the SprayMap
 network"; each such email is appended here (first entry 2026-09-23). Meeting-notice contacts from the
 Community Perspective series are kept in the same file.
 
 ## Coordination (2026-10-20)
-Coordination notes live in this repo's issues and PRs; Ryan signs all merges and outgoing email.
+Coordination notes live in this repo's issues and PRs; the repository owner signs all merges and outgoing email.
 
 ## Since 9/23 (not yet in records_requests.json)
 Agency replies received after the last tracker update (`data/records_requests.json`, `updated: 2026-09-23`);
@@ -312,7 +312,7 @@ still marks them unsent; check the spraymapca Sent folder before updating the tr
 ## PR queue (2026-10-22)
 - **#5 is done.** Rebased as #10 and merged to `main` (`2c67373`), along with #8 (October CEDEN + DPR well-kit
   normalizers) and #9 (Water Board herbicide sampling copy correction). `data/ingest_log.json` is now on `main`.
-- **Merged 2026-10-22** (Ryan signed all): **#14** Benner Creek hexazinone trace marked QA-flagged (`efda77a`),
+- **Merged 2026-10-22** (the repository owner signed all): **#14** Benner Creek hexazinone trace marked QA-flagged (`efda77a`),
   **#7** inbox intake 2026-10-20, 10 tracker rows updated (`dd744b2`), **#11** Supabase RLS lockdown (`5e8ade9`),
   **#13** records sweep 2026-10-21, three follow-up drafts (`ffbb736`), then this refresh (#12).
   #7 supersedes the "Since 9/23" table above. Still watch: Kings needs an e-signed form, and the Central Valley R5
@@ -323,12 +323,12 @@ still marks them unsent; check the spraymapca Sent folder before updating the tr
   cover it). Needs a Supabase support ticket.
 - **Network sign-ups schema is NOT applied.** `public.network_signups` and `public.network_signup(...)` do not exist,
   so `/api/network-signup` fails and the form falls back to the pre-filled email. Apply
-  `build/network_signups_schema.sql` (Ryan holds the DB connection), then load held sign-ups with
+  `build/network_signups_schema.sql` (the DB connection is held outside the repo), then load held sign-ups with
   `build/network_signup.py --csv`.
 - **Spam / rate limit still open:** the endpoint accepts any `*.vercel.app` origin or a missing Origin header, with
   only a honeypot and no rate limit. Tighten before announcing the form.
 - **FTP files are held** (not loaded or committed) pending review.
-- Ryan signs every merge.
+- The repository owner signs every merge.
 
 ## New-data bubble (2026-09-23)
 - Floating pill above the donate bubble; follows the "Showing:" county/region. Shows the latest load for that area with a **NEW** tag while under 7 days old; tapping it lists recent loads plus the records requests still open for the area.
@@ -348,7 +348,7 @@ still marks them unsent; check the spraymapca Sent folder before updating the tr
 - **People who email in, sign up at events, or sent the old "Add me to the SprayMap network" emails:** `DBURL=... python build/network_signup.py --email x@y --name "..." --list mailing --list action --source email`, or `--csv file.csv` (email,name,lists,source,note). The monthly inbox pass should search spraymapca for subject "Add me to the SprayMap network" and import any not yet added. `--unsubscribe x@y`, `--export network.csv` for the mailing tool.
 
 ## Region 5 PRA #633 production on the map (2026-11-19)
-- Ryan asked to "load all to map". All 94 held FTP files were inventoried (`build/gen_r5_ftp_records.py`, `SRC_DIR=` the held folder;
+- A request was made to "load all to map". All 94 held FTP files were inventoried (`build/gen_r5_ftp_records.py`, `SRC_DIR=` the held folder;
   needs poppler, tesseract, pandoc, openpyxl). Only the CEDEN export has pesticide/herbicide rows (Benner Creek 2022; paraquat ND x2 2021).
   WDR files = wastewater monitoring for Plumas Eureka CSD and Whitehawk Ranch; NPS lab PDFs = metals. **No `map_agg` change, no CELLS_KEY bump.**
 - New map layers (both on by default, async-from-cache like the water-systems layer): **"Water Board sampling stations - CEDEN (Plumas)"**

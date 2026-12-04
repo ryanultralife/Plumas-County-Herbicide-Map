@@ -1,13 +1,13 @@
 # Public Records Act request — Nevada County Agricultural Commissioner
 
-**To:** Chris deNijs, Nevada County Agricultural Commissioner / Sealer of Weights & Measures
+**To:** Nevada County Agricultural Commissioner / Sealer of Weights & Measures
 **Send to:** agdept@nevadacountyca.gov
 **Records method:** Email the Agriculture Department
-**From:** Taylor Durgan, Executive Director, Plumas Grassroots Collective / SprayMap California <spraymapca@gmail.com>
+**From:** SprayMap California <spraymapca@gmail.com>
 **Date:** September 19, 2026
 **Re:** California Public Records Act request — pesticide permit holder names (Nevada county code 29)
 
-Dear Commissioner deNijs,
+Dear Commissioner,
 
 Under the California Public Records Act (Gov. Code § 7920.000 *et seq.*), I request
 copies of the following public records held by your office:
@@ -39,8 +39,6 @@ cite the specific exemption.
 
 Thank you,
 
-Taylor Durgan
-Executive Director, Plumas Grassroots Collective
 SprayMap California
 spraymapca@gmail.com · https://www.spraymapca.org/
 
