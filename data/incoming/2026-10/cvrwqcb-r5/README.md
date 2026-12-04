@@ -1,6 +1,6 @@
 # Central Valley Water Board (R5) — PRA response, CEDEN export + Dixie Fire DRAFT
 
-- **Sender:** Central Valley Regional Water Quality Control Board (R5). Dixie sheet contact: George Low. Analysis by Babcock Laboratories.
+- **Sender:** Central Valley Regional Water Quality Control Board (R5). Dixie sheet contact: [Water Board staff]. Analysis by Babcock Laboratories.
 - **Received:** 2026-10-06
 - **Raw files** (not committed): `CEDEN_export_PRA_633.xlsx`, `CEDEN_query_PRA_633.png`, `CEDEN records Instructions.docx`,
   `Dixie Fire Water Quality Monitoring - DRAFT Results.xlsx`, 3 lab PDFs.

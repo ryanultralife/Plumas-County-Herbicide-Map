@@ -38,7 +38,7 @@ Where an agency publishes only an individual's address as its records contact (S
 
 ## Duplicate check
 
-Checked against every row in data/records_requests.json and the spraymapca mailbox (sent mail and drafts). Wave 2 (PR #52) was still open, so its 32 row ids were checked as well; none of the ids above clashes with either. No earlier request to any non-commissioner agency above was found. Earlier commissioner, federal and state rows are handled below. Caltrans is not redrafted: Districts 3, 4, 5, 6, 9 and 10 already cover every highway in these counties (caltrans-d3-valley-sierra and caltrans-d4 in wave 2; caltrans-d5, caltrans-d6, caltrans-d9 and caltrans-d10 earlier).
+Checked against every row in data/records_requests.json and the spraymapca mailbox (sent mail and drafts). Wave 2 (PR #52) merged while this wave was being drafted; its 32 row ids and the wave 1 status updates (#51) were checked as well, and none of the ids above clashes with any of them. No earlier request to any non-commissioner agency above was found. Earlier commissioner, federal and state rows are handled below. Caltrans is not redrafted: Districts 3, 4, 5, 6, 9 and 10 already cover every highway in these counties (caltrans-d3-valley-sierra and caltrans-d4 in wave 2; caltrans-d5, caltrans-d6, caltrans-d9 and caltrans-d10 earlier).
 
 ## Agricultural commissioners
 

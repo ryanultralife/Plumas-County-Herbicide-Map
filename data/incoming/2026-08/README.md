@@ -2,7 +2,7 @@
 
 ## Imperial County grower/operator roster (received 2026-07-31)
 
-CPRA response from the **Imperial County Ag Commissioner** (Lupe Orozco) — 8
+CPRA response from the **Imperial County Ag Commissioner** ([County ag staff]) — 8
 CalAgPermits "Permits, Sites & Commodities" exports, one per permit year
 **2019-2020 → 2026-2027** (`Imperial County Growers-Crops <yr>.xlsx`, raw files
 git-ignored). Imperial was one of the largest naming gaps (0.6% named, 274k

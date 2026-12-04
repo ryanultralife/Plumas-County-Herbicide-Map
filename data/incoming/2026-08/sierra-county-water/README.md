@@ -1,8 +1,8 @@
 # County of Sierra — water-quality / monitoring PRA response (August 2026)
 
 Public-Records-Act response from the **County of Sierra**, delivered through its
-**County Counsel, Prentice Long PC** (Redding — attorney Andrew Pentecost, legal
-assistant Kellie Haigh). Received at spraymapca@gmail.com on **2026-08-06**;
+**County Counsel, Prentice Long PC** (Redding — [County Counsel attorney] and
+[County Counsel staff]). Received at spraymapca@gmail.com on **2026-08-06**;
 responds to our request logged by the county as *"PRA Request Received July 13,
 2026 — County Water Quality & Monitoring Data."* The raw response PDF is
 **git-ignored** (`Sierra-County-PRA-response-2026-08-06.pdf`).
