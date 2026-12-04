@@ -6,8 +6,8 @@ for `build/ingest_operator_names.py`.
 
 | Source file | From | Received | Normalized CSV | Unique IDs |
 |---|---|---|---|---|
-| `sanjoaquin/2025 Permits Commodities.xlsx` | Monica Hernandez, San Joaquin Co. Ag Comm. | Jul 13 | `sanjoaquin-2025.csv` | 1,698 |
-| `sanjoaquin/2026 Permits Commodities.xlsx` | Monica Hernandez, San Joaquin Co. Ag Comm. | Jul 13 | `sanjoaquin-2026.csv` | 1,663 |
+| `sanjoaquin/2025 Permits Commodities.xlsx` | [County ag staff], San Joaquin Co. Ag Comm. | Jul 13 | `sanjoaquin-2025.csv` | 1,698 |
+| `sanjoaquin/2026 Permits Commodities.xlsx` | [County ag staff], San Joaquin Co. Ag Comm. | Jul 13 | `sanjoaquin-2026.csv` | 1,663 |
 | `Madera County Permits Sites Commodities 2020 to 2026.xlsx` | [Madera County ag staff], Madera Co. Ag Comm. | Jul 13 | `madera-2020-2026.csv` | 1,059 |
 | `Spraymap California Data Request.xlsx` | Tulare Co. via NextRequest #26-638 | Jul 13 | `tulare-2020-2026.csv` | 3,290 |
 
