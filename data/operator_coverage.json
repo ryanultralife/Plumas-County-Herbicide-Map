@@ -2,8 +2,8 @@
  "generated": null,
  "statewide": {
   "apps": 16559248,
-  "named": 14193446,
-  "pct": 85.7,
+  "named": 14523731,
+  "pct": 87.7,
   "public_counties": [
    "Colusa",
    "Contra Costa",
@@ -104,7 +104,7 @@
   },
   "Humboldt": {
    "apps": 18932,
-   "named": 755,
+   "named": 758,
    "pct": 4.0,
    "region": "north-coast",
    "access": "request"
@@ -125,8 +125,8 @@
   },
   "Kern": {
    "apps": 1005478,
-   "named": 931011,
-   "pct": 92.6,
+   "named": 932500,
+   "pct": 92.7,
    "region": "san-joaquin-valley",
    "access": "download"
   },
@@ -153,8 +153,8 @@
   },
   "Los Angeles": {
    "apps": 50466,
-   "named": 1264,
-   "pct": 2.5,
+   "named": 2796,
+   "pct": 5.5,
    "region": "southern-california",
    "access": "request"
   },
@@ -216,8 +216,8 @@
   },
   "Napa": {
    "apps": 269607,
-   "named": 268036,
-   "pct": 99.4,
+   "named": 268231,
+   "pct": 99.5,
    "region": "bay-area",
    "access": "download"
   },
@@ -300,8 +300,8 @@
   },
   "San Luis Obispo": {
    "apps": 403592,
-   "named": 86558,
-   "pct": 21.4,
+   "named": 402245,
+   "pct": 99.7,
    "region": "central-coast",
    "access": "request"
   },
@@ -314,8 +314,8 @@
   },
   "Santa Barbara": {
    "apps": 798610,
-   "named": 736471,
-   "pct": 92.2,
+   "named": 745803,
+   "pct": 93.4,
    "region": "central-coast",
    "access": "download"
   },
@@ -398,7 +398,7 @@
   },
   "Tulare": {
    "apps": 1465466,
-   "named": 1388008,
+   "named": 1388061,
    "pct": 94.7,
    "region": "san-joaquin-valley",
    "access": "request"
@@ -412,8 +412,8 @@
   },
   "Ventura": {
    "apps": 537471,
-   "named": 21022,
-   "pct": 3.9,
+   "named": 23016,
+   "pct": 4.3,
    "region": "central-coast",
    "access": "request"
   },
