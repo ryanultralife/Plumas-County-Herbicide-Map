@@ -1,9 +1,9 @@
 {
  "generated": null,
  "statewide": {
-  "apps": 16559248,
-  "named": 14523731,
-  "pct": 87.7,
+  "apps": 16719586,
+  "named": 14645970,
+  "pct": 87.6,
   "public_counties": [
    "Colusa",
    "Contra Costa",
@@ -82,8 +82,8 @@
    "access": "request"
   },
   "El Dorado": {
-   "apps": 31988,
-   "named": 30961,
+   "apps": 32627,
+   "named": 31597,
    "pct": 96.8,
    "region": "central-sierra",
    "access": "request"
@@ -117,7 +117,7 @@
    "access": "request"
   },
   "Inyo": {
-   "apps": 219,
+   "apps": 386,
    "named": 0,
    "pct": 0.0,
    "region": "eastern-sierra",
@@ -173,16 +173,16 @@
    "access": "request"
   },
   "Mariposa": {
-   "apps": 1021,
+   "apps": 1211,
    "named": 0,
    "pct": 0.0,
    "region": "central-sierra",
    "access": "request"
   },
   "Mendocino": {
-   "apps": 45719,
-   "named": 44894,
-   "pct": 98.2,
+   "apps": 49078,
+   "named": 48247,
+   "pct": 98.3,
    "region": "north-coast",
    "access": "request"
   },
@@ -201,7 +201,7 @@
    "access": "request"
   },
   "Mono": {
-   "apps": 234,
+   "apps": 632,
    "named": 0,
    "pct": 0.0,
    "region": "eastern-sierra",
@@ -278,9 +278,9 @@
    "access": "request"
   },
   "San Diego": {
-   "apps": 420698,
-   "named": 406535,
-   "pct": 96.6,
+   "apps": 439609,
+   "named": 425060,
+   "pct": 96.7,
    "region": "southern-california",
    "access": "download"
   },
@@ -362,9 +362,9 @@
    "access": "request"
   },
   "Sonoma": {
-   "apps": 340920,
-   "named": 273852,
-   "pct": 80.3,
+   "apps": 367889,
+   "named": 300802,
+   "pct": 81.8,
    "region": "bay-area",
    "access": "request"
   },
@@ -383,50 +383,50 @@
    "access": "download"
   },
   "Tehama": {
-   "apps": 139929,
-   "named": 139785,
+   "apps": 139976,
+   "named": 139832,
    "pct": 99.9,
    "region": "shasta-cascade",
    "access": "request"
   },
   "Trinity": {
-   "apps": 2387,
-   "named": 1581,
-   "pct": 66.2,
+   "apps": 2832,
+   "named": 1968,
+   "pct": 69.5,
    "region": "north-coast",
    "access": "request"
   },
   "Tulare": {
-   "apps": 1465466,
-   "named": 1388061,
-   "pct": 94.7,
+   "apps": 1507052,
+   "named": 1428002,
+   "pct": 94.8,
    "region": "san-joaquin-valley",
    "access": "request"
   },
   "Tuolumne": {
-   "apps": 4349,
+   "apps": 4965,
    "named": 0,
    "pct": 0.0,
    "region": "central-sierra",
    "access": "request"
   },
   "Ventura": {
-   "apps": 537471,
-   "named": 23016,
+   "apps": 569966,
+   "named": 24447,
    "pct": 4.3,
    "region": "central-coast",
    "access": "request"
   },
   "Yolo": {
-   "apps": 188547,
-   "named": 180754,
-   "pct": 95.9,
+   "apps": 219925,
+   "named": 210595,
+   "pct": 95.8,
    "region": "sacramento-valley",
    "access": "download"
   },
   "Yuba": {
-   "apps": 77382,
-   "named": 27992,
+   "apps": 80520,
+   "named": 29120,
    "pct": 36.2,
    "region": "northern-sierra",
    "access": "request"

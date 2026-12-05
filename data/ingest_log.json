@@ -182,6 +182,51 @@
       "request_id": "san-luis-obispo"
     },
     {
+      "date": "2026-12-04",
+      "counties": [
+        "Tulare",
+        "Yolo",
+        "Ventura",
+        "Sonoma",
+        "San Diego",
+        "Mendocino",
+        "Yuba",
+        "Tuolumne",
+        "El Dorado",
+        "Mariposa",
+        "Inyo",
+        "Trinity",
+        "Mono",
+        "Tehama"
+      ],
+      "kind": "applications",
+      "source": "CDPR Pesticide Use Report 2022",
+      "summary": "199,750 missing 2022 application rows from CDPR's statewide file, so 2022 now matches CDPR (3,885,519). First 2022 rows for Mariposa, Trinity, Tuolumne, Inyo and Mono; Yolo, Sonoma, Ventura, San Diego, Tulare, Mendocino, Yuba, El Dorado and Tehama completed. 159,857 of the added rows have a map location.",
+      "rows": 199750
+    },
+    {
+      "date": "2026-12-04",
+      "counties": [
+        "Inyo",
+        "Mono"
+      ],
+      "kind": "applications",
+      "source": "CDPR Pesticide Use Report 2020-2021",
+      "summary": "3,073 Inyo and Mono application rows for 2020 (880 / 681) and 2021 (878 / 634); with the 2022 rows above, both counties now have PUR from 2020 on (before, only 2023 onward). 481 have a map location.",
+      "rows": 3073
+    },
+    {
+      "date": "2026-12-04",
+      "counties": [
+        "Placer",
+        "Nevada"
+      ],
+      "kind": "fix",
+      "source": "CDPR Pesticide Use Report 2022",
+      "summary": "Dates, products and active ingredients filled in on the 25,062 Placer and Nevada 2022 rows that were missing them (20,722 / 4,340), from the same CDPR records. Owner and application method filled where CDPR has them.",
+      "rows": 25062
+    },
+    {
       "date": "2026-12-01",
       "counties": [
         "Placer",
