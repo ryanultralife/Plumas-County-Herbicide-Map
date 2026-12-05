@@ -2468,14 +2468,14 @@
       "agency": "Oakdale Irrigation District",
       "county": "Stanislaus / San Joaquin",
       "program": "Aquatic herbicide application records for district canals and laterals, 2020-present",
-      "channel": "email",
-      "ref": "1a24349cac5aa84d",
+      "channel": "web form",
+      "ref": null,
       "sent": "2026-12-04",
-      "status": "awaiting_us",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "The 2026-12-04 email bounced (invalid address); refile via the district online form. Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349cac5aa84d). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-7296732513198953966. Channel: The district's Public Records Requests page accepts requests by its online form or by email to the district inbox (https://www.oakdaleirrigation.com/public-records-requests). Copy: records-requests/outbox/2026-12-04-statewide-w3/26-oid-canal-herbicide.txt. The district's aquatic weed control page says it applies Magnacide H in its canals from May through September. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending."
+      "notes": "Filed 2026-12-04 (about 4:37 PM PT) on the district online Public Records Request form (https://www.oakdaleirrigation.com/public-records-requests) after the email to the district inbox bounced (invalid address); confirmation shown, no reference number. Follow-up 2026-12-14 if no 10-day determination. The 2026-12-04 email bounced (invalid address); refile via the district online form. Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349cac5aa84d). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-7296732513198953966. Channel: The district's Public Records Requests page accepts requests by its online form or by email to the district inbox (https://www.oakdaleirrigation.com/public-records-requests). Copy: records-requests/outbox/2026-12-04-statewide-w3/26-oid-canal-herbicide.txt. The district's aquatic weed control page says it applies Magnacide H in its canals from May through September. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending."
     },
     {
       "id": "mcfcwca-veg-herbicide",
