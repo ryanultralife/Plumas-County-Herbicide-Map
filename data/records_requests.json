@@ -662,14 +662,14 @@
       "agency": "USDA Forest Service, Pacific Southwest Region (R5)",
       "county": "Plumas National Forest",
       "program": "Forest-management unit costs (FOIA)",
-      "channel": "FOIA email",
+      "channel": "FOIA email (Washington Office inbox); foia.gov/PAL fallback",
       "ref": null,
       "sent": "2026-11-28",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-08 for the Working Forests analysis. Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox, trimmed to the cost items (contract unit costs, timber appraisal and haul-cost records, stewardship cost tables); pesticide-use records are covered by FOIA 2026-FS-R5-05799-F and the 2026-09-24 Region-wide FOIA. 10-day follow-up due 2026-12-08. [intake 2026-12-04] 2026-11-28 (about 12:22 PM PT): the Forest Service R5 FOIA mailbox auto-replied that, effective 2026-10-01, FOIA requests for regional offices must be submitted by email to SM.FS.WOFOIA@usda.gov, the USDA Public Access Link (login.gov account required), the foia.gov national portal, or by mail. Our email to the R5 mailbox may not be processed; resubmit through one of those channels. This is an automatic reply, not a determination. The same auto-reply may apply to other R5 FOIA emails."
+      "notes": "Drafted 2026-08 for the Working Forests analysis. Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox, trimmed to the cost items (contract unit costs, timber appraisal and haul-cost records, stewardship cost tables); pesticide-use records are covered by FOIA 2026-FS-R5-05799-F and the 2026-09-24 Region-wide FOIA. 10-day follow-up due 2026-12-08. [intake 2026-12-04] 2026-11-28 (about 12:22 PM PT): the Forest Service R5 FOIA mailbox auto-replied that, effective 2026-10-01, FOIA requests for regional offices must be submitted by email to SM.FS.WOFOIA@usda.gov, the USDA Public Access Link (login.gov account required), the foia.gov national portal, or by mail. Our email to the R5 mailbox may not be processed; resubmit through one of those channels. This is an automatic reply, not a determination. The same auto-reply may apply to other R5 FOIA emails. [redraft 2026-12-04] Redraft pending for the Washington Office FOIA inbox (SM.FS.WOFOIA@usda.gov), as directed by the 2026-11-28 auto-reply; fallback is the USDA Public Access Link (https://securefoia.usda.gov/) or FOIA.gov. Unsent Gmail draft in the spraymapca inbox, draft ID r2515854907577600456. Email copy: records-requests/outbox/2026-12-04-usfs-oakdale-redrafts/01-usfs-r5-working-forests-wofoia.txt. Portal-ready copy: records-requests/outbox/2026-12-04-usfs-oakdale-redrafts/02-usfs-r5-working-forests-portal.txt. This is a resubmission of the same 2026-11-28 cost-records request; it is not a new request for pesticide-use records."
     },
     {
       "id": "calfire-pra",
@@ -2468,14 +2468,14 @@
       "agency": "Oakdale Irrigation District",
       "county": "Stanislaus / San Joaquin",
       "program": "Aquatic herbicide application records for district canals and laterals, 2020-present",
-      "channel": "email",
-      "ref": "1a24349cac5aa84d",
-      "sent": "2026-12-04",
-      "status": "sent",
+      "channel": "web form",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349cac5aa84d). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-7296732513198953966. Channel: The district's Public Records Requests page accepts requests by its online form or by email to the district inbox (https://www.oakdaleirrigation.com/public-records-requests). Copy: records-requests/outbox/2026-12-04-statewide-w3/26-oid-canal-herbicide.txt. The district's aquatic weed control page says it applies Magnacide H in its canals from May through September. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending."
+      "notes": "The 2026-12-04 email from spraymapca (Gmail message 1a24349cac5aa84d) to the district inbox published on the Public Records Requests page bounced the same day as an invalid recipient, so that request was not delivered. Redraft pending for the district's online public records form (https://www.oakdaleirrigation.com/public-records-requests), the official channel that remains after the bounce. Form-ready copy: records-requests/outbox/2026-12-04-usfs-oakdale-redrafts/03-oid-canal-herbicide-form.txt. The same page also allows the district's Public Records Request Form to be hand-delivered or mailed to the district office at 1205 East F Street, Oakdale, CA 95361. A general office inbox is listed on the District Transparency page (https://www.oakdaleirrigation.com/district-transparency), but it is not the designated public-records channel, so no email redraft was prepared. The Administration Staff page lists the Executive Assistant / Clerk to the Board seat as vacant (https://www.oakdaleirrigation.com/administration-staff). The district's aquatic weed control page says it applies Magnacide H in its canals from May through September. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
     },
     {
       "id": "mcfcwca-veg-herbicide",
