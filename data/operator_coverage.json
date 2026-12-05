@@ -1,7 +1,7 @@
 {
  "generated": null,
  "statewide": {
-  "apps": 16558605,
+  "apps": 16559248,
   "named": 14193446,
   "pct": 85.7,
   "public_counties": [
@@ -40,14 +40,14 @@
    "access": "request"
   },
   "Amador": {
-   "apps": 20450,
+   "apps": 20466,
    "named": 658,
    "pct": 3.2,
    "region": "central-sierra",
    "access": "request"
   },
   "Butte": {
-   "apps": 215034,
+   "apps": 215059,
    "named": 213454,
    "pct": 99.3,
    "region": "northern-sierra",
@@ -82,9 +82,9 @@
    "access": "request"
   },
   "El Dorado": {
-   "apps": 31932,
+   "apps": 31988,
    "named": 30961,
-   "pct": 97.0,
+   "pct": 96.8,
    "region": "central-sierra",
    "access": "request"
   },
@@ -117,7 +117,7 @@
    "access": "request"
   },
   "Inyo": {
-   "apps": 205,
+   "apps": 219,
    "named": 0,
    "pct": 0.0,
    "region": "eastern-sierra",
@@ -145,9 +145,9 @@
    "access": "request"
   },
   "Lassen": {
-   "apps": 8865,
+   "apps": 8923,
    "named": 485,
-   "pct": 5.5,
+   "pct": 5.4,
    "region": "northern-sierra",
    "access": "request"
   },
@@ -201,7 +201,7 @@
    "access": "request"
   },
   "Mono": {
-   "apps": 230,
+   "apps": 234,
    "named": 0,
    "pct": 0.0,
    "region": "eastern-sierra",
@@ -222,9 +222,9 @@
    "access": "download"
   },
   "Nevada": {
-   "apps": 3183,
+   "apps": 3186,
    "named": 3162,
-   "pct": 99.3,
+   "pct": 99.2,
    "region": "central-sierra",
    "access": "request"
   },
@@ -236,16 +236,16 @@
    "access": "request"
   },
   "Placer": {
-   "apps": 24038,
+   "apps": 24186,
    "named": 23593,
-   "pct": 98.1,
+   "pct": 97.5,
    "region": "central-sierra",
    "access": "request"
   },
   "Plumas": {
-   "apps": 5015,
+   "apps": 5024,
    "named": 3972,
-   "pct": 79.2,
+   "pct": 79.1,
    "region": "northern-sierra",
    "access": "download"
   },
@@ -271,14 +271,14 @@
    "access": "request"
   },
   "San Bernardino": {
-   "apps": 30452,
+   "apps": 30484,
    "named": 30151,
-   "pct": 99.0,
+   "pct": 98.9,
    "region": "southern-california",
    "access": "request"
   },
   "San Diego": {
-   "apps": 420689,
+   "apps": 420698,
    "named": 406535,
    "pct": 96.6,
    "region": "southern-california",
@@ -334,16 +334,16 @@
    "access": "download"
   },
   "Shasta": {
-   "apps": 21164,
+   "apps": 21259,
    "named": 6824,
-   "pct": 32.2,
+   "pct": 32.1,
    "region": "shasta-cascade",
    "access": "request"
   },
   "Sierra": {
-   "apps": 663,
+   "apps": 707,
    "named": 457,
-   "pct": 68.9,
+   "pct": 64.6,
    "region": "northern-sierra",
    "access": "request"
   },
@@ -397,14 +397,14 @@
    "access": "request"
   },
   "Tulare": {
-   "apps": 1465461,
+   "apps": 1465466,
    "named": 1388008,
    "pct": 94.7,
    "region": "san-joaquin-valley",
    "access": "request"
   },
   "Tuolumne": {
-   "apps": 4235,
+   "apps": 4349,
    "named": 0,
    "pct": 0.0,
    "region": "central-sierra",
@@ -425,7 +425,7 @@
    "access": "download"
   },
   "Yuba": {
-   "apps": 77371,
+   "apps": 77382,
    "named": 27992,
    "pct": 36.2,
    "region": "northern-sierra",
