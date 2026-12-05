@@ -171,6 +171,17 @@
       "rows": 643
     },
     {
+      "date": "2026-12-04",
+      "counties": [
+        "San Luis Obispo"
+      ],
+      "kind": "names",
+      "source": "San Luis Obispo County Agriculture/Weights & Measures (records reply)",
+      "summary": "2,470 operator names from the county's permit roster (Q4 2021 to Q3 2026 reports). Mapped San Luis Obispo applications with a named operator went from 21.4% to 99.7% (402,245 of 403,592).",
+      "rows": 2470,
+      "request_id": "san-luis-obispo"
+    },
+    {
       "date": "2026-12-01",
       "counties": [
         "Placer",
