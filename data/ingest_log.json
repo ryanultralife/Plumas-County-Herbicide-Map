@@ -146,6 +146,31 @@
       "request_id": "stanislaus"
     },
     {
+      "date": "2026-12-04",
+      "counties": [
+        "Placer",
+        "Tuolumne",
+        "Shasta",
+        "Lassen",
+        "El Dorado",
+        "Sierra",
+        "San Bernardino",
+        "Butte",
+        "Amador",
+        "Inyo",
+        "Yuba",
+        "Plumas",
+        "San Diego",
+        "Tulare",
+        "Mono",
+        "Nevada"
+      ],
+      "kind": "applications",
+      "source": "USDA Forest Service FACTS (EDW activity service)",
+      "summary": "643 new Forest Service chemical treatments from a fresh FACTS pull (502 completed, 141 planned), mostly 2026 work in Tuolumne, Shasta, Lassen, Placer, El Dorado and Sierra; 584 fall in the map's 2020-2026 window. Rows already on the map were left as they are.",
+      "rows": 643
+    },
+    {
       "date": "2026-12-01",
       "counties": [
         "Placer",
