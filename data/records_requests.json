@@ -277,7 +277,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Email request sent 2026-08-03; the county requires its public-records portal. Filed through the Ventura County NextRequest portal on 2026-12-04 (about 8:51 AM PT) as request #26-5467 (https://ventura.nextrequest.com/requests/26-5467). 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
+      "notes": "Email request sent 2026-08-03; the county requires its public-records portal. Filed through the Ventura County NextRequest portal on 2026-12-04 (about 8:51 AM PT) as request #26-5467 (https://ventura.nextrequest.com/requests/26-5467). 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet. [intake 2026-12-04] 2026-12-04 (about 3:06 PM PT): the Clerk of the Board confirmed receipt and forwarded #26-5467 to Agriculture/Weights & Measures, which will contact us directly."
     },
     {
       "id": "san-benito",
@@ -665,11 +665,11 @@
       "channel": "FOIA email",
       "ref": null,
       "sent": "2026-11-28",
-      "status": "sent",
+      "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-08 for the Working Forests analysis. Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox, trimmed to the cost items (contract unit costs, timber appraisal and haul-cost records, stewardship cost tables); pesticide-use records are covered by FOIA 2026-FS-R5-05799-F and the 2026-09-24 Region-wide FOIA. 10-day follow-up due 2026-12-08."
+      "notes": "Drafted 2026-08 for the Working Forests analysis. Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox, trimmed to the cost items (contract unit costs, timber appraisal and haul-cost records, stewardship cost tables); pesticide-use records are covered by FOIA 2026-FS-R5-05799-F and the 2026-09-24 Region-wide FOIA. 10-day follow-up due 2026-12-08. [intake 2026-12-04] 2026-11-28 (about 12:22 PM PT): the Forest Service R5 FOIA mailbox auto-replied that, effective 2026-10-01, FOIA requests for regional offices must be submitted by email to SM.FS.WOFOIA@usda.gov, the USDA Public Access Link (login.gov account required), the foia.gov national portal, or by mail. Our email to the R5 mailbox may not be processed; resubmit through one of those channels. This is an automatic reply, not a determination. The same auto-reply may apply to other R5 FOIA emails."
     },
     {
       "id": "calfire-pra",
@@ -1043,11 +1043,11 @@
       "channel": "email (department form attached)",
       "ref": null,
       "sent": "2026-12-01",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox, with the department's public records request form attached. The form's signature field was left unsigned; the email offers a signature if the department needs one. Copy: records-requests/outbox/2026-12-01-tahoe/08-nevada-dept-of-agriculture.txt. 10-day follow-up due 2026-12-11. Nevada annual pest-control business reports may be product lists rather than location-level use records."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox, with the department's public records request form attached. The form's signature field was left unsigned; the email offers a signature if the department needs one. Copy: records-requests/outbox/2026-12-01-tahoe/08-nevada-dept-of-agriculture.txt. 10-day follow-up due 2026-12-11. Nevada annual pest-control business reports may be product lists rather than location-level use records. [intake 2026-12-04] 2026-12-04 (about 4:09 PM PT): the Department's Information Access Coordinator confirmed receipt by email and estimated the records will be available \"Feb. 22\" (year not stated; presumably 2027), and said she will notify us if the timeline changes. No records produced yet."
     },
     {
       "id": "douglas-nv-nrs239",
@@ -1103,7 +1103,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/12-ivgid-portal.txt. Filed as a guest through the IVGID NextRequest portal on 2026-12-03 (about 4:12 PM PT) as request #26-163 (https://ivgid.nextrequest.com/requests/26-163). Five-business-day response under NRS 239 due 2026-12-10. No records produced yet. Separate from the informal 2026-11-28 email to the Tahoe Water Suppliers Association."
+      "notes": "Portal-ready copy prepared 2026-12-03: records-requests/outbox/2026-12-01-tahoe/12-ivgid-portal.txt. Filed as a guest through the IVGID NextRequest portal on 2026-12-03 (about 4:12 PM PT) as request #26-163 (https://ivgid.nextrequest.com/requests/26-163). Five-business-day response under NRS 239 due 2026-12-10. No records produced yet. Separate from the informal 2026-11-28 email to the Tahoe Water Suppliers Association. [intake 2026-12-04] 2026-12-04 (about 1:35 PM PT): the portal published #26-163 for public view. No records yet."
     },
     {
       "id": "ndep",
@@ -1127,11 +1127,11 @@
       "channel": "NextRequest portal",
       "ref": "#26-3749",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04/03-washoe-county-tahoe-herbicide-portal.txt. Official channel is the county NextRequest portal (https://washoecountynv.nextrequest.com/), reached from https://www.washoecounty.gov/311/prr-request-form.php; select department Community Services Department (roads, stormwater, and parks/open space). The county does not publish a generic records email for general requests, so this was not drafted as email. The five-business-day response under NRS 239.0107 starts when the request is filed. Separate from already-filed requests to Incline Village General Improvement District (#26-163), the Tahoe Regional Planning Agency (ADMIN2026-0069), the Nevada Division of Environmental Protection, and the Nevada Department of Agriculture. 2026-12-04: filed through the Washoe County NextRequest portal (https://washoecountynv.nextrequest.com/requests/26-3749) to the Community Services Department at about 1:09 PM PT, as a guest, signed SprayMap California. Five-business-day response under NRS 239.0107 due 2026-12-11. No records produced yet."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04/03-washoe-county-tahoe-herbicide-portal.txt. Official channel is the county NextRequest portal (https://washoecountynv.nextrequest.com/), reached from https://www.washoecounty.gov/311/prr-request-form.php; select department Community Services Department (roads, stormwater, and parks/open space). The county does not publish a generic records email for general requests, so this was not drafted as email. The five-business-day response under NRS 239.0107 starts when the request is filed. Separate from already-filed requests to Incline Village General Improvement District (#26-163), the Tahoe Regional Planning Agency (ADMIN2026-0069), the Nevada Division of Environmental Protection, and the Nevada Department of Agriculture. 2026-12-04: filed through the Washoe County NextRequest portal (https://washoecountynv.nextrequest.com/requests/26-3749) to the Community Services Department at about 1:09 PM PT, as a guest, signed SprayMap California. Five-business-day response under NRS 239.0107 due 2026-12-11. No records produced yet. [intake 2026-12-04] 2026-12-04 (about 1:22 PM PT): Washoe311 confirmed the County Manager's Office routed the request to the appropriate department; staff to respond within 5 business days (NRS 239.0107). No records yet."
     },
     {
       "id": "oc-public-works-herbicide",
@@ -1547,11 +1547,11 @@
       "channel": "NextRequest portal",
       "ref": "26-5484",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed 2026-12-04 on Ventura County NextRequest. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/17-ventura-pwa-herbicide-portal.txt. Official channel: https://ventura.nextrequest.com/requests/new — Department: Public Works Agency. Ventura County takes records requests through its NextRequest portal (the earlier request ventura, #26-5467, was filed there). One request covers both plan rows (county roads, and the Watershed Protection District, which the Public Works Agency runs). The Watershed Protection District's routine O&M program describes herbicide application under a Qualified Applicator, and the Public Works Agency posts an annual herbicide application calendar. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed 2026-12-04 on Ventura County NextRequest. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/17-ventura-pwa-herbicide-portal.txt. Official channel: https://ventura.nextrequest.com/requests/new — Department: Public Works Agency. Ventura County takes records requests through its NextRequest portal (the earlier request ventura, #26-5467, was filed there). One request covers both plan rows (county roads, and the Watershed Protection District, which the Public Works Agency runs). The Watershed Protection District's routine O&M program describes herbicide application under a Qualified Applicator, and the Public Works Agency posts an annual herbicide application calendar. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [intake 2026-12-04] 2026-12-04 (about 4:17-4:21 PM PT), three messages on the portal: the Clerk of the Board confirmed receipt and forwarded the request to the Public Works Agency, Animal Services and Agriculture/Weights & Measures; Public Works Agency Engineering Services said it has no responsive documents; the Water and Sanitation Department said it has no responsive records and another department may. The Public Works Agency request stays open with the other departments. No records produced yet."
     },
     {
       "id": "sj-pw-roadside",
@@ -1909,13 +1909,13 @@
       "county": "San Luis Obispo",
       "program": "Herbicide application records for flood control zones (including Arroyo Grande Creek channel) and county road rights-of-way, 2020-present",
       "channel": "online public-records form",
-      "ref": null,
+      "ref": "PRR #549",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Submitted 2026-12-04 on SLO County Public Works' electronic CPRA form; on-screen receipt, no number. Follow-up 2026-12-14 if no 10-day determination. Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/18-slo-pw-flood-roads-form.txt. Official channel: https://www.slocounty.ca.gov/departments/public-works/services/plans-reports/public-works-public-records-request — Electronic CPRA Request Form. San Luis Obispo County Public Works, which staffs the county Flood Control and Water Conservation District and maintains county roads, takes records requests through the Electronic CPRA Request Form on its Public Records Request page (https://www.slocounty.ca.gov/departments/public-works/services/plans-reports/public-works-public-records-request). One request covers both, as Public Works runs both. 2022 Zone 1/1A minutes report contractor herbicide spraying in the Arroyo Grande Creek channel; county road use is unconfirmed. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Submitted 2026-12-04 on SLO County Public Works' electronic CPRA form; on-screen receipt, no number. Follow-up 2026-12-14 if no 10-day determination. Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/18-slo-pw-flood-roads-form.txt. Official channel: https://www.slocounty.ca.gov/departments/public-works/services/plans-reports/public-works-public-records-request — Electronic CPRA Request Form. San Luis Obispo County Public Works, which staffs the county Flood Control and Water Conservation District and maintains county roads, takes records requests through the Electronic CPRA Request Form on its Public Records Request page (https://www.slocounty.ca.gov/departments/public-works/services/plans-reports/public-works-public-records-request). One request covers both, as Public Works runs both. 2022 Zone 1/1A minutes report contractor herbicide spraying in the Arroyo Grande Creek channel; county road use is unconfirmed. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [intake 2026-12-04] 2026-12-04 (about 3:50 PM PT): County Public Works logged the form as PRR #549 (due 2026-12-14) and its legal clerk sent the standard Gov. Code 7922.535 10-day notice. No determination or records yet."
     },
     {
       "id": "kings-pw-herbicide",
@@ -2303,11 +2303,11 @@
       "channel": "NextRequest portal",
       "ref": "26-1404",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-1404). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/14-acpwa-roadside-flood-portal.txt. Official channel: https://alamedacountyca.nextrequest.com/requests/new — department \"Public Works Agency\" if listed, otherwise \"None assigned\"; name the Public Works Agency and Flood Control District. The County of Alameda takes public records requests through its NextRequest portal (https://alamedacountyca.nextrequest.com/), the same channel as our earlier request #26-763. Choose the Public Works Agency department if it is listed; otherwise leave \"None assigned\". The Flood Control & Water Conservation District is run by the Public Works Agency, so one request covers roads and flood control. The Public Works Agency's 2019 vegetation management report describes continued selective herbicide use on roadsides and flood control channels. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-1404). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/14-acpwa-roadside-flood-portal.txt. Official channel: https://alamedacountyca.nextrequest.com/requests/new — department \"Public Works Agency\" if listed, otherwise \"None assigned\"; name the Public Works Agency and Flood Control District. The County of Alameda takes public records requests through its NextRequest portal (https://alamedacountyca.nextrequest.com/), the same channel as our earlier request #26-763. Choose the Public Works Agency department if it is listed; otherwise leave \"None assigned\". The Flood Control & Water Conservation District is run by the Public Works Agency, so one request covers roads and flood control. The Public Works Agency's 2019 vegetation management report describes continued selective herbicide use on roadsides and flood control channels. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [intake 2026-12-04] 2026-12-04 (about 3:39 PM PT): the NextRequest portal posted a message that we will be contacted within 10 days about the status. No records yet."
     },
     {
       "id": "zone7-flood-herbicide",
@@ -2359,11 +2359,11 @@
       "channel": "NextRequest portal",
       "ref": "26-12220",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-12220). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/18-sfpuc-watershed-herbicide-portal.txt. Official channel: https://sanfrancisco.nextrequest.com/requests/new — department \"PUC\". The SFPUC takes records requests through the City's NextRequest portal (https://sanfrancisco.nextrequest.com/), department \"PUC\". This request asks for treatment locations and maps on watershed lands outside the city, which go beyond the department-level use reports covered by sf-environment-ipm. The 2024 city exemptions summary and a 2026 grazing unit plan document SFPUC herbicide treatment on its watershed lands. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-12220). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/18-sfpuc-watershed-herbicide-portal.txt. Official channel: https://sanfrancisco.nextrequest.com/requests/new — department \"PUC\". The SFPUC takes records requests through the City's NextRequest portal (https://sanfrancisco.nextrequest.com/), department \"PUC\". This request asks for treatment locations and maps on watershed lands outside the city, which go beyond the department-level use reports covered by sf-environment-ipm. The 2024 city exemptions summary and a 2026 grazing unit plan document SFPUC herbicide treatment on its watershed lands. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [intake 2026-12-04] 2026-12-04 (about 3:11 PM PT): SFPUC Public Records said it will forward the request to staff and set a due date of 2026-12-14. No records yet."
     },
     {
       "id": "colusa-ag-sites",
@@ -2497,13 +2497,13 @@
       "county": "Statewide (BLM California field offices other than Eagle Lake and Mother Lode)",
       "program": "Pesticide Use Proposals, Pesticide Application Records and NISIMS treatment data for all other BLM California field offices, 2020-present (FOIA add-on)",
       "channel": "FOIA portal",
-      "ref": "FOIA.gov 3376716",
+      "ref": "DOI-2027-002549",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via FOIA.gov (ref FOIA.gov confirmation ID 3376716; agency tracking number pending). Follow-up 2027-01-05 if no acknowledgment (FOIA 20 working days). Requester category: All other requesters; fee waiver requested; $25 fee limit. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/28-blm-ca-statewide-foia-portal.txt. Official channel: https://securefoia.doi.gov/ (DOI FOIA Public Access Link) or https://www.foia.gov/ — agency Bureau of Land Management, California State Office; request a fee waiver, $25 cost limit. BLM takes FOIA requests electronically only, through the DOI FOIA Public Access Link (https://securefoia.doi.gov/) or FOIA.gov (https://www.foia.gov/), addressed to the California State Office; the same channel as blm-ca-foia. ADD-ON, NOT A DUPLICATE: blm-ca-foia (DOI-2027-002519) covers only the Eagle Lake and Mother Lode field offices. This request covers every other BLM California field office and says so in the body. BLM eplanning lists 2024 herbicide projects in the Ridgecrest and Bishop field offices. Signed SprayMap California. Federal FOIA response due 20 business days after filing under 5 U.S.C. 552(a)(6)(A)."
+      "notes": "Filed/Sent 2026-12-04 via FOIA.gov (ref FOIA.gov confirmation ID 3376716; agency tracking number pending). Follow-up 2027-01-05 if no acknowledgment (FOIA 20 working days). Requester category: All other requesters; fee waiver requested; $25 fee limit. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/28-blm-ca-statewide-foia-portal.txt. Official channel: https://securefoia.doi.gov/ (DOI FOIA Public Access Link) or https://www.foia.gov/ — agency Bureau of Land Management, California State Office; request a fee waiver, $25 cost limit. BLM takes FOIA requests electronically only, through the DOI FOIA Public Access Link (https://securefoia.doi.gov/) or FOIA.gov (https://www.foia.gov/), addressed to the California State Office; the same channel as blm-ca-foia. ADD-ON, NOT A DUPLICATE: blm-ca-foia (DOI-2027-002519) covers only the Eagle Lake and Mother Lode field offices. This request covers every other BLM California field office and says so in the body. BLM eplanning lists 2024 herbicide projects in the Ridgecrest and Bishop field offices. Signed SprayMap California. Federal FOIA response due 20 business days after filing under 5 U.S.C. 552(a)(6)(A). [intake 2026-12-04] 2026-12-04 (about 3:31 PM PT): DOI FOIA office confirmed receipt and assigned control number DOI-2027-002549 (the agency tracking number). Federal FOIA 20-business-day response due 2027-01-05 at the earliest. No records yet."
     },
     {
       "id": "calfire-state-forests-herbicide",
