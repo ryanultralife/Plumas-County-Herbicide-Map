@@ -755,8 +755,8 @@ function liveCount(url){ /* row count only: Range 0-0 + exact count header */
 
 /* Loaders cache the IN-FLIGHT promise (not a boolean) so concurrent callers all wait for
    real completion, and clear it on failure so a transient error can be retried later. */
-var CELLS_URL_BASE=SB_URL+'/rest/v1/map_agg?select=lat,lon,county,region,n,lbs,acres,c,ai,src,owners';
-var CELLS_URL=CELLS_URL_BASE+',meth';
+var CELLS_URL_BASE=SB_URL+'/rest/v1/map_agg?select=lat,lon,county,region,n,lbs,acres,c,ai,src,owners&order=lat.asc,lon.asc';
+var CELLS_URL=SB_URL+'/rest/v1/map_agg?select=lat,lon,county,region,n,lbs,acres,c,ai,src,owners,meth&order=lat.asc,lon.asc';
 var CELLS_KEY='map_agg:v20-pur2022:n,lbs,acres,c,ai,src,owners,meth';
 var CELLS_KEY_BASE='map_agg:v13-tahoe2022:n,lbs,acres,c,ai,src,owners';
 var CELLS_P=null, CELLS_PARTIAL=null, CELLS_FALLBACK=false;
@@ -888,7 +888,7 @@ function loadJuris(){
     .catch(function(){JURIS_P=null;return indexJuris([]);});   /* transient empty; retried next call */
   return JURIS_P;
 }
-var NAMES_URL=SB_URL+'/rest/v1/operator_names?select=operator_id,name,agent';
+var NAMES_URL=SB_URL+'/rest/v1/operator_names?select=operator_id,name,agent&order=operator_id.asc';
 var NAMES_KEY='operator_names:v1:name,agent';
 var OPNAMES_P=null;
 function applyNames(rows){rows.forEach(function(o){if(o.operator_id&&o.name){OWNER_NAMES[o.operator_id]=o.name;if(o.agent)OWNER_AGENTS[o.operator_id]=o.agent;}});return OWNER_NAMES;}
