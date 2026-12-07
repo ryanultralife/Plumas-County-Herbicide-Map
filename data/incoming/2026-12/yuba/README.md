@@ -40,12 +40,14 @@ Personal contact columns and the `Search Criteria` sheet (which names the
 county staff user who ran the export) were removed before commit: Agent Name,
 Mailing Address, City, State, Zip, Physical Add. 1, Physical Add. 2, Phys.
 City, Phys. State, Phys. Zip, Phone, Alternate Phone, Cell, Fax, Email,
-Location Narrative, and Issuing Officer. Operator (permittee) names are kept,
-as in the SLO archive. `Site Name` is also kept, as in the SLO archive. In this
-export it often repeats the site's Location Narrative text (mostly cross
+Location Narrative, Issuing Officer, and Site Name. Operator (permittee)
+names are kept, as in the SLO archive.
+
+`Site Name` was dropped because some of its values are street addresses. In
+this export it often repeats the site's Location Narrative text (mostly cross
 streets and map references), and about 30 distinct Site Name values include a
-street address, the same kind of text the committed SLO files carry in
-`Site Name`.
+street address. This is stricter than the SLO archive, which kept `Site Name`.
+Site identifiers are still in `Site-ID`, and locations in M, T, R and S.
 
 The one-row-per-permit operator roster in the format
 `build/enrich_operator_names.py` reads is

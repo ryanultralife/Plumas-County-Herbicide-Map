@@ -25,8 +25,10 @@ The 'Search Criteria' sheet is never read or written. Dropped from every
 committed file: Agent Name, Mailing Address, City, State, Zip, Physical
 Add. 1, Physical Add. 2, Phys. City, Phys. State, Phys. Zip, Phone,
 Alternate Phone, Cell, Fax, Email, Location Narrative (site location
-descriptions and street addresses), and Issuing Officer (staff usernames
-and emails). Operator (permittee) names are kept, as in the SLO archive.
+descriptions and street addresses), Issuing Officer (staff usernames
+and emails), and Site Name (some values are street addresses, and it
+often repeats the Location Narrative). Operator (permittee) names are
+kept, as in the SLO archive.
 The agent column in the roster CSV is left blank so personal agent names
 never enter the repo. M, T, R and S (PLSS meridian, township, range,
 section) are kept; no coordinates are added.
@@ -66,6 +68,7 @@ DROP = {
     "Email",
     "Location Narrative",
     "Issuing Officer",
+    "Site Name",
 }
 
 
