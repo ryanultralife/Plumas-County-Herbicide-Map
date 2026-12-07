@@ -1,0 +1,116 @@
+STATUS: SENT 2026-12-07 about 8:34 AM PT as an in-thread email reply (Gmail message 1a2515b74f960ac9). Reference copy only; do not send again.
+TO: Caltrans Public Records Center (reply to the clarification notice on R056712-120426)
+SUBJECT: Re: [Records Center] Public Records Request :: R056712-120426
+TRACKER ROW: caltrans-d4
+CHANNEL: reply by email to the clarification notice (the notice allows a reply by email or through the Public Records Center)
+ATTACHMENT: caltrans-d4-postmile-ranges.csv (same content as records-requests/outbox/caltrans-postmile-tables/caltrans-d4.csv)
+CONTEXT: On 2026-12-07 Caltrans paused the request until locations are given as county, state route and postmile range for each location (or cross streets, or two pictures; latitude and longitude not accepted). Reply is due within 10 business days of 2026-12-07, about 2026-12-21. The request is not narrowed: it covers every District 4 state route in the nine counties for its full length in each county.
+PUBLIC REPO: agencies are named at office level; individual staff names and personal contact details are not used.
+
+--- body below ---
+
+Dear Caltrans Public Records staff,
+
+Thank you for the quick review of Public Records Request R056712-120426 and for the guidance on how to identify locations.
+
+To clarify the locations: our request covers herbicide applications along each of the state routes listed below, for the full length of each route within the named county. We are not narrowing it to particular sites. Every location is given below as county, state route and postmile range (no latitude or longitude).
+
+The list has 88 county and route entries for the nine District 4 counties named in the request: Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma. Each entry gives the first and last postmile of that route within the county. Postmile prefixes (R, T, M, N and similar) are shown as they appear in Caltrans' data. Where a route has realigned or independent-alignment (L/R suffix) segments, or gaps between segments, each segment is listed individually in the attached CSV (caltrans-d4-postmile-ranges.csv).
+
+County, Route, PM begin to PM end
+Alameda, SR-13, PM 4.262 to PM 13.738
+Alameda, SR-24, PM R1.847 to PM R6.241
+Alameda, SR-61, PM 14.800 to PM 21.967
+Alameda, SR-77, PM 0.098 to PM 0.452
+Alameda, I-80, PM R0.000 to PM 8.036
+Alameda, SR-84, PM R0.000 to PM N28.159
+Alameda, SR-92, PM R0.000 to PM 6.798
+Alameda, SR-112, PM R0.000 to PM 1.782
+Alameda, SR-123, PM 0.000 to PM 5.177
+Alameda, SR-185, PM 3.205 to PM 10.519
+Alameda, I-205, PM L0.000 to PM L0.643
+Alameda, SR-238, PM 0.000 to PM 16.696
+Alameda, SR-260, PM R0.640 to PM R0.838
+Alameda, SR-262, PM R0.000 to PM R1.070
+Alameda, I-580, PM 0.808 to PM 48.044
+Alameda, I-680, PM M0.000 to PM R21.879
+Alameda, I-880, PM R0.000 to PM R33.920
+Alameda, I-880S, PM 0.000L to PM 1.463L
+Alameda, I-980, PM 0.009 to PM 2.036
+Contra Costa, SR-4, PM 0.000 to PM 48.392
+Contra Costa, SR-24, PM R0.000 to PM 9.684
+Contra Costa, I-80, PM 0.000 to PM 14.139
+Contra Costa, SR-123, PM 0.000 to PM 2.198
+Contra Costa, SR-160, PM 0.000 to PM L1.339
+Contra Costa, SR-242, PM L0.000 to PM R3.398
+Contra Costa, I-580, PM 0.000 to PM 7.786
+Contra Costa, I-680, PM R0.000 to PM 24.934
+Marin, SR-1, PM 0.000 to PM 50.509
+Marin, SR-37, PM R11.200 to PM 14.617
+Marin, US-101, PM 0.000 to PM R27.568
+Marin, SR-131, PM 0.000 to PM 4.392
+Marin, I-580, PM 0.000 to PM 4.782
+Napa, SR-12, PM 0.000 to PM 3.314
+Napa, SR-29, PM 0.000 to PM 48.582
+Napa, I-80, PM 6.814 to PM 8.004
+Napa, SR-121, PM 0.000 to PM 22.083
+Napa, SR-128, PM 0.000 to PM 34.266
+Napa, SR-221, PM 0.000 to PM 2.682
+San Francisco, SR-1, PM R0.000 to PM 7.077
+San Francisco, SR-35, PM 0.000 to PM 3.164
+San Francisco, I-80, PM L3.786 to PM R8.866
+San Francisco, SR-82, PM 0.000 to PM R0.208
+San Francisco, US-101, PM 0.000 to PM R9.561
+San Francisco, I-280, PM R0.000 to PM T7.543
+San Mateo, SR-1, PM 0.000 to PM R48.558
+San Mateo, SR-9, PM 21.223 to PM 24.720
+San Mateo, SR-35, PM 0.000 to PM 31.537
+San Mateo, SR-82, PM 0.000 to PM 25.150
+San Mateo, SR-84, PM 0.000 to PM R30.149
+San Mateo, SR-92, PM 0.000 to PM R18.801
+San Mateo, US-101, PM 0.000 to PM 26.107
+San Mateo, SR-109, PM 1.103 to PM 1.870
+San Mateo, SR-114, PM 5.000 to PM 5.926
+San Mateo, I-280, PM R0.000 to PM R26.877
+San Mateo, I-380, PM T4.703 to PM 6.760
+Santa Clara, SR-9, PM 0.000 to PM 11.448
+Santa Clara, SR-17, PM 0.000 to PM 13.949
+Santa Clara, SR-25, PM 0.000 to PM 2.560
+Santa Clara, SR-35, PM R0.000 to PM 17.121
+Santa Clara, SR-82, PM 9.781 to PM 26.370
+Santa Clara, SR-85, PM 0.000 to PM R24.059
+Santa Clara, SR-87, PM 0.000 to PM 9.220
+Santa Clara, US-101, PM 0.028 to PM 52.550
+Santa Clara, SR-130, PM 0.000 to PM 22.503
+Santa Clara, SR-152, PM 0.000 to PM R35.161
+Santa Clara, SR-156, PM 0.000 to PM M1.096
+Santa Clara, SR-237, PM R0.000 to PM 11.080
+Santa Clara, I-280, PM R0.000 to PM 20.625
+Santa Clara, I-680, PM M0.000 to PM M9.935
+Santa Clara, I-880, PM 0.000 to PM 10.502
+Solano, SR-12, PM 0.000 to PM 26.410
+Solano, SR-29, PM 0.000 to PM 5.955
+Solano, SR-37, PM R0.000 to PM R11.410
+Solano, I-80, PM 0.000 to PM R44.720
+Solano, SR-84, PM 0.134 to PM 13.672
+Solano, SR-113, PM 0.000 to PM R22.450
+Solano, SR-128, PM 0.000 to PM 0.754
+Solano, SR-220, PM 0.000 to PM 3.200
+Solano, I-505, PM R0.000 to PM R10.626
+Solano, I-680, PM R0.627 to PM 13.126
+Solano, SR-780, PM 1.221 to PM 7.441
+Sonoma, SR-1, PM 0.000 to PM 58.583
+Sonoma, SR-12, PM 9.230 to PM 41.361
+Sonoma, SR-37, PM 0.000 to PM R6.245
+Sonoma, US-101, PM R0.000 to PM R56.219
+Sonoma, SR-116, PM 0.000 to PM 46.755
+Sonoma, SR-121, PM 0.000 to PM 11.618
+Sonoma, SR-128, PM 0.000 to PM 24.761
+
+Source: Caltrans State Highway Network Postmiles layer (Caltrans GIS, SHN_Postmiles feature service, https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHhighway/SHN_Postmiles/FeatureServer/0, also published on data.ca.gov as "State Highway Network Postmiles"). We read the begin and end postmile of every District 4 segment from that layer on December 7, 2026. If any range differs from your own Postmile Query Tool results, please tell us and we will use yours.
+
+Please confirm that this meets your request for clarification so that R056712-120426 can resume. If you need anything else, we are glad to provide it.
+
+Thank you,
+SprayMap California
+spraymapca@gmail.com · spraymapca.org
