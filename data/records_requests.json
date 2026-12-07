@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "about": "Public-records paper trail for SprayMap California. One row per request to a public agency: what we asked, when, what came back, and whether it is on the site yet. Agencies are named at office level; individual staff are not published. Dates are day-precise where confirmed from the spraymapca inbox, month-precise (YYYY-MM) where reconstructed. 'sent'/'acknowledged' rows with no reply after 30 days are shown as follow-up due. Maintained by the monthly data-asks task; humans commit.",
   "status_legend": {
     "drafted": "letter written, not yet sent",
@@ -1505,11 +1505,11 @@
       "channel": "online public-records form",
       "ref": "NC-42000",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed 2026-12-04 on the NCTD records portal. Follow-up 2026-12-14 if no 10-day determination. Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/14-nctd-row-herbicide-form.txt. Official channel: https://customerservicenctd.powerappsportals.com/pra-request/. NCTD's Contact page directs public records requests to its online request portal (https://gonctd.com/contact-us/). NCTD's proposed FY2026 budget lists debris, vegetation removal and weed spraying; NCTD has a right-of-way Integrated Pest Management Plan. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed 2026-12-04 on the NCTD records portal. Follow-up 2026-12-14 if no 10-day determination. Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/14-nctd-row-herbicide-form.txt. Official channel: https://customerservicenctd.powerappsportals.com/pra-request/. NCTD's Contact page directs public records requests to its online request portal (https://gonctd.com/contact-us/). NCTD's proposed FY2026 budget lists debris, vegetation removal and weed spraying; NCTD has a right-of-way Integrated Pest Management Plan. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-07] 2026-12-04 (about 4:34 PM PT): NCTD confirmed receipt by email and logged the request as PRR No. 2026-3267; responsive records due on or before 2026-12-14. No records produced yet."
     },
     {
       "id": "caltrans-d11",
@@ -2093,11 +2093,11 @@
       "channel": "GovQA portal",
       "ref": "R056712-120426",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed 2026-12-04 on the Caltrans Public Records Center. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/31-caltrans-d4-portal.txt. Official channel: https://caltrans.mycusthelp.com/ — name \"Caltrans District 4\" in the request. Caltrans asked (2026-09-14) for filings through its Public Records Center. Same channel and layout as the earlier District requests (tracker rows caltrans-d1, caltrans-d6, caltrans-d9, caltrans-d10, caltrans-d12). One District 4 request covers all of its counties. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 4 chemical usage of 25,171 lb active ingredient on 7,857 acres. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed 2026-12-04 on the Caltrans Public Records Center. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/31-caltrans-d4-portal.txt. Official channel: https://caltrans.mycusthelp.com/ — name \"Caltrans District 4\" in the request. Caltrans asked (2026-09-14) for filings through its Public Records Center. Same channel and layout as the earlier District requests (tracker rows caltrans-d1, caltrans-d6, caltrans-d9, caltrans-d10, caltrans-d12). One District 4 request covers all of its counties. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 4 chemical usage of 25,171 lb active ingredient on 7,857 acres. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-07] 2026-12-07 (about 8:16 AM PT): Caltrans asked through the Public Records Center for clarification before release: exact locations by county, state route and postmile range (or cross streets, or two location pictures) for each location, not latitude/longitude. The request is paused until we reply; reply within 10 business days of 2026-12-07 or it may be closed. No records produced yet."
     },
     {
       "id": "caltrans-d9-inyo-mono",
@@ -2205,11 +2205,11 @@
       "channel": "form",
       "ref": "1a2434e26e8a0cd4",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via email to the Pesticide Use Enforcement inbox with the department Public Records Request Form (PRR-01) (ref Gmail message 1a2434e26e8a0cd4). Follow-up 2026-12-14 if no 10-day determination. Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/07-solano-ag-sites-form.txt. Official channel: Solano County Department of Agriculture Public Records Request Form, completed and emailed to the department's Pesticide Use Enforcement inbox (the same route the department gave for our 2026 names request). For our earlier request the department asked that its own Public Records Request Form be completed and sent to its Pesticide Use Enforcement inbox. Paste the body below into the form's description field, sign as SprayMap California, and email the form to that inbox. Not a duplicate: The tracker row solano asks for the operator name roster only and is still open; no site or location records were requested. Solano's mapped share is 68.6%. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed/Sent 2026-12-04 via email to the Pesticide Use Enforcement inbox with the department Public Records Request Form (PRR-01) (ref Gmail message 1a2434e26e8a0cd4). Follow-up 2026-12-14 if no 10-day determination. Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/07-solano-ag-sites-form.txt. Official channel: Solano County Department of Agriculture Public Records Request Form, completed and emailed to the department's Pesticide Use Enforcement inbox (the same route the department gave for our 2026 names request). For our earlier request the department asked that its own Public Records Request Form be completed and sent to its Pesticide Use Enforcement inbox. Paste the body below into the form's description field, sign as SprayMap California, and email the form to that inbox. Not a duplicate: The tracker row solano asks for the operator name roster only and is still open; no site or location records were requested. Solano's mapped share is 68.6%. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-07] 2026-12-04 (about 4:43 PM PT): the Department confirmed it received this second request and will process it together with the earlier one (row solano); it asked us to allow 2 weeks for the data. No records produced yet."
     },
     {
       "id": "solano-pw-roadside",
@@ -2569,11 +2569,11 @@
       "channel": "email",
       "ref": "1a24356b84617081",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24356b84617081). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-4782858987907591392. Channel: The department lists its inbox on its county page and in the CDFA commissioner directory (https://www.cdfa.ca.gov/exec/county/documents/countycommissionersealercontactinfo.pdf). Copy: records-requests/outbox/2026-12-04-statewide-w4/03-marin-ag-names-sites.txt. Not a duplicate: No earlier request to this office in the tracker or the spraymapca mailbox. Marin's mapped share is 5.2% and its named share is 0.1%, so this one request asks for both names and sites. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending."
+      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24356b84617081). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-4782858987907591392. Channel: The department lists its inbox on its county page and in the CDFA commissioner directory (https://www.cdfa.ca.gov/exec/county/documents/countycommissionersealercontactinfo.pdf). Copy: records-requests/outbox/2026-12-04-statewide-w4/03-marin-ag-names-sites.txt. Not a duplicate: No earlier request to this office in the tracker or the spraymapca mailbox. Marin's mapped share is 5.2% and its named share is 0.1%, so this one request asks for both names and sites. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-07] 2026-12-04 (about 4:36 PM PT): the Department replied that to formally request records we must complete its attached Information Request form (asks for name, address and phone number) and return it by email. Not yet returned. No records produced yet."
     },
     {
       "id": "marin-ipm-herbicide",
