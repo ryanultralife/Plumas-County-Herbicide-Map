@@ -25,7 +25,12 @@ dates, and they are not loaded onto the map as applications.
 
 Personal contact columns were removed before commit: Agent Name, Mailing
 Address, City, State, Zip, Phone, Location Narrative (site street
-addresses), and Issuing Officer. Operator (permittee) names are kept.
+addresses), Issuing Officer, and Site Name. Operator (permittee) names are
+kept.
+
+`Site Name` was dropped because some of its values are street addresses.
+This matches the Yuba archive. Site identifiers are still in `Site-ID`,
+and locations in M, T, R and S.
 
 The one-row-per-permit operator roster used by
 `build/enrich_operator_names.py` is
