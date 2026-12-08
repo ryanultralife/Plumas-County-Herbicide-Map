@@ -89,11 +89,11 @@ through CDPR PUR, so some 2020-2024 work could appear a second time there; `appl
 check. Before loading, run the owner-suffix check once against the `pur` rows for these counties.
 
 ## Load later (not now)
-**Apply order: migration, load, flag, rebuild, swap.** Nothing below has been run; `supabase/migrations/20261208000000_applications_loc_quality.sql`
+**Apply order: migration, load, flag, rebuild, swap.** These SQL files are kept in `sql/` in this folder, not in `supabase/migrations`, so that merging this PR cannot run them against the database. Nothing below has been run; `data/incoming/2026-12/caltrans-d3/sql/20261208000000_applications_loc_quality.sql`
 and `20261208000100_map_agg_n_approx_swap.sql` are in the repo but **not yet applied**.
 0. Run the owner-suffix overlap check above against the `pur` rows for the 11 counties and report it before writing anything.
 1. Owner review and merge of this PR.
-2. Apply `supabase/migrations/20261208000000_applications_loc_quality.sql` (adds the nullable `loc_quality` column; no rewrite).
+2. Apply `data/incoming/2026-12/caltrans-d3/sql/20261208000000_applications_loc_quality.sql` (adds the nullable `loc_quality` column; no rewrite).
 3. `python build/normalize_caltrans_d3.py <pdf>` (or use the committed CSV), then
    `python data/incoming/2026-12/pur2024-statewide/gen_sql_batches.py caltrans-d3-2020-2026.csv <outdir> caltrans`.
 4. Staging, batches, then the insert (`on conflict (app_id) do nothing`) as in `../pur2024-statewide`.
@@ -101,7 +101,7 @@ and `20261208000100_map_agg_n_approx_swap.sql` are in the repo but **not yet app
    (`app_id`), so there is no table scan, and it is safe to repeat. Do this before the rebuild, or the new cells show 0 approximate rows.
 6. Insert `caltrans-d3-operator.csv` into `operator_names`; `build/gen_operator_coverage.py`.
 7. Build `map_agg_next` once with `../pur2024-statewide/map_agg_next_onescan.sql` (now also emits `n_approx`; same output as
-   `supabase/map_aggregate.sql`), then apply `supabase/migrations/20261208000100_map_agg_n_approx_swap.sql` (it refuses to run if
+   `supabase/map_aggregate.sql`), then apply `data/incoming/2026-12/caltrans-d3/sql/20261208000100_map_agg_n_approx_swap.sql` (it refuses to run if
    `map_agg_next` lacks `n_approx`). Refresh `juris_agg` and `app_samples`, add an `ingest_log.json` entry.
 8. `CELLS_KEY` is already `map_agg:v21-approx:n,lbs,acres,c,ai,src,owners,meth,n_approx` (set by the PR that added the flag); bump it again
    only if the data changes after that. Until step 7 the page asks for `n_approx`, gets an error, and falls back to the previous column

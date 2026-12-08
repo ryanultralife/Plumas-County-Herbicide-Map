@@ -4,7 +4,7 @@
 -- any block needs; every block then re-aggregates b exactly as map_aggregate.sql does from rows.
 -- Swap afterwards exactly like build/backfill_pur_method.py --refresh-map.
 -- n_approx (added with applications.loc_quality): rows with loc_quality like 'low-%', counted from b.
--- Requires supabase/migrations/20261208000000_applications_loc_quality.sql to have been applied first.
+-- Requires data/incoming/2026-12/caltrans-d3/sql/20261208000000_applications_loc_quality.sql to have been applied first.
 set work_mem='64MB';
 drop materialized view if exists public.map_agg_next;
 create materialized view public.map_agg_next as
