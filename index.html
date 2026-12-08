@@ -700,7 +700,14 @@ function cellPopup(p){
   var h='<b>'+(p.county||'?')+' County</b>'+(p.region?' <span style="color:#777">· '+regionLabel(p.region)+'</span>':'');
   h+='<br><b>'+(+p.n||0).toLocaleString()+'</b> applications'+((+p.lbs)?' · <b>'+(+p.lbs).toLocaleString()+'</b> lb':'')+(yr?' · '+(yr[0]===yr[1]?yr[0]:yr[0]+'–'+yr[1]):'');
   if(+p.acres>0){var rate=(+p.lbs>0)?(+p.lbs/+p.acres):0;
-    h+='<div style="font-size:11.5px;color:#3a7a3a" title="Total acres the applications here reported treating. This is treatment-acres, NOT unique land: a field sprayed more than once is counted each time, and a single treatment can extend beyond this ~1 sq-mi section (California reports the treated acreage but places it at the section). The rate is total pounds &divide; these acres — the average active-ingredient pounds per acre treated.">🌾 <b>'+Math.round(+p.acres).toLocaleString()+'</b> acres reported treated <span style="color:#888">(treatment-acres, not unique land)</span>'+(rate>0?' · avg <b>'+rate.toFixed(2)+'</b> lb/acre':'')+'</div>';}
+    /* Acres hover title. Cells with approximate (postmile-placed) rows must not mention a ~1 sq-mi section: all-approximate cells describe roadside work along a highway stretch,
+       mixed cells describe the survey-section rows and the highway-stretch rows. Cells with no approximate rows keep the original title unchanged. */
+    (function(){var a=approxN(p),n=+p.n||0;
+      var T0='a single treatment can extend beyond this ~1 sq-mi section (California reports the treated acreage but places it at the section). ';
+      var TA='this dot is placed along a highway stretch (the midpoint of the stretch the work was reported on), so the treated stretch can extend away from it along the road. ';
+      var TM='the treated area can extend beyond this dot: the survey-section rows are placed at their section, and some rows here are roadside work placed along a highway stretch. ';
+      var t=(a>0&&a>=n)?TA:(a>0?TM:T0);
+    h+='<div style="font-size:11.5px;color:#3a7a3a" title="Total acres the applications here reported treating. This is treatment-acres, NOT unique land: a field sprayed more than once is counted each time, and '+t+'The rate is total pounds &divide; these acres — the average active-ingredient pounds per acre treated.">🌾 <b>'+Math.round(+p.acres).toLocaleString()+'</b> acres reported treated <span style="color:#888">(treatment-acres, not unique land)</span>'+(rate>0?' · avg <b>'+rate.toFixed(2)+'</b> lb/acre':'')+'</div>';})();}
   /* Location line. Cells with approximate (postmile-placed) rows do not claim a ~1 sq-mi survey section: all-approximate cells say the point is
      placed along a highway stretch; mixed cells keep the survey-section line and add the highway-stretch note. Cells with no approximate rows are unchanged. */
   (function(){var a=approxN(p),n=+p.n||0,ll='📍 '+(+p.lat).toFixed(3)+', '+(+p.lon).toFixed(3);var ds='font-size:11px;color:#777;margin:3px 0 1px';
