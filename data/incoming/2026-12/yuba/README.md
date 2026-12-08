@@ -46,7 +46,7 @@ names are kept, as in the SLO archive.
 `Site Name` was dropped because some of its values are street addresses. In
 this export it often repeats the site's Location Narrative text (mostly cross
 streets and map references), and about 30 distinct Site Name values include a
-street address. This is stricter than the SLO archive, which kept `Site Name`.
+street address. The SLO archive drops `Site Name` too.
 Site identifiers are still in `Site-ID`, and locations in M, T, R and S.
 
 The one-row-per-permit operator roster in the format

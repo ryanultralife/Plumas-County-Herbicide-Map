@@ -65,6 +65,7 @@ DROP = {
     "Phone",
     "Location Narrative",
     "Issuing Officer",
+    "Site Name",
 }
 
 def clean(v):
