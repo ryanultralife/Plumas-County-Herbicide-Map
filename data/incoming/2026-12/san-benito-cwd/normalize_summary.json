@@ -1,0 +1,99 @@
+{
+ "pulled": "2026-12-07",
+ "permit_reports": {
+  "files": {
+   "PermitUseReport.xlsx": 9,
+   "PermitUseReportrequest.xlsx": 9
+  },
+  "identical_after_pii_drop": true,
+  "rows_after_dedupe": 9
+ },
+ "permit_sites": 5,
+ "applications_csv_rows": 9,
+ "already_on_map_as_cdpr_pur": 9,
+ "new_rows_to_load": 0,
+ "applications_with_section": 9,
+ "applications_with_ai_lbs": 0,
+ "monthly_summary": {
+  "rows": 50,
+  "month_range": [
+   "2020-05",
+   "2023-07"
+  ],
+  "has_location": false,
+  "totals_by_product": {
+   "DIMENSION 2EW (Gallon)": {
+    "rows": 2,
+    "quantity": 7.5,
+    "applications": 3
+   },
+   "GARLON 4 (Gallon)": {
+    "rows": 10,
+    "quantity": 23.5,
+    "applications": 13
+   },
+   "GARLON 4 (Ounce)": {
+    "rows": 1,
+    "quantity": 6.0,
+    "applications": 1
+   },
+   "GLY STAR ORIGINAL (Gallon)": {
+    "rows": 7,
+    "quantity": 17.25,
+    "applications": 9
+   },
+   "GLY STAR ORIGINAL (Ounce)": {
+    "rows": 1,
+    "quantity": 3.0,
+    "applications": 1
+   },
+   "NEW CENTURY OIL SPREADER (Gallon)": {
+    "rows": 9,
+    "quantity": 8.0,
+    "applications": 16
+   },
+   "NEW CENTURY OIL SPREADER (Ounce)": {
+    "rows": 1,
+    "quantity": 2.0,
+    "applications": 1
+   },
+   "NEW CENTURY OIL SPREADER (Quart)": {
+    "rows": 3,
+    "quantity": 5.0,
+    "applications": 2
+   },
+   "RAMIK OATS KILLS GROUND SQUIRRELS (Pounds)": {
+    "rows": 1,
+    "quantity": 10.0,
+    "applications": 4
+   },
+   "RODENT BAIT CHLOROPHACINONE TREATED GRAIN (0.01%) (Pounds)": {
+    "rows": 9,
+    "quantity": 79.0,
+    "applications": 34
+   },
+   "ROUNDUP POWERMAX HERBICIDE (Gallon)": {
+    "rows": 4,
+    "quantity": 9.0,
+    "applications": 4
+   },
+   "ROUNDUP PRO HERBICIDE (Gallon)": {
+    "rows": 1,
+    "quantity": 2.0,
+    "applications": 2
+   },
+   "ROZOL RODENTICIDE 0.1% DRY CONCENTRATE (Pounds)": {
+    "rows": 1,
+    "quantity": 10.0,
+    "applications": 1
+   }
+  }
+ },
+ "pdfs": {
+  "doc02402720261207095835.pdf": "image-only (no text layer)",
+  "doc02403120261207100016.pdf": "image-only (no text layer)",
+  "doc02403220261207100126.pdf": "image-only (no text layer)",
+  "doc02403320261207100223.pdf": "image-only (no text layer)",
+  "doc02403420261207100359.pdf": "image-only (no text layer)"
+ }
+}
