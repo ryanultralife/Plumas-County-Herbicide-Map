@@ -4,6 +4,8 @@
 --   src = source -> [cnt,lbs]                       (drives source layers: pur/facts/thp)
 --   ai  = top-5 active ingredients [name,cnt]
 --   owners = top-5 owners/applicators [name,cnt]
+--   n_approx = rows whose map point is only approximate (applications.loc_quality like 'low-%', e.g. roadside work
+--          placed at the midpoint of a long highway postmile range); 0 for ordinary section-centroid rows
 --   meth = application type -> [cnt,lbs]
 --          aerial | ground | fumigation | chemigation | other | unknown
 --          unknown = blank method, plus USFS FACTS "Chemical" (not an aerial/ground code)
@@ -52,6 +54,12 @@ own_ranked as (
   group by 1,2,3
 ),
 own_top as (select lat, lon, jsonb_agg(jsonb_build_array(owner,c) order by c desc) filter (where rn<=5) owners from own_ranked group by lat, lon),
+apx as (
+  select round(lat::numeric,3) lat, round(lon::numeric,3) lon, count(*)::int n_approx
+  from public.applications where lat is not null and lon is not null and year between 2020 and 2026
+    and loc_quality like 'low-%'
+  group by 1,2
+),
 meth_agg as (
   select lat, lon, jsonb_object_agg(mk, arr) meth from (
     select round(lat::numeric,3) lat, round(lon::numeric,3) lon,
@@ -81,12 +89,14 @@ meth_agg as (
 )
 select a.lat, a.lon, a.county, a.region, a.n, a.lbs, a.acres, a.c,
        coalesce(t.ai,'[]'::jsonb) ai, coalesce(s.src,'{}'::jsonb) src,
-       coalesce(o.owners,'[]'::jsonb) owners, coalesce(mm.meth,'{}'::jsonb) meth
+       coalesce(o.owners,'[]'::jsonb) owners, coalesce(mm.meth,'{}'::jsonb) meth,
+       coalesce(x.n_approx,0) n_approx
 from agg a
   left join ai_top  t using (lat, lon)
   left join src_agg s using (lat, lon)
   left join own_top o using (lat, lon)
-  left join meth_agg mm using (lat, lon);
+  left join meth_agg mm using (lat, lon)
+  left join apx x using (lat, lon);
 
 create unique index if not exists map_agg_ll on public.map_agg (lat, lon);
 grant select on public.map_agg to anon;  -- raw applications table stays RLS-private
