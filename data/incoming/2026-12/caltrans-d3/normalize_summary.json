@@ -1,0 +1,145 @@
+{
+ "source_pdf_pages": null,
+ "work_orders": 3577,
+ "product_quantity_rows": 10033,
+ "rows_by_year": {
+  "2020": 1884,
+  "2021": 1675,
+  "2022": 1629,
+  "2023": 1429,
+  "2024": 1198,
+  "2025": 1150,
+  "2026": 1068
+ },
+ "rows_by_county": {
+  "Sacramento": 2887,
+  "Butte": 1756,
+  "Sutter": 997,
+  "Yolo": 910,
+  "Colusa": 743,
+  "Placer": 698,
+  "Yuba": 604,
+  "Nevada": 603,
+  "Glenn": 516,
+  "El Dorado": 319
+ },
+ "lbs_ai_loaded_by_year": {
+  "2020": 33968.7,
+  "2021": 38746.0,
+  "2022": 49845.3,
+  "2023": 38068.8,
+  "2024": 34480.5,
+  "2025": 29136.9,
+  "2026": 29609.4
+ },
+ "rows_with_amount": 7873,
+ "lbs_ai_loaded_total": 253855.7,
+ "lbs_ai_reported_by_caltrans_total": 293262.2,
+ "top_products": [
+  [
+   "ROUNDUP PROMAX",
+   1113
+  ],
+  [
+   "ACCORD XRT II",
+   937
+  ],
+  [
+   "ROUNDUP PRO CONCENTRATE",
+   928
+  ],
+  [
+   "MILESTONE",
+   879
+  ],
+  [
+   "ESPLANADE 200 SC",
+   707
+  ],
+  [
+   "DIMENSION 2EW",
+   609
+  ],
+  [
+   "VASTLAN",
+   536
+  ],
+  [
+   "TARGET PRO-SPREADER",
+   526
+  ],
+  [
+   "GALLERY SC",
+   511
+  ],
+  [
+   "CLEANTRAXX",
+   470
+  ],
+  [
+   "IN-PLACE",
+   294
+  ],
+  [
+   "R-11 SPREADER ACTIVATOR",
+   277
+  ],
+  [
+   "HASTEN EA",
+   272
+  ],
+  [
+   "CAPSTONE",
+   228
+  ],
+  [
+   "ACTIVATOR 90",
+   227
+  ]
+ ],
+ "activity_codes": {
+  "C21040": 7049,
+  "E12040": 2873,
+  "T40040": 64,
+  "G42040": 22,
+  "G12040": 5,
+  "C31040": 5,
+  "C20040": 5,
+  "E10040": 4,
+  "E11040": 3,
+  "C32140": 3
+ },
+ "placed_rows": 9302,
+ "unplaced_rows": 731,
+ "placement_rate": 0.9271,
+ "placed_by_confidence": {
+  "approx-segment-midpoint": 3307,
+  "low-long-range-midpoint": 5241,
+  "low-mixed-prefix": 469,
+  "approx-segment-midpoint+county-ambiguous": 285
+ },
+ "unplaced_reasons": {
+  "no postmile (yard / park-and-ride / rest area)": 91,
+  "postmile not found on Caltrans SHN layer": 640
+ },
+ "parse_checks": {
+  "work orders": 3577,
+  "duplicate work order numbers": 0,
+  "rows missing oz or lbs": 0,
+  "acres mismatch (WO acres but UOM not ACRE)": 0
+ },
+ "parse_stats": {
+  "quantity rows": 10033
+ },
+ "parse_failures": [],
+ "parse_failure_count": 0,
+ "lbs_per_oz_spread_over_5pct": {
+  "6840-11430": 1.115,
+  "6840-17852": 1.073,
+  "6840-70410": 1.445,
+  "6840-25657": 1.155,
+  "6840-10299": 1.357,
+  "6840-23841": 1.249,
+  "6840-24514": 1.142
+ }
+}
