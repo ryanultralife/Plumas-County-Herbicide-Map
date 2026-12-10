@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "about": "Public-records paper trail for SprayMap California. One row per request to a public agency: what we asked, when, what came back, and whether it is on the site yet. Agencies are named at office level; individual staff are not published. Dates are day-precise where confirmed from the spraymapca inbox, month-precise (YYYY-MM) where reconstructed. 'sent'/'acknowledged' rows with no reply after 30 days are shown as follow-up due. Maintained by the monthly data-asks task; humans commit.",
   "status_legend": {
     "drafted": "letter written, not yet sent",
@@ -669,7 +669,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Resubmitted 2026-12-04 by email to the USDA FS WOFOIA inbox per the R5 auto-reply. Follow-up 2027-01-05 if no acknowledgement (20 working days). Drafted 2026-08 for the Working Forests analysis. Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox, trimmed to the cost items (contract unit costs, timber appraisal and haul-cost records, stewardship cost tables); pesticide-use records are covered by FOIA 2026-FS-R5-05799-F and the 2026-09-24 Region-wide FOIA. 10-day follow-up due 2026-12-08. [intake 2026-12-04] 2026-11-28 (about 12:22 PM PT): the Forest Service R5 FOIA mailbox auto-replied that, effective 2026-10-01, FOIA requests for regional offices must be submitted by email to SM.FS.WOFOIA@usda.gov, the USDA Public Access Link (login.gov account required), the foia.gov national portal, or by mail. Our email to the R5 mailbox may not be processed; resubmit through one of those channels. This is an automatic reply, not a determination. The same auto-reply may apply to other R5 FOIA emails. [tracker 2026-12-07 afternoon] 2026-12-07 (about 12:40 PM PT): the USDA Forest Service FOIA Service Center acknowledged the request, stating it was received on November 30, 2026, and assigned tracking number 2027-FS-WO-01817-F. The acknowledgement lists the three Plumas National Forest cost-record categories (reforestation and vegetation-management contract costs; timber sale appraisal worksheets and R5 LogCost/HaulCost exports; stewardship project cost tables), date range 1/1/2020 to 12/7/2026. Acknowledgement only, no records."
+      "notes": "Resubmitted 2026-12-04 by email to the USDA FS WOFOIA inbox per the R5 auto-reply. Follow-up 2027-01-05 if no acknowledgement (20 working days). Drafted 2026-08 for the Working Forests analysis. Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox, trimmed to the cost items (contract unit costs, timber appraisal and haul-cost records, stewardship cost tables); pesticide-use records are covered by FOIA 2026-FS-R5-05799-F and the 2026-09-24 Region-wide FOIA. 10-day follow-up due 2026-12-08. [intake 2026-12-04] 2026-11-28 (about 12:22 PM PT): the Forest Service R5 FOIA mailbox auto-replied that, effective 2026-10-01, FOIA requests for regional offices must be submitted by email to SM.FS.WOFOIA@usda.gov, the USDA Public Access Link (login.gov account required), the foia.gov national portal, or by mail. Our email to the R5 mailbox may not be processed; resubmit through one of those channels. This is an automatic reply, not a determination. The same auto-reply may apply to other R5 FOIA emails. [tracker 2026-12-07 afternoon] 2026-12-07 (about 12:40 PM PT): the USDA Forest Service FOIA Service Center acknowledged the request, stating it was received on November 30, 2026, and assigned tracking number 2027-FS-WO-01817-F. The acknowledgement lists the three Plumas National Forest cost-record categories (reforestation and vegetation-management contract costs; timber sale appraisal worksheets and R5 LogCost/HaulCost exports; stewardship project cost tables), date range 1/1/2020 to 12/7/2026. Acknowledgement only, no records. [sweep 2026-12-08] The 10-day follow-up date 2026-12-08 was reached, but no follow-up was drafted: the USDA Forest Service FOIA Service Center acknowledged the request on 2026-12-07 and assigned tracking number 2027-FS-WO-01817-F. The later follow-up remains 2027-01-05 if there is no further response."
     },
     {
       "id": "calfire-pra",
@@ -851,7 +851,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-23 (records-requests/outbox/2026-09-23-tahoe-water/01). Tahoe basin, Truckee, Carson and Walker watersheds: any herbicide analyte in surface/lake/groundwater monitoring, Tahoe Keys aquatic-herbicide test monitoring, aquatic-weed permit notices. Recipient from the Board's public-records page. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08. 2026-12-04: Board staff acknowledged under PRA 261122 and asked us to clarify item d) (ambient/SWAMP stations and analytes): whether it covers other programs (SPoT, bioassessment, HAB, bacteria) and whether it means routine stations only or also as-needed stations, including outside entities' data the Board holds. Revised in-thread clarification drafted 2026-12-04 (records-requests/outbox/2026-12-04/01-lahontan-clarify-item-d.txt): item d) covers every station and program where water, sediment or tissue samples were analyzed for pesticides or herbicides, including SWAMP ambient monitoring and SPoT; routine stations plus as-needed sampling and outside-entity monitoring the Board holds; and bioassessment, HAB and bacterial monitoring only where pesticide or herbicide analytes were measured (bioassessment-only, HAB-only and bacteria-only data are out of scope). Items a-c of the original request are unchanged. Links to CEDEN/GeoTracker would fully satisfy item d). Electronic format is preferred; rolling batches are welcome. Clarification sent in-thread 2026-12-04 (about 12:37 PM PT) from the spraymapca inbox, copying the Board's PRA inbox."
+      "notes": "Drafted 2026-09-23 (records-requests/outbox/2026-09-23-tahoe-water/01). Tahoe basin, Truckee, Carson and Walker watersheds: any herbicide analyte in surface/lake/groundwater monitoring, Tahoe Keys aquatic-herbicide test monitoring, aquatic-weed permit notices. Recipient from the Board's public-records page. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08. 2026-12-04: Board staff acknowledged under PRA 261122 and asked us to clarify item d) (ambient/SWAMP stations and analytes): whether it covers other programs (SPoT, bioassessment, HAB, bacteria) and whether it means routine stations only or also as-needed stations, including outside entities' data the Board holds. Revised in-thread clarification drafted 2026-12-04 (records-requests/outbox/2026-12-04/01-lahontan-clarify-item-d.txt): item d) covers every station and program where water, sediment or tissue samples were analyzed for pesticides or herbicides, including SWAMP ambient monitoring and SPoT; routine stations plus as-needed sampling and outside-entity monitoring the Board holds; and bioassessment, HAB and bacterial monitoring only where pesticide or herbicide analytes were measured (bioassessment-only, HAB-only and bacteria-only data are out of scope). Items a-c of the original request are unchanged. Links to CEDEN/GeoTracker would fully satisfy item d). Electronic format is preferred; rolling batches are welcome. Clarification sent in-thread 2026-12-04 (about 12:37 PM PT) from the spraymapca inbox, copying the Board's PRA inbox. [sweep 2026-12-08] The 10-day follow-up date 2026-12-08 was reached, but no follow-up was drafted: the Board acknowledged the request on 2026-12-04 (PRA 261122) and asked us to clarify item d), and our clarification was sent the same day. Waiting on the Board."
     },
     {
       "id": "tahoe-water-suppliers",
@@ -865,7 +865,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/02). Raw lake-intake testing for herbicides and any Tahoe Keys test monitoring at intakes. To the TWSA inbox (drinktahoetap@ivgid.org). Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08."
+      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/02). Raw lake-intake testing for herbicides and any Tahoe Keys test monitoring at intakes. To the TWSA inbox (drinktahoetap@ivgid.org). Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08. [sweep 2026-12-08] 10-day follow-up drafted 2026-12-08 as an in-thread Gmail draft, unsent (records-requests/outbox/2026-12-08-followups/01-twsa-followup.txt). No reply found in the spraymapca mailbox as of 2026-12-08. The Association is a private body, so the follow-up does not cite a Public Records Act deadline."
     },
     {
       "id": "cvrwqcb-r5-tahoe-counties",
@@ -879,7 +879,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/03), to the Nonpoint Source contact that answered the Plumas request. West-slope herbicide analytes, post-fire (Caldor, Mosquito) and timber-order herbicide notices, SWAMP station analyte lists. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08."
+      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/03), to the Nonpoint Source contact that answered the Plumas request. West-slope herbicide analytes, post-fire (Caldor, Mosquito) and timber-order herbicide notices, SWAMP station analyte lists. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08. [sweep 2026-12-08] 10-day follow-up sent 2026-12-08 (8:55 AM PT) as an in-thread reply from spraymapca to the same records address as the November 28 request (Gmail message 1a25694c059a78f3; copy: records-requests/outbox/2026-12-08-followups/04-cvrwqcb-r5-tahoe-counties-followup.txt). No acknowledgement or reply on this request found in the spraymapca mailbox as of 2026-12-08."
     },
     {
       "id": "pcwa",
@@ -893,7 +893,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/04). Raw/source-water herbicide testing, watershed sanitary survey pesticide sections, herbicide-application notices. Treated-water results come from the state EDT pull, so not asked for. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08."
+      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/04). Raw/source-water herbicide testing, watershed sanitary survey pesticide sections, herbicide-application notices. Treated-water results come from the state EDT pull, so not asked for. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08. [sweep 2026-12-08] 10-day follow-up sent 2026-12-08 (8:55 AM PT) as an in-thread reply from spraymapca to the same records address as the November 28 request (Gmail message 1a25694acf5ea4e5; copy: records-requests/outbox/2026-12-08-followups/02-pcwa-followup.txt). No acknowledgement or reply found in the spraymapca mailbox as of 2026-12-08."
     },
     {
       "id": "nid",
@@ -935,7 +935,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/07). Raw/source-water herbicide testing, watershed sanitary survey pesticide sections, herbicide-application notices. Treated-water results come from the state EDT pull, so not asked for. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08."
+      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/07). Raw/source-water herbicide testing, watershed sanitary survey pesticide sections, herbicide-application notices. Treated-water results come from the state EDT pull, so not asked for. Sent by email 2026-11-28 (12:19 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08. [sweep 2026-12-08] 10-day follow-up sent 2026-12-08 (8:55 AM PT) as an in-thread reply from spraymapca to the same records address as the November 28 request (Gmail message 1a25694ba252a550; copy: records-requests/outbox/2026-12-08-followups/03-stpud-followup.txt). No acknowledgement or reply found in the spraymapca mailbox as of 2026-12-08."
     },
     {
       "id": "placer-ag-pur-2024",
@@ -1897,11 +1897,11 @@
       "channel": "NextRequest portal",
       "ref": "26-923",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed 2026-12-04 on the Town of Paradise NextRequest portal. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/17-paradise-roadside-portal.txt. Official channel: https://townofparadiseca.nextrequest.com/. The Town's Public Records Request page directs requests to its NextRequest portal (https://www.paradiseca.gov/1676/Public-Records-Request---Freedom-of-Info; https://townofparadiseca.nextrequest.com/). The Town's Roadside Vegetation Management Program applies herbicide on public rights-of-way in some areas and offers No-Spray Agreements. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed 2026-12-04 on the Town of Paradise NextRequest portal. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/17-paradise-roadside-portal.txt. Official channel: https://townofparadiseca.nextrequest.com/. The Town's Public Records Request page directs requests to its NextRequest portal (https://www.paradiseca.gov/1676/Public-Records-Request---Freedom-of-Info; https://townofparadiseca.nextrequest.com/). The Town's Roadside Vegetation Management Program applies herbicide on public rights-of-way in some areas and offers No-Spray Agreements. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-08] 2026-12-08 (about 8:25 AM PT): the Town of Paradise NextRequest portal posted a message on request #26-923 saying it is processing the request and will let us know when it is ready. Acknowledgement only, no records. Status sent -> acknowledged."
     },
     {
       "id": "slo-pw-flood-roads",
@@ -2261,11 +2261,11 @@
       "channel": "email",
       "ref": "1a24349a95df4850",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349a95df4850). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r965130019195776566. Channel: Contra Costa County asks that records requests go to the department that holds the records (https://www.contracosta.ca.gov/2345/Public-Records); Public Works lists this inbox on its department page (https://www.contracosta.ca.gov/227/Public-Works). The Flood Control & Water Conservation District is staffed by Public Works, so one request covers roads and flood control. Copy: records-requests/outbox/2026-12-04-statewide-w3/11-cc-pw-flood-roadside.txt. The county IPM program's reports to the Board of Supervisors record Public Works herbicide use on roadsides and flood control channels. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending."
+      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349a95df4850). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r965130019195776566. Channel: Contra Costa County asks that records requests go to the department that holds the records (https://www.contracosta.ca.gov/2345/Public-Records); Public Works lists this inbox on its department page (https://www.contracosta.ca.gov/227/Public-Works). The Flood Control & Water Conservation District is staffed by Public Works, so one request covers roads and flood control. Copy: records-requests/outbox/2026-12-04-statewide-w3/11-cc-pw-flood-roadside.txt. The county IPM program's reports to the Board of Supervisors record Public Works herbicide use on roadsides and flood control channels. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-08] 2026-12-08 (about 7:05 AM PT): Contra Costa County Public Works emailed that the department received the Public Records Act request on December 4, 2026, and anticipates a response on or before December 14, 2026. Department reference PRR-2026-356. Acknowledgement only, no records. Status sent -> acknowledged."
     },
     {
       "id": "ebrpd-herbicide",
