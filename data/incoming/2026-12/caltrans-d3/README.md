@@ -62,6 +62,14 @@ Nothing is geocoded from text.
 The point is one location for a whole stretch of road, so it is useful for a county/corridor view, not for
 "was this spot sprayed". The map should say so wherever these rows are shown.
 
+**Decision (owner, on #77): these rows stay on the map**, drawn as "location approximate" and not hidden.
+The flag travels as `applications.loc_quality` (new nullable text column) -> `map_agg.n_approx` (rows in the cell with
+`loc_quality like 'low-%'`) -> `index.html`. Values written for this load are the sidecar `confidence` of each placed row;
+the `low-` ones are `low-long-range-midpoint` (5,241 rows) and `low-mixed-prefix` (469), 5,710 rows in all. The
+`approx-segment-midpoint` rows (range 5 miles or less) are written too but are not drawn as approximate.
+A map cell is drawn as a dashed hollow ring with a "Location approximate" tooltip when at least half of its rows are
+approximate; any cell with at least one such row gets a "Location approximate" line in its popup. The map key explains the ring.
+
 ## Amounts
 - `amount` = the pounds of active ingredient **Caltrans reports** on that line (unit `lbs`); this script computes no
   pounds. The product amount as printed (ounces, `product_amount`/`product_unit`) is in the sidecar.
@@ -81,9 +89,20 @@ through CDPR PUR, so some 2020-2024 work could appear a second time there; `appl
 check. Before loading, run the owner-suffix check once against the `pur` rows for these counties.
 
 ## Load later (not now)
+**Apply order: migration, load, flag, rebuild, swap.** These SQL files are kept in `sql/` in this folder, not in `supabase/migrations`, so that merging this PR cannot run them against the database. Nothing below has been run; `data/incoming/2026-12/caltrans-d3/sql/20261208000000_applications_loc_quality.sql`
+and `20261208000100_map_agg_n_approx_swap.sql` are in the repo but **not yet applied**.
+0. Run the owner-suffix overlap check above against the `pur` rows for the 11 counties and report it before writing anything.
 1. Owner review and merge of this PR.
-2. `python build/normalize_caltrans_d3.py <pdf>` (or use the committed CSV), then
+2. Apply `data/incoming/2026-12/caltrans-d3/sql/20261208000000_applications_loc_quality.sql` (adds the nullable `loc_quality` column; no rewrite).
+3. `python build/normalize_caltrans_d3.py <pdf>` (or use the committed CSV), then
    `python data/incoming/2026-12/pur2024-statewide/gen_sql_batches.py caltrans-d3-2020-2026.csv <outdir> caltrans`.
-3. Staging, batches, then the insert (`on conflict (app_id) do nothing`) as in `../pur2024-statewide`.
-4. Insert `caltrans-d3-operator.csv` into `operator_names`; `build/gen_operator_coverage.py`.
-5. Rebuild `map_agg` once, refresh `juris_agg` and `app_samples`, add an `ingest_log.json` entry, bump `CELLS_KEY`.
+4. Staging, batches, then the insert (`on conflict (app_id) do nothing`) as in `../pur2024-statewide`.
+5. Write the flag: `python gen_loc_quality_sql.py <outdir2>` (this folder) and run the batch(es). It updates by primary key
+   (`app_id`), so there is no table scan, and it is safe to repeat. Do this before the rebuild, or the new cells show 0 approximate rows.
+6. Insert `caltrans-d3-operator.csv` into `operator_names`; `build/gen_operator_coverage.py`.
+7. Build `map_agg_next` once with `../pur2024-statewide/map_agg_next_onescan.sql` (now also emits `n_approx`; same output as
+   `supabase/map_aggregate.sql`), then apply `data/incoming/2026-12/caltrans-d3/sql/20261208000100_map_agg_n_approx_swap.sql` (it refuses to run if
+   `map_agg_next` lacks `n_approx`). Refresh `juris_agg` and `app_samples`, add an `ingest_log.json` entry.
+8. `CELLS_KEY` is already `map_agg:v21-approx:n,lbs,acres,c,ai,src,owners,meth,n_approx` (set by the PR that added the flag); bump it again
+   only if the data changes after that. Until step 7 the page asks for `n_approx`, gets an error, and falls back to the previous column
+   set (`v20-pur2022`), so the map keeps working with no approximate styling.

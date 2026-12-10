@@ -690,13 +690,32 @@ function sectionOwnHtml(p){ var o=sectionOwn(p); if(!o) return '';
   if(o.c==='usfs' && p.owners && p.owners.length){ var top=mergeOwners(p.owners)[0]; var oc=top?ownerClass(top.label):null;
     if(oc && oc.label==='Private timberland') mism=' <span style="color:#a66">&mdash; a private timber operator on National-Forest land; at this ~1 sq-mi resolution the section straddles ownership.</span>'; }
   return '<div style="font-size:11px;color:#4a6a4a;margin:2px 0 1px" title="Land ownership at this section centroid, from USFS ownership data (point-in-polygon). Sections are ~1 sq mi and can straddle ownership boundaries.">'+lbl+mism+'</div>'; }
+/* Location confidence. n_approx counts rows placed at the midpoint of a road stretch; a cell is drawn as approximate when at least half its rows are. */
+function approxN(p){var a=+p.n_approx||0,n=+p.n||0;return a>n?n:(a>0?a:0);}
+function approxCell(p){var n=+p.n||0;return n>0&&approxN(p)*2>=n;}
+function approxHtml(p){var a=approxN(p);if(!a)return '';var n=+p.n||0,all=a>=n;
+  return '<div style="font-size:11.5px;color:#9a4a00;background:#fff4e5;border-left:3px solid #fd8d3c;padding:3px 6px;margin:4px 0" title="Roadside work is reported by highway postmile range, not by a point. Where the range is long (over 5 miles) or its ends sit on different postmile prefixes, the point is the midpoint of that stretch. The work happened somewhere along the road."><b>Location approximate</b> &mdash; '+(all?'all ':'')+a.toLocaleString()+(all?'':' of '+n.toLocaleString())+' application row'+(a>1?'s':'')+' here are roadside work placed at the midpoint of a stretch of road. It was done somewhere along that road, not necessarily at this dot.</div>';}
 function cellPopup(p){
   var byc=_byClass(p.c||{}), yr=_years(p.c||{});
   var h='<b>'+(p.county||'?')+' County</b>'+(p.region?' <span style="color:#777">· '+regionLabel(p.region)+'</span>':'');
   h+='<br><b>'+(+p.n||0).toLocaleString()+'</b> applications'+((+p.lbs)?' · <b>'+(+p.lbs).toLocaleString()+'</b> lb':'')+(yr?' · '+(yr[0]===yr[1]?yr[0]:yr[0]+'–'+yr[1]):'');
   if(+p.acres>0){var rate=(+p.lbs>0)?(+p.lbs/+p.acres):0;
-    h+='<div style="font-size:11.5px;color:#3a7a3a" title="Total acres the applications here reported treating. This is treatment-acres, NOT unique land: a field sprayed more than once is counted each time, and a single treatment can extend beyond this ~1 sq-mi section (California reports the treated acreage but places it at the section). The rate is total pounds &divide; these acres — the average active-ingredient pounds per acre treated.">🌾 <b>'+Math.round(+p.acres).toLocaleString()+'</b> acres reported treated <span style="color:#888">(treatment-acres, not unique land)</span>'+(rate>0?' · avg <b>'+rate.toFixed(2)+'</b> lb/acre':'')+'</div>';}
-  h+='<div style="font-size:11px;color:#777;margin:3px 0 1px" title="California publishes each pesticide use only to its ~1-square-mile Public Land Survey section — never an exact field or address. This dot marks that reported square mile (kept on its land portion when the section touches water). Homes, roads or shoreline under the dot do NOT mean they were sprayed; the application was somewhere within this square mile.">📍 '+(+p.lat).toFixed(3)+', '+(+p.lon).toFixed(3)+' — marks the reported ~1 sq-mi survey section, <u>not</u> an exact address. <span style="color:#a66">Terrain under the dot may not be what was treated.</span></div>';
+    /* Acres hover title. Cells with approximate (postmile-placed) rows must not mention a ~1 sq-mi section: all-approximate cells describe roadside work along a highway stretch,
+       mixed cells describe the survey-section rows and the highway-stretch rows. Cells with no approximate rows keep the original title unchanged. */
+    (function(){var a=approxN(p),n=+p.n||0;
+      var T0='a single treatment can extend beyond this ~1 sq-mi section (California reports the treated acreage but places it at the section). ';
+      var TA='this dot is placed along a highway stretch (the midpoint of the stretch the work was reported on), so the treated stretch can extend away from it along the road. ';
+      var TM='the treated area can extend beyond this dot: the survey-section rows are placed at their section, and some rows here are roadside work placed along a highway stretch. ';
+      var t=(a>0&&a>=n)?TA:(a>0?TM:T0);
+    h+='<div style="font-size:11.5px;color:#3a7a3a" title="Total acres the applications here reported treating. This is treatment-acres, NOT unique land: a field sprayed more than once is counted each time, and '+t+'The rate is total pounds &divide; these acres — the average active-ingredient pounds per acre treated.">🌾 <b>'+Math.round(+p.acres).toLocaleString()+'</b> acres reported treated <span style="color:#888">(treatment-acres, not unique land)</span>'+(rate>0?' · avg <b>'+rate.toFixed(2)+'</b> lb/acre':'')+'</div>';})();}
+  /* Location line. Cells with approximate (postmile-placed) rows do not claim a ~1 sq-mi survey section: all-approximate cells say the point is
+     placed along a highway stretch; mixed cells keep the survey-section line and add the highway-stretch note. Cells with no approximate rows are unchanged. */
+  (function(){var a=approxN(p),n=+p.n||0,ll='📍 '+(+p.lat).toFixed(3)+', '+(+p.lon).toFixed(3);var ds='font-size:11px;color:#777;margin:3px 0 1px';
+    if(a>0&&a>=n){h+='<div style="'+ds+'" title="Roadside work is reported by highway postmile range, not by a point. Where the range is long (over 5 miles) or its ends sit on different postmile prefixes, the point is the midpoint of that stretch. The work happened somewhere along the road.">'+ll+' &mdash; roadside work placed along a highway stretch, <u>not</u> at an exact spot. <span style="color:#a66">The road under the dot may not be where it was done.</span></div>';return;}
+    h+='<div style="font-size:11px;color:#777;margin:3px 0 1px" title="California publishes each pesticide use only to its ~1-square-mile Public Land Survey section — never an exact field or address. This dot marks that reported square mile (kept on its land portion when the section touches water). Homes, roads or shoreline under the dot do NOT mean they were sprayed; the application was somewhere within this square mile.">📍 '+(+p.lat).toFixed(3)+', '+(+p.lon).toFixed(3)+' — marks the reported ~1 sq-mi survey section, <u>not</u> an exact address. <span style="color:#a66">Terrain under the dot may not be what was treated.</span></div>';
+    if(a>0){h+='<div style="'+ds+'" title="Some rows here are roadside work reported by highway postmile range and placed at the midpoint of that stretch of road.">Some rows here are roadside work placed along a highway stretch, not at an exact spot.</div>';}
+  })();
+  h+=approxHtml(p);
   h+=sectionOwnHtml(p);
   h+='<b>By type:</b><ul style="margin:2px 0 3px 15px;padding:0;list-style:none">';
   CLASS_ORDER.concat(['unknown']).forEach(function(cl){if(byc[cl]&&byc[cl][0]){h+='<li><span style="color:'+(CLASS_COLORS[cl]||'#888')+'">●</span> '+clsLabel(cl)+' — '+byc[cl][0].toLocaleString()+(byc[cl][1]?' ('+byc[cl][1].toLocaleString()+' lb)':'')+'</li>';}});
@@ -756,17 +775,21 @@ function liveCount(url){ /* row count only: Range 0-0 + exact count header */
 /* Loaders cache the IN-FLIGHT promise (not a boolean) so concurrent callers all wait for
    real completion, and clear it on failure so a transient error can be retried later. */
 var CELLS_URL_BASE=SB_URL+'/rest/v1/map_agg?select=lat,lon,county,region,n,lbs,acres,c,ai,src,owners&order=lat.asc,lon.asc';
-var CELLS_URL=SB_URL+'/rest/v1/map_agg?select=lat,lon,county,region,n,lbs,acres,c,ai,src,owners,meth&order=lat.asc,lon.asc';
-var CELLS_KEY='map_agg:v20-pur2022:n,lbs,acres,c,ai,src,owners,meth';
+var CELLS_URL_PREV=SB_URL+'/rest/v1/map_agg?select=lat,lon,county,region,n,lbs,acres,c,ai,src,owners,meth&order=lat.asc,lon.asc';
+var CELLS_KEY_PREV='map_agg:v20-pur2022:n,lbs,acres,c,ai,src,owners,meth';
+/* n_approx = rows in the cell whose point is only approximate (roadside work placed at the midpoint of a road stretch). Until map_agg is rebuilt with that column the request 400s and the loader falls back to the previous column set, so the map never breaks. */
+var CELLS_URL=SB_URL+'/rest/v1/map_agg?select=lat,lon,county,region,n,lbs,acres,c,ai,src,owners,meth,n_approx&order=lat.asc,lon.asc';
+var CELLS_KEY='map_agg:v21-approx:n,lbs,acres,c,ai,src,owners,meth,n_approx';
 var CELLS_KEY_BASE='map_agg:v13-tahoe2022:n,lbs,acres,c,ai,src,owners';
 var CELLS_P=null, CELLS_PARTIAL=null, CELLS_FALLBACK=false;
 function rowsHaveMethod(rows){return !!(rows&&rows.length&&rows[0]&&rows[0].meth);}
+function rowsHaveApprox(rows){return !!(rows&&rows.length&&rows[0]&&rows[0].meth&&rows[0].n_approx!=null);}
 function adoptCells(rows){CELLS=rows;CELLS_PARTIAL=null;return CELLS;}
 function revalidateCells(cachedTotal){
   liveCount(CELLS_URL).then(function(total){
     if(!(total>0)||total===cachedTotal) return;
     pagedFetch(CELLS_URL).then(function(rows){
-      if(!rows.length||!rowsHaveMethod(rows)) return;
+      if(!rows.length||!rowsHaveApprox(rows)) return;
       adoptCells(rows); idbPut(CELLS_KEY,{rows:rows,total:rows.length});
       if(typeof map!=='undefined'&&map){rebuildLayers();updateMapStat();}
     }).catch(function(){});
@@ -776,12 +799,22 @@ function loadCells(){
   if(CELLS) return Promise.resolve(CELLS);
   if(CELLS_P) return CELLS_P;
   CELLS_P=idbGet(CELLS_KEY).then(function(hit){
-    if(hit&&hit.rows&&hit.rows.length&&rowsHaveMethod(hit.rows)){revalidateCells(hit.total||hit.rows.length);return adoptCells(hit.rows);}
+    if(hit&&hit.rows&&hit.rows.length&&rowsHaveApprox(hit.rows)){revalidateCells(hit.total||hit.rows.length);return adoptCells(hit.rows);}
     return pagedFetch(CELLS_URL).then(function(rows){
       if(!rows.length)throw 0;
-      if(!rowsHaveMethod(rows)) throw 0;
+      if(!rowsHaveApprox(rows)) throw 0;
       idbPut(CELLS_KEY,{rows:rows,total:rows.length});
       return adoptCells(rows);
+    }).catch(function(){
+      /* map_agg not rebuilt with n_approx yet: use the previous column set (cached copy first) */
+      return idbGet(CELLS_KEY_PREV).then(function(prev){
+        if(prev&&prev.rows&&prev.rows.length&&rowsHaveMethod(prev.rows)) return adoptCells(prev.rows);
+        return pagedFetch(CELLS_URL_PREV).then(function(rows){
+          if(!rows.length||!rowsHaveMethod(rows)) throw 0;
+          idbPut(CELLS_KEY_PREV,{rows:rows,total:rows.length});
+          return adoptCells(rows);
+        });
+      });
     }).catch(function(){
       return idbGet(CELLS_KEY_BASE).then(function(old){
         if(old&&old.rows&&old.rows.length){return adoptCells(old.rows);}
@@ -1200,7 +1233,12 @@ function buildMap(){
      at layer-build time; maxHeight keeps the tall popup scrollable instead of clipping
      behind the fixed nav, and autoPan padding clears the header. */
   var POPUP_OPTS={maxWidth:330,maxHeight:Math.min(380,Math.max(220,window.innerHeight-220)),autoPanPaddingTopLeft:L.point(12,90)};
-  function bindCell(m,p){return m.bindPopup(function(){return cellPopup(p);},POPUP_OPTS);}
+  function bindCell(m,p){m.bindPopup(function(){return cellPopup(p);},POPUP_OPTS);
+    if(approxCell(p)) m.bindTooltip('Location approximate',{sticky:true,direction:'top',opacity:.95});
+    return m;}
+  /* cells whose points are mostly approximate: dashed ring, near-transparent fill (hollow), same colour as the solid version */
+  function apxStyle(p,o){if(!approxCell(p))return o;if(o.fill===false){o.dashArray='4 3';return o;}
+    o.color=o.fillColor;o.weight=2;o.opacity=1;o.dashArray='4 3';o.fillOpacity=.14;return o;}
   function reg(label,builder,on){var g=L.layerGroup();g._builder=builder;overlays[label]=g;if(on){lazy.push(g);}return g;}
   var isMobile=window.innerWidth<600;
   /* dominant pesticide class of a cell (most pounds, then most applications) */
@@ -1211,19 +1249,19 @@ function buildMap(){
      on both desktop and mobile. */
   reg('◉ All applications', function(g){drawSet().forEach(function(p){var dc=domClass(p);if(!dc)return;
       var lbs=SCOPE.method?methStats(p,SCOPE.method)[1]:(+p.lbs||0);
-      bindCell(L.circleMarker([p.lat,p.lon],{renderer:canvas,radius:rAmt(lbs),weight:0.7,color:'#ffffff',opacity:.9,fillColor:(CLASS_COLORS[dc]||'#8a8a8a'),fillOpacity:.9}),p).addTo(g);});}, true);
+      bindCell(L.circleMarker([p.lat,p.lon],apxStyle(p,{renderer:canvas,radius:rAmt(lbs),weight:0.7,color:'#ffffff',opacity:.9,fillColor:(CLASS_COLORS[dc]||'#8a8a8a'),fillOpacity:.9})),p).addTo(g);});}, true);
   /* Per-class layers = optional toggles to isolate a single class, on desktop AND mobile
      (the layer control is collapsed by default, so the list never crowds the small screen). */
   CLASS_ORDER.forEach(function(cl){
     reg('◉ '+clsLabel(cl), function(g){drawSet().forEach(function(p){var cc=_byClass(p.c||{})[cl];if(!cc||!cc[0])return;
       var lbs=SCOPE.method?methStats(p,SCOPE.method)[1]:cc[1];
-      bindCell(L.circleMarker([p.lat,p.lon],{renderer:canvas,radius:rAmt(lbs),weight:1,color:'#ffffff',opacity:.95,fillColor:CLASS_COLORS[cl],fillOpacity:.95}),p).addTo(g);});}, false);
+      bindCell(L.circleMarker([p.lat,p.lon],apxStyle(p,{renderer:canvas,radius:rAmt(lbs),weight:1,color:'#ffffff',opacity:.95,fillColor:CLASS_COLORS[cl],fillOpacity:.95})),p).addTo(g);});}, false);
   });
   Object.keys(SRC_META).forEach(function(sk){
     reg('▣ '+SRC_META[sk].label, function(g){drawSet().forEach(function(p){var sv=p.src&&p.src[sk],n=sv?_num(sv):0;if(!n)return;var sl=Array.isArray(sv)?sv[1]:0;
-      bindCell(L.circleMarker([p.lat,p.lon],{renderer:canvas,radius:rAmt(sl),color:SRC_META[sk].color,weight:2.5,fill:false,opacity:.95}),p).addTo(g);});});
+      bindCell(L.circleMarker([p.lat,p.lon],apxStyle(p,{renderer:canvas,radius:rAmt(sl),color:SRC_META[sk].color,weight:2.5,fill:false,opacity:.95})),p).addTo(g);});});
   });
-  reg('▦ Total intensity (all products)', function(g){drawSet().forEach(function(p){var st=methStats(p,SCOPE.method);if(!st[0])return;bindCell(L.circleMarker([p.lat,p.lon],{renderer:canvas,radius:rAmt(SCOPE.method?st[1]:(+p.lbs||0)),weight:0.6,color:'#ffffff',opacity:.45,fillColor:'#ff5a1f',fillOpacity:.62}),p).addTo(g);});}, false);
+  reg('▦ Total intensity (all products)', function(g){drawSet().forEach(function(p){var st=methStats(p,SCOPE.method);if(!st[0])return;bindCell(L.circleMarker([p.lat,p.lon],apxStyle(p,{renderer:canvas,radius:rAmt(SCOPE.method?st[1]:(+p.lbs||0)),weight:0.6,color:'#ffffff',opacity:.45,fillColor:'#ff5a1f',fillOpacity:.62})),p).addTo(g);});}, false);
   /* Water-quality monitoring stations (Central Valley RWQCB, Dixie Fire / Greenville). Coordinates
      from the Board's DRAFT results sheet (R5 PRA #633, Oct 2026); earlier road-description estimates replaced. Distinct blue
      diamond so it reads as a monitoring site, never a spray dot. On by default so the
@@ -1427,7 +1465,7 @@ function buildMap(){
   var lg=L.control({position:'bottomright'});lg.onAdd=function(){var d=L.DomUtil.create('div','legend');
     var body;
       var rows=CLASS_ORDER.concat(['unknown']).map(function(cl){return '<span class="ring" style="background:'+CLASS_COLORS[cl]+';border:0"></span> '+clsLabel(cl)+(cl==='unknown'?' <span style="color:#888">(record omits the product)</span>':'');}).join('<br>');
-      body='<span style="color:#888">Dots colored by dominant class; ◉ layers isolate one.</span><br>'+rows+'<br><span style="font-size:11px;color:#666"><b>Dot size = pounds applied</b> · ▦ total-intensity &amp; ▣ source layers optional · CA 2020&ndash;2026<br><b>Type</b> (above the map) filters aerial, ground, fumigation, or other. Not reported means the aerial/ground field was blank, including USFS activities. With a type selected, dot size is that type\'s pounds.<br>Dots mark the ~1 sq-mi survey section, not the exact field.</span>';
+      body='<span style="color:#888">Dots colored by dominant class; ◉ layers isolate one.</span><br>'+rows+'<br><span style="font-size:11px;color:#666"><b>Dot size = pounds applied</b> · ▦ total-intensity &amp; ▣ source layers optional · CA 2020&ndash;2026<br><b>Type</b> (above the map) filters aerial, ground, fumigation, or other. Not reported means the aerial/ground field was blank, including USFS activities. With a type selected, dot size is that type\'s pounds.<br>Dots mark the ~1 sq-mi survey section, not the exact field.</span><br><span class="ring" style="background:transparent;border:2px dashed #555;box-sizing:border-box"></span> <b>Dashed hollow ring = location approximate</b> <span style="font-size:11px;color:#666">(roadside work placed at the midpoint of a stretch of road, not at a spot)</span>';
     /* Rolled up by default: only the title shows; click it to expand/collapse the key so
        it stays out of the way of the map when not in use. */
     d.innerHTML='<div class="lgh"><b>Map key</b> <span class="lgcar">▸</span></div><div class="lgbody" style="display:none;margin-top:6px">'+body+'</div>';
