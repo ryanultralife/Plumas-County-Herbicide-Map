@@ -1,0 +1,139 @@
+{
+ "county": "Solano",
+ "files": {
+  "solano-2020-2026-permit-site-commodity.csv": {
+   "source_sheet": "PermitSiteCommSearchResults",
+   "rows_in": 134819,
+   "rows_out": 134819,
+   "columns_dropped": [
+    "Agent Name",
+    "Mailing Address",
+    "City",
+    "State",
+    "Zip",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Phone",
+    "Alternate Phone",
+    "Cell",
+    "Fax",
+    "Email",
+    "Issuing Officer",
+    "Location Narrative",
+    "Site Name"
+   ],
+   "columns_kept": 43,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 567,
+   "by_year": {
+    "2020": 18403,
+    "2021": 23215,
+    "2022": 17723,
+    "2023": 20205,
+    "2024": 16631,
+    "2025": 21621,
+    "2026": 17021
+   },
+   "roster_permits": 567,
+   "roster_dropped_test_ids": []
+  },
+  "solano-2020-2026-permit-conditions.csv": {
+   "source_sheet": "PermitConditionsSearchResults",
+   "rows_in": 16297,
+   "rows_out": 16297,
+   "columns_dropped": [
+    "Agent Name",
+    "Mailing Address",
+    "City",
+    "State",
+    "Zip",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Phone",
+    "Alternate Phone",
+    "Cell",
+    "Fax",
+    "Email",
+    "Issuing Officer"
+   ],
+   "columns_kept": 27,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 625,
+   "by_year": {
+    "2020": 3358,
+    "2021": 2669,
+    "2022": 2259,
+    "2023": 2191,
+    "2024": 2045,
+    "2025": 1930,
+    "2026": 1845
+   },
+   "roster_permits": 625,
+   "roster_dropped_test_ids": []
+  },
+  "solano-notice-of-intent-2020-2026.csv": {
+   "source_sheet": "NoticeOfIntent",
+   "rows_in": 10382,
+   "rows_out": 10382,
+   "columns_dropped": [
+    "Site Location",
+    "Site Name",
+    "Environmental Changes",
+    "Applicator Name",
+    "Applicator License #",
+    "Applicator License Type",
+    "Applicator Address",
+    "Submitted By",
+    "Entered By",
+    "Reviewed By",
+    "Mitigation Notes",
+    "Time Waiver Reason"
+   ],
+   "columns_kept": 45,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 147,
+   "by_year": {
+    "2020": 1420,
+    "2021": 1402,
+    "2022": 1313,
+    "2023": 1043,
+    "2024": 1358,
+    "2025": 2059,
+    "2026": 1787
+   },
+   "roster_permits": 147,
+   "roster_dropped_test_ids": []
+  }
+ },
+ "roster": {
+  "file": "solano-2020-2026.csv",
+  "permits": 631,
+  "by_issuing_county_prefix": {
+   "48": 555,
+   "57": 42,
+   "28": 6,
+   "34": 5,
+   "49": 4,
+   "51": 4,
+   "39": 3,
+   "04": 2,
+   "43": 2,
+   "50": 2,
+   "03": 1,
+   "31": 1,
+   "11": 1,
+   "58": 1,
+   "44": 1,
+   "47": 1
+  }
+ }
+}
