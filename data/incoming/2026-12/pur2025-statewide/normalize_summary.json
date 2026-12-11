@@ -1,0 +1,466 @@
+{
+ "source": "CDPR PUR 2025 extract, records request #26-1234",
+ "ai_rows_read": 4649033,
+ "other_year_rows": 0,
+ "applications": 4194630,
+ "unknown_county": 0,
+ "rows_written": 4005457,
+ "with_section": 3269729,
+ "lbs": 149677211.6,
+ "skipped_counties": {
+  "Alameda": {
+   "rows": 31432,
+   "lbs": 254628.2
+  },
+  "Plumas": {
+   "rows": 2064,
+   "lbs": 99179.3
+  },
+  "Stanislaus": {
+   "rows": 155677,
+   "lbs": 5584557.8
+  }
+ },
+ "counties": {
+  "Alpine": {
+   "rows": 409,
+   "with_section": 23,
+   "ag_rows": 23,
+   "with_acres": 25,
+   "no_date": 0,
+   "lbs": 2169.9
+  },
+  "Amador": {
+   "rows": 6057,
+   "with_section": 2827,
+   "ag_rows": 2827,
+   "with_acres": 2848,
+   "no_date": 0,
+   "lbs": 58942.4
+  },
+  "Butte": {
+   "rows": 55336,
+   "with_section": 46313,
+   "ag_rows": 46313,
+   "with_acres": 46675,
+   "no_date": 0,
+   "lbs": 2158810.3
+  },
+  "Calaveras": {
+   "rows": 4286,
+   "with_section": 1133,
+   "ag_rows": 1133,
+   "with_acres": 1144,
+   "no_date": 0,
+   "lbs": 38834.3
+  },
+  "Colusa": {
+   "rows": 49864,
+   "with_section": 46957,
+   "ag_rows": 46957,
+   "with_acres": 46996,
+   "no_date": 0,
+   "lbs": 2061275.0
+  },
+  "Contra Costa": {
+   "rows": 36268,
+   "with_section": 11517,
+   "ag_rows": 11517,
+   "with_acres": 12218,
+   "no_date": 0,
+   "lbs": 544809.3
+  },
+  "Del Norte": {
+   "rows": 2137,
+   "with_section": 1550,
+   "ag_rows": 1550,
+   "with_acres": 1365,
+   "no_date": 0,
+   "lbs": 87957.4
+  },
+  "El Dorado": {
+   "rows": 14438,
+   "with_section": 4877,
+   "ag_rows": 4877,
+   "with_acres": 5044,
+   "no_date": 0,
+   "lbs": 184429.3
+  },
+  "Fresno": {
+   "rows": 370524,
+   "with_section": 346889,
+   "ag_rows": 346889,
+   "with_acres": 346131,
+   "no_date": 0,
+   "lbs": 22961938.8
+  },
+  "Glenn": {
+   "rows": 50732,
+   "with_section": 47752,
+   "ag_rows": 47752,
+   "with_acres": 47804,
+   "no_date": 0,
+   "lbs": 1781747.5
+  },
+  "Humboldt": {
+   "rows": 4994,
+   "with_section": 3384,
+   "ag_rows": 3384,
+   "with_acres": 2240,
+   "no_date": 0,
+   "lbs": 24879.9
+  },
+  "Imperial": {
+   "rows": 77471,
+   "with_section": 73880,
+   "ag_rows": 73880,
+   "with_acres": 73895,
+   "no_date": 0,
+   "lbs": 3416147.9
+  },
+  "Inyo": {
+   "rows": 762,
+   "with_section": 35,
+   "ag_rows": 35,
+   "with_acres": 73,
+   "no_date": 0,
+   "lbs": 8727.6
+  },
+  "Kern": {
+   "rows": 232690,
+   "with_section": 214866,
+   "ag_rows": 214866,
+   "with_acres": 215084,
+   "no_date": 0,
+   "lbs": 20707862.8
+  },
+  "Kings": {
+   "rows": 86723,
+   "with_section": 79779,
+   "ag_rows": 79779,
+   "with_acres": 79798,
+   "no_date": 0,
+   "lbs": 5500404.5
+  },
+  "Lake": {
+   "rows": 11577,
+   "with_section": 9328,
+   "ag_rows": 9328,
+   "with_acres": 9324,
+   "no_date": 0,
+   "lbs": 607325.0
+  },
+  "Lassen": {
+   "rows": 3762,
+   "with_section": 2903,
+   "ag_rows": 2903,
+   "with_acres": 2915,
+   "no_date": 0,
+   "lbs": 197647.9
+  },
+  "Los Angeles": {
+   "rows": 121294,
+   "with_section": 8214,
+   "ag_rows": 8214,
+   "with_acres": 7657,
+   "no_date": 0,
+   "lbs": 1700939.8
+  },
+  "Madera": {
+   "rows": 106893,
+   "with_section": 98469,
+   "ag_rows": 98469,
+   "with_acres": 98448,
+   "no_date": 0,
+   "lbs": 6389058.7
+  },
+  "Marin": {
+   "rows": 9787,
+   "with_section": 480,
+   "ag_rows": 480,
+   "with_acres": 494,
+   "no_date": 0,
+   "lbs": 90115.8
+  },
+  "Mariposa": {
+   "rows": 1657,
+   "with_section": 83,
+   "ag_rows": 83,
+   "with_acres": 84,
+   "no_date": 0,
+   "lbs": 4593.2
+  },
+  "Mendocino": {
+   "rows": 12290,
+   "with_section": 9863,
+   "ag_rows": 9863,
+   "with_acres": 9372,
+   "no_date": 0,
+   "lbs": 694999.1
+  },
+  "Merced": {
+   "rows": 120204,
+   "with_section": 109936,
+   "ag_rows": 109936,
+   "with_acres": 110042,
+   "no_date": 0,
+   "lbs": 6935763.2
+  },
+  "Modoc": {
+   "rows": 4438,
+   "with_section": 3876,
+   "ag_rows": 3876,
+   "with_acres": 3897,
+   "no_date": 0,
+   "lbs": 100306.0
+  },
+  "Mono": {
+   "rows": 545,
+   "with_section": 94,
+   "ag_rows": 94,
+   "with_acres": 97,
+   "no_date": 0,
+   "lbs": 4362.6
+  },
+  "Monterey": {
+   "rows": 616996,
+   "with_section": 606014,
+   "ag_rows": 606014,
+   "with_acres": 599215,
+   "no_date": 0,
+   "lbs": 7999213.1
+  },
+  "Napa": {
+   "rows": 66121,
+   "with_section": 56960,
+   "ag_rows": 56960,
+   "with_acres": 57103,
+   "no_date": 0,
+   "lbs": 1312418.7
+  },
+  "Nevada": {
+   "rows": 4652,
+   "with_section": 674,
+   "ag_rows": 674,
+   "with_acres": 696,
+   "no_date": 0,
+   "lbs": 84125.9
+  },
+  "Orange": {
+   "rows": 63066,
+   "with_section": 4312,
+   "ag_rows": 4312,
+   "with_acres": 4499,
+   "no_date": 0,
+   "lbs": 757268.1
+  },
+  "Placer": {
+   "rows": 18748,
+   "with_section": 4599,
+   "ag_rows": 4599,
+   "with_acres": 5253,
+   "no_date": 0,
+   "lbs": 309760.1
+  },
+  "Riverside": {
+   "rows": 141515,
+   "with_section": 88221,
+   "ag_rows": 88221,
+   "with_acres": 84050,
+   "no_date": 0,
+   "lbs": 2773262.6
+  },
+  "Sacramento": {
+   "rows": 67762,
+   "with_section": 39245,
+   "ag_rows": 39245,
+   "with_acres": 34676,
+   "no_date": 0,
+   "lbs": 4759406.5
+  },
+  "San Benito": {
+   "rows": 57151,
+   "with_section": 54124,
+   "ag_rows": 54124,
+   "with_acres": 54109,
+   "no_date": 0,
+   "lbs": 631182.0
+  },
+  "San Bernardino": {
+   "rows": 44494,
+   "with_section": 5370,
+   "ag_rows": 5370,
+   "with_acres": 5230,
+   "no_date": 0,
+   "lbs": 401373.5
+  },
+  "San Diego": {
+   "rows": 139962,
+   "with_section": 85493,
+   "ag_rows": 85493,
+   "with_acres": 70112,
+   "no_date": 0,
+   "lbs": 1358649.7
+  },
+  "San Francisco": {
+   "rows": 11653,
+   "with_section": 510,
+   "ag_rows": 510,
+   "with_acres": 311,
+   "no_date": 0,
+   "lbs": 33895.8
+  },
+  "San Joaquin": {
+   "rows": 193319,
+   "with_section": 173952,
+   "ag_rows": 173952,
+   "with_acres": 173564,
+   "no_date": 0,
+   "lbs": 10095809.5
+  },
+  "San Luis Obispo": {
+   "rows": 93124,
+   "with_section": 83409,
+   "ag_rows": 83409,
+   "with_acres": 81912,
+   "no_date": 0,
+   "lbs": 2883795.8
+  },
+  "San Mateo": {
+   "rows": 20432,
+   "with_section": 3205,
+   "ag_rows": 3205,
+   "with_acres": 2678,
+   "no_date": 0,
+   "lbs": 183268.4
+  },
+  "Santa Barbara": {
+   "rows": 175037,
+   "with_section": 162146,
+   "ag_rows": 162146,
+   "with_acres": 154611,
+   "no_date": 0,
+   "lbs": 5331266.2
+  },
+  "Santa Clara": {
+   "rows": 58664,
+   "with_section": 30991,
+   "ag_rows": 30991,
+   "with_acres": 30109,
+   "no_date": 0,
+   "lbs": 920870.0
+  },
+  "Santa Cruz": {
+   "rows": 43021,
+   "with_section": 37354,
+   "ag_rows": 37354,
+   "with_acres": 32871,
+   "no_date": 0,
+   "lbs": 1281754.9
+  },
+  "Shasta": {
+   "rows": 10180,
+   "with_section": 4671,
+   "ag_rows": 4671,
+   "with_acres": 4593,
+   "no_date": 0,
+   "lbs": 190363.5
+  },
+  "Sierra": {
+   "rows": 400,
+   "with_section": 69,
+   "ag_rows": 69,
+   "with_acres": 88,
+   "no_date": 0,
+   "lbs": 1060.1
+  },
+  "Siskiyou": {
+   "rows": 8735,
+   "with_section": 7476,
+   "ag_rows": 7476,
+   "with_acres": 6989,
+   "no_date": 0,
+   "lbs": 930573.8
+  },
+  "Solano": {
+   "rows": 44315,
+   "with_section": 30650,
+   "ag_rows": 30650,
+   "with_acres": 30446,
+   "no_date": 0,
+   "lbs": 1134158.6
+  },
+  "Sonoma": {
+   "rows": 94625,
+   "with_section": 82628,
+   "ag_rows": 82628,
+   "with_acres": 79140,
+   "no_date": 0,
+   "lbs": 2408468.8
+  },
+  "Sutter": {
+   "rows": 50449,
+   "with_section": 44017,
+   "ag_rows": 44017,
+   "with_acres": 44071,
+   "no_date": 0,
+   "lbs": 2007889.0
+  },
+  "Tehama": {
+   "rows": 37239,
+   "with_section": 33399,
+   "ag_rows": 33399,
+   "with_acres": 33825,
+   "no_date": 0,
+   "lbs": 1016602.6
+  },
+  "Trinity": {
+   "rows": 1171,
+   "with_section": 895,
+   "ag_rows": 895,
+   "with_acres": 907,
+   "no_date": 0,
+   "lbs": 24791.4
+  },
+  "Tulare": {
+   "rows": 341041,
+   "with_section": 328352,
+   "ag_rows": 328352,
+   "with_acres": 328442,
+   "no_date": 0,
+   "lbs": 14257335.8
+  },
+  "Tuolumne": {
+   "rows": 3493,
+   "with_section": 731,
+   "ag_rows": 731,
+   "with_acres": 803,
+   "no_date": 0,
+   "lbs": 41546.8
+  },
+  "Ventura": {
+   "rows": 128016,
+   "with_section": 108535,
+   "ag_rows": 108535,
+   "with_acres": 107702,
+   "no_date": 0,
+   "lbs": 6106555.4
+  },
+  "Yolo": {
+   "rows": 61282,
+   "with_section": 48546,
+   "ag_rows": 48546,
+   "with_acres": 47566,
+   "no_date": 0,
+   "lbs": 3332730.3
+  },
+  "Yuba": {
+   "rows": 23656,
+   "with_section": 18153,
+   "ag_rows": 18153,
+   "with_acres": 18185,
+   "no_date": 0,
+   "lbs": 843766.6
+  }
+ }
+}
