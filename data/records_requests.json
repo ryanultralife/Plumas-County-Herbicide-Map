@@ -1015,11 +1015,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-12-01",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox to the District Clerk inbox listed on the district public-records page. Copy: records-requests/outbox/2026-12-01-tahoe/05-tahoe-city-pud.txt. 10-day follow-up due 2026-12-11. [sweep 2026-12-11] No acknowledgement or reply found in the spraymapca mailbox as of 2026-12-11. 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-11-sweep/02-tcpud-source-water-followup.txt). [sweep 2026-12-11 follow-up] 10-day follow-up sent 2026-12-11 (about 8:38 AM PT) by email from the spraymapca inbox, in the same thread as the December 1 request. Next follow-up 2026-12-21 if there is still no acknowledgement or determination."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox to the District Clerk inbox listed on the district public-records page. Copy: records-requests/outbox/2026-12-01-tahoe/05-tahoe-city-pud.txt. 10-day follow-up due 2026-12-11. [sweep 2026-12-11] No acknowledgement or reply found in the spraymapca mailbox as of 2026-12-11. 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-11-sweep/02-tcpud-source-water-followup.txt). [sweep 2026-12-11 follow-up] 10-day follow-up sent 2026-12-11 (about 8:38 AM PT) by email from the spraymapca inbox, in the same thread as the December 1 request. Next follow-up 2026-12-21 if there is still no acknowledgement or determination. [sweep 2026-12-11 midday] 2026-12-11 (about 8:57 AM PT): the District Clerk replied in the same thread, apologized for not acknowledging the December 1 request sooner, and confirmed receipt of all three items. Staff are searching District files. The District expects to give its determination, including an estimated date for any disclosable records, no later than Wednesday, December 23, 2026. Status sent -> acknowledged. No reply needed now; check after 2026-12-23."
     },
     {
       "id": "placer-pw-roadside",
