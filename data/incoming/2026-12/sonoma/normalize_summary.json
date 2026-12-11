@@ -1,0 +1,98 @@
+{
+ "county": "Sonoma",
+ "files": {
+  "sonoma-permit-site-commodity.csv": {
+   "source_sheet": "PermitSiteCommSearchResults",
+   "rows_in": 52274,
+   "rows_out": 52274,
+   "columns_dropped": [
+    "Agent Name",
+    "Mailing Address",
+    "City",
+    "State",
+    "Zip",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Phone",
+    "Alternate Phone",
+    "Cell",
+    "Fax",
+    "Email",
+    "Issuing Officer",
+    "Location Narrative",
+    "Site Name"
+   ],
+   "columns_kept": 43,
+   "scrubbed_cells": {
+    "Operator:street": 4
+   },
+   "names_withheld_rows": 0,
+   "permits": 1232,
+   "by_year": {
+    "2017": 1,
+    "2018": 148,
+    "2019": 193,
+    "2020": 6390,
+    "2021": 7043,
+    "2022": 7766,
+    "2023": 7950,
+    "2024": 7473,
+    "2025": 6777,
+    "2026": 7741,
+    "2027": 790,
+    "2028": 2
+   },
+   "roster_permits": 1232,
+   "roster_dropped_test_ids": []
+  },
+  "sonoma-notice-of-intent-2020-2026.csv": {
+   "source_sheet": "NoticeOfIntent",
+   "rows_in": 801,
+   "rows_out": 801,
+   "columns_dropped": [
+    "Site Location",
+    "Site Name",
+    "Environmental Changes",
+    "Applicator Name",
+    "Applicator License #",
+    "Applicator License Type",
+    "Applicator Address",
+    "Submitted By",
+    "Entered By",
+    "Reviewed By",
+    "Mitigation Notes",
+    "Time Waiver Reason"
+   ],
+   "columns_kept": 45,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 42,
+   "by_year": {
+    "2020": 45,
+    "2021": 24,
+    "2022": 46,
+    "2023": 55,
+    "2024": 51,
+    "2025": 224,
+    "2026": 356
+   },
+   "roster_permits": 42,
+   "roster_dropped_test_ids": []
+  }
+ },
+ "roster": {
+  "file": "sonoma-2017-2028.csv",
+  "permits": 1241,
+  "by_issuing_county_prefix": {
+   "49": 1224,
+   "28": 13,
+   "21": 1,
+   "11": 1,
+   "58": 1,
+   "23": 1
+  }
+ }
+}
