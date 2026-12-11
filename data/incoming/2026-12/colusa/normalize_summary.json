@@ -1,0 +1,133 @@
+{
+ "county": "Colusa",
+ "files": {
+  "colusa-2020-2026-permit-site-commodity.csv": {
+   "source_sheet": "PermitSiteCommSearchResults",
+   "rows_in": 144782,
+   "rows_out": 144782,
+   "columns_dropped": [
+    "Agent Name",
+    "Mailing Address",
+    "City",
+    "State",
+    "Zip",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Phone",
+    "Location Narrative",
+    "Site Name"
+   ],
+   "columns_kept": 27,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 8,
+   "permits": 730,
+   "by_year": {
+    "2020": 3,
+    "2021": 35338,
+    "2022": 22756,
+    "2023": 24199,
+    "2024": 18302,
+    "2025": 20144,
+    "2026": 24040
+   },
+   "roster_permits": 729,
+   "roster_dropped_test_ids": []
+  },
+  "colusa-notice-of-intent-2021-2026.csv": {
+   "source_sheet": "NoticeOfIntent",
+   "rows_in": 45575,
+   "rows_out": 45575,
+   "columns_dropped": [
+    "Site Location",
+    "Site Name",
+    "Environmental Changes",
+    "Applicator Name",
+    "Applicator License #",
+    "Applicator License Type",
+    "Applicator Address",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 39,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 400,
+   "by_year": {
+    "2021": 6805,
+    "2022": 3047,
+    "2023": 8325,
+    "2024": 8643,
+    "2025": 9261,
+    "2026": 9484,
+    "none": 10
+   },
+   "roster_permits": 400,
+   "roster_dropped_test_ids": []
+  },
+  "colusa-monthly-summary-2021-2026.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 16366,
+   "rows_out": 16366,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #"
+   ],
+   "columns_kept": 21,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 73,
+   "by_year": {
+    "2021": 1975,
+    "2022": 2088,
+    "2023": 2855,
+    "2024": 2998,
+    "2025": 3279,
+    "2026": 3080,
+    "none": 91
+   },
+   "cdpr_overlap": {
+    "mode": "monthly",
+    "cdpr_use_nos_by_year": {
+     "2025": 49864
+    },
+    "lines": {
+     "12|not_in_cdpr": 1,
+     "1|not_in_cdpr": 1,
+     "2021|not_in_cdpr": 1975,
+     "2022|not_in_cdpr": 2088,
+     "2023|not_in_cdpr": 2855,
+     "2024|not_in_cdpr": 2998,
+     "2025|in_cdpr": 2542,
+     "2025|not_in_cdpr": 737,
+     "2026|not_in_cdpr": 3080,
+     "5|not_in_cdpr": 2,
+     "no date|not_in_cdpr": 87
+    }
+   },
+   "roster_permits": 73,
+   "roster_dropped_test_ids": []
+  }
+ },
+ "roster": {
+  "file": "colusa-2020-2026.csv",
+  "permits": 734,
+  "by_issuing_county_prefix": {
+   "06": 667,
+   "11": 31,
+   "57": 16,
+   "51": 6,
+   "04": 4,
+   "60": 4,
+   "58": 2,
+   "34": 1,
+   "45": 1,
+   "31": 1,
+   "50": 1
+  }
+ }
+}
