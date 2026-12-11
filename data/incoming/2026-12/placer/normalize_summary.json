@@ -1,0 +1,106 @@
+{
+ "county": "Placer",
+ "files": {
+  "placer-ag-permit-use-report.csv": {
+   "source_sheet": "PermitUseReport",
+   "rows_in": 12523,
+   "rows_out": 12523,
+   "columns_dropped": [
+    "Site Location",
+    "Site Name",
+    "Applicator Name"
+   ],
+   "columns_kept": 20,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 1,
+   "permits": 168,
+   "by_year": "no date column in this export",
+   "cdpr_overlap": {
+    "mode": "nodate",
+    "cdpr_use_nos_by_year": {
+     "2025": 18748
+    },
+    "lines": {
+     "no date|in_cdpr": 4555,
+     "no date|not_in_cdpr": 7968
+    }
+   },
+   "roster_permits": 167,
+   "roster_dropped_test_ids": []
+  },
+  "placer-ag-notice-of-intent-2024-2026.csv": {
+   "source_sheet": "NoticeOfIntent",
+   "rows_in": 2269,
+   "rows_out": 2269,
+   "columns_dropped": [
+    "Site Location",
+    "Environmental Changes",
+    "Applicator Name",
+    "Applicator License #",
+    "Applicator License Type",
+    "Applicator Address",
+    "Submitted By"
+   ],
+   "columns_kept": 28,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 60,
+   "by_year": {
+    "2024": 738,
+    "2025": 889,
+    "2026": 642
+   },
+   "roster_permits": 60,
+   "roster_dropped_test_ids": []
+  },
+  "placer-monthly-summary-2024-2026.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 48604,
+   "rows_out": 48604,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #"
+   ],
+   "columns_kept": 14,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 1,
+   "permits": 63,
+   "by_year": {
+    "2024": 17077,
+    "2025": 15014,
+    "2026": 16513
+   },
+   "cdpr_overlap": {
+    "mode": "monthly",
+    "cdpr_use_nos_by_year": {
+     "2025": 18748
+    },
+    "lines": {
+     "2024|not_in_cdpr": 17077,
+     "2025|in_cdpr": 11902,
+     "2025|not_in_cdpr": 3112,
+     "2026|not_in_cdpr": 16513
+    }
+   },
+   "roster_permits": 62,
+   "roster_dropped_test_ids": []
+  }
+ },
+ "roster": {
+  "file": "placer-2024-2026.csv",
+  "permits": 231,
+  "by_issuing_county_prefix": {
+   "31": 209,
+   "51": 13,
+   "29": 2,
+   "34": 2,
+   "30": 1,
+   "28": 1,
+   "58": 1,
+   "49": 1,
+   "09": 1
+  }
+ }
+}
