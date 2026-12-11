@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "about": "Public-records paper trail for SprayMap California. One row per request to a public agency: what we asked, when, what came back, and whether it is on the site yet. Agencies are named at office level; individual staff are not published. Dates are day-precise where confirmed from the spraymapca inbox, month-precise (YYYY-MM) where reconstructed. 'sent'/'acknowledged' rows with no reply after 30 days are shown as follow-up due. Maintained by the monthly data-asks task; humans commit.",
   "status_legend": {
     "drafted": "letter written, not yet sent",
@@ -991,7 +991,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. Asks for application-level PUR 2024 to present and Truckee-area notices of intent. Copy: records-requests/outbox/2026-12-01-tahoe/03-nevada-county-ag-commissioner.txt. 10-day follow-up due 2026-12-11. Separate from the earlier operator-name request (row nevada), which is ingested."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. Asks for application-level PUR 2024 to present and Truckee-area notices of intent. Copy: records-requests/outbox/2026-12-01-tahoe/03-nevada-county-ag-commissioner.txt. 10-day follow-up due 2026-12-11. Separate from the earlier operator-name request (row nevada), which is ingested. [sweep 2026-12-11] No acknowledgement or reply found in the spraymapca mailbox as of 2026-12-11. 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-11-sweep/01-nevada-ag-pur-2024-followup.txt)."
     },
     {
       "id": "ntpud-source-water",
@@ -1005,7 +1005,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. The district acknowledged receipt on 2026-12-02 (4:51 PM PT) and said it will respond by 2026-12-11 on whether it has the records. Copy: records-requests/outbox/2026-12-01-tahoe/04-north-tahoe-pud.txt."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. The district acknowledged receipt on 2026-12-02 (4:51 PM PT) and said it will respond by 2026-12-11 on whether it has the records. Copy: records-requests/outbox/2026-12-01-tahoe/04-north-tahoe-pud.txt. [sweep 2026-12-11] The district said on 2026-12-02 it would respond by 2026-12-11. No further reply as of the morning of 2026-12-11. No follow-up drafted yet; revisit after 2026-12-11."
     },
     {
       "id": "tcpud-source-water",
@@ -1019,7 +1019,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox to the District Clerk inbox listed on the district public-records page. Copy: records-requests/outbox/2026-12-01-tahoe/05-tahoe-city-pud.txt. 10-day follow-up due 2026-12-11."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox to the District Clerk inbox listed on the district public-records page. Copy: records-requests/outbox/2026-12-01-tahoe/05-tahoe-city-pud.txt. 10-day follow-up due 2026-12-11. [sweep 2026-12-11] No acknowledgement or reply found in the spraymapca mailbox as of 2026-12-11. 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-11-sweep/02-tcpud-source-water-followup.txt)."
     },
     {
       "id": "placer-pw-roadside",
@@ -1033,7 +1033,7 @@
       "received": "2026-12-04",
       "outcome": "Informal reply: no county herbicide spraying, and no contractor spraying, in the Tahoe or Truckee area. No records produced.",
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. Asks for roadside spray logs, monthly PUR to the Agricultural Commissioner, vegetation-management policy, and contracts, with emphasis on Tahoe basin and Truckee roads. Copy: records-requests/outbox/2026-12-01-tahoe/06-placer-public-works.txt. 10-day follow-up due 2026-12-11. 2026-12-04: the Public Works Road Maintenance Division replied (forwarding our request) that Placer County does not spray herbicide in Tahoe and has no contractor doing herbicide spraying of vegetation in the Tahoe or Truckee area. No records were produced and no question was asked; the reply does not address county areas outside Tahoe/Truckee or items 2-4 (reports, policy, contracts). Status stays open until a formal determination arrives."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. Asks for roadside spray logs, monthly PUR to the Agricultural Commissioner, vegetation-management policy, and contracts, with emphasis on Tahoe basin and Truckee roads. Copy: records-requests/outbox/2026-12-01-tahoe/06-placer-public-works.txt. 10-day follow-up due 2026-12-11. 2026-12-04: the Public Works Road Maintenance Division replied (forwarding our request) that Placer County does not spray herbicide in Tahoe and has no contractor doing herbicide spraying of vegetation in the Tahoe or Truckee area. No records were produced and no question was asked; the reply does not address county areas outside Tahoe/Truckee or items 2-4 (reports, policy, contracts). Status stays open until a formal determination arrives. [sweep 2026-12-11] 10-day mark reached 2026-12-11 with no formal determination after the 2026-12-04 informal reply. Follow-up drafted as an unsent in-thread Gmail draft thanking the department for the Tahoe/Truckee statement and asking about county roads outside that area and items 2-4 (records-requests/outbox/2026-12-11-sweep/03-placer-pw-roadside-followup.txt)."
     },
     {
       "id": "eldorado-dot-roadside",
@@ -1061,7 +1061,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox, with the department's public records request form attached. The form's signature field was left unsigned; the email offers a signature if the department needs one. Copy: records-requests/outbox/2026-12-01-tahoe/08-nevada-dept-of-agriculture.txt. 10-day follow-up due 2026-12-11. Nevada annual pest-control business reports may be product lists rather than location-level use records. [intake 2026-12-04] 2026-12-04 (about 4:09 PM PT): the Department's Information Access Coordinator confirmed receipt by email and estimated the records will be available \"Feb. 22\" (year not stated; presumably 2027), and said she will notify us if the timeline changes. No records produced yet."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox, with the department's public records request form attached. The form's signature field was left unsigned; the email offers a signature if the department needs one. Copy: records-requests/outbox/2026-12-01-tahoe/08-nevada-dept-of-agriculture.txt. 10-day follow-up due 2026-12-11. Nevada annual pest-control business reports may be product lists rather than location-level use records. [intake 2026-12-04] 2026-12-04 (about 4:09 PM PT): the Department's Information Access Coordinator confirmed receipt by email and estimated the records will be available \"Feb. 22\" (year not stated; presumably 2027), and said she will notify us if the timeline changes. No records produced yet. [sweep 2026-12-11] No follow-up drafted at the 10-day mark: the department acknowledged on 2026-12-04 and estimated availability around Feb. 22."
     },
     {
       "id": "douglas-nv-nrs239",
@@ -1197,11 +1197,11 @@
       "channel": "NextRequest portal",
       "ref": "#26-1935",
       "sent": "2026-12-04",
-      "status": "sent",
-      "received": null,
-      "outcome": null,
+      "status": "delivered",
+      "received": "2026-12-10",
+      "outcome": "Released on NextRequest #26-1935: Permits, Sites, and Commodities Extract.xlsx and Notices of Intent Extract.xlsx. Request closed; all records released per the county. Files are on the portal and have not been downloaded here.",
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/04-humboldt-agricultural-commissioner-portal.txt. Official channel is the county NextRequest portal (https://humboldtgov.nextrequest.com/requests/new), department Agricultural Commissioner / Sealer of Weights & Measures. Modeled on mendocino (#26-2419). Not submitted. No earlier Humboldt request in the tracker. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Humboldt County NextRequest portal (https://humboldtgov.nextrequest.com/requests/26-1935), department Agricultural Commissioner, about 1:44 PM PT, as a guest. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/04-humboldt-agricultural-commissioner-portal.txt. Official channel is the county NextRequest portal (https://humboldtgov.nextrequest.com/requests/new), department Agricultural Commissioner / Sealer of Weights & Measures. Modeled on mendocino (#26-2419). Not submitted. No earlier Humboldt request in the tracker. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Humboldt County NextRequest portal (https://humboldtgov.nextrequest.com/requests/26-1935), department Agricultural Commissioner, about 1:44 PM PT, as a guest. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet. [sweep 2026-12-11] 2026-12-10 (about 5:08 PM PT): the county released two files on NextRequest #26-1935, Permits, Sites, and Commodities Extract.xlsx and Notices of Intent Extract.xlsx, then published and closed the request, stating that all records have been released. The portal links are valid for one month (until January 11). Status sent -> delivered. Thank-you drafted as an unsent Gmail draft in the spraymapca inbox (records-requests/outbox/2026-12-11-sweep/04-humboldt-ag-thank-you.txt)."
     },
     {
       "id": "caltrans-d1",
@@ -1491,11 +1491,11 @@
       "channel": "NextRequest portal",
       "ref": "26-7881",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed 2026-12-04 on the San Diego County records portal. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/12-sd-ag-sites-portal.txt. Official channel: https://pra.sandiegocounty.gov/requests/new — Department: Agriculture, Weights & Measures. The county's public records portal routes requests to Agriculture, Weights & Measures (repo records-requests/SOURCES-2024-2026.md). No earlier San Diego County request is on file. Not a duplicate: No San Diego County Agricultural Commissioner request is in the tracker or the spraymapca mailbox. Operator names are already 97.4% matched from the county's published data, and 2024-2026 PUR is covered by CDPR pur2024.zip and DPR #26-1234, so this asks only for site and location detail. Purpose: 63.8% of San Diego County PUR rows for 2020-2023 on the map have coordinates (188,348 unmapped). Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed 2026-12-04 on the San Diego County records portal. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/12-sd-ag-sites-portal.txt. Official channel: https://pra.sandiegocounty.gov/requests/new — Department: Agriculture, Weights & Measures. The county's public records portal routes requests to Agriculture, Weights & Measures (repo records-requests/SOURCES-2024-2026.md). No earlier San Diego County request is on file. Not a duplicate: No San Diego County Agricultural Commissioner request is in the tracker or the spraymapca mailbox. Operator names are already 97.4% matched from the county's published data, and 2024-2026 PUR is covered by CDPR pur2024.zip and DPR #26-1234, so this asks only for site and location detail. Purpose: 63.8% of San Diego County PUR rows for 2020-2023 on the map have coordinates (188,348 unmapped). Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-11] 2026-12-11 (about 7:34 AM PT): the county posted a clarification request on NextRequest #26-7881. The Department of Agriculture, Weights and Measures said it can provide notices of intent filed before February 24, 2025, when NOIs were submitted by telephone, fax or email and not captured in CalAgPermits, but they will not be a CalAgPermits export, and asked us to confirm we want them. It said it will release records on 2026-12-14, including the NOI exports from CalAgPermits, and will keep the request open until 2026-12-21; if it hears nothing about the earlier notices by 2026-12-21 it will consider the request complete and close it. Status sent -> awaiting_us. Reply drafted as an unsent Gmail draft in the spraymapca inbox confirming we want the pre-February 24, 2025 notices (records-requests/outbox/2026-12-11-sweep/05-sd-ag-sites-clarification-reply.txt)."
     },
     {
       "id": "sd-dpw-roadside",
@@ -1593,7 +1593,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Sent 2026-12-04 by email from spraymapca. Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-1404986448753096747. Channel: The district publishes no records portal, form or records inbox; its contact page gives the office mailing address, and its board agendas list the Clerk of the Board's email for written submissions (https://www.ssjid.gov/wp-content/uploads/SSJID_Agenda_112426.pdf). The address itself is not repeated in this public repo. Copy: records-requests/outbox/2026-12-04-statewide-w1/19-ssjid-canal-herbicide.txt. The district's aquatic pesticide application plan covers acrolein and glyphosate in its canals; the July 14, 2026 board minutes refer to herbicide applications. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [tracker 2026-12-10] 2026-12-08 (about 3:46 PM PT): the District's General Counsel emailed a response letter dated 2026-12-08 saying it will produce responsive records as they are located and anticipates producing them by January 13 (the letter prints 2026; presumably 2027). Records are offered for inspection at the District office by appointment; paper or scan copies cost $0.10 per page; electronic records are free. The letter asked us to acknowledge receipt by reply. Reply sent 2026-12-10 (about 3:43 PM PT) acknowledging receipt, asking to confirm the year, asking for electronic copies by email, and agreeing to no fee. Status sent -> acknowledged. Follow-up 2027-01-13."
+      "notes": "Sent 2026-12-04 by email from spraymapca. Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-1404986448753096747. Channel: The district publishes no records portal, form or records inbox; its contact page gives the office mailing address, and its board agendas list the Clerk of the Board's email for written submissions (https://www.ssjid.gov/wp-content/uploads/SSJID_Agenda_112426.pdf). The address itself is not repeated in this public repo. Copy: records-requests/outbox/2026-12-04-statewide-w1/19-ssjid-canal-herbicide.txt. The district's aquatic pesticide application plan covers acrolein and glyphosate in its canals; the July 14, 2026 board minutes refer to herbicide applications. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [tracker 2026-12-10] 2026-12-08 (about 3:46 PM PT): the District's General Counsel emailed a response letter dated 2026-12-08 saying it will produce responsive records as they are located and anticipates producing them by January 13 (the letter prints 2026; presumably 2027). Records are offered for inspection at the District office by appointment; paper or scan copies cost $0.10 per page; electronic records are free. The letter asked us to acknowledge receipt by reply. Reply sent 2026-12-10 (about 3:43 PM PT) acknowledging receipt, asking to confirm the year, asking for electronic copies by email, and agreeing to no fee. Status sent -> acknowledged. Follow-up 2027-01-13. [sweep 2026-12-11] 2026-12-10 (about 6:40 PM PT): the District replied that the production date is January 13, 2027, confirming the year. No records yet. No reply drafted."
     },
     {
       "id": "caltrans-d10-sj-merced-foothills",
