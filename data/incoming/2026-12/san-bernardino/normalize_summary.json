@@ -1,0 +1,131 @@
+{
+ "county": "San Bernardino",
+ "files": {
+  "san-bernardino-rmp-permit-sites.csv": {
+   "source_sheet": "PermitSiteCommSearchResults",
+   "rows_in": 1508,
+   "rows_out": 1508,
+   "columns_dropped": [
+    "Agent Name",
+    "Mailing Address",
+    "City",
+    "State",
+    "Zip",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Phone",
+    "Alternate Phone",
+    "Cell",
+    "Fax",
+    "Email",
+    "Location Narrative",
+    "Site Name"
+   ],
+   "columns_kept": 43,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 138,
+   "by_year": {
+    "2025": 1,
+    "2026": 1298,
+    "2027": 209
+   },
+   "roster_permits": 138,
+   "roster_dropped_test_ids": []
+  },
+  "san-bernardino-oin-permit-sites.csv": {
+   "source_sheet": "PermitSiteCommSearchResults",
+   "rows_in": 849,
+   "rows_out": 849,
+   "columns_dropped": [
+    "Agent Name",
+    "Mailing Address",
+    "City",
+    "State",
+    "Zip",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Phone",
+    "Alternate Phone",
+    "Cell",
+    "Fax",
+    "Email",
+    "Location Narrative",
+    "Site Name"
+   ],
+   "columns_kept": 41,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 177,
+   "by_year": {
+    "2024": 5,
+    "2025": 221,
+    "2026": 400,
+    "2027": 164,
+    "2028": 59
+   },
+   "roster_permits": 176,
+   "roster_dropped_test_ids": [
+    "1234567"
+   ]
+  },
+  "san-bernardino-awm-monthly-summary-2020-2026.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 532,
+   "rows_out": 532,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 24,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 1,
+   "by_year": {
+    "2020": 75,
+    "2021": 84,
+    "2022": 91,
+    "2023": 68,
+    "2024": 75,
+    "2025": 76,
+    "2026": 63
+   },
+   "cdpr_overlap": {
+    "mode": "monthly",
+    "cdpr_use_nos_by_year": {
+     "2025": 44494
+    },
+    "lines": {
+     "2020|not_in_cdpr": 75,
+     "2021|not_in_cdpr": 84,
+     "2022|not_in_cdpr": 91,
+     "2023|not_in_cdpr": 68,
+     "2024|not_in_cdpr": 75,
+     "2025|in_cdpr": 76,
+     "2026|not_in_cdpr": 63
+    }
+   },
+   "roster_permits": 1,
+   "roster_dropped_test_ids": []
+  }
+ },
+ "roster": {
+  "file": "san-bernardino-2024-2028.csv",
+  "permits": 315,
+  "by_issuing_county_prefix": {
+   "36": 311,
+   "19": 2,
+   "33": 2
+  }
+ }
+}
