@@ -1,0 +1,23 @@
+{
+ "source_rows": 6,
+ "schedule_rows": 150,
+ "stations": 6,
+ "years": [
+  2018,
+  2025
+ ],
+ "station_years_by_group": {
+  "Fipronil": 14,
+  "Metals": 24,
+  "Organochlorines": 8,
+  "PAHs": 8,
+  "PBDEs": 10,
+  "PCBs": 8,
+  "PFAS": 10,
+  "Pyrethroids": 34,
+  "TOC": 34
+ },
+ "has_results": false,
+ "herbicide_groups": [],
+ "note": "Sampling schedule only; no concentrations, units or detection flags."
+}
