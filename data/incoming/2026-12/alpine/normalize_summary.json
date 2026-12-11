@@ -1,0 +1,49 @@
+{
+ "county": "Alpine",
+ "files": {
+  "alpine-monthly-summary-2024-2026.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 1694,
+   "rows_out": 1694,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 24,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 3,
+   "by_year": {
+    "2024": 637,
+    "2025": 623,
+    "2026": 434
+   },
+   "cdpr_overlap": {
+    "mode": "monthly",
+    "cdpr_use_nos_by_year": {
+     "2025": 409
+    },
+    "lines": {
+     "2024|not_in_cdpr": 637,
+     "2025|in_cdpr": 333,
+     "2025|not_in_cdpr": 290,
+     "2026|not_in_cdpr": 434
+    }
+   },
+   "roster_permits": 3,
+   "roster_dropped_test_ids": []
+  }
+ },
+ "roster": {
+  "file": "alpine-2024-2026.csv",
+  "permits": 3,
+  "by_issuing_county_prefix": {
+   "02": 2,
+   "29": 1
+  }
+ }
+}
