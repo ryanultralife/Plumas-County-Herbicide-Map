@@ -1,0 +1,51 @@
+{
+ "county": "Amador",
+ "files": {
+  "amador-monthly-summary-2022-2026.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 52,
+   "rows_out": 52,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 23,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 1,
+   "by_year": {
+    "2022": 14,
+    "2023": 6,
+    "2024": 16,
+    "2025": 8,
+    "2026": 8
+   },
+   "cdpr_overlap": {
+    "mode": "monthly",
+    "cdpr_use_nos_by_year": {
+     "2025": 6057
+    },
+    "lines": {
+     "2022|not_in_cdpr": 14,
+     "2023|not_in_cdpr": 6,
+     "2024|not_in_cdpr": 16,
+     "2025|in_cdpr": 8,
+     "2026|not_in_cdpr": 8
+    }
+   },
+   "roster_permits": 1,
+   "roster_dropped_test_ids": []
+  }
+ },
+ "roster": {
+  "file": "amador-2022-2026.csv",
+  "permits": 1,
+  "by_issuing_county_prefix": {
+   "03": 1
+  }
+ }
+}
