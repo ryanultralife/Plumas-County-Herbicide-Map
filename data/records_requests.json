@@ -540,10 +540,10 @@
       "ref": null,
       "sent": "2026-09-13",
       "status": "delivered",
-      "received": "2026-09-17",
-      "outcome": "Board report of Priority 1 pesticide, herbicide, and asbestos results received 2026-11-30; the District reported no detections and that health-based drinking water standards were met.",
+      "received": "2026-12-11",
+      "outcome": "Full FGL Environmental laboratory report (CH 2690951; sampled 2026-10-21) received 2026-12-11. The District gave permission to add the pesticide results to the Plumas water-monitoring layer, credited to Chester Public Utility District, and asked to see a preview before anything is posted. Not yet published.",
       "effect": null,
-      "notes": "General Manager replied 2026-09-17: the District draws from roughly 300-foot wells, is open to a baseline herbicide screen, and \"a map would be amazing.\" At that time no records had been produced; the exchange was a testing conversation rather than a records request. On 2026-11-30 the District emailed a Board report prepared for its 2026-12-15 regular meeting, covering Priority 1 pesticide, herbicide, and asbestos sampling of the District's wells and distribution system on 2026-10-21 (laboratory report dated 2026-11-20). The report states that no pesticide, herbicide, or asbestos was detected and that health-based drinking water standards were met. A thank-you asking permission to add the results to the Plumas water-monitoring layer, credited to the District, is queued as an unsent draft. Publication on SprayMap is on hold pending that confirmation. The District also noted it is seeking a laboratory estimate to test one well for asphalt-related chemicals, and that it is confirming the laboratory has uploaded the results to the State's Drinking Water Watch database."
+      "notes": "General Manager replied 2026-09-17: the District draws from roughly 300-foot wells, is open to a baseline herbicide screen, and \"a map would be amazing.\" At that time no records had been produced; the exchange was a testing conversation rather than a records request. On 2026-11-30 the District emailed a Board report prepared for its 2026-12-15 regular meeting, covering Priority 1 pesticide, herbicide, and asbestos sampling of the District's wells and distribution system on 2026-10-21 (laboratory report dated 2026-11-20). The report states that no pesticide, herbicide, or asbestos was detected and that health-based drinking water standards were met. A thank-you asking permission to add the results to the Plumas water-monitoring layer, credited to the District, is queued as an unsent draft. Publication on SprayMap is on hold pending that confirmation. The District also noted it is seeking a laboratory estimate to test one well for asphalt-related chemicals, and that it is confirming the laboratory has uploaded the results to the State's Drinking Water Watch database. [tracker 2026-12-11] 2026-12-11 (about 2:59 PM PT): the General Manager replied granting permission (the results are public records and are in the 2026-12-15 Board packet) and attached the full lab report. Scope per the District: glyphosate and the EPA 515.3 herbicide panel (incl. 2,4-D, pentachlorophenol) at all four wells; EPA 525.2 pesticide scan (incl. atrazine, simazine, benzo(a)pyrene) at Well 01B only; AMPA, imazapyr, hexazinone and diquat not tested this round. Show pesticide results only unless we choose to add inorganic/asbestos. Condition: send the District a preview of how wells and tests are labeled before posting. Well 03 is being tested for asphalt/petroleum-related chemicals; results to follow. Status stays delivered (not on site). The earlier 'queued thank-you' is superseded; a reply is queued as an unsent draft."
     },
     {
       "id": "state-ddw-d62",
@@ -1309,11 +1309,11 @@
       "channel": "GovQA portal",
       "ref": "R056699-120426",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
-      "outcome": null,
+      "outcome": "Acknowledged 2026-12-11; Caltrans extended its response under Gov. Code § 7922.535 to no later than 2026-12-28.",
       "effect": null,
-      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/12-caltrans-d9-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 9 in the request. District 9 covers eastern Kern County. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 9 chemical usage of 1,635 lb active ingredient. Not submitted. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Caltrans GovQA portal about 1:48 PM PT (county field Kern). Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet."
+      "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-partner-counties/12-caltrans-d9-portal.txt. Official channel is the statewide Caltrans Public Records Center (https://caltrans.mycusthelp.com/); name District 9 in the request. District 9 covers eastern Kern County. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 9 chemical usage of 1,635 lb active ingredient. Not submitted. 10-day follow-up due 10 days after sending. 2026-12-04: filed through the Caltrans GovQA portal about 1:48 PM PT (county field Kern). Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 2026-12-14. No records produced yet. [tracker 2026-12-11] 2026-12-11 (about 3:55 PM PT): Caltrans acknowledged through the Public Records Center and, under Gov. Code § 7922.535, extended its reply: a further, more complete response is due no later than 2026-12-28. The notice cites the volume of records to search and review. No records produced yet; no fee, clarification request or narrowing."
     },
     {
       "id": "kcwa-canal-herbicide",
@@ -2121,11 +2121,11 @@
       "channel": "GovQA portal",
       "ref": "R056713-120426",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
-      "outcome": null,
+      "outcome": "Acknowledged 2026-12-11; Caltrans extended its response under Gov. Code § 7922.535 to no later than 2026-12-28.",
       "effect": null,
-      "notes": "Filed 2026-12-04 on the Caltrans Public Records Center. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/32-caltrans-d9-inyo-mono-portal.txt. Official channel: https://caltrans.mycusthelp.com/ — name \"Caltrans District 9\" in the request. Caltrans asked (2026-09-14) for filings through its Public Records Center. Same channel and layout as the earlier District requests (tracker rows caltrans-d1, caltrans-d6, caltrans-d9, caltrans-d10, caltrans-d12). One District 9 request covers the remaining counties of the district. COMPLEMENTS, NOT A DUPLICATE: caltrans-d9 (R056699-120426, filed 2026-12-04) covers eastern Kern County only. This request covers Inyo and Mono counties. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 9 chemical usage of 1,635 lb active ingredient on 2,399 acres. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed 2026-12-04 on the Caltrans Public Records Center. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/32-caltrans-d9-inyo-mono-portal.txt. Official channel: https://caltrans.mycusthelp.com/ — name \"Caltrans District 9\" in the request. Caltrans asked (2026-09-14) for filings through its Public Records Center. Same channel and layout as the earlier District requests (tracker rows caltrans-d1, caltrans-d6, caltrans-d9, caltrans-d10, caltrans-d12). One District 9 request covers the remaining counties of the district. COMPLEMENTS, NOT A DUPLICATE: caltrans-d9 (R056699-120426, filed 2026-12-04) covers eastern Kern County only. This request covers Inyo and Mono counties. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 9 chemical usage of 1,635 lb active ingredient on 2,399 acres. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [tracker 2026-12-11] 2026-12-11 (about 3:55 PM PT): Caltrans acknowledged through the Public Records Center and, under Gov. Code § 7922.535, extended its reply: a further, more complete response is due no later than 2026-12-28. The notice cites the volume of records to search and review. No records produced yet; no fee, clarification request or narrowing."
     },
     {
       "id": "sutter-ag-sites",
@@ -2247,11 +2247,11 @@
       "channel": "Web form",
       "ref": null,
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via district FormCenter form (ref no reference number issued). Follow-up 2026-12-14 if no 10-day determination. Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/09-sid-canal-herbicide-form.txt. Official channel: https://www.sidwater.org/FormCenter/Public-Records-Act-Request-3/PUBLIC-RECORDS-ACT-REQUEST-California-Go-35. The district takes public records requests on its online Public Records Act Request form (https://www.sidwater.org/FormCenter/Public-Records-Act-Request-3/PUBLIC-RECORDS-ACT-REQUEST-California-Go-35). The form asks for first and last name; use \"SprayMap\" and \"California\", the project inbox, and paste the body below into \"Documents Requested\". The form asks that records be named specifically, so the items below name record types. The district's 2026 Aquatic Application Notification schedules herbicide and algaecide treatments in seven canal systems. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Filed/Sent 2026-12-04 via district FormCenter form (ref no reference number issued). Follow-up 2026-12-14 if no 10-day determination. Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/09-sid-canal-herbicide-form.txt. Official channel: https://www.sidwater.org/FormCenter/Public-Records-Act-Request-3/PUBLIC-RECORDS-ACT-REQUEST-California-Go-35. The district takes public records requests on its online Public Records Act Request form (https://www.sidwater.org/FormCenter/Public-Records-Act-Request-3/PUBLIC-RECORDS-ACT-REQUEST-California-Go-35). The form asks for first and last name; use \"SprayMap\" and \"California\", the project inbox, and paste the body below into \"Documents Requested\". The form asks that records be named specifically, so the items below name record types. The district's 2026 Aquatic Application Notification schedules herbicide and algaecide treatments in seven canal systems. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [tracker 2026-12-11] 2026-12-11 (about 1:55 PM PT): the District's Water Operations office acknowledged receipt by email, said staff are evaluating the timeline in which the records can be made available, and will send an update. No date, determination or fee stated. The 10-day determination under Gov. Code § 7922.535 (due 2026-12-14) is not yet met."
     },
     {
       "id": "scwa-herbicide",
@@ -2765,11 +2765,11 @@
       "channel": "email",
       "ref": "1a24356d7d9f46b6",
       "sent": "2026-12-04",
-      "status": "sent",
-      "received": null,
-      "outcome": null,
+      "status": "delivered",
+      "received": "2026-12-11",
+      "outcome": "Records received 2026-12-11: three Excel workbooks (Operator IDs_Sites_Commodities, RMP_Sites_Commodities, NOI). The office states it holds no restricted-material permit conditions listing application sites, and no site or location detail linking non-production use reports to a location. Held, not loaded.",
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24356d7d9f46b6). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-2173985211159867944. Channel: Tuolumne County has no central records portal; its FAQ says to send a written request to the department that holds the records (https://tuolumnecounty.ca.gov/m/faq?cat=86). The department inbox is in the CDFA commissioner directory. Copy: records-requests/outbox/2026-12-04-statewide-w4/16-tuolumne-ag-names-sites.txt. Not a duplicate: No earlier request to this office in the tracker or the spraymapca mailbox. Tuolumne's mapped share is 21.9% and its named share 0%, so this one request asks for both names and sites. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending."
+      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24356d7d9f46b6). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-2173985211159867944. Channel: Tuolumne County has no central records portal; its FAQ says to send a written request to the department that holds the records (https://tuolumnecounty.ca.gov/m/faq?cat=86). The department inbox is in the CDFA commissioner directory. Copy: records-requests/outbox/2026-12-04-statewide-w4/16-tuolumne-ag-names-sites.txt. Not a duplicate: No earlier request to this office in the tracker or the spraymapca mailbox. Tuolumne's mapped share is 21.9% and its named share 0%, so this one request asks for both names and sites. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [tracker 2026-12-11] 2026-12-11 (about 3:02 PM PT): the Agricultural Commissioner's office replied by email with the three workbooks, answering items 1 to 4 one by one. The workbooks have not yet been saved to the repo (the intake run could not download Gmail attachments); they stay in Gmail message 1a267586f2573bde until Data pulls them. Operator names are business permit data; follow the existing permit-site roster conventions when loading. A thank-you reply is queued as an unsent draft."
     },
     {
       "id": "tuolumne-pw-roadside",
