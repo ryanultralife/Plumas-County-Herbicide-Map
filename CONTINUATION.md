@@ -1,28 +1,176 @@
 # SprayMap California — Continuation / Handoff
 
-_Snapshot: **2026-10-22**. `main` tip **`ffbb736`** (merge of #13; #12 itself lands on top). Deploys via Vercel from `main`._
+_Snapshot: **2026-12-13**. `main` tip **`2bc6fc4`** (#102). Deploys via Vercel from `main`. Previous snapshots were 2026-10-22 and 2026-11-19; this rewrite replaces them._
 
 ## What this is
-A single static **`index.html`** (Leaflet + 5 tabs) backed by **Supabase Postgres**, mapping California's reported pesticide use. Spine = **Plumas + the Northern Sierra** (Butte, Tehama, Lassen, Plumas, Sierra); statewide context around it. Run by the **Plumas Grassroots Collective** — a **registered CA nonprofit** (state filing + EIN, July 2026). Transparency is the point: name the operators, show pounds/acres, and publish the org's own spending.
+A single static **`index.html`** (Leaflet + tabs) backed by **Supabase Postgres**, mapping California's reported pesticide use. Spine = **Plumas + the Northern Sierra** (Butte, Tehama, Lassen, Plumas, Sierra); statewide context around it. Run by the **Plumas Grassroots Collective**, a **registered CA nonprofit** (state filing + EIN, July 2026). Transparency is the point: name the operators, show pounds/acres, and publish the org's own spending. The site **deliberately makes no 501(c)(3) / tax-deductible claim**.
 
 ## Live
-- **LAUNCHED 2026-07-10** at **`spraymapca.org`** (canonical; `www` is the production host, apex 308s to it). Vercel project `plumas-county-herbicide-map`, team `ryan-vukichs-projects`, auto-deploys from `main`.
-- **Vercel Web Analytics** is wired (first-party `<script defer src="/_vercel/insights/script.js">` + `window.va` stub, PR #2 → `4b1b12b`). ⚠️ It only collects once **Analytics is Enabled in the Vercel dashboard** — verify that.
+- **Launched 2026-07-10** at **`spraymapca.org`** (canonical; `www` is the production host, apex 308s to it). Vercel project `plumas-county-herbicide-map`, auto-deploys from `main`.
+- **Vercel Web Analytics** is wired (PR #2). It only collects once Analytics is enabled in the Vercel dashboard; verify that.
+- Live totals read from the public `rpc/map_totals` on 2026-12-13: **16,714,325** mapped applications, **38,683** map cells, **816,317,045** lb. Operator names cover **87.6%** of 16,719,586 applications statewide (`data/operator_coverage.json`; 29 of 58 counties at 90% or better, 27 below 80%).
 
 ## Backend — source of truth is Supabase, NOT git
-Connect with the DB connection string (held outside the repo; **secret — never echo/commit**), e.g. `psql "$DBURL"`. Only the public anon key lives in `index.html` (read-only views).
+The database connection string is held outside the repo; it is a secret and is never echoed or committed. Only the public anon key lives in `index.html` (read-only views). Production project ref: `aykhwsermojstiyrfcnv`.
 
 | Object | State |
 |---|---|
-| `public.applications` | **12,012,484** rows (pur 12,001,289 · pur-cac-plumas 481 · facts 10,714). Statewide PUR **2020–2022**; **2023–2024 for the 5 NS counties**; **Plumas 2025–2026** from the county's own PUR export. `acres` populated for NS only. |
-| `public.map_agg` | **29,418** cells, one per ~PLSS section (`round(lat/lon,3)`). Drives the map. |
-| `public.juris_agg` | region/county rollups; `top_owners` = `[owner, count, lbs]`. |
-| `public.operator_names` | **37,664** ids named. Statewide **76.0%** of mapped applications (Imperial 0.6%->100% via the Aug county roster). |
-| `public.section_ownership` (JSON, not a table) | `data/section_ownership.json` — 940 USFS / 228 inholding sections. |
+| `public.applications` | Statewide CDPR PUR **2020-2024** for all counties; Plumas **2025-2026** from the county's own export; Stanislaus **2025-2026** from the county's open-data service (262,379 rows, loaded 2026-12-04); USFS FACTS (refreshed in early December). **CDPR PUR 2025 is not loaded** (see pending loads). `acres` is populated for roughly 80% of 2020-2023 rows. |
+| `public.map_agg` | Materialized view, one cell per ~PLSS section (`round(lat/lon,3)`); drives the map. **38,683** cells on 2026-12-13. **It does not yet have the `n_approx` column** (checked 2026-12-13 through the public REST endpoint: "column map_agg.n_approx does not exist"). |
+| `public.juris_agg` | Region/county rollups; `top_owners` = `[owner, count, lbs]`. |
+| `public.operator_names` | Operator ids named from county rosters (87.6% of mapped applications statewide per `data/operator_coverage.json`). |
+| `public.network_signups` | Private table behind `/api/network-signup`; its migration (`20261116223232`) is recorded in `supabase/migrations` (#80). |
+| `supabase/migrations` | Holds four recorded migrations. It **cannot build the schema from scratch** (some tables predate it), so the Supabase Preview check fails on code PRs. That failure is expected and not a merge blocker; a baseline migration is the open fix. |
 
-**Client cache key is `CELLS_KEY='map_agg:v10-adjuvants:...'`** — bump it in `index.html` whenever `map_agg`'s *data* changes, not just its columns (the built-in revalidation only compares row **count**, so a coordinate-only change can slip through).
+**Client cache key.** `index.html` on `main` has **`CELLS_KEY='map_agg:v21-approx:n,lbs,acres,c,ai,src,owners,meth,n_approx'`** (#79). Bump it whenever `map_agg`'s *data* changes, not only its columns (the built-in revalidation compares row **count** only, so a coordinate-only change can slip through). The page asks for `n_approx`; while the live view lacks it the request 400s and the loader falls back to the previous column set (v20), so the map works but draws no "approximate" rings. After the Caltrans D3 load and the `map_agg` swap below, the live view will match the key. Any later application-row load needs a new key.
 
-## ⚠️ Hard-won gotchas — read before touching anything
+## Standing rules
+- Never destructively mutate the shared database; never duplicate data (dedup by `app_id`, upsert on `operator_id`). The Transparency page stays honest: every ledger entry ties to a real receipt, and no tax-exempt claim until it exists.
+- **Agency records correspondence** (new requests, 10-day follow-ups, clarifications, thank-yous) is sent automatically from the project mailbox without owner review, and the tracker is kept current.
+- **Data-only PRs** (normalizers, incoming files, `data/records_requests.json`, README, summaries) are merged when checks are green. Merge only when `mergeStateStatus` is CLEAN and Vercel is SUCCESS; recheck right before merging.
+- **Code and UI PRs** (`index.html`, `middleware.js`, `api/`, `supabase/`, anything outside `data/` and `records-requests/`) need the repository owner's sign-off.
+- **Replies to people** (partners, volunteers, the public, grant funders, decisions) stay drafts for the owner or a named teammate to send.
+- Portal filings are completed in a browser; anything needing a signature, money, or a secret goes to the owner.
+- The repo is **public**: never commit local or machine paths, credential file names, portal keys or tokenized links, staff names, or personal emails/phones. Name agencies at office level only. Never fabricate data: every date and status must trace to the project mailbox or a committed file.
+- Coordination notes live in this repo's issues and PRs. SprayMap is a separate project from any other organization.
+
+## Pending loads (all waiting on the Supabase IO budget; nothing below is in the database)
+Normalizers and CSVs are committed under `data/incoming/2026-12/`; each folder README states the load steps. Loads run in a background shell (see gotchas).
+
+| Item | PR | What it is |
+|---|---|---|
+| **CDPR PUR 2025, statewide** | #84 | 55 counties, 4,005,457 rows, 149,677,212 lb; same layout as PUR 2024. Skips Alameda, Plumas and Stanislaus (see decisions). Load, then `CELLS_KEY` bump. |
+| **Caltrans District 3** work orders 2020-2026 | #77, #79 | 10,033 rows. Check PUR overlap first, then the `loc_quality` migrations in `data/incoming/2026-12/caltrans-d3/sql/` (column, load, flag batches, `map_agg_next`, swap). The swap adds `n_approx` to the live view. |
+| **Yuba** permit sites 2020-2026 | #74 | 25,686 site rows; roster 421 permits. Permit sites, not use records. |
+| **San Benito CWD** 2024 use reports | #75 | Normalizer only. |
+| **County rosters / permit data** | #85-#92, #95, #101 | Placer, El Dorado + Alpine, Amador, Colusa, Solano, Sonoma, San Bernardino, Ventura, Humboldt (522 permits), Tuolumne (93 permits). Names-only via `enrich_operator_names.py --only incoming_local`; no application rows. Hyphenated Tuolumne ids need normalizing at load. |
+| **Lahontan R6 SPoT** station schedule 2018-2025 | #93 | Schedule only. |
+
+Largest naming gaps these loads close (`data/operator_coverage.json`): Ventura 4.3% of 569,966 applications, San Benito 11.1%, Solano 22.1%, Kings 37.6% (awaiting the e-signed form), Yuba 36.2%, Colusa 67.3%, Tuolumne 0%. After any load: `gen_operator_coverage.py`, and `build/log_ingest.py` to append `data/ingest_log.json` (latest entry 2026-12-04, 19 loads).
+
+## Decisions open for the repository owner
+1. **CDPR 2025 vs county 2025, replace or add** — for Stanislaus (map holds county source `pur-cac-stanislaus`: 139,395 rows, 4,847,318 lb for 2025; CDPR 2025: 155,677 rows, 5,584,558 lb) and Alameda (county source `pur-cac-alameda`: 5,384 rows for 2025; CDPR 2025: 31,432 rows, 254,628 lb). Plumas stays on its county export (event-grain, 481 events for 2025-2026 vs CDPR's 2,064 rows). The two sources use different id systems, so loading both double-counts. Nothing is removed or deduplicated until decided (`data/incoming/2026-12/pur2025-statewide/README.md`).
+2. **Sonoma operator-name call** — one entry on the December Sonoma roster was flagged as a name judgment call in the December data handoff. The specific entry is deliberately not repeated in this public file; the roster is `data/incoming/2026-12/sonoma-2017-2028.csv`.
+3. Also still open: whether to fix Supabase Preview with a schema-only baseline migration or limit that check (PR #80 description).
+
+## Portal and signature items
+- **Los Angeles County Agricultural Commissioner** — the county's request form must be **printed and signed in ink** (county ordinance); a photo or scan is then emailed. One signed form can cover both the earlier operator-name request (`los-angeles`) and the site-detail request (`la-ag-sites`, form-ready text at `records-requests/outbox/2026-12-04-statewide-w1/08-la-ag-sites-form.txt`).
+- **Kings County Agricultural Commissioner** — the completed form came back 2026-10-06 asking for an **e-signature and date** (`kings`, awaiting us).
+- **CARB #26-332** — second status follow-up is portal-ready at `records-requests/outbox/2026-11-25/01-carb-26-332-followup-2.txt` and must be pasted into the request thread on CARB's NextRequest portal (not yet submitted).
+- **Released records still to download before portal links expire:** Washoe County #26-3749 (about 2027-01-07), Colusa and San Bernardino ag sites (about 2027-01-08), CDPR #26-1234, Ventura ag and San Bernardino public works (about 2027-01-09), Ventura PWA, Sonoma ag, Napa flood control and San Bernardino public works second release (about 2027-01-10), Humboldt (2027-01-11). El Dorado Irrigation District (PRR-2026-272) and South Tahoe PUD released records on 2026-12-08/09 with no expiry stated in their notices; the tracker lists both as still to download. Many of these are already normalized in `data/incoming/2026-12/`; check each tracker row (`delivered` vs `ingested`) before re-downloading.
+- Other portals need accounts: USDA Forest Service FOIA (Public Access Link, login.gov) and BLM FOIA (DOI Public Access Link).
+
+## Records tracker and weekly routine
+`data/records_requests.json` (214 rows on 2026-12-13) is the canonical per-request log; status vocabulary is in the file. It renders on the **Source Data** tab ("Records requests — the paper trail"); `sent`/`acknowledged` rows with no reply after 30 days show as **follow-up due**. Edit by loading the JSON and dumping with `indent=2, ensure_ascii=False` and a trailing newline so diffs stay minimal; tag new notes `[tracker YYYY-MM-DD]`; set `updated`. Never delete rows. A human marks a row `ingested` only after the data is loaded. The 2026-12-04 statewide waves (about 120 requests) all reach their 10-day mark on **2026-12-14**; many agencies have since taken the 14-day extension (determinations around 2026-12-18 to 2026-12-28). Weekday inbox sweeps update the tracker; a monthly data-asks pass drafts new requests. Neither loads data into the database.
+
+## Outlook: what this field looks like in 5, 10, 25 and 50 years, and what we do now
+- **5 years (2031):** Agricultural use reports remain the strongest dataset but still lag by about a year, and non-agricultural, roadside, utility and water-district use stays patchy. Counties are moving to portals and open-data services (Stanislaus already publishes one), so more of this becomes self-serve. **Now:** keep the normalizers and tracker so each new county is a repeatable load, and label every layer with its confidence and lag.
+- **10 years (2036):** Expect spray logs and monitoring results to be published as open feeds, and herbicide-specific water testing to be more common than in the Plumas records we hold today, where the forestry herbicides were essentially never tested. **Now:** keep source-cited, dated records so later official data can be checked against what was published before, and keep the "tested for these herbicides? not yet" question explicit.
+- **25 years (2051):** Records will be judged as long-run baselines for land, water and health studies; agencies and file formats will have changed. **Now:** open formats (CSV/JSON in git), schema notes in each incoming README, and `app_id` rules that survive a re-import.
+- **50 years (2076):** Only documented, source-cited, openly licensed data survives hand-offs between people and organizations. **Now:** write handoffs like this one so a successor can rebuild from the repo and the database alone, keep secrets and personal data out of the public repo, and make no claims the records cannot support.
+
+## PR history through #102
+Dates are UTC merge dates. Squash-merge SHAs are listed per PR. #4, #18-#22, #62, #72 and #100 were closed without merging (superseded or duplicate).
+
+| PR | Merged (UTC) | SHA | Title |
+|---|---|---|---|
+| #1 | 2026-06-24 | 0376970 | Source Data tab, per-dot herbicides & dates, Dixie/acres context, and review fixes |
+| #2 | 2026-07-10 | 4b1b12b | Install and Configure Vercel Web Analytics |
+| #3 | 2026-08-02 | 8ddc62a | Plumas Working Forests program + site tab |
+| #5 | 2026-10-21 | 72df36f | New-data bubble, county water pull, Tahoe water asks, network sign-ups to Supabase |
+| #6 | 2026-10-21 | 33277f3 | CONTINUATION.md: refresh to 2026-10-20 (public-repo scrub, post-9/23 replies, PR #5 status) |
+| #7 | 2026-10-22 | dd744b2 | Inbox intake 2026-10-20: records request status updates |
+| #8 | 2026-10-21 | c5e5fae | Oct water intake: CEDEN Plumas + DPR well-kit normalizers |
+| #9 | 2026-10-21 | 3893686 | Copy: Water Board herbicide sampling correction |
+| #10 | 2026-10-21 | 2c67373 | Rebase of #5 onto main |
+| #11 | 2026-10-22 | 5e8ade9 | Supabase RLS lockdown on loose public tables (applied) |
+| #12 | 2026-10-22 | c959521 | CONTINUATION.md: refresh to 2026-10-21 |
+| #13 | 2026-10-22 | ffbb736 | Records sweep 2026-10-21: three follow-up drafts |
+| #14 | 2026-10-22 | efda77a | Copy: mark Benner Creek hexazinone trace as QA-flagged |
+| #15 | 2026-11-16 | 5e413cc | Records sweep 2026-10-26: log Oct 24 sends |
+| #16 | 2026-11-16 | f0a2acd | Intake 2026-10-26: Region 5 Water Board PRA reply |
+| #17 | 2026-11-16 | a96954c | Add hash manifest for R5 FTP posting (held, not ingested) |
+| #23 | 2026-11-16 | 42e4175 | Outbox sync 2026-11-05: Nov 4 sends + DPR contact-confirmation draft |
+| #24 | 2026-11-11 | c0aad26 | Benner Creek hexazinone: SPI independent research, no confirmed program/permit link |
+| #25 | 2026-11-19 | a810fa8 | R5 PRA #633: inventory all 94 files; CEDEN stations + wastewater permits on the map (no map_agg change) |
+| #26 | 2026-11-19 | cc8ef2b | Home page proposal: landing view with live stats + map inset (deep links unchanged) |
+| #27 | 2026-11-19 | 373411b | Map: fix Streets basemap (CARTO now requires an API key) with keyless Esri World Street Map |
+| #28 | 2026-11-28 | e1d3ed8 | Map: spray-section dots clickable again (second canvas was swallowing clicks) + Data/Source links in popups |
+| #29 | 2026-11-30 | bcfbdbf | Outbox 2026-11-20: DPR GWPP Well Kit reply and sent thank-yous |
+| #30 | 2026-11-30 | 43361a9 | Outbox 2026-11-25: CARB #26-332 second follow-up (unsubmitted) |
+| #31 | 2026-11-28 | f708206 | Tracker: six water-monitoring records requests sent 2026-11-28 |
+| #32 | 2026-11-28 | 6f182ac | Tracker: Tahoe Water Suppliers and USFS R5 cost-records requests sent 2026-11-28 |
+| #33 | 2026-11-30 | 9e22097 | records: move EID to JustFOIA portal queue with portal-ready copy |
+| #34 | 2026-12-01 | 899c68c | records: mark Chester PUD Priority 1 results as delivered |
+| #35 | 2026-12-02 | f20ff6a | records: mark EID request filed via JustFOIA (PRR-2026-272) |
+| #36 | 2026-12-03 | 32d5b2c | Data: PUR 2024 Tahoe counties + Tahoe water monitoring files |
+| #37 | 2026-12-03 | f6f81f9 | records: log Tahoe email requests sent 2026-12-01 and add portal copies |
+| #38 | 2026-12-04 | 9154b89 | records: log Tahoe portal filings of 2026-12-03 |
+| #39 | 2026-12-04 | 833a96c | Repo hygiene: replace personal names with role placeholders |
+| #40 | 2026-12-04 | 8f03351 | records: log portal filings of 2026-12-04 |
+| #41 | 2026-12-04 | 7890f67 | records: log SLO and Solano county-form emails of 2026-12-04 |
+| #42 | 2026-12-04 | 26562cb | records: log 2026-12-04 agency replies and draft reply copies |
+| #43 | 2026-12-04 | 739ce79 | records: revise Lahontan PRA 261122 item d) clarification draft |
+| #44 | 2026-12-04 | ee7131c | Data: archive SLO permit/site/commodity reports and update tracker |
+| #45 | 2026-12-04 | b4ba48e | Add drafted Washoe County Tahoe herbicide records request |
+| #46 | 2026-12-04 | cf851aa | Tracker: Washoe County Tahoe request filed (#26-3749) |
+| #47 | 2026-12-04 | 137e1f0 | records: draft partner-county gap requests (Orange, Humboldt, Stanislaus, Fresno, Kern) |
+| #48 | 2026-12-04 | 64973ad | Tracker: partner-county batch filed and sent (13 requests) |
+| #49 | 2026-12-04 | 720842c | records: statewide wave 1 drafts (10 priority counties) + tracker fixes |
+| #50 | 2026-12-05 | f805e0e | gen_operator_coverage: stamp the generated date |
+| #51 | 2026-12-04 | 493a766 | Tracker: statewide wave 1, 24 requests sent or filed 12/4 |
+| #52 | 2026-12-04 | f472057 | records: statewide wave 2 drafts + Caltrans remainder |
+| #53 | 2026-12-04 | 209b320 | records: statewide wave 3 drafts |
+| #54 | 2026-12-04 | 5907df8 | Data: CDPR PUR 2024 for the remaining 48 counties (+3.88M rows) |
+| #55 | 2026-12-04 | 35c90ef | Tracker: statewide wave 2, all 32 requests sent or filed 12/4 |
+| #56 | 2026-12-04 | 5483467 | records: statewide wave 4 drafts (final) |
+| #57 | 2026-12-04 | b4316a3 | Tracker: statewide wave 3 requests sent 2026-12-04 |
+| #58 | 2026-12-04 | cd71a55 | Tracker: statewide wave 4 + BLM sent 2026-12-04 |
+| #59 | 2026-12-04 | 846e14c | Data: Stanislaus county PUR 2025-2026 (+262,379 rows) |
+| #60 | 2026-12-04 | 71f30a7 | Tracker: Nevada County PW request sent 2026-12-04 |
+| #61 | 2026-12-05 | 1117dac | Data: USFS FACTS refresh (+643 Forest Service treatments) |
+| #63 | 2026-12-05 | 243bfcc | Data: San Luis Obispo operator names (+2,470) |
+| #64 | 2026-12-05 | f10b843 | Tracker: inbox intake 2026-12-04 status updates |
+| #65 | 2026-12-05 | f899da3 | Tracker: USFS R5 FOIA resubmitted 2026-12-04; Oakdale Irrigation email bounced |
+| #66 | 2026-12-05 | 683f609 | records: USFS R5 (reference) and Oakdale ID outbox copies |
+| #67 | 2026-12-05 | 407cf31 | Tracker: Oakdale ID request filed via web form 2026-12-04 |
+| #68 | 2026-12-05 | 77dc635 | Data: CDPR PUR 2022 reload (+199,750) and Inyo/Mono 2020-2021 (+3,073) |
+| #69 | 2026-12-05 | fd6dc22 | Map: order map_agg paging by (lat, lon) so pages don't overlap or skip |
+| #70 | 2026-12-07 | 6d3f085 | records: 2026-12-07 sweep tracker update (4 rows) |
+| #71 | 2026-12-07 | 380ea2c | records: Caltrans D4 clarification + postmile tables |
+| #73 | 2026-12-07 | 805c438 | Tracker: Dec 7 afternoon agency mail |
+| #74 | 2026-12-08 | ec4a638 | Yuba: normalizer for 2020–26 permit sites (load pending) |
+| #75 | 2026-12-08 | 76a5e90 | San Benito CWD: normalizer for 2024 permit use reports (load pending) |
+| #76 | 2026-12-08 | bc00fd2 | Tracker: Dec 7 evening agency mail |
+| #77 | 2026-12-08 | fa1100f | Caltrans D3: normalizer for 2020–26 work-order usage (load pending) |
+| #78 | 2026-12-08 | 0995bd9 | SLO: drop Site Name column from permit-site files |
+| #79 | 2026-12-10 | f82be4b | Map: show approximate-location roadside rows as dashed rings (loc_quality / n_approx) |
+| #80 | 2026-12-10 | 7eaeed7 | Record two production-applied migrations in supabase/migrations |
+| #81 | 2026-12-10 | ceb465f | records: 2026-12-08 sweep — Paradise and Contra Costa PW acknowledged; 10-day follow-ups sent (agencies) and drafted (Association) |
+| #82 | 2026-12-10 | 73b4467 | Tracker: Dec 8-10 agency mail — 15 deliveries, acknowledgements, no-records replies, one redirect |
+| #83 | 2026-12-11 | f02da31 | Tracker: Santa Cruz Public Works #26-1482 closed, no responsive records |
+| #84 | 2026-12-11 | 4803957 | PUR 2025: statewide normalizer for CDPR extract #26-1234 (55 counties, not loaded) |
+| #85 | 2026-12-11 | 434884b | Placer: Dec 2026 AgPURs, NOIs, monthly summaries + roster (data only, not loaded) |
+| #86 | 2026-12-11 | 8d5a39b | El Dorado + Alpine: P010503 use reports, NOIs, monthly summaries + rosters (data only, not loaded) |
+| #87 | 2026-12-11 | fc63b28 | Amador: monthly summary + roster (data only, not loaded) |
+| #88 | 2026-12-11 | 893147a | Colusa: permit sites, NOIs, monthly summaries + roster (data only, not loaded) |
+| #89 | 2026-12-11 | 9be072b | Solano: permit sites, conditions, NOIs 2020-2026 + roster (data only, not loaded) |
+| #90 | 2026-12-11 | 4eea8e6 | Sonoma: permit sites and NOIs + roster (data only, not loaded) |
+| #91 | 2026-12-11 | 5808ca9 | San Bernardino: RMP/OIN permit sites, AWM monthly summaries + roster (data only, not loaded) |
+| #92 | 2026-12-11 | 15e8264 | Ventura: #26-5467 operator-ID / restricted-material permits + roster (data only, not loaded) |
+| #93 | 2026-12-11 | 8353855 | Lahontan R6: SPoT station chemistry schedule 2018-2025 (schedule only, data only) |
+| #94 | 2026-12-11 | 833c6af | Tracker: Dec 11 sweep - Humboldt delivered, San Diego clarification, three follow-up drafts |
+| #95 | 2026-12-11 | 3d5fd60 | Humboldt: normalize permit sites and NOIs (#26-1935) + roster (data only, not loaded) |
+| #96 | 2026-12-11 | 50f65dc | Tracker: Dec 11 sweep - follow-ups, Humboldt thank-you and San Diego clarification sent |
+| #97 | 2026-12-11 | bbda656 | Tracker: Tahoe City PUD acknowledged source-water request |
+| #98 | 2026-12-12 | a2eb5b3 | records: 2026-12-11 TWSA follow-up sent |
+| #99 | 2026-12-12 | 2952445 | Tracker: Dec 11 afternoon replies - Tuolumne Ag delivered, Chester PUD permission, five acknowledgements |
+| #101 | 2026-12-12 | 67ff03f | Tuolumne: normalize operator-ID and restricted-material permit sites and NOIs; operator roster (not loaded) |
+| #102 | 2026-12-14 | 2bc6fc4 | Tracker: Madera flood control reply, Alameda PWA extension (Dec 11-13) |
+
+# Reference notes (kept from earlier snapshots)
+
+## Hard-won gotchas — read before touching anything
 
 **Coordinates / PLSS**
 - A PUR `owner` (GROWER_ID) is `[county 2][year 2][county 2][permit 5]`, e.g. `54205410929`. **`right(owner,7)` = the county permit number** published in CAC rosters. This join is the backbone of operator naming.
@@ -46,10 +194,9 @@ Connect with the DB connection string (held outside the repo; **secret — never
 - **One canvas only on the main map.** The map uses `preferCanvas:true`, so any `L.circleMarker`/vector added WITHOUT `renderer:canvas` lands on Leaflet's default renderer: a second full-map canvas stacked above the cells' canvas that swallows every click on the spray dots (this shipped in #25 and was fixed 2026-11-19). Use DOM markers (`L.marker` + `divIcon`) for point layers, or pass the shared `canvas` renderer. Check: `document.querySelectorAll('.leaflet-overlay-pane canvas').length` must be 1.
 - Don't `print()` non-ASCII on Windows (cp1252 `UnicodeEncodeError`); put emoji in HTML as entities (`&#127794;`) rather than `\uXXXX` escapes in JS.
 
-**Gmail (spraymapca@gmail.com)**
-- The Gmail connector now reaches **spraymapca@gmail.com** directly (2026-10-20); the old "connector bound to the wrong account, Chrome only" blocker is resolved. Still confirm the account before acting.
-- The Gmail tab **freezes under automation** (screenshots time out, submit clicks get eaten). Reload before each compose, use the **inline** Compose (not `?view=cm`), and re-open a draft to confirm it saved.
-- `file_upload` only accepts files **the user shared** — an agent-generated file can't be uploaded (this blocked automating the Gmail filter import; `gmail-filters-spraymapca.xml` is in the main repo for manual import via Settings → Filters → Import filters).
+**Project mailbox (spraymapca@gmail.com)**
+- Records and network mail are handled from this one address; confirm the account before acting. Gmail autosave is not proof a draft saved correctly, so re-open a draft and check its To and Subject before calling it done.
+- Gmail filters are not applied through automation; `gmail-filters-spraymapca.xml` in the repo is imported manually (Settings, Filters, Import filters).
 
 ## What happened since launch (`4b1b12b`..`6362983`, 10 commits)
 - **Coordinate rebuild** — 364,732 NS coords → true PLSS centroids; water-safe placement re-run (only 1 landed in water); `lib.py` serpentine fixed.
@@ -64,41 +211,8 @@ Connect with the DB connection string (held outside the repo; **secret — never
 - **Aug 2026 audit + deliveries** (commits 394d2b4/71ff22f/7045041) - (a) **Imperial roster** ingested: 8 CalAgPermits exports (2019-2027), 406 permits -> Imperial **0.6%->100% named**, statewide **73.3%->76.0%**; fixed a case-sensitive permit join in `enrich_operator_names.py` (`upper(right(owner,7))=permit`, for lowercase permit suffixes like Imperial `...131488n`). (b) **13 CPRA drafts staged** (unsent) in the spraymapca Drafts for the biggest un-requested naming gaps (Butte, Tehama, Ventura, LA, San Bernardino, Santa Clara, Alameda, Sonoma, SLO, San Benito, Sacramento, Glenn, Solano); letters committed at `records-requests/letters/14-25`. (c) **Water-monitoring gap surfaced**: Central Valley RWQCB (R5) records for the Dixie Fire/Greenville watershed show 3 stations monitored for post-fire recovery (sediment/metals/nutrients/bacteria) but no herbicide analytes at those Dixie stations; county-wide, CEDEN Plumas 2018-2026 shows **one herbicide sampling event** (Benner Creek above Lake Almanor, 2022-10-03, research done independently by Sierra Pacific Industries; the Region 5 Water Board cannot confirm a link to any program or permit (Region 5 Water Board PRA reply, 2026-11-10, logged in PR #23): glyphosate/imazapyr/aminopyralid ND, hexazinone trace 0.0013 ug/L below RL 0.005, QA-flagged low-confidence - lab batch NCL_SPI_41918_W_PEST spike recoveries out of range, batch comment "QAO: MS/MSD and LCS %R out"; triclopyr and 2,4-D never tested; corrected Oct 2026 and Nov 2026) - new Science card "Is the water tested for these herbicides? Not yet." (`data/water_monitoring.json`).
 - **Org rename** — Plumas Grassroots **Collective**; site says "a registered California nonprofit" and **deliberately makes no 501(c)(3) / tax-deductible claim**.
 
-## Automation
-**`spraymap-data-asks-monthly`** (task definition held locally, not in repo) runs the **1st of each month, 9am**. It finds coverage gaps, scans the spraymapca inbox via **Chrome** (verifying the account), and **DRAFTS** the next CPRA asks + a summary — **never sends, never mutates the DB, never ingests**. Falls back to `records-requests/outbox/`. Its July run produced the Tulare/Madera/San Joaquin deliveries. (The 4 older `scrape-*` tasks are unrelated grocery scrapers, disabled since April.)
-
 ## Local files (gitignored — needed for re-loads)
-`data/raw/cpra/`: `dpr_data.csv` (108 MB, CDPR extract 2020–2024, 5 NS counties), `dpr_vukich_spraymap_26-637.xlsx`, `fresno_permits.csv`, `applications_dpr_2023_2024.csv`, `acres_backfill.csv`, the coord backups, `ns_plss_centroids.csv`. `data/incoming/2026-07/` keeps the **normalized CSVs + README + `normalize.py`** in git; the raw `.xlsx`/`.zip` are ignored.
-
-## Open / pending (refreshed 2026-09-14)
-1. **Enable Web Analytics** in the Vercel dashboard (script is live; no data until then).
-2. **Donations** are LIVE (PayPal, three hosted buttons, real-time IPN + daily reconcile). Still open, all user-side:
-   set `PAYPAL_CLIENT_ID`/`PAYPAL_CLIENT_SECRET` in Vercel to enable the daily API backfill; CT-1 charitable
-   registration; the 501(c)(3) application. **No tax-deductible wording until the IRS letter.**
-3. **Gmail filters** - import `gmail-filters-spraymapca.xml` manually (agent upload is sandbox-blocked).
-4. **Records requests** - 47 rows in `data/records_requests.json`. User-side actions:
-   - SEND the CARB draft (in spraymapca Drafts) and the Tehama receipt reply (also in Drafts).
-   - PORTALS, text ready in `records-requests/outbox/`: CAL FIRE Forest Health grant records (GovQA), BLM
-     California FOIA (FOIA.gov), San Benito / San Luis Obispo / Ventura operator names.
-   - Email Solano's filled PRA form; Los Angeles needs a signed form.
-   - Sign in to Alameda's NextRequest portal (#26-763): PUR 2020-present, Sites 2020-present, RMP/OPIDs 2026
-     are uploaded and waiting. The PUR file may feed `applications`, not only operator_names.
-   - Kings and Yuba operator-name letters still need verified recipients.
-   - Follow up DPR's Groundwater Protection Program referral if nothing arrives by early October.
-5. **Statewide acres** - 2023 carries acres for every county. 2020-2022 backfill from the CDPR archives
-   (`build/backfill_pur_acres.py`) run 2026-09-14; see the section at the bottom for the result.
-6. **CDPR PUR 2024** - not published (`pur2024.zip` 404s as of 2026-09-14). Check monthly.
-7. **FRAP/parcel ownership** - only USFS point-in-polygon is done; CAL FIRE FRAP + assessor-parcel owner names
-   are unbuilt (parcel owner names are **PII** - the project's stance is class-not-name).
-8. **Ledger bookkeeping** - founder-paid domain as expense vs in-kind; whether to list shared Vercel hosting.
-9. **Held cleanup (needs confirm)** - `build/process.py`, `build/facts.py`, old sync scripts, stub PDFs in
-   `data/receipts/`, stale `data/agg/` offline fallback.
-10. **Carbon angle** - internal memo `program/carbon-angle-first-take.md`. The central accounting claim was
-    verified cell-by-cell in CARB's own calculator on 2026-09-14 (understory debit keyed to site-prep acres
-    only). Not site copy; publish only as an accounting-transparency piece, never a tonnage or dollar figure.
-
-## Constraints (persist)
-DB connection string (held outside the repo) — never commit or echo. Only the anon key in client HTML. **Never destructively mutate the shared DB; never duplicate data** (dedup by `app_id` / upsert on `operator_id`). The Transparency page stays honest — no fabricated figures, every ledger entry ties to a real receipt, and **no claim of tax-exempt status until it exists**. Sending email, submitting portals, and downloading files are **permission-gated** — prepare and ask.
+`data/raw/cpra/`: `dpr_data.csv` (108 MB, CDPR extract 2020–2024, 5 NS counties), the DPR #26-637 workbook, `fresno_permits.csv`, `applications_dpr_2023_2024.csv`, `acres_backfill.csv`, the coord backups, `ns_plss_centroids.csv`. `data/incoming/2026-07/` keeps the **normalized CSVs + README + `normalize.py`** in git; the raw `.xlsx`/`.zip` are ignored.
 
 ## Plumas Working Forests (2026-08-02)
 - **Program docs:** `program/` (README, full program, prescription standard, economics with pass/fail tests, stakeholders, pilot, policy asks, sources).
@@ -116,6 +230,7 @@ DB connection string (held outside the repo) — never commit or echo. Only the 
 - Filled stump-to-truck, delivered log, haul, biomass, residual stumpage worked examples from TCSI/MB&G Sierra study (B) + Chang thinning synthesis.
 - Still D: plant, chemical release, manual release, full owner net, live 2026 mill quotes, lumber wholesale.
 - Gaps closed: 5 A/B lines -> 12 A/B lines in cost ledger.
+
 ## Full gap-close pass (2026-08-02)
 - Mill-gate proxies (Inland 2025 + coast DF ref), Plumas haul-to-Quincy/Lincoln, plant+chem vs manual practice bands, lumber futures + conversion band, modeled owner net/ac cases.
 - Cost line items: 0 D remaining (13 A/B + 5 C). Upgrade C with SPI quotes / sealed release bids when available.
@@ -131,20 +246,6 @@ Hidden at the user's request, code intact. To re-enable: (1) remove `style="disp
 ## Map class labels
 `clsLabel(cl)` is the single display helper — `unknown` renders as **"not reported"** (record omits product/AI;
 mostly federal FACTS rows). The map key now lists a "not reported" row so gray dots are explained.
-
-## Records-request tracker (2026-09-05)
-`data/records_requests.json` is the canonical per-request log (agency, county, program, channel, ref, sent, status, received, outcome, effect, notes; status vocabulary in the file). Rendered on the **Source Data** tab as "Records requests — the paper trail" (`renderRecordsRequests()`); rows `sent`/`acknowledged` with no reply >30 days show as **follow-up due**. The monthly `spraymap-data-asks-monthly` task reads/updates it (never deletes rows; never marks `ingested` — a human does after loading). Office-level agency names only — never staff names/emails. Also fixed: `?tab=` deep links now apply after DOMContentLoaded (tab renderers live in later script blocks, so an early `show()` used to leave the tab empty on arrival).
-
-## Records requests — Sept 2026 batch (2026-09-06/07)
-Tracker is now **44 rows**. Five new agencies added and drafted (`records-requests/outbox/new-agencies-2026-09/`):
-Sierra Valley GMD (Sierra County named it as the agency that actually holds the basin's wells), Caltrans D2 and
-Plumas County Public Works (roadside spraying by route/postmile and road name — county PUR totals never say *where*
-along a highway), BLM California PUPs, and Mendocino AgComm operator names.
-**16 letters sit unsent in the spraymapca Drafts folder**; the user sends. BLM is portal-only (no draft).
-
-**Draft-verification gotcha:** Gmail autosave is not proof the fields landed. Two drafts were found damaged —
-one had lost its To *and* Subject, another had a stray second recipient. Re-open every draft and read back
-`[data-hovercard-id]` and `input[name=subjectbox]` before calling a drafting session done.
 
 ## DPR Well Kit analyte list (2026-09-07)
 `data/dpr_well_kit_analytes.json` — the 94 compounds DPR's Groundwater Protection Program screens for in its
@@ -226,7 +327,6 @@ A 200 with a `meth` object means the Type filter is live; a 400 "column map_agg.
 means the page is on its fallback. `CELLS_KEY` is already `v14-method`; browsers that cached the
 fallback under the v13 key pick up the real data on their next load without a key bump.
 
-
 ## State drinking-water compliance records for Plumas (2026-09-22)
 DDW answered PRA #638 by pointing to its public EDT Library bulk files instead of producing a county
 extract, so we pulled them: `SDWIS3.zip` (2019-2022), `SDWIS4.zip` (2023-2025), `SDWIS5.zip` (2026-),
@@ -261,75 +361,6 @@ Test: `curl -A facebookexternalhit/1.1 https://www.spraymapca.org/ -D -` and loo
 `X-Spraymap-Live-Count`. Facebook and X cache previews: after a data load, re-scrape the URL in the
 Facebook Sharing Debugger / X Card Validator to refresh what they show.
 
-## Inbox pass, roster loads and the follow-up draft set (2026-09-23)
-Mailbox rule: records and network mail are handled from **spraymapca@gmail.com (Gmail u/1 in Chrome)**.
-(As of 2026-10-20 the Gmail connector reaches spraymapca directly; the Chrome notes below are a fallback.) Gmail's list DOM keeps stale views in
-the page, so filter `tr.zA` rows by `getBoundingClientRect().height>0`; after `navigate` to a `#all/<id>`
-hash wait 4-5 s before reading; if screenshots start timing out the tab is wedged - close it and open a
-fresh one (`tabs_create_mcp`). GovQA / mycusthelp "attachments" are SendGrid links in the body, not Gmail
-attachments: strip `target` from the anchor and `click()` it and the file lands in the local downloads folder.
-
-Delivered and loaded: **Nevada** (C008183-092226, 447 permits) and **El Dorado + Alpine** (P010066-092126,
-784 + 9 permits), both CalAgPermits "Permits, Sites and Commodities" exports, normalized by
-`data/incoming/2026-09/normalize_nevada_eldorado.py` (same reduction as the Mendocino script) and loaded
-with `enrich_operator_names.py --only incoming_local`. Named IDs: El Dorado 793/794, Nevada 334/339,
-Alpine 12/13; statewide coverage 84.8% (`gen_operator_coverage.py` re-run). CARB's portal had logged the
-carbon PRA as **#26-332** on Sep 15 (10-day due Sep 25).
-
-Drafts (all unsent, mirrored in `records-requests/outbox/2026-09-23/`): 10-day follow-ups to Plumas
-Public Works, Sierra Valley GMD, Plumas Environmental Health, Central Valley Water Board R5, Indian Valley
-CSD and Caltrans D2 (all sent Sep 13, none answered); new Kings PRA (email verified) and Yuba PRA (portal
-note - Yuba routes PRAs to yubacountyca.nextrequest.com); a Region-wide USFS R5 FOIA for FS-2100-2
-proposals, annual pesticide-use reports and FACTS chemical records FY2023-2026; a second status request
-on 2026-FS-R5-05799-F; replies to Friends of Plumas Wilderness and the Agricultural Commissioner
-(reply-all adding [UCANR staff]); close-out thanks to Nevada and El Dorado.
-
-Network contact list: a private CSV held outside the repo on
-purpose (everything under `data/` is served by the site). Columns added, name, email, organization, role,
-lists, source, notes. The site's Join form is a mailto to spraymapca with subject "Add me to the SprayMap
-network"; each such email is appended here (first entry 2026-09-23). Meeting-notice contacts from the
-Community Perspective series are kept in the same file.
-
-## Coordination (2026-10-20)
-Coordination notes live in this repo's issues and PRs; the repository owner signs all merges and outgoing email.
-
-## Since 9/23 (not yet in records_requests.json)
-Agency replies received after the last tracker update (`data/records_requests.json`, `updated: 2026-09-23`);
-**inbox triage pending**, so the tracker rows have not been changed yet:
-
-| Agency | Reply received |
-|---|---|
-| Kings County Agricultural Commissioner | 2026-09-24 |
-| USDA Forest Service R5 (FOIA) | 2026-09-24 |
-| Indian Valley Community Services District | 2026-09-25 |
-| California Air Resources Board (#26-332) | 2026-09-27 |
-| Placer County Agricultural Commissioner | 2026-09-28 |
-| State Water Board (PRA) | 2026-10-07 |
-
-Unconfirmed: whether the 9/23 follow-up drafts were actually sent. `records-requests/outbox/2026-09-23/_drafts.json`
-still marks them unsent; check the spraymapca Sent folder before updating the tracker.
-
-## PR queue (2026-10-22)
-- **#5 is done.** Rebased as #10 and merged to `main` (`2c67373`), along with #8 (October CEDEN + DPR well-kit
-  normalizers) and #9 (Water Board herbicide sampling copy correction). `data/ingest_log.json` is now on `main`.
-- **Merged 2026-10-22** (the repository owner signed all): **#14** Benner Creek hexazinone trace marked QA-flagged (`efda77a`),
-  **#7** inbox intake 2026-10-20, 10 tracker rows updated (`dd744b2`), **#11** Supabase RLS lockdown (`5e8ade9`),
-  **#13** records sweep 2026-10-21, three follow-up drafts (`ffbb736`), then this refresh (#12).
-  #7 supersedes the "Since 9/23" table above. Still watch: Kings needs an e-signed form, and the Central Valley R5
-  partial delivery link expires **2026-11-12**.
-
-### Outstanding
-- **`public.spatial_ref_sys` is still anon-writable** (owned by `supabase_admin`, so the #11 lockdown could not
-  cover it). Needs a Supabase support ticket.
-- **Network sign-ups schema is NOT applied.** `public.network_signups` and `public.network_signup(...)` do not exist,
-  so `/api/network-signup` fails and the form falls back to the pre-filled email. Apply
-  `build/network_signups_schema.sql` (the DB connection is held outside the repo), then load held sign-ups with
-  `build/network_signup.py --csv`.
-- **Spam / rate limit still open:** the endpoint accepts any `*.vercel.app` origin or a missing Origin header, with
-  only a honeypot and no rate limit. Tighten before announcing the form.
-- **FTP files are held** (not loaded or committed) pending review.
-- The repository owner signs every merge.
-
 ## New-data bubble (2026-09-23)
 - Floating pill above the donate bubble; follows the "Showing:" county/region. Shows the latest load for that area with a **NEW** tag while under 7 days old; tapping it lists recent loads plus the records requests still open for the area.
 - Source: **`data/ingest_log.json`** (committed, like `records_requests.json`). Started with the week of Sep 17-23 only; no older backfill by decision.
@@ -337,13 +368,13 @@ still marks them unsent; check the spraymapca Sent folder before updating the tr
 
 ## Water data, county by county (2026-09-23)
 - **`build/edt_water.py`** generalizes the Plumas drinking-water pull to any county (`--county X`, repeatable, or `--all`). One pass over the SDWIS zips in `data/raw/edt/`; writes `data/water/<county>.json` + a rollup `data/water/coverage.json` (which tracked herbicides were ever tested, per county). Shares the analyte list with `gen_edt_plumas.py`; verified to reproduce the Plumas summary exactly (15,037 results / 184 systems / same herbicide counts).
-- **Not run yet on real Tahoe data**: the cloud session cannot reach waterboards.ca.gov. Run locally: `python build/edt_water.py --county Placer --county Nevada --county "El Dorado" --county Alpine`, then the rest of the Northern Sierra (Butte, Tehama, Lassen, Sierra), then `--all`. Log each run with `build/log_ingest.py --kind water`.
-- **Tahoe water letters** (7) drafted in `records-requests/outbox/2026-09-23-tahoe-water/`: Lahontan R6, Tahoe Water Suppliers Association, Central Valley R5 west slope, PCWA, NID, EID, South Tahoe PUD; tracker rows `drafted`. `compose.html` there opens each as a filled Gmail compose in spraymapca (u/1). They ask for surface/lake/source-water and permit monitoring, since treated-water results come from the EDT pull.
-- Not on the site yet: nothing in index.html reads `data/water/`. Next step once real county files exist is a statewide "tested for herbicides?" layer or table.
+- **Run for the Tahoe counties** (`data/water/alpine.json`, `el-dorado.json`, `nevada.json`, `placer.json`, rolled up in `data/water/coverage.json`, updated 2026-12-01): Alpine 43 systems, El Dorado 143, Nevada 88, Placer 138; no herbicide detections in any of them. The rest of the Northern Sierra and `--all` have not been run. Log each run with `build/log_ingest.py --kind water`.
+- **Tahoe water requests** (Lahontan R6, Tahoe Water Suppliers Association, Central Valley R5 west slope and Rancho Cordova, PCWA, NID, EID, South Tahoe PUD, North Tahoe PUD, Tahoe City PUD) are tracked in the records tracker; copies are in `records-requests/outbox/`. They ask for surface, lake, source-water and permit monitoring, since treated-water results come from the EDT pull.
+- Nothing in index.html reads `data/water/` yet; a statewide "tested for herbicides?" layer or table is the next step.
 
 ## Network sign-ups go to Supabase (2026-09-23)
 - **Table `public.network_signups`** (private). One row per email (lower-cased), `lists` = `mailing` / `action`, `source` = site / email / event / manual, `unsubscribed_at` instead of deleting. Upserts go through `public.network_signup(...)`, which merges lists, keeps the first sign-up, and never re-adds someone who unsubscribed.
-- **Apply once:** `psql "$DBURL" -f build/network_signups_schema.sql`. Until then the site form falls back to the old pre-filled email, so nobody is lost.
+- **Schema:** applied in production (migration `20261116223232`, recorded in `supabase/migrations` by #80). If the endpoint fails, the site form falls back to the pre-filled email, so nobody is lost.
 - **Site form** (Donate / Contact / Network modal) POSTs to **`/api/network-signup`** (Edge, uses the existing `SUPABASE_SERVICE_ROLE_KEY`; origin check + honeypot). On any server failure it opens the pre-filled email to spraymapca@gmail.com as before.
 - **People who email in, sign up at events, or sent the old "Add me to the SprayMap network" emails:** `DBURL=... python build/network_signup.py --email x@y --name "..." --list mailing --list action --source email`, or `--csv file.csv` (email,name,lists,source,note). The monthly inbox pass should search spraymapca for subject "Add me to the SprayMap network" and import any not yet added. `--unsubscribe x@y`, `--export network.csv` for the mailing tool.
 
@@ -368,4 +399,3 @@ still marks them unsent; check the spraymapca Sent folder before updating the tr
 - The inset is a non-interactive Leaflet map (Esri light-gray tiles) with the 3,000 highest-pound cells from `loadCells()`
   (shared promise, no extra request). Clicking it opens the map.
 - Carto `light_all` tiles now return an "API KEY REQUIRED" image (checked 2026-11-19). The main map's Streets basemap was switched to Esri World Street Map (keyless, same server as Satellite).
-
