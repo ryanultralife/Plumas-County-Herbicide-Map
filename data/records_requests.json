@@ -177,7 +177,7 @@
       "sent": "2026-07-23",
       "status": "ingested",
       "received": "2026-09-14",
-      "outcome": "Box folder PRA 26-6410 (https://ocgov.box.com/s/77huhgfztm1hgl2so3krj1vv17a8f771) downloaded 2026-09-19: MonthySummaryResults (7).xlsx (158 unique permittees), ProdAgMonthlySummary, PermitUseReport. NextRequest #26-6410 Documents tab was empty.",
+      "outcome": "Box folder PRA 26-6410 (county file-share link (removed)) downloaded 2026-09-19: MonthySummaryResults (7).xlsx (158 unique permittees), ProdAgMonthlySummary, PermitUseReport. NextRequest #26-6410 Documents tab was empty.",
       "effect": "Orange mapped apps 34.5% -> 61.9% named (9,056 of 14,632). 6-digit Orange permits join CDPR GROWER_IDs via year-digit + permit (10-char owners).",
       "notes": "Closed as NextRequest #26-6410. Staff emailed a Box link because Monthly Summary Results was too large for Gmail. Names loaded via enrich_operator_names.py --only incoming_local from data/incoming/2026-09/orange-monthly.csv."
     },
@@ -809,7 +809,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Self-serve Box folder CalagData with year folders; 2023-2026 updated 2026-07-29. Contents not yet opened. Verified as described 2026-09-23. URL: https://cosantabarbara.app.box.com/s/jdt95fy7gst3g8649l9t3ukrorr5xeh9"
+      "notes": "Self-serve Box folder CalagData with year folders; 2023-2026 updated 2026-07-29. Contents not yet opened. Verified as described 2026-09-23. URL: county file-share link (removed)"
     },
     {
       "id": "riverside-pur-current",
