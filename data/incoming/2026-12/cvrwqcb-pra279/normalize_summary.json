@@ -1,0 +1,31 @@
+{
+ "rows": 40,
+ "samples": 8,
+ "field_samples": 5,
+ "trip_blanks": 3,
+ "analytes": [
+  "Clopyralid",
+  "Hexazinone",
+  "Imazapyr",
+  "Oxyfluorfen",
+  "Triclopyr"
+ ],
+ "rows_located": 15,
+ "rows_no_location": 25,
+ "detections": 5,
+ "detections_field": 4,
+ "trip_blank_detections": 1,
+ "summary_workbook_matches_lab": true,
+ "lab_text_layer_checked": [
+  "S1 Hexazinone 5.3",
+  "S2 Hexazinone 100",
+  "S5 Hexazinone 8.5",
+  "S8 Hexazinone 16"
+ ],
+ "lab_text_layer_unavailable_events": [
+  "2022-03"
+ ],
+ "glyphosate_analyzed": false,
+ "method": "passive sampler (Chemcatcher)",
+ "loaded": false
+}
