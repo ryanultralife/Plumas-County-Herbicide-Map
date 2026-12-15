@@ -1,0 +1,32 @@
+{
+ "pages_compared": 50,
+ "pages_all_fields_agree": 35,
+ "page_agreement_rate": 0.7,
+ "field_agreement": {
+  "date": {
+   "agree": 45,
+   "of": 49,
+   "rate": 0.918
+  },
+  "location": {
+   "agree": 46,
+   "of": 49,
+   "rate": 0.939
+  },
+  "length": {
+   "agree": 41,
+   "of": 49,
+   "rate": 0.837
+  },
+  "mix": {
+   "agree": 48,
+   "of": 49,
+   "rate": 0.98
+  },
+  "margin": {
+   "agree": 49,
+   "of": 49,
+   "rate": 1.0
+  }
+ }
+}

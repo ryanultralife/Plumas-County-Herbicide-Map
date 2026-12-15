@@ -1,0 +1,19 @@
+page_id,field,first_read,second_read,resolved_value,basis
+097-11,date,1-19-26,1-18-26,1-18-26,third read of the image
+097-13,length_ft,"3,741","8,741",blank (first digit unclear: 3 or 8),third read: digit could be either
+097-15,structure,2 applications,"1 application, 2 locations",kept 2 applications (each location has its own LF; mix not marked per location),"structural, values agree"
+102-14,structure,segments in location text,segments in length text,"kept as is (one application, written total 5,690 LFT)","structural, values agree"
+102-18,date,3-12-2026,3-17-2026,3-12-2026,third read of the image
+102-18,location,"Ave 79 Drain 2,023",Ave 79 Drain; oasis-Buchannan 0.5,"kept first read (second segment 1,531 is in the written text; no total written, length blank)",third read
+102-19,structure,segments in location text,segments in length text,"kept as is (written total 9,846 LFT)","structural, values agree"
+103-01,length_ft,"4,850","4,550",4850,"third read: LF 4,850"
+103-01,location,"Buchannon D.S , Hayes , Hayg DS","Buchannon 0.5 , Hayes , Hay[?] 0.5","kept first read; ""D.S"" vs ""0.5"" is ambiguous",third read: ambiguous
+103-09,length_ft,"11,744","11,766",11766,"third read: LF 11,766"
+104-04,date,6-23-24,6.27.24,blank (month and day 6-23; year digit read as 24 and 26 by different reads),third read: day 23; year ambiguous
+104-04,length_ft,"7,404","7,407",7404,"third read: LF 7,404"
+104-12,length_ft,"4,350","6,350",4350,"third read: 4,350 (scribbled-out mark before it)"
+106-02,mix,400 gal / 12 / 2,ambiguous,blank (ambiguous),readers disagree on which row is marked
+107-12,length_ft,"3,733","3,133",3733,"third read: LF 3,733"
+107-13,length_ft,"2,386","2,306",blank (third digit unclear),"third read: 2,3?6"
+109-04,length_ft,160,100,160,third read: LF 160 Ft
+109-17,date,8-11-24,8-11-26,8-11-24 kept as written (year digit reads 4; both reads agree on 8-11),third read
