@@ -1,0 +1,7 @@
+doc_no,product,registrant,kind,registration_numbers_as_printed,active_ingredient_stated,label_pages,confidence
+01,AquaMaster herbicide,Bayer CropScience,herbicide,524-343,glyphosate (isopropylamine salt),41,high
+02,Ecomazapyr 2 SL,Alligare,herbicide,81927-22,imazapyr (isopropylamine salt),17,high
+03,Tri-Fol,Wilbur-Ellis,adjuvant (buffering/acidifying agent),2935-50152,none (adjuvant; principal functioning agents only),3,high
+110,Denali,Wilbur-Ellis,"adjuvant (non-ionic surfactant, buffer, acidifier)",2935-15006;2935-50204,none (adjuvant; principal functioning agents only),3,high
+111,R-11 Spreader-Activator,Wilbur-Ellis,adjuvant (spreader-activator),2935-50142,none (adjuvant; principal functioning agents only),3,high
+113,Roundup Custom for Aquatic and Terrestrial Use,Bayer CropScience,herbicide,524-343,glyphosate (isopropylamine salt),37,high

@@ -1,0 +1,73 @@
+{
+ "files": 113,
+ "unique_by_sha256": 102,
+ "total_pages": 2118,
+ "unique_pages": 1920,
+ "text_layer_unique_docs": 7,
+ "scanned_unique_docs": 95,
+ "scanned_unique_pages": 1811,
+ "duplicate_files": [
+  "68",
+  "69",
+  "70",
+  "71",
+  "72",
+  "073",
+  "074",
+  "075",
+  "076",
+  "078",
+  "080"
+ ],
+ "label_products": 6,
+ "procurement_rows": 7,
+ "program_product_inventory": [
+  "R-11 Spreader-Activator",
+  "AquaMaster Herbicide",
+  "Round Up Custom for Aquatic Terrestrial Use",
+  "Trifol (non-herbicide buffering agent)",
+  "Denali (non-herbicide surfactant)",
+  "Ecomazapyr 2 SL",
+  "Zone Defense",
+  "Rodeo Herbicide",
+  "Talstar Professional Insecticide",
+  "Scimitar GC (RUP)"
+ ],
+ "by_group_unique": {
+  "product_label": {
+   "docs": 6,
+   "pages": 104
+  },
+  "program_policy_scan": {
+   "docs": 1,
+   "pages": 9
+  },
+  "spray_sheets_monthly_scan": {
+   "docs": 82,
+   "pages": 1410
+  },
+  "grounds_daily_use_reports_scan": {
+   "docs": 4,
+   "pages": 152
+  },
+  "spray_sheets_scan_undated_name": {
+   "docs": 6,
+   "pages": 69
+  },
+  "irrigation_spray_sheets_fiscal_year_scan": {
+   "docs": 2,
+   "pages": 171
+  },
+  "rei_reference": {
+   "docs": 1,
+   "pages": 5
+  }
+ },
+ "page_types_unique_scanned": {
+  "program_text": 5,
+  "other": 33,
+  "spray_sheet": 1641,
+  "label_database_printout": 9,
+  "daily_use_report": 123
+ }
+}
