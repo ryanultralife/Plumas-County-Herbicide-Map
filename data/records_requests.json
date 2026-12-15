@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "about": "Public-records paper trail for SprayMap California. One row per request to a public agency: what we asked, when, what came back, and whether it is on the site yet. Agencies are named at office level; individual staff are not published. Dates are day-precise where confirmed from the spraymapca inbox, month-precise (YYYY-MM) where reconstructed. 'sent'/'acknowledged' rows with no reply after 30 days are shown as follow-up due. Maintained by the monthly data-asks task; humans commit.",
   "status_legend": {
     "drafted": "letter written, not yet sent",
@@ -289,9 +289,9 @@
       "sent": "2026-12-04",
       "status": "acknowledged",
       "received": null,
-      "outcome": null,
+      "outcome": "Initial response and 14-day extension under Gov. Code 7922.535 (2026-12-15); County to update on responsive records no later than 2026-12-29; no records yet.",
       "effect": null,
-      "notes": "Email request sent 2026-08-03; the county directed the request to a NextRequest portal. Filed through the San Benito County NextRequest portal on 2026-12-04 (about 8:52 AM PT) as request #26-661 (https://sanbenitocounty-ca.nextrequest.com/requests/26-661). 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet."
+      "notes": "Email request sent 2026-08-03; the county directed the request to a NextRequest portal. Filed through the San Benito County NextRequest portal on 2026-12-04 (about 8:52 AM PT) as request #26-661 (https://sanbenitocounty-ca.nextrequest.com/requests/26-661). 10-day determination under Gov. Code § 7922.535 due 2026-12-14 (the tenth calendar day, 2026-12-13, is a Sunday). No records produced yet. [sweep 2026-12-15] 2026-12-15 (about 2:49 AM PT): the Office of the County Counsel posted an initial response on NextRequest #26-661 and notice of a 14-day extension under Gov. Code section 7922.535, because records must be obtained from a facility separate from the responding department. The County said it will provide an update on any potentially responsive records no later than 14 days from that date (2026-12-29) and reserved the right to assert exemptions or privileges. No records yet. Status stays acknowledged. Follow-up 2026-12-29. No reply needed."
     },
     {
       "id": "los-angeles",
@@ -1939,11 +1939,11 @@
       "channel": "NextRequest portal",
       "ref": "26-887",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
-      "outcome": null,
+      "outcome": "Routed to the Environmental Health Department (2026-12-14); status email to follow; no determination or records yet.",
       "effect": null,
-      "notes": "Filed 2026-12-04 on Kings County NextRequest. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/19-kings-pw-herbicide-portal.txt. Official channel: https://countyofkingsca.nextrequest.com/ — department \"Public Works\". Kings County takes public records requests through its NextRequest portal (https://countyofkingsca.nextrequest.com/), which lists Public Works as a department. A Kings County Public Works job bulletin lists obtaining herbicide spraying permits and keeping spray logs among its duties. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-887, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/36-kings-pw-herbicide-followup.txt). Draft ID r-1664220828138264733."
+      "notes": "Filed 2026-12-04 on Kings County NextRequest. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/19-kings-pw-herbicide-portal.txt. Official channel: https://countyofkingsca.nextrequest.com/ — department \"Public Works\". Kings County takes public records requests through its NextRequest portal (https://countyofkingsca.nextrequest.com/), which lists Public Works as a department. A Kings County Public Works job bulletin lists obtaining herbicide spraying permits and keeping spray logs among its duties. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-887, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/36-kings-pw-herbicide-followup.txt). Draft ID r-1664220828138264733. [sweep 2026-12-15] 2026-12-14 (about 10:39 PM PT): the County posted a message on NextRequest #26-887 saying it is continuing to review the request and has routed it to the Environmental Health Department, and that we will receive an email about the status of records. No determination, date or records yet. Status sent -> acknowledged. The unsent 2026-12-14 follow-up draft is not needed unless nothing further arrives."
     },
     {
       "id": "krcd-herbicide",
@@ -2289,11 +2289,11 @@
       "channel": "email",
       "ref": "1a24349ac7591cf1",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349ac7591cf1). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-6470837648218452787. Channel: The district's Public Records Requests page asks that requests be emailed to its public records inbox (https://www.ebparks.org/public-info/public-records-requests). One request covers both counties the district serves. Copy: records-requests/outbox/2026-12-04-statewide-w3/12-ebrpd-herbicide.txt. The district's 2025 IPM Annual Report lists herbicide use by park and applicator. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-14] 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-14-followups/49-ebrpd-herbicide-followup.txt). Draft ID r7399510712853367309. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination."
+      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349ac7591cf1). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-6470837648218452787. Channel: The district's Public Records Requests page asks that requests be emailed to its public records inbox (https://www.ebparks.org/public-info/public-records-requests). One request covers both counties the district serves. Copy: records-requests/outbox/2026-12-04-statewide-w3/12-ebrpd-herbicide.txt. The district's 2025 IPM Annual Report lists herbicide use by park and applicator. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-14] 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-14-followups/49-ebrpd-herbicide-followup.txt). Draft ID r7399510712853367309. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [sweep 2026-12-15] 2026-12-15 (about 8:14 AM PT): the District's public records inbox replied by email with one PDF attachment named \"12.15.26 SprayMap CA PRA init resp.pdf\" and no message text beyond \"please see attached correspondence\". By its filename it is the District's initial response; its contents have not been opened, so any determination, extension, fee or production date is not yet recorded. Status sent -> acknowledged. No reply drafted. The 2026-12-24 follow-up should be revisited after the letter is read."
     },
     {
       "id": "aewsd-canal-herbicide",
@@ -2443,11 +2443,11 @@
       "channel": "NextRequest portal",
       "ref": "26-900",
       "sent": "2026-12-04",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
-      "outcome": null,
+      "outcome": "14-day extension under Gov. Code 7922.535 taken on 2026-12-15; no determination or records yet; no due date stated.",
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-900). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/23-yuba-pw-roadside-portal.txt. Official channel: https://yubacountyca.nextrequest.com/requests/new — department \"CDSA-Public Works\". Yuba County takes public records requests through its NextRequest portal (https://yubacountyca.nextrequest.com/), which lists a CDSA-Public Works department. Yuba County's road maintenance class specification includes roadside spraying, and the Yuba Roadside Fuel Treatment Project addendum allows herbicide treatment along county roads. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-900, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/56-yuba-pw-roadside-followup.txt). Draft ID r-4289901120800764352. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination."
+      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-900). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/23-yuba-pw-roadside-portal.txt. Official channel: https://yubacountyca.nextrequest.com/requests/new — department \"CDSA-Public Works\". Yuba County takes public records requests through its NextRequest portal (https://yubacountyca.nextrequest.com/), which lists a CDSA-Public Works department. Yuba County's road maintenance class specification includes roadside spraying, and the Yuba Roadside Fuel Treatment Project addendum allows herbicide treatment along county roads. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-900, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/56-yuba-pw-roadside-followup.txt). Draft ID r-4289901120800764352. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [sweep 2026-12-15] 2026-12-15 (about 8:18 AM PT): the County posted a message on NextRequest #26-900 saying it will require a 14-day extension under Gov. Code section 7922.535 to provide its response, that it has begun searching for the records, and that it will provide them as promptly as possible. No due date is stated in the message and none is assumed here. No records yet. Status sent -> acknowledged. No reply needed."
     },
     {
       "id": "yuba-water-herbicide",
@@ -2457,11 +2457,11 @@
       "channel": "email",
       "ref": "1a24349c6680cc22",
       "sent": "2026-12-04",
-      "status": "sent",
-      "received": null,
-      "outcome": null,
+      "status": "delivered",
+      "received": "2026-12-15",
+      "outcome": "Agency emailed responsive records on 2026-12-15 and considers the request closed. Attachments not yet reviewed against the request.",
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349c6680cc22). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-172623714162977857. Channel: The agency's Public Records page asks that requests be emailed to the Clerk of the Board inbox (https://www.yubawater.org/165/Access-Public-Records). Copy: records-requests/outbox/2026-12-04-statewide-w3/24-yuba-water-herbicide.txt. The agency's 2026 CEQA filing covers backpack herbicide treatment at Lake Francis as part of long-standing vegetation management. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-14] 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-14-followups/57-yuba-water-herbicide-followup.txt). Draft ID r9035051526438130805. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination."
+      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349c6680cc22). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-172623714162977857. Channel: The agency's Public Records page asks that requests be emailed to the Clerk of the Board inbox (https://www.yubawater.org/165/Access-Public-Records). Copy: records-requests/outbox/2026-12-04-statewide-w3/24-yuba-water-herbicide.txt. The agency's 2026 CEQA filing covers backpack herbicide treatment at Lake Francis as part of long-standing vegetation management. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-14] 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-14-followups/57-yuba-water-herbicide-followup.txt). Draft ID r9035051526438130805. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [sweep 2026-12-15] 2026-12-15 (about 6:59 AM PT): the Clerk of the Board replied by email with responsive records attached and said the agency considers the request closed. Attachments (by filename): seven work-order report files dated 12-10-2026 (HTML), two Yuba County spray report PDFs (2025 and 2026), a Notice of Exemption dated 2026-07-21 (PDF), two 2026 herbicide recommendation PDFs (bareground; broadleaf and brush control), and two Nevada County spray report PDFs. Attachment contents have not been opened or reviewed, so completeness against the four items requested is not yet checked; the Nevada County files are not obviously within this request. Records held offline pending review. Status sent -> delivered. Thank-you drafted as an unsent in-thread Gmail draft (draft ID r-5112169888401107077). The 2026-12-24 follow-up is no longer needed."
     },
     {
       "id": "sbcfcwcd-herbicide",
