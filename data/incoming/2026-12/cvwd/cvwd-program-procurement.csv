@@ -1,0 +1,9 @@
+year,product_as_written,gallons_procured,basis,confidence
+2021,Alligare,35.0,"program text: historical procurement (purchases, not applications)","high (typed text, checked against the page image)"
+2021,Denali,20.0,"program text: historical procurement (purchases, not applications)","high (typed text, checked against the page image)"
+2022,Alligare,42.5,"program text: historical procurement (purchases, not applications)","high (typed text, checked against the page image)"
+2022,Denali,25.0,"program text: historical procurement (purchases, not applications)","high (typed text, checked against the page image)"
+2024,Alligare,27.5,"program text: historical procurement (purchases, not applications)","high (typed text, checked against the page image)"
+2024,Denali,17.5,"program text: historical procurement (purchases, not applications)","high (typed text, checked against the page image)"
+2024,Trifol,2.0,"program text: historical procurement (purchases, not applications)","high (typed text, checked against the page image)"
+2023,(none),,"program text: ""N/A""",high
