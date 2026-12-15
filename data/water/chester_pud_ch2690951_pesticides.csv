@@ -1,0 +1,45 @@
+well,sample_id,sample_date,ps_code,method,analyte,result,rl,units,qualifier,mcl
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 525.2,Atrazine (AAtrex),ND,0.5,ug/L,ND (not detected at or above DLR),1
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 525.2,Molinate (Ordram),ND,2,ug/L,ND (not detected at or above DLR),20
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 525.2,Simazine (Princep),ND,1,ug/L,ND (not detected at or above DLR),4
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 525.2,Thiobencarb (Bolero),ND,1,ug/L,ND (not detected at or above DLR),70
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 515.3,Bentazon (Basagran),ND,2,ug/L,ND (not detected at or above DLR),18
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 515.3,"2,4-D",ND,10,ug/L,ND (not detected at or above DLR),70
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 515.3,"2,4,5-TP (Silvex)",ND,1,ug/L,ND (not detected at or above DLR),50
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 515.3,Dalapon,ND,10,ug/L,ND (not detected at or above DLR),200
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 515.3,Dinoseb (DNBP),ND,2,ug/L,ND (not detected at or above DLR),7
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 515.3,Pentachlorophenol (PCP),ND,0.2,ug/L,ND (not detected at or above DLR),1
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 515.3,Picloram,ND,1,ug/L,ND (not detected at or above DLR),500
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 515.3,Dicamba (Banvel),ND,5,ug/L,ND (not detected at or above DLR),---
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 515.3,"2,4,5-T",ND,1,ug/L,ND (not detected at or above DLR),---
+WELL 01B,CH 2690951-001,10/21/2026 10:21,CA3210009_002_002,EPA 547,Glyphosate,ND,25,ug/L,ND (not detected at or above DLR),700
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 515.3,Bentazon (Basagran),ND,2,ug/L,ND (not detected at or above DLR),18
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 515.3,"2,4-D",ND,10,ug/L,ND (not detected at or above DLR),70
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 515.3,"2,4,5-TP (Silvex)",ND,1,ug/L,ND (not detected at or above DLR),50
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 515.3,Dalapon,ND,10,ug/L,ND (not detected at or above DLR),200
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 515.3,Dinoseb (DNBP),ND,2,ug/L,ND (not detected at or above DLR),7
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 515.3,Pentachlorophenol (PCP),ND,0.2,ug/L,ND (not detected at or above DLR),1
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 515.3,Picloram,ND,1,ug/L,ND (not detected at or above DLR),500
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 515.3,Dicamba (Banvel),ND,5,ug/L,ND (not detected at or above DLR),---
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 515.3,"2,4,5-T",ND,1,ug/L,ND (not detected at or above DLR),---
+WELL 02,CH 2690951-002,10/21/2026 09:48,CA3210009_003_003,EPA 547,Glyphosate,ND,25,ug/L,ND (not detected at or above DLR),700
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 515.3,Bentazon (Basagran),ND,2,ug/L,ND (not detected at or above DLR),18
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 515.3,"2,4-D",ND,10,ug/L,ND (not detected at or above DLR),70
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 515.3,"2,4,5-TP (Silvex)",ND,1,ug/L,ND (not detected at or above DLR),50
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 515.3,Dalapon,ND,10,ug/L,ND (not detected at or above DLR),200
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 515.3,Dinoseb (DNBP),ND,2,ug/L,ND (not detected at or above DLR),7
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 515.3,Pentachlorophenol (PCP),ND,0.2,ug/L,ND (not detected at or above DLR),1
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 515.3,Picloram,ND,1,ug/L,ND (not detected at or above DLR),500
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 515.3,Dicamba (Banvel),ND,5,ug/L,ND (not detected at or above DLR),---
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 515.3,"2,4,5-T",ND,1,ug/L,ND (not detected at or above DLR),---
+WELL 03,CH 2690951-003,10/21/2026 10:33,CA3210009_004_004,EPA 547,Glyphosate,ND,25,ug/L,ND (not detected at or above DLR),700
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 515.3,Bentazon (Basagran),ND,2,ug/L,ND (not detected at or above DLR),18
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 515.3,"2,4-D",ND,10,ug/L,ND (not detected at or above DLR),70
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 515.3,"2,4,5-TP (Silvex)",ND,1,ug/L,ND (not detected at or above DLR),50
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 515.3,Dalapon,ND,10,ug/L,ND (not detected at or above DLR),200
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 515.3,Dinoseb (DNBP),ND,2,ug/L,ND (not detected at or above DLR),7
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 515.3,Pentachlorophenol (PCP),ND,0.2,ug/L,ND (not detected at or above DLR),1
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 515.3,Picloram,ND,1,ug/L,ND (not detected at or above DLR),500
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 515.3,Dicamba (Banvel),ND,5,ug/L,ND (not detected at or above DLR),---
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 515.3,"2,4,5-T",ND,1,ug/L,ND (not detected at or above DLR),---
+WELL 05,CH 2690951-004,10/21/2026 10:06,CA3210009_006_006,EPA 547,Glyphosate,ND,25,ug/L,ND (not detected at or above DLR),700
