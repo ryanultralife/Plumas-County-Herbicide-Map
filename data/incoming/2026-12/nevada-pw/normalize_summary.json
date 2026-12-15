@@ -1,0 +1,23 @@
+{
+ "source_sheet": "Weekly Data",
+ "rows_in": 124,
+ "work_days": 124,
+ "road_rows": 707,
+ "distinct_road_names": 111,
+ "probably_truncated_kept_as_delivered": 27,
+ "truncated_names_completed": 21,
+ "first_date": "2025-05-15",
+ "last_date": "2026-12-02",
+ "by_year": {
+  "2025": 55,
+  "2026": 69
+ },
+ "product_day_counts": {
+  "LIFELINE-HV": 89,
+  "MAGNIFY HV": 87,
+  "ESPLANADE 200SC": 23,
+  "CAPSTONE": 11,
+  "DIMENSION ULTRA 40 WP": 5
+ },
+ "scrubbed_cells": {}
+}

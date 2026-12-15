@@ -1,0 +1,12 @@
+{
+ "source": "2-page monthly report, text layer",
+ "lines": 16,
+ "total_applications_reported": 95,
+ "total_applications_summed": 95,
+ "month": "2026-01",
+ "dropped": [
+  "operator address",
+  "operator phone",
+  "license number"
+ ]
+}
