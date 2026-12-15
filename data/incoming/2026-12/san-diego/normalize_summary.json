@@ -1,0 +1,237 @@
+{
+ "county": "San Diego",
+ "files": {
+  "san-diego-permit-sites.csv": {
+   "source_sheet": "PermitSiteCommSearchResults",
+   "workbooks": 6,
+   "rows_in_by_workbook": {
+    "2021": 4328,
+    "2022": 4490,
+    "2023": 4344,
+    "2024": 4481,
+    "2025": 4353,
+    "2026": 4541
+   },
+   "rows_in": 26537,
+   "exact_duplicate_rows_removed": 146,
+   "rows_out": 26391,
+   "columns_dropped": [
+    "Agent Name",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Issuing Officer",
+    "Location Narrative",
+    "Site Name"
+   ],
+   "columns_kept": 37,
+   "scrubbed_cells": {},
+   "staff_name_matches_withheld_rows": 0,
+   "staff_name_matches_withheld_permits": 0,
+   "permits": 1434,
+   "by_year": {
+    "2021": 4297,
+    "2022": 4463,
+    "2023": 4321,
+    "2024": 4458,
+    "2025": 4332,
+    "2026": 4520
+   },
+   "by_permit_type": {
+    "Op-Id": 18006,
+    "RMP": 8385
+   },
+   "rows_with_plss_section": 25768,
+   "roster_permits": 1434,
+   "roster_dropped_or_withheld": 0,
+   "roster_dropped_detail": []
+  },
+  "san-diego-rmp-site-pesticides.csv": {
+   "source_sheet": "PermitSearchResults",
+   "workbooks": 6,
+   "rows_in_by_workbook": {
+    "2021": 7788,
+    "2022": 6242,
+    "2023": 4166,
+    "2024": 3799,
+    "2025": 2577,
+    "2026": 3155
+   },
+   "rows_in": 27727,
+   "exact_duplicate_rows_removed": 15,
+   "version_rows_removed": {
+    "superseded version": 14392,
+    "violation record (copy of another version)": 174,
+    "newer version not Issued (draft in progress or in revision)": 1
+   },
+   "version_notes": {
+    "permit years with more than one version": 121,
+    "no Issued version; latest non-violation version kept (status as delivered)": 12
+   },
+   "rows_out": 13145,
+   "columns_dropped": [
+    "Agent Name",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Issuing Officer",
+    "Location Narrative",
+    "Site Name"
+   ],
+   "columns_kept": 45,
+   "scrubbed_cells": {},
+   "staff_name_matches_withheld_rows": 0,
+   "staff_name_matches_withheld_permits": 0,
+   "permits": 163,
+   "by_year": {
+    "2021": 2560,
+    "2022": 2739,
+    "2023": 2287,
+    "2024": 1933,
+    "2025": 1768,
+    "2026": 1858
+   },
+   "rows_with_plss_section": 13145,
+   "rows_with_pesticide": 11172,
+   "roster_permits": 163,
+   "roster_dropped_or_withheld": 0,
+   "roster_dropped_detail": []
+  },
+  "san-diego-rmp-permit-conditions.csv": {
+   "source_sheet": "PermitConditionsSearchResults",
+   "workbooks": 6,
+   "rows_in_by_workbook": {
+    "2021": 770,
+    "2022": 762,
+    "2023": 674,
+    "2024": 664,
+    "2025": 679,
+    "2026": 681
+   },
+   "rows_in": 4230,
+   "exact_duplicate_rows_removed": 0,
+   "version_rows_removed": {
+    "superseded version": 940,
+    "violation record (copy of another version)": 22,
+    "newer version not Issued (draft in progress or in revision)": 5
+   },
+   "version_notes": {
+    "permit years with more than one version": 148,
+    "no Issued version; latest non-violation version kept (status as delivered)": 19,
+    "only a violation record, kept": 1
+   },
+   "rows_out": 3263,
+   "columns_dropped": [
+    "Agent Name",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Issuing Officer"
+   ],
+   "columns_kept": 23,
+   "scrubbed_cells": {},
+   "staff_name_matches_withheld_rows": 0,
+   "staff_name_matches_withheld_permits": 0,
+   "permits": 229,
+   "by_year": {
+    "2021": 564,
+    "2022": 581,
+    "2023": 544,
+    "2024": 488,
+    "2025": 536,
+    "2026": 550
+   },
+   "roster_permits": 229,
+   "roster_dropped_or_withheld": 0,
+   "roster_dropped_detail": []
+  },
+  "san-diego-notice-of-intent.csv": {
+   "source_sheet": "NoticeOfIntent",
+   "workbooks": 6,
+   "rows_in_by_workbook": {
+    "2021": 829,
+    "2022": 901,
+    "2023": 573,
+    "2024": 517,
+    "2025": 3233,
+    "2026": 4951
+   },
+   "rows_in": 11004,
+   "exact_duplicate_rows_removed": 0,
+   "rows_out": 11004,
+   "columns_dropped": [
+    "Site Location",
+    "Site Name",
+    "Environmental Changes",
+    "Applicator Name",
+    "Applicator License #",
+    "Applicator License Type",
+    "Applicator Address",
+    "Submitted By",
+    "Entered By",
+    "Reviewed By",
+    "Mitigation Notes",
+    "Time Waiver Reason"
+   ],
+   "columns_kept": 44,
+   "scrubbed_cells": {},
+   "staff_name_matches_withheld_rows": 0,
+   "staff_name_matches_withheld_permits": 0,
+   "permits": 119,
+   "by_year": {
+    "2021": 829,
+    "2022": 901,
+    "2023": 573,
+    "2024": 517,
+    "2025": 3233,
+    "2026": 4951
+   },
+   "rows_with_plss_section": 11001,
+   "review_status": {
+    "Denied": 377,
+    "Approved": 10623,
+    "blank": 4
+   },
+   "application_date_range": [
+    "2021-01-05",
+    "2026-12-31"
+   ],
+   "roster_permits": 112,
+   "roster_dropped_or_withheld": 0,
+   "roster_dropped_detail": []
+  }
+ },
+ "rmp_site_overlap_between_site_and_pesticide_exports": {
+  "rmp_site_keys_in_site_export": 6638,
+  "site_keys_in_pesticide_export": 6305,
+  "in_both": 6268,
+  "only_in_site_export": 370,
+  "only_in_pesticide_export": 37
+ },
+ "staff_names_checked_against": 85,
+ "permittee_names_equal_to_a_submitted_or_entered_by_value": 31,
+ "roster": {
+  "file": "san-diego-2021-2026.csv",
+  "permits": 1439,
+  "by_issuing_county_prefix": {
+   "37": 1411,
+   "33": 11,
+   "30": 10,
+   "19": 3,
+   "36": 1,
+   "13": 1,
+   "39": 1,
+   "07": 1
+  },
+  "by_entity_type": {
+   "Op-Id": 1286,
+   "RMP": 153
+  }
+ }
+}
