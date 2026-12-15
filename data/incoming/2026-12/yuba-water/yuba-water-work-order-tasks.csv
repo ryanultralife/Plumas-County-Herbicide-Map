@@ -1,0 +1,69 @@
+work_order,facility,task_no,task_group,description,acres_stated,failed,not_applicable,complete
+20747,Narrows 2,20,Herbicide Tasks,N2 plant and roadway: 3.7 acres,3.7,0,0,1
+20747,Narrows 2,30,Herbicide Tasks,UC field station road: 1.59 miles of shoulder (3' on either side of pavement) and 1.15 acres of bare ground,1.15,0,0,1
+20747,Narrows 2,40,Herbicide Tasks,"Army Corps road: 0.58 miles of shoulder, 0.42 acres, bare ground",0.42,0,0,1
+20747,Narrows 2,50,Herbicide Tasks,"NY28: 1,080' of trail (3' wide), 0.025 acres, bare ground",0.025,0,0,1
+20747,Narrows 2,60,Herbicide Tasks,"N2 upper landings: 1.48 acres, bare ground",1.48,0,0,1
+20747,Narrows 2,70,Herbicide Tasks,"N2 power intake road: 0.28 acres, bare ground",0.28,0,0,1
+20747,Narrows 2,80,Herbicide Tasks,"N2 boat ramp: 0.19 acres, whole road, bare ground",0.19,0,0,1
+20747,Narrows 2,100,Mechanical Tasks,N2 facilities: as needed,,0,0,1
+20748,New Bullards Bar Dam,20,Herbicide Tasks,"BB, CC, OP, Confluence: 5.44 acres, inspect vegetation and apply herbicide as needed to control vegetation at the dam abutments, groins, and spillway. At the dam abutment contact and adjacent spillway, vegetation is managed within a 10-ft radius of the facility",5.44,0,0,1
+20748,New Bullards Bar Dam,30,Herbicide Tasks,"Annually or as needed on YCWA lands, EPA-approved herbicides are used to control all non-grass vegetation on areas adjacent roadways and associated survey trails to external survey piers and downstream to compliance weir access",,0,0,1
+20748,New Bullards Bar Dam,40,Herbicide Tasks,"Burma Road: 0.87 acres, 1.09 miles of shoulder (3' each side) and bare ground",0.87,0,0,1
+20748,New Bullards Bar Dam,50,Herbicide Tasks,"NY23 road: 0.23 acres, whole road, bare ground",0.23,0,0,1
+20748,New Bullards Bar Dam,60,Herbicide Tasks,"NBB monument: 0.48 acres, bare ground",0.48,0,0,1
+20748,New Bullards Bar Dam,70,Herbicide Tasks,"NBB right abutment access road: 0.64 acres, whole road, bare ground",0.64,0,0,1
+20748,New Bullards Bar Dam,80,Herbicide Tasks,"Cottage Creek parking lot shoulder (lake side): 0.17 acres, 3' of shoulder, bare ground",0.17,0,0,1
+20748,New Bullards Bar Dam,90,Herbicide Tasks,"Cottage Creek parking lot shoulder (mountain side): 0.19 acres, 3' of shoulder, bare ground",0.19,0,0,1
+20748,New Bullards Bar Dam,100,Herbicide Tasks,"Cottage Creek boat ramp: 0.06 acres, 3' of shoulder, bare ground",0.06,0,0,1
+20748,New Bullards Bar Dam,110,Herbicide Tasks,"Cottage Creek warehouse: 0.28 acres; 0.39 miles of shoulder (3' each side), bare ground",0.28,0,0,1
+20748,New Bullards Bar Dam,120,Herbicide Tasks,Cottage Creek weather station: vegetation control to provide line of sight,,0,0,1
+20748,New Bullards Bar Dam,130,Herbicide Tasks,"Cottage Creek water treatment plant: 0.53 acres, bare ground",0.53,0,0,1
+20748,New Bullards Bar Dam,140,Herbicide Tasks,"Confluence road: 1.61 acres, whole road, bare ground",1.61,0,0,1
+20748,New Bullards Bar Dam,150,Herbicide Tasks,"Confluence road spur: 0.28 acres, whole road, bare ground",0.28,0,0,1
+20748,New Bullards Bar Dam,160,Herbicide Tasks,"Confluence road lay down area: 4.54 acres, brush and broad leaf only (leave grass)",4.54,0,0,1
+20748,New Bullards Bar Dam,170,Herbicide Tasks,"Oregon Peak: 0.1 acres, bare ground",0.1,0,0,1
+20748,New Bullards Bar Dam,210,Mechanical Tasks,"NBB, CC, OP, Confluence: Mechanical removal (e.g. chainsaws and weed whackers) of brush and trees within 20' of the abutment key ways and 20' on both sides of spillway chute, as needed. OP please week whack outside fence near propane tanks to provide 20' clearing.",,0,0,1
+20748,New Bullards Bar Dam,220,Mechanical Tasks,"The face of the dam does not require vegetation management since it is concrete; however, woody debris should be removed",,0,0,1
+20748,New Bullards Bar Dam,230,Mechanical Tasks,"Mechanical tasks to be completed on an as needed basis for all facility areas within NBB, Cottage Creek, and Oregon Peak",,0,0,1
+20749,Narrows 1,20,Herbicide Tasks,N1 facility: Nevada County permit is required,,0,0,1
+20749,Narrows 1,100,Mechanical Tasks,N1 facility: around tram house and parking lot as needed,,0,0,1
+20749,Narrows 1,110,Mechanical Tasks,"Tram: 10' on either side of track, as needed",,0,0,1
+20749,Narrows 1,120,Mechanical Tasks,Inspect culverts for proper drainage and obstruction,,0,0,1
+20750,Lake Francis,20,Herbicide Tasks,"Lake Francis: 2.21 acres; Lake Francis has an earthen dam, so vegetation management is necessary on the face of the dam; vegetation on the upstream face is desiccated at high water line during a water draw-down every fall",2.21,0,0,1
+20750,Lake Francis,30,Herbicide Tasks,Cattails (Typha) and vegetation at the spillway entrance are treated with an EPA-approved aquatic herbicide on an annual basis,,0,0,1
+20750,Lake Francis,40,Herbicide Tasks,"Lake Francis dam crest road: 0.9 acres, bare ground",0.9,0,0,1
+20750,Lake Francis,50,Herbicide Tasks,"Lake Francis dam lower access road: 1.31 acres, bare ground",1.31,0,0,1
+20750,Lake Francis,60,Herbicide Tasks,Lake Francis spillway chute walls: moss control,,0,0,1
+20750,Lake Francis,70,Herbicide Tasks,Recreation areas: poison oak control,,0,0,1
+20750,Lake Francis,100,Mechanical Tasks,Manage all brush and tree vegetation annually or as needed.,,0,0,1
+20750,Lake Francis,110,Mechanical Tasks,Any slash is disposed of by dragging trees and brush to the road at the bottom of the dam and burning them during appropriate seasons,,0,0,1
+20750,Lake Francis,115,Mechanical Tasks,Weed wack around Life Jacket loaner station.,,0,0,1
+20750,Lake Francis,120,Mechanical Tasks,Clear vegetation from chute and surrounding area,,0,0,1
+20750,Lake Francis,140,Spillway Inspection,"Inspect spillway chute general condition (cracks, holes, vandalism, rocks) and report condition; remove debris as needed",,0,0,1
+20750,Lake Francis,150,Spillway Inspection,Inspect log booms upstream of spillway,,0,0,1
+20752,Colgate Plant,20,Herbicide Tasks,"Colgate facilities: 5.65 acres; acreage calculation excludes sea wall, possible aquatic herbicide needed",5.65,0,1,1
+20752,Colgate Plant,30,Herbicide Tasks,"Colgate plant and shop: 2.31 acres, bare ground",2.31,0,1,1
+20752,Colgate Plant,40,Herbicide Tasks,"Colgate sea wall: 36"" culvert below fuel bay, possible aquatic herbicide needed",,0,1,1
+20752,Colgate Plant,45,Herbicide Tasks,Comm site at the western end of the 60KV yard (wooden structure with steps).,,0,1,1
+20752,Colgate Plant,50,Herbicide Tasks,"Lake Francis Road: 1.08 acres, 1.48 miles of shoulder (3' each side), bare ground",1.08,0,1,1
+20752,Colgate Plant,60,Herbicide Tasks,"Gates 1-4: 0.95 acres, whole road, bare ground",0.95,0,1,1
+20752,Colgate Plant,70,Herbicide Tasks,"Colgate tunnel road: 0.62 acres, whole road, bare ground",0.62,0,1,1
+20752,Colgate Plant,80,Herbicide Tasks,CPSV gunnite: approximately 614 square feet,,0,1,1
+20752,Colgate Plant,90,Herbicide Tasks,"CPSV yard: 0.34 acres, bare ground",0.34,0,1,1
+20752,Colgate Plant,100,Herbicide Tasks,"Colgate Penstock: 3.94 acres, brush and broad leaf only (leave grass)",3.94,0,1,1
+20752,Colgate Plant,110,Herbicide Tasks,"Surge chamber yard: 0.35 acres, brush and broad leaf only (leave grass)",0.35,0,0,1
+20752,Colgate Plant,120,Herbicide Tasks,"Tunnel muck road: 0.93 acres, whole road, bare ground",0.93,0,0,1
+20752,Colgate Plant,140,Mechanical Tasks,Colgate facilities: as needed,,0,1,1
+20753,Our House,20,Herbicide Tasks,Do not apply herbicides to Forest Service property,,0,0,1
+20753,Our House,40,Mechanical Tasks,Repeater 1: top of the road on the right,,0,0,1
+20753,Our House,50,Mechanical Tasks,Repeater 2: down the road on the left,,0,0,1
+20753,Our House,60,Mechanical Tasks,"NY34 and NY35: Communications building, on roadway before dam",,0,0,1
+20753,Our House,70,Mechanical Tasks,"NY18: Communications building, downstream of dam",,0,0,1
+20753,Our House,80,Mechanical Tasks,"The face of the dam does not require vegetation management since it is concrete; however, woody debris should be removed",,0,0,1
+20753,Our House,90,Mechanical Tasks,Clean groin and drains on downstream side of weeds / vegitation.,,0,0,1
+20754,Log Cabin,20,Herbicide Tasks,Do not apply herbicides to Forest Service property,,0,0,1
+20754,Log Cabin,40,Mechanical Tasks,NY19: Oregon Creek at the Camptonville repeater,,0,0,1
+20754,Log Cabin,50,Mechanical Tasks,NY20: Communications building and repeater (on roadway before dam),,0,0,1
+20754,Log Cabin,60,Mechanical Tasks,"The face of the dam does not require vegetation management since it is concrete; however, woody debris should be removed",,0,0,1
+20754,Log Cabin,70,Mechanical Tasks,Clean groin and drains on downstream side of weeds / vegitation.,,0,0,1
