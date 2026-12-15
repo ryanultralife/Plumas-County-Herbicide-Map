@@ -224,15 +224,18 @@ KINDS = {
     "sites":      ("Permit Number", "Operator",  "Permit Year",        "Permit Type", None),
     "permits":    ("Permit Number", "Operator",  "Permit Year",        "Permit Type", None),
     "conditions": ("Permit Number", "Operator",  "Permit Year",        "Permit Type", None),
+    "site_conditions": ("Permit #", "Operator",  "Permit Year",        None,          "RMP site-conditions permittee"),
     "noi":        ("Permit #",      "Permitee",  "Application Date",   None,          "NOI permittee"),
     "pur":        ("Permit #",      "Permitee",  "Application End Date", None,        "PUR permittee"),
     "monthly":    ("Permit #",      "Permittee", "Month/Year",         None,          "Monthly summary permittee"),
 }
 
 
-def run(county, county_cd, jobs, raw_dir, out_dir, roster_out, dpr_csv=None, withhold=()):
+def run(county, county_cd, jobs, raw_dir, out_dir, roster_out, dpr_csv=None, withhold=(), exclude=()):
     """withhold: permit numbers whose permittee name is blanked everywhere and left out of the
-    roster (used where the permittee is a person who also appears as a county export user)."""
+    roster (used where the permittee is a person who also appears as a county export user).
+    exclude: permit numbers left out of the roster only (test or placeholder accounts); their
+    rows stay in the site files as delivered."""
     os.makedirs(out_dir, exist_ok=True)
     withhold = {w.upper() for w in withhold}
     summary = {"county": county, "files": {}}
@@ -274,14 +277,19 @@ def run(county, county_cd, jobs, raw_dir, out_dir, roster_out, dpr_csv=None, wit
             info["roster_permits"] = len(best); info["roster_dropped_test_ids"] = dropped
         summary["files"][job["out"]] = info
         print(county, job["out"], n, "rows", flush=True)
+    excluded = sorted(pn for pn in merged if pn in set(exclude))
+    for pn in excluded:
+        del merged[pn]
     if roster_out:
+        if excluded:
+            summary["roster_excluded_test_ids"] = excluded
         summary["roster"] = {"file": os.path.basename(roster_out), **write_roster(merged, county, roster_out)}
     json.dump(summary, open(os.path.join(out_dir, "normalize_summary.json"), "w"), indent=1)
     return summary
 
 
-def cli(county, county_cd, jobs, out_dir, roster_out, withhold=()):
+def cli(county, county_cd, jobs, out_dir, roster_out, withhold=(), exclude=()):
     if len(sys.argv) < 2:
         sys.exit(f"usage: python {os.path.basename(sys.argv[0])} <raw folder> [--dpr <CDPR PUR extract csv>]")
     dpr = sys.argv[sys.argv.index("--dpr") + 1] if "--dpr" in sys.argv else None
-    run(county, county_cd, jobs, sys.argv[1], out_dir, roster_out, dpr, withhold)
+    run(county, county_cd, jobs, sys.argv[1], out_dir, roster_out, dpr, withhold, exclude)
