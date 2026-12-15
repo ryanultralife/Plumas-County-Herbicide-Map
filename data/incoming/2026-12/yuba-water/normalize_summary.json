@@ -1,0 +1,123 @@
+{
+ "sources": {
+  "20260721_Notice_of_Exemption.pdf": "b6c8315aa08e04a740f961695cfb6faf8f9ba3c3f6198817328b36a63ee82dc2",
+  "Bareground Herbicide Recommendation 2026.pdf": "811f3623d07d5ff4fd332229d394b950994f5a6589dd5736e24ab2de11cd7814",
+  "Broadleaf and Brush Control Herbicide Recommendation 2026.pdf": "5508a3e1edd6bb2658b9f218923f934dcd5f38d9600d18f4a392c8e8c6804366",
+  "Nevada County Spray Report 05-2025.pdf": "c8cb17b6445b56bbd1f9cb5dc84a32df7d1248805c4b18caa4ca82b1ed260b0b",
+  "Nevada County Spray Reports 2026.pdf": "b273dc81f18e446f2b14b18d2197d9bb697ce5bd7dca74975d7f9df7309ba820",
+  "RPT-ENTYCWA-FMKXH-WORKORDERNOGROUPS-12-10-2026.HTM": "d094edaa2e9fdf2313c16587ddb3de40a535be35b95435cb35b3d648fecc7529",
+  "RPT-ENTYCWA-FRCXY-WORKORDERNOGROUPS-12-10-2026.HTM": "7a9ffea710de2b55f84e9d966c21066e2ac81e2fce09c56e185e8b0e07b6033c",
+  "RPT-ENTYCWA-OLLWX-WORKORDERNOGROUPS-12-10-2026.HTM": "f551b2780a5ed727bea66853f0e8c700686ede11b01b64048ea4eed24eb17292",
+  "RPT-ENTYCWA-SASFL-WORKORDERNOGROUPS-12-10-2026.HTM": "be05e221bba1b239ffb648f9eab1be5dc68a9d698c93dec7276b1da25b3f7258",
+  "RPT-ENTYCWA-SATWJ-WORKORDERNOGROUPS-12-10-2026.HTM": "27a756b86f7ec6332a3b3c739ad2c56ca3f357883d9690ca8c3212d4ed4bdd20",
+  "RPT-ENTYCWA-UQMDD-WORKORDERNOGROUPS-12-10-2026.HTM": "4bf1ecc5e6c38d1c66edc741e468644cb04c596dde25e6d638a4e55fad5d53d0",
+  "RPT-ENTYCWA-WCWPY-WORKORDERNOGROUPS-12-10-2026.HTM": "841e0e0899d148a504d43bac5e6ee5e46df12c4f57193de7a411e5f4456b7019",
+  "RPT-ENTYCWA-ZBACQ-WORKORDERNOGROUPS-12-10-2026.HTM": "3549d514e474b7c291ccb49f5573127d8d6e0db92a249acb366fcbd10885000d",
+  "Yuba County Spray Reports 2025.pdf": "aed971a7fc51e522f472a09792d1cffe8b02da5574af7b21b946a9fbe9c966db",
+  "Yuba County Spray Reports 2026.pdf": "287cdcd84c1b0d70fd04c78c662b60af42af674eb64e4e049fb61e84a0b22097"
+ },
+ "monthly_reports": {
+  "reports": 11,
+  "product_lines": 57,
+  "by_county_month": {
+   "Yuba 2025-04": 7,
+   "Nevada 2025-05": 5,
+   "Yuba 2025-05": 5,
+   "Yuba 2025-06": 5,
+   "Yuba 2025-10": 6,
+   "Nevada 2026-04": 6,
+   "Yuba 2026-04": 6,
+   "Yuba 2026-05": 5,
+   "Yuba 2026-10": 4,
+   "Nevada 2026-11": 4,
+   "Yuba 2026-11": 4
+  },
+  "total_applications_column": "blank on every report",
+  "area_treated_column": "blank on every report",
+  "months_sorted": [
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-10",
+   "2026-04",
+   "2026-05",
+   "2026-10",
+   "2026-11"
+  ],
+  "products": {
+   "GOAL 2XL HERBICIDE": 11,
+   "ROUNDUP PRO CONCENTRATE HERBICIDE": 11,
+   "AGRI-DEX": 11,
+   "GROUNDED-W": 11,
+   "ESPLANADE 200 SC": 8,
+   "ALLIGARE IMAZAPYR 4 SL": 3,
+   "DYNE-AMIC": 1,
+   "CAPSTONE": 1
+  }
+ },
+ "work_orders": {
+  "files": 8,
+  "duplicate_files_skipped": [
+   "RPT-ENTYCWA-ZBACQ-WORKORDERNOGROUPS-12-10-2026.HTM"
+  ],
+  "orders": 7,
+  "order_numbers": [
+   "20747",
+   "20748",
+   "20749",
+   "20750",
+   "20752",
+   "20753",
+   "20754"
+  ],
+  "facilities": {
+   "20747": "Narrows 2",
+   "20748": "New Bullards Bar Dam",
+   "20749": "Narrows 1",
+   "20750": "Lake Francis",
+   "20752": "Colgate Plant",
+   "20753": "Our House",
+   "20754": "Log Cabin"
+  },
+  "task_rows": 68,
+  "task_groups": {
+   "Herbicide Tasks": 44,
+   "Mechanical Tasks": 22,
+   "Spillway Inspection": 2
+  },
+  "tasks_not_applicable": 11,
+  "labor_day_rows": 23,
+  "labor_entries": 30,
+  "labor_date_range": [
+   "2026-10-14",
+   "2026-11-30"
+  ],
+  "herbicide_attachment_referenced": 6,
+  "herbicide_attachments_included": 0
+ },
+ "recommendation": {
+  "files": 2,
+  "files_identical_text": true,
+  "kept": 1,
+  "product_lines": 5,
+  "site_rows": 8,
+  "site_acres_sum": 42.5,
+  "acres_planned_max": 42.5,
+  "issued": "2026-03-01",
+  "expires": "2026-12-31",
+  "note": "both files are titled \"Bare Ground Herbicide Treatment\" in their text; the file named for broadleaf and brush control does not contain a different recommendation"
+ },
+ "noe": {
+  "rows": 1,
+  "county_filed_date": "2026-07-23",
+  "signed_date": "2026-07-22",
+  "apn": "048-170-032-000"
+ },
+ "privacy_removed": [
+  "work orders: crew names (labor table), staff initials (task rows), staff usernames and labor report notes",
+  "recommendation: adviser name, license number, cell number, employer address; operator street address",
+  "Notice of Exemption: clerk and deputy clerk names, lead-agency contact person and phone, signature, mailing addresses",
+  "monthly reports: operator address"
+ ],
+ "loaded": false
+}
