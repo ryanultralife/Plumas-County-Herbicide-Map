@@ -3015,13 +3015,13 @@
       "county": "Washoe, NV / Lassen, CA (Bug Fire burn scar)",
       "program": "Bug Fire (2026) post-fire herbicide treatment: decision record, treatment maps, products, application records (FOIA)",
       "channel": "FOIA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "FOIA.gov 3403421",
+      "sent": "2026-12-15",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[tracker 2026-12-16] Portal-ready copy prepared: records-requests/outbox/2026-12-16-nevada/01-blm-nv-bug-fire-foia-portal.txt. BLM's 2026-10-20 release announced aerial pre-emergent herbicide on 18,600 acres inside the 2026 Bug Fire boundary but named no product and published no treatment boundary; the map draws the whole NIFC perimeter until these records arrive (data/nevada/bug_fire_2026.json). Not a duplicate of blm-ca-foia / blm-ca-statewide-foia, which cover BLM California."
+      "notes": "[tracker 2026-12-16] Portal-ready copy prepared: records-requests/outbox/2026-12-16-nevada/01-blm-nv-bug-fire-foia-portal.txt. BLM's 2026-10-20 release announced aerial pre-emergent herbicide on 18,600 acres inside the 2026 Bug Fire boundary but named no product and published no treatment boundary; the map draws the whole NIFC perimeter until these records arrive (data/nevada/bug_fire_2026.json). Not a duplicate of blm-ca-foia / blm-ca-statewide-foia, which cover BLM California. [tracker 2026-12-15] Submitted through FOIA.gov on 2026-12-15 to BLM (Nevada State Office / Carson City District named in the request), fee waiver requested, $25 limit. FOIA.gov confirmation 3403421; BLM DOI-2027 tracking number pending."
     }
   ]
 }
