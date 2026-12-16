@@ -1,0 +1,50 @@
+area,subdivision,track,segment,mp_start,mp_end,distance_miles,sheet_distance_miles
+on track,Sprinter,single track (SM),,99.3,102.6,3.3,3.3
+on track,Sprinter,single track (SM),,105.9,108,2.1,2.1
+on track,Sprinter,single track (SM),,111.4,114.6,3.2,3.2
+on track,Sprinter,single track (SM),,118.4,121.6,3.2,3.2
+on track,Sprinter,double track,,102.6,105.9,3.3,3.3
+on track,Sprinter,double track,,108,111.4,3.4,3.4
+on track,Sprinter,double track,,114.6,118.4,3.8,3.8
+on track,Coaster,single track (SM),,207.4,209.1,1.7,1.7
+on track,Coaster,single track (SM),,216.5,218.1,1.6,1.6
+on track,Coaster,single track (SM),,225.3,225.9,0.6,0.6
+on track,Coaster,single track (SM),,228.4,229.4,1.0,1
+on track,Coaster,single track (SM),,234.5,239,4.5,4.5
+on track,Coaster,single track (SM),,242.2,243.3,1.1,1.1
+on track,Coaster,single track (SM),,243.8,247.8,4.0,4
+on track,Coaster,single track (SM),,251,252.9,1.9,1.9
+on track,Coaster,double track,,209.1,216.5,7.4,7.4
+on track,Coaster,double track,,218.1,225.3,7.2,7.2
+on track,Coaster,double track,,225.9,228.4,2.5,2.5
+on track,Coaster,double track,,229.4,234.5,5.1,5.1
+on track,Coaster,double track,,239,239.8,0.8,0.8
+on track,Coaster,double track,,241.2,242.2,1.0,1
+on track,Coaster,double track,,243.3,243.8,0.5,0.5
+on track,Coaster,double track,,247.8,251,3.2,3.2
+on track,Coaster,double track,,252.9,255.9,3.0,3
+on track,Coaster,double track,,257,267.7,10.7,10.7
+off track,Sprinter,,,99.3,100.2,0.9,0.9
+off track,Sprinter,,,100.1,100.25,0.15,0.15
+off track,Sprinter,,,101.6,102.6,1.0,1
+off track,Sprinter,,,106.9,107.4,0.5,0.5
+off track,Sprinter,,,108,108.1,0.1,0.1
+off track,Sprinter,,,108.3,109,0.7,0.7
+off track,Sprinter,,,111.3,111.8,0.5,0.5
+off track,Sprinter,,,114.9,114.98,0.08,0.08
+off track,Sprinter,,,116.5,118.4,1.9,1.9
+off track,Sprinter,,,117.3,117.4,0.1,0.1
+off track,Sprinter,,,119.3,119.9,0.6,0.6
+off track,Sprinter,,,120.4,120.45,0.05,0.05
+off track,Sprinter,,,120.7,121,0.3,0.3
+off track,Sprinter,,SOF Yard,,,,2.08
+off track,Coaster,,,208.6,208.88,0.28,0.28
+off track,Coaster,,,231.34,231.36,0.02,0.02
+off track,Coaster,,,234.27,234.37,0.1,0.1
+off track,Coaster,,,244.1,244.3,0.2,0.2
+off track,Coaster,,,249.62,249.82,0.2,0.2
+off track,Coaster,,,251.4,252.6,1.2,1.2
+off track,Coaster,,,252.95,253.15,0.2,0.2
+off track,Coaster,,,253.2,253.3,0.1,0.1
+off track,Coaster,,,265.6,265.65,0.05,0.05
+off track,Coaster,,Stuart Mesa Yard,,,,11.57

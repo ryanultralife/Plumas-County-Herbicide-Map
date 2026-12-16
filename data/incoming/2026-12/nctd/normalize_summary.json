@@ -1,0 +1,579 @@
+{
+  "source_sha256": {
+    "NCTD_PESTICIDE REPORTS - CONTRACT 22053-OS_2022-2026.pdf": "e9ed9a6fcb2a90e0ea2dfa2f335d3c4f9bd5315d94cb4104aa2eedca68f1a55e",
+    "24006-32636-02-05-Contract EXHIBIT 1-Appendix G-NCTD No-Limited Spray Zones.docx": "4d6906740a03ab81bb505744b40c5a709726116b8ad281dfd6f992233a7b37d2",
+    "24006-32636-02-05-Contract EXHIBIT 1-Appendix H-Weed Spray Estimated Acreage.xlsx": "cc774c294e4cdbfa3f4ab039def31ff5e93c9f02e8df0f95ec95a73f9b08cb6e"
+  },
+  "station_use_lines": {
+    "rows": 211,
+    "dpr_rows": 196,
+    "handwritten_rows": 15,
+    "dpr_reports": 33,
+    "handwritten_sheets": 3,
+    "dpr_applications": 593,
+    "oz_product": 4988,
+    "period": [
+      "2023-06",
+      "2026-11"
+    ],
+    "rows_site_normalized": 200,
+    "sites_not_normalized": [
+      "Administration Building",
+      "Berry creek station",
+      "Coast Highway",
+      "College station",
+      "Sprinter operation",
+      "Sprinter operation Bonsall",
+      "Sprinter operations",
+      "Sprinter station"
+    ],
+    "report_checks": [
+      {
+        "page": 26,
+        "form": "handwritten NCTD record of pesticide use",
+        "period": "2023-10",
+        "lines": 6,
+        "sum_oz": 104,
+        "written_total_oz": 104,
+        "sum_sqft": 52000,
+        "written_total_sqft": 52000
+      },
+      {
+        "page": 29,
+        "form": "handwritten NCTD record of pesticide use",
+        "period": "2023-11",
+        "lines": 4,
+        "sum_oz": 80,
+        "written_total_oz": 80,
+        "sum_sqft": 40000,
+        "written_total_sqft": 40000
+      },
+      {
+        "page": 34,
+        "form": "handwritten NCTD record of pesticide use",
+        "period": "2024-01",
+        "lines": 5,
+        "sum_oz": 68,
+        "written_total_oz": null,
+        "sum_sqft": 34000,
+        "written_total_sqft": null
+      },
+      {
+        "page": 16,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2023-06",
+        "lines": 6,
+        "sum_applications": 14,
+        "header_total_applications": 14,
+        "sum_oz": 112,
+        "sum_sqft": 56000
+      },
+      {
+        "page": 19,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2023-07",
+        "lines": 4,
+        "sum_applications": 8,
+        "header_total_applications": 8,
+        "sum_oz": 48,
+        "sum_sqft": 32000
+      },
+      {
+        "page": 37,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-02",
+        "lines": 5,
+        "sum_applications": 14,
+        "header_total_applications": 14,
+        "sum_oz": 112,
+        "sum_sqft": 56000
+      },
+      {
+        "page": 40,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-03",
+        "lines": 6,
+        "sum_applications": 15,
+        "header_total_applications": 15,
+        "sum_oz": 120,
+        "sum_sqft": 60000
+      },
+      {
+        "page": 43,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-04",
+        "lines": 7,
+        "sum_applications": 16,
+        "header_total_applications": 14,
+        "sum_oz": 128,
+        "sum_sqft": 63000
+      },
+      {
+        "page": 46,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-05",
+        "lines": 6,
+        "sum_applications": 17,
+        "header_total_applications": 17,
+        "sum_oz": 136,
+        "sum_sqft": 68000
+      },
+      {
+        "page": 49,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-06",
+        "lines": 6,
+        "sum_applications": 17,
+        "header_total_applications": 17,
+        "sum_oz": 136,
+        "sum_sqft": 68000
+      },
+      {
+        "page": 52,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-07",
+        "lines": 6,
+        "sum_applications": 19,
+        "header_total_applications": 19,
+        "sum_oz": 152,
+        "sum_sqft": 76000
+      },
+      {
+        "page": 55,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-08",
+        "lines": 6,
+        "sum_applications": 19,
+        "header_total_applications": 19,
+        "sum_oz": 152,
+        "sum_sqft": 76000
+      },
+      {
+        "page": 58,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-09",
+        "lines": 6,
+        "sum_applications": 20,
+        "header_total_applications": 20,
+        "sum_oz": 160,
+        "sum_sqft": 80000
+      },
+      {
+        "page": 61,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-10",
+        "lines": 6,
+        "sum_applications": 13,
+        "header_total_applications": 13,
+        "sum_oz": 104,
+        "sum_sqft": 52000
+      },
+      {
+        "page": 65,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-11",
+        "lines": 6,
+        "sum_applications": 15,
+        "header_total_applications": 15,
+        "sum_oz": 120,
+        "sum_sqft": 60000
+      },
+      {
+        "page": 68,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2024-12",
+        "lines": 6,
+        "sum_applications": 16,
+        "header_total_applications": 14,
+        "sum_oz": 128,
+        "sum_sqft": 64000
+      },
+      {
+        "page": 71,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2025-03",
+        "lines": 6,
+        "sum_applications": 50,
+        "header_total_applications": 50,
+        "sum_oz": 400,
+        "sum_sqft": 200000
+      },
+      {
+        "page": 77,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2025-05",
+        "lines": 6,
+        "sum_applications": 30,
+        "header_total_applications": 30,
+        "sum_oz": 240,
+        "sum_sqft": 120000
+      },
+      {
+        "page": 81,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2025-06",
+        "lines": 6,
+        "sum_applications": 19,
+        "header_total_applications": 19,
+        "sum_oz": 152,
+        "sum_sqft": 76000
+      },
+      {
+        "page": 85,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2025-07",
+        "lines": 6,
+        "sum_applications": 16,
+        "header_total_applications": 16,
+        "sum_oz": 136,
+        "sum_sqft": 64000
+      },
+      {
+        "page": 88,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2025-08",
+        "lines": 6,
+        "sum_applications": 18,
+        "header_total_applications": 18,
+        "sum_oz": 144,
+        "sum_sqft": 72000
+      },
+      {
+        "page": 91,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2025-09",
+        "lines": 6,
+        "sum_applications": 17,
+        "header_total_applications": 17,
+        "sum_oz": 136,
+        "sum_sqft": 68000
+      },
+      {
+        "page": 94,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2025-10",
+        "lines": 6,
+        "sum_applications": 18,
+        "header_total_applications": 18,
+        "sum_oz": 144,
+        "sum_sqft": 72000
+      },
+      {
+        "page": 97,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2025-11",
+        "lines": 6,
+        "sum_applications": 17,
+        "header_total_applications": 17,
+        "sum_oz": 136,
+        "sum_sqft": 68000
+      },
+      {
+        "page": 100,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2025-12",
+        "lines": 6,
+        "sum_applications": 20,
+        "header_total_applications": 20,
+        "sum_oz": 160,
+        "sum_sqft": 80000
+      },
+      {
+        "page": 103,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-01",
+        "lines": 6,
+        "sum_applications": 18,
+        "header_total_applications": 18,
+        "sum_oz": 144,
+        "sum_sqft": 72000
+      },
+      {
+        "page": 106,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-02",
+        "lines": 6,
+        "sum_applications": 17,
+        "header_total_applications": 17,
+        "sum_oz": 136,
+        "sum_sqft": 68000
+      },
+      {
+        "page": 109,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-03",
+        "lines": 6,
+        "sum_applications": 19,
+        "header_total_applications": 19,
+        "sum_oz": 152,
+        "sum_sqft": 76000
+      },
+      {
+        "page": 112,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-04",
+        "lines": 6,
+        "sum_applications": 15,
+        "header_total_applications": 15,
+        "sum_oz": 120,
+        "sum_sqft": 60000
+      },
+      {
+        "page": 115,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-05",
+        "lines": 6,
+        "sum_applications": 17,
+        "header_total_applications": 17,
+        "sum_oz": 136,
+        "sum_sqft": 68000
+      },
+      {
+        "page": 118,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-06",
+        "lines": 6,
+        "sum_applications": 17,
+        "header_total_applications": 17,
+        "sum_oz": 136,
+        "sum_sqft": 68000
+      },
+      {
+        "page": 119,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-07",
+        "lines": 6,
+        "sum_applications": 16,
+        "header_total_applications": 16,
+        "sum_oz": 128,
+        "sum_sqft": 64000
+      },
+      {
+        "page": 123,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-08",
+        "lines": 6,
+        "sum_applications": 18,
+        "header_total_applications": 18,
+        "sum_oz": 144,
+        "sum_sqft": 72000
+      },
+      {
+        "page": 127,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-09",
+        "lines": 6,
+        "sum_applications": 15,
+        "header_total_applications": 15,
+        "sum_oz": 120,
+        "sum_sqft": 60000
+      },
+      {
+        "page": 131,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-10",
+        "lines": 6,
+        "sum_applications": 16,
+        "header_total_applications": 16,
+        "sum_oz": 128,
+        "sum_sqft": 64000
+      },
+      {
+        "page": 139,
+        "form": "DPR-PML-060 monthly summary",
+        "period": "2026-11",
+        "lines": 6,
+        "sum_applications": 17,
+        "header_total_applications": 17,
+        "sum_oz": 136,
+        "sum_sqft": 68000
+      }
+    ]
+  },
+  "santa_fe_station_log": {
+    "rows": 57,
+    "excluded": [
+      {
+        "pdf_page": 137,
+        "reason": "second copy of the October 2026 log (pages 134-138 repeat pages 132-133); same Santa Fe line as page 133"
+      }
+    ],
+    "rows_zero_use": 4,
+    "oz_product": 618,
+    "report_months": [
+      "2022-09",
+      "2022-10",
+      "2022-11",
+      "2022-12",
+      "2023-01",
+      "2023-02",
+      "2023-03",
+      "2023-04",
+      "2023-05",
+      "2023-06",
+      "2023-07",
+      "2023-08",
+      "2023-09",
+      "2023-10",
+      "2023-11",
+      "2023-12",
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ]
+  },
+  "appendix_g_zones": 15,
+  "appendix_h_segments": 49,
+  "appendix_h_totals_as_written": [
+    {
+      "label": "Total Miles",
+      "value": 11.8,
+      "cell_row": 12
+    },
+    {
+      "label": "Total Feet",
+      "value": 62304.0,
+      "cell_row": 13
+    },
+    {
+      "label": "Total Acres @ 50ft pattern",
+      "value": 71.515,
+      "cell_row": 14
+    },
+    {
+      "label": "Total Miles",
+      "value": 21.0,
+      "cell_row": 22
+    },
+    {
+      "label": "Total Feet",
+      "value": 110880.0,
+      "cell_row": 23
+    },
+    {
+      "label": "Total Miles",
+      "value": 8.96,
+      "cell_row": 23
+    },
+    {
+      "label": "Total Acres@ 25ft pattern either side",
+      "value": 63.636,
+      "cell_row": 24
+    },
+    {
+      "label": "Total Feet",
+      "value": 47308.8,
+      "cell_row": 24
+    },
+    {
+      "label": "Total Acres @ 50ft pattern",
+      "value": 54.303,
+      "cell_row": 25
+    },
+    {
+      "label": "Total",
+      "value": 135.152,
+      "cell_row": 27
+    },
+    {
+      "label": "Total Miles",
+      "value": 13.92,
+      "cell_row": 41
+    },
+    {
+      "label": "Total Feet",
+      "value": 73497.6,
+      "cell_row": 42
+    },
+    {
+      "label": "Total Miles",
+      "value": 16.4,
+      "cell_row": 43
+    },
+    {
+      "label": "Total Acres @ 50ft pattern",
+      "value": 84.364,
+      "cell_row": 43
+    },
+    {
+      "label": "Total Feet",
+      "value": 86592.0,
+      "cell_row": 44
+    },
+    {
+      "label": "Total Acres@ 50ft pattern",
+      "value": 99.394,
+      "cell_row": 45
+    },
+    {
+      "label": "Total Acres",
+      "value": 138.667,
+      "cell_row": 45
+    },
+    {
+      "label": "Total Miles",
+      "value": 82.8,
+      "cell_row": 60
+    },
+    {
+      "label": "Total Feet",
+      "value": 437184.0,
+      "cell_row": 61
+    },
+    {
+      "label": "Total Acres@ 25ft pattern either side",
+      "value": 250.909,
+      "cell_row": 62
+    },
+    {
+      "label": "Total Miles for both Subdivisions (excluding yards & sidings)",
+      "value": 132.0,
+      "cell_row": 64
+    },
+    {
+      "label": "Total Acres",
+      "value": 350.303,
+      "cell_row": 65
+    },
+    {
+      "label": "Total On track Acres for both subs",
+      "value": 485.455,
+      "cell_row": 67
+    },
+    {
+      "label": "Total combined track Acres for both subs",
+      "value": 624.121,
+      "cell_row": 68
+    }
+  ],
+  "loaded": false
+}
