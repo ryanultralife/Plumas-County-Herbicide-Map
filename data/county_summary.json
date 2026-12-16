@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "about": "County-level summary for the map's county layer. Per county: rows in the site database (2020-2026) split into rows with a map point and rows without one, by source, with amounts in the unit each source reports; records received but not loaded; operator-name coverage; and records requests that name the county. Amounts are never converted between units. Built by build/gen_county_summary.py.",
- "db_rows_total": 20275895,
+ "db_rows_total": 24291385,
  "request_status_legend": {
   "drafted": "letter written, not yet sent",
   "sent": "request delivered to the agency, no substantive reply yet",
@@ -198,29 +198,29 @@
    "pur2025_note": "PUR 2025 rows for this county were left out of the statewide extract because county data is used instead."
   },
   "Alpine": {
-   "rows": 1712,
-   "mapped": 46,
-   "unmapped": 1666,
+   "rows": 2121,
+   "mapped": 69,
+   "unmapped": 2052,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 1711,
-     "mapped": 45,
-     "unmapped": 1666,
+     "rows": 2120,
+     "mapped": 68,
+     "unmapped": 2052,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-01",
+     "d1": "2025-12-01",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 4184.4,
-       "rows": 1711
+       "amount": 6354.33,
+       "rows": 2120
       }
      ],
-     "acres": 1414.0
+     "acres": 1803.7
     },
     {
      "id": "facts",
@@ -242,27 +242,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 409,
-     "placed": 23,
-     "unplaced": 386,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 2169.9,
-       "rows": 409
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 49,
     "named": 45,
@@ -307,32 +287,32 @@
      "status": "sent"
     }
    ],
-   "held_rows": 409
+   "held_rows": 0
   },
   "Amador": {
-   "rows": 33678,
-   "mapped": 20289,
-   "unmapped": 13389,
+   "rows": 39735,
+   "mapped": 23116,
+   "unmapped": 16619,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 33616,
-     "mapped": 20227,
-     "unmapped": 13389,
+     "rows": 39673,
+     "mapped": 23054,
+     "unmapped": 16619,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-29",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 515880.95,
-       "rows": 33616
+       "amount": 574823.32,
+       "rows": 39673
       }
      ],
-     "acres": 251360.4
+     "acres": 286173.4
     },
     {
      "id": "facts",
@@ -354,27 +334,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 6057,
-     "placed": 2827,
-     "unplaced": 3230,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 58942.4,
-       "rows": 6057
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 20466,
     "named": 20215,
@@ -401,32 +361,52 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 6057
+   "held_rows": 0
   },
   "Butte": {
-   "rows": 255359,
-   "mapped": 214858,
-   "unmapped": 40501,
+   "rows": 312451,
+   "mapped": 262818,
+   "unmapped": 49633,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 255268,
-     "mapped": 214777,
-     "unmapped": 40491,
+     "rows": 310604,
+     "mapped": 261090,
+     "unmapped": 49514,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 13372255.33,
-       "rows": 255268
+       "amount": 15531065.58,
+       "rows": 310604
       }
      ],
-     "acres": 10203734.5
+     "acres": 12389345.3
+    },
+    {
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
+     "rows": 1756,
+     "mapped": 1647,
+     "unmapped": 109,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-06",
+     "d1": "2026-11-16",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 35697.26,
+       "rows": 1431
+      }
+     ],
+     "acres": 8937.4
     },
     {
      "id": "facts",
@@ -448,47 +428,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
-     "rows": 1756,
-     "placed": 1647,
-     "unplaced": 109,
-     "y0": 2020,
-     "y1": 2026,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 35697.26,
-       "rows": 1431
-      }
-     ],
-     "adjuvant_rows": 325,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 55336,
-     "placed": 46313,
-     "unplaced": 9023,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 2158810.3,
-       "rows": 55336
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 215059,
     "named": 213454,
@@ -527,32 +467,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 57092
+   "held_rows": 0
   },
   "Calaveras": {
-   "rows": 24080,
-   "mapped": 8784,
-   "unmapped": 15296,
+   "rows": 28366,
+   "mapped": 9917,
+   "unmapped": 18449,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 24079,
-     "mapped": 8783,
-     "unmapped": 15296,
+     "rows": 28365,
+     "mapped": 9916,
+     "unmapped": 18449,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-24",
+     "d1": "2025-12-29",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 309946.7,
-       "rows": 24079
+       "amount": 348780.97,
+       "rows": 28365
       }
      ],
-     "acres": 135979.0
+     "acres": 158007.9
     },
     {
      "id": "facts",
@@ -574,27 +514,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 4286,
-     "placed": 1133,
-     "unplaced": 3153,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 38834.3,
-       "rows": 4286
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 8794,
     "named": 6138,
@@ -627,44 +547,44 @@
      "status": "refused"
     }
    ],
-   "held_rows": 4286
+   "held_rows": 0
   },
   "Colusa": {
-   "rows": 209155,
-   "mapped": 197752,
-   "unmapped": 11403,
+   "rows": 259762,
+   "mapped": 245411,
+   "unmapped": 14351,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 209155,
-     "mapped": 197752,
-     "unmapped": 11403,
+     "rows": 259019,
+     "mapped": 244709,
+     "unmapped": 14310,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 10890395.7,
-       "rows": 209155
+       "amount": 12951670.73,
+       "rows": 259019
       }
      ],
-     "acres": 11474930.4
-    }
-   ],
-   "held": [
+     "acres": 14386428.2
+    },
     {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
      "rows": 743,
-     "placed": 702,
-     "unplaced": 41,
+     "mapped": 702,
+     "unmapped": 41,
      "y0": 2020,
      "y1": 2026,
+     "d0": "2020-01-23",
+     "d1": "2026-11-12",
      "amounts": [
       {
        "unit": "lbs",
@@ -672,30 +592,10 @@
        "rows": 541
       }
      ],
-     "adjuvant_rows": 202,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 49864,
-     "placed": 46957,
-     "unplaced": 2907,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 2061275.0,
-       "rows": 49864
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 5996.7
     }
    ],
+   "held": [],
    "naming": {
     "apps": 197754,
     "named": 197461,
@@ -722,55 +622,35 @@
      "status": "sent"
     }
    ],
-   "held_rows": 50607
+   "held_rows": 0
   },
   "Contra Costa": {
-   "rows": 167166,
-   "mapped": 57705,
-   "unmapped": 109461,
+   "rows": 203434,
+   "mapped": 69222,
+   "unmapped": 134212,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 167166,
-     "mapped": 57705,
-     "unmapped": 109461,
+     "rows": 203434,
+     "mapped": 69222,
+     "unmapped": 134212,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 2445205.37,
-       "rows": 167166
-      }
-     ],
-     "acres": 1345162.9
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 36268,
-     "placed": 11517,
-     "unplaced": 24751,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 544809.3,
-       "rows": 36268
+       "amount": 2990014.66,
+       "rows": 203434
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 1634274.9
     }
    ],
+   "held": [],
    "naming": {
     "apps": 57705,
     "named": 53015,
@@ -803,55 +683,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 36268
+   "held_rows": 0
   },
   "Del Norte": {
-   "rows": 15520,
-   "mapped": 12483,
-   "unmapped": 3037,
+   "rows": 17657,
+   "mapped": 14033,
+   "unmapped": 3624,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 15520,
-     "mapped": 12483,
-     "unmapped": 3037,
+     "rows": 17657,
+     "mapped": 14033,
+     "unmapped": 3624,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-27",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 921319.85,
-       "rows": 15520
-      }
-     ],
-     "acres": 88812.3
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 2137,
-     "placed": 1550,
-     "unplaced": 587,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-12",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 87957.4,
-       "rows": 2137
+       "amount": 1009277.27,
+       "rows": 17657
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 102900.9
     }
    ],
+   "held": [],
    "naming": {
     "apps": 12483,
     "named": 0,
@@ -872,32 +732,32 @@
      "status": "sent"
     }
    ],
-   "held_rows": 2137
+   "held_rows": 0
   },
   "El Dorado": {
-   "rows": 73594,
-   "mapped": 31960,
-   "unmapped": 41634,
+   "rows": 88351,
+   "mapped": 37081,
+   "unmapped": 51270,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 73232,
-     "mapped": 31600,
-     "unmapped": 41632,
+     "rows": 87670,
+     "mapped": 36477,
+     "unmapped": 51193,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-30",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 1078312.49,
-       "rows": 73232
+       "amount": 1262741.83,
+       "rows": 87670
       }
      ],
-     "acres": 368967.9
+     "acres": 446911.1
     },
     {
      "id": "facts",
@@ -917,18 +777,18 @@
        "rows": 362
       }
      ]
-    }
-   ],
-   "held": [
+    },
     {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
      "rows": 319,
-     "placed": 244,
-     "unplaced": 75,
+     "mapped": 244,
+     "unmapped": 75,
      "y0": 2020,
      "y1": 2026,
+     "d0": "2020-02-03",
+     "d1": "2026-06-11",
      "amounts": [
       {
        "unit": "lbs",
@@ -936,30 +796,10 @@
        "rows": 265
       }
      ],
-     "adjuvant_rows": 54,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 14438,
-     "placed": 4877,
-     "unplaced": 9561,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 184429.3,
-       "rows": 14438
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 2767.3
     }
    ],
+   "held": [],
    "naming": {
     "apps": 32627,
     "named": 31598,
@@ -1040,32 +880,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 14757
+   "held_rows": 0
   },
   "Fresno": {
-   "rows": 1753606,
-   "mapped": 1641146,
-   "unmapped": 112460,
+   "rows": 2124130,
+   "mapped": 1988035,
+   "unmapped": 136095,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 1753357,
-     "mapped": 1640898,
-     "unmapped": 112459,
+     "rows": 2123881,
+     "mapped": 1987787,
+     "unmapped": 136094,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 139732288.86,
-       "rows": 1753357
+       "amount": 162694227.6,
+       "rows": 2123881
       }
      ],
-     "acres": 75171409.5
+     "acres": 90300169.8
     },
     {
      "id": "facts",
@@ -1087,27 +927,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 370524,
-     "placed": 346889,
-     "unplaced": 23635,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 22961938.8,
-       "rows": 370524
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 1641336,
     "named": 1631603,
@@ -1152,44 +972,44 @@
      "status": "sent"
     }
    ],
-   "held_rows": 370524
+   "held_rows": 0
   },
   "Glenn": {
-   "rows": 214810,
-   "mapped": 202400,
-   "unmapped": 12410,
+   "rows": 266058,
+   "mapped": 250620,
+   "unmapped": 15438,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 214810,
-     "mapped": 202400,
-     "unmapped": 12410,
+     "rows": 265542,
+     "mapped": 250152,
+     "unmapped": 15390,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 9901620.52,
-       "rows": 214810
+       "amount": 11683367.99,
+       "rows": 265542
       }
      ],
-     "acres": 9956485.3
-    }
-   ],
-   "held": [
+     "acres": 12456106.9
+    },
     {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
      "rows": 516,
-     "placed": 468,
-     "unplaced": 48,
+     "mapped": 468,
+     "unmapped": 48,
      "y0": 2020,
      "y1": 2026,
+     "d0": "2020-04-30",
+     "d1": "2026-11-12",
      "amounts": [
       {
        "unit": "lbs",
@@ -1197,30 +1017,10 @@
        "rows": 391
       }
      ],
-     "adjuvant_rows": 125,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 50732,
-     "placed": 47752,
-     "unplaced": 2980,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 1781747.5,
-       "rows": 50732
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 4586.0
     }
    ],
+   "held": [],
    "naming": {
     "apps": 202405,
     "named": 201520,
@@ -1253,55 +1053,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 51248
+   "held_rows": 0
   },
   "Humboldt": {
-   "rows": 27245,
-   "mapped": 18932,
-   "unmapped": 8313,
+   "rows": 32239,
+   "mapped": 22316,
+   "unmapped": 9923,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 27245,
-     "mapped": 18932,
-     "unmapped": 8313,
+     "rows": 32239,
+     "mapped": 22316,
+     "unmapped": 9923,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-30",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 199755.75,
-       "rows": 27245
-      }
-     ],
-     "acres": 212891.9
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 4994,
-     "placed": 3384,
-     "unplaced": 1610,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-29",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 24879.9,
-       "rows": 4994
+       "amount": 224635.7,
+       "rows": 32239
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 249193.7
     }
    ],
+   "held": [],
    "naming": {
     "apps": 18932,
     "named": 18915,
@@ -1322,32 +1102,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 4994
+   "held_rows": 0
   },
   "Imperial": {
-   "rows": 455057,
-   "mapped": 438134,
-   "unmapped": 16923,
+   "rows": 532528,
+   "mapped": 512014,
+   "unmapped": 20514,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 455057,
-     "mapped": 438134,
-     "unmapped": 16923,
+     "rows": 532528,
+     "mapped": 512014,
+     "unmapped": 20514,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 22489651.9,
-       "rows": 455057
+       "amount": 25905799.85,
+       "rows": 532528
       }
      ],
-     "acres": 19517171.0
+     "acres": 22756718.3
     }
    ],
    "held": [
@@ -1364,25 +1144,6 @@
      "no_spray_rows": 1,
      "note": "Work-order daily rows, not application amounts: the report has no product or quantity columns. They most likely describe the same District 11 use that CDPR PUR already reports by month.",
      "files": "data/incoming/2026-12/caltrans-d11/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 77471,
-     "placed": 73880,
-     "unplaced": 3591,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 3416147.9,
-       "rows": 77471
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
     }
    ],
    "naming": {
@@ -1417,32 +1178,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 78155
+   "held_rows": 684
   },
   "Inyo": {
-   "rows": 4102,
-   "mapped": 303,
-   "unmapped": 3799,
+   "rows": 4864,
+   "mapped": 338,
+   "unmapped": 4526,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 4061,
-     "mapped": 262,
-     "unmapped": 3799,
+     "rows": 4823,
+     "mapped": 297,
+     "unmapped": 4526,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-01",
+     "d1": "2025-12-17",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 31728.3,
-       "rows": 4061
+       "amount": 40455.94,
+       "rows": 4823
       }
      ],
-     "acres": 15979.8
+     "acres": 18930.3
     },
     {
      "id": "facts",
@@ -1464,27 +1225,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 762,
-     "placed": 35,
-     "unplaced": 727,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 8727.6,
-       "rows": 762
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 386,
     "named": 0,
@@ -1511,32 +1252,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 762
+   "held_rows": 0
   },
   "Kern": {
-   "rows": 1084413,
-   "mapped": 1005473,
-   "unmapped": 78940,
+   "rows": 1317103,
+   "mapped": 1220339,
+   "unmapped": 96764,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 1084406,
-     "mapped": 1005466,
-     "unmapped": 78940,
+     "rows": 1317096,
+     "mapped": 1220332,
+     "unmapped": 96764,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 122471913.77,
-       "rows": 1084406
+       "amount": 143179776.61,
+       "rows": 1317096
       }
      ],
-     "acres": 55752700.0
+     "acres": 67617992.7
     },
     {
      "id": "facts",
@@ -1558,27 +1299,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 232690,
-     "placed": 214866,
-     "unplaced": 17824,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 20707862.8,
-       "rows": 232690
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 1005478,
     "named": 932500,
@@ -1623,55 +1344,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 232690
+   "held_rows": 0
   },
   "Kings": {
-   "rows": 423129,
-   "mapped": 389919,
-   "unmapped": 33210,
+   "rows": 509852,
+   "mapped": 469698,
+   "unmapped": 40154,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 423129,
-     "mapped": 389919,
-     "unmapped": 33210,
+     "rows": 509852,
+     "mapped": 469698,
+     "unmapped": 40154,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 32477141.26,
-       "rows": 423129
-      }
-     ],
-     "acres": 31827039.1
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 86723,
-     "placed": 79779,
-     "unplaced": 6944,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 5500404.5,
-       "rows": 86723
+       "amount": 37977545.72,
+       "rows": 509852
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 38519632.0
     }
    ],
+   "held": [],
    "naming": {
     "apps": 389919,
     "named": 146580,
@@ -1704,32 +1405,32 @@
      "status": "sent"
     }
    ],
-   "held_rows": 86723
+   "held_rows": 0
   },
   "Lake": {
-   "rows": 50101,
-   "mapped": 39554,
-   "unmapped": 10547,
+   "rows": 61678,
+   "mapped": 48882,
+   "unmapped": 12796,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 50100,
-     "mapped": 39553,
-     "unmapped": 10547,
+     "rows": 61677,
+     "mapped": 48881,
+     "unmapped": 12796,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-19",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 3052558.29,
-       "rows": 50100
+       "amount": 3659883.28,
+       "rows": 61677
       }
      ],
-     "acres": 955524.9
+     "acres": 1134069.3
     },
     {
      "id": "facts",
@@ -1751,27 +1452,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 11577,
-     "placed": 9328,
-     "unplaced": 2249,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 607325.0,
-       "rows": 11577
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 39555,
     "named": 3756,
@@ -1798,32 +1479,32 @@
      "status": "sent"
     }
    ],
-   "held_rows": 11577
+   "held_rows": 0
   },
   "Lassen": {
-   "rows": 12068,
-   "mapped": 8454,
-   "unmapped": 3614,
+   "rows": 15830,
+   "mapped": 11357,
+   "unmapped": 4473,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 11743,
-     "mapped": 8131,
-     "unmapped": 3612,
+     "rows": 15505,
+     "mapped": 11034,
+     "unmapped": 4471,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-01",
+     "d1": "2025-12-30",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 746743.9,
-       "rows": 11743
+       "amount": 944391.84,
+       "rows": 15505
       }
      ],
-     "acres": 532762.3
+     "acres": 684942.5
     },
     {
      "id": "facts",
@@ -1845,27 +1526,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 3762,
-     "placed": 2903,
-     "unplaced": 859,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 197647.9,
-       "rows": 3762
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 8923,
     "named": 485,
@@ -1910,32 +1571,32 @@
      "status": "sent"
     }
    ],
-   "held_rows": 3762
+   "held_rows": 0
   },
   "Los Angeles": {
-   "rows": 600555,
-   "mapped": 49924,
-   "unmapped": 550631,
+   "rows": 721849,
+   "mapped": 58138,
+   "unmapped": 663711,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 599967,
-     "mapped": 49337,
-     "unmapped": 550630,
+     "rows": 721261,
+     "mapped": 57551,
+     "unmapped": 663710,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 11234317.93,
-       "rows": 599967
+       "amount": 12935257.75,
+       "rows": 721261
       }
      ],
-     "acres": 574585.9
+     "acres": 650604.5
     },
     {
      "id": "facts",
@@ -1957,27 +1618,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 121294,
-     "placed": 8214,
-     "unplaced": 113080,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 1700939.8,
-       "rows": 121294
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 50466,
     "named": 2796,
@@ -2016,32 +1657,32 @@
      "status": "sent"
     }
    ],
-   "held_rows": 121294
+   "held_rows": 0
   },
   "Madera": {
-   "rows": 500670,
-   "mapped": 462561,
-   "unmapped": 38109,
+   "rows": 607563,
+   "mapped": 561030,
+   "unmapped": 46533,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 500507,
-     "mapped": 462398,
-     "unmapped": 38109,
+     "rows": 607400,
+     "mapped": 560867,
+     "unmapped": 46533,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 41178260.81,
-       "rows": 500507
+       "amount": 47567319.48,
+       "rows": 607400
       }
      ],
-     "acres": 25686861.2
+     "acres": 31014166.5
     },
     {
      "id": "facts",
@@ -2063,27 +1704,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 106893,
-     "placed": 98469,
-     "unplaced": 8424,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 6389058.7,
-       "rows": 106893
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 462683,
     "named": 456333,
@@ -2116,55 +1737,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 106893
+   "held_rows": 0
   },
   "Marin": {
-   "rows": 42969,
-   "mapped": 2539,
-   "unmapped": 40430,
+   "rows": 52756,
+   "mapped": 3019,
+   "unmapped": 49737,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 42969,
-     "mapped": 2539,
-     "unmapped": 40430,
+     "rows": 52756,
+     "mapped": 3019,
+     "unmapped": 49737,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-27",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 405249.31,
-       "rows": 42969
-      }
-     ],
-     "acres": 21336.4
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 9787,
-     "placed": 480,
-     "unplaced": 9307,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-29",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 90115.8,
-       "rows": 9787
+       "amount": 495365.09,
+       "rows": 52756
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 27581.5
     }
    ],
+   "held": [],
    "naming": {
     "apps": 2539,
     "named": 3,
@@ -2197,32 +1798,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 9787
+   "held_rows": 0
   },
   "Mariposa": {
-   "rows": 8161,
-   "mapped": 1077,
-   "unmapped": 7084,
+   "rows": 9818,
+   "mapped": 1160,
+   "unmapped": 8658,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 8151,
-     "mapped": 1067,
-     "unmapped": 7084,
+     "rows": 9808,
+     "mapped": 1150,
+     "unmapped": 8658,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 43901.63,
-       "rows": 8151
+       "amount": 48494.83,
+       "rows": 9808
       }
      ],
-     "acres": 11485.2
+     "acres": 11723.4
     },
     {
      "id": "facts",
@@ -2244,27 +1845,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 1657,
-     "placed": 83,
-     "unplaced": 1574,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 4593.2,
-       "rows": 1657
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 1211,
     "named": 0,
@@ -2291,32 +1872,32 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 1657
+   "held_rows": 0
   },
   "Mendocino": {
-   "rows": 60739,
-   "mapped": 49069,
-   "unmapped": 11670,
+   "rows": 73029,
+   "mapped": 58932,
+   "unmapped": 14097,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 60734,
-     "mapped": 49064,
-     "unmapped": 11670,
+     "rows": 73024,
+     "mapped": 58927,
+     "unmapped": 14097,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 7454967.38,
-       "rows": 60734
+       "amount": 8149966.46,
+       "rows": 73024
       }
      ],
-     "acres": 1089032.4
+     "acres": 1279915.3
     },
     {
      "id": "facts",
@@ -2338,27 +1919,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 12290,
-     "placed": 9863,
-     "unplaced": 2427,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 694999.1,
-       "rows": 12290
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 49078,
     "named": 48735,
@@ -2385,55 +1946,35 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 12290
+   "held_rows": 0
   },
   "Merced": {
-   "rows": 587773,
-   "mapped": 540366,
-   "unmapped": 47407,
+   "rows": 707977,
+   "mapped": 650302,
+   "unmapped": 57675,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 587773,
-     "mapped": 540366,
-     "unmapped": 47407,
+     "rows": 707977,
+     "mapped": 650302,
+     "unmapped": 57675,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 39626079.04,
-       "rows": 587773
-      }
-     ],
-     "acres": 26772496.4
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 120204,
-     "placed": 109936,
-     "unplaced": 10268,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 6935763.2,
-       "rows": 120204
+       "amount": 46561842.23,
+       "rows": 707977
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 32514734.4
     }
    ],
+   "held": [],
    "naming": {
     "apps": 540367,
     "named": 531113,
@@ -2460,32 +2001,32 @@
      "status": "sent"
     }
    ],
-   "held_rows": 120204
+   "held_rows": 0
   },
   "Modoc": {
-   "rows": 21463,
-   "mapped": 19048,
-   "unmapped": 2415,
+   "rows": 25901,
+   "mapped": 22924,
+   "unmapped": 2977,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 21458,
-     "mapped": 19043,
-     "unmapped": 2415,
+     "rows": 25896,
+     "mapped": 22919,
+     "unmapped": 2977,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-01",
+     "d1": "2025-12-01",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 660264.88,
-       "rows": 21458
+       "amount": 760570.85,
+       "rows": 25896
       }
      ],
-     "acres": 1253381.6
+     "acres": 1503513.9
     },
     {
      "id": "facts",
@@ -2507,27 +2048,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 4438,
-     "placed": 3876,
-     "unplaced": 562,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 100306.0,
-       "rows": 4438
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 19160,
     "named": 0,
@@ -2548,32 +2069,32 @@
      "status": "sent"
     }
    ],
-   "held_rows": 4438
+   "held_rows": 0
   },
   "Mono": {
-   "rows": 2735,
-   "mapped": 616,
-   "unmapped": 2119,
+   "rows": 3280,
+   "mapped": 710,
+   "unmapped": 2570,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 2727,
-     "mapped": 608,
-     "unmapped": 2119,
+     "rows": 3272,
+     "mapped": 702,
+     "unmapped": 2570,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-01",
+     "d1": "2025-12-01",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 24372.01,
-       "rows": 2727
+       "amount": 28734.61,
+       "rows": 3272
       }
      ],
-     "acres": 35701.1
+     "acres": 42525.0
     },
     {
      "id": "facts",
@@ -2595,27 +2116,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 545,
-     "placed": 94,
-     "unplaced": 451,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 4362.6,
-       "rows": 545
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 632,
     "named": 0,
@@ -2642,55 +2143,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 545
+   "held_rows": 0
   },
   "Monterey": {
-   "rows": 2967039,
-   "mapped": 2914887,
-   "unmapped": 52152,
+   "rows": 3584035,
+   "mapped": 3520901,
+   "unmapped": 63134,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 2967039,
-     "mapped": 2914887,
-     "unmapped": 52152,
+     "rows": 3584035,
+     "mapped": 3520901,
+     "unmapped": 63134,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 39575475.61,
-       "rows": 2967039
-      }
-     ],
-     "acres": 32589987.5
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 616996,
-     "placed": 606014,
-     "unplaced": 10982,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 7999213.1,
-       "rows": 616996
+       "amount": 47574688.68,
+       "rows": 3584035
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 39029873.9
     }
    ],
+   "held": [],
    "naming": {
     "apps": 2914903,
     "named": 2845936,
@@ -2717,55 +2198,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 616996
+   "held_rows": 0
   },
   "Napa": {
-   "rows": 308116,
-   "mapped": 269607,
-   "unmapped": 38509,
+   "rows": 374237,
+   "mapped": 326567,
+   "unmapped": 47670,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 308116,
-     "mapped": 269607,
-     "unmapped": 38509,
+     "rows": 374237,
+     "mapped": 326567,
+     "unmapped": 47670,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 6232466.64,
-       "rows": 308116
-      }
-     ],
-     "acres": 3395521.6
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 66121,
-     "placed": 56960,
-     "unplaced": 9161,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 1312418.7,
-       "rows": 66121
+       "amount": 7544885.38,
+       "rows": 374237
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 4072778.2
     }
    ],
+   "held": [],
    "naming": {
     "apps": 269607,
     "named": 268231,
@@ -2792,32 +2253,52 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 66121
+   "held_rows": 0
   },
   "Nevada": {
-   "rows": 20041,
-   "mapped": 3184,
-   "unmapped": 16857,
+   "rows": 25296,
+   "mapped": 4395,
+   "unmapped": 20901,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 20023,
-     "mapped": 3166,
-     "unmapped": 16857,
+     "rows": 24675,
+     "mapped": 3840,
+     "unmapped": 20835,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-07",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 253803.78,
-       "rows": 20023
+       "amount": 337929.7,
+       "rows": 24675
       }
      ],
-     "acres": 47888.0
+     "acres": 64822.9
+    },
+    {
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
+     "rows": 603,
+     "mapped": 537,
+     "unmapped": 66,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-02-05",
+     "d1": "2026-09-02",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 8306.01,
+       "rows": 378
+      }
+     ],
+     "acres": 2048.5
     },
     {
      "id": "facts",
@@ -2839,47 +2320,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
-     "rows": 603,
-     "placed": 537,
-     "unplaced": 66,
-     "y0": 2020,
-     "y1": 2026,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 8306.02,
-       "rows": 378
-      }
-     ],
-     "adjuvant_rows": 225,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 4652,
-     "placed": 674,
-     "unplaced": 3978,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 84125.9,
-       "rows": 4652
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 3186,
     "named": 3162,
@@ -2942,32 +2383,32 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 5255
+   "held_rows": 0
   },
   "Orange": {
-   "rows": 292639,
-   "mapped": 19096,
-   "unmapped": 273543,
+   "rows": 355705,
+   "mapped": 23408,
+   "unmapped": 332297,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 292628,
-     "mapped": 19085,
-     "unmapped": 273543,
+     "rows": 355694,
+     "mapped": 23397,
+     "unmapped": 332297,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-30",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 4018492.23,
-       "rows": 292628
+       "amount": 4775760.36,
+       "rows": 355694
       }
      ],
-     "acres": 323064.1
+     "acres": 348042.7
     },
     {
      "id": "facts",
@@ -3007,25 +2448,6 @@
      ],
      "note": "Basin maintenance records with no coordinates. Amounts are fluid ounces of product from the TOTAL OZ column; pounds of active ingredient are not derived.",
      "files": "data/incoming/2026-12/ocwd/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 63066,
-     "placed": 4312,
-     "unplaced": 58754,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 757268.1,
-       "rows": 63066
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
     }
    ],
    "naming": {
@@ -3072,32 +2494,52 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 63146
+   "held_rows": 80
   },
   "Placer": {
-   "rows": 96691,
-   "mapped": 23906,
-   "unmapped": 72785,
+   "rows": 116137,
+   "mapped": 29181,
+   "unmapped": 86956,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 96414,
-     "mapped": 23635,
-     "unmapped": 72779,
+     "rows": 115162,
+     "mapped": 28234,
+     "unmapped": 86928,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 1702728.41,
-       "rows": 96414
+       "amount": 2012488.54,
+       "rows": 115162
       }
      ],
-     "acres": 806957.8
+     "acres": 966157.2
+    },
+    {
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
+     "rows": 698,
+     "mapped": 676,
+     "unmapped": 22,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-15",
+     "d1": "2026-11-02",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 19871.53,
+       "rows": 569
+      }
+     ],
+     "acres": 4254.2
     },
     {
      "id": "facts",
@@ -3119,47 +2561,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
-     "rows": 698,
-     "placed": 676,
-     "unplaced": 22,
-     "y0": 2020,
-     "y1": 2026,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 19871.52,
-       "rows": 569
-      }
-     ],
-     "adjuvant_rows": 129,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 18748,
-     "placed": 4599,
-     "unplaced": 14149,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 309760.1,
-       "rows": 18748
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 24186,
     "named": 23630,
@@ -3246,7 +2648,7 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 19446
+   "held_rows": 0
   },
   "Plumas": {
    "rows": 9185,
@@ -3422,29 +2824,29 @@
    "pur2025_note": "PUR 2025 rows for this county were left out of the statewide extract because county data is used instead."
   },
   "Riverside": {
-   "rows": 709855,
-   "mapped": 461791,
-   "unmapped": 248064,
+   "rows": 851370,
+   "mapped": 550012,
+   "unmapped": 301358,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 709833,
-     "mapped": 461769,
-     "unmapped": 248064,
+     "rows": 851348,
+     "mapped": 549990,
+     "unmapped": 301358,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 14538155.56,
-       "rows": 709833
+       "amount": 17311418.16,
+       "rows": 851348
       }
      ],
-     "acres": 8897916.7
+     "acres": 10548964.5
     },
     {
      "id": "facts",
@@ -3484,25 +2886,6 @@
      ],
      "note": "Basin maintenance records with no coordinates. Amounts are fluid ounces of product from the TOTAL OZ column; pounds of active ingredient are not derived.",
      "files": "data/incoming/2026-12/ocwd/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 141515,
-     "placed": 88221,
-     "unplaced": 53294,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 2773262.6,
-       "rows": 141515
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
     }
    ],
    "naming": {
@@ -3543,32 +2926,52 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 141531
+   "held_rows": 16
   },
   "Sacramento": {
-   "rows": 319166,
-   "mapped": 187669,
-   "unmapped": 131497,
+   "rows": 389815,
+   "mapped": 229754,
+   "unmapped": 160061,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 319166,
-     "mapped": 187669,
-     "unmapped": 131497,
+     "rows": 386928,
+     "mapped": 226914,
+     "unmapped": 160014,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 21960424.0,
-       "rows": 319166
+       "amount": 26719830.52,
+       "rows": 386928
       }
      ],
-     "acres": 6396258.9
+     "acres": 7693108.8
+    },
+    {
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
+     "rows": 2887,
+     "mapped": 2840,
+     "unmapped": 47,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-06",
+     "d1": "2026-12-02",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 55459.08,
+       "rows": 2338
+      }
+     ],
+     "acres": 10995.6
     }
    ],
    "held": [
@@ -3620,47 +3023,8 @@
       }
      ],
      "applications": 5669,
-     "note": "Already reported in CDPR PUR (PUR 2021-2024 is in the database; PUR 2025 is staged). Shown for reference only; do not add to the PUR totals.",
+     "note": "Already reported in CDPR PUR (PUR 2021-2025 is in the database). Shown for reference only; do not add to the PUR totals.",
      "files": "data/incoming/2026-12/sacramento-dot/"
-    },
-    {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
-     "rows": 2887,
-     "placed": 2840,
-     "unplaced": 47,
-     "y0": 2020,
-     "y1": 2026,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 55459.07,
-       "rows": 2338
-      }
-     ],
-     "adjuvant_rows": 549,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 67762,
-     "placed": 39245,
-     "unplaced": 28517,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 4759406.5,
-       "rows": 67762
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
     }
    ],
    "naming": {
@@ -3707,55 +3071,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 70710
+   "held_rows": 61
   },
   "San Benito": {
-   "rows": 291119,
-   "mapped": 278006,
-   "unmapped": 13113,
+   "rows": 348270,
+   "mapped": 332130,
+   "unmapped": 16140,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 291119,
-     "mapped": 278006,
-     "unmapped": 13113,
+     "rows": 348270,
+     "mapped": 332130,
+     "unmapped": 16140,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 3345742.48,
-       "rows": 291119
-      }
-     ],
-     "acres": 2298433.5
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 57151,
-     "placed": 54124,
-     "unplaced": 3027,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-30",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 631182.0,
-       "rows": 57151
+       "amount": 3976924.46,
+       "rows": 348270
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 2712961.2
     }
    ],
+   "held": [],
    "naming": {
     "apps": 278006,
     "named": 30868,
@@ -3782,32 +3126,32 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 57151
+   "held_rows": 0
   },
   "San Bernardino": {
-   "rows": 217843,
-   "mapped": 30405,
-   "unmapped": 187438,
+   "rows": 262337,
+   "mapped": 35775,
+   "unmapped": 226562,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 217746,
-     "mapped": 30308,
-     "unmapped": 187438,
+     "rows": 262240,
+     "mapped": 35678,
+     "unmapped": 226562,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 2396361.94,
-       "rows": 217746
+       "amount": 2797735.43,
+       "rows": 262240
       }
      ],
-     "acres": 415232.6
+     "acres": 562171.0
     },
     {
      "id": "facts",
@@ -3829,27 +3173,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 44494,
-     "placed": 5370,
-     "unplaced": 39124,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 401373.5,
-       "rows": 44494
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 30484,
     "named": 30302,
@@ -3888,32 +3212,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 44494
+   "held_rows": 0
   },
   "San Diego": {
-   "rows": 690780,
-   "mapped": 439578,
-   "unmapped": 251202,
+   "rows": 830742,
+   "mapped": 525071,
+   "unmapped": 305671,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 690739,
-     "mapped": 439537,
-     "unmapped": 251202,
+     "rows": 830701,
+     "mapped": 525030,
+     "unmapped": 305671,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 6793282.59,
-       "rows": 690739
+       "amount": 8151932.27,
+       "rows": 830701
       }
      ],
-     "acres": 1481437.4
+     "acres": 1737794.0
     },
     {
      "id": "facts",
@@ -3969,25 +3293,6 @@
      "no_spray_rows": 14,
      "note": "Work-order daily rows, not application amounts: the report has no product or quantity columns. They most likely describe the same District 11 use that CDPR PUR already reports by month.",
      "files": "data/incoming/2026-12/caltrans-d11/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 139962,
-     "placed": 85493,
-     "unplaced": 54469,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 1358649.7,
-       "rows": 139962
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
     }
    ],
    "naming": {
@@ -4028,55 +3333,35 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 143675
+   "held_rows": 3713
   },
   "San Francisco": {
-   "rows": 50486,
-   "mapped": 5199,
-   "unmapped": 45287,
+   "rows": 62139,
+   "mapped": 5709,
+   "unmapped": 56430,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 50486,
-     "mapped": 5199,
-     "unmapped": 45287,
+     "rows": 62139,
+     "mapped": 5709,
+     "unmapped": 56430,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 125944.13,
-       "rows": 50486
-      }
-     ],
-     "acres": 27676.2
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 11653,
-     "placed": 510,
-     "unplaced": 11143,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 33895.8,
-       "rows": 11653
+       "amount": 159839.89,
+       "rows": 62139
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 34005.7
     }
    ],
+   "held": [],
    "naming": {
     "apps": 5199,
     "named": 11,
@@ -4115,55 +3400,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 11653
+   "held_rows": 0
   },
   "San Joaquin": {
-   "rows": 941211,
-   "mapped": 855522,
-   "unmapped": 85689,
+   "rows": 1134530,
+   "mapped": 1029474,
+   "unmapped": 105056,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 941211,
-     "mapped": 855522,
-     "unmapped": 85689,
+     "rows": 1134530,
+     "mapped": 1029474,
+     "unmapped": 105056,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 59777950.61,
-       "rows": 941211
-      }
-     ],
-     "acres": 28239653.4
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 193319,
-     "placed": 173952,
-     "unplaced": 19367,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 10095809.5,
-       "rows": 193319
+       "amount": 69873760.16,
+       "rows": 1134530
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 33759578.0
     }
    ],
+   "held": [],
    "naming": {
     "apps": 855522,
     "named": 839181,
@@ -4202,55 +3467,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 193319
+   "held_rows": 0
   },
   "San Luis Obispo": {
-   "rows": 451627,
-   "mapped": 403592,
-   "unmapped": 48035,
+   "rows": 544751,
+   "mapped": 487001,
+   "unmapped": 57750,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 451627,
-     "mapped": 403592,
-     "unmapped": 48035,
+     "rows": 544751,
+     "mapped": 487001,
+     "unmapped": 57750,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 13039700.33,
-       "rows": 451627
-      }
-     ],
-     "acres": 7019863.6
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 93124,
-     "placed": 83409,
-     "unplaced": 9715,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 2883795.8,
-       "rows": 93124
+       "amount": 15923496.18,
+       "rows": 544751
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 8453292.3
     }
    ],
+   "held": [],
    "naming": {
     "apps": 403592,
     "named": 402245,
@@ -4277,55 +3522,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 93124
+   "held_rows": 0
   },
   "San Mateo": {
-   "rows": 97305,
-   "mapped": 22328,
-   "unmapped": 74977,
+   "rows": 117737,
+   "mapped": 25533,
+   "unmapped": 92204,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 97305,
-     "mapped": 22328,
-     "unmapped": 74977,
+     "rows": 117737,
+     "mapped": 25533,
+     "unmapped": 92204,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 950967.38,
-       "rows": 97305
-      }
-     ],
-     "acres": 71114.9
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 20432,
-     "placed": 3205,
-     "unplaced": 17227,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 183268.4,
-       "rows": 20432
+       "amount": 1134235.8,
+       "rows": 117737
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 86476.9
     }
    ],
+   "held": [],
    "naming": {
     "apps": 22328,
     "named": 7,
@@ -4370,32 +3595,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 20432
+   "held_rows": 0
   },
   "Santa Barbara": {
-   "rows": 856114,
-   "mapped": 798609,
-   "unmapped": 57505,
+   "rows": 1031151,
+   "mapped": 960755,
+   "unmapped": 70396,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 856080,
-     "mapped": 798575,
-     "unmapped": 57505,
+     "rows": 1031117,
+     "mapped": 960721,
+     "unmapped": 70396,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 26387926.71,
-       "rows": 856080
+       "amount": 31719192.88,
+       "rows": 1031117
       }
      ],
-     "acres": 11867592.4
+     "acres": 14270275.0
     },
     {
      "id": "facts",
@@ -4417,27 +3642,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 175037,
-     "placed": 162146,
-     "unplaced": 12891,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 5331266.2,
-       "rows": 175037
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 798610,
     "named": 745803,
@@ -4464,55 +3669,35 @@
      "status": "sent"
     }
    ],
-   "held_rows": 175037
+   "held_rows": 0
   },
   "Santa Clara": {
-   "rows": 279549,
-   "mapped": 154519,
-   "unmapped": 125030,
+   "rows": 338213,
+   "mapped": 185510,
+   "unmapped": 152703,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 279549,
-     "mapped": 154519,
-     "unmapped": 125030,
+     "rows": 338213,
+     "mapped": 185510,
+     "unmapped": 152703,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 3604861.67,
-       "rows": 279549
-      }
-     ],
-     "acres": 1806191.3
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 58664,
-     "placed": 30991,
-     "unplaced": 27673,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 920870.0,
-       "rows": 58664
+       "amount": 4525731.67,
+       "rows": 338213
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 2105337.0
     }
    ],
+   "held": [],
    "naming": {
     "apps": 154519,
     "named": 149674,
@@ -4575,55 +3760,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 58664
+   "held_rows": 0
   },
   "Santa Cruz": {
-   "rows": 214540,
-   "mapped": 188929,
-   "unmapped": 25611,
+   "rows": 257561,
+   "mapped": 226283,
+   "unmapped": 31278,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 214540,
-     "mapped": 188929,
-     "unmapped": 25611,
+     "rows": 257561,
+     "mapped": 226283,
+     "unmapped": 31278,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 5387056.34,
-       "rows": 214540
-      }
-     ],
-     "acres": 1509232.5
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 43021,
-     "placed": 37354,
-     "unplaced": 5667,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 1281754.9,
-       "rows": 43021
+       "amount": 6668811.24,
+       "rows": 257561
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 1822979.9
     }
    ],
+   "held": [],
    "naming": {
     "apps": 188929,
     "named": 178223,
@@ -4656,32 +3821,32 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 43021
+   "held_rows": 0
   },
   "Shasta": {
-   "rows": 47091,
-   "mapped": 20711,
-   "unmapped": 26380,
+   "rows": 57271,
+   "mapped": 25382,
+   "unmapped": 31889,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 46199,
-     "mapped": 19819,
-     "unmapped": 26380,
+     "rows": 56379,
+     "mapped": 24490,
+     "unmapped": 31889,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-30",
+     "d1": "2025-12-29",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 1236893.38,
-       "rows": 46199
+       "amount": 1427256.88,
+       "rows": 56379
       }
      ],
-     "acres": 608761.2
+     "acres": 735942.2
     },
     {
      "id": "facts",
@@ -4703,27 +3868,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 10180,
-     "placed": 4671,
-     "unplaced": 5509,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 190363.5,
-       "rows": 10180
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 21259,
     "named": 19787,
@@ -4762,32 +3907,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 10180
+   "held_rows": 0
   },
   "Sierra": {
-   "rows": 2113,
-   "mapped": 684,
-   "unmapped": 1429,
+   "rows": 2513,
+   "mapped": 753,
+   "unmapped": 1760,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 2007,
-     "mapped": 578,
-     "unmapped": 1429,
+     "rows": 2407,
+     "mapped": 647,
+     "unmapped": 1760,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-01",
+     "d1": "2025-12-01",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 18821.79,
-       "rows": 2007
+       "amount": 19881.86,
+       "rows": 2407
       }
      ],
-     "acres": 17109.3
+     "acres": 18392.7
     },
     {
      "id": "facts",
@@ -4809,27 +3954,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 400,
-     "placed": 69,
-     "unplaced": 331,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 1060.1,
-       "rows": 400
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 707,
     "named": 569,
@@ -4868,32 +3993,32 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 400
+   "held_rows": 0
   },
   "Siskiyou": {
-   "rows": 39085,
-   "mapped": 32768,
-   "unmapped": 6317,
+   "rows": 47820,
+   "mapped": 40244,
+   "unmapped": 7576,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 39078,
-     "mapped": 32761,
-     "unmapped": 6317,
+     "rows": 47813,
+     "mapped": 40237,
+     "unmapped": 7576,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-30",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 4483698.59,
-       "rows": 39078
+       "amount": 5414272.35,
+       "rows": 47813
       }
      ],
-     "acres": 1553753.0
+     "acres": 1880286.9
     },
     {
      "id": "facts",
@@ -4915,27 +4040,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 8735,
-     "placed": 7476,
-     "unplaced": 1259,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 930573.8,
-       "rows": 8735
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 33195,
     "named": 753,
@@ -4962,55 +4067,35 @@
      "status": "sent"
     }
    ],
-   "held_rows": 8735
+   "held_rows": 0
   },
   "Solano": {
-   "rows": 182956,
-   "mapped": 124275,
-   "unmapped": 58681,
+   "rows": 227271,
+   "mapped": 154925,
+   "unmapped": 72346,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 182956,
-     "mapped": 124275,
-     "unmapped": 58681,
+     "rows": 227271,
+     "mapped": 154925,
+     "unmapped": 72346,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 7013059.45,
-       "rows": 182956
-      }
-     ],
-     "acres": 5234092.9
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 44315,
-     "placed": 30650,
-     "unplaced": 13665,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 1134158.6,
-       "rows": 44315
+       "amount": 8147218.01,
+       "rows": 227271
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 6473274.1
     }
    ],
+   "held": [],
    "naming": {
     "apps": 124275,
     "named": 124025,
@@ -5055,55 +4140,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 44315
+   "held_rows": 0
   },
   "Sonoma": {
-   "rows": 420244,
-   "mapped": 367889,
-   "unmapped": 52355,
+   "rows": 514869,
+   "mapped": 450517,
+   "unmapped": 64352,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 420244,
-     "mapped": 367889,
-     "unmapped": 52355,
+     "rows": 514869,
+     "mapped": 450517,
+     "unmapped": 64352,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-31",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 12551045.05,
-       "rows": 420244
-      }
-     ],
-     "acres": 5438240.3
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 94625,
-     "placed": 82628,
-     "unplaced": 11997,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 2408468.8,
-       "rows": 94625
+       "amount": 14959513.81,
+       "rows": 514869
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 6424485.3
     }
    ],
+   "held": [],
    "naming": {
     "apps": 367889,
     "named": 300802,
@@ -5148,7 +4213,7 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 94625
+   "held_rows": 0
   },
   "Stanislaus": {
    "rows": 988096,
@@ -5251,72 +4316,52 @@
    "pur2025_note": "PUR 2025 rows for this county were left out of the statewide extract because county data is used instead."
   },
   "Sutter": {
-   "rows": 223130,
-   "mapped": 195917,
-   "unmapped": 27213,
+   "rows": 274576,
+   "mapped": 240757,
+   "unmapped": 33819,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 223130,
-     "mapped": 195917,
-     "unmapped": 27213,
+     "rows": 273579,
+     "mapped": 239934,
+     "unmapped": 33645,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 12799572.54,
-       "rows": 223130
+       "amount": 14807461.52,
+       "rows": 273579
       }
      ],
-     "acres": 8313341.4
-    }
-   ],
-   "held": [
+     "acres": 10287626.9
+    },
     {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
      "rows": 997,
-     "placed": 823,
-     "unplaced": 174,
+     "mapped": 823,
+     "unmapped": 174,
      "y0": 2020,
      "y1": 2026,
+     "d0": "2020-01-30",
+     "d1": "2026-11-23",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 25135.63,
+       "amount": 25135.62,
        "rows": 751
       }
      ],
-     "adjuvant_rows": 246,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 50449,
-     "placed": 44017,
-     "unplaced": 6432,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 2007889.0,
-       "rows": 50449
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 5913.0
     }
    ],
+   "held": [],
    "naming": {
     "apps": 195917,
     "named": 195917,
@@ -5337,32 +4382,32 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 51446
+   "held_rows": 0
   },
   "Tehama": {
-   "rows": 156082,
-   "mapped": 139896,
-   "unmapped": 16186,
+   "rows": 193321,
+   "mapped": 173295,
+   "unmapped": 20026,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 156026,
-     "mapped": 139840,
-     "unmapped": 16186,
+     "rows": 193265,
+     "mapped": 173239,
+     "unmapped": 20026,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 5754332.67,
-       "rows": 156026
+       "amount": 6770935.26,
+       "rows": 193265
       }
      ],
-     "acres": 3963997.9
+     "acres": 4906832.8
     },
     {
      "id": "facts",
@@ -5384,27 +4429,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 37239,
-     "placed": 33399,
-     "unplaced": 3840,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 1016602.6,
-       "rows": 37239
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 139976,
     "named": 139832,
@@ -5437,55 +4462,35 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 37239
+   "held_rows": 0
   },
   "Trinity": {
-   "rows": 4119,
-   "mapped": 2832,
-   "unmapped": 1287,
+   "rows": 5290,
+   "mapped": 3727,
+   "unmapped": 1563,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 4119,
-     "mapped": 2832,
-     "unmapped": 1287,
+     "rows": 5290,
+     "mapped": 3727,
+     "unmapped": 1563,
      "y0": 2020,
-     "y1": 2024,
-     "d0": "2020-01-01",
-     "d1": "2024-12-01",
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 123683.12,
-       "rows": 4119
-      }
-     ],
-     "acres": 113580.6
-    }
-   ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 1171,
-     "placed": 895,
-     "unplaced": 276,
-     "y0": 2025,
      "y1": 2025,
+     "d0": "2020-01-01",
+     "d1": "2025-12-01",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 24791.4,
-       "rows": 1171
+       "amount": 148474.47,
+       "rows": 5290
       }
      ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 141986.8
     }
    ],
+   "held": [],
    "naming": {
     "apps": 2832,
     "named": 1968,
@@ -5506,32 +4511,32 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 1171
+   "held_rows": 0
   },
   "Tulare": {
-   "rows": 1567551,
-   "mapped": 1507012,
-   "unmapped": 60539,
+   "rows": 1908592,
+   "mapped": 1835364,
+   "unmapped": 73228,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 1567354,
-     "mapped": 1506816,
-     "unmapped": 60538,
+     "rows": 1908395,
+     "mapped": 1835168,
+     "unmapped": 73227,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 82334227.48,
-       "rows": 1567354
+       "amount": 96591563.31,
+       "rows": 1908395
       }
      ],
-     "acres": 41037347.9
+     "acres": 50013248.0
     },
     {
      "id": "facts",
@@ -5553,27 +4558,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 341041,
-     "placed": 328352,
-     "unplaced": 12689,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 14257335.8,
-       "rows": 341041
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 1507052,
     "named": 1428002,
@@ -5612,32 +4597,32 @@
      "status": "sent"
     }
    ],
-   "held_rows": 341041
+   "held_rows": 0
   },
   "Tuolumne": {
-   "rows": 18621,
-   "mapped": 4718,
-   "unmapped": 13903,
+   "rows": 22114,
+   "mapped": 5449,
+   "unmapped": 16665,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 17892,
-     "mapped": 3989,
-     "unmapped": 13903,
+     "rows": 21385,
+     "mapped": 4720,
+     "unmapped": 16665,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-01",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 238383.83,
-       "rows": 17892
+       "amount": 279930.66,
+       "rows": 21385
       }
      ],
-     "acres": 101783.7
+     "acres": 117043.7
     },
     {
      "id": "facts",
@@ -5659,27 +4644,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 3493,
-     "placed": 731,
-     "unplaced": 2762,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 41546.8,
-       "rows": 3493
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 4965,
     "named": 3989,
@@ -5724,32 +4689,32 @@
      "status": "awaiting_us"
     }
    ],
-   "held_rows": 3493
+   "held_rows": 0
   },
   "Ventura": {
-   "rows": 659825,
-   "mapped": 569949,
-   "unmapped": 89876,
+   "rows": 787841,
+   "mapped": 678484,
+   "unmapped": 109357,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 659822,
-     "mapped": 569946,
-     "unmapped": 89876,
+     "rows": 787838,
+     "mapped": 678481,
+     "unmapped": 109357,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 28328095.28,
-       "rows": 659822
+       "amount": 34434650.67,
+       "rows": 787838
       }
      ],
-     "acres": 9520398.4
+     "acres": 11491417.7
     },
     {
      "id": "facts",
@@ -5771,27 +4736,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 128016,
-     "placed": 108535,
-     "unplaced": 19481,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 6106555.4,
-       "rows": 128016
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 569966,
     "named": 382677,
@@ -5824,75 +4769,55 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 128016
+   "held_rows": 0
   },
   "Yolo": {
-   "rows": 275976,
-   "mapped": 219925,
-   "unmapped": 56051,
+   "rows": 338168,
+   "mapped": 269353,
+   "unmapped": 68815,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 275976,
-     "mapped": 219925,
-     "unmapped": 56051,
+     "rows": 337258,
+     "mapped": 268471,
+     "unmapped": 68787,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 17680216.03,
-       "rows": 275976
+       "amount": 21012946.32,
+       "rows": 337258
       }
      ],
-     "acres": 10181928.0
-    }
-   ],
-   "held": [
+     "acres": 12565572.6
+    },
     {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
      "rows": 910,
-     "placed": 882,
-     "unplaced": 28,
+     "mapped": 882,
+     "unmapped": 28,
      "y0": 2020,
      "y1": 2026,
+     "d0": "2020-01-10",
+     "d1": "2026-10-26",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 39290.95,
+       "amount": 39290.94,
        "rows": 731
       }
      ],
-     "adjuvant_rows": 179,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 61282,
-     "placed": 48546,
-     "unplaced": 12736,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 3332730.3,
-       "rows": 61282
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
+     "acres": 8432.1
     }
    ],
+   "held": [],
    "naming": {
     "apps": 219925,
     "named": 210595,
@@ -5931,32 +4856,52 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 62192
+   "held_rows": 0
   },
   "Yuba": {
-   "rows": 102236,
-   "mapped": 80440,
-   "unmapped": 21796,
+   "rows": 126496,
+   "mapped": 99076,
+   "unmapped": 27420,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
-     "rows": 102152,
-     "mapped": 80356,
-     "unmapped": 21796,
+     "rows": 125808,
+     "mapped": 98509,
+     "unmapped": 27299,
      "y0": 2020,
-     "y1": 2024,
+     "y1": 2025,
      "d0": "2020-01-01",
-     "d1": "2024-12-31",
+     "d1": "2025-12-31",
      "amounts": [
       {
        "unit": "lbs",
-       "amount": 5087131.18,
-       "rows": 102152
+       "amount": 5930897.77,
+       "rows": 125808
       }
      ],
-     "acres": 3068460.7
+     "acres": 3793132.7
+    },
+    {
+     "id": "cpra-caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
+     "status": "loaded",
+     "rows": 604,
+     "mapped": 483,
+     "unmapped": 121,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-31",
+     "d1": "2026-08-04",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 15595.37,
+       "rows": 478
+      }
+     ],
+     "acres": 3452.1
     },
     {
      "id": "facts",
@@ -5978,47 +4923,7 @@
      ]
     }
    ],
-   "held": [
-    {
-     "id": "caltrans-d3",
-     "label": "Caltrans District 3 roadside herbicide work orders",
-     "status": "received, not loaded",
-     "rows": 604,
-     "placed": 483,
-     "unplaced": 121,
-     "y0": 2020,
-     "y1": 2026,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 15595.38,
-       "rows": 478
-      }
-     ],
-     "adjuvant_rows": 126,
-     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
-     "files": "data/incoming/2026-12/caltrans-d3/"
-    },
-    {
-     "id": "pur-2025",
-     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
-     "status": "received, not loaded",
-     "rows": 23656,
-     "placed": 18153,
-     "unplaced": 5503,
-     "y0": 2025,
-     "y1": 2025,
-     "amounts": [
-      {
-       "unit": "lbs",
-       "amount": 843766.6,
-       "rows": 23656
-      }
-     ],
-     "note": "Staged statewide extract, not yet loaded into the database.",
-     "files": "data/incoming/2026-12/pur2025-statewide/"
-    }
-   ],
+   "held": [],
    "naming": {
     "apps": 80520,
     "named": 80146,
@@ -6057,7 +4962,7 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 24260
+   "held_rows": 0
   }
  }
 }

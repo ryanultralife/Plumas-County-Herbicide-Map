@@ -42,7 +42,12 @@ SOURCE_LABELS = {
     'pur-cac-stanislaus': 'Stanislaus County Agricultural Commissioner use reports',
     'pur-cac-plumas': 'Plumas County Agricultural Commissioner use reports',
     'facts': 'USDA Forest Service FACTS chemical treatments',
+    'cpra-caltrans-d3': 'Caltrans District 3 roadside herbicide work orders (records request R056711)',
 }
+
+# Received datasets that are now in the database: they are counted from the database rows above,
+# so they are no longer listed as "received, not loaded".
+LOADED_IN_DB = {'caltrans-d3', 'pur-2025'}
 
 UNIT_WORDS = {'lbs': 'lb active ingredient', 'acres': 'acres treated'}
 
@@ -171,7 +176,7 @@ def build(db_rows):
     sd = rd(os.path.join(INC, 'sacramento-dot', 'sacramento-dot-monthly-summary-2021-2026-accepted.csv'))
     for label, years, note in [
         ('2026', {'2026'}, 'Monthly summary lines for January-November 2026, not yet in any CDPR release. No site, road or coordinate, so county level only. The county reports product quantity, not pounds of active ingredient.'),
-        ('2021-2025', {'2021', '2022', '2023', '2024', '2025'}, 'Already reported in CDPR PUR (PUR 2021-2024 is in the database; PUR 2025 is staged). Shown for reference only; do not add to the PUR totals.'),
+        ('2021-2025', {'2021', '2022', '2023', '2024', '2025'}, 'Already reported in CDPR PUR (PUR 2021-2025 is in the database). Shown for reference only; do not add to the PUR totals.'),
     ]:
         rows = [r for r in sd if r['source_year_file'] in years]
         if not rows:
@@ -188,7 +193,7 @@ def build(db_rows):
             'note': note, 'files': 'data/incoming/2026-12/sacramento-dot/'})
 
     # ---- Caltrans District 3 product lines
-    d3 = rd(os.path.join(INC, 'caltrans-d3', 'caltrans-d3-2020-2026.csv'))
+    d3 = [] if 'caltrans-d3' in LOADED_IN_DB else rd(os.path.join(INC, 'caltrans-d3', 'caltrans-d3-2020-2026.csv'))
     by = defaultdict(list)
     for r in d3:
         by[r['county']].append(r)
@@ -223,7 +228,7 @@ def build(db_rows):
 
     # ---- staged CDPR PUR 2025
     p25 = json.load(open(os.path.join(INC, 'pur2025-statewide', 'normalize_summary.json'), encoding='utf-8'))
-    for c, v in p25.get('counties', {}).items():
+    for c, v in ({} if 'pur-2025' in LOADED_IN_DB else p25.get('counties', {})).items():
         held(c, {
             'id': 'pur-2025', 'label': 'CDPR Pesticide Use Reports 2025 (records request #26-1234)',
             'status': 'received, not loaded', 'rows': v['rows'], 'placed': v['with_section'],
