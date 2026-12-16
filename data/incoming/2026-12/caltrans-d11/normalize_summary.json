@@ -1,0 +1,86 @@
+{
+ "source_pdf_pages": 160,
+ "rows_parsed": 4129,
+ "rows_written": 4129,
+ "parse_failures": [],
+ "distinct_work_orders": 4097,
+ "work_orders_on_more_than_one_charge_date": 25,
+ "rows_in_multi_date_work_orders": 57,
+ "charge_date_range": [
+  "2020-01-02",
+  "2026-12-10"
+ ],
+ "rows_by_year": {
+  "2020": 600,
+  "2021": 478,
+  "2022": 665,
+  "2023": 587,
+  "2024": 680,
+  "2025": 566,
+  "2026": 553
+ },
+ "rows_by_county": {
+  "San Diego": 3445,
+  "Imperial": 684
+ },
+ "rows_by_route": {
+  "SD-8": 690,
+  "SD-5": 474,
+  "SD-15": 337,
+  "SD-94": 316,
+  "SD-125": 313,
+  "SD-805": 284,
+  "SD-52": 227,
+  "IMP-8": 197,
+  "SD-67": 189,
+  "IMP-86": 151,
+  "SD-78": 144,
+  "SD-163": 121,
+  "IMP-78": 102,
+  "SD-76": 97,
+  "IMP-111": 94,
+  "SD-54": 68,
+  "SD-56": 63,
+  "SD-905": 62,
+  "IMP-115": 61,
+  "IMP-98": 58,
+  "SD-79": 42,
+  "IMP-7": 21,
+  "SD-188": 11,
+  "SD-75": 6,
+  "SD-11": 1
+ },
+ "rows_by_activity": {
+  "C21040": 2607,
+  "E12040": 1522
+ },
+ "comment_flags": {
+  "rows with route and both postmiles": 4096,
+  "product_named_in_comment": 595,
+  "quantity_in_comment": 70,
+  "maintenance_or_yard_flag": 82,
+  "no_spray_flag": 15,
+  "rows missing a numeric postmile at one or both ends": 33,
+  "rows placed at the one printed postmile end": 14,
+  "contractor_mentioned": 266
+ },
+ "placed_rows": 4104,
+ "unplaced_rows": 25,
+ "placed_by_confidence": {
+  "approx-segment-midpoint": 2061,
+  "low-long-range-midpoint": 1734,
+  "low-mixed-prefix": 188,
+  "low-gap-endpoint-average": 97,
+  "low-one-end-only": 14,
+  "low-snapped": 10
+ },
+ "unplaced_reasons": {
+  "no postmile (yard / park-and-ride / rest area)": 19,
+  "postmile not found on Caltrans SHN layer": 6
+ },
+ "notes": [
+  "Work-order daily rows, not applications: the report has no product or quantity columns.",
+  "The Comments column is not written; only yes/no flags derived from it are kept.",
+  "Maintenance, yard and no-spray rows are flagged, not removed."
+ ]
+}
