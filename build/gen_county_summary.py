@@ -1,0 +1,373 @@
+#!/usr/bin/env python3
+"""Build the county-level summary and county boundaries used by the map's county layer.
+
+Outputs
+  data/county_summary.json          one entry per California county (all 58)
+  data/boundaries/ca_counties.geojson  (only with --boundaries) simplified county polygons
+
+Inputs
+  * The site database (Supabase, table applications), read-only. The grouped counts are
+    taken with the SQL in DB_SQL below. Pass a saved JSON result of that query with
+    --db-json FILE; otherwise, if the environment variable DATABASE_URL is set and psql
+    is installed, the script runs the query itself. Nothing is written to the database.
+  * Committed repo files: records received but not loaded (NCTD, OCWD, Sacramento County
+    DOT, Caltrans District 3 and District 11), the staged CDPR PUR 2025 summary,
+    data/operator_coverage.json and data/records_requests.json.
+
+Rules kept here: amounts stay in the unit the agency reported. Nothing is converted
+between units, and pounds of active ingredient are only shown where the source reports
+them (unit "lbs"). No number is estimated.
+
+Usage
+  python3 build/gen_county_summary.py --db-json groups.json [--boundaries census.geojson]
+"""
+import argparse, csv, json, os, re, subprocess, sys, datetime
+from collections import Counter, defaultdict
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+INC = os.path.join(ROOT, 'data', 'incoming', '2026-12')
+
+DB_SQL = """
+select county, source, (lat is not null and lon is not null) mapped, coalesce(unit,'') unit,
+       count(*) n, round(sum(coalesce(amount,0))::numeric,2) amt, min(year) y0, max(year) y1,
+       min(to_date(nullif(date,''),'MM/DD/YYYY')) d0, max(to_date(nullif(date,''),'MM/DD/YYYY')) d1,
+       round(sum(coalesce(acres,0))::numeric,1) acres
+from applications where year between 2020 and 2026
+group by 1,2,3,4 order by 1,2,3,4
+""".strip()
+
+SOURCE_LABELS = {
+    'pur': 'CDPR Pesticide Use Reports (PUR)',
+    'pur-cac-alameda': 'Alameda County Agricultural Commissioner use reports',
+    'pur-cac-stanislaus': 'Stanislaus County Agricultural Commissioner use reports',
+    'pur-cac-plumas': 'Plumas County Agricultural Commissioner use reports',
+    'facts': 'USDA Forest Service FACTS chemical treatments',
+}
+
+UNIT_WORDS = {'lbs': 'lb active ingredient', 'acres': 'acres treated'}
+
+
+def rd(path):
+    with open(path, encoding='utf-8-sig', newline='') as fh:
+        return list(csv.DictReader(fh))
+
+
+def num(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def r2(v):
+    return round(v + 0.0, 2)
+
+
+def load_db(args):
+    if args.db_json:
+        with open(args.db_json, encoding='utf-8') as fh:
+            return json.load(fh)
+    url = os.environ.get('DATABASE_URL')
+    if not url:
+        sys.exit('Need --db-json FILE (saved result of DB_SQL) or DATABASE_URL for a read-only query.')
+    out = subprocess.run(['psql', url, '-X', '-A', '-t', '-c',
+                          "select coalesce(json_agg(t), '[]'::json) from (" + DB_SQL + ") t"],
+                         check=True, capture_output=True, text=True).stdout
+    return json.loads(out)
+
+
+def add_amount(lst, unit, amount, rows):
+    for a in lst:
+        if a['unit'] == unit:
+            a['amount'] = r2(a['amount'] + amount)
+            a['rows'] += rows
+            return
+    lst.append({'unit': unit, 'amount': r2(amount), 'rows': rows})
+
+
+def build(db_rows):
+    counties = {}
+    boundaries = json.load(open(os.path.join(ROOT, 'data', 'boundaries', 'ca_counties.geojson'), encoding='utf-8'))
+    names = [f['properties']['county'] for f in boundaries['features']]
+    assert len(names) == 58, names
+    regions = {}
+    for n in names:
+        counties[n] = {'rows': 0, 'mapped': 0, 'unmapped': 0, 'sources': [], 'held': []}
+
+    # ---- database rows, grouped by county / source / mapped / unit
+    grp = defaultdict(dict)
+    for r in db_rows:
+        c = r['county']
+        if c not in counties:
+            continue
+        key = r['source']
+        s = grp[c].setdefault(key, {'id': key, 'label': SOURCE_LABELS.get(key, key), 'status': 'loaded',
+                                    'rows': 0, 'mapped': 0, 'unmapped': 0, 'y0': None, 'y1': None,
+                                    'd0': None, 'd1': None, 'amounts': [], 'acres': 0.0})
+        n = int(r['n'])
+        s['rows'] += n
+        s['mapped' if r['mapped'] else 'unmapped'] += n
+        s['y0'] = r['y0'] if s['y0'] is None else min(s['y0'], r['y0'])
+        s['y1'] = r['y1'] if s['y1'] is None else max(s['y1'], r['y1'])
+        if r.get('d0'):
+            s['d0'] = r['d0'] if s['d0'] is None else min(s['d0'], r['d0'])
+        if r.get('d1'):
+            s['d1'] = r['d1'] if s['d1'] is None else max(s['d1'], r['d1'])
+        s['acres'] += float(r.get('acres') or 0)
+        unit = r['unit']
+        if unit:
+            add_amount(s['amounts'], unit, float(r['amt'] or 0), n)
+        elif key == 'pur':
+            add_amount(s['amounts'], '(no amount reported)', 0.0, n)
+    for c, srcs in grp.items():
+        for s in srcs.values():
+            s['acres'] = round(s['acres'], 1)
+            if not s['acres']:
+                del s['acres']
+            s['amounts'].sort(key=lambda a: -a['rows'])
+            counties[c]['sources'].append(s)
+            counties[c]['rows'] += s['rows']
+            counties[c]['mapped'] += s['mapped']
+            counties[c]['unmapped'] += s['unmapped']
+
+    def held(c, item):
+        if c in counties:
+            counties[c]['held'].append(item)
+
+    # ---- NCTD (San Diego County): station use lines, product fluid ounces
+    n1 = rd(os.path.join(INC, 'nctd', 'nctd-station-use-lines-2023-2026.csv'))
+    n2 = rd(os.path.join(INC, 'nctd', 'nctd-santa-fe-station-log-2022-2026.csv'))
+    months = sorted([r['period'] for r in n1 if r['period']] + [r['report_month'] for r in n2 if r['report_month']])
+    oz = sum(num(r['amount_oz_product']) or 0 for r in n1) + sum(num(r['amount_oz_product']) or 0 for r in n2)
+    apps = sum(int(num(r['applications']) or 0) for r in n1)
+    held('San Diego', {
+        'id': 'nctd', 'label': 'North County Transit District (NCTD) contractor pesticide use',
+        'status': 'received, not loaded', 'rows': len(n1) + len(n2),
+        'rows_note': '%d station lines from monthly summary reports and %d Santa Fe Depot station log lines' % (len(n1), len(n2)),
+        'm0': months[0], 'm1': months[-1],
+        'amounts': [{'unit': 'oz product', 'amount': r2(oz), 'rows': len(n1) + len(n2)}],
+        'applications': apps,
+        'applications_note': 'applications counted on the monthly summary lines only',
+        'note': 'No coordinates in the release, so these rows cannot be dots. Amounts are fluid ounces of product as written; pounds of active ingredient are not derived.',
+        'files': 'data/incoming/2026-12/nctd/'})
+
+    # ---- OCWD: product ounces, county as written on the sheet
+    ow = rd(os.path.join(INC, 'ocwd', 'ocwd-pesticide-use-2020-2026.csv'))
+    by = defaultdict(list)
+    for r in ow:
+        by[r['county_as_written'].strip()].append(r)
+    for c, rows in by.items():
+        ds = sorted(r['application_date'] for r in rows if r['application_date'])
+        held(c, {
+            'id': 'ocwd', 'label': 'Orange County Water District monthly pesticide use records',
+            'status': 'received, not loaded', 'rows': len(rows),
+            'rows_note': 'product-amount rows whose sheet writes the county as ' + c,
+            'd0': ds[0] if ds else None, 'd1': ds[-1] if ds else None,
+            'amounts': [{'unit': 'oz product', 'amount': r2(sum(num(r['amount_oz']) or 0 for r in rows)), 'rows': len(rows)}],
+            'note': 'Basin maintenance records with no coordinates. Amounts are fluid ounces of product from the TOTAL OZ column; pounds of active ingredient are not derived.',
+            'files': 'data/incoming/2026-12/ocwd/'})
+
+    # ---- Sacramento County DOT monthly summaries
+    sd = rd(os.path.join(INC, 'sacramento-dot', 'sacramento-dot-monthly-summary-2021-2026-accepted.csv'))
+    for label, years, note in [
+        ('2026', {'2026'}, 'Monthly summary lines for January-November 2026, not yet in any CDPR release. No site, road or coordinate, so county level only. The county reports product quantity, not pounds of active ingredient.'),
+        ('2021-2025', {'2021', '2022', '2023', '2024', '2025'}, 'Already reported in CDPR PUR (PUR 2021-2024 is in the database; PUR 2025 is staged). Shown for reference only; do not add to the PUR totals.'),
+    ]:
+        rows = [r for r in sd if r['source_year_file'] in years]
+        if not rows:
+            continue
+        amts = []
+        for r in rows:
+            add_amount(amts, (r['Quantity Units'] or '').lower() + ' product', num(r['Quantity Used']) or 0, 1)
+        amts.sort(key=lambda a: -a['rows'])
+        ms = sorted(r['Month/Year'][:7] for r in rows)
+        held('Sacramento', {
+            'id': 'sacramento-dot-' + label, 'label': 'Sacramento County Department of Transportation monthly summaries, ' + label,
+            'status': 'received, not loaded', 'rows': len(rows), 'm0': ms[0], 'm1': ms[-1],
+            'amounts': amts, 'applications': sum(int(num(r['# Appl.']) or 0) for r in rows),
+            'note': note, 'files': 'data/incoming/2026-12/sacramento-dot/'})
+
+    # ---- Caltrans District 3 product lines
+    d3 = rd(os.path.join(INC, 'caltrans-d3', 'caltrans-d3-2020-2026.csv'))
+    by = defaultdict(list)
+    for r in d3:
+        by[r['county']].append(r)
+    for c, rows in by.items():
+        ys = sorted(int(r['year']) for r in rows if r['year'])
+        placed = sum(1 for r in rows if r['lat'] and r['lon'])
+        lbs_rows = [r for r in rows if r['unit'] == 'lbs']
+        held(c, {
+            'id': 'caltrans-d3', 'label': 'Caltrans District 3 roadside herbicide work orders',
+            'status': 'received, not loaded', 'rows': len(rows), 'placed': placed, 'unplaced': len(rows) - placed,
+            'y0': ys[0], 'y1': ys[-1],
+            'amounts': [{'unit': 'lbs', 'amount': r2(sum(num(r['amount']) or 0 for r in lbs_rows)), 'rows': len(lbs_rows)}],
+            'adjuvant_rows': len(rows) - len(lbs_rows),
+            'note': 'Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.',
+            'files': 'data/incoming/2026-12/caltrans-d3/'})
+
+    # ---- Caltrans District 11 work orders (no product or quantity columns)
+    d11 = rd(os.path.join(INC, 'caltrans-d11', 'caltrans-d11-work-orders-2020-2026.csv'))
+    by = defaultdict(list)
+    for r in d11:
+        by[r['county']].append(r)
+    for c, rows in by.items():
+        ys = sorted(int(r['year']) for r in rows if r['year'])
+        placed = sum(1 for r in rows if r['lat'] and r['lon'])
+        held(c, {
+            'id': 'caltrans-d11', 'label': 'Caltrans District 11 chemical control work orders',
+            'status': 'received, not loaded', 'rows': len(rows), 'placed': placed, 'unplaced': len(rows) - placed,
+            'y0': ys[0], 'y1': ys[-1], 'amounts': [],
+            'no_spray_rows': sum(1 for r in rows if r['no_spray_flag'] == 'Y'),
+            'note': 'Work-order daily rows, not application amounts: the report has no product or quantity columns. They most likely describe the same District 11 use that CDPR PUR already reports by month.',
+            'files': 'data/incoming/2026-12/caltrans-d11/'})
+
+    # ---- staged CDPR PUR 2025
+    p25 = json.load(open(os.path.join(INC, 'pur2025-statewide', 'normalize_summary.json'), encoding='utf-8'))
+    for c, v in p25.get('counties', {}).items():
+        held(c, {
+            'id': 'pur-2025', 'label': 'CDPR Pesticide Use Reports 2025 (records request #26-1234)',
+            'status': 'received, not loaded', 'rows': v['rows'], 'placed': v['with_section'],
+            'unplaced': v['rows'] - v['with_section'], 'y0': 2025, 'y1': 2025,
+            'amounts': [{'unit': 'lbs', 'amount': r2(float(v['lbs'])), 'rows': v['rows']}],
+            'note': 'Staged statewide extract, not yet loaded into the database.',
+            'files': 'data/incoming/2026-12/pur2025-statewide/'})
+    skipped25 = p25.get('skipped_counties', {})
+
+    # ---- operator naming coverage
+    oc = json.load(open(os.path.join(ROOT, 'data', 'operator_coverage.json'), encoding='utf-8'))
+    for c, v in oc.get('counties', {}).items():
+        if c in counties:
+            counties[c]['naming'] = {'apps': v['apps'], 'named': v['named'], 'pct': v['pct']}
+            if v.get('region'):
+                counties[c]['region'] = v['region']
+
+    # ---- records requests: a request is listed for a county when the county name is one of
+    # the slash-separated parts of its county field (parenthetical notes removed).
+    rr = json.load(open(os.path.join(ROOT, 'data', 'records_requests.json'), encoding='utf-8'))
+    for c in counties:
+        counties[c]['requests'] = []
+    statewide = []
+    for q in rr.get('requests', []):
+        field = q.get('county') or ''
+        parts = [re.sub(r'\(.*?\)', '', p).strip() for p in field.split('/')]
+        item = {'id': q['id'], 'agency': q['agency'], 'program': q['program'], 'status': q['status']}
+        hit = False
+        for c in counties:
+            if c in parts or any(p.startswith(c + ',') for p in parts):
+                counties[c]['requests'].append(item)
+                hit = True
+        if not hit and field.startswith('Statewide'):
+            statewide.append(item)
+
+    for c, v in counties.items():
+        v['held_rows'] = sum(h['rows'] for h in v['held'] if not h['id'].startswith('sacramento-dot-2021'))
+        if c in skipped25:
+            v['pur2025_note'] = 'PUR 2025 rows for this county were left out of the statewide extract because county data is used instead.'
+        v['sources'].sort(key=lambda s: -s['rows'])
+    out = {
+        'generated': datetime.date.today().isoformat(),
+        'about': ('County-level summary for the map\'s county layer. Per county: rows in the site database (2020-2026) '
+                  'split into rows with a map point and rows without one, by source, with amounts in the unit each source '
+                  'reports; records received but not loaded; operator-name coverage; and records requests that name the county. '
+                  'Amounts are never converted between units. Built by build/gen_county_summary.py.'),
+        'db_rows_total': sum(v['rows'] for v in counties.values()),
+        'request_status_legend': rr.get('status_legend', {}),
+        'statewide_requests': statewide,
+        'counties': counties,
+    }
+    return out
+
+
+
+def _inside(poly, x, y):
+    def ring(r):
+        c = False
+        for i in range(len(r)):
+            x1, y1 = r[i]
+            x2, y2 = r[i - 1]
+            if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+                c = not c
+        return c
+    return ring(poly[0]) and not any(ring(h) for h in poly[1:])
+
+
+def _segd(px, py, a, b):
+    dx, dy = b[0] - a[0], b[1] - a[1]
+    L = dx * dx + dy * dy
+    t = 0 if L == 0 else max(0, min(1, ((px - a[0]) * dx + (py - a[1]) * dy) / L))
+    return ((px - a[0] - t * dx) ** 2 + (py - a[1] - t * dy) ** 2) ** 0.5
+
+
+def label_point(geo):
+    """A point well inside the county (grid search for the point farthest from any edge), as [lat, lon]."""
+    polys = [geo['coordinates']] if geo['type'] == 'Polygon' else geo['coordinates']
+    best = None
+    for poly in polys:
+        xs = [q[0] for q in poly[0]]
+        ys = [q[1] for q in poly[0]]
+        n = 40
+        for i in range(n + 1):
+            for j in range(n + 1):
+                x = min(xs) + (max(xs) - min(xs)) * i / n
+                y = min(ys) + (max(ys) - min(ys)) * j / n
+                if not _inside(poly, x, y):
+                    continue
+                d = min(_segd(x, y, ring[m], ring[m - 1]) for ring in poly for m in range(len(ring)))
+                if best is None or d > best[0]:
+                    best = (d, x, y)
+    return [round(best[2], 3), round(best[1], 3)]
+
+
+def write_boundaries(src):
+    g = json.load(open(src, encoding='utf-8'))
+
+    def rnd(x):
+        if isinstance(x[0], (int, float)):
+            return [round(x[0], 3), round(x[1], 3)]
+        return [rnd(y) for y in x]
+
+    def dedupe(ring):
+        o = []
+        for p in ring:
+            if not o or o[-1] != p:
+                o.append(p)
+        if o[0] != o[-1]:
+            o.append(o[0])
+        return o
+
+    feats = []
+    for f in sorted(g['features'], key=lambda f: f['properties']['NAME']):
+        geo = f['geometry']
+        c = rnd(geo['coordinates'])
+        if geo['type'] == 'Polygon':
+            c = [dedupe(r) for r in c]
+        else:
+            c = [[dedupe(r) for r in poly] for poly in c]
+        feats.append({'type': 'Feature',
+                      'properties': {'county': f['properties']['NAME'].replace(' County', ''), 'geoid': f['properties']['GEOID']},
+                      'geometry': {'type': geo['type'], 'coordinates': c}})
+        feats[-1]['properties']['label'] = label_point(feats[-1]['geometry'])
+    out = {'type': 'FeatureCollection',
+           'source': 'U.S. Census Bureau TIGERweb, States and Counties, county boundaries for California (STATE=06), public domain. Simplified by the service (maxAllowableOffset 0.005 degrees) and rounded to 3 decimals. Each county carries a label point [lat, lon] inside it for the county layer.',
+           'features': feats}
+    with open(os.path.join(ROOT, 'data', 'boundaries', 'ca_counties.geojson'), 'w', encoding='utf-8') as fh:
+        json.dump(out, fh, separators=(',', ':'))
+        fh.write('\n')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--db-json')
+    ap.add_argument('--boundaries', help='Census TIGERweb CA counties GeoJSON to simplify into data/boundaries/')
+    a = ap.parse_args()
+    if a.boundaries:
+        write_boundaries(a.boundaries)
+    out = build(load_db(a))
+    with open(os.path.join(ROOT, 'data', 'county_summary.json'), 'w', encoding='utf-8') as fh:
+        json.dump(out, fh, indent=1, ensure_ascii=False)
+        fh.write('\n')
+    print('counties', len(out['counties']), 'db rows', out['db_rows_total'])
+
+
+if __name__ == '__main__':
+    main()

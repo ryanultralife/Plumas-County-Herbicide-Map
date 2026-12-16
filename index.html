@@ -40,6 +40,7 @@ svg{max-width:100%;height:auto;display:block}
 table{border-collapse:collapse;width:100%;font-size:12.5px}
 th,td{border:1px solid #dcdcdc;padding:5px 7px;text-align:right}th{background:#2E5E3A;color:#fff}
 td:first-child,th:first-child{text-align:left}tr.tot td{font-weight:bold;background:#eef3ee}
+.ctyclose{position:absolute;right:6px;top:4px;border:0;background:transparent;font-size:22px;line-height:22px;cursor:pointer;color:#444}
 .legend{background:#fff;padding:8px 10px;border-radius:6px;box-shadow:0 1px 5px rgba(0,0,0,.4);font:13px Arial;line-height:1.5}
 .leaflet-control-layers{max-height:calc(100vh - 170px);overflow-y:auto}
 #mapStat{cursor:pointer}#mapStat .msfull{display:none}#mapStat.msopen .msfull{display:inline}@media (hover:hover){#mapStat:hover .msfull{display:inline}}#mapStat .msi{font-weight:bold;color:#2E5E3A}#mapStat .msi::before{content:"▸"}.leaflet-control-layers{position:relative}.lyr-collapse{display:none;position:absolute;top:2px;right:6px;cursor:pointer;color:#2E5E3A;font-weight:bold;font-size:15px;line-height:1;padding:1px 3px;z-index:1000}.leaflet-control-layers-expanded .lyr-collapse{display:block}
@@ -1433,6 +1434,164 @@ function buildMap(){
       });
     });
   }, true);
+  /* County layer: every California county shaded by how many of its records have no map point, so use that the
+     dot map cannot place still shows. A click on a county (where no dot is hit) opens a panel with the county's
+     sources, row counts, date ranges and amounts in the units each source reports. Amounts are never converted
+     between units. Polygons sit in their own pane under the dots and use an SVG renderer, never the default canvas,
+     which would stack a second full-map canvas over the dots and swallow their clicks.
+     Data: data/county_summary.json (build/gen_county_summary.py) and data/boundaries/ca_counties.geojson. */
+  map.createPane('counties'); map.getPane('counties').style.zIndex=430;   /* above the dot canvas (overlayPane 400) so the shading shows through; the pane ignores the pointer, so dot clicks still land */ map.getPane('counties').style.pointerEvents='none';
+  var loadCountySummary=_jsonOnce('data/county_summary.json'), loadCountyShapes=_jsonOnce('data/boundaries/ca_counties.geojson');
+  var COUNTY_GROUP=null, COUNTY_SHAPES=null, countyLegend=null;
+  var COUNTY_COLORS=['#f7fcf5','#d9f0d3','#a8ddb5','#5ab4ac','#2b8cbe','#08589e'];
+  function ctyBreaks(vals){
+    var v=vals.filter(function(x){return x>0;}).sort(function(a,b){return a-b;}), b=[];
+    if(!v.length) return b;
+    for(var i=1;i<COUNTY_COLORS.length;i++){ var q=v[Math.min(v.length-1,Math.floor(v.length*i/COUNTY_COLORS.length))]; if(!b.length||q>b[b.length-1]) b.push(q); }
+    return b;
+  }
+  function ctyColor(x,b){ if(!(x>0)) return '#eeeeee'; var i=0; while(i<b.length-1&&x>=b[i]) i++; return COUNTY_COLORS[Math.min(i,COUNTY_COLORS.length-1)]; }
+  function ctyNotShown(c){ return (c.unmapped||0)+(c.held_rows||0); }
+  var ctyN=function(v){return (+v||0).toLocaleString('en-US');};
+  var ctyA=function(v){return (+v||0).toLocaleString('en-US',{maximumFractionDigits:2});};
+  function ctyUnit(u){
+    if(u==='lbs') return 'lb active ingredient'; if(u==='acres') return 'acres treated';
+    var m=/^(.*) product$/.exec(u); if(!m) return u;
+    var base={'oz':'fl oz','ounce':'oz','gallon':'gal','quart':'qt','pint':'pt'}[m[1]]||m[1];
+    return base+' of product';
+  }
+  function ctyMonth(m){ if(!m) return ''; var p=String(m).split('-'); var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']; return p.length>1?M[(+p[1])-1]+' '+p[0]:p[0]; }
+  function ctyDay(d){ if(!d) return ''; var p=String(d).split('-'); var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']; return M[(+p[1])-1]+' '+(+p[2])+', '+p[0]; }
+  function ctyWhen(s){
+    if(s.d0&&s.d1) return ctyDay(s.d0)+(s.d0!==s.d1?' &ndash; '+ctyDay(s.d1):'');
+    if(s.m0&&s.m1) return ctyMonth(s.m0)+(s.m0!==s.m1?' &ndash; '+ctyMonth(s.m1):'');
+    if(s.y0) return s.y0+(s.y1&&s.y1!==s.y0?'&ndash;'+s.y1:'')+' (years)';
+    return '';
+  }
+  function ctyAmounts(list){
+    if(!list||!list.length) return '';
+    return '<br><span style="color:#444">Amounts as reported: '+list.map(function(a){
+      return a.unit==='(no amount reported)'?ctyN(a.rows)+' rows with no amount':ctyA(a.amount)+' '+_esc(ctyUnit(a.unit))+' <span style="color:#888">('+ctyN(a.rows)+' rows)</span>';
+    }).join('; ')+'</span>';
+  }
+  function countyPopup(name,sum){
+    var c=sum.counties[name]; if(!c) return '<b>'+_esc(name)+' County</b><br>No county summary available.';
+    var h='<div style="font-size:13px;line-height:1.45"><b style="font-size:14px">'+_esc(name)+' County</b><br>';
+    h+='<b>'+ctyN(c.rows)+'</b> records in the site database (2020&ndash;2026): <b>'+ctyN(c.mapped)+'</b> drawn as dots, <b style="color:#08589e">'+ctyN(c.unmapped)+'</b> with no map point'+
+       (c.rows?' ('+(100*c.unmapped/c.rows).toFixed(1)+'%)':'')+'.';
+    if(c.unmapped) h+='<br><span style="color:#666">Records with no map point are mostly uses reported to the county without a field location (monthly summaries, structural, landscape and rights-of-way work). They are counted here.</span>';
+    if(c.sources&&c.sources.length){
+      h+='<div style="margin-top:6px"><b>Sources on the site</b>';
+      c.sources.forEach(function(s){
+        h+='<div style="margin-top:3px;border-top:1px solid #eee;padding-top:3px">'+_esc(s.label)+'<br>'+ctyN(s.rows)+' rows, '+ctyN(s.mapped)+' as dots, '+ctyN(s.unmapped)+' with no map point'+
+           (ctyWhen(s)?' &middot; '+ctyWhen(s):'')+ctyAmounts(s.amounts)+
+           (s.id==='pur-cac-alameda'?'<br><span style="color:#666">The county reports product amounts in its own units. The dot map counts pounds only where the unit is &ldquo;lbs&rdquo;, so these dots read 0 lb; the amounts above are as the county wrote them. &ldquo;Pounds&rdquo; here is the county&rsquo;s product unit, not converted.</span>':'')+
+           (s.id==='facts'?'<br><span style="color:#666">Forest Service activities record acres treated, not pounds.</span>':'')+
+           '</div>';
+      });
+      h+='</div>';
+    }
+    if(c.held&&c.held.length){
+      h+='<div style="margin-top:6px"><b>Received, not yet loaded</b>';
+      c.held.forEach(function(s){
+        h+='<div style="margin-top:3px;border-top:1px solid #eee;padding-top:3px">'+_esc(s.label)+'<br>'+ctyN(s.rows)+' rows'+
+           (s.placed!=null?' ('+ctyN(s.placed)+' with a location, '+ctyN(s.unplaced)+' without)':'')+
+           (ctyWhen(s)?' &middot; '+ctyWhen(s):'')+
+           (s.applications!=null?' &middot; '+ctyN(s.applications)+' applications reported':'')+
+           ctyAmounts(s.amounts)+(s.adjuvant_rows?'<br><span style="color:#666">'+ctyN(s.adjuvant_rows)+' adjuvant or spreader lines carry no active ingredient and no amount.</span>':'')+
+           (s.note?'<br><span style="color:#666">'+_esc(s.note)+'</span>':'')+'</div>';
+      });
+      h+='</div>';
+    }
+    if(c.pur2025_note) h+='<div style="margin-top:4px;color:#666">'+_esc(c.pur2025_note)+'</div>';
+    if(c.naming) h+='<div style="margin-top:6px"><b>Operator names:</b> '+ctyN(c.naming.named)+' of '+ctyN(c.naming.apps)+' mapped applications have a named operator ('+c.naming.pct+'%).</div>';
+    if(c.requests&&c.requests.length){
+      var L=sum.request_status_legend||{};
+      h+='<details style="margin-top:6px"><summary><b>Records requests naming this county ('+c.requests.length+')</b></summary><ul style="margin:4px 0 0 16px;padding:0">'+
+        c.requests.map(function(q){return '<li>'+_esc(q.agency)+' &mdash; '+_esc(q.program)+': <b>'+_esc(q.status)+'</b>'+(L[q.status]?' <span style="color:#888">('+_esc(L[q.status])+')</span>':'')+'</li>';}).join('')+'</ul></details>';
+    }
+    h+='<div style="margin-top:6px;font-size:11px;color:#666">County summary generated '+_esc(sum.generated)+' from the site database and records held in the public repo (<code>data/county_summary.json</code>). Boundaries: U.S. Census Bureau.</div></div>';
+    return h;
+  }
+  function ctyRing(geom,ll){
+    var x=ll.lng, y=ll.lat, inside=false;
+    for(var i=0,j=geom.length-1;i<geom.length;j=i++){
+      var xi=geom[i][0], yi=geom[i][1], xj=geom[j][0], yj=geom[j][1];
+      if(((yi>y)!==(yj>y)) && (x<(xj-xi)*(y-yi)/(yj-yi)+xi)) inside=!inside;
+    }
+    return inside;
+  }
+  function ctyInPoly(poly,ll){ if(!poly.length||!ctyRing(poly[0],ll)) return false; for(var k=1;k<poly.length;k++) if(ctyRing(poly[k],ll)) return false; return true; }
+  function countyAt(ll){
+    if(!COUNTY_SHAPES) return null;
+    for(var i=0;i<COUNTY_SHAPES.features.length;i++){
+      var f=COUNTY_SHAPES.features[i], g=f.geometry;
+      if(g.type==='Polygon'){ if(ctyInPoly(g.coordinates,ll)) return f.properties.county; }
+      else { for(var k=0;k<g.coordinates.length;k++) if(ctyInPoly(g.coordinates[k],ll)) return f.properties.county; }
+    }
+    return null;
+  }
+  function countyLayerOn(){ return !!(COUNTY_GROUP&&map.hasLayer(COUNTY_GROUP)); }
+  function openCountyAt(ll, name){
+    if(!countyLayerOn()) return false;
+    name=name||countyAt(ll); if(!name) return false;
+    loadCountySummary().then(function(sum){
+      if(!sum) return;
+      map.closePopup();
+      var el=countyPanel();
+      el.innerHTML='<button type="button" class="ctyclose" aria-label="Close county panel" title="Close">&times;</button>'+countyPopup(name,sum);
+      el.style.display='block'; el.scrollTop=0;
+      el.querySelector('.ctyclose').addEventListener('click',function(){ el.style.display='none'; });
+    });
+    return true;
+  }
+  var COUNTY_PANEL=null;
+  function countyPanel(){
+    if(COUNTY_PANEL) return COUNTY_PANEL;
+    var d=L.DomUtil.create('div','legend',map.getContainer()); d.id='countyPanel';
+    d.style.cssText='display:none;position:absolute;left:10px;top:48px;z-index:1200;width:min(380px,calc(100% - 70px));max-height:calc(100% - 70px);overflow:auto;box-sizing:border-box;padding:10px 30px 10px 12px';
+    L.DomEvent.disableClickPropagation(d); L.DomEvent.disableScrollPropagation(d);
+    COUNTY_PANEL=d; return d;
+  }
+  function closeCountyPanel(){ if(COUNTY_PANEL) COUNTY_PANEL.style.display='none'; }
+  window.openCountyAt=openCountyAt; window.countyLayerOn=countyLayerOn;
+  reg('&#9638; Counties &mdash; records not shown as dots', function(g){
+    COUNTY_GROUP=g;
+    Promise.all([loadCountyShapes(),loadCountySummary()]).then(function(r){
+      var shapes=r[0], sum=r[1]; if(!shapes||!sum||!map.hasLayer(g)) return;
+      COUNTY_SHAPES=shapes; g.clearLayers();
+      var breaks=ctyBreaks(Object.keys(sum.counties).map(function(k){return ctyNotShown(sum.counties[k]);}));
+      g._breaks=breaks;
+      L.geoJSON(shapes,{pane:'counties',renderer:L.svg({pane:'counties'}),interactive:false,
+        style:function(f){var c=sum.counties[f.properties.county]||{};return {color:'#ffffff',weight:1,opacity:.9,fillColor:ctyColor(ctyNotShown(c),breaks),fillOpacity:.38};}}).addTo(g);
+      if(!countyLegend){
+        countyLegend=L.control({position:'bottomleft'});
+        countyLegend.onAdd=function(){
+          var d=L.DomUtil.create('div','legend'); var h='<b>Counties</b><br><span style="font-size:11px">Records with no map point,<br>plus records received but not loaded</span><br>';
+          if(!breaks.length) h+='<i style="background:#eeeeee"></i> none<br>';
+          else {
+            h+='<i style="background:'+COUNTY_COLORS[0]+'"></i> under '+ctyN(breaks[0])+'<br>';
+            for(var i=1;i<breaks.length;i++) h+='<i style="background:'+COUNTY_COLORS[Math.min(i,COUNTY_COLORS.length-1)]+'"></i> '+ctyN(breaks[i-1])+' &ndash; '+ctyN(breaks[i]-1)+'<br>';
+            h+='<i style="background:'+COUNTY_COLORS[Math.min(breaks.length,COUNTY_COLORS.length-1)]+'"></i> '+ctyN(breaks[breaks.length-1])+' and up<br>';
+          }
+          h+='<span style="font-size:11px;color:#666">Click a county button (+) for<br>sources, row counts and amounts.</span>';
+          d.innerHTML=h; L.DomEvent.disableClickPropagation(d); return d;
+        };
+      }
+      countyLegend.addTo(map);
+      /* A small county button at a point inside each county. Dots cover most of the map at statewide zoom, and a
+         dot click keeps opening the dot, so the button is the reliable way to open a county panel. */
+      shapes.features.forEach(function(f){
+        var nm=f.properties.county, lp=f.properties.label; if(!lp) return;
+        var c=sum.counties[nm]||{};
+        L.marker(lp,{title:nm+' County: '+ctyN(ctyNotShown(c))+' records not shown as dots. Click for the county panel.',
+            icon:L.divIcon({className:'ctybtn',html:'<div style="width:14px;height:14px;border-radius:3px;border:2px solid #08306b;background:rgba(255,255,255,.85);color:#08306b;font:bold 11px/12px Arial;text-align:center;box-sizing:border-box">+</div>',iconSize:[14,14],iconAnchor:[7,7]})})
+          .on('click',function(e){ if(e.originalEvent) L.DomEvent.stopPropagation(e.originalEvent); openCountyAt(L.latLng(lp[0],lp[1]), nm); })
+          .addTo(g);
+      });
+    });
+  }, false);
+  map.on('overlayremove',function(e){ if(e.layer===COUNTY_GROUP){ if(countyLegend) countyLegend.remove(); closeCountyPanel(); } });
   hydro.addTo(map);   /* streams & waterways always on (under the dots); intentionally NOT a toggle in the layer control */
   OVERLAYS=overlays; loadContacts(); loadOwnership();
   function ensure(g){if(g&&g._builder&&!g._built){g._builder(g);g._built=true;}}
@@ -1445,7 +1604,7 @@ function buildMap(){
      scheduled exactly that rebuild: the bubble popped up and then vanished ~300ms later.
      Hold the LOD rebuild while a popup is open, cancel one already queued, and catch up
      once the popup closes. */
-  map.on('popupopen',function(){ _popupOpen=true; clearTimeout(_mvT); });
+  map.on('popupopen',function(){ _popupOpen=true; clearTimeout(_mvT); if(typeof closeCountyPanel==='function') closeCountyPanel(); });
   map.on('popupclose',function(){ _popupOpen=false; if(mapCells().length>THIN_LIMIT) scheduleLOD(); });
   map.on('moveend',function(){
     if(_progView){ _progView=false; return; }   /* our own scope-change fit already rebuilt at the final zoom - skip the redundant clear+rebuild that flashed the dots out */
@@ -1479,6 +1638,7 @@ function buildMap(){
     if(tapBlocked(e.originalEvent&&e.originalEvent.target)) return;
     var hit=nearestDrawn(e.containerPoint);
     if(hit) openDrawn(hit);
+    else if(typeof openCountyAt==='function') openCountyAt(e.latlng);   /* county layer on: a click away from any dot opens the county panel */
   });
   (function(){
     var start=null, el=map.getContainer();
@@ -1494,7 +1654,7 @@ function buildMap(){
       if(tapBlocked(ev.target)) return;
       var rect=el.getBoundingClientRect();
       var cp=L.point(t.clientX-rect.left, t.clientY-rect.top);
-      setTimeout(function(){ if(_popupOpen) return; var hit=nearestDrawn(cp); if(hit) openDrawn(hit); },450);
+      setTimeout(function(){ if(_popupOpen) return; var hit=nearestDrawn(cp); if(hit) openDrawn(hit); else if(typeof openCountyAt==='function') openCountyAt(map.containerPointToLatLng(cp)); },450);
     },{passive:true});
   })();
   /* Rolled up to the tap/hover icon by default so it stays out of the way; expands on
