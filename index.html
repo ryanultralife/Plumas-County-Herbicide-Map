@@ -35,6 +35,8 @@
 .kpi{flex:1 1 44%;background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);padding:12px}
 .kpi .n{font-size:22px;font-weight:bold;color:#bd0026}.kpi .l{font-size:12px;color:#555}
 svg{max-width:100%;height:auto;display:block}
+/* ...but not Leaflet vector panes: a pane has no width, so max-width:100% collapses the map SVG to 0 (Leaflet only exempts its own overlay pane) */
+.leaflet-pane>svg{max-width:none!important;max-height:none!important}
 table{border-collapse:collapse;width:100%;font-size:12.5px}
 th,td{border:1px solid #dcdcdc;padding:5px 7px;text-align:right}th{background:#2E5E3A;color:#fff}
 td:first-child,th:first-child{text-align:left}tr.tot td{font-weight:bold;background:#eef3ee}
@@ -1390,6 +1392,34 @@ function buildMap(){
             '<b>'+tot.toLocaleString()+'</b> state test results between them, 2019&ndash;2026. '+(anyHerb?'':'<b>None was ever tested for any herbicide.</b>')+
             '<ul style="margin:6px 0 0 16px;padding:0;max-height:180px;overflow:auto">'+rows+'</ul>'+SRC,{maxWidth:340}).addTo(g);
       });
+    });
+  }, true);
+  /* Announced spraying outside California's use reports: BLM Carson City District's 2026-10-20 release of aerial
+     pre-emergent herbicide on 18,600 acres of BLM land in the 2026 Bug Fire burn scar north of Reno (the fire began
+     in Lassen County, CA). BLM has not published the treatment boundary, so this draws the whole NIFC fire perimeter
+     and says so. The outline sits in its own non-interactive pane (an SVG renderer, never the default canvas, which
+     would stack a second full-map canvas over the dots and swallow their clicks); the popup lives on a DOM marker.
+     Data: data/nevada/bug_fire_2026.json (build/gen_nv_bug_fire.py). */
+  map.createPane('burnscar'); map.getPane('burnscar').style.zIndex=360; map.getPane('burnscar').style.pointerEvents='none';
+  var loadBugFire=_jsonOnce('data/nevada/bug_fire_2026.json'), burnSvg=L.svg({pane:'burnscar'});
+  reg('&#9640; Announced spraying &mdash; Bug Fire burn scar (BLM, Nevada)', function(g){
+    loadBugFire().then(function(d){
+      if(!d||!d.geometry||!map.hasLayer(g)) return;
+      g.clearLayers();
+      var f=d.fire, t=d.treatment, n=function(v){return (+v||0).toLocaleString();};
+      L.geoJSON(d.geometry,{pane:'burnscar',renderer:burnSvg,interactive:false,
+        style:{color:'#8e24aa',weight:2,dashArray:'6 4',opacity:.95,fillColor:'#8e24aa',fillOpacity:.1}}).addTo(g);
+      var html='<b>'+_esc(f.name)+' burn scar (2026): aerial herbicide announced</b><br>'+
+        '<span style="color:#666">'+_esc(t.agency)+', '+_esc(t.announced)+'</span><br><br>'+
+        '<b>'+n(t.acres)+' acres</b> of '+_esc(t.land)+': '+_esc(t.areas.join(', '))+'.<br>'+
+        'Method: '+_esc(t.method)+', '+_esc(t.product)+', targeting '+_esc(t.targets.join(' and '))+'.<br>'+
+        'BLM: '+_esc(t.excluded)+'.<br><br>'+
+        '<b>The outline is the whole fire perimeter</b> ('+n(f.perimeter_acres)+' acres; '+n(f.acres_in_nevada)+' in Nevada, '+n(f.acres_in_california)+' in California). '+
+        'BLM has not published the sprayed boundary, and no record we hold confirms when, or whether, the application took place.<br>'+
+        '<span style="color:#666">Federal land in Nevada is outside California&rsquo;s pesticide-use reports, so this is not counted in the map&rsquo;s totals. The fire began in '+_esc(f.origin)+'.</span><br>'+
+        '<span style="font-size:11px;color:#666">Sources: <a href="'+_esc(t.source_url)+'" target="_blank" rel="noopener">BLM news release</a>, '+_esc(t.announced)+'; fire perimeter from NIFC WFIGS ('+_esc(f.id)+', perimeter of '+_esc(f.perimeter_date)+').</span>';
+      L.marker(d.label,{icon:L.divIcon({className:'wqicon',html:'<div style="font-size:20px;line-height:18px;text-align:center;color:#8e24aa;text-shadow:0 0 2px #fff,0 0 3px #fff,0 0 4px #fff">&#9640;</div>',iconSize:[20,20],iconAnchor:[10,10]}),title:'Bug Fire burn scar: aerial herbicide announced (BLM)'})
+        .bindPopup(html,{maxWidth:330}).addTo(g);
     });
   }, true);
   hydro.addTo(map);   /* streams & waterways always on (under the dots); intentionally NOT a toggle in the layer control */

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "about": "Public-records paper trail for SprayMap California. One row per request to a public agency: what we asked, when, what came back, and whether it is on the site yet. Agencies are named at office level; individual staff are not published. Dates are day-precise where confirmed from the spraymapca inbox, month-precise (YYYY-MM) where reconstructed. 'sent'/'acknowledged' rows with no reply after 30 days are shown as follow-up due. Maintained by the monthly data-asks task; humans commit.",
   "status_legend": {
     "drafted": "letter written, not yet sent",
@@ -3008,6 +3008,20 @@
       "outcome": null,
       "effect": null,
       "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-1838). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w4/33-ladwp-eastern-sierra-herbicide-portal.txt. Official channel: https://ladwpcpra-ca.nextrequest.com/requests/new — department \"Los Angeles Department of Water and Power\". LADWP takes California Public Records Act requests through its NextRequest portal (https://www.ladwp.com/cpra). LADWP's 2024 LORP annual report records triclopyr (Garlon 4 Ultra) applications to saltcedar stumps. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [tracker 2026-12-07 afternoon] 2026-12-07 (about 10:32 AM PT): the portal notified us that request #26-1838 has been published and is now available for public view. No records produced yet. [sweep 2026-12-11 afternoon] 2026-12-11 (about 1:20 PM PT): the portal posted a notice taking an additional fourteen-day extension under Gov. Code section 7922.535 and saying LADWP expects to make a determination by December 28, 2026. Status sent -> acknowledged. No reply needed."
+    },
+    {
+      "id": "blm-nv-bug-fire-foia",
+      "agency": "Bureau of Land Management, Nevada State Office (Carson City District)",
+      "county": "Washoe, NV / Lassen, CA (Bug Fire burn scar)",
+      "program": "Bug Fire (2026) post-fire herbicide treatment: decision record, treatment maps, products, application records (FOIA)",
+      "channel": "FOIA portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[tracker 2026-12-16] Portal-ready copy prepared: records-requests/outbox/2026-12-16-nevada/01-blm-nv-bug-fire-foia-portal.txt. BLM's 2026-10-20 release announced aerial pre-emergent herbicide on 18,600 acres inside the 2026 Bug Fire boundary but named no product and published no treatment boundary; the map draws the whole NIFC perimeter until these records arrive (data/nevada/bug_fire_2026.json). Not a duplicate of blm-ca-foia / blm-ca-statewide-foia, which cover BLM California."
     }
   ]
 }
