@@ -1394,32 +1394,41 @@ function buildMap(){
       });
     });
   }, true);
-  /* Announced spraying outside California's use reports: BLM Carson City District's 2026-10-20 release of aerial
-     pre-emergent herbicide on 18,600 acres of BLM land in the 2026 Bug Fire burn scar north of Reno (the fire began
-     in Lassen County, CA). BLM has not published the treatment boundary, so this draws the whole NIFC fire perimeter
-     and says so. The outline sits in its own non-interactive pane (an SVG renderer, never the default canvas, which
-     would stack a second full-map canvas over the dots and swallow their clicks); the popup lives on a DOM marker.
-     Data: data/nevada/bug_fire_2026.json (build/gen_nv_bug_fire.py). */
+  /* Herbicide plans on 2026 burn scars north of Reno, outside California's use reports. Each fire carries a status for how
+     solid the herbicide claim is: announced (the land agency's own release: Bug Fire, BLM 2026-10-20), reported (a news
+     account, no agency document: Hawk Fire, NDOW indaziflam) or no_decision (an advocacy group's account only: Bull Fire).
+     No agency has published a treatment boundary, so each outline is the whole NIFC fire perimeter and the popup says so.
+     Outlines sit in their own non-interactive pane (an SVG renderer, never the default canvas, which would stack a second
+     full-map canvas over the dots and swallow their clicks); popups live on DOM markers.
+     Data: data/nevada/burn_scars_2026.json (build/gen_nv_burn_scars.py). */
   map.createPane('burnscar'); map.getPane('burnscar').style.zIndex=360; map.getPane('burnscar').style.pointerEvents='none';
-  var loadBugFire=_jsonOnce('data/nevada/bug_fire_2026.json'), burnSvg=L.svg({pane:'burnscar'});
-  reg('&#9640; Announced spraying &mdash; Bug Fire burn scar (BLM, Nevada)', function(g){
-    loadBugFire().then(function(d){
-      if(!d||!d.geometry||!map.hasLayer(g)) return;
+  var loadBurnScars=_jsonOnce('data/nevada/burn_scars_2026.json'), burnSvg=L.svg({pane:'burnscar'});
+  var BURN_STYLE={announced:{col:'#8e24aa',dash:'6 4',fill:.1,word:'Announced by the land agency'},
+    reported:{col:'#e65100',dash:'3 4',fill:.08,word:'Reported in the news; no agency document seen'},
+    no_decision:{col:'#616161',dash:'1 4',fill:.05,word:'No herbicide decision reported'}};
+  reg('&#9640; Herbicide plans &mdash; Nevada burn scars (2026)', function(g){
+    loadBurnScars().then(function(d){
+      if(!d||!d.fires||!map.hasLayer(g)) return;
       g.clearLayers();
-      var f=d.fire, t=d.treatment, n=function(v){return (+v||0).toLocaleString();};
-      L.geoJSON(d.geometry,{pane:'burnscar',renderer:burnSvg,interactive:false,
-        style:{color:'#8e24aa',weight:2,dashArray:'6 4',opacity:.95,fillColor:'#8e24aa',fillOpacity:.1}}).addTo(g);
-      var html='<b>'+_esc(f.name)+' burn scar (2026): aerial herbicide announced</b><br>'+
-        '<span style="color:#666">'+_esc(t.agency)+', '+_esc(t.announced)+'</span><br><br>'+
-        '<b>'+n(t.acres)+' acres</b> of '+_esc(t.land)+': '+_esc(t.areas.join(', '))+'.<br>'+
-        'Method: '+_esc(t.method)+', '+_esc(t.product)+', targeting '+_esc(t.targets.join(' and '))+'.<br>'+
-        'BLM: '+_esc(t.excluded)+'.<br><br>'+
-        '<b>The outline is the whole fire perimeter</b> ('+n(f.perimeter_acres)+' acres; '+n(f.acres_in_nevada)+' in Nevada, '+n(f.acres_in_california)+' in California). '+
-        'BLM has not published the sprayed boundary, and no record we hold confirms when, or whether, the application took place.<br>'+
-        '<span style="color:#666">Federal land in Nevada is outside California&rsquo;s pesticide-use reports, so this is not counted in the map&rsquo;s totals. The fire began in '+_esc(f.origin)+'.</span><br>'+
-        '<span style="font-size:11px;color:#666">Sources: <a href="'+_esc(t.source_url)+'" target="_blank" rel="noopener">BLM news release</a>, '+_esc(t.announced)+'; fire perimeter from NIFC WFIGS ('+_esc(f.id)+', perimeter of '+_esc(f.perimeter_date)+').</span>';
-      L.marker(d.label,{icon:L.divIcon({className:'wqicon',html:'<div style="font-size:20px;line-height:18px;text-align:center;color:#8e24aa;text-shadow:0 0 2px #fff,0 0 3px #fff,0 0 4px #fff">&#9640;</div>',iconSize:[20,20],iconAnchor:[10,10]}),title:'Bug Fire burn scar: aerial herbicide announced (BLM)'})
-        .bindPopup(html,{maxWidth:330}).addTo(g);
+      var n=function(v){return (+v||0).toLocaleString();};
+      d.fires.forEach(function(f){
+        var st=BURN_STYLE[f.status]||BURN_STYLE.no_decision, pl=f.plan||{}, pe=f.perimeter||{};
+        L.geoJSON(f.geometry,{pane:'burnscar',renderer:burnSvg,interactive:false,
+          style:{color:st.col,weight:2,dashArray:st.dash,opacity:.95,fillColor:st.col,fillOpacity:st.fill}}).addTo(g);
+        var facts=[pl.acres?'<b>'+n(pl.acres)+' acres</b>':'',pl.where?_esc(pl.where):'',pl.method?'Method: '+_esc(pl.method):'',
+          pl.product?'Product: '+_esc(pl.product):'',pl.targets?'Targets: '+_esc(pl.targets):''].filter(Boolean);
+        var html='<b>'+_esc(f.name)+' burn scar (2026): '+_esc(f.headline)+'</b><br>'+
+          '<span style="color:'+st.col+';font-weight:bold">'+st.word+'.</span><br><span style="color:#666">'+_esc(pl.agency)+(pl.date?', '+_esc(pl.date):'')+'</span><br><br>'+
+          (facts.length?facts.join('.<br>')+'.<br>':'')+
+          (pl.notes||[]).map(function(t){return _esc(t);}).join('<br>')+'<br><br>'+
+          '<b>The outline is the whole fire perimeter</b> ('+n(pe.acres)+' acres'+(pe.acres_in_california?'; '+n(pe.acres_in_nevada)+' in Nevada, '+n(pe.acres_in_california)+' in California':'')+'). '+
+          'No treatment boundary has been published, and no record we hold confirms when, or whether, herbicide was applied.<br>'+
+          '<span style="color:#666">Outside California&rsquo;s pesticide-use reports, so not counted in the map&rsquo;s totals. The fire began in '+_esc(pe.origin)+' on '+_esc(pe.discovered)+'.</span><br>'+
+          '<span style="font-size:11px;color:#666">Sources: '+(f.sources||[]).map(function(s){return '<a href="'+_esc(s.url)+'" target="_blank" rel="noopener">'+_esc(s.label)+'</a>, '+_esc(s.date);}).join('; ')+
+          '; fire perimeter from NIFC WFIGS ('+_esc(f.id)+', perimeter of '+_esc(pe.date)+').</span>';
+        L.marker(f.label,{icon:L.divIcon({className:'wqicon',html:'<div style="font-size:20px;line-height:18px;text-align:center;color:'+st.col+';text-shadow:0 0 2px #fff,0 0 3px #fff,0 0 4px #fff">&#9640;</div>',iconSize:[20,20],iconAnchor:[10,10]}),title:f.name+' burn scar: '+f.headline})
+          .bindPopup(html,{maxWidth:330}).addTo(g);
+      });
     });
   }, true);
   hydro.addTo(map);   /* streams & waterways always on (under the dots); intentionally NOT a toggle in the layer control */
