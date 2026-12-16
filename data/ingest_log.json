@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-15",
   "about": "One row per data load that changed what the public site shows, newest first. Feeds the 'new data' bubble on the map (index.html loadIngestLog). Append with build/log_ingest.py after every load; 'date' is the day the data went live on the site. Numbers come from the load itself or the records-request tracker, never estimates. Started 2026-09-23 with that week's loads only; earlier loads are in git history and data/records_requests.json.",
   "kinds": {
     "applications": "New pesticide-use rows on the map",
@@ -8,6 +8,33 @@
     "fix": "A correction or filled-in field on rows already on the map"
   },
   "loads": [
+    {
+      "date": "2026-12-15",
+      "counties": [
+        "Amador",
+        "Calaveras",
+        "Colusa",
+        "El Dorado",
+        "Humboldt",
+        "Mendocino",
+        "Placer",
+        "Sacramento",
+        "San Bernardino",
+        "San Diego",
+        "Santa Clara",
+        "Shasta",
+        "Sierra",
+        "Solano",
+        "Sutter",
+        "Tuolumne",
+        "Ventura",
+        "Yuba"
+      ],
+      "kind": "names",
+      "source": "County Agricultural Commissioner permit rosters (records replies, Dec 2026)",
+      "summary": "Operator names for 8,992 more operator IDs from 18 county permit rosters received in December, matched on the 7-digit permit number within each county's own rows (Mendocino also on 6-digit permits after checking the PUR owner-ID format); 639 names already on file were refreshed from the permit's home-county roster. Statewide, mapped applications with a named operator went from 87.6% to 91.5% (15,291,036 of 16,719,586). Biggest gains: Ventura 4.3% to 67.1%, Solano 22.1% to 99.8%, Humboldt 4.0% to 99.9%, Amador 3.2% to 98.8%, Shasta 32.1% to 93.1%, Yuba 36.2% to 99.5%, Tuolumne 0% to 80.3%. Roster IDs that are not 7 characters (most of Sonoma's and Santa Clara's) are held until their owner-ID format is checked; two Mendocino permits stay withheld.",
+      "rows": 8992
+    },
     {
       "date": "2026-12-04",
       "counties": [
