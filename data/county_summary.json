@@ -1,0 +1,6063 @@
+{
+ "generated": "2026-12-15",
+ "about": "County-level summary for the map's county layer. Per county: rows in the site database (2020-2026) split into rows with a map point and rows without one, by source, with amounts in the unit each source reports; records received but not loaded; operator-name coverage; and records requests that name the county. Amounts are never converted between units. Built by build/gen_county_summary.py.",
+ "db_rows_total": 20275895,
+ "request_status_legend": {
+  "drafted": "letter written, not yet sent",
+  "sent": "request delivered to the agency, no substantive reply yet",
+  "acknowledged": "agency confirmed receipt / assigned a reference",
+  "awaiting_us": "the agency needs something from us (form, portal, clarification)",
+  "delivered": "records received, not yet on the site",
+  "ingested": "records received AND loaded into the site",
+  "refused": "agency declined or produced nothing",
+  "self_serve": "no request needed - agency publishes the data",
+  "published": "state published the data; no request needed"
+ },
+ "statewide_requests": [
+  {
+   "id": "dpr-gwpp-wellkit",
+   "agency": "CA Dept of Pesticide Regulation - Groundwater Protection Program",
+   "program": "Well Kit sampling project - analyte list and well inventory",
+   "status": "delivered"
+  },
+  {
+   "id": "usfs-r5-pesticide-use-2023-2026",
+   "agency": "USDA Forest Service, Pacific Southwest Region (R5) - FOIA Service Center",
+   "program": "Pesticide-Use Proposals (FS-2100-2), annual pesticide-use reports (FSM 2150 / FSH 2109.14) and FACTS chemical-treatment records, FY2023-FY2026",
+   "status": "acknowledged"
+  },
+  {
+   "id": "dpr-pur-2023",
+   "agency": "CA Dept of Pesticide Regulation (DPR)",
+   "program": "PUR year 2023",
+   "status": "ingested"
+  },
+  {
+   "id": "dpr-pur-2024",
+   "agency": "CA Dept of Pesticide Regulation (DPR)",
+   "program": "PUR year 2024",
+   "status": "ingested"
+  },
+  {
+   "id": "dpr-pur-2024-2025",
+   "agency": "CA Dept of Pesticide Regulation (DPR)",
+   "program": "PUR years 2025 and 2026-to-date (pre-publication extract)",
+   "status": "delivered"
+  },
+  {
+   "id": "blm-ca-statewide-foia",
+   "agency": "Bureau of Land Management, California State Office (all other California field offices)",
+   "program": "Pesticide Use Proposals, Pesticide Application Records and NISIMS treatment data for all other BLM California field offices, 2020-present (FOIA add-on)",
+   "status": "acknowledged"
+  },
+  {
+   "id": "calfire-state-forests-herbicide",
+   "agency": "CAL FIRE - Demonstration State Forests (via CAL FIRE Records Center)",
+   "program": "Herbicide treatment records for the Demonstration State Forests (Jackson, Mountain Home, LaTour, Boggs Mountain, Soquel and others), 2020-present",
+   "status": "acknowledged"
+  },
+  {
+   "id": "nps-pups-datastore",
+   "agency": "National Park Service - Pesticide Use Proposal System (PUPS) public data package",
+   "program": "Pesticide Use Proposals and actual-use records, all NPS units, 1997-2026 (public download)",
+   "status": "self_serve"
+  }
+ ],
+ "counties": {
+  "Alameda": {
+   "rows": 145604,
+   "mapped": 54632,
+   "unmapped": 90972,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 129775,
+     "mapped": 38808,
+     "unmapped": 90967,
+     "y0": 2020,
+     "y1": 2023,
+     "d0": "2020-01-01",
+     "d1": "2023-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1040191.44,
+       "rows": 129775
+      }
+     ],
+     "acres": 236419.0
+    },
+    {
+     "id": "pur-cac-alameda",
+     "label": "Alameda County Agricultural Commissioner use reports",
+     "status": "loaded",
+     "rows": 15829,
+     "mapped": 15824,
+     "unmapped": 5,
+     "y0": 2024,
+     "y1": 2026,
+     "d0": "2024-01-01",
+     "d1": "2026-07-31",
+     "amounts": [
+      {
+       "unit": "Ounce",
+       "amount": 1224313.92,
+       "rows": 5767
+      },
+      {
+       "unit": "Gallon",
+       "amount": 12910.34,
+       "rows": 3584
+      },
+      {
+       "unit": "Milliliters",
+       "amount": 1349418.2,
+       "rows": 3461
+      },
+      {
+       "unit": "Pounds",
+       "amount": 85999.76,
+       "rows": 1562
+      },
+      {
+       "unit": "Grams",
+       "amount": 142033.48,
+       "rows": 781
+      },
+      {
+       "unit": "Pint",
+       "amount": 37653.21,
+       "rows": 498
+      },
+      {
+       "unit": "Quart",
+       "amount": 961.92,
+       "rows": 164
+      },
+      {
+       "unit": "Liters",
+       "amount": 105.13,
+       "rows": 11
+      },
+      {
+       "unit": "Kilograms",
+       "amount": 4.85,
+       "rows": 1
+      }
+     ]
+    }
+   ],
+   "held": [],
+   "naming": {
+    "apps": 54632,
+    "named": 51431,
+    "pct": 94.1
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "alameda-26-763",
+     "agency": "County of Alameda (Agriculture)",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "caltrans-d4",
+     "agency": "Caltrans District 4",
+     "program": "Roadside herbicide application records on state highways in Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "ebrpd-herbicide",
+     "agency": "East Bay Regional Park District",
+     "program": "Herbicide application records with treatment locations in district parks, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "acpwa-roadside-flood",
+     "agency": "Alameda County Public Works Agency / Flood Control & Water Conservation District",
+     "program": "Herbicide application records on county roads and Flood Control District channels, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "zone7-flood-herbicide",
+     "agency": "Zone 7 Water Agency",
+     "program": "Herbicide and aquatic pesticide application records for flood protection channels and water facilities, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sfpuc-watershed-herbicide",
+     "agency": "San Francisco Public Utilities Commission",
+     "program": "Herbicide treatment records with locations on SFPUC watershed lands and rights-of-way, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 0,
+   "pur2025_note": "PUR 2025 rows for this county were left out of the statewide extract because county data is used instead."
+  },
+  "Alpine": {
+   "rows": 1712,
+   "mapped": 46,
+   "unmapped": 1666,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 1711,
+     "mapped": 45,
+     "unmapped": 1666,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 4184.4,
+       "rows": 1711
+      }
+     ],
+     "acres": 1414.0
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 1,
+     "mapped": 1,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2020,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 0.3,
+       "rows": 1
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 409,
+     "placed": 23,
+     "unplaced": 386,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2169.9,
+       "rows": 409
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 49,
+    "named": 45,
+    "pct": 91.8
+   },
+   "region": "central-sierra",
+   "requests": [
+    {
+     "id": "el-dorado",
+     "agency": "El Dorado County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "lahontan-r6-tahoe",
+     "agency": "Lahontan Regional Water Quality Control Board (Region 6)",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "cvrwqcb-r5-tahoe-counties",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Nonpoint Source Unit",
+     "program": "Water monitoring",
+     "status": "refused"
+    },
+    {
+     "id": "cvrwqcb-r5s-tahoe-counties",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Rancho Cordova office",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "eldorado-ag-pur-2024",
+     "agency": "El Dorado County Agricultural Commissioner",
+     "program": "Application-level pesticide use reports, 2024-present",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrans-d10-sj-merced-foothills",
+     "agency": "Caltrans District 10",
+     "program": "Roadside herbicide application records on state highways in San Joaquin, Merced, Alpine, Amador, Calaveras, Mariposa and Tuolumne counties, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 409
+  },
+  "Amador": {
+   "rows": 33678,
+   "mapped": 20289,
+   "unmapped": 13389,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 33616,
+     "mapped": 20227,
+     "unmapped": 13389,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-29",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 515880.95,
+       "rows": 33616
+      }
+     ],
+     "acres": 251360.4
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 62,
+     "mapped": 62,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 158.9,
+       "rows": 62
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 6057,
+     "placed": 2827,
+     "unplaced": 3230,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 58942.4,
+       "rows": 6057
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 20466,
+    "named": 20215,
+    "pct": 98.8
+   },
+   "region": "central-sierra",
+   "requests": [
+    {
+     "id": "caltrans-d10-sj-merced-foothills",
+     "agency": "Caltrans District 10",
+     "program": "Roadside herbicide application records on state highways in San Joaquin, Merced, Alpine, Amador, Calaveras, Mariposa and Tuolumne counties, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "amador-ag-names-sites",
+     "agency": "Amador County Department of Agriculture",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "amador-pw-roadside",
+     "agency": "Amador County Transportation and Public Works",
+     "program": "Roadside herbicide spraying records for county road rights-of-way, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 6057
+  },
+  "Butte": {
+   "rows": 255359,
+   "mapped": 214858,
+   "unmapped": 40501,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 255268,
+     "mapped": 214777,
+     "unmapped": 40491,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 13372255.33,
+       "rows": 255268
+      }
+     ],
+     "acres": 10203734.5
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 91,
+     "mapped": 81,
+     "unmapped": 10,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 1678.7,
+       "rows": 91
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 1756,
+     "placed": 1647,
+     "unplaced": 109,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 35697.26,
+       "rows": 1431
+      }
+     ],
+     "adjuvant_rows": 325,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 55336,
+     "placed": 46313,
+     "unplaced": 9023,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2158810.3,
+       "rows": 55336
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 215059,
+    "named": 213454,
+    "pct": 99.3
+   },
+   "region": "northern-sierra",
+   "requests": [
+    {
+     "id": "butte",
+     "agency": "Butte County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "carb-offsets-cci",
+     "agency": "California Air Resources Board - Public Records Coordinator",
+     "program": "Forest offset project records (ACR245, ACR246, CAR1953, CAR1783) + CCI Forest Health quantification records",
+     "status": "acknowledged"
+    },
+    {
+     "id": "butte-pw-roadside",
+     "agency": "Butte County Public Works",
+     "program": "Roadside herbicide application records and spray lists for county roads, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "paradise-roadside",
+     "agency": "Town of Paradise",
+     "program": "Roadside Vegetation Management Program herbicide application records on town rights-of-way, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 57092
+  },
+  "Calaveras": {
+   "rows": 24080,
+   "mapped": 8784,
+   "unmapped": 15296,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 24079,
+     "mapped": 8783,
+     "unmapped": 15296,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-24",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 309946.7,
+       "rows": 24079
+      }
+     ],
+     "acres": 135979.0
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 1,
+     "mapped": 1,
+     "unmapped": 0,
+     "y0": 2021,
+     "y1": 2021,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 0.5,
+       "rows": 1
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 4286,
+     "placed": 1133,
+     "unplaced": 3153,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 38834.3,
+       "rows": 4286
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 8794,
+    "named": 6138,
+    "pct": 69.8
+   },
+   "region": "central-sierra",
+   "requests": [
+    {
+     "id": "caltrans-d10-sj-merced-foothills",
+     "agency": "Caltrans District 10",
+     "program": "Roadside herbicide application records on state highways in San Joaquin, Merced, Alpine, Amador, Calaveras, Mariposa and Tuolumne counties, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "calaveras-ag-names-sites",
+     "agency": "Calaveras County Agriculture, Weights and Measures",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "calaveras-pw-roadside",
+     "agency": "Calaveras County Department of Public Works",
+     "program": "Roadside weed spraying (herbicide) records for county roads, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "ccwd-herbicide",
+     "agency": "Calaveras County Water District",
+     "program": "Herbicide and weed spraying records for district facilities, reservoirs, ditches and rights-of-way, 2020-present",
+     "status": "refused"
+    }
+   ],
+   "held_rows": 4286
+  },
+  "Colusa": {
+   "rows": 209155,
+   "mapped": 197752,
+   "unmapped": 11403,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 209155,
+     "mapped": 197752,
+     "unmapped": 11403,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 10890395.7,
+       "rows": 209155
+      }
+     ],
+     "acres": 11474930.4
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 743,
+     "placed": 702,
+     "unplaced": 41,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 25717.38,
+       "rows": 541
+      }
+     ],
+     "adjuvant_rows": 202,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 49864,
+     "placed": 46957,
+     "unplaced": 2907,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2061275.0,
+       "rows": 49864
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 197754,
+    "named": 197461,
+    "pct": 99.9
+   },
+   "region": "sacramento-valley",
+   "requests": [
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "colusa-ag-sites",
+     "agency": "Colusa County Department of Agriculture",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "gcid-canal-herbicide",
+     "agency": "Glenn-Colusa Irrigation District",
+     "program": "Aquatic and bank herbicide application records for district canals, laterals and drains, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 50607
+  },
+  "Contra Costa": {
+   "rows": 167166,
+   "mapped": 57705,
+   "unmapped": 109461,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 167166,
+     "mapped": 57705,
+     "unmapped": 109461,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2445205.37,
+       "rows": 167166
+      }
+     ],
+     "acres": 1345162.9
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 36268,
+     "placed": 11517,
+     "unplaced": 24751,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 544809.3,
+       "rows": 36268
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 57705,
+    "named": 53015,
+    "pct": 91.9
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "contra-costa-pur-current",
+     "agency": "Contra Costa County Dept of Agriculture / Weights and Measures",
+     "program": "PUR use reports 2021-2026 (CalAgPermits PermitUseReport exports)",
+     "status": "self_serve"
+    },
+    {
+     "id": "caltrans-d4",
+     "agency": "Caltrans District 4",
+     "program": "Roadside herbicide application records on state highways in Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "cc-pw-flood-roadside",
+     "agency": "Contra Costa County Public Works Department / Flood Control & Water Conservation District",
+     "program": "Herbicide application records on county roads and Flood Control District channels, levees and basins, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "ebrpd-herbicide",
+     "agency": "East Bay Regional Park District",
+     "program": "Herbicide application records with treatment locations in district parks, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 36268
+  },
+  "Del Norte": {
+   "rows": 15520,
+   "mapped": 12483,
+   "unmapped": 3037,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 15520,
+     "mapped": 12483,
+     "unmapped": 3037,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-27",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 921319.85,
+       "rows": 15520
+      }
+     ],
+     "acres": 88812.3
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 2137,
+     "placed": 1550,
+     "unplaced": 587,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 87957.4,
+       "rows": 2137
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 12483,
+    "named": 0,
+    "pct": 0.0
+   },
+   "region": "north-coast",
+   "requests": [
+    {
+     "id": "caltrans-d1-delnorte-mendocino-lake",
+     "agency": "Caltrans District 1",
+     "program": "Roadside herbicide application records on state highways in Del Norte, Mendocino and Lake counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "del-norte-ag-names-sites",
+     "agency": "Del Norte County Agricultural Commissioner",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 2137
+  },
+  "El Dorado": {
+   "rows": 73594,
+   "mapped": 31960,
+   "unmapped": 41634,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 73232,
+     "mapped": 31600,
+     "unmapped": 41632,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1078312.49,
+       "rows": 73232
+      }
+     ],
+     "acres": 368967.9
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 362,
+     "mapped": 360,
+     "unmapped": 2,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 10601.4,
+       "rows": 362
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 319,
+     "placed": 244,
+     "unplaced": 75,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 12015.6,
+       "rows": 265
+      }
+     ],
+     "adjuvant_rows": 54,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 14438,
+     "placed": 4877,
+     "unplaced": 9561,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 184429.3,
+       "rows": 14438
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 32627,
+    "named": 31598,
+    "pct": 96.8
+   },
+   "region": "central-sierra",
+   "requests": [
+    {
+     "id": "el-dorado",
+     "agency": "El Dorado County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "lahontan-r6-tahoe",
+     "agency": "Lahontan Regional Water Quality Control Board (Region 6)",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "tahoe-water-suppliers",
+     "agency": "Tahoe Water Suppliers Association",
+     "program": "Water monitoring",
+     "status": "sent"
+    },
+    {
+     "id": "cvrwqcb-r5-tahoe-counties",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Nonpoint Source Unit",
+     "program": "Water monitoring",
+     "status": "refused"
+    },
+    {
+     "id": "cvrwqcb-r5s-tahoe-counties",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Rancho Cordova office",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "eid",
+     "agency": "El Dorado Irrigation District",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "stpud",
+     "agency": "South Tahoe Public Utility District",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "eldorado-ag-pur-2024",
+     "agency": "El Dorado County Agricultural Commissioner",
+     "program": "Application-level pesticide use reports, 2024-present",
+     "status": "delivered"
+    },
+    {
+     "id": "eldorado-dot-roadside",
+     "agency": "El Dorado County Department of Transportation",
+     "program": "Roadside herbicide application records, 2020-present",
+     "status": "awaiting_us"
+    },
+    {
+     "id": "caltrans-d3",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on US 50, SR 89 and SR 28 in the basin",
+     "status": "refused"
+    },
+    {
+     "id": "smud-row-herbicide",
+     "agency": "Sacramento Municipal Utility District (SMUD)",
+     "program": "Herbicide application records on transmission and distribution rights-of-way, substations and the UARP corridor, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 14757
+  },
+  "Fresno": {
+   "rows": 1753606,
+   "mapped": 1641146,
+   "unmapped": 112460,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 1753357,
+     "mapped": 1640898,
+     "unmapped": 112459,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 139732288.86,
+       "rows": 1753357
+      }
+     ],
+     "acres": 75171409.5
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 249,
+     "mapped": 248,
+     "unmapped": 1,
+     "y0": 2021,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 12442.8,
+       "rows": 249
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 370524,
+     "placed": 346889,
+     "unplaced": 23635,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 22961938.8,
+       "rows": 370524
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 1641336,
+    "named": 1631603,
+    "pct": 99.4
+   },
+   "region": "san-joaquin-valley",
+   "requests": [
+    {
+     "id": "fresno-26-1112",
+     "agency": "Fresno County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "caltrans-d6",
+     "agency": "Caltrans District 6",
+     "program": "Roadside herbicide application records on state highways in Fresno and Kern counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "fid-canal-herbicide",
+     "agency": "Fresno Irrigation District",
+     "program": "Canal, lateral and basin herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "fmfcd-herbicide",
+     "agency": "Fresno Metropolitan Flood Control District",
+     "program": "Herbicide application records for basins, channels, streams and rights-of-way, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "westlands-canal-herbicide",
+     "agency": "Westlands Water District",
+     "program": "Canal and lateral herbicide and algaecide treatment records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "krcd-herbicide",
+     "agency": "Kings River Conservation District",
+     "program": "Herbicide application records for levees, channels and the Crescent Bypass, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 370524
+  },
+  "Glenn": {
+   "rows": 214810,
+   "mapped": 202400,
+   "unmapped": 12410,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 214810,
+     "mapped": 202400,
+     "unmapped": 12410,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 9901620.52,
+       "rows": 214810
+      }
+     ],
+     "acres": 9956485.3
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 516,
+     "placed": 468,
+     "unplaced": 48,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 16766.92,
+       "rows": 391
+      }
+     ],
+     "adjuvant_rows": 125,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 50732,
+     "placed": 47752,
+     "unplaced": 2980,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1781747.5,
+       "rows": 50732
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 202405,
+    "named": 201520,
+    "pct": 99.6
+   },
+   "region": "shasta-cascade",
+   "requests": [
+    {
+     "id": "glenn",
+     "agency": "Glenn County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "gcid-canal-herbicide",
+     "agency": "Glenn-Colusa Irrigation District",
+     "program": "Aquatic and bank herbicide application records for district canals, laterals and drains, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "glenn-pw-roadside",
+     "agency": "Glenn County Public Works Agency",
+     "program": "Roadside herbicide application records on county roads (Vegetative Environmental Management program), 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 51248
+  },
+  "Humboldt": {
+   "rows": 27245,
+   "mapped": 18932,
+   "unmapped": 8313,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 27245,
+     "mapped": 18932,
+     "unmapped": 8313,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-30",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 199755.75,
+       "rows": 27245
+      }
+     ],
+     "acres": 212891.9
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 4994,
+     "placed": 3384,
+     "unplaced": 1610,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 24879.9,
+       "rows": 4994
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 18932,
+    "named": 18915,
+    "pct": 99.9
+   },
+   "region": "north-coast",
+   "requests": [
+    {
+     "id": "humboldt-ag",
+     "agency": "Humboldt County Agricultural Commissioner",
+     "program": "Pesticide permits, sites with locations, notices of intent and operator names, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrans-d1",
+     "agency": "Caltrans District 1",
+     "program": "Roadside herbicide application records on state highways in Humboldt County, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 4994
+  },
+  "Imperial": {
+   "rows": 455057,
+   "mapped": 438134,
+   "unmapped": 16923,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 455057,
+     "mapped": 438134,
+     "unmapped": 16923,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 22489651.9,
+       "rows": 455057
+      }
+     ],
+     "acres": 19517171.0
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d11",
+     "label": "Caltrans District 11 chemical control work orders",
+     "status": "received, not loaded",
+     "rows": 684,
+     "placed": 678,
+     "unplaced": 6,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [],
+     "no_spray_rows": 1,
+     "note": "Work-order daily rows, not application amounts: the report has no product or quantity columns. They most likely describe the same District 11 use that CDPR PUR already reports by month.",
+     "files": "data/incoming/2026-12/caltrans-d11/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 77471,
+     "placed": 73880,
+     "unplaced": 3591,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 3416147.9,
+       "rows": 77471
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 438134,
+    "named": 437928,
+    "pct": 100.0
+   },
+   "region": "southern-california",
+   "requests": [
+    {
+     "id": "imperial",
+     "agency": "Imperial County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "imperial-pur-current",
+     "agency": "Imperial County Agricultural Commissioner",
+     "program": "Agricultural pesticide use records, annual xlsx 2013-2025",
+     "status": "self_serve"
+    },
+    {
+     "id": "caltrans-d11",
+     "agency": "Caltrans District 11",
+     "program": "Roadside herbicide application records on state highways in San Diego and Imperial counties, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "iid-herbicide",
+     "agency": "Imperial Irrigation District",
+     "program": "Herbicide application records for district canals, drains, and water and power rights-of-way, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 78155
+  },
+  "Inyo": {
+   "rows": 4102,
+   "mapped": 303,
+   "unmapped": 3799,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 4061,
+     "mapped": 262,
+     "unmapped": 3799,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 31728.3,
+       "rows": 4061
+      }
+     ],
+     "acres": 15979.8
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 41,
+     "mapped": 41,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 149.0,
+       "rows": 41
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 762,
+     "placed": 35,
+     "unplaced": 727,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 8727.6,
+       "rows": 762
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 386,
+    "named": 0,
+    "pct": 0.0
+   },
+   "region": "eastern-sierra",
+   "requests": [
+    {
+     "id": "caltrans-d9-inyo-mono",
+     "agency": "Caltrans District 9",
+     "program": "Roadside herbicide application records on state highways in Inyo and Mono counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "inyo-mono-ag-names-sites",
+     "agency": "Inyo/Mono Counties Agricultural Commissioner",
+     "program": "Permit holder names, permit sites with locations and notices of intent for Inyo and Mono, plus Eastern Sierra Weed Management Area herbicide treatment records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "ladwp-eastern-sierra-herbicide",
+     "agency": "Los Angeles Department of Water and Power",
+     "program": "Herbicide application records on LADWP lands in the Owens Valley (Inyo) and Mono Basin (Mono), 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 762
+  },
+  "Kern": {
+   "rows": 1084413,
+   "mapped": 1005473,
+   "unmapped": 78940,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 1084406,
+     "mapped": 1005466,
+     "unmapped": 78940,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 122471913.77,
+       "rows": 1084406
+      }
+     ],
+     "acres": 55752700.0
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 7,
+     "mapped": 7,
+     "unmapped": 0,
+     "y0": 2022,
+     "y1": 2023,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 11.0,
+       "rows": 7
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 232690,
+     "placed": 214866,
+     "unplaced": 17824,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 20707862.8,
+       "rows": 232690
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 1005478,
+    "named": 932500,
+    "pct": 92.7
+   },
+   "region": "san-joaquin-valley",
+   "requests": [
+    {
+     "id": "kern",
+     "agency": "Kern County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "self_serve"
+    },
+    {
+     "id": "kern-pur-current",
+     "agency": "Kern County Dept of Agriculture and Measurement Standards",
+     "program": "PUR use reports 2021-2026 (application-level, yearly zips)",
+     "status": "self_serve"
+    },
+    {
+     "id": "caltrans-d6",
+     "agency": "Caltrans District 6",
+     "program": "Roadside herbicide application records on state highways in Fresno and Kern counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d9",
+     "agency": "Caltrans District 9",
+     "program": "Roadside herbicide application records on state highways in eastern Kern County, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "kcwa-canal-herbicide",
+     "agency": "Kern County Water Agency",
+     "program": "Cross Valley Canal and agency facility herbicide application records, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "aewsd-canal-herbicide",
+     "agency": "Arvin-Edison Water Storage District",
+     "program": "Aquatic herbicide and algaecide application records for district canals and spreading basins, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 232690
+  },
+  "Kings": {
+   "rows": 423129,
+   "mapped": 389919,
+   "unmapped": 33210,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 423129,
+     "mapped": 389919,
+     "unmapped": 33210,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 32477141.26,
+       "rows": 423129
+      }
+     ],
+     "acres": 31827039.1
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 86723,
+     "placed": 79779,
+     "unplaced": 6944,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 5500404.5,
+       "rows": 86723
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 389919,
+    "named": 146580,
+    "pct": 37.6
+   },
+   "region": "san-joaquin-valley",
+   "requests": [
+    {
+     "id": "kings",
+     "agency": "Kings County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "awaiting_us"
+    },
+    {
+     "id": "caltrans-d6-tulare-kings-madera",
+     "agency": "Caltrans District 6",
+     "program": "Roadside herbicide application records on state highways in Tulare, Kings and Madera counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "kings-pw-herbicide",
+     "agency": "Kings County Public Works",
+     "program": "Herbicide application records and spray logs for county roads, rights-of-way and county grounds, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "krcd-herbicide",
+     "agency": "Kings River Conservation District",
+     "program": "Herbicide application records for levees, channels and the Crescent Bypass, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 86723
+  },
+  "Lake": {
+   "rows": 50101,
+   "mapped": 39554,
+   "unmapped": 10547,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 50100,
+     "mapped": 39553,
+     "unmapped": 10547,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-19",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 3052558.29,
+       "rows": 50100
+      }
+     ],
+     "acres": 955524.9
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 1,
+     "mapped": 1,
+     "unmapped": 0,
+     "y0": 2021,
+     "y1": 2021,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 1.7,
+       "rows": 1
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 11577,
+     "placed": 9328,
+     "unplaced": 2249,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 607325.0,
+       "rows": 11577
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 39555,
+    "named": 3756,
+    "pct": 9.5
+   },
+   "region": "north-coast",
+   "requests": [
+    {
+     "id": "caltrans-d1-delnorte-mendocino-lake",
+     "agency": "Caltrans District 1",
+     "program": "Roadside herbicide application records on state highways in Del Norte, Mendocino and Lake counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "lake-ag-names-sites",
+     "agency": "Lake County Department of Agriculture",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "lake-pw-roadside",
+     "agency": "Lake County Department of Public Works",
+     "program": "Roadside Weed Abatement Program herbicide application records, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 11577
+  },
+  "Lassen": {
+   "rows": 12068,
+   "mapped": 8454,
+   "unmapped": 3614,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 11743,
+     "mapped": 8131,
+     "unmapped": 3612,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 746743.9,
+       "rows": 11743
+      }
+     ],
+     "acres": 532762.3
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 325,
+     "mapped": 323,
+     "unmapped": 2,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 8563.7,
+       "rows": 325
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 3762,
+     "placed": 2903,
+     "unplaced": 859,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 197647.9,
+       "rows": 3762
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 8923,
+    "named": 485,
+    "pct": 5.4
+   },
+   "region": "northern-sierra",
+   "requests": [
+    {
+     "id": "caltrans-d2",
+     "agency": "Caltrans District 2 (Redding)",
+     "program": "Roadside herbicide application records (route + postmile)",
+     "status": "sent"
+    },
+    {
+     "id": "blm-ca-foia",
+     "agency": "Bureau of Land Management, California State Office (Eagle Lake / Mother Lode field offices)",
+     "program": "Pesticide Use Proposals + application records (FOIA)",
+     "status": "acknowledged"
+    },
+    {
+     "id": "calfire-forest-health-grants",
+     "agency": "CAL FIRE - Forest Health Program (via CAL FIRE Records Center)",
+     "program": "Forest Health grant records - four Dixie Fire reforestation grants: agreements, GHG Benefits Calculator inputs (site-prep vs herbicide acres), treated-unit maps",
+     "status": "acknowledged"
+    },
+    {
+     "id": "carb-offsets-cci",
+     "agency": "California Air Resources Board - Public Records Coordinator",
+     "program": "Forest offset project records (ACR245, ACR246, CAR1953, CAR1783) + CCI Forest Health quantification records",
+     "status": "acknowledged"
+    },
+    {
+     "id": "lassen-ag-names-sites",
+     "agency": "Lassen County Department of Agriculture",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "blm-nv-bug-fire-foia",
+     "agency": "Bureau of Land Management, Nevada State Office (Carson City District)",
+     "program": "Bug Fire (2026) post-fire herbicide treatment: decision record, treatment maps, products, application records (FOIA)",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 3762
+  },
+  "Los Angeles": {
+   "rows": 600555,
+   "mapped": 49924,
+   "unmapped": 550631,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 599967,
+     "mapped": 49337,
+     "unmapped": 550630,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 11234317.93,
+       "rows": 599967
+      }
+     ],
+     "acres": 574585.9
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 588,
+     "mapped": 587,
+     "unmapped": 1,
+     "y0": 2020,
+     "y1": 2022,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 1727.0,
+       "rows": 588
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 121294,
+     "placed": 8214,
+     "unplaced": 113080,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1700939.8,
+       "rows": 121294
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 50466,
+    "named": 2796,
+    "pct": 5.5
+   },
+   "region": "southern-california",
+   "requests": [
+    {
+     "id": "los-angeles",
+     "agency": "Los Angeles County Agricultural Commissioner/Weights & Measures",
+     "program": "Operator names",
+     "status": "awaiting_us"
+    },
+    {
+     "id": "la-ag-sites",
+     "agency": "Los Angeles County Agricultural Commissioner/Weights & Measures",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "drafted"
+    },
+    {
+     "id": "lacpw-herbicide",
+     "agency": "Los Angeles County Public Works (roads and Los Angeles County Flood Control District)",
+     "program": "Herbicide application records on county roads and Flood Control District channels, basins and dams, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "metrolink-row-herbicide",
+     "agency": "Southern California Regional Rail Authority (Metrolink)",
+     "program": "Railroad right-of-way herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d7",
+     "agency": "Caltrans District 7",
+     "program": "Roadside herbicide application records on state highways in Los Angeles and Ventura counties, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 121294
+  },
+  "Madera": {
+   "rows": 500670,
+   "mapped": 462561,
+   "unmapped": 38109,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 500507,
+     "mapped": 462398,
+     "unmapped": 38109,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 41178260.81,
+       "rows": 500507
+      }
+     ],
+     "acres": 25686861.2
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 163,
+     "mapped": 163,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2023,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 1497.2,
+       "rows": 163
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 106893,
+     "placed": 98469,
+     "unplaced": 8424,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 6389058.7,
+       "rows": 106893
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 462683,
+    "named": 456333,
+    "pct": 98.6
+   },
+   "region": "san-joaquin-valley",
+   "requests": [
+    {
+     "id": "madera",
+     "agency": "Madera County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "caltrans-d6-tulare-kings-madera",
+     "agency": "Caltrans District 6",
+     "program": "Roadside herbicide application records on state highways in Tulare, Kings and Madera counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "madera-id-canal-herbicide",
+     "agency": "Madera Irrigation District",
+     "program": "Aquatic and canal-bank herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "mcfcwca-veg-herbicide",
+     "agency": "Madera County Flood Control & Water Conservation Agency",
+     "program": "Herbicide application records for flood control levees, channels and Arundo control, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 106893
+  },
+  "Marin": {
+   "rows": 42969,
+   "mapped": 2539,
+   "unmapped": 40430,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 42969,
+     "mapped": 2539,
+     "unmapped": 40430,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-27",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 405249.31,
+       "rows": 42969
+      }
+     ],
+     "acres": 21336.4
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 9787,
+     "placed": 480,
+     "unplaced": 9307,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 90115.8,
+       "rows": 9787
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 2539,
+    "named": 3,
+    "pct": 0.1
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "smart-row-herbicide",
+     "agency": "Sonoma-Marin Area Rail Transit District (SMART)",
+     "program": "Railroad right-of-way vegetation control and herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d4",
+     "agency": "Caltrans District 4",
+     "program": "Roadside herbicide application records on state highways in Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "marin-ag-names-sites",
+     "agency": "Marin County Department of Agriculture, Weights and Measures",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "marin-ipm-herbicide",
+     "agency": "Marin County Parks (County IPM program; Parks and Public Works sites)",
+     "program": "Herbicide application records with sites under the county IPM program (parks, open space, road medians and rights-of-way), 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 9787
+  },
+  "Mariposa": {
+   "rows": 8161,
+   "mapped": 1077,
+   "unmapped": 7084,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 8151,
+     "mapped": 1067,
+     "unmapped": 7084,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 43901.63,
+       "rows": 8151
+      }
+     ],
+     "acres": 11485.2
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 10,
+     "mapped": 10,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2022,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 28.1,
+       "rows": 10
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 1657,
+     "placed": 83,
+     "unplaced": 1574,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 4593.2,
+       "rows": 1657
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 1211,
+    "named": 0,
+    "pct": 0.0
+   },
+   "region": "central-sierra",
+   "requests": [
+    {
+     "id": "caltrans-d10-sj-merced-foothills",
+     "agency": "Caltrans District 10",
+     "program": "Roadside herbicide application records on state highways in San Joaquin, Merced, Alpine, Amador, Calaveras, Mariposa and Tuolumne counties, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "mariposa-ag-names-sites",
+     "agency": "Mariposa County Agricultural Commissioner",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "mariposa-pw-roadside",
+     "agency": "Mariposa County Department of Public Works",
+     "program": "Roadside pre-emergent and post-emergent herbicide application records for county roads, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 1657
+  },
+  "Mendocino": {
+   "rows": 60739,
+   "mapped": 49069,
+   "unmapped": 11670,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 60734,
+     "mapped": 49064,
+     "unmapped": 11670,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 7454967.38,
+       "rows": 60734
+      }
+     ],
+     "acres": 1089032.4
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 5,
+     "mapped": 5,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2021,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 9.5,
+       "rows": 5
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 12290,
+     "placed": 9863,
+     "unplaced": 2427,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 694999.1,
+       "rows": 12290
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 49078,
+    "named": 48735,
+    "pct": 99.3
+   },
+   "region": "north-coast",
+   "requests": [
+    {
+     "id": "mendocino",
+     "agency": "Mendocino County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "caltrans-d1-delnorte-mendocino-lake",
+     "agency": "Caltrans District 1",
+     "program": "Roadside herbicide application records on state highways in Del Norte, Mendocino and Lake counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "mendocino-ag-sites",
+     "agency": "Mendocino County Department of Agriculture",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 12290
+  },
+  "Merced": {
+   "rows": 587773,
+   "mapped": 540366,
+   "unmapped": 47407,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 587773,
+     "mapped": 540366,
+     "unmapped": 47407,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 39626079.04,
+       "rows": 587773
+      }
+     ],
+     "acres": 26772496.4
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 120204,
+     "placed": 109936,
+     "unplaced": 10268,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 6935763.2,
+       "rows": 120204
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 540367,
+    "named": 531113,
+    "pct": 98.3
+   },
+   "region": "san-joaquin-valley",
+   "requests": [
+    {
+     "id": "caltrans-d10-sj-merced-foothills",
+     "agency": "Caltrans District 10",
+     "program": "Roadside herbicide application records on state highways in San Joaquin, Merced, Alpine, Amador, Calaveras, Mariposa and Tuolumne counties, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "merced-pw-roadside",
+     "agency": "Merced County Department of Public Works",
+     "program": "Roadside herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "merced-id-canal-herbicide",
+     "agency": "Merced Irrigation District",
+     "program": "Canal, lateral and drain herbicide application records, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 120204
+  },
+  "Modoc": {
+   "rows": 21463,
+   "mapped": 19048,
+   "unmapped": 2415,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 21458,
+     "mapped": 19043,
+     "unmapped": 2415,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 660264.88,
+       "rows": 21458
+      }
+     ],
+     "acres": 1253381.6
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 5,
+     "mapped": 5,
+     "unmapped": 0,
+     "y0": 2021,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 329.0,
+       "rows": 5
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 4438,
+     "placed": 3876,
+     "unplaced": 562,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 100306.0,
+       "rows": 4438
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 19160,
+    "named": 0,
+    "pct": 0.0
+   },
+   "region": "shasta-cascade",
+   "requests": [
+    {
+     "id": "caltrans-d2-north-valley",
+     "agency": "Caltrans District 2",
+     "program": "Roadside herbicide application records on state highways in Siskiyou, Modoc, Shasta, Trinity and Tehama counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "modoc-ag-names-sites-row",
+     "agency": "Modoc County Department of Agriculture",
+     "program": "Permit holder names, permit sites with locations and notices of intent, plus Noxious Weed Control Program right-of-way spraying records, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 4438
+  },
+  "Mono": {
+   "rows": 2735,
+   "mapped": 616,
+   "unmapped": 2119,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 2727,
+     "mapped": 608,
+     "unmapped": 2119,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 24372.01,
+       "rows": 2727
+      }
+     ],
+     "acres": 35701.1
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 8,
+     "mapped": 8,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 24.8,
+       "rows": 8
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 545,
+     "placed": 94,
+     "unplaced": 451,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 4362.6,
+       "rows": 545
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 632,
+    "named": 0,
+    "pct": 0.0
+   },
+   "region": "eastern-sierra",
+   "requests": [
+    {
+     "id": "caltrans-d9-inyo-mono",
+     "agency": "Caltrans District 9",
+     "program": "Roadside herbicide application records on state highways in Inyo and Mono counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "inyo-mono-ag-names-sites",
+     "agency": "Inyo/Mono Counties Agricultural Commissioner",
+     "program": "Permit holder names, permit sites with locations and notices of intent for Inyo and Mono, plus Eastern Sierra Weed Management Area herbicide treatment records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "ladwp-eastern-sierra-herbicide",
+     "agency": "Los Angeles Department of Water and Power",
+     "program": "Herbicide application records on LADWP lands in the Owens Valley (Inyo) and Mono Basin (Mono), 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 545
+  },
+  "Monterey": {
+   "rows": 2967039,
+   "mapped": 2914887,
+   "unmapped": 52152,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 2967039,
+     "mapped": 2914887,
+     "unmapped": 52152,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 39575475.61,
+       "rows": 2967039
+      }
+     ],
+     "acres": 32589987.5
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 616996,
+     "placed": 606014,
+     "unplaced": 10982,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 7999213.1,
+       "rows": 616996
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 2914903,
+    "named": 2845936,
+    "pct": 97.6
+   },
+   "region": "central-coast",
+   "requests": [
+    {
+     "id": "monterey",
+     "agency": "Monterey County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "mcwra-herbicide",
+     "agency": "Monterey County Water Resources Agency",
+     "program": "Herbicide treatment records (Salinas River Stream Maintenance Program arundo work, channels, reservoirs, agency facilities), 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d5",
+     "agency": "Caltrans District 5",
+     "program": "Roadside herbicide application records on state highways in Monterey, San Luis Obispo, Santa Barbara, Santa Cruz and San Benito counties, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 616996
+  },
+  "Napa": {
+   "rows": 308116,
+   "mapped": 269607,
+   "unmapped": 38509,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 308116,
+     "mapped": 269607,
+     "unmapped": 38509,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 6232466.64,
+       "rows": 308116
+      }
+     ],
+     "acres": 3395521.6
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 66121,
+     "placed": 56960,
+     "unplaced": 9161,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1312418.7,
+       "rows": 66121
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 269607,
+    "named": 268231,
+    "pct": 99.5
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "napa-pw-roadside",
+     "agency": "Napa County Public Works (Roads Division)",
+     "program": "Herbicide application records on county road rights-of-way, 2020-present",
+     "status": "refused"
+    },
+    {
+     "id": "napa-fcwcd-herbicide",
+     "agency": "Napa County Flood Control and Water Conservation District",
+     "program": "Stream Maintenance Program herbicide application records (Arundo and other invasives), 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrans-d4",
+     "agency": "Caltrans District 4",
+     "program": "Roadside herbicide application records on state highways in Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma counties, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 66121
+  },
+  "Nevada": {
+   "rows": 20041,
+   "mapped": 3184,
+   "unmapped": 16857,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 20023,
+     "mapped": 3166,
+     "unmapped": 16857,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 253803.78,
+       "rows": 20023
+      }
+     ],
+     "acres": 47888.0
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 18,
+     "mapped": 18,
+     "unmapped": 0,
+     "y0": 2022,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 63.6,
+       "rows": 18
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 603,
+     "placed": 537,
+     "unplaced": 66,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 8306.02,
+       "rows": 378
+      }
+     ],
+     "adjuvant_rows": 225,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 4652,
+     "placed": 674,
+     "unplaced": 3978,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 84125.9,
+       "rows": 4652
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 3186,
+    "named": 3162,
+    "pct": 99.2
+   },
+   "region": "central-sierra",
+   "requests": [
+    {
+     "id": "nevada",
+     "agency": "Nevada County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "lahontan-r6-tahoe",
+     "agency": "Lahontan Regional Water Quality Control Board (Region 6)",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "cvrwqcb-r5-tahoe-counties",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Nonpoint Source Unit",
+     "program": "Water monitoring",
+     "status": "refused"
+    },
+    {
+     "id": "cvrwqcb-r5s-tahoe-counties",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Rancho Cordova office",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "nid",
+     "agency": "Nevada Irrigation District",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "nevada-ag-pur-2024",
+     "agency": "Nevada County Agricultural Commissioner",
+     "program": "Application-level pesticide use reports, 2024-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d3",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on US 50, SR 89 and SR 28 in the basin",
+     "status": "refused"
+    },
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "nevada-pw-roadside",
+     "agency": "Nevada County Department of Public Works",
+     "program": "Roadside herbicide treatment records for about 255 miles of county roads, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 5255
+  },
+  "Orange": {
+   "rows": 292639,
+   "mapped": 19096,
+   "unmapped": 273543,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 292628,
+     "mapped": 19085,
+     "unmapped": 273543,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-30",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 4018492.23,
+       "rows": 292628
+      }
+     ],
+     "acres": 323064.1
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 11,
+     "mapped": 11,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 626.6,
+       "rows": 11
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "ocwd",
+     "label": "Orange County Water District monthly pesticide use records",
+     "status": "received, not loaded",
+     "rows": 80,
+     "rows_note": "product-amount rows whose sheet writes the county as Orange",
+     "d0": "2020-01-14",
+     "d1": "2026-04-22",
+     "amounts": [
+      {
+       "unit": "oz product",
+       "amount": 9422.0,
+       "rows": 80
+      }
+     ],
+     "note": "Basin maintenance records with no coordinates. Amounts are fluid ounces of product from the TOTAL OZ column; pounds of active ingredient are not derived.",
+     "files": "data/incoming/2026-12/ocwd/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 63066,
+     "placed": 4312,
+     "unplaced": 58754,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 757268.1,
+       "rows": 63066
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 19104,
+    "named": 10498,
+    "pct": 55.0
+   },
+   "region": "southern-california",
+   "requests": [
+    {
+     "id": "orange",
+     "agency": "Orange County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "oc-public-works-herbicide",
+     "agency": "OC Public Works (Orange County Flood Control District channels and county roads)",
+     "program": "Herbicide application records for flood control channels and county-maintained roads, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "caltrans-d12",
+     "agency": "Caltrans District 12",
+     "program": "Roadside herbicide application records on state highways in Orange County, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "orange-ag-sites",
+     "agency": "Orange County Agricultural Commissioner (OC Public Works)",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "metrolink-row-herbicide",
+     "agency": "Southern California Regional Rail Authority (Metrolink)",
+     "program": "Railroad right-of-way herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "ocwd-herbicide",
+     "agency": "Orange County Water District",
+     "program": "Herbicide application records for recharge basins, Santa Ana River facilities and Prado Basin, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 63146
+  },
+  "Placer": {
+   "rows": 96691,
+   "mapped": 23906,
+   "unmapped": 72785,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 96414,
+     "mapped": 23635,
+     "unmapped": 72779,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1702728.41,
+       "rows": 96414
+      }
+     ],
+     "acres": 806957.8
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 277,
+     "mapped": 271,
+     "unmapped": 6,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 11522.5,
+       "rows": 277
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 698,
+     "placed": 676,
+     "unplaced": 22,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 19871.52,
+       "rows": 569
+      }
+     ],
+     "adjuvant_rows": 129,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 18748,
+     "placed": 4599,
+     "unplaced": 14149,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 309760.1,
+       "rows": 18748
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 24186,
+    "named": 23630,
+    "pct": 97.7
+   },
+   "region": "central-sierra",
+   "requests": [
+    {
+     "id": "placer",
+     "agency": "Placer County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "lahontan-r6-tahoe",
+     "agency": "Lahontan Regional Water Quality Control Board (Region 6)",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "tahoe-water-suppliers",
+     "agency": "Tahoe Water Suppliers Association",
+     "program": "Water monitoring",
+     "status": "sent"
+    },
+    {
+     "id": "cvrwqcb-r5-tahoe-counties",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Nonpoint Source Unit",
+     "program": "Water monitoring",
+     "status": "refused"
+    },
+    {
+     "id": "cvrwqcb-r5s-tahoe-counties",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Rancho Cordova office",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "pcwa",
+     "agency": "Placer County Water Agency",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "nid",
+     "agency": "Nevada Irrigation District",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "placer-ag-pur-2024",
+     "agency": "Placer County Agricultural Commissioner",
+     "program": "Application-level pesticide use reports, 2024-present",
+     "status": "delivered"
+    },
+    {
+     "id": "ntpud-source-water",
+     "agency": "North Tahoe Public Utility District",
+     "program": "Raw and source-water monitoring for herbicides, 2018-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "tcpud-source-water",
+     "agency": "Tahoe City Public Utility District",
+     "program": "Raw and source-water monitoring for herbicides, 2018-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "placer-pw-roadside",
+     "agency": "Placer County Department of Public Works",
+     "program": "Roadside herbicide application records, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrans-d3",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on US 50, SR 89 and SR 28 in the basin",
+     "status": "refused"
+    },
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 19446
+  },
+  "Plumas": {
+   "rows": 9185,
+   "mapped": 4462,
+   "unmapped": 4723,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 8273,
+     "mapped": 3568,
+     "unmapped": 4705,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 409369.31,
+       "rows": 8273
+      }
+     ],
+     "acres": 304960.7
+    },
+    {
+     "id": "pur-cac-plumas",
+     "label": "Plumas County Agricultural Commissioner use reports",
+     "status": "loaded",
+     "rows": 481,
+     "mapped": 481,
+     "unmapped": 0,
+     "y0": 2025,
+     "y1": 2026,
+     "d0": "2025-04-08",
+     "d1": "2026-07-11",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 105512.55,
+       "rows": 481
+      }
+     ],
+     "acres": 30293.2
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 431,
+     "mapped": 413,
+     "unmapped": 18,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 6135.2,
+       "rows": 431
+      }
+     ]
+    }
+   ],
+   "held": [],
+   "naming": {
+    "apps": 5024,
+    "named": 3972,
+    "pct": 79.1
+   },
+   "region": "northern-sierra",
+   "requests": [
+    {
+     "id": "plumas-cac-pur",
+     "agency": "Plumas-Sierra Dept of Agriculture",
+     "program": "PUR 2024-current",
+     "status": "ingested"
+    },
+    {
+     "id": "cvrwqcb-r5-nps",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Nonpoint Source Unit",
+     "program": "Water monitoring",
+     "status": "ingested"
+    },
+    {
+     "id": "cvrwqcb-r5-all-stations",
+     "agency": "Central Valley Regional Water Quality Control Board (Region 5)",
+     "program": "Water monitoring - all Plumas County surface-water stations + herbicide-analyte question",
+     "status": "ingested"
+    },
+    {
+     "id": "american-valley-csd",
+     "agency": "American Valley Community Services District",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "indian-valley-csd",
+     "agency": "Indian Valley Community Services District",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "city-of-portola",
+     "agency": "City of Portola",
+     "program": "Water monitoring",
+     "status": "ingested"
+    },
+    {
+     "id": "chester-pud",
+     "agency": "Chester Public Utility District",
+     "program": "Water monitoring",
+     "status": "delivered"
+    },
+    {
+     "id": "state-ddw-d62",
+     "agency": "State Water Board - Division of Drinking Water (District 62)",
+     "program": "Water monitoring",
+     "status": "ingested"
+    },
+    {
+     "id": "plumas-env-health",
+     "agency": "Plumas County Environmental Health",
+     "program": "Water monitoring",
+     "status": "refused"
+    },
+    {
+     "id": "sierra-valley-gmd",
+     "agency": "Sierra Valley Groundwater Management District",
+     "program": "Water monitoring (groundwater wells, analytes, results)",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrans-d2",
+     "agency": "Caltrans District 2 (Redding)",
+     "program": "Roadside herbicide application records (route + postmile)",
+     "status": "sent"
+    },
+    {
+     "id": "plumas-public-works",
+     "agency": "Plumas County Department of Public Works",
+     "program": "Roadside herbicide application records (county roads)",
+     "status": "refused"
+    },
+    {
+     "id": "blm-ca-foia",
+     "agency": "Bureau of Land Management, California State Office (Eagle Lake / Mother Lode field offices)",
+     "program": "Pesticide Use Proposals + application records (FOIA)",
+     "status": "acknowledged"
+    },
+    {
+     "id": "calfire-pra",
+     "agency": "CAL FIRE",
+     "program": "Forest-management unit costs (PRA)",
+     "status": "acknowledged"
+    },
+    {
+     "id": "calfire-forest-health-grants",
+     "agency": "CAL FIRE - Forest Health Program (via CAL FIRE Records Center)",
+     "program": "Forest Health grant records - four Dixie Fire reforestation grants: agreements, GHG Benefits Calculator inputs (site-prep vs herbicide acres), treated-unit maps",
+     "status": "acknowledged"
+    },
+    {
+     "id": "carb-offsets-cci",
+     "agency": "California Air Resources Board - Public Records Coordinator",
+     "program": "Forest offset project records (ACR245, ACR246, CAR1953, CAR1783) + CCI Forest Health quantification records",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 0,
+   "pur2025_note": "PUR 2025 rows for this county were left out of the statewide extract because county data is used instead."
+  },
+  "Riverside": {
+   "rows": 709855,
+   "mapped": 461791,
+   "unmapped": 248064,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 709833,
+     "mapped": 461769,
+     "unmapped": 248064,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 14538155.56,
+       "rows": 709833
+      }
+     ],
+     "acres": 8897916.7
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 22,
+     "mapped": 22,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 93.2,
+       "rows": 22
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "ocwd",
+     "label": "Orange County Water District monthly pesticide use records",
+     "status": "received, not loaded",
+     "rows": 16,
+     "rows_note": "product-amount rows whose sheet writes the county as Riverside",
+     "d0": "2020-05-07",
+     "d1": "2025-07-28",
+     "amounts": [
+      {
+       "unit": "oz product",
+       "amount": 1600.0,
+       "rows": 16
+      }
+     ],
+     "note": "Basin maintenance records with no coordinates. Amounts are fluid ounces of product from the TOTAL OZ column; pounds of active ingredient are not derived.",
+     "files": "data/incoming/2026-12/ocwd/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 141515,
+     "placed": 88221,
+     "unplaced": 53294,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2773262.6,
+       "rows": 141515
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 461862,
+    "named": 441662,
+    "pct": 95.6
+   },
+   "region": "southern-california",
+   "requests": [
+    {
+     "id": "riverside-pur-current",
+     "agency": "Riverside County Agricultural Commissioner",
+     "program": "PUR use reports by year (updated monthly)",
+     "status": "self_serve"
+    },
+    {
+     "id": "metrolink-row-herbicide",
+     "agency": "Southern California Regional Rail Authority (Metrolink)",
+     "program": "Railroad right-of-way herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d8",
+     "agency": "Caltrans District 8",
+     "program": "Roadside herbicide application records on state highways in San Bernardino and Riverside counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "rcfcwcd-herbicide",
+     "agency": "Riverside County Flood Control and Water Conservation District",
+     "program": "Herbicide application records for district channels, basins and rights-of-way, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "cvwd-herbicide",
+     "agency": "Coachella Valley Water District",
+     "program": "Herbicide application records for the Coachella Canal, irrigation and drainage systems and stormwater channels, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 141531
+  },
+  "Sacramento": {
+   "rows": 319166,
+   "mapped": 187669,
+   "unmapped": 131497,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 319166,
+     "mapped": 187669,
+     "unmapped": 131497,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 21960424.0,
+       "rows": 319166
+      }
+     ],
+     "acres": 6396258.9
+    }
+   ],
+   "held": [
+    {
+     "id": "sacramento-dot-2026",
+     "label": "Sacramento County Department of Transportation monthly summaries, 2026",
+     "status": "received, not loaded",
+     "rows": 61,
+     "m0": "2026-01",
+     "m1": "2026-11",
+     "amounts": [
+      {
+       "unit": "gallon product",
+       "amount": 1530.32,
+       "rows": 45
+      },
+      {
+       "unit": "ounce product",
+       "amount": 2395.0,
+       "rows": 16
+      }
+     ],
+     "applications": 1151,
+     "note": "Monthly summary lines for January-November 2026, not yet in any CDPR release. No site, road or coordinate, so county level only. The county reports product quantity, not pounds of active ingredient.",
+     "files": "data/incoming/2026-12/sacramento-dot/"
+    },
+    {
+     "id": "sacramento-dot-2021-2025",
+     "label": "Sacramento County Department of Transportation monthly summaries, 2021-2025",
+     "status": "received, not loaded",
+     "rows": 330,
+     "m0": "2021-01",
+     "m1": "2025-12",
+     "amounts": [
+      {
+       "unit": "gallon product",
+       "amount": 10992.33,
+       "rows": 225
+      },
+      {
+       "unit": "ounce product",
+       "amount": 28461.17,
+       "rows": 91
+      },
+      {
+       "unit": "quart product",
+       "amount": 314.06,
+       "rows": 14
+      }
+     ],
+     "applications": 5669,
+     "note": "Already reported in CDPR PUR (PUR 2021-2024 is in the database; PUR 2025 is staged). Shown for reference only; do not add to the PUR totals.",
+     "files": "data/incoming/2026-12/sacramento-dot/"
+    },
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 2887,
+     "placed": 2840,
+     "unplaced": 47,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 55459.07,
+       "rows": 2338
+      }
+     ],
+     "adjuvant_rows": 549,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 67762,
+     "placed": 39245,
+     "unplaced": 28517,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 4759406.5,
+       "rows": 67762
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 187669,
+    "named": 187276,
+    "pct": 99.8
+   },
+   "region": "sacramento-valley",
+   "requests": [
+    {
+     "id": "sacramento",
+     "agency": "Sacramento County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "sac-dot-roadside",
+     "agency": "Sacramento County Department of Transportation",
+     "program": "Herbicide application records on county road rights-of-way, medians and landscape corridors, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "sac-dwr-drainage",
+     "agency": "Sacramento County Department of Water Resources",
+     "program": "Aquatic and terrestrial herbicide application records for county drainage channels, creeks and detention basins, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "smud-row-herbicide",
+     "agency": "Sacramento Municipal Utility District (SMUD)",
+     "program": "Herbicide application records on transmission and distribution rights-of-way, substations and the UARP corridor, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sacrt-row-herbicide",
+     "agency": "Sacramento Regional Transit District (SacRT)",
+     "program": "Light rail right-of-way weed abatement and herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 70710
+  },
+  "San Benito": {
+   "rows": 291119,
+   "mapped": 278006,
+   "unmapped": 13113,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 291119,
+     "mapped": 278006,
+     "unmapped": 13113,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 3345742.48,
+       "rows": 291119
+      }
+     ],
+     "acres": 2298433.5
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 57151,
+     "placed": 54124,
+     "unplaced": 3027,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 631182.0,
+       "rows": 57151
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 278006,
+    "named": 30868,
+    "pct": 11.1
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "san-benito",
+     "agency": "San Benito County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d5",
+     "agency": "Caltrans District 5",
+     "program": "Roadside herbicide application records on state highways in Monterey, San Luis Obispo, Santa Barbara, Santa Cruz and San Benito counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sbcwd-canal-herbicide",
+     "agency": "San Benito County Water District",
+     "program": "Herbicide and aquatic pesticide application records for district canals, reservoirs, recharge facilities and rights-of-way, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 57151
+  },
+  "San Bernardino": {
+   "rows": 217843,
+   "mapped": 30405,
+   "unmapped": 187438,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 217746,
+     "mapped": 30308,
+     "unmapped": 187438,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2396361.94,
+       "rows": 217746
+      }
+     ],
+     "acres": 415232.6
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 97,
+     "mapped": 97,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 139.6,
+       "rows": 97
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 44494,
+     "placed": 5370,
+     "unplaced": 39124,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 401373.5,
+       "rows": 44494
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 30484,
+    "named": 30302,
+    "pct": 99.4
+   },
+   "region": "southern-california",
+   "requests": [
+    {
+     "id": "san-bernardino",
+     "agency": "San Bernardino County Agriculture/Weights & Measures",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "metrolink-row-herbicide",
+     "agency": "Southern California Regional Rail Authority (Metrolink)",
+     "program": "Railroad right-of-way herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sb-ag-sites",
+     "agency": "San Bernardino County Agriculture/Weights & Measures",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "sb-dpw-herbicide",
+     "agency": "San Bernardino County Department of Public Works (roads and San Bernardino County Flood Control District)",
+     "program": "Herbicide application records on county roads and Flood Control District channels and basins, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrans-d8",
+     "agency": "Caltrans District 8",
+     "program": "Roadside herbicide application records on state highways in San Bernardino and Riverside counties, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 44494
+  },
+  "San Diego": {
+   "rows": 690780,
+   "mapped": 439578,
+   "unmapped": 251202,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 690739,
+     "mapped": 439537,
+     "unmapped": 251202,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 6793282.59,
+       "rows": 690739
+      }
+     ],
+     "acres": 1481437.4
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 41,
+     "mapped": 41,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 3869.6,
+       "rows": 41
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "nctd",
+     "label": "North County Transit District (NCTD) contractor pesticide use",
+     "status": "received, not loaded",
+     "rows": 268,
+     "rows_note": "211 station lines from monthly summary reports and 57 Santa Fe Depot station log lines",
+     "m0": "2022-09",
+     "m1": "2026-11",
+     "amounts": [
+      {
+       "unit": "oz product",
+       "amount": 5606.0,
+       "rows": 268
+      }
+     ],
+     "applications": 593,
+     "applications_note": "applications counted on the monthly summary lines only",
+     "note": "No coordinates in the release, so these rows cannot be dots. Amounts are fluid ounces of product as written; pounds of active ingredient are not derived.",
+     "files": "data/incoming/2026-12/nctd/"
+    },
+    {
+     "id": "caltrans-d11",
+     "label": "Caltrans District 11 chemical control work orders",
+     "status": "received, not loaded",
+     "rows": 3445,
+     "placed": 3426,
+     "unplaced": 19,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [],
+     "no_spray_rows": 14,
+     "note": "Work-order daily rows, not application amounts: the report has no product or quantity columns. They most likely describe the same District 11 use that CDPR PUR already reports by month.",
+     "files": "data/incoming/2026-12/caltrans-d11/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 139962,
+     "placed": 85493,
+     "unplaced": 54469,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1358649.7,
+       "rows": 139962
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 439609,
+    "named": 432757,
+    "pct": 98.4
+   },
+   "region": "southern-california",
+   "requests": [
+    {
+     "id": "metrolink-row-herbicide",
+     "agency": "Southern California Regional Rail Authority (Metrolink)",
+     "program": "Railroad right-of-way herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sd-ag-sites",
+     "agency": "San Diego County Agriculture, Weights & Measures",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "sd-dpw-roadside",
+     "agency": "County of San Diego Department of Public Works (Roadside Vegetation Management Program)",
+     "program": "Roadside herbicide application records on county-maintained roads, and the no-spray list, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "nctd-row-herbicide",
+     "agency": "North County Transit District",
+     "program": "Rail right-of-way herbicide application records, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrans-d11",
+     "agency": "Caltrans District 11",
+     "program": "Roadside herbicide application records on state highways in San Diego and Imperial counties, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 143675
+  },
+  "San Francisco": {
+   "rows": 50486,
+   "mapped": 5199,
+   "unmapped": 45287,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 50486,
+     "mapped": 5199,
+     "unmapped": 45287,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 125944.13,
+       "rows": 50486
+      }
+     ],
+     "acres": 27676.2
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 11653,
+     "placed": 510,
+     "unplaced": 11143,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 33895.8,
+       "rows": 11653
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 5199,
+    "named": 11,
+    "pct": 0.2
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "caltrans-d4",
+     "agency": "Caltrans District 4",
+     "program": "Roadside herbicide application records on state highways in Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrain-row-herbicide",
+     "agency": "Caltrain (Peninsula Corridor Joint Powers Board)",
+     "program": "Herbicide application records on the Caltrain right-of-way, track, yards and stations, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sf-ag-sites",
+     "agency": "San Francisco Agriculture, Pesticide Use Enforcement, Weights & Measures (Dept. of Public Health)",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "refused"
+    },
+    {
+     "id": "sf-environment-ipm",
+     "agency": "San Francisco Environment Department (city IPM program)",
+     "program": "City-department pesticide use reports by site (pesticidereporting.org), exemptions and IPM plans, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sfpuc-watershed-herbicide",
+     "agency": "San Francisco Public Utilities Commission",
+     "program": "Herbicide treatment records with locations on SFPUC watershed lands and rights-of-way, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 11653
+  },
+  "San Joaquin": {
+   "rows": 941211,
+   "mapped": 855522,
+   "unmapped": 85689,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 941211,
+     "mapped": 855522,
+     "unmapped": 85689,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 59777950.61,
+       "rows": 941211
+      }
+     ],
+     "acres": 28239653.4
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 193319,
+     "placed": 173952,
+     "unplaced": 19367,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 10095809.5,
+       "rows": 193319
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 855522,
+    "named": 839181,
+    "pct": 98.1
+   },
+   "region": "san-joaquin-valley",
+   "requests": [
+    {
+     "id": "san-joaquin",
+     "agency": "San Joaquin County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "sj-pw-roadside",
+     "agency": "San Joaquin County Department of Public Works",
+     "program": "Roadside, levee and channel herbicide application records, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "ssjid-canal-herbicide",
+     "agency": "South San Joaquin Irrigation District",
+     "program": "Canal, lateral and drain herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d10-sj-merced-foothills",
+     "agency": "Caltrans District 10",
+     "program": "Roadside herbicide application records on state highways in San Joaquin, Merced, Alpine, Amador, Calaveras, Mariposa and Tuolumne counties, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "oid-canal-herbicide",
+     "agency": "Oakdale Irrigation District",
+     "program": "Aquatic herbicide application records for district canals and laterals, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 193319
+  },
+  "San Luis Obispo": {
+   "rows": 451627,
+   "mapped": 403592,
+   "unmapped": 48035,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 451627,
+     "mapped": 403592,
+     "unmapped": 48035,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 13039700.33,
+       "rows": 451627
+      }
+     ],
+     "acres": 7019863.6
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 93124,
+     "placed": 83409,
+     "unplaced": 9715,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2883795.8,
+       "rows": 93124
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 403592,
+    "named": 402245,
+    "pct": 99.7
+   },
+   "region": "central-coast",
+   "requests": [
+    {
+     "id": "san-luis-obispo",
+     "agency": "San Luis Obispo County Agriculture/Weights & Measures",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "caltrans-d5",
+     "agency": "Caltrans District 5",
+     "program": "Roadside herbicide application records on state highways in Monterey, San Luis Obispo, Santa Barbara, Santa Cruz and San Benito counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "slo-pw-flood-roads",
+     "agency": "San Luis Obispo County Public Works (roads and San Luis Obispo County Flood Control and Water Conservation District)",
+     "program": "Herbicide application records for flood control zones (including Arroyo Grande Creek channel) and county road rights-of-way, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 93124
+  },
+  "San Mateo": {
+   "rows": 97305,
+   "mapped": 22328,
+   "unmapped": 74977,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 97305,
+     "mapped": 22328,
+     "unmapped": 74977,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 950967.38,
+       "rows": 97305
+      }
+     ],
+     "acres": 71114.9
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 20432,
+     "placed": 3205,
+     "unplaced": 17227,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 183268.4,
+       "rows": 20432
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 22328,
+    "named": 7,
+    "pct": 0.0
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "caltrans-d4",
+     "agency": "Caltrans District 4",
+     "program": "Roadside herbicide application records on state highways in Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "san-mateo-ag-sites",
+     "agency": "San Mateo County Agriculture/Weights & Measures",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "san-mateo-pw-roadside",
+     "agency": "San Mateo County Department of Public Works",
+     "program": "Roadside, airport and county property herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "midpen-herbicide",
+     "agency": "Midpeninsula Regional Open Space District",
+     "program": "Herbicide application records with treatment locations on district preserves, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrain-row-herbicide",
+     "agency": "Caltrain (Peninsula Corridor Joint Powers Board)",
+     "program": "Herbicide application records on the Caltrain right-of-way, track, yards and stations, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sfpuc-watershed-herbicide",
+     "agency": "San Francisco Public Utilities Commission",
+     "program": "Herbicide treatment records with locations on SFPUC watershed lands and rights-of-way, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 20432
+  },
+  "Santa Barbara": {
+   "rows": 856114,
+   "mapped": 798609,
+   "unmapped": 57505,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 856080,
+     "mapped": 798575,
+     "unmapped": 57505,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 26387926.71,
+       "rows": 856080
+      }
+     ],
+     "acres": 11867592.4
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 34,
+     "mapped": 34,
+     "unmapped": 0,
+     "y0": 2021,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 9184.9,
+       "rows": 34
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 175037,
+     "placed": 162146,
+     "unplaced": 12891,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 5331266.2,
+       "rows": 175037
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 798610,
+    "named": 745803,
+    "pct": 93.4
+   },
+   "region": "central-coast",
+   "requests": [
+    {
+     "id": "santa-barbara-pur-current",
+     "agency": "Santa Barbara County Agricultural Commissioner",
+     "program": "PUR use and permit data 2017-2026 (public Box folder, quarterly)",
+     "status": "self_serve"
+    },
+    {
+     "id": "caltrans-d5",
+     "agency": "Caltrans District 5",
+     "program": "Roadside herbicide application records on state highways in Monterey, San Luis Obispo, Santa Barbara, Santa Cruz and San Benito counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sbcfcwcd-herbicide",
+     "agency": "Santa Barbara County Flood Control & Water Conservation District",
+     "program": "Herbicide application records for flood control channels and basins under the Annual Routine Maintenance Plan, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 175037
+  },
+  "Santa Clara": {
+   "rows": 279549,
+   "mapped": 154519,
+   "unmapped": 125030,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 279549,
+     "mapped": 154519,
+     "unmapped": 125030,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 3604861.67,
+       "rows": 279549
+      }
+     ],
+     "acres": 1806191.3
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 58664,
+     "placed": 30991,
+     "unplaced": 27673,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 920870.0,
+       "rows": 58664
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 154519,
+    "named": 149674,
+    "pct": 96.9
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "santa-clara-26-1420",
+     "agency": "Santa Clara County Division of Agriculture",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "scc-ag-sites",
+     "agency": "Santa Clara County Division of Agriculture",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "scc-roads-herbicide",
+     "agency": "County of Santa Clara Roads and Airports Department",
+     "program": "Herbicide application records on county roads, expressways and airports kept under the county IPM ordinance, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "valley-water-herbicide",
+     "agency": "Santa Clara Valley Water District (Valley Water)",
+     "program": "Herbicide application records for creeks, flood channels, levees, reservoirs and facilities (Stream Maintenance Program and others), 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "scc-parks-herbicide",
+     "agency": "County of Santa Clara Department of Parks and Recreation",
+     "program": "Herbicide application records in county parks kept under the county IPM ordinance, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d4",
+     "agency": "Caltrans District 4",
+     "program": "Roadside herbicide application records on state highways in Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "midpen-herbicide",
+     "agency": "Midpeninsula Regional Open Space District",
+     "program": "Herbicide application records with treatment locations on district preserves, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrain-row-herbicide",
+     "agency": "Caltrain (Peninsula Corridor Joint Powers Board)",
+     "program": "Herbicide application records on the Caltrain right-of-way, track, yards and stations, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sfpuc-watershed-herbicide",
+     "agency": "San Francisco Public Utilities Commission",
+     "program": "Herbicide treatment records with locations on SFPUC watershed lands and rights-of-way, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 58664
+  },
+  "Santa Cruz": {
+   "rows": 214540,
+   "mapped": 188929,
+   "unmapped": 25611,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 214540,
+     "mapped": 188929,
+     "unmapped": 25611,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 5387056.34,
+       "rows": 214540
+      }
+     ],
+     "acres": 1509232.5
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 43021,
+     "placed": 37354,
+     "unplaced": 5667,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1281754.9,
+       "rows": 43021
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 188929,
+    "named": 178223,
+    "pct": 94.3
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "caltrans-d5",
+     "agency": "Caltrans District 5",
+     "program": "Roadside herbicide application records on state highways in Monterey, San Luis Obispo, Santa Barbara, Santa Cruz and San Benito counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "santa-cruz-ag-sites",
+     "agency": "Santa Cruz County Agricultural Commissioner",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "santa-cruz-pw-roadside",
+     "agency": "County of Santa Cruz Public Works (Community Development and Infrastructure)",
+     "program": "Targeted roadside herbicide application records under the spraying moratorium, 2020-present",
+     "status": "refused"
+    },
+    {
+     "id": "midpen-herbicide",
+     "agency": "Midpeninsula Regional Open Space District",
+     "program": "Herbicide application records with treatment locations on district preserves, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 43021
+  },
+  "Shasta": {
+   "rows": 47091,
+   "mapped": 20711,
+   "unmapped": 26380,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 46199,
+     "mapped": 19819,
+     "unmapped": 26380,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-30",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1236893.38,
+       "rows": 46199
+      }
+     ],
+     "acres": 608761.2
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 892,
+     "mapped": 892,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 5379.6,
+       "rows": 892
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 10180,
+     "placed": 4671,
+     "unplaced": 5509,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 190363.5,
+       "rows": 10180
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 21259,
+    "named": 19787,
+    "pct": 93.1
+   },
+   "region": "shasta-cascade",
+   "requests": [
+    {
+     "id": "caltrans-d2-north-valley",
+     "agency": "Caltrans District 2",
+     "program": "Roadside herbicide application records on state highways in Siskiyou, Modoc, Shasta, Trinity and Tehama counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "shasta-ag-names-sites",
+     "agency": "Shasta County Department of Agriculture",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "shasta-pw-roadside",
+     "agency": "Shasta County Department of Public Works",
+     "program": "Roadside weed spraying (herbicide) records for county roads, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "acid-canal-herbicide",
+     "agency": "Anderson-Cottonwood Irrigation District",
+     "program": "Aquatic herbicide (including acrolein) and ditchbank herbicide application records for district canals, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "reu-row-herbicide",
+     "agency": "City of Redding (Redding Electric Utility)",
+     "program": "Herbicide application records for utility-managed sites, fuel reduction and power line rights-of-way, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 10180
+  },
+  "Sierra": {
+   "rows": 2113,
+   "mapped": 684,
+   "unmapped": 1429,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 2007,
+     "mapped": 578,
+     "unmapped": 1429,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 18821.79,
+       "rows": 2007
+      }
+     ],
+     "acres": 17109.3
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 106,
+     "mapped": 106,
+     "unmapped": 0,
+     "y0": 2023,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 140.7,
+       "rows": 106
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 400,
+     "placed": 69,
+     "unplaced": 331,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1060.1,
+       "rows": 400
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 707,
+    "named": 569,
+    "pct": 80.5
+   },
+   "region": "northern-sierra",
+   "requests": [
+    {
+     "id": "sierra-county-water",
+     "agency": "County of Sierra (via County Counsel)",
+     "program": "Water monitoring",
+     "status": "ingested"
+    },
+    {
+     "id": "sierra-valley-gmd",
+     "agency": "Sierra Valley Groundwater Management District",
+     "program": "Water monitoring (groundwater wells, analytes, results)",
+     "status": "delivered"
+    },
+    {
+     "id": "blm-ca-foia",
+     "agency": "Bureau of Land Management, California State Office (Eagle Lake / Mother Lode field offices)",
+     "program": "Pesticide Use Proposals + application records (FOIA)",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sierra-ag-names-sites",
+     "agency": "Plumas-Sierra Counties Department of Agriculture (Sierra County)",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 400
+  },
+  "Siskiyou": {
+   "rows": 39085,
+   "mapped": 32768,
+   "unmapped": 6317,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 39078,
+     "mapped": 32761,
+     "unmapped": 6317,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 4483698.59,
+       "rows": 39078
+      }
+     ],
+     "acres": 1553753.0
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 7,
+     "mapped": 7,
+     "unmapped": 0,
+     "y0": 2021,
+     "y1": 2023,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 169.3,
+       "rows": 7
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 8735,
+     "placed": 7476,
+     "unplaced": 1259,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 930573.8,
+       "rows": 8735
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 33195,
+    "named": 753,
+    "pct": 2.3
+   },
+   "region": "shasta-cascade",
+   "requests": [
+    {
+     "id": "caltrans-d2-north-valley",
+     "agency": "Caltrans District 2",
+     "program": "Roadside herbicide application records on state highways in Siskiyou, Modoc, Shasta, Trinity and Tehama counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "siskiyou-ag-names-sites",
+     "agency": "Siskiyou County Department of Agriculture",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "siskiyou-pw-roadside",
+     "agency": "Siskiyou County Department of Public Works",
+     "program": "Roadside herbicide (no-growth zone and noxious weed) application records for county roads, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 8735
+  },
+  "Solano": {
+   "rows": 182956,
+   "mapped": 124275,
+   "unmapped": 58681,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 182956,
+     "mapped": 124275,
+     "unmapped": 58681,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 7013059.45,
+       "rows": 182956
+      }
+     ],
+     "acres": 5234092.9
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 44315,
+     "placed": 30650,
+     "unplaced": 13665,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1134158.6,
+       "rows": 44315
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 124275,
+    "named": 124025,
+    "pct": 99.8
+   },
+   "region": "sacramento-valley",
+   "requests": [
+    {
+     "id": "solano",
+     "agency": "Solano County Agriculture/Weights & Measures",
+     "program": "Operator names",
+     "status": "delivered"
+    },
+    {
+     "id": "caltrans-d4",
+     "agency": "Caltrans District 4",
+     "program": "Roadside herbicide application records on state highways in Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "solano-ag-sites",
+     "agency": "Solano County Department of Agriculture",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "solano-pw-roadside",
+     "agency": "Solano County Department of Resource Management - Public Works",
+     "program": "Roadside and right-of-way herbicide application records on county roads, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sid-canal-herbicide",
+     "agency": "Solano Irrigation District",
+     "program": "Aquatic herbicide and algaecide application records for district canals and laterals, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "scwa-herbicide",
+     "agency": "Solano County Water Agency",
+     "program": "Aquatic and bank herbicide application records for agency flood control channels, the Putah South Canal and Lake Solano, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 44315
+  },
+  "Sonoma": {
+   "rows": 420244,
+   "mapped": 367889,
+   "unmapped": 52355,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 420244,
+     "mapped": 367889,
+     "unmapped": 52355,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 12551045.05,
+       "rows": 420244
+      }
+     ],
+     "acres": 5438240.3
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 94625,
+     "placed": 82628,
+     "unplaced": 11997,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2408468.8,
+       "rows": 94625
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 367889,
+    "named": 300802,
+    "pct": 81.8
+   },
+   "region": "bay-area",
+   "requests": [
+    {
+     "id": "sonoma-26-415",
+     "agency": "Sonoma County Dept of Agriculture/Weights & Measures",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "sonoma-ag-sites",
+     "agency": "Sonoma County Dept of Agriculture/Weights & Measures",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "sonoma-spi-roadside",
+     "agency": "Sonoma County Public Infrastructure (SPI)",
+     "program": "Herbicide application records on county road rights-of-way, road yards, refuse sites and the airport, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sonoma-water-herbicide",
+     "agency": "Sonoma County Water Agency (Sonoma Water)",
+     "program": "Herbicide application records for Stream Maintenance Program channels and agency facilities, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "smart-row-herbicide",
+     "agency": "Sonoma-Marin Area Rail Transit District (SMART)",
+     "program": "Railroad right-of-way vegetation control and herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d4",
+     "agency": "Caltrans District 4",
+     "program": "Roadside herbicide application records on state highways in Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma counties, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 94625
+  },
+  "Stanislaus": {
+   "rows": 988096,
+   "mapped": 917996,
+   "unmapped": 70100,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 725717,
+     "mapped": 655617,
+     "unmapped": 70100,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 33014443.29,
+       "rows": 725717
+      }
+     ],
+     "acres": 23111535.8
+    },
+    {
+     "id": "pur-cac-stanislaus",
+     "label": "Stanislaus County Agricultural Commissioner use reports",
+     "status": "loaded",
+     "rows": 262379,
+     "mapped": 262379,
+     "unmapped": 0,
+     "y0": 2025,
+     "y1": 2026,
+     "d0": "2022-07-17",
+     "d1": "2026-11-16",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 8998179.15,
+       "rows": 262379
+      }
+     ],
+     "acres": 9948012.6
+    }
+   ],
+   "held": [],
+   "naming": {
+    "apps": 917996,
+    "named": 822912,
+    "pct": 89.6
+   },
+   "region": "san-joaquin-valley",
+   "requests": [
+    {
+     "id": "stanislaus",
+     "agency": "Stanislaus County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "self_serve"
+    },
+    {
+     "id": "stanislaus-pur-current",
+     "agency": "Stanislaus County Agricultural Commissioner (GIS open-data hub)",
+     "program": "PUR use reports 2021-2026 with AI pounds (ArcGIS feature service)",
+     "status": "ingested"
+    },
+    {
+     "id": "stanislaus-pw-roadside",
+     "agency": "Stanislaus County Department of Public Works",
+     "program": "Roadside herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d10",
+     "agency": "Caltrans District 10",
+     "program": "Roadside herbicide application records on state highways in Stanislaus County, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "tid-canal-herbicide",
+     "agency": "Turlock Irrigation District",
+     "program": "Canal, lateral and drain herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "mid-canal-herbicide",
+     "agency": "Modesto Irrigation District",
+     "program": "Canal, lateral and drain herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "oid-canal-herbicide",
+     "agency": "Oakdale Irrigation District",
+     "program": "Aquatic herbicide application records for district canals and laterals, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 0,
+   "pur2025_note": "PUR 2025 rows for this county were left out of the statewide extract because county data is used instead."
+  },
+  "Sutter": {
+   "rows": 223130,
+   "mapped": 195917,
+   "unmapped": 27213,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 223130,
+     "mapped": 195917,
+     "unmapped": 27213,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 12799572.54,
+       "rows": 223130
+      }
+     ],
+     "acres": 8313341.4
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 997,
+     "placed": 823,
+     "unplaced": 174,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 25135.63,
+       "rows": 751
+      }
+     ],
+     "adjuvant_rows": 246,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 50449,
+     "placed": 44017,
+     "unplaced": 6432,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2007889.0,
+       "rows": 50449
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 195917,
+    "named": 195917,
+    "pct": 100.0
+   },
+   "region": "sacramento-valley",
+   "requests": [
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "sutter-ag-sites",
+     "agency": "Sutter County Agricultural Department",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 51446
+  },
+  "Tehama": {
+   "rows": 156082,
+   "mapped": 139896,
+   "unmapped": 16186,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 156026,
+     "mapped": 139840,
+     "unmapped": 16186,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 5754332.67,
+       "rows": 156026
+      }
+     ],
+     "acres": 3963997.9
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 56,
+     "mapped": 56,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2022,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 1229.9,
+       "rows": 56
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 37239,
+     "placed": 33399,
+     "unplaced": 3840,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1016602.6,
+       "rows": 37239
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 139976,
+    "named": 139832,
+    "pct": 99.9
+   },
+   "region": "shasta-cascade",
+   "requests": [
+    {
+     "id": "tehama",
+     "agency": "Tehama County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "caltrans-d2-north-valley",
+     "agency": "Caltrans District 2",
+     "program": "Roadside herbicide application records on state highways in Siskiyou, Modoc, Shasta, Trinity and Tehama counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "tehama-ag-sites",
+     "agency": "Tehama County Department of Agriculture",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "rcd-tehama-herbicide",
+     "agency": "Resource Conservation District of Tehama County",
+     "program": "Herbicide application records for roadside fuel treatment and forest health projects, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 37239
+  },
+  "Trinity": {
+   "rows": 4119,
+   "mapped": 2832,
+   "unmapped": 1287,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 4119,
+     "mapped": 2832,
+     "unmapped": 1287,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 123683.12,
+       "rows": 4119
+      }
+     ],
+     "acres": 113580.6
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 1171,
+     "placed": 895,
+     "unplaced": 276,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 24791.4,
+       "rows": 1171
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 2832,
+    "named": 1968,
+    "pct": 69.5
+   },
+   "region": "north-coast",
+   "requests": [
+    {
+     "id": "caltrans-d2-north-valley",
+     "agency": "Caltrans District 2",
+     "program": "Roadside herbicide application records on state highways in Siskiyou, Modoc, Shasta, Trinity and Tehama counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "trinity-ag-names-sites",
+     "agency": "Trinity County Agriculture / Weights and Measures",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 1171
+  },
+  "Tulare": {
+   "rows": 1567551,
+   "mapped": 1507012,
+   "unmapped": 60539,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 1567354,
+     "mapped": 1506816,
+     "unmapped": 60538,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 82334227.48,
+       "rows": 1567354
+      }
+     ],
+     "acres": 41037347.9
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 197,
+     "mapped": 196,
+     "unmapped": 1,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 7848.2,
+       "rows": 197
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 341041,
+     "placed": 328352,
+     "unplaced": 12689,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 14257335.8,
+       "rows": 341041
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 1507052,
+    "named": 1428002,
+    "pct": 94.8
+   },
+   "region": "san-joaquin-valley",
+   "requests": [
+    {
+     "id": "tulare-26-638",
+     "agency": "Tulare County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "ingested"
+    },
+    {
+     "id": "tulare-id-canal-herbicide",
+     "agency": "Tulare Irrigation District",
+     "program": "Canal, pipeline and recharge-basin herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "ltrid-canal-herbicide",
+     "agency": "Lower Tule River Irrigation District",
+     "program": "Canal and ditch herbicide application records, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "caltrans-d6-tulare-kings-madera",
+     "agency": "Caltrans District 6",
+     "program": "Roadside herbicide application records on state highways in Tulare, Kings and Madera counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "krcd-herbicide",
+     "agency": "Kings River Conservation District",
+     "program": "Herbicide application records for levees, channels and the Crescent Bypass, 2020-present",
+     "status": "sent"
+    }
+   ],
+   "held_rows": 341041
+  },
+  "Tuolumne": {
+   "rows": 18621,
+   "mapped": 4718,
+   "unmapped": 13903,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 17892,
+     "mapped": 3989,
+     "unmapped": 13903,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 238383.83,
+       "rows": 17892
+      }
+     ],
+     "acres": 101783.7
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 729,
+     "mapped": 729,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 19549.9,
+       "rows": 729
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 3493,
+     "placed": 731,
+     "unplaced": 2762,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 41546.8,
+       "rows": 3493
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 4965,
+    "named": 3989,
+    "pct": 80.3
+   },
+   "region": "central-sierra",
+   "requests": [
+    {
+     "id": "caltrans-d10-sj-merced-foothills",
+     "agency": "Caltrans District 10",
+     "program": "Roadside herbicide application records on state highways in San Joaquin, Merced, Alpine, Amador, Calaveras, Mariposa and Tuolumne counties, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "sfpuc-watershed-herbicide",
+     "agency": "San Francisco Public Utilities Commission",
+     "program": "Herbicide treatment records with locations on SFPUC watershed lands and rights-of-way, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "tuolumne-ag-names-sites",
+     "agency": "Tuolumne County Agricultural Commissioner",
+     "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "delivered"
+    },
+    {
+     "id": "tuolumne-pw-roadside",
+     "agency": "Tuolumne County Public Works (Road Operations)",
+     "program": "Roadside vegetation control herbicide records for county roads and CSA roads, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "tuolumne-rim-fire-herbicide",
+     "agency": "Tuolumne County Administration Office (Rim Fire Master Stewardship Agreement)",
+     "program": "Herbicide release application records for Rim Fire reforestation units under the Master Stewardship Agreement, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "tud-ditch-herbicide",
+     "agency": "Tuolumne Utilities District",
+     "program": "Herbicide and aquatic pesticide application records for district ditches, canals and reservoirs, 2020-present",
+     "status": "awaiting_us"
+    }
+   ],
+   "held_rows": 3493
+  },
+  "Ventura": {
+   "rows": 659825,
+   "mapped": 569949,
+   "unmapped": 89876,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 659822,
+     "mapped": 569946,
+     "unmapped": 89876,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 28328095.28,
+       "rows": 659822
+      }
+     ],
+     "acres": 9520398.4
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 3,
+     "mapped": 3,
+     "unmapped": 0,
+     "y0": 2022,
+     "y1": 2022,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 118.0,
+       "rows": 3
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 128016,
+     "placed": 108535,
+     "unplaced": 19481,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 6106555.4,
+       "rows": 128016
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 569966,
+    "named": 382677,
+    "pct": 67.1
+   },
+   "region": "central-coast",
+   "requests": [
+    {
+     "id": "ventura",
+     "agency": "Ventura County Agriculture/Weights & Measures",
+     "program": "Operator names",
+     "status": "delivered"
+    },
+    {
+     "id": "metrolink-row-herbicide",
+     "agency": "Southern California Regional Rail Authority (Metrolink)",
+     "program": "Railroad right-of-way herbicide application records, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d7",
+     "agency": "Caltrans District 7",
+     "program": "Roadside herbicide application records on state highways in Los Angeles and Ventura counties, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "ventura-pwa-herbicide",
+     "agency": "Ventura County Public Works Agency (roads and Ventura County Watershed Protection District)",
+     "program": "Herbicide application records on county roads and Watershed Protection District channels and basins, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 128016
+  },
+  "Yolo": {
+   "rows": 275976,
+   "mapped": 219925,
+   "unmapped": 56051,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 275976,
+     "mapped": 219925,
+     "unmapped": 56051,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 17680216.03,
+       "rows": 275976
+      }
+     ],
+     "acres": 10181928.0
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 910,
+     "placed": 882,
+     "unplaced": 28,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 39290.95,
+       "rows": 731
+      }
+     ],
+     "adjuvant_rows": 179,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 61282,
+     "placed": 48546,
+     "unplaced": 12736,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 3332730.3,
+       "rows": 61282
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 219925,
+    "named": 210595,
+    "pct": 95.8
+   },
+   "region": "sacramento-valley",
+   "requests": [
+    {
+     "id": "yolo-ag-sites",
+     "agency": "Yolo County Department of Agriculture",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "yolo-ag-roadside",
+     "agency": "Yolo County Department of Agriculture (roadside weed control)",
+     "program": "Herbicide application records for the department's weed control on county roads, state highways and special-district rights-of-way, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "ycfcwcd-canal-herbicide",
+     "agency": "Yolo County Flood Control & Water Conservation District",
+     "program": "Aquatic and canal-bank herbicide application records, 2020-present",
+     "status": "sent"
+    },
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "scwa-herbicide",
+     "agency": "Solano County Water Agency",
+     "program": "Aquatic and bank herbicide application records for agency flood control channels, the Putah South Canal and Lake Solano, 2020-present",
+     "status": "acknowledged"
+    }
+   ],
+   "held_rows": 62192
+  },
+  "Yuba": {
+   "rows": 102236,
+   "mapped": 80440,
+   "unmapped": 21796,
+   "sources": [
+    {
+     "id": "pur",
+     "label": "CDPR Pesticide Use Reports (PUR)",
+     "status": "loaded",
+     "rows": 102152,
+     "mapped": 80356,
+     "unmapped": 21796,
+     "y0": 2020,
+     "y1": 2024,
+     "d0": "2020-01-01",
+     "d1": "2024-12-31",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 5087131.18,
+       "rows": 102152
+      }
+     ],
+     "acres": 3068460.7
+    },
+    {
+     "id": "facts",
+     "label": "USDA Forest Service FACTS chemical treatments",
+     "status": "loaded",
+     "rows": 84,
+     "mapped": 84,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": null,
+     "d1": null,
+     "amounts": [
+      {
+       "unit": "acres",
+       "amount": 1053.2,
+       "rows": 84
+      }
+     ]
+    }
+   ],
+   "held": [
+    {
+     "id": "caltrans-d3",
+     "label": "Caltrans District 3 roadside herbicide work orders",
+     "status": "received, not loaded",
+     "rows": 604,
+     "placed": 483,
+     "unplaced": 121,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 15595.38,
+       "rows": 478
+      }
+     ],
+     "adjuvant_rows": 126,
+     "note": "Product lines; placed rows sit at the midpoint of the road stretch in the work order, so the location is approximate. Adjuvant and spreader lines carry no active ingredient and no amount. Waiting on the location-quality column before loading.",
+     "files": "data/incoming/2026-12/caltrans-d3/"
+    },
+    {
+     "id": "pur-2025",
+     "label": "CDPR Pesticide Use Reports 2025 (records request #26-1234)",
+     "status": "received, not loaded",
+     "rows": 23656,
+     "placed": 18153,
+     "unplaced": 5503,
+     "y0": 2025,
+     "y1": 2025,
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 843766.6,
+       "rows": 23656
+      }
+     ],
+     "note": "Staged statewide extract, not yet loaded into the database.",
+     "files": "data/incoming/2026-12/pur2025-statewide/"
+    }
+   ],
+   "naming": {
+    "apps": 80520,
+    "named": 80146,
+    "pct": 99.5
+   },
+   "region": "northern-sierra",
+   "requests": [
+    {
+     "id": "yuba",
+     "agency": "Yuba County Agricultural Commissioner",
+     "program": "Operator names",
+     "status": "acknowledged"
+    },
+    {
+     "id": "caltrans-d3-valley-sierra",
+     "agency": "Caltrans District 3",
+     "program": "Roadside herbicide application records on state highways in Butte, Colusa, El Dorado, Glenn, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo and Yuba counties, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "yuba-ag-sites",
+     "agency": "Yuba County Agricultural Commissioner",
+     "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "yuba-pw-roadside",
+     "agency": "Yuba County Public Works",
+     "program": "Roadside herbicide application records on county roads, 2020-present",
+     "status": "acknowledged"
+    },
+    {
+     "id": "yuba-water-herbicide",
+     "agency": "Yuba Water Agency",
+     "program": "Herbicide application records on agency lands, reservoirs, levees and facilities, 2020-present",
+     "status": "delivered"
+    }
+   ],
+   "held_rows": 24260
+  }
+ }
+}
