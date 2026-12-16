@@ -1,0 +1,668 @@
+{
+  "source_files": [
+    {
+      "file": "Alta Treated Water Quality Sampling Results 2026.xlsx",
+      "system": "Alta",
+      "water_type": "treated",
+      "sheet_title": "Alta Treated Water Quality Sampling Results",
+      "rows": 1039,
+      "sha256": "388d53a742636dd8e3d5787d1c02b3c477f80ff25e97aaca99e214252e0e383b"
+    },
+    {
+      "file": "American River Water Quality Sampling Results 2026.xlsx",
+      "system": "American River",
+      "water_type": "raw",
+      "sheet_title": "American River Raw Water Quality Sampling Results",
+      "rows": 953,
+      "sha256": "07db92c6ce1ec88ffc4a4d9b29690f8682fe9008ba6ae5efc7a6757561b121fa"
+    },
+    {
+      "file": "Applegate Treated Water Quality Sampling Results 2026.xlsx",
+      "system": "Applegate",
+      "water_type": "treated",
+      "sheet_title": "Applegate Treated Water Quality Sampling Results",
+      "rows": 918,
+      "sha256": "b65736c17c99fc58a39d0256d963f964b72f6b9d6e64dead48ad7d48e7be6c91"
+    },
+    {
+      "file": "Auburn Treated Water Quality Sampling Results2026.xlsx",
+      "system": "Auburn",
+      "water_type": "treated",
+      "sheet_title": "Auburn Treated Water Quality Sampling Results",
+      "rows": 861,
+      "sha256": "2e3b50510338b75f5e73494ac0b855e71f88b7da513b070e010f452ba3e554bb"
+    },
+    {
+      "file": "Bowman Treated Water Quality Sampling Results 2026.xlsx",
+      "system": "Bowman",
+      "water_type": "treated",
+      "sheet_title": "Bowman Treated Water Quality Sampling Results",
+      "rows": 832,
+      "sha256": "388ab0fcde6af95c8ce9096f7eb5b53b85f11f7d1be41bf721554560dbd2bfd3"
+    },
+    {
+      "file": "Colfax Treated Water Quality Sampling Results 2026.xlsx",
+      "system": "Colfax",
+      "water_type": "treated",
+      "sheet_title": "Colfax Treated Water Quality Sampling Results",
+      "rows": 913,
+      "sha256": "6ac0b3180e41f381f565abe228c5e1f6647a8b1df1147415135e0e6b5b09b780"
+    },
+    {
+      "file": "Foothill Treated Water Quality Sampling Results 2026.xlsx",
+      "system": "Foothill",
+      "water_type": "treated",
+      "sheet_title": "Foothill Treated Water Quality Sampling Results",
+      "rows": 847,
+      "sha256": "b5e83348d4f3318eca29fe75e9395cce655f145417b9fcad92a136c71de1a55e"
+    },
+    {
+      "file": "Monte Vista Treated Water Quality Sampling Results 2026.xlsx",
+      "system": "Monte Vista",
+      "water_type": "treated",
+      "sheet_title": "Monte Vista Treated Water Quality Sampling Results",
+      "rows": 907,
+      "sha256": "748460db54ecd32e3dd5cc0a749141d489a2ac8e0b09bd771a00e4af01207812"
+    },
+    {
+      "file": "Sunset Treated Water Quality Sampling Results 2026.xlsx",
+      "system": "Sunset",
+      "water_type": "treated",
+      "sheet_title": "Sunset Treated Water Quality Sampling Results",
+      "rows": 900,
+      "sha256": "e8f8533d983f0320349938e3f77753d1884de7bd8f8c5db702a80ee330b1ea4b"
+    },
+    {
+      "file": "Weimar Treateed Water Quality Sampling Results 2026.xlsx",
+      "system": "Weimar",
+      "water_type": "treated",
+      "sheet_title": "Weimar Treated Water Quality Sampling Results",
+      "rows": 519,
+      "sha256": "832197e11aef5efca29d17c2f12d37b07981fe01abe2ec5fd192b4ee93ebf533"
+    }
+  ],
+  "pdf_sha256": "a7a65a3d6bb698aa3355e2f8988e11948fdd77d5159e83b12cfef1e8c4ee1814",
+  "workbook_rows_total": 8689,
+  "workbook_rows_by_system": {
+    "Alta": {
+      "rows": 1039,
+      "detect": 160,
+      "non_detect": 879
+    },
+    "American River": {
+      "rows": 953,
+      "detect": 209,
+      "non_detect": 744
+    },
+    "Applegate": {
+      "rows": 918,
+      "detect": 186,
+      "non_detect": 732
+    },
+    "Auburn": {
+      "rows": 861,
+      "detect": 161,
+      "non_detect": 700
+    },
+    "Bowman": {
+      "rows": 832,
+      "detect": 155,
+      "non_detect": 677
+    },
+    "Colfax": {
+      "rows": 913,
+      "detect": 162,
+      "non_detect": 751
+    },
+    "Foothill": {
+      "rows": 847,
+      "detect": 165,
+      "non_detect": 682
+    },
+    "Monte Vista": {
+      "rows": 907,
+      "detect": 166,
+      "non_detect": 741
+    },
+    "Sunset": {
+      "rows": 900,
+      "detect": 139,
+      "non_detect": 761
+    },
+    "Weimar": {
+      "rows": 519,
+      "detect": 126,
+      "non_detect": 393
+    }
+  },
+  "workbook_date_range": [
+    "2018-01-29",
+    "2026-11-05"
+  ],
+  "pesticide_herbicide_rows": 586,
+  "pesticide_herbicide_rows_by_system": {
+    "Alta": {
+      "rows": 65,
+      "detect": 0,
+      "non_detect": 65
+    },
+    "American River": {
+      "rows": 60,
+      "detect": 0,
+      "non_detect": 60
+    },
+    "Applegate": {
+      "rows": 58,
+      "detect": 0,
+      "non_detect": 58
+    },
+    "Auburn": {
+      "rows": 59,
+      "detect": 0,
+      "non_detect": 59
+    },
+    "Bowman": {
+      "rows": 59,
+      "detect": 0,
+      "non_detect": 59
+    },
+    "Colfax": {
+      "rows": 59,
+      "detect": 0,
+      "non_detect": 59
+    },
+    "Foothill": {
+      "rows": 60,
+      "detect": 0,
+      "non_detect": 60
+    },
+    "Monte Vista": {
+      "rows": 59,
+      "detect": 0,
+      "non_detect": 59
+    },
+    "Sunset": {
+      "rows": 62,
+      "detect": 0,
+      "non_detect": 62
+    },
+    "Weimar": {
+      "rows": 45,
+      "detect": 0,
+      "non_detect": 45
+    }
+  },
+  "pesticide_herbicide_date_range": [
+    "2018-08-06",
+    "2026-08-26"
+  ],
+  "herbicide_rows": 193,
+  "herbicide_rows_by_system": {
+    "Alta": {
+      "rows": 19,
+      "detect": 0,
+      "non_detect": 19
+    },
+    "American River": {
+      "rows": 20,
+      "detect": 0,
+      "non_detect": 20
+    },
+    "Applegate": {
+      "rows": 19,
+      "detect": 0,
+      "non_detect": 19
+    },
+    "Auburn": {
+      "rows": 19,
+      "detect": 0,
+      "non_detect": 19
+    },
+    "Bowman": {
+      "rows": 19,
+      "detect": 0,
+      "non_detect": 19
+    },
+    "Colfax": {
+      "rows": 19,
+      "detect": 0,
+      "non_detect": 19
+    },
+    "Foothill": {
+      "rows": 20,
+      "detect": 0,
+      "non_detect": 20
+    },
+    "Monte Vista": {
+      "rows": 19,
+      "detect": 0,
+      "non_detect": 19
+    },
+    "Sunset": {
+      "rows": 19,
+      "detect": 0,
+      "non_detect": 19
+    },
+    "Weimar": {
+      "rows": 20,
+      "detect": 0,
+      "non_detect": 20
+    }
+  },
+  "herbicide_date_range": [
+    "2019-03-11",
+    "2025-07-22"
+  ],
+  "pesticide_herbicide_by_analyte": {
+    "1,2-DIBROMO-3-CHLOROPROPANE": {
+      "group": "fumigant/nematicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.01"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "1,3-DICHLOROPROPENE": {
+      "group": "fumigant/nematicide",
+      "rows": 88,
+      "detect": 0,
+      "non_detect": 88,
+      "systems": 10,
+      "rl_values": [
+        "0.5"
+      ],
+      "first": "2018-08-06",
+      "last": "2026-08-26"
+    },
+    "2,4,5-TP": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "1"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "2,4-D": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "10"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "ATRAZINE": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.25"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "BENTAZON": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "2"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "BHC-GAMMA": {
+      "group": "insecticide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.01"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "CARBOFURAN": {
+      "group": "insecticide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "5"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "CHLORDANE": {
+      "group": "insecticide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.1"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "CIS-1,3-DICHLOROPROPENE": {
+      "group": "fumigant/nematicide",
+      "rows": 87,
+      "detect": 0,
+      "non_detect": 87,
+      "systems": 10,
+      "rl_values": [
+        "0.5"
+      ],
+      "first": "2018-08-06",
+      "last": "2026-08-26"
+    },
+    "DALAPON": {
+      "group": "herbicide",
+      "rows": 9,
+      "detect": 0,
+      "non_detect": 9,
+      "systems": 9,
+      "rl_values": [
+        "10"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "DICAMBA": {
+      "group": "herbicide",
+      "rows": 1,
+      "detect": 0,
+      "non_detect": 1,
+      "systems": 1,
+      "rl_values": [
+        "1.5"
+      ],
+      "first": "2024-08-14",
+      "last": "2024-08-14"
+    },
+    "DINOSEB": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "2"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "DIQUAT": {
+      "group": "herbicide",
+      "rows": 30,
+      "detect": 0,
+      "non_detect": 30,
+      "systems": 10,
+      "rl_values": [
+        "0.4",
+        "4"
+      ],
+      "first": "2019-03-11",
+      "last": "2025-07-22"
+    },
+    "ENDOTHALL": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "45"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "ENDRIN": {
+      "group": "insecticide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.01"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "ETHYLENE DIBROMIDE": {
+      "group": "fumigant/nematicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.02"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "GLYPHOSATE": {
+      "group": "herbicide",
+      "rows": 31,
+      "detect": 0,
+      "non_detect": 31,
+      "systems": 10,
+      "rl_values": [
+        "5",
+        "25"
+      ],
+      "first": "2019-08-13",
+      "last": "2025-07-22"
+    },
+    "HEPTACHLOR": {
+      "group": "insecticide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.01"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "HEPTACHLOR EPOXIDE": {
+      "group": "insecticide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.01"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "HEXACHLOROBENZENE": {
+      "group": "fungicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.01"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "HEXACHLOROCYCLOPENTADIENE": {
+      "group": "pesticide intermediate",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.05",
+        "1"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "LASSO": {
+      "group": "herbicide",
+      "rows": 12,
+      "detect": 0,
+      "non_detect": 12,
+      "systems": 10,
+      "rl_values": [
+        "0.2",
+        "1"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "METHOXYCHLOR": {
+      "group": "insecticide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.1"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "MOLINATE": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.5"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "OXAMYL": {
+      "group": "insecticide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "5"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "PENTACHLOROPHENOL": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.2"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "PICLORAM": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "1"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "SIMAZINE": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.25"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "THIOBENCARB (BOLERO)": {
+      "group": "herbicide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "1"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "TOXAPHENE": {
+      "group": "insecticide",
+      "rows": 10,
+      "detect": 0,
+      "non_detect": 10,
+      "systems": 10,
+      "rl_values": [
+        "0.49",
+        "0.5"
+      ],
+      "first": "2024-08-08",
+      "last": "2025-07-22"
+    },
+    "TRANS-1,3-DICHLOROPROPENE": {
+      "group": "fumigant/nematicide",
+      "rows": 88,
+      "detect": 0,
+      "non_detect": 88,
+      "systems": 10,
+      "rl_values": [
+        "0.5"
+      ],
+      "first": "2018-08-06",
+      "last": "2026-08-26"
+    }
+  },
+  "classified_analytes_missing_from_workbooks": [],
+  "looked_for_not_analyzed": {
+    "TRICLOPYR": false,
+    "AMINOPYRALID": false,
+    "IMAZAPYR": false,
+    "HEXAZINONE": false,
+    "CLOPYRALID": false,
+    "AMPA": false,
+    "SULFOMETURON-METHYL": false,
+    "DIURON": false,
+    "OXYFLURFEN": false,
+    "BROMACIL": false
+  },
+  "non_detect_without_rl_in_subset": 0,
+  "non_detect_without_rl_all_rows": 154,
+  "pdf_tables": {
+    "canal_herbicide_application_rows": 38,
+    "land_pesticide_use_rows": 210,
+    "check": "passed: transcribed table values match the PDF text"
+  },
+  "excluded_rows": 0
+}
