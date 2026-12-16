@@ -400,17 +400,22 @@ Facebook Sharing Debugger / X Card Validator to refresh what they show.
   (shared promise, no extra request). Clicking it opens the map.
 - Carto `light_all` tiles now return an "API KEY REQUIRED" image (checked 2026-11-19). The main map's Streets basemap was switched to Esri World Street Map (keyless, same server as Satellite).
 
-## Bug Fire burn scar, Nevada (2026-12-16)
-- New map overlay **"Announced spraying - Bug Fire burn scar (BLM, Nevada)"**, on by default, from `data/nevada/bug_fire_2026.json`
-  (`build/gen_nv_bug_fire.py`; needs `services3.arcgis.com`, shapely, pyproj). It draws the NIFC WFIGS perimeter of the 2026 Bug Fire
-  (2026-NVCCD-030683, 93,733 ac; began in Lassen County, CA; about 11,300 ac west of the state line) and a popup with BLM Carson City
-  District's 2026-10-20 announcement of aerial pre-emergent herbicide on 18,600 ac of BLM land inside it. BLM published no product and no
-  treatment boundary, so the popup says the outline is the whole perimeter and that no record confirms the application date. Not counted
-  in map totals.
-- The outline is SVG in its own pane (`burnscar`, z 360, pointer-events none) so it never stacks a canvas over the dots. The page's global
-  `svg{max-width:100%}` collapsed pane SVGs to 0 px; `.leaflet-pane>svg{max-width:none!important}` fixes that for any future vector pane.
-- FOIA to BLM Nevada for the decision record, treatment GIS, products and application records is portal-ready
-  (`records-requests/outbox/2026-12-16-nevada/`, tracker row `blm-nv-bug-fire-foia`, status drafted). When it delivers, replace the perimeter
-  with the treatment polygons.
-- Context: protectnevada.us (a separate advocacy group, not affiliated) tracks the same treatment, plus USFS Hawk and Bull fire plans
-  (Humboldt-Toiyabe, Carson Ranger District; not before fall 2027 per their post). Not on the map: no agency source yet.
+## Nevada burn scars: herbicide plans (2026-12-16)
+- Map overlay **"Herbicide plans - Nevada burn scars (2026)"**, on by default, from `data/nevada/burn_scars_2026.json`
+  (`build/gen_nv_burn_scars.py`; needs `services3.arcgis.com`, shapely, pyproj). Each fire is its NIFC WFIGS perimeter plus a
+  **status** saying how solid the herbicide claim is, with its own outline style:
+  - `announced` (purple): **Bug Fire** (2026-NVCCD-030683, 93,733 ac; began in Lassen County, CA, about 11,300 ac on the CA side).
+    BLM Carson City District release 2026-10-20: aerial pre-emergent on 18,600 ac of BLM land, product not named.
+    FOIA filed 2026-12-15 (tracker `blm-nv-bug-fire-foia`).
+  - `reported` (orange): **Hawk Fire** (2026-NVTMFX-030739, 15,083 ac). KOLO 2026-10-30 quotes a Theodore Roosevelt Conservation
+    Partnership representative: NDOW plans aerial indaziflam by helicopter, likely the whole scar, then seeding. No agency document seen.
+  - `no_decision` (gray): **Bull Fire** (2026-NVTMFX-030869, 1,529 ac). Only Protect Nevada's post: no herbicide decision yet, not
+    before fall 2027 (they point to the Forest Service's Carson Ranger District).
+- No agency has published a treatment boundary, so every popup says the outline is the whole perimeter and that no record confirms
+  an application. Not counted in map totals. People are described by role, never by name. Upgrade a fire's status only on an
+  agency document; replace a perimeter with treatment polygons when records arrive.
+- Outlines are SVG in their own pane (`burnscar`, z 360, pointer-events none) so they never stack a canvas over the dots. The page's
+  global `svg{max-width:100%}` collapsed pane SVGs to 0 px; `.leaflet-pane>svg{max-width:none!important}` fixes that.
+- Not mapped yet: **Stallion Fire** (2026-NVTMFX-030698, 40,691 ac): KOLO's account says NDOW will use indaziflam there too, and
+  Protect Nevada says BLM's 2026-10-05 rehabilitation decision covers up to 81,544 ac across Bug and Stallion. Also BLM's 2023
+  aerial treatment of the 2019 Baccarat Fire scar (3,200 ac) and 400 ac on Dry Valley Road (BLM release 2023-10-13).
