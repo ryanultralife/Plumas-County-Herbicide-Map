@@ -1,0 +1,235 @@
+{
+ "county": "Sacramento",
+ "files": {
+  "sacramento-dot-monthly-summary-2021.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 76,
+   "rows_out": 76,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 24,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 2,
+   "by_year": {
+    "2021": 76
+   },
+   "roster_permits": 2,
+   "roster_dropped_test_ids": []
+  },
+  "sacramento-dot-monthly-summary-2022.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 76,
+   "rows_out": 76,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 24,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 2,
+   "by_year": {
+    "2022": 76
+   },
+   "roster_permits": 2,
+   "roster_dropped_test_ids": []
+  },
+  "sacramento-dot-monthly-summary-2023.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 62,
+   "rows_out": 62,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 24,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 2,
+   "by_year": {
+    "2023": 62
+   },
+   "roster_permits": 2,
+   "roster_dropped_test_ids": []
+  },
+  "sacramento-dot-monthly-summary-2024.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 107,
+   "rows_out": 107,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 24,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 3,
+   "by_year": {
+    "2024": 107
+   },
+   "roster_permits": 3,
+   "roster_dropped_test_ids": []
+  },
+  "sacramento-dot-monthly-summary-2025.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 69,
+   "rows_out": 69,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 24,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 2,
+   "by_year": {
+    "2025": 69
+   },
+   "roster_permits": 2,
+   "roster_dropped_test_ids": []
+  },
+  "sacramento-dot-monthly-summary-2026.csv": {
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 61,
+   "rows_out": 61,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator",
+    "SPCB Stamp #",
+    "Submitted By",
+    "Entered By"
+   ],
+   "columns_kept": 24,
+   "scrubbed_cells": {},
+   "names_withheld_rows": 0,
+   "permits": 2,
+   "by_year": {
+    "2026": 61
+   },
+   "roster_permits": 2,
+   "roster_dropped_test_ids": []
+  }
+ },
+ "roster": {
+  "file": "sacramento-dot-2021-2026.csv",
+  "permits": 3,
+  "by_issuing_county_prefix": {
+   "34": 3
+  },
+  "name_rule": "permittee name on the latest report month"
+ },
+ "derived": {
+  "accepted_file": "sacramento-dot-monthly-summary-2021-2026-accepted.csv",
+  "accepted_rows": 391,
+  "by_source_year_file": {
+   "2021": {
+    "rows": 76,
+    "accepted_use": 57,
+    "permit_3400072": 53,
+    "not_accepted_draft_or_incomplete": 19,
+    "permit_3401601": 4
+   },
+   "2022": {
+    "rows": 76,
+    "accepted_use": 63,
+    "permit_3400072": 60,
+    "not_accepted_draft_or_incomplete": 13,
+    "permit_3401601": 3
+   },
+   "2023": {
+    "rows": 62,
+    "accepted_use": 49,
+    "permit_3400072": 48,
+    "not_accepted_draft_or_incomplete": 13,
+    "permit_3401601": 1
+   },
+   "2024": {
+    "rows": 107,
+    "not_accepted_draft_or_incomplete": 13,
+    "accepted_use": 94,
+    "permit_3401601": 2,
+    "permit_3401283": 25,
+    "permit_3400072": 67
+   },
+   "2025": {
+    "rows": 69,
+    "accepted_use": 67,
+    "permit_3401601": 4,
+    "not_accepted_draft_or_incomplete": 2,
+    "permit_3400072": 63
+   },
+   "2026": {
+    "rows": 61,
+    "accepted_use": 61,
+    "permit_3401601": 7,
+    "permit_3400072": 54
+   }
+  },
+  "not_accepted_rows_excluded_from_derived_file": {
+   "2021|INC/DFT": 11,
+   "2021|OK/SUB": 8,
+   "2022|INC/DFT": 4,
+   "2022|OK/DFT": 1,
+   "2022|OK/SUB": 8,
+   "2023|INC/DFT": 2,
+   "2023|OK/SUB": 11,
+   "2024|INC/DFT": 1,
+   "2024|OK/DFT": 1,
+   "2024|OK/SUB": 11,
+   "2025|OK/SUB": 2
+  },
+  "accepted_duplicate_keys_two_documents": {}
+ },
+ "pur_comparison": {
+  "2021": {
+   "county_use_line_in_pur": 57,
+   "pur_line_not_in_county_file|permit_3401283": 4
+  },
+  "2022": {
+   "county_use_line_in_pur": 63,
+   "pur_line_not_in_county_file|permit_3401283": 9
+  },
+  "2023": {
+   "county_use_line_in_pur": 49,
+   "pur_line_not_in_county_file|permit_3401283": 43
+  },
+  "2024": {
+   "county_use_line_in_pur": 94,
+   "pur_line_not_in_county_file|permit_3401283": 20
+  },
+  "2025": {
+   "county_use_line_in_pur": 67,
+   "pur_line_not_in_county_file|permit_3401283": 69
+  },
+  "2026": "no CDPR PUR file for this year"
+ },
+ "notes": [
+  "Monthly summaries: product quantity per permit and month; no site or location.",
+  "Rpt Status / Sub Status are kept in the per-year files; the derived file keeps ACC/DPR rows only.",
+  "Permit 3401283 (county water resources) appears only in the 2024 workbook."
+ ]
+}
