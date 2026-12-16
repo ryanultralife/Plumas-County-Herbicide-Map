@@ -18,7 +18,7 @@ The database connection string is held outside the repo; it is a secret and is n
 | `public.applications` | Statewide CDPR PUR **2020-2024** for all counties; Plumas **2025-2026** from the county's own export; Stanislaus **2025-2026** from the county's open-data service (262,379 rows, loaded 2026-12-04); USFS FACTS (refreshed in early December). **CDPR PUR 2025 is not loaded** (see pending loads). `acres` is populated for roughly 80% of 2020-2023 rows. |
 | `public.map_agg` | Materialized view, one cell per ~PLSS section (`round(lat/lon,3)`); drives the map. **38,683** cells on 2026-12-13. **It does not yet have the `n_approx` column** (checked 2026-12-13 through the public REST endpoint: "column map_agg.n_approx does not exist"). |
 | `public.juris_agg` | Region/county rollups; `top_owners` = `[owner, count, lbs]`. |
-| `public.operator_names` | Operator ids named from county rosters (87.6% of mapped applications statewide per `data/operator_coverage.json`). |
+| `public.operator_names` | Operator ids named from county rosters (91.5% of mapped applications statewide per `data/operator_coverage.json`, 2026-12-15). |
 | `public.network_signups` | Private table behind `/api/network-signup`; its migration (`20261116223232`) is recorded in `supabase/migrations` (#80). |
 | `supabase/migrations` | Holds four recorded migrations. It **cannot build the schema from scratch** (some tables predate it), so the Supabase Preview check fails on code PRs. That failure is expected and not a merge blocker; a baseline migration is the open fix. |
 
@@ -43,7 +43,7 @@ Normalizers and CSVs are committed under `data/incoming/2026-12/`; each folder R
 | **Caltrans District 3** work orders 2020-2026 | #77, #79 | 10,033 rows. Check PUR overlap first, then the `loc_quality` migrations in `data/incoming/2026-12/caltrans-d3/sql/` (column, load, flag batches, `map_agg_next`, swap). The swap adds `n_approx` to the live view. |
 | **Yuba** permit sites 2020-2026 | #74 | 25,686 site rows; roster 421 permits. Permit sites, not use records. |
 | **San Benito CWD** 2024 use reports | #75 | Normalizer only. |
-| **County rosters / permit data** | #85-#92, #95, #101 | Placer, El Dorado + Alpine, Amador, Colusa, Solano, Sonoma, San Bernardino, Ventura, Humboldt (522 permits), Tuolumne (93 permits). Names-only via `enrich_operator_names.py --only incoming_local`; no application rows. Hyphenated Tuolumne ids need normalizing at load. |
+| **County rosters / permit data** | #85-#92, #95, #101, later Dec rosters | **Names loaded 2026-12-15 (#157)**: 8,992 operator ids named from 21 December roster files, statewide named share 87.6% -> 91.5%. Roster ids that are not 7 characters (most of Sonoma and Santa Clara) are still held for an owner-id format check. Permit-site and NOI rows are not use records and stay in the repo. |
 | **Lahontan R6 SPoT** station schedule 2018-2025 | #93 | Schedule only. |
 
 Largest naming gaps these loads close (`data/operator_coverage.json`): Ventura 4.3% of 569,966 applications, San Benito 11.1%, Solano 22.1%, Kings 37.6% (awaiting the e-signed form), Yuba 36.2%, Colusa 67.3%, Tuolumne 0%. After any load: `gen_operator_coverage.py`, and `build/log_ingest.py` to append `data/ingest_log.json` (latest entry 2026-12-04, 19 loads).
@@ -182,6 +182,7 @@ Dates are UTC merge dates. Squash-merge SHAs are listed per PR. #4, #18-#22, #62
 **Operator names — the trap**
 - County rosters carry **7-digit permit numbers**; `applications.owner` is **11 chars**. `build/ingest_operator_names.py` stores the id **as-is** → rows that never join. **Use `build/enrich_operator_names.py`**, which joins `right(owner,7)=permnum` and inserts the full owner id (one per year). Add new deliveries as CSVs under `data/incoming/<month>/` (auto-picked up by its `incoming_local()` source) and run:
   `DBURL=... python build/enrich_operator_names.py --only incoming_local`
+  **Prefer the low-IO path** for new rosters: `DBURL=... python build/enrich_operator_names_scoped.py <roster.csv> ... --dry-run`, then without `--dry-run` and with `--coverage`. It matches one county per statement through `ix_app_county` with a statement timeout instead of scanning the whole `applications` heap. Proposed index for an even cheaper match: `supabase/proposed/20261215_applications_owner_perm_index.sql` (not applied).
 
 **Postgres / tooling**
 - The pooler + the 2-minute tool timeout kill long statements → **run loads, refreshes and `select distinct owner` scans in a background shell**.
