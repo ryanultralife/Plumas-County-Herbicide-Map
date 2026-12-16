@@ -3022,6 +3022,62 @@
       "outcome": "Acknowledged 2026-12-15; DOI control number DOI-2027-002890. No records yet.",
       "effect": null,
       "notes": "[tracker 2026-12-16] Portal-ready copy prepared: records-requests/outbox/2026-12-16-nevada/01-blm-nv-bug-fire-foia-portal.txt. BLM's 2026-10-20 release announced aerial pre-emergent herbicide on 18,600 acres inside the 2026 Bug Fire boundary but named no product and published no treatment boundary; the map draws the whole NIFC perimeter until these records arrive (data/nevada/bug_fire_2026.json). Not a duplicate of blm-ca-foia / blm-ca-statewide-foia, which cover BLM California. [tracker 2026-12-15] Submitted through FOIA.gov on 2026-12-15 to BLM (Nevada State Office / Carson City District named in the request), fee waiver requested, $25 limit. FOIA.gov confirmation 3403421; BLM DOI-2027 tracking number pending. [tracker 2026-12-16] The map data file is now data/nevada/burn_scars_2026.json (Bug, Hawk and Bull fires; build/gen_nv_burn_scars.py). [sweep 2026-12-16 morning] 2026-12-15 (about 9:22 PM PT): the DOI FOIA office acknowledged receipt and assigned control number DOI-2027-002890 (FOIA.gov confirmation 3403421). Status sent -> acknowledged."
+    },
+    {
+      "id": "city-of-napa-pca",
+      "agency": "City of Napa",
+      "county": "Napa",
+      "program": "Pesticide use on City property: application logs with locations, monthly use reports, IPM policy, contracts, and written pest control adviser (PCA) recommendations",
+      "channel": "NextRequest portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[pca 2026-12-16] New CPRA request drafted, not sent. Official channel: https://cityofnapaca.nextrequest.com/requests/new, linked from the City's Public Records Search page (https://www.cityofnapa.org/302/Public-Records-Search). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-16-pca/01-city-of-napa-pca-portal.txt. No earlier request to this City was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the county agricultural commissioner, the IPM policy, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 16, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). One of four cities in the first PCA batch, named by a member of the public who contacted the spraymapca inbox. Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-16-pca/README.md."
+    },
+    {
+      "id": "city-of-lodi-pca",
+      "agency": "City of Lodi (City Clerk's Office)",
+      "county": "San Joaquin",
+      "program": "Pesticide use on City property: application logs with locations, monthly use reports, IPM policy, contracts, and written pest control adviser (PCA) recommendations",
+      "channel": "email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[pca 2026-12-16] New CPRA request drafted, not sent. Official channel: email to the City Clerk's Office, which the City's Public Records page names as custodian of records and coordinator of Public Records Act requests (https://www.lodi.gov/813/Public-Records); the City also offers an online form. Unsent Gmail draft r-59116308668721276 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-16-pca/02-city-of-lodi-pca.txt. No earlier request to this City was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the county agricultural commissioner, the IPM policy, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 16, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). One of four cities in the first PCA batch, named by a member of the public who contacted the spraymapca inbox. Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-16-pca/README.md."
+    },
+    {
+      "id": "city-of-concord-pca",
+      "agency": "City of Concord",
+      "county": "Contra Costa",
+      "program": "Pesticide use on City property: application logs with locations, monthly use reports, IPM policy, contracts, and written pest control adviser (PCA) recommendations",
+      "channel": "NextRequest portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[pca 2026-12-16] New CPRA request drafted, not sent. Official channel: https://cityofconcordca.nextrequest.com/requests/new, linked from the City Clerk's Office FAQ on the Public Records Act (https://www.cityofconcord.org/FAQ.aspx?QID=66). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-16-pca/03-city-of-concord-pca-portal.txt. No earlier request to this City was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the county agricultural commissioner, the IPM policy, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 16, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). One of four cities in the first PCA batch, named by a member of the public who contacted the spraymapca inbox. Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-16-pca/README.md."
+    },
+    {
+      "id": "city-of-martinez-pca",
+      "agency": "City of Martinez",
+      "county": "Contra Costa",
+      "program": "Pesticide use on City property: application logs with locations, monthly use reports, IPM policy, contracts, and written pest control adviser (PCA) recommendations",
+      "channel": "NextRequest portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[pca 2026-12-16] New CPRA request drafted, not sent. Official channel: NextRequest. The City's records page (https://www.cityofmartinez.org/how-do-i/public-record-request) says requests go through NextRequest; https://cityofmartinezca.nextrequest.com/ identifies itself as the City of Martinez portal. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-16-pca/04-city-of-martinez-pca-portal.txt. No earlier request to this City was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the county agricultural commissioner, the IPM policy, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 16, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). One of four cities in the first PCA batch, named by a member of the public who contacted the spraymapca inbox. Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-16-pca/README.md."
     }
   ]
 }

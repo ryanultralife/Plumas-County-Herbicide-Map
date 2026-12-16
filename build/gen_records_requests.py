@@ -9,8 +9,17 @@ names appear automatically in the map popups + Data & Trends + Source Data.
 
 Usage:  python build/gen_records_requests.py
 Writes: records-requests/letters/<rank>-<county>.md  (one per priority county)
+
+        python build/gen_records_requests.py --pca-template
+Writes: records-requests/templates/city-county-public-property-pca.md
+        A separate template for CPRA requests to cities and counties about
+        pesticide use on the agency's own property. It adds written pest control
+        adviser (PCA) recommendations (DPR CAC letter 26-16, 09/15/2026) to the
+        application logs and IPM policy. Running it never rewrites the county
+        letters above.
 """
 import os
+import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT  = os.path.join(ROOT, "records-requests", "letters")
 DATE = "June 26, 2026"
@@ -122,7 +131,80 @@ Ventura, Riverside, Madera, Imperial — plus Plumas (home county).
 - We only ask for the operator-ID → name correspondence, not confidential site detail.
 """
 
+# ---------------------------------------------------------------------------
+# City/county requests about pesticide use on the agency's own property,
+# including written pest control adviser (PCA) recommendations.
+# Source: DPR County Agricultural Commissioner letter 26-16 (09/15/2026),
+# https://www.cdpr.ca.gov/cac-letter/public-agency-agricultural-use-pest-control-decisions-and-pest-control-adviser-recommendations/
+# ---------------------------------------------------------------------------
+TEMPLATE_DIR = os.path.join(ROOT, "records-requests", "templates")
+
+PCA_LETTER = """# CPRA request template: pesticide use on a city or county's own property (with PCA recommendations)
+
+Use this template for a new California Public Records Act request to a city or
+county department about pesticide use on property the agency owns or maintains
+(parks, greenbelts, canals, rights-of-way and similar sites). Fill in the
+bracketed fields. Where an earlier request already covers an item, leave that
+item out rather than ask twice, and renumber the rest.
+
+When an agency has already received a request for its application records, send
+a follow-up in that request's thread that asks only for item {pca_no} (and for
+item 3 if the earlier request did not ask for the IPM policy).
+
+Background for item {pca_no}: DPR County Agricultural Commissioner letter 26-16
+(September 15, 2026) explains that a public agency employee's instructions or
+advice for agricultural-use pest control on public property is a
+"recommendation" as defined in Food and Agricultural Code (FAC) section 11411.
+FAC section 12003 and 3 CCR section 6556 require recommendations to be written
+and set their minimum contents. Under FAC section 12004, the adviser must keep a
+copy of the written recommendation for one year, so ask soon. If a pest control
+business is given the decision-making, the business's decision maker must be a
+licensed adviser and put the advice in writing. Where the pesticide needs an
+agricultural-use restricted material permit, 3 CCR section 6632 requires the
+business to have a copy of the written recommendation, or a work order with the
+elements required of a recommendation. The letter is about agricultural-use
+pest control decisions; ask for the records without asserting that every
+application needed a recommendation.
+
+--- template body ---
+
+Dear {agency} records staff,
+
+We run spraymapca.org, a public, noncommercial map of California's reported pesticide use and of the water testing done near it. We are building out {area} so residents can see the pesticide use and the water monitoring in their area in one place.
+
+Under the California Public Records Act (Gov. Code section 7920.000 et seq.), please provide the following records held by {agency} concerning pesticide application by {agency_short} crews or contractors on property owned or maintained by {agency_short}, including parks, greenbelts, medians, canals, drainage channels and road rights-of-way, for {period}:
+   1. Pesticide application records or spray logs: date, location (park, street, canal, right-of-way or other site, with limits or address where recorded), product name and EPA registration number, amount applied, area or length treated, target pest, application method, and the applicator ({agency_short} crew or contractor);
+   2. The monthly pesticide use reports submitted to the county agricultural commissioner for these applications, for the same period;
+   3. The agency's integrated pest management (IPM) policy, plan or program description covering pesticide use on its property, and any annual IPM or pesticide use reports prepared under it;
+   4. Contracts, task orders or work orders for pesticide application on agency property;
+   {pca_no}. Written pest control adviser (PCA) recommendations for pesticide use on property owned or maintained by {agency_short}, including recommendations prepared by agency staff and recommendations prepared by a contractor or pest control business, and contractor or agency work orders that contain the elements of a written recommendation, together with the name and license number of the licensed adviser shown on each record. DPR County Agricultural Commissioner letter 26-16 (September 15, 2026) explains that public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (Food and Agricultural Code section 12003; 3 CCR section 6556), and that the adviser keeps a copy for one year (Food and Agricultural Code section 12004). Please provide these records for the period the agency is required to retain them and, in any case, for the past year to the present (from {past_year_start} to the present).
+If no pesticide was applied, or no such records exist, for a given area or period, a short statement saying so fully answers that part. CSV or Excel files, or scans or PDFs of recommendations and logs, are preferred.
+
+This request serves the public interest in transparency and is not for commercial use. Please advise of any direct-cost fees before they exceed $25. Under Gov. Code section 7922.535, please let us know within 10 days whether disclosable records exist and when they will be produced.
+
+Thank you,
+SprayMap California
+spraymapca@gmail.com · spraymapca.org
+
+--- end template body ---
+
+*Generated by build/gen_records_requests.py --pca-template. The signature above is
+for portal text; Gmail adds the signature itself, so leave it out of Gmail drafts.*
+"""
+
+
+def write_pca_template(past_year_start="[date one year ago]"):
+    os.makedirs(TEMPLATE_DIR, exist_ok=True)
+    fn = os.path.join(TEMPLATE_DIR, "city-county-public-property-pca.md")
+    body = PCA_LETTER.replace("{pca_no}", "5").replace("{past_year_start}", past_year_start)
+    open(fn, "w", encoding="utf-8").write(body)
+    print(f"Wrote {fn}")
+
 def main():
+    if "--pca-template" in sys.argv[1:]:
+        start = sys.argv[sys.argv.index("--pca-start") + 1] if "--pca-start" in sys.argv else "[date one year ago]"
+        write_pca_template(start)
+        return
     os.makedirs(OUT, exist_ok=True)
     for i, (county, n) in enumerate(PRIORITY, 1):
         c = CONTACTS.get(county, {})
