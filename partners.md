@@ -1,0 +1,47 @@
+# SprayMap California partner tracker
+
+Organizations contacted about embedding or covering the county maps. Organization names only (no private individuals). Updated by the daily partner outreach run.
+
+Rule: one intro per organization, at most one follow-up after 10+ days with no reply. Replies are handled by Ryan, never auto-answered.
+
+| Organization | County | First contact | Status |
+|---|---|---|---|
+| Creek Team OC | Orange | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
+| Valley Improvement Projects (VIP) | Stanislaus | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
+| Central California Environmental Justice Network (CCEJN) | Fresno, Kern | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
+| EPIC (Environmental Protection Information Center) | Humboldt | 2026-12-04 | Partner: replied yes 12/5; map added to EPIC herbicide-report community toolkit 12/17 |
+| CleanEarth4Kids | San Diego | 2026-12-17 | Intro sent |
+| YardSmartMarin | Marin | 2026-12-17 | Intro sent |
+| Communities United for Water Protection | Humboldt | 2026-12-17 | Replied 12/17: asked about Siskiyou/Trinity data (Klamath) - for Ryan |
+| Toxic-Free OC | Orange | 2026-12-17 | Intro sent |
+| Californians for Pesticide Reform - Santa Barbara | Santa Barbara | 2026-12-17 | Intro sent |
+| Sierra Club Tuolumne Group | Tuolumne | 2026-12-17 | Intro sent |
+| TC-CAPS | Tulare | 2026-12-17 | Intro sent |
+| SAFE (via NEC) | Trinity | 2026-12-17 | Intro sent |
+| Los Angeles Times (environment desk) | Orange | 2026-12-17 | Intro sent |
+| The Plumas Sun | Plumas | 2026-12-17 | Intro sent |
+| Reveal | Statewide (forests) | 2026-12-17 | Intro sent |
+| CAPS-805 | Ventura | 2026-12-17 | Bounced (address not found) - needs a new address |
+| CORA / Center for Farmworker Families | Santa Cruz, Monterey | 2026-12-17 | Intro sent |
+| Monterey Bay Safe Ag Safe Schools | Monterey, Santa Cruz | 2026-12-17 | Intro sent |
+| San Francisco Forest Alliance | San Francisco | 2026-12-17 | Intro sent |
+| Sonoma Safe Ag Safe Schools | Sonoma | 2026-12-17 | Intro sent |
+| John Muir Project | Plumas | 2026-12-17 | Intro sent |
+| Surfrider South Orange County | Orange | 2026-12-17 | Intro sent |
+| Tuleyome | Yolo | 2026-12-17 | Intro sent (daily run) |
+| Butte Environmental Council | Butte | 2026-12-17 | Intro sent (daily run) |
+| ECOSLO | San Luis Obispo | 2026-12-17 | Intro sent (daily run) |
+| Comité Cívico del Valle | Imperial | 2026-12-17 | Intro sent (daily run) |
+| Friends of the Eel River | Mendocino | 2026-12-17 | Intro sent (daily run) |
+| Feather River Action! | Plumas | - | ON HOLD per Ryan - do not contact |
+
+## Contact-form only (not emailed)
+
+- South Yuba River Citizens League (Nevada County)
+- Environmental Council of Sacramento (Sacramento)
+- Heal the Bay (Los Angeles)
+- Pesticide Action & Agroecology Network (Alameda)
+
+## Run log
+
+- 2026-12-17: 22 approved drafts sent (18 intros, 3 follow-ups, 1 reply to EPIC); daily run sent 5 intros (Yolo, Butte, San Luis Obispo, Imperial, Mendocino).
