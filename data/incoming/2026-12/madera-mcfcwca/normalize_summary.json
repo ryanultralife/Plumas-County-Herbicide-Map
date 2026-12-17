@@ -1,0 +1,150 @@
+{
+ "release": "GovOutreach #64455, released 2026-12-16",
+ "files": 13,
+ "workbook": {
+  "product_lines": 12,
+  "events": 4,
+  "no_use_rows_as_written": [
+   "No Chemical Use in ANY Slough Prior to 12/2025",
+   "JAN 2026 - NO CHEMICAL USE",
+   "FEB 2026 - NO CHEMICAL USE",
+   "APR 2026 - NO CHEMICAL USE",
+   "JUNE 2026 - NO CHEMICAL USE",
+   "JULY 2026 - NO CHEMICAL USE",
+   "AUG 2026 - NO CHEMICAL USE",
+   "OCT 2026 - NO CHEMIAL USE",
+   "NOV 2026 - NO CHEMICAL USE",
+   "DEC 2026 - NO CHEM USE"
+  ],
+  "gallons_by_product": {
+   "BRANDT NO FOAM A": 16.0,
+   "HABITAT": 40.0,
+   "ROUNDUP CUSTOM FOR AQAUTIC & TERRESTRIAL USE": 40.0
+  }
+ },
+ "mspur": {
+  "reports": [
+   {
+    "document": "WEB264287852",
+    "month": "2025-12",
+    "status": "Submitted to DPR",
+    "total_applications": "3",
+    "read_from": "text layer",
+    "lines": 3,
+    "applications_summed": 3,
+    "check": "ok"
+   },
+   {
+    "document": "WEB264287855",
+    "month": "2026-01",
+    "status": "Submitted to County",
+    "total_applications": "",
+    "read_from": "text layer",
+    "lines": 0,
+    "applications_summed": 0,
+    "check": "zero-use report"
+   },
+   {
+    "document": "WEB264287856",
+    "month": "2026-02",
+    "status": "Submitted to County",
+    "total_applications": "",
+    "read_from": "hand-keyed from page image",
+    "lines": 0,
+    "applications_summed": 0,
+    "check": "zero-use report"
+   },
+   {
+    "document": "WEB264308005",
+    "month": "2026-03",
+    "status": "Submitted to DPR",
+    "total_applications": "9",
+    "read_from": "text layer",
+    "lines": 3,
+    "applications_summed": 9,
+    "check": "ok"
+   },
+   {
+    "document": "WEB264424605",
+    "month": "2026-04",
+    "status": "Submitted to County",
+    "total_applications": "",
+    "read_from": "text layer",
+    "lines": 0,
+    "applications_summed": 0,
+    "check": "zero-use report"
+   },
+   {
+    "document": "WEB264424603",
+    "month": "2026-05",
+    "status": "Submitted to DPR",
+    "total_applications": "18",
+    "read_from": "hand-keyed from page image",
+    "lines": 3,
+    "applications_summed": 18,
+    "check": "ok"
+   },
+   {
+    "document": "WEB264424606",
+    "month": "2026-06",
+    "status": "Submitted to County",
+    "total_applications": "",
+    "read_from": "text layer",
+    "lines": 0,
+    "applications_summed": 0,
+    "check": "zero-use report"
+   },
+   {
+    "document": "WEB264424607",
+    "month": "2026-07",
+    "status": "Submitted to County",
+    "total_applications": "",
+    "read_from": "text layer",
+    "lines": 0,
+    "applications_summed": 0,
+    "check": "zero-use report"
+   },
+   {
+    "document": "WEB264424609",
+    "month": "2026-08",
+    "status": "Submitted to County",
+    "total_applications": "",
+    "read_from": "text layer",
+    "lines": 0,
+    "applications_summed": 0,
+    "check": "zero-use report"
+   },
+   {
+    "document": "WEB264424616",
+    "month": "2026-09",
+    "status": "Submitted to DPR",
+    "total_applications": "21",
+    "read_from": "text layer",
+    "lines": 6,
+    "applications_summed": 21,
+    "check": "ok"
+   },
+   {
+    "document": "WEB264424617",
+    "month": "2026-10",
+    "status": "Submitted to County",
+    "total_applications": "",
+    "read_from": "text layer",
+    "lines": 0,
+    "applications_summed": 0,
+    "check": "zero-use report"
+   }
+  ],
+  "product_lines": 15,
+  "gallons_by_product": {
+   "BRANDT NO FOAM A": 16.0,
+   "HABITAT": 40.0,
+   "ROUNDUP CUSTOM FOR AQUATIC & TERRESTRIAL USE": 40.0
+  }
+ },
+ "invoice_material_lines": 8,
+ "checks": [
+  "MSPUR: applications on each report sum to its printed Total Applications (see reports[].check).",
+  "Workbook and MSPUR gallons by product agree except where noted in the README."
+ ]
+}
