@@ -1,0 +1,18 @@
+{
+  "release": "NDEP 2026-12-17 reply: PGP.xlsx (Tahoe-area Pesticide General Permits)",
+  "source_sha256": "5b2166853d1e1a51296f649a8ce25f32190c178f5a224da4e5b90b8211aef7f4",
+  "report_print_date": "2026-12-16",
+  "rows": 4,
+  "possible_ca_overlap": 1,
+  "nv_only_out_of_scope": 3,
+  "mappable_rows": 0,
+  "chemical_or_application_rows": 0,
+  "onbase_retrieved": false,
+  "onbase_portal": "https://ndep-onbase.nv.gov/",
+  "onbase_document_type": "NDEP - BWPC - Pesticide General Permit",
+  "withheld_fields": [
+    "PERMIT WRITER (staff names)",
+    "workbook author metadata (creator/lastModifiedBy)"
+  ],
+  "loaded": false
+}
