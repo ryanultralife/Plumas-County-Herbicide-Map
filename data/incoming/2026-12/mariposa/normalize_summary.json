@@ -1,0 +1,186 @@
+{
+ "county": "Mariposa",
+ "request": "#26-1705",
+ "status": "not loaded",
+ "files": {
+  "mariposa-permit-site-commodity.csv": {
+   "source_file": "1. PermitsSitesCommodities Export Redacted 12 10 2026.xlsx",
+   "source_sheet": "PermitSiteCommSearchResults",
+   "rows_in": 2047,
+   "rows_out": 2047,
+   "columns_dropped": [
+    "Agent Name",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Location Narrative",
+    "Site Name"
+   ],
+   "unnamed_empty_columns_not_written": 1,
+   "columns_kept": [
+    "Permit Type",
+    "Permit Number",
+    "Permit Year",
+    "Operator",
+    "Issue Date",
+    "Effective Date",
+    "Expiration Date",
+    "Status",
+    "Ag/Non-Ag",
+    "Permit Active",
+    "Site-ID",
+    "M",
+    "T",
+    "R",
+    "S",
+    "Site Active",
+    "Commodity",
+    "Comm Code"
+   ],
+   "scrubbed_cells": {},
+   "names_withheld_rows": 540,
+   "permits": 99,
+   "by_year": {
+    "2020": 341,
+    "2021": 286,
+    "2022": 371,
+    "2023": 318,
+    "2024": 350,
+    "2025": 174,
+    "2026": 174,
+    "2027": 33
+   },
+   "roster_permits_before_withholding": 21,
+   "roster_dropped_test_ids": []
+  },
+  "mariposa-rmp-permit-list.csv": {
+   "source_file": "2. RMPs PermitSearchResults Redacted 12 11 2026.xlsx",
+   "source_sheet": "Permit Search Results",
+   "rows_in": 21,
+   "rows_out": 21,
+   "columns_dropped": [
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip"
+   ],
+   "unnamed_empty_columns_not_written": 1,
+   "columns_kept": [
+    "Permit Type",
+    "Permit Number",
+    "Permit Year",
+    "Version",
+    "Revision Type",
+    "Version Date",
+    "Signed",
+    "Operator",
+    "Permit Status",
+    "Issue Date",
+    "Effective Date",
+    "Expiration Date",
+    "Status",
+    "Ag/Non-Ag",
+    "Duration",
+    "Possession"
+   ],
+   "scrubbed_cells": {},
+   "names_withheld_rows": 8,
+   "permits": 9,
+   "by_year": {
+    "2019": 1,
+    "2020": 3,
+    "2021": 3,
+    "2022": 4,
+    "2023": 4,
+    "2024": 2,
+    "2025": 2,
+    "2026": 2
+   },
+   "roster_permits_before_withholding": 6,
+   "roster_dropped_test_ids": []
+  },
+  "mariposa-notice-of-intent.csv": {
+   "source_file": "3. NoticeOfIntent Export Redacted 12 10 2026.xlsx",
+   "source_sheet": "NoticeOfIntent",
+   "rows_in": 5,
+   "rows_out": 5,
+   "columns_dropped": [
+    "Site Location",
+    "Site Name"
+   ],
+   "unnamed_empty_columns_not_written": 0,
+   "columns_kept": [
+    "Permit #",
+    "Permitee",
+    "Site Number",
+    "Meridian",
+    "Township",
+    "Range",
+    "Section",
+    "Application Date",
+    "Application Time",
+    "Commodity Code",
+    "Commodity",
+    "Planted Amount",
+    "Planted Units",
+    "EPA Reg No",
+    "Product Name",
+    "Restricted",
+    "Application Rate",
+    "Quantity Used",
+    "Quantity Units",
+    "Treated Amount",
+    "Treated Units",
+    "Appl. Method",
+    "Target Pest",
+    "Document #",
+    "Submitted Date",
+    "TimeStamp Date",
+    "TimeStamp Time",
+    "Rpt Status",
+    "Review Status",
+    "Reviewed Date",
+    "Reviewed Time"
+   ],
+   "scrubbed_cells": {},
+   "names_withheld_rows": 4,
+   "permits": 3,
+   "by_year": {
+    "2024": 1,
+    "2025": 4
+   },
+   "roster_permits_before_withholding": 1,
+   "roster_dropped_test_ids": []
+  }
+ },
+ "roster": {
+  "file": "mariposa-2020-2027.csv",
+  "permits": 22,
+  "by_issuing_county_prefix": {
+   "22": 19,
+   "24": 2,
+   "55": 1
+  }
+ },
+ "manifest": {
+  "file": "mariposa-file-manifest.csv",
+  "files": 25,
+  "rmp_pdfs": 21,
+  "rmp_pdf_operators": 9,
+  "rmp_pdf_pages": 76,
+  "rmp_pdf_pages_with_text_layer": 46
+ },
+ "permits_all_files": 100,
+ "withheld": {
+  "permits": 78,
+  "by_reason": {
+   "individual": 77,
+   "matches county export user": 1
+  },
+  "note": "names blanked in every output; permits left out of the roster; rows kept"
+ },
+ "business_permits_kept": 22
+}
