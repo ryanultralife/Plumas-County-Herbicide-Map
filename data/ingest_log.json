@@ -94,6 +94,17 @@
       "request_id": "caltrans-d3-valley-sierra"
     },
     {
+      "date": "2026-12-16",
+      "counties": [
+        "Yolo"
+      ],
+      "kind": "names",
+      "source": "Yolo County Department of Agriculture monthly summary permittees (records reply, Dec 2026)",
+      "summary": "Operator names for 267 more Yolo operator IDs (2 existing names corrected) from the permittee roster of Yolo's 2020-2026 non-ag monthly summary export, matched on the 7-character permit number within Yolo's own rows. 49,292 of 269,353 mapped Yolo applications are still unnamed.",
+      "rows": 267,
+      "request_id": "yolo-ag-sites"
+    },
+    {
       "date": "2026-12-15",
       "counties": [
         "Amador",
