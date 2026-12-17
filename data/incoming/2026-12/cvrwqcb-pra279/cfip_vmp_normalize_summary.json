@@ -1,0 +1,40 @@
+{
+  "release": "CVRWQCB PRA 279 supplemental delivery (2026-12-17): CFIP/VMP planned herbicide use",
+  "zips_verified": 4,
+  "inner_files_verified": 25,
+  "duplicate_documents_deduplicated": 1,
+  "distinct_projects": 17,
+  "pdf_pages_total": 183,
+  "mappable_projects": 15,
+  "projects_with_explicit_coords": 6,
+  "projects_with_plss_only": 9,
+  "non_mappable_projects": 2,
+  "planned_herbicide_acres_explicit": 691.4,
+  "planned_herbicide_acres_including_combined_footprints": 816.1,
+  "confirmed_applications": 0,
+  "named_herbicide_active_ingredients": 0,
+  "borax_stump_mentions": 2,
+  "by_county": {
+    "Calaveras": 1,
+    "El Dorado": 2,
+    "Mariposa": 1,
+    "Nevada": 2,
+    "Placer": 2,
+    "Tuolumne": 5,
+    "Yuba": 4
+  },
+  "by_program": {
+    "CFIP": 15,
+    "CalVTP Comment Letter": 1,
+    "Fuels Reduction (TCRCD)": 1
+  },
+  "by_operator_type": {
+    "business": 3,
+    "nonprofit": 2,
+    "private_individual": 4,
+    "private_trust": 6,
+    "public_agency": 2
+  },
+  "private_landowners_withheld": 10,
+  "loaded": false
+}

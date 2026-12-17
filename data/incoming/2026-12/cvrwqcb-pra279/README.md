@@ -105,3 +105,33 @@ is not committed.
 
 Reproduce (from the repo root):
 `python data/incoming/2026-12/cvrwqcb-pra279/normalize_cvrwqcb_pra279_sampling.py <delivery folder containing Sampling/>`
+
+---
+
+## Supplemental Delivery — 2026-12-17: Planned Herbicide Use in CFIPs and VMPs/CalVTP
+
+**Status: Not loaded.** All 17 distinct projects represent **planned or proposed** herbicide treatments (zero confirmed applications), and none specify herbicide active ingredients, product names, or application poundages — every notification defers exact chemical prescriptions to a future licensed PCA (RM-30 recommendation) and County Agricultural Commissioner permit / Notice of Intent.
+
+### Source Archives
+Four zip files verified against `cvrwqcb-pra279-cfip-vmp-file-manifest.csv` (25 inner files total: 21 PDFs totaling 183 pages [16 text-layer, 5 image-only scans inspected via OCR], 3 DOCXs, 1 MSG; raw files not committed):
+- `1_CFIPHerbicide_Files.zip` (15 files, 69 PDF pages) — 7 CFIP projects (`8FG25311`, `8FG25314`, `8GG25314`, `8FG25315`, `8FG25317`, `8FG25318`, `8GT17379`) + 1 TCRCD fuels-reduction folder (`Tenaya-Moc-FRP`).
+- `2_CFIPHerbicide_Files.zip` (7 files, 68 PDF pages) — 5 distinct CFIP projects (`8GA23307` [delivered twice as two duplicate 8-page scanned PDFs, deduplicated to 1 row], `8GA23333`, `8GA23358`, `8GA24313`, `8GG22302`) + 1 CVRWQCB comment letter on TCRCD's `Jamestown-Rd-VTP`.
+- `3_CFIPHerbicide_Files.zip` (2 files, 27 PDF pages) — 2 CFIP projects (`8GA23332` Young Life, `8GG25311` Yosemite Mountain Ranch, LTD).
+- `4_CFIPHerbicide_Files.zip` (1 file, 19 PDF pages) — 1 CFIP project (`8FG26301` Pulaski Forest Products LLC).
+
+### Summary & Mappability
+- **17 distinct projects** across 7 California counties: Tuolumne (5), Yuba (4), El Dorado (2), Nevada (2), Placer (2), Calaveras (1), Mariposa (1).
+- **15 mappable** (6 with explicit lat/lon + PLSS; 9 with PLSS section only), **2 non-mappable** (`Tenaya-Moc-FRP` has topo maps only with no coordinates/PLSS in text; `Jamestown-Rd-VTP` is a comment letter with no location or acreage).
+- **Planned herbicide acreage**: **691.4 acres** explicitly specified for herbicide practices across 13 projects (plus up to **124.7 acres** of combined multi-practice footprints on `8FG25314` [42.7 ac] and `8GA23332` [82 ac], for **816.1 acres** upper-bound planned footprint; `8GA23333` plans 2 entries on 43 ac = 86 cumulative treated acres).
+- **Active ingredients**: 0 named herbicide active ingredients or products. Borax (stump fungicide for root rot) is mentioned in 2 files (`8FG25318` planned; `8GA23358` historical 2022–2023).
+- **Not loadable to `public.applications`**: These are pre-treatment CEQA/agency notifications without confirmed application dates, chemicals, or poundage. They are retained as a structured planned-treatment reference table (`loaded=false`).
+
+### Privacy & Withheld Data
+- **10 private individual / family-trust landowners** are withheld as `Private landowner (withheld)`. Business, nonprofit, and public-agency operators (`Tuolumne County Resource Conservation District`, `Stephen J. Wampler Foundation`, `California Reforestation Inc.`, `Young Life (Woodleaf Camp)`, `Yosemite Mountain Ranch, LTD`, `Pulaski Forest Products LLC`) are retained.
+- Agency staff names, RPF/PCA personal names, contact details (emails, phone numbers), street addresses, email headers/signatures from the `.msg` file, and raw archive filenames containing private landowner surnames are excluded from all committed files. Inner files are verified in `../normalize_cvrwqcb_pra279_cfip.py` by SHA-256 prefix.
+
+### Files
+- `cvrwqcb-pra279-cfip-vmp-file-manifest.csv` — zip-level SHA-256 manifest (preserved).
+- `cvrwqcb-pra279-cfip-vmp-plans.csv` — normalized 17-project table (`loaded=false`).
+- `cfip_vmp_normalize_summary.json` — machine-readable summary (`loaded=false`).
+- `../normalize_cvrwqcb_pra279_cfip.py` — reproducible normalizer script.
