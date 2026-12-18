@@ -1,0 +1,77 @@
+{
+ "county": "San Diego",
+ "source_release": "San Diego County Agricultural Commissioner CPRA #26-7881 supplemental direct-submitted NOIs",
+ "classification": "reference_or_monitoring_only",
+ "loadable_to_applications": false,
+ "loaded": false,
+ "note": "Notices of Intent (NOIs) are planned pesticide application filings, not confirmed application reports, and must not be loaded into public.applications.",
+ "files": {
+  "total": 274,
+  "by_ext": {
+   ".doc": 1,
+   ".docx": 1,
+   ".pdf": 272
+  },
+  "pdfs_text_only": 70,
+  "pdfs_ocr_only": 195,
+  "pdfs_mixed_text_and_ocr": 7,
+  "total_pdf_pages": 963,
+  "total_pages_incl_doc_docx": 965,
+  "text_pages": 176,
+  "ocr_pages": 789,
+  "by_document_type": {
+   "ag_pest_schedule_noi": 78,
+   "animal_pest_mgmt_noi": 3,
+   "awm_ipc_memo": 4,
+   "calagpermits_web_noi": 7,
+   "dpr_enf_noi_form": 179,
+   "sd_county_phone_noi_form": 3
+  }
+ },
+ "extracted_rows": {
+  "total": 1698,
+  "by_confidence": {
+   "high": 62,
+   "low": 31,
+   "medium": 1605
+  },
+  "by_overlap_status": {
+   "exact_doc_match": 8,
+   "net_new_permit": 520,
+   "no_permit_extracted": 34,
+   "permit_overlap": 1136
+  },
+  "rows_with_permit": 1664,
+  "rows_with_plss": 8,
+  "rows_with_products_or_epa": 1673,
+  "rows_with_planned_amount": 427,
+  "rows_denied": 50,
+  "rows_flagged_needs_transcription": 1
+ },
+ "overlap_with_calagpermits_noi_csv": {
+  "unique_permits_extracted": 38,
+  "permits_also_in_existing_noi_csv": 32,
+  "permits_also_in_existing_permit_sites_csv": 38,
+  "net_new_permits_not_in_existing_noi_csv": [
+   "37N0343",
+   "37N1223",
+   "37R0009",
+   "37R0891",
+   "37R6302",
+   "37R7202"
+  ],
+  "web_document_numbers_found": 8,
+  "web_document_numbers_exact_match_in_existing_noi_csv": 8
+ },
+ "privacy": {
+  "private_operator_rows_withheld": 17,
+  "manifest_labels_redacted": 240,
+  "fields_stripped": [
+   "private individual grower/landowner names",
+   "individual applicator/PCA/QAL/QAC names and license numbers",
+   "county staff names and reviewer initials",
+   "street addresses, phone/fax numbers, and emails",
+   "raw filenames containing personal surnames"
+  ]
+ }
+}
