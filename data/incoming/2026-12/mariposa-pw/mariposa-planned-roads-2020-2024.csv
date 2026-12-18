@@ -1,0 +1,762 @@
+plan_year,region_sheet,area_code,road_no,road_name,total_miles,planned_spray_miles,source_file
+2024,NORTH,170,160,Hamilton Station Loop,0.5,0.5,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,192,Azucena Court,0.27,0.27,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,35,Blanchard,0.92,0.92,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,188,Cadena Way,0.28,0.28,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,203,Chapulin Way,0.66,0.66,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,193,Chicharra Way,0.89,0.89,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,186,Enramada Drive,1.010,0.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,168,Granite Springs Rd.,4.8,4.765,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,196,Grillo Drive,0.76,0.76,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,210,Gusanillo Way,0.51,0.51,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,190,Gusano Way,0.32,0.32,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,187,Lozano Street,0.63,0.44,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,205,Maravilla Drive,0.73,0.73,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,213,Narcisco Way,0.27,0.269,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,36,Penon Blanco,4.57,4.57,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,199,Tulpin Way,0.22,0.22,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,250,195,Violeta Way,0.43,0.43,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,260,39,Cuneo Road,3.46,3.46,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,260,41,Dexter Road,2.5,2.437,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,260,46,Dogtown Road,12.05,8.714,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,260,1,Greeley Hill Road (mc),0.7,3.88,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,260,1,Greeley Hill Road (MC),12.59,7.907,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,260,159,Pine Drive,0.556,0.556,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,260,40,Priest-Coulterville,2.74,2.628,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,260,299,Stout Road,0.234,0.234,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,270,2,Buck Meadows Road,5.97,1.94,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,270,295,Converse Road,2.201,2.201,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,270,45,Ernst Road,2.96,2.696,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,270,42,Fiske Road,1.529,1.481,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,270,43,Holtzel Road,2.83,2.753,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,270,42,Old Converse Road,0.48,0.48,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,270,3,Smith Station Road,4.0,3.868,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,270,291,Park Circle Drive,0.36,0.36,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,217,Adelfa Street,0.44,0.434,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,219,Alamo Drive,2.6,2.6,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,222,Banderilla Drive,4.45,4.45,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,34,Barrett Cove Road,0.866,0.866,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,288,Barrett Entrance,0.41,0.41,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,257,Caracol Circle,0.04,0.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,258,Carrillo Way,0.13,0.13,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,238,Coronado Drive,1.0,1.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,236,Dolorosa Street,1.43,1.43,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,260,Fachada Way,0.32,0.32,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,262,Golfito Way,0.17,0.17,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,263,Hernandez Drive,1.83,1.73,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,251,Hidalgo Street,0.59,0.426,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,215,Hormiga Court,0.07,0.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,216,Hormiga Way,0.38,0.38,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,252,Jalapa Way,1.3,1.3,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,254,Josefina,0.41,0.41,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,227,Laredo Street,0.87,0.87,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,239,Lazo Way,1.63,1.63,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,237,Lorenzo Street,0.77,0.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,241,Mercado Drive,0.5,0.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,265,Mirasol Way,0.65,0.65,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,266,Panchito Way,0.2,0.2,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,229,Paraiso Blvd.,1.29,1.29,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,230,Picadero Way,0.75,0.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,34,Piney Creek Road,1.55,1.55,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,231,Ranchito Drive,3.92,3.92,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,224,Rastro Way,0.68,0.68,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,269,Romero Street,0.24,0.24,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,287,Torre Drive,0.65,0.65,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,272,Veredita Street,0.51,0.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,220,Villarreal Drive,1.52,0.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,226,Zamora Street,0.14,0.0,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,350,233,Zelma Way,0.9,0.9,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,450,31,Hayward Road,0.9,0.9,3 - Road list_2024_ALL 2024.xls
+2024,NORTH,450,4,Merced Falls Road,9.04,8.813,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,690,73,Agua Fria Road,2.310,1.75,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,105,Allred Road,5.06,1.358,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,690,112,Ashworth Road,4.82,3.165,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,560,5,Bear Valley Road,10.7,9.905,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,880,8,Ben Hur Road (Lower),13.865,13.865,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,880,8,Ben Hur Road (Upper),3.957,3.957,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,500,12,Bootjack Road (Kemble),7.78,2.427,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,184,Brooks Road,0.49,0.375,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,680,79,Buckeye Road,2.43,2.36,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,580,290,C Y A Road,0.62,0.57,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,107,Carleton Road,3.05,2.847,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,490,100,Carstens Road,1.33,1.33,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,500,16,Chowchilla Mt. Road,10.02,1.79,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,109,Cole Road,1.86,1.786,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,580,98,Colorado Road,1.96,2.348,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,580,98,Colorado Road (Upper),2.7,2.178,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,580,180,County Park Road,0.17,0.144,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,117,Darrah Road,4.98,4.953,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,500,15,East Westfall Road,3.87,3.65,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,580,11,East Whitlock Road (MC),2.5,2.442,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,580,11,East Whitlock Road (mc),2.4,2.226,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,500,129,Harris Cutoff Road,1.43,1.43,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,690,116,Hirsch Road,2.62,2.536,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,550,6,Hornitos Road,16.33,14.13,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,460,53,Hunters Valley Road,9.03,3.828,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,670,60,Indian Gulch Road,9.12,2.973,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,111,Indian Peak Road (Lower),6.254,,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,111,Indian Peak Road (Upper),3.52,7.283,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,118,Jerseydale Road,4.03,3.738,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,600,133,Leonard Road,2.02,2.02,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,670,66,Mc Cay Road,0.9,0.4,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,570,10,Mt. Bullion Cutoff,3.11,2.787,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,790,114,Oak Grove Road,8.32,3.388,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,101,Oak Road,2.04,2.007,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,670,9,Old Highway,9.54,9.465,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,670,9,Old Highway (mc),5.59,5.465,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,580,89,"Old Highway, North",1.17,0.913,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,570,7,Old Toll Road,6.8,6.336,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,480,99,Ponderosa Way,0.77,0.593,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,670,68,Schoolhouse Road,1.94,1.94,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,490,248,Scott Road,1.07,1.07,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,181,Sebastopal Road,0.64,0.629,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,480,96,Sherlock Road,3.53,2.889,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,108,Silva Road,4.36,3.148,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,680,81,Silver Bar Road,6.83,1.795,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,690,113,Silver Lane,0.4,0.4,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,600,131,Stumpfield Mt. Road,1.66,0.02,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,480,97,Telegraph Road,0.48,0.48,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,500,132,Tip Top Road,2.42,2.358,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,13,Triangle Road (MC),8.54,7.476,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,13,Triangle Road (mc),3.15,2.616,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,600,133,Usona Road,5.7,5.602,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,500,294,Wass Road,0.85,0.792,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,580,11,West Whitlock Road,5.52,5.52,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,590,185,Woodland Drive,0.8,0.492,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,610,127,Worman Road,1.33,1.33,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,680,74,Yaqui Gulch Road,3.22,3.174,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,580,102,Yosemite Oaks,1.89,1.891,3 - Road list_2024_ALL 2024.xls
+2024,EAST & WEST,,,Total Miles,231.48600000000005,178.34000000000003,3 - Road list_2024_ALL 2024.xls
+2023,A,350,217,Adelfa Street,0.44,,3 - Road list_II 2023.xls
+2023,A,690,73,Agua Fria Road,2.310,,3 - Road list_II 2023.xls
+2023,A,500,158,Ahwahnee Road,0.45,,3 - Road list_II 2023.xls
+2023,A,350,219,Alamo Drive,2.6,,3 - Road list_II 2023.xls
+2023,A,590,105,Allred Road,5.06,,3 - Road list_II 2023.xls
+2023,A,250,214,Amapola Court,0.09,,3 - Road list_II 2023.xls
+2023,A,,30,Anderson Valley Road,8.19,,3 - Road list_II 2023.xls
+2023,A,500,274,Anglers Court,0.05,,3 - Road list_II 2023.xls
+2023,A,690,112,Ashworth Road,4.82,,3 - Road list_II 2023.xls
+2023,A,500,171,Aurora,0.05,,3 - Road list_II 2023.xls
+2023,A,600,14,Awahnee,0.56,,3 - Road list_II 2023.xls
+2023,A,250,192,Azucena Court,0.27,,3 - Road list_II 2023.xls
+2023,A,350,222,Banderilla Drive,4.45,,3 - Road list_II 2023.xls
+2023,A,350,34,Barrett Cove Road,0.866,,3 - Road list_II 2023.xls
+2023,A,350,288,Barrett Entrance,0.41,,3 - Road list_II 2023.xls
+2023,A,680,76,Beach,2.75,,3 - Road list_II 2023.xls
+2023,A,580,167,Bear Trap Drive,0.48,,3 - Road list_II 2023.xls
+2023,A,560,5,Bear Valley Road,10.7,,3 - Road list_II 2023.xls
+2023,A,880,8,Ben Hur Road (Lower),13.865,,3 - Road list_II 2023.xls
+2023,A,880,8,Ben Hur Road (Upper),3.957,,3 - Road list_II 2023.xls
+2023,A,490,119,Best Road,1.31,,3 - Road list_II 2023.xls
+2023,A,410,122,Birdie Circle,0.3,,3 - Road list_II 2023.xls
+2023,A,260,166,Blacks Creek Road,0.250,,3 - Road list_II 2023.xls
+2023,A,250,35,Blanchard,0.92,,3 - Road list_II 2023.xls
+2023,A,410,122,Bogey Circle,0.03,,3 - Road list_II 2023.xls
+2023,A,270,49,Bondurant,2.25,,3 - Road list_II 2023.xls
+2023,A,590,183,Bootjack Lane,0.150,,3 - Road list_II 2023.xls
+2023,A,610,127,Bootjack Road,0.34,,3 - Road list_II 2023.xls
+2023,A,500,12,Bootjack Road (Kemble),7.78,,3 - Road list_II 2023.xls
+2023,A,590,135,Boyer Road,1.41,,3 - Road list_II 2023.xls
+2023,A,500,158,Bridalveil Fall,0.07,,3 - Road list_II 2023.xls
+2023,A,360,38,Broadway,0.33,,3 - Road list_II 2023.xls
+2023,A,500,244,Brook Road,0.12,,3 - Road list_II 2023.xls
+2023,A,590,184,Brooks Road,0.49,,3 - Road list_II 2023.xls
+2023,A,500,169,Brown,0.08,,3 - Road list_II 2023.xls
+2023,A,270,2,Buck Meadows Road,5.97,,3 - Road list_II 2023.xls
+2023,A,680,80,Buckeye Creek Road,0.15,,3 - Road list_II 2023.xls
+2023,A,680,79,Buckeye Road,2.43,,3 - Road list_II 2023.xls
+2023,A,350,228,Buena Vista Drive,0.23,,3 - Road list_II 2023.xls
+2023,A,380,50,Bull Creek,8.83,,3 - Road list_II 2023.xls
+2023,A,580,87,Bullion Street,0.97,,3 - Road list_II 2023.xls
+2023,A,680,297,Burl Drive,0.33,,3 - Road list_II 2023.xls
+2023,A,580,290,C Y A Road,0.62,,3 - Road list_II 2023.xls
+2023,A,250,188,Cadena Way,0.28,,3 - Road list_II 2023.xls
+2023,A,580,87,Campbell Street,0.25,,3 - Road list_II 2023.xls
+2023,A,350,218,Canasta Court,0.12,,3 - Road list_II 2023.xls
+2023,A,350,256,Capullo Circle,0.31,,3 - Road list_II 2023.xls
+2023,A,350,257,Caracol Circle,0.04,,3 - Road list_II 2023.xls
+2023,A,590,107,Carleton Road,3.05,,3 - Road list_II 2023.xls
+2023,A,250,201,Carlos Court,0.05,,3 - Road list_II 2023.xls
+2023,A,350,258,Carrillo Way,0.13,,3 - Road list_II 2023.xls
+2023,A,350,221,Carrizo Way,0.58,,3 - Road list_II 2023.xls
+2023,A,490,100,Carstens Road,1.33,,3 - Road list_II 2023.xls
+2023,A,590,106,Carter Road,2.01,,3 - Road list_II 2023.xls
+2023,A,590,159,Cascade Creek Falls,0.12,,3 - Road list_II 2023.xls
+2023,A,250,191,Castano Way,0.4,,3 - Road list_II 2023.xls
+2023,A,670,69,Cathay School Road,0.12,,3 - Road list_II 2023.xls
+2023,A,590,159,Cathedral Spires,0.39,,3 - Road list_II 2023.xls
+2023,A,410,122,Cedar Circle,0.03,,3 - Road list_II 2023.xls
+2023,A,490,178,Cedar Lane,0.1,,3 - Road list_II 2023.xls
+2023,A,510,125,Cedar Street,0.07,,3 - Road list_II 2023.xls
+2023,A,580,87,Cemetery,0.11,,3 - Road list_II 2023.xls
+2023,A,260,38,Cemetery Street,0.2,,3 - Road list_II 2023.xls
+2023,A,510,125,Chaparrel Street,0.07,,3 - Road list_II 2023.xls
+2023,A,250,203,Chapulin Way,0.66,,3 - Road list_II 2023.xls
+2023,A,580,87,Charles Street,0.17,,3 - Road list_II 2023.xls
+2023,A,580,87,Charles Street,0.1,,3 - Road list_II 2023.xls
+2023,A,250,194,Chicharra Court,0.06,,3 - Road list_II 2023.xls
+2023,A,250,193,Chicharra Way,0.89,,3 - Road list_II 2023.xls
+2023,A,410,122,Chilnualna Falls Rd.,1.032,,3 - Road list_II 2023.xls
+2023,A,260,38,Chinatown Main St.,0.08,,3 - Road list_II 2023.xls
+2023,A,250,206,Chinche Court,0.06,,3 - Road list_II 2023.xls
+2023,A,500,284,Chowchilla Court,0.02,,3 - Road list_II 2023.xls
+2023,A,500,16,Chowchilla Mt. Road,10.02,,3 - Road list_II 2023.xls
+2023,A,250,202,Clavel Court,0.05,,3 - Road list_II 2023.xls
+2023,A,250,200,Clavel Way,0.31,,3 - Road list_II 2023.xls
+2023,A,500,159,Clouds Rest,2.08,,3 - Road list_II 2023.xls
+2023,A,500,175,Coachman Road,0.43,,3 - Road list_II 2023.xls
+2023,A,500,245,Coachman Road,0.23,,3 - Road list_II 2023.xls
+2023,A,580,296,Coakley Circle,0.205,,3 - Road list_II 2023.xls
+2023,A,500,275,Coho Court,0.66,,3 - Road list_II 2023.xls
+2023,A,590,109,Cole Road,1.86,,3 - Road list_II 2023.xls
+2023,A,580,98,Colorado Road,1.96,,3 - Road list_II 2023.xls
+2023,A,580,98,Colorado Road (Upper),2.7,,3 - Road list_II 2023.xls
+2023,A,270,295,Converse Road,2.201,,3 - Road list_II 2023.xls
+2023,A,670,68,Cornetts Entrance,1.0,,3 - Road list_II 2023.xls
+2023,A,350,238,Coronado Drive,1.0,,3 - Road list_II 2023.xls
+2023,A,460,54,Cotton Creek Road,6.91,,3 - Road list_II 2023.xls
+2023,A,580,180,County Park Road,0.17,,3 - Road list_II 2023.xls
+2023,A,500,276,Creel Road,0.7,,3 - Road list_II 2023.xls
+2023,A,580,298,Crystal Aire,0.31,,3 - Road list_II 2023.xls
+2023,A,260,39,Cuneo Road,3.46,,3 - Road list_II 2023.xls
+2023,A,590,117,Darrah Road,4.98,,3 - Road list_II 2023.xls
+2023,A,460,55,Detwiler Road,2.16,,3 - Road list_II 2023.xls
+2023,A,260,41,Dexter Road,2.5,,3 - Road list_II 2023.xls
+2023,A,580,87,Dexter Street,0.09,,3 - Road list_II 2023.xls
+2023,A,260,46,Dogtown Road,12.05,,3 - Road list_II 2023.xls
+2023,A,350,236,Dolorosa Street,1.43,,3 - Road list_II 2023.xls
+2023,A,410,122,East Bruce Road,0.255,,3 - Road list_II 2023.xls
+2023,A,500,15,East Westfall Road,3.87,,3 - Road list_II 2023.xls
+2023,A,580,11,East Whitlock Road (MC),2.5,,3 - Road list_II 2023.xls
+2023,A,580,11,East Whitlock Road (mc),2.4,,3 - Road list_II 2023.xls
+2023,A,590,134,East Woodland Drive,0.25,,3 - Road list_II 2023.xls
+2023,A,580,87,Eighth Street,0.24,,3 - Road list_II 2023.xls
+2023,A,350,232,El Campo Way,0.38,,3 - Road list_II 2023.xls
+2023,A,590,159,El Capitan,0.42,,3 - Road list_II 2023.xls
+2023,A,,120,El Portal Road,0.44,,3 - Road list_II 2023.xls
+2023,A,580,87,Eleventh Street,0.14,,3 - Road list_II 2023.xls
+2023,A,250,186,Enramada Drive,1.010,,3 - Road list_II 2023.xls
+2023,A,270,45,Ernst Road,2.96,,3 - Road list_II 2023.xls
+2023,A,350,225,Escalon Court,0.07,,3 - Road list_II 2023.xls
+2023,A,350,259,Espuela Court,0.1,,3 - Road list_II 2023.xls
+2023,A,500,158,Evergreen Lane,0.8,,3 - Road list_II 2023.xls
+2023,A,560,57,Exchequer,4.57,,3 - Road list_II 2023.xls
+2023,A,560,58,Exchequer Dam,5.0,,3 - Road list_II 2023.xls
+2023,A,350,260,Fachada Way,0.32,,3 - Road list_II 2023.xls
+2023,A,580,85,Fairgrounds Road,0.3,,3 - Road list_II 2023.xls
+2023,A,360,38,Ferry Road,0.12,,3 - Road list_II 2023.xls
+2023,A,580,87,Fifth Street,0.06,,3 - Road list_II 2023.xls
+2023,A,580,87,First Street,0.14,,3 - Road list_II 2023.xls
+2023,A,270,42,Fiske Road,1.529,,3 - Road list_II 2023.xls
+2023,A,510,125,Forest Dr.,0.565,,3 - Road list_II 2023.xls
+2023,A,410,122,Forest Drive,1.22,,3 - Road list_II 2023.xls
+2023,A,510,125,Forest Drive Ext,0.200,,3 - Road list_II 2023.xls
+2023,A,300,121,Foresta Road,7.16,,3 - Road list_II 2023.xls
+2023,A,300,121,Foresta Road,0.6,,3 - Road list_II 2023.xls
+2023,A,580,94,Fournier,0.15,,3 - Road list_II 2023.xls
+2023,A,580,87,Fournier Road,0.24,,3 - Road list_II 2023.xls
+2023,A,580,87,Fourth Street,0.05,,3 - Road list_II 2023.xls
+2023,A,580,153,Ganns Corral Road,0.09,,3 - Road list_II 2023.xls
+2023,A,500,278,Garcia Court,0.08,,3 - Road list_II 2023.xls
+2023,A,350,261,Gaza Way,0.07,,3 - Road list_II 2023.xls
+2023,A,500,158,Glacier Point Road,0.64,,3 - Road list_II 2023.xls
+2023,A,500,172,Golden,0.07,,3 - Road list_II 2023.xls
+2023,A,350,262,Golfito Way,0.17,,3 - Road list_II 2023.xls
+2023,A,250,168,Granite Springs Rd.,4.8,,3 - Road list_II 2023.xls
+2023,A,500,246,Grayling Road,0.12,,3 - Road list_II 2023.xls
+2023,A,260,1,Greeley Hill Road,12.59,,3 - Road list_II 2023.xls
+2023,A,260,1,Greeley Hill Road,0.7,,3 - Road list_II 2023.xls
+2023,A,250,196,Grillo Drive,0.76,,3 - Road list_II 2023.xls
+2023,A,580,103,Grosjean Road,0.21,,3 - Road list_II 2023.xls
+2023,A,250,209,Gusanillo Court,0.05,,3 - Road list_II 2023.xls
+2023,A,250,210,Gusanillo Way,0.51,,3 - Road list_II 2023.xls
+2023,A,250,189,Gusano Court,0.11,,3 - Road list_II 2023.xls
+2023,A,250,190,Gusano Way,0.32,,3 - Road list_II 2023.xls
+2023,A,260,165,Haigh Road,0.3,,3 - Road list_II 2023.xls
+2023,A,590,159,Half Dome,0.09,,3 - Road list_II 2023.xls
+2023,A,170,160,Hamilton Station Loop,0.5,,3 - Road list_II 2023.xls
+2023,A,500,158,Happy Isles,0.08,,3 - Road list_II 2023.xls
+2023,A,500,129,Harris Cutoff Road,1.43,,3 - Road list_II 2023.xls
+2023,A,600,128,Harris Road,3.96,,3 - Road list_II 2023.xls
+2023,A,450,31,Hayward Road,0.9,,3 - Road list_II 2023.xls
+2023,A,500,279,Heddon Court,0.12,,3 - Road list_II 2023.xls
+2023,A,350,263,Hernandez Drive,1.83,,3 - Road list_II 2023.xls
+2023,A,350,251,Hidalgo Street,0.59,,3 - Road list_II 2023.xls
+2023,A,560,5,High Street,0.25,,3 - Road list_II 2023.xls
+2023,A,500,132,Hillside Drive,0.5,,3 - Road list_II 2023.xls
+2023,A,690,116,Hirsch Road,2.62,,3 - Road list_II 2023.xls
+2023,A,490,119,Hites Cove Road,0.75,,3 - Road list_II 2023.xls
+2023,A,270,43,Holtzel Road,2.83,,3 - Road list_II 2023.xls
+2023,A,350,215,Hormiga Court,0.07,,3 - Road list_II 2023.xls
+2023,A,350,216,Hormiga Way,0.38,,3 - Road list_II 2023.xls
+2023,A,550,6,Hornitos Road,16.33,,3 - Road list_II 2023.xls
+2023,A,580,91,Hospital Road,0.12,,3 - Road list_II 2023.xls
+2023,A,460,53,Hunters Valley Road,9.03,,3 - Road list_II 2023.xls
+2023,A,590,159,Illiloutte Falls W,0.06,,3 - Road list_II 2023.xls
+2023,A,390,136,Incline Road,5.29,,3 - Road list_II 2023.xls
+2023,A,660,64,Indian Gulch Ext.,5.8,,3 - Road list_II 2023.xls
+2023,A,670,60,Indian Gulch Road,9.12,,3 - Road list_II 2023.xls
+2023,A,590,111,Indian Peak Road (Lower),6.254,,3 - Road list_II 2023.xls
+2023,A,590,111,Indian Peak Road (Upper),3.52,,3 - Road list_II 2023.xls
+2023,A,260,20,Jackass Creek Access Road,0.482,,3 - Road list_II 2023.xls
+2023,A,510,125,Jackson Road,0.08,,3 - Road list_II 2023.xls
+2023,A,350,253,Jaime Way,0.12,,3 - Road list_II 2023.xls
+2023,A,350,252,Jalapa Way,1.3,,3 - Road list_II 2023.xls
+2023,A,350,249,Jalisco Way,0.6,,3 - Road list_II 2023.xls
+2023,A,350,264,Jardincito Court,0.11,,3 - Road list_II 2023.xls
+2023,A,250,212,Jasmin Court,0.04,,3 - Road list_II 2023.xls
+2023,A,250,211,Jasmin Way,0.22,,3 - Road list_II 2023.xls
+2023,A,590,118,Jerseydale Road,4.03,,3 - Road list_II 2023.xls
+2023,A,580,87,Jessie Street,0.254,,3 - Road list_II 2023.xls
+2023,A,580,87,Joe Howard Street,0.37,,3 - Road list_II 2023.xls
+2023,A,580,87,Jones Street,0.81,,3 - Road list_II 2023.xls
+2023,A,350,254,Josefina,0.41,,3 - Road list_II 2023.xls
+2023,A,350,223,Joya Court,0.1,,3 - Road list_II 2023.xls
+2023,A,500,247,Kokanee Road,0.28,,3 - Road list_II 2023.xls
+2023,A,410,122,Koon Hollar Road,0.344,,3 - Road list_II 2023.xls
+2023,A,260,38,Kow Street,0.1,,3 - Road list_II 2023.xls
+2023,A,550,59,La Paloma Road,1.64,,3 - Road list_II 2023.xls
+2023,A,350,227,Laredo Street,0.87,,3 - Road list_II 2023.xls
+2023,A,410,122,Larke Street,0.08,,3 - Road list_II 2023.xls
+2023,A,510,125,Laural Way,0.14,,3 - Road list_II 2023.xls
+2023,A,350,239,Lazo Way,1.63,,3 - Road list_II 2023.xls
+2023,A,500,159,Lehamite Falls,0.11,,3 - Road list_II 2023.xls
+2023,A,600,133,Leonard Road,2.02,,3 - Road list_II 2023.xls
+2023,A,580,167,Lillian Lane,0.08,,3 - Road list_II 2023.xls
+2023,A,250,198,Liro Court,0.11,,3 - Road list_II 2023.xls
+2023,A,410,122,Loop Road,0.448,,3 - Road list_II 2023.xls
+2023,A,350,237,Lorenzo Street,0.77,,3 - Road list_II 2023.xls
+2023,A,250,187,Lozano Street,0.63,,3 - Road list_II 2023.xls
+2023,A,350,234,Luna Court,0.11,,3 - Road list_II 2023.xls
+2023,A,580,289,Macready Way,0.09,,3 - Road list_II 2023.xls
+2023,A,360,38,Madison Avenue,0.14,,3 - Road list_II 2023.xls
+2023,A,360,1,Main Street,0.42,,3 - Road list_II 2023.xls
+2023,A,250,205,Maravilla Drive,0.73,,3 - Road list_II 2023.xls
+2023,A,250,204,Margurita Court,0.07,,3 - Road list_II 2023.xls
+2023,A,410,122,Mariposa Avenue,0.12,,3 - Road list_II 2023.xls
+2023,A,580,93,Mariposa Dump Road,0.15,,3 - Road list_II 2023.xls
+2023,A,580,87,Mariposa Street,0.12,,3 - Road list_II 2023.xls
+2023,A,580,153,Mark Lee Road,0.31,,3 - Road list_II 2023.xls
+2023,A,580,153,Marshall Road,0.22,,3 - Road list_II 2023.xls
+2023,A,360,163,Mary Harrison Mine Road,0.37,,3 - Road list_II 2023.xls
+2023,A,360,38,Maxwell Street,0.1,,3 - Road list_II 2023.xls
+2023,A,670,66,Mc Cay Road,0.9,,3 - Road list_II 2023.xls
+2023,A,580,182,Mc Nally Road,0.3,,3 - Road list_II 2023.xls
+2023,A,500,158,Meadow Lane,2.52,,3 - Road list_II 2023.xls
+2023,A,500,280,Mepps Court,0.05,,3 - Road list_II 2023.xls
+2023,A,350,241,Mercado Drive,0.5,,3 - Road list_II 2023.xls
+2023,A,450,4,Merced Falls Road,9.04,,3 - Road list_II 2023.xls
+2023,A,360,38,Merced Street,0.04,,3 - Road list_II 2023.xls
+2023,A,610,126,Miami Mountain Road,5.44,,3 - Road list_II 2023.xls
+2023,A,580,86,Miller Road,1.12,,3 - Road list_II 2023.xls
+2023,A,350,265,Mirasol Way,0.65,,3 - Road list_II 2023.xls
+2023,A,350,235,Mojica Way,0.43,,3 - Road list_II 2023.xls
+2023,A,500,281,Mono Court,0.05,,3 - Road list_II 2023.xls
+2023,A,580,84,Mormon Bar Crossing,0.38,,3 - Road list_II 2023.xls
+2023,A,250,197,Mosca Court,0.08,,3 - Road list_II 2023.xls
+2023,A,480,95,Mosher Road,0.57,,3 - Road list_II 2023.xls
+2023,A,570,10,Mt. Bullion Cutoff,3.11,,3 - Road list_II 2023.xls
+2023,A,560,61,Mt. Gaines Mine Road,4.32,,3 - Road list_II 2023.xls
+2023,A,570,157,Mt. Ophir Road,0.79,,3 - Road list_II 2023.xls
+2023,A,580,87,Mueller Road,0.58,,3 - Road list_II 2023.xls
+2023,A,580,167,Mykleoaks Drive,0.32,,3 - Road list_II 2023.xls
+2023,A,250,213,Narcisco Way,0.27,,3 - Road list_II 2023.xls
+2023,A,500,158,Nevada Fall,0.11,,3 - Road list_II 2023.xls
+2023,A,580,87,Ninth Street,0.15,,3 - Road list_II 2023.xls
+2023,A,580,87,Ninth Street,0.04,,3 - Road list_II 2023.xls
+2023,A,560,62,No. Nine Mine Road,1.92,,3 - Road list_II 2023.xls
+2023,A,790,114,Oak Grove Road,8.32,,3 - Road list_II 2023.xls
+2023,A,690,115,Oak Grove School Rd.,0.93,,3 - Road list_II 2023.xls
+2023,A,590,101,Oak Road,2.04,,3 - Road list_II 2023.xls
+2023,A,270,42,Old Converse Road,0.48,,3 - Road list_II 2023.xls
+2023,A,670,9,Old Highway,9.54,,3 - Road list_II 2023.xls
+2023,A,670,9,Old Highway (mc),5.59,,3 - Road list_II 2023.xls
+2023,A,580,89,"Old Highway, North",1.17,,3 - Road list_II 2023.xls
+2023,A,570,7,Old Toll Road,6.8,,3 - Road list_II 2023.xls
+2023,A,280,51,Old Yosemite Road,4.5,,3 - Road list_II 2023.xls
+2023,A,250,208,Paloma Court,0.1,,3 - Road list_II 2023.xls
+2023,A,350,266,Panchito Way,0.2,,3 - Road list_II 2023.xls
+2023,A,350,229,Paraiso Blvd.,1.29,,3 - Road list_II 2023.xls
+2023,A,350,267,Paraje Way,0.58,,3 - Road list_II 2023.xls
+2023,A,350,255,Parasol Court,0.09,,3 - Road list_II 2023.xls
+2023,A,270,291,Park Circle Drive,0.36,,3 - Road list_II 2023.xls
+2023,A,360,38,Park Lane,0.09,,3 - Road list_II 2023.xls
+2023,A,500,243,Parmabelle Road,0.45,,3 - Road list_II 2023.xls
+2023,A,500,282,Pautzke Court,0.1,,3 - Road list_II 2023.xls
+2023,A,570,70,Pendola Garden,4.0,,3 - Road list_II 2023.xls
+2023,A,250,36,Penon Blanco,4.57,,3 - Road list_II 2023.xls
+2023,A,350,230,Picadero Way,0.75,,3 - Road list_II 2023.xls
+2023,A,500,277,Pilot Peak,0.42,,3 - Road list_II 2023.xls
+2023,A,580,87,Pine,0.05,,3 - Road list_II 2023.xls
+2023,A,260,159,Pine Drive,0.556,,3 - Road list_II 2023.xls
+2023,A,360,38,Pine St.,0.05,,3 - Road list_II 2023.xls
+2023,A,360,38,Pine St.,0.04,,3 - Road list_II 2023.xls
+2023,A,510,125,Pine Street,0.07,,3 - Road list_II 2023.xls
+2023,A,500,158,Pine Top Drive,0.59,,3 - Road list_II 2023.xls
+2023,A,350,34,Piney Creek Road,1.55,,3 - Road list_II 2023.xls
+2023,A,500,283,Piute Court,0.07,,3 - Road list_II 2023.xls
+2023,A,500,285,Ponderosa Court,0.13,,3 - Road list_II 2023.xls
+2023,A,480,99,Ponderosa Way,0.77,,3 - Road list_II 2023.xls
+2023,A,870,78,Preston Road,8.52,,3 - Road list_II 2023.xls
+2023,A,260,40,Priest-Coulterville,2.74,,3 - Road list_II 2023.xls
+2023,A,570,72,Princeton Way,0.451,,3 - Road list_II 2023.xls
+2023,A,450,32,Prouty Road,0.96,,3 - Road list_II 2023.xls
+2023,A,510,125,Railroad Avenue,0.24,,3 - Road list_II 2023.xls
+2023,A,500,159,Rainbow Falls,0.11,,3 - Road list_II 2023.xls
+2023,A,500,242,Rainbow Road,0.32,,3 - Road list_II 2023.xls
+2023,A,500,159,Rainbow View,0.09,,3 - Road list_II 2023.xls
+2023,A,350,231,Ranchito Drive,3.92,,3 - Road list_II 2023.xls
+2023,A,350,224,Rastro Way,0.68,,3 - Road list_II 2023.xls
+2023,A,500,176,Red Ibis Court,0.08,,3 - Road list_II 2023.xls
+2023,A,500,158,Ribbon Fall,0.11,,3 - Road list_II 2023.xls
+2023,A,350,268,Rincon Court,0.1,,3 - Road list_II 2023.xls
+2023,A,,122,River Road,0.156,,3 - Road list_II 2023.xls
+2023,A,170,161,Road 161(HWY 120),0.15,,3 - Road list_II 2023.xls
+2023,A,580,72,Road 72A,0.102,,3 - Road list_II 2023.xls
+2023,A,580,72,Road 72B,0.06,,3 - Road list_II 2023.xls
+2023,A,350,269,Romero Street,0.24,,3 - Road list_II 2023.xls
+2023,A,250,207,Rosa Court,0.11,,3 - Road list_II 2023.xls
+2023,A,350,270,Rosalinda Court,0.1,,3 - Road list_II 2023.xls
+2023,A,500,158,Royal Arches,0.54,,3 - Road list_II 2023.xls
+2023,A,590,110,Schafer Road,0.28,,3 - Road list_II 2023.xls
+2023,A,370,47,Schilling Road,5.97,,3 - Road list_II 2023.xls
+2023,A,370,47,Schilling Road,0.1,,3 - Road list_II 2023.xls
+2023,A,570,72,School Lane,0.25,,3 - Road list_II 2023.xls
+2023,A,670,68,Schoolhouse Road,1.94,,3 - Road list_II 2023.xls
+2023,A,490,248,Scott Road,1.07,,3 - Road list_II 2023.xls
+2023,A,590,181,Sebastopal Road,0.64,,3 - Road list_II 2023.xls
+2023,A,580,87,Second Street,0.08,,3 - Road list_II 2023.xls
+2023,A,590,159,Sentinal Dome,0.07,,3 - Road list_II 2023.xls
+2023,A,580,87,Seventeenth Street,0.09,,3 - Road list_II 2023.xls
+2023,A,580,87,Seventh Street,0.15,,3 - Road list_II 2023.xls
+2023,A,600,154,Sharp Lane,0.17,,3 - Road list_II 2023.xls
+2023,A,480,96,Sherlock Road,3.53,,3 - Road list_II 2023.xls
+2023,A,500,286,Shoshone Road,0.33,,3 - Road list_II 2023.xls
+2023,A,260,159,Sierra Drive,0.32,,3 - Road list_II 2023.xls
+2023,A,590,108,Silva Road,4.36,,3 - Road list_II 2023.xls
+2023,A,680,81,Silver Bar Road,6.83,,3 - Road list_II 2023.xls
+2023,A,500,174,Silver Doctor Court,0.09,,3 - Road list_II 2023.xls
+2023,A,690,113,Silver Lane,0.4,,3 - Road list_II 2023.xls
+2023,A,500,158,Silver Strand Fall,0.11,,3 - Road list_II 2023.xls
+2023,A,580,87,Sixth Street,0.3,,3 - Road list_II 2023.xls
+2023,A,660,63,Slate Gulch Road,4.26,,3 - Road list_II 2023.xls
+2023,A,580,104,Slaughterhouse Road,3.41,,3 - Road list_II 2023.xls
+2023,A,580,90,Smith Road,0.6,,3 - Road list_II 2023.xls
+2023,A,270,3,Smith Station Road,4.0,,3 - Road list_II 2023.xls
+2023,A,500,158,Snow Creek Fall,0.11,,3 - Road list_II 2023.xls
+2023,A,490,179,Snyder Creek Drive,0.45,,3 - Road list_II 2023.xls
+2023,A,490,177,Snyder Ridge Road,0.78,,3 - Road list_II 2023.xls
+2023,A,410,122,Spelt Road,0.36,,3 - Road list_II 2023.xls
+2023,A,500,173,Spreckled Court,0.07,,3 - Road list_II 2023.xls
+2023,A,660,65,Spur,0.27,,3 - Road list_II 2023.xls
+2023,A,500,159,Staircase Falls,0.08,,3 - Road list_II 2023.xls
+2023,A,580,155,Stockton Creek Road,0.77,,3 - Road list_II 2023.xls
+2023,A,360,38,Stockton Street,0.18,,3 - Road list_II 2023.xls
+2023,A,260,299,Stout Road,0.234,,3 - Road list_II 2023.xls
+2023,A,580,87,Stroming Road,0.17,,3 - Road list_II 2023.xls
+2023,A,600,131,Stumpfield Mt. Road,1.66,,3 - Road list_II 2023.xls
+2023,A,690,82,Sullivan Road,0.4,,3 - Road list_II 2023.xls
+2023,A,510,17,Summit Road,4.285,,3 - Road list_II 2023.xls
+2023,A,480,97,Telegraph Road,0.48,,3 - Road list_II 2023.xls
+2023,A,580,87,Tenth Street,0.13,,3 - Road list_II 2023.xls
+2023,A,580,87,Tenth Street,0.04,,3 - Road list_II 2023.xls
+2023,A,370,48,Texas Hill,3.12,,3 - Road list_II 2023.xls
+2023,A,580,87,Third Street,0.08,,3 - Road list_II 2023.xls
+2023,A,580,87,Thirteenth Street,0.12,,3 - Road list_II 2023.xls
+2023,A,500,132,Tip Top Road,2.42,,3 - Road list_II 2023.xls
+2023,A,350,271,Torito Way,0.58,,3 - Road list_II 2023.xls
+2023,A,350,287,Torre Drive,0.65,,3 - Road list_II 2023.xls
+2023,A,580,292,Trabucco Street,0.04,,3 - Road list_II 2023.xls
+2023,A,590,13,Triangle Road,8.54,,3 - Road list_II 2023.xls
+2023,A,590,13,Triangle Road,3.15,,3 - Road list_II 2023.xls
+2023,A,670,67,Trower Road,1.61,,3 - Road list_II 2023.xls
+2023,A,250,199,Tulpin Way,0.22,,3 - Road list_II 2023.xls
+2023,A,580,87,Twelfth Street,0.17,,3 - Road list_II 2023.xls
+2023,A,580,87,Upper Bullion Street,0.11,,3 - Road list_II 2023.xls
+2023,A,600,133,Usona Road,5.7,,3 - Road list_II 2023.xls
+2023,A,590,83,Varain Road,0.54,,3 - Road list_II 2023.xls
+2023,A,500,170,Varden,0.08,,3 - Road list_II 2023.xls
+2023,A,350,272,Veredita Street,0.51,,3 - Road list_II 2023.xls
+2023,A,500,158,Vernal Falls,0.07,,3 - Road list_II 2023.xls
+2023,A,350,220,Villarreal Drive,1.52,,3 - Road list_II 2023.xls
+2023,A,250,195,Violeta Way,0.43,,3 - Road list_II 2023.xls
+2023,A,370,44,Wagner Road,1.51,,3 - Road list_II 2023.xls
+2023,A,500,294,Wass Road,0.85,,3 - Road list_II 2023.xls
+2023,A,360,38,Water Street,0.22,,3 - Road list_II 2023.xls
+2023,A,500,293,Watt Road Extention,0.17,,3 - Road list_II 2023.xls
+2023,A,410,122,West Bruce Road,0.255,,3 - Road list_II 2023.xls
+2023,A,360,38,West Street,0.11,,3 - Road list_II 2023.xls
+2023,A,880,77,West Westfall Road,5.89,,3 - Road list_II 2023.xls
+2023,A,580,11,West Whitlock Road,5.52,,3 - Road list_II 2023.xls
+2023,A,360,162,Wheeler Gulch (HWY 132),0.3,,3 - Road list_II 2023.xls
+2023,A,510,125,White Chief Mt. Rd.,0.24,,3 - Road list_II 2023.xls
+2023,A,870,75,White Rock Road,19.77,,3 - Road list_II 2023.xls
+2023,A,590,185,Woodland Drive,0.8,,3 - Road list_II 2023.xls
+2023,A,610,127,Worman Road,1.33,,3 - Road list_II 2023.xls
+2023,A,680,74,Yaqui Gulch Road,3.22,,3 - Road list_II 2023.xls
+2023,A,410,122,Yosemite Avenue,0.051,,3 - Road list_II 2023.xls
+2023,A,500,158,Yosemite Fall,0.12,,3 - Road list_II 2023.xls
+2023,A,580,102,Yosemite Oaks,1.89,,3 - Road list_II 2023.xls
+2023,A,410,122,Yosemite Pines,0.111,,3 - Road list_II 2023.xls
+2023,A,350,226,Zamora Street,0.14,,3 - Road list_II 2023.xls
+2023,A,350,273,Zarzal Court,0.11,,3 - Road list_II 2023.xls
+2023,A,350,240,Zarzo Way,0.26,,3 - Road list_II 2023.xls
+2023,A,350,233,Zelma Way,0.9,,3 - Road list_II 2023.xls
+2020,Totals,,72A,72A,0.102,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,72B,72B,0.12,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,217,ADELFA STREET,0.44,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,112,AGUA FRIA ROAD,2.310037878787879,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158C,AHWANHEE ROAD,0.45,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,219,ALAMO DRIVE,2.6,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,105,ALLRED ROAD,5.06,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,214,AMAPOLA COURT,0.09,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,112,ASHWORTH ROAD,4.82,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,14,AWAHNEE ROAD,0.56,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,192,AZUCENA COURT,0.27,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,222,BANDERILLA DRIVE,4.45,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,34,BARRETT COVE ROAD,0.866,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,288,BARRETT ENTRANCE,0.41,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,167B,BEAR TRAP DRIVE,0.4799242424242424,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,5,BEAR VALLEY ROAD,10.7,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,8,BEN HUR ROAD,18.31,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,119,BEST ROAD,1.3098484848484848,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,122H,BIRDIE CIRCLE,0.3,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,166,BLACKS CREEK ROAD,0.25,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,35,BLANCHARD,0.92,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,122F,BOGEY CIRCLE,0.03,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,49,BONDURANT,2.25,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,183,BOOTJACK LANE,0.15,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,12,BOOTJACK ROAD,7.78,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,135,BOYER ROAD,1.41,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158X,BRIDALVEIL FALL,0.07,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,184,BROOKS ROAD,0.49,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,80,BUCKEYE CREEK ROAD,0.15,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,79,BUCKEYE ROAD,2.43,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,228,BUENA VISTA DRIVE,0.23,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,188,CADENA WAY,0.28,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,87T,CAMPBELL STREET,0.25,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,218,CANASTA COURT,0.12,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,256,CAPULLO CIRCLE,0.31,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,257,CARACOL CIRCLE,0.04,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,107,CARLETON ROAD,3.05,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,201,CARLOS COURT,0.05,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,258,CARRILLO WAY,0.13,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,221,CARRIZO WAY,0.58,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,100,CARSTENS ROAD,1.33,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,106,CARTER ROAD,2.01,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159M,CASCADE CREEK FALLS,0.12,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,191,CASTANO WAY,0.4,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,69,CATHEY SCHOOL ROAD,0.12,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159F,CATHEDRAL SPIRES,0.39,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,122E,CEDAR CIRCLE,0.03,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,178,CEDAR LANE,0.1,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,125H,CEDAR STREET,0.07,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,38C,CEMETERY STREET,0.2,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,125F,CHAPARREL STREET,0.07,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,203,CHAPULIN WAY,0.66,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,194,CHICHARRA COURT,0.06,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,193,CHICHARRA WAY,0.89,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,206,CHINCHE COURT,0.06,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,284,CHOWCHILLA COURT,0.02,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,16,CHOWCHILLA MTN. ROAD,10.02,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,202,CLAVEL COURT,0.05,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,200,CLAVEL WAY,0.31,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159D,CLOUDS REST,2.08,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,109,COLE ROAD,1.86,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,98,COLORADO ROAD,4.66,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,295,CONVERSE ROAD,2.20094696969697,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,68A,CORNETTS ENTRANCE,1,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,238,CORONADO DRIVE,1,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,180,COUNTY PARK ROAD,0.17,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,121C,CRANE CREEK ROAD,0.22,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,276,CREEL ROAD,0.7,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,298,CRYSTAL AIRE DRIVE,0.31,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,39,CUNEO ROAD,2.46,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,290,CYA ROAD,0.62,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,37A,DANERI,0.26,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,37B,DANERI,0.27,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,117,DARRAH ROAD,4.98,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,55,DETWILER,2.1598484848484847,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,41,DEXTER ROAD,2.5,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,46,DOGTOWN ROAD,12.05,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,236,DOLOROSA STREET,1.43,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,15,EAST WESTFALL ROAD,3.869886363636364,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,134,EAST WOODLAND DRIVE,0.25,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,232,EL CAMPO WAY,0.38,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159E,EL CAPITAN,0.42,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,120,EL PORTAL ROAD,0.09109848484848485,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,45,ERNST ROAD,2.96,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,225,ESCALON COURT,0.07,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,259,ESPUELA COURT,0.1,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158P,EVERGREEN LANE,0.8,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,260,FACHADA WAY,0.32,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,85,FAIRGROUNDS ROAD,0.3,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,38M,FERRY ROAD,0.12,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,42,FISKE ROAD,1.529,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,150,FROM HIGH STREET,0.018560606060606062,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,47A,FROM SCHILLING TO 49 NORTH,0,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,153C,GANNS CORRAL ROAD,0.09,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,261,GAZA WAY,0.07,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158B,GLACIER POINT ROAD,0.64,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,262,GOLFITO WAY,0.17,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,168,GRANITE SPRINGS ROAD,4.8,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,1,GREELEY HILL ROAD,13.29,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,196,GRILLO DRIVE,0.76,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,103,GROSJEAN ROAD,0.2100378787878788,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,209,GUISANILLO COURT,0.05,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,210,GUISANILLO WAY,0.51,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,189,GUSANO COURT,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,190,GUSANO WAY,0.32,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,165,HAIGH ROAD,0.3,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159C,HALF DOME,0.09,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,160,HAMILTON STATION LOOP,0.5,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158Y,HAPPY ISLES,0.08,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,129,HARRIS CUTOFF ROAD,1.43,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,128,HARRIS ROAD,3.96,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,31,HAYWARD ROAD,1.04375,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,263,HERNANDEZ DRIVE,1.83,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,251,HIDALGO,0.59,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,132A,HILLSIDE DRIVE,0.5,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,116,HIRSCH ROAD,2.62,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,119,HITES COVE ROAD,0.75,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,43,HOLTZEL ROAD,2.83,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,215,HORMIGA COURT,0.07,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,216,HORMIGA WAY,0.38,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,6,HORNITOS ROAD,16.33,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,53,HUNTERS VALLEY ROAD,9.029924242424242,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159I,ILLILOUTTE FALLS,0.06,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,60,INDIAN GULCH ROAD,9.12,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,111,INDIAN PEAK ROAD,4.52,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,111A,INDIAN PEAK ROAD,5.08,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,253,JAIME WAY,0.12007575757575757,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,252,JALAPA WAY,1.3,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,249,JALISCO WAY,0.6,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,264,JARDINCITO COURT,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,212,JASMIN COURT,0.04,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,211,JASMIN WAY,0.22,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,118,JERSEYDALE ROAD,4.029924242424243,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,254,JOSEFINA,0.4100378787878788,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,223,JOYA COURT,0.1,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,12,KEMBLE ROAD,0.9179924242424242,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,227,LAREDO STREET,0.8700757575757576,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,239,LAZO WAY,1.63,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159K,LEHAMITE FALLS,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,133A,LEONARD ROAD,2.0198863636363638,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,167A,LILLIAN LANE,0.07992424242424243,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,198,LIRO COURT,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,122N,LOOP ROAD,0.448,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,237,LORENZO STREET,0.77,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,187,LOZANO STREET,0.63,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,234,LUNA COURT,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,289,MACREADY WAY,0.09,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,205,MARAVILLA DRIVE,0.73,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,204,MARGURITA COURT,0.07007575757575757,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,93,MARIPOSA DUMP ROAD,0.15,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,153B,MARK LEE ROAD,0.3100378787878788,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,153A,MARSHALL ROAD,0.22,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,163,MARY HARRISON MINE ROAD,0.37007575757575756,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,66,MC CAY ROAD,0.9,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,182,MC NALLY ROAD,0.3,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158A,MEADOW LANE,2.52,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,241,MERCADO DRIVE,0.5,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,4,MERCED FALLS ROAD,9.04,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,86,MILLER ROAD,1.12,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,265,MIRASOL WAY,0.65,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,235,MOJICA WAY,0.43,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,,MONTA VISTA,0.09,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,84,MORMON BAR CROSSING,0.38,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,197,MOSCA COURT,0.08,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,95,MOSHER,0.5698863636363637,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,10,MT. BULLION CUTOFF,3.1100378787878786,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,61,MT. GANES MINE ROAD,4.32,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,157,MT. OPHIR ROAD,0.79,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,167,MYKLEOAKS DRIVE,0.32007575757575757,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,213,NARCISCO WAY,0.2700757575757576,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158H,NEVADA FALL,0.11003787878787878,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,62,NO. NINE MINE ROAD,1.9198863636363637,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,101,OAK ROAD,2.04,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,114,OAK GROVE ROAD,8.32,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,115,OAK GROVE SCHOOL ROAD,0.93,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,42A,OLD CONVERSE ROAD,0.5,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,9,OLD HIGHWAY,15.13,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,89,OLD HIGHWAY NORTH,1.1700757575757577,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,7,OLD TOLL ROAD,6.8,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,208,PALOMA COURT,0.1,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,266,PANCHITO WAY,0.2,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,229,PARAISO BOULEVARD,1.29,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,267,PARAJE WAY,0.5799242424242425,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,255,PARASOL COURT,0.09,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,291,PARK CIRCLE DRIVE,0.36,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,70,PENDOLA GARDEN,4,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,36,PENON BLANCO,4.57,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,230,PICADERO WAY,0.75,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159A,PINE DRIVE,0.2,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158N,PINE TOP DRIVE,0.59,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,34A,PINEY CREEK ROAD,1.55,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,99,PONDEROSA WAY,0.77,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,78,PRESTON ROAD,8.52,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,40,PRIEST-COULTERVILLE,2.74,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,72D,PRINCETON WAY,0.451,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159J,RAINBOW FALLS,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159H,RAINBOW VIEW,0.09,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,231,RANCHITO DRIVE,3.92,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,224,RASTRO WAY,0.68,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158G,RIBBON FALL,0.11003787878787878,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,268,RINCON COURT,0.1,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,269,ROMERO STREET,0.24,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,207,ROSA COURT,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,270,ROSALINDA COURT,0.1,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158D,ROYAL ARCHES,0.54,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,110,SCHAFER,0.2799242424242424,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,47,SCHILLING ROAD,5.97,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,72E,SCHOOL LANE,0.25,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,68,SCHOOLHOUSE ROAD,1.94,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,248,SCOTT ROAD,1.07,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,181,SEBASTOPAL ROAD,0.64,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159G,SENTINAL DOME,0.07,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,154,SHARP LANE,0.16988636363636364,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,96,SHERLOCK ROAD,3.53,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159B,SIERRA DRIVE,0.32,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,108,SILVA ROAD,4.36,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,113,SILVER LANE,0.4,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,81,SILVER BAR ROAD,6.83,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158F,SILVER STRAND FALL,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,63,SLATE GULCH ROAD,4.259848484848485,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,104,SLAUGHTERHOUSE ROAD,3.4,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,3,SMITH STATION ROAD,4,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158E,SNOW CREEK FALL,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,179,SNYDER CREEK DRIVE,0.45,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,177,SNYDER RIDGE ROAD,0.7799242424242424,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,65,SPUR (Waltz),0.26988636363636365,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,159L,STAIRCASE FALLS,0.07992424242424243,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,155,STOCKTON CREEK ROAD,0.77,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,131,STUMPFIELD MT. ROAD,1.66,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,82,SULLIVAN ROAD,0.4,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,97,TELEGRAPH ROAD,0.4799242424242424,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,48,TEXAS HILL,3.12,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,132,TIP TOP ROAD,2.42,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,271,TORITO WAY,0.58,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,287,TORRE DRIVE,0.65,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,199,TULIPIN WAY,0.22,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,13,TRIANGLE ROAD,11.69,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,67,TROWER ROAD,1.61,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,133,USONA ROAD,5.7,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,83,VARAIN ROAD,0.5399621212121212,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,272,VEREDITA STREET,0.51,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158Z,VERNAL FALLS,0.07,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,220,VILLAREAL DRIVE,1.52,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,195,VIOLETA WAY,0.42992424242424243,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,294,WASS ROAD,0.85,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,293,WATT ROAD EXTENTION,0.17,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,162,WHEELER GULCH,0.3,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,75,WHITE ROCK ROAD,19.77,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,11,WHITLOCK ROAD,10.42,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,185,WOODLAND DRIVE,0.8,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,127,WORMAN ROAD,1.33,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,74,YAQUI GULCH ROAD,3.22,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,158J,YOSEMITE FALL,0.12,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,102,YOSEMITE OAKS,1.8899621212121211,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,226,ZAMORA STREET,0.14,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,273,ZARZAL COURT,0.11,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,240,ZARZO WAY,0.26,,3 - Weed_Abatement-Roads-2020.xlsx
+2020,Totals,,233,ZELMA WAY,0.9,,3 - Weed_Abatement-Roads-2020.xlsx

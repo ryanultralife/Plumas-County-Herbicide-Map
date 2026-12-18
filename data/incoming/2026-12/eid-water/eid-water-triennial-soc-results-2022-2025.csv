@@ -1,0 +1,370 @@
+wtp_site,sample_description,sample_id,sample_date,matrix,method,analyte,result,is_detect,rl,units,mcl_primary,source_file
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 504.1,Dibromochloropropane (DBCP),ND,false,0.010,ug/L,0.2,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 504.1,Ethylene Dibromide (EDB),ND,false,0.020,ug/L,0.05,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Aldrin,ND,false,0.075,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Chlordane (Technical),ND,false,0.10,ug/L,0.1,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Dieldrin,ND,false,0.020,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Endrin,ND,false,0.10,ug/L,2,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Heptachlor,ND,false,0.010,ug/L,0.01,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Heptachlor Epoxide,ND,false,0.010,ug/L,0.01,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Hexachlorobenzene,ND,false,0.50,ug/L,1,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Hexachlorocyclopentadiene,ND,false,1.0,ug/L,50,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Lindane,ND,false,0.20,ug/L,0.2,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Methoxychlor,ND,false,10,ug/L,30,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,PCB Aroclor Screen,ND,false,0.50,ug/L,0.5,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 505,Toxaphene,ND,false,1.0,ug/L,3,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 515.4,"2,4,5-T",ND,false,1.0,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 515.4,"2,4,5-TP (Silvex)",ND,false,1.0,ug/L,50,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 515.4,"2,4-D",ND,false,10,ug/L,70,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 515.4,Bentazon,ND,false,2.0,ug/L,18,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 515.4,Dalapon,ND,false,10,ug/L,200,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 515.4,Dicamba,ND,false,1.5,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 515.4,Dinoseb,ND,false,2.0,ug/L,7,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 515.4,Pentachlorophenol,ND,false,0.20,ug/L,1,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 515.4,Picloram,ND,false,1.0,ug/L,500,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Alachlor,ND,false,1.0,ug/L,2,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Atrazine,ND,false,0.50,ug/L,1,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Benzo(a)pyrene,ND,false,0.10,ug/L,0.2,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Bis(2-ethylhexyl) adipate,ND,false,3.0,ug/L,400,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Bis(2-ethylhexyl) phthalate,ND,false,3.0,ug/L,4,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Bromacil,ND,false,10,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Butachlor,ND,false,0.38,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Diazinon,ND,false,0.25,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Dimethoate,ND,false,10,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Metolachlor,ND,false,0.50,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Metribuzin,ND,false,0.50,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Molinate,ND,false,2.0,ug/L,20,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Propachlor,ND,false,0.50,ug/L,,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Simazine,ND,false,1.0,ug/L,4,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 525.3,Thiobencarb,ND,false,1.0,ug/L,70,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 547,Glyphosate,ND,false,25,ug/L,700,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 548.1,Endothall,ND,false,45,ug/L,100,2022_05_03_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SFD0341-01,2022-05-03,Surface Water,EPA 549.2,Diquat,ND,false,4.0,ug/L,20,2022_05_03_RAWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 504.1,Dibromochloropropane (DBCP),ND,false,0.010,ug/L,0.2,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 504.1,Ethylene Dibromide (EDB),ND,false,0.020,ug/L,0.05,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Aldrin,ND,false,0.075,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Chlordane (Technical),ND,false,0.10,ug/L,0.1,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Dieldrin,ND,false,0.020,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Endrin,ND,false,0.10,ug/L,2,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Heptachlor,ND,false,0.010,ug/L,0.01,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Heptachlor Epoxide,ND,false,0.010,ug/L,0.01,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Hexachlorobenzene,ND,false,0.50,ug/L,1,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Hexachlorocyclopentadiene,ND,false,1.0,ug/L,50,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Lindane,ND,false,0.20,ug/L,0.2,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Methoxychlor,ND,false,10,ug/L,30,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,PCB Aroclor Screen,ND,false,0.50,ug/L,0.5,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 505,Toxaphene,ND,false,1.0,ug/L,3,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 515.4,"2,4,5-T",ND,false,1.0,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 515.4,"2,4,5-TP (Silvex)",ND,false,1.0,ug/L,50,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 515.4,"2,4-D",ND,false,10,ug/L,70,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 515.4,Bentazon,ND,false,2.0,ug/L,18,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 515.4,Dalapon,ND,false,10,ug/L,200,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 515.4,Dicamba,ND,false,1.5,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 515.4,Dinoseb,ND,false,2.0,ug/L,7,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 515.4,Pentachlorophenol,ND,false,0.20,ug/L,1,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 515.4,Picloram,ND,false,1.0,ug/L,500,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Alachlor,ND,false,1.0,ug/L,2,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Atrazine,ND,false,0.50,ug/L,1,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Benzo(a)pyrene,ND,false,0.10,ug/L,0.2,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Bis(2-ethylhexyl) adipate,ND,false,3.0,ug/L,400,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Bis(2-ethylhexyl) phthalate,ND,false,3.0,ug/L,4,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Bromacil,ND,false,10,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Butachlor,ND,false,0.38,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Diazinon,ND,false,0.25,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Dimethoate,ND,false,10,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Metolachlor,ND,false,0.50,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Metribuzin,ND,false,0.50,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Molinate,ND,false,2.0,ug/L,20,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Propachlor,ND,false,0.50,ug/L,,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Simazine,ND,false,1.0,ug/L,4,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 525.3,Thiobencarb,ND,false,1.0,ug/L,70,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 547,Glyphosate,ND,false,25,ug/L,700,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 548.1,Endothall,ND,false,45,ug/L,100,2022_05_10_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SFD0356-01,2022-05-10,Surface Water,EPA 549.2,Diquat,ND,false,4.0,ug/L,20,2022_05_10_EDHWTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 504.1,Dibromochloropropane (DBCP),ND,false,0.010,ug/L,0.2,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 504.1,Ethylene Dibromide (EDB),ND,false,0.020,ug/L,0.05,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Aldrin,ND,false,0.075,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Chlordane (Technical),ND,false,0.10,ug/L,0.1,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Dieldrin,ND,false,0.020,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Endrin,ND,false,0.10,ug/L,2,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Heptachlor,ND,false,0.010,ug/L,0.01,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Heptachlor Epoxide,ND,false,0.010,ug/L,0.01,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Hexachlorobenzene,ND,false,0.50,ug/L,1,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Hexachlorocyclopentadiene,ND,false,1.0,ug/L,50,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Lindane,ND,false,0.20,ug/L,0.2,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Methoxychlor,ND,false,10,ug/L,30,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,PCB Aroclor Screen,ND,false,0.50,ug/L,0.5,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 505,Toxaphene,ND,false,1.0,ug/L,3,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 515.4,"2,4,5-T",ND,false,1.0,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 515.4,"2,4,5-TP (Silvex)",ND,false,1.0,ug/L,50,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 515.4,"2,4-D",ND,false,10,ug/L,70,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 515.4,Bentazon,ND,false,2.0,ug/L,18,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 515.4,Dalapon,ND,false,10,ug/L,200,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 515.4,Dicamba,ND,false,1.5,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 515.4,Dinoseb,ND,false,2.0,ug/L,7,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 515.4,Pentachlorophenol,ND,false,0.20,ug/L,1,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 515.4,Picloram,ND,false,1.0,ug/L,500,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Alachlor,ND,false,1.0,ug/L,2,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Atrazine,ND,false,0.50,ug/L,1,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Benzo(a)pyrene,ND,false,0.10,ug/L,0.2,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Bis(2-ethylhexyl) adipate,ND,false,3.0,ug/L,400,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Bis(2-ethylhexyl) phthalate,ND,false,3.0,ug/L,4,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Bromacil,ND,false,10,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Butachlor,ND,false,0.38,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Diazinon,ND,false,0.25,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Dimethoate,ND,false,10,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Metolachlor,ND,false,0.50,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Metribuzin,ND,false,0.50,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Molinate,ND,false,2.0,ug/L,20,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Propachlor,ND,false,0.50,ug/L,,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Simazine,ND,false,1.0,ug/L,4,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 525.3,Thiobencarb,ND,false,1.0,ug/L,70,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 547,Glyphosate,ND,false,25,ug/L,700,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 548.1,Endothall,ND,false,45,ug/L,100,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SFD0357-01,2022-05-17,Surface Water,EPA 549.2,Diquat,ND,false,4.0,ug/L,20,2022_05_17_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 504.1,Dibromochloropropane (DBCP),ND,false,0.010,ug/L,0.2,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 504.1,Ethylene Dibromide (EDB),ND,false,0.020,ug/L,0.05,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Aldrin,ND,false,0.075,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Chlordane (Technical),ND,false,0.10,ug/L,0.1,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Dieldrin,ND,false,0.020,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Endrin,ND,false,0.10,ug/L,2,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Heptachlor,ND,false,0.010,ug/L,0.01,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Heptachlor Epoxide,ND,false,0.010,ug/L,0.01,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Hexachlorobenzene,ND,false,0.50,ug/L,1,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Hexachlorocyclopentadiene,ND,false,1.0,ug/L,50,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Lindane,ND,false,0.20,ug/L,0.2,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Methoxychlor,ND,false,10,ug/L,30,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,PCB Aroclor Screen,ND,false,0.50,ug/L,0.5,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 505,Toxaphene,ND,false,1.0,ug/L,3,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 515.4,"2,4,5-T",ND,false,1.0,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 515.4,"2,4,5-TP (Silvex)",ND,false,1.0,ug/L,50,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 515.4,"2,4-D",ND,false,10,ug/L,70,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 515.4,Bentazon,ND,false,2.0,ug/L,18,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 515.4,Dalapon,ND,false,10,ug/L,200,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 515.4,Dicamba,ND,false,1.5,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 515.4,Dinoseb,ND,false,2.0,ug/L,7,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 515.4,Pentachlorophenol,ND,false,0.20,ug/L,1,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 515.4,Picloram,ND,false,1.0,ug/L,500,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Alachlor,ND,false,1.0,ug/L,2,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Atrazine,ND,false,0.50,ug/L,1,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Benzo(a)pyrene,ND,false,0.10,ug/L,0.2,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Bis(2-ethylhexyl) adipate,ND,false,5.0,ug/L,400,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Bis(2-ethylhexyl) phthalate,ND,false,3.0,ug/L,4,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Bromacil,ND,false,10,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Butachlor,ND,false,0.38,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Diazinon,ND,false,0.25,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Dimethoate,ND,false,10,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Metolachlor,ND,false,0.50,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Metribuzin,ND,false,0.50,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Molinate,ND,false,2.0,ug/L,20,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Propachlor,ND,false,0.50,ug/L,,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Simazine,ND,false,1.0,ug/L,4,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 525.3,Thiobencarb,ND,false,1.0,ug/L,70,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 547,Glyphosate,ND,false,25,ug/L,700,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 548.1,Endothall,ND,false,45,ug/L,100,2025_05_06_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SID0276-01,2025-05-06,Surface Water,EPA 549.2,Diquat,ND,false,4.0,ug/L,20,2025_05_06_R1WTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 504.1,Dibromochloropropane (DBCP),ND,false,0.010,ug/L,0.2,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 504.1,Ethylene Dibromide (EDB),ND,false,0.020,ug/L,0.05,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Aldrin,ND,false,0.075,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Chlordane (Technical),ND,false,0.10,ug/L,0.1,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Dieldrin,ND,false,0.020,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Endrin,ND,false,0.10,ug/L,2,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Heptachlor,ND,false,0.010,ug/L,0.01,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Heptachlor Epoxide,ND,false,0.010,ug/L,0.01,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Hexachlorobenzene,ND,false,0.50,ug/L,1,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Hexachlorocyclopentadiene,ND,false,1.0,ug/L,50,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Lindane,ND,false,0.20,ug/L,0.2,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Methoxychlor,ND,false,10,ug/L,30,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,PCB Aroclor Screen,ND,false,0.50,ug/L,0.5,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 505,Toxaphene,ND,false,1.0,ug/L,3,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 515.4,"2,4,5-T",ND,false,1.0,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 515.4,"2,4,5-TP (Silvex)",ND,false,1.0,ug/L,50,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 515.4,"2,4-D",ND,false,10,ug/L,70,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 515.4,Bentazon,ND,false,2.0,ug/L,18,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 515.4,Dalapon,ND,false,10,ug/L,200,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 515.4,Dicamba,ND,false,1.5,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 515.4,Dinoseb,ND,false,2.0,ug/L,7,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 515.4,Pentachlorophenol,ND,false,0.20,ug/L,1,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 515.4,Picloram,ND,false,1.0,ug/L,500,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Alachlor,ND,false,1.0,ug/L,2,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Atrazine,ND,false,0.50,ug/L,1,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Benzo(a)pyrene,ND,false,0.10,ug/L,0.2,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Bis(2-ethylhexyl) adipate,ND,false,5.0,ug/L,400,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Bis(2-ethylhexyl) phthalate,ND,false,3.0,ug/L,4,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Bromacil,ND,false,10,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Butachlor,ND,false,0.38,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Diazinon,ND,false,0.25,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Dimethoate,ND,false,10,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Metolachlor,ND,false,0.50,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Metribuzin,ND,false,0.50,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Molinate,ND,false,2.0,ug/L,20,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Propachlor,ND,false,0.50,ug/L,,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Simazine,ND,false,1.0,ug/L,4,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 525.3,Thiobencarb,ND,false,1.0,ug/L,70,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 547,Glyphosate,ND,false,25,ug/L,700,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 548.1,Endothall,ND,false,45,ug/L,100,2025_05_06_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SID0278-01,2025-05-06,Surface Water,EPA 549.2,Diquat,ND,false,4.0,ug/L,20,2025_05_06_RAWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 504.1,Dibromochloropropane (DBCP),ND,false,0.010,ug/L,0.2,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 504.1,Ethylene Dibromide (EDB),ND,false,0.020,ug/L,0.05,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Aldrin,ND,false,0.075,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Chlordane (Technical),ND,false,0.10,ug/L,0.1,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Dieldrin,ND,false,0.020,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Endrin,ND,false,0.10,ug/L,2,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Heptachlor,ND,false,0.010,ug/L,0.01,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Heptachlor Epoxide,ND,false,0.010,ug/L,0.01,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Hexachlorobenzene,ND,false,0.50,ug/L,1,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Hexachlorocyclopentadiene,ND,false,1.0,ug/L,50,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Lindane,ND,false,0.20,ug/L,0.2,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Methoxychlor,ND,false,10,ug/L,30,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,PCB Aroclor Screen,ND,false,0.50,ug/L,0.5,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 505,Toxaphene,ND,false,1.0,ug/L,3,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 515.4,"2,4,5-T",ND,false,1.0,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 515.4,"2,4,5-TP (Silvex)",ND,false,1.0,ug/L,50,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 515.4,"2,4-D",ND,false,10,ug/L,70,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 515.4,Bentazon,ND,false,2.0,ug/L,18,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 515.4,Dalapon,ND,false,10,ug/L,200,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 515.4,Dicamba,ND,false,1.5,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 515.4,Dinoseb,ND,false,2.0,ug/L,7,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 515.4,Pentachlorophenol,ND,false,0.20,ug/L,1,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 515.4,Picloram,ND,false,1.0,ug/L,500,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Alachlor,ND,false,1.0,ug/L,2,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Atrazine,ND,false,0.50,ug/L,1,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Benzo(a)pyrene,ND,false,0.10,ug/L,0.2,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Bis(2-ethylhexyl) adipate,ND,false,5.0,ug/L,400,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Bis(2-ethylhexyl) phthalate,ND,false,3.0,ug/L,4,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Bromacil,ND,false,10,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Butachlor,ND,false,0.38,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Diazinon,ND,false,0.25,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Dimethoate,ND,false,10,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Metolachlor,ND,false,0.50,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Metribuzin,ND,false,0.50,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Molinate,ND,false,2.0,ug/L,20,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Propachlor,ND,false,0.50,ug/L,,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Simazine,ND,false,1.0,ug/L,4,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 525.3,Thiobencarb,ND,false,1.0,ug/L,70,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 547,Glyphosate,ND,false,25,ug/L,700,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 548.1,Endothall,ND,false,45,ug/L,100,2025_05_15_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SID0272-01,2025-05-15,Surface Water,EPA 549.2,Diquat,ND,false,4.0,ug/L,20,2025_05_15_EDHWTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 504.1,Dibromochloropropane (DBCP),ND,false,0.010,ug/L,0.2,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 504.1,Ethylene Dibromide (EDB),ND,false,0.020,ug/L,0.05,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Aldrin,ND,false,0.075,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Chlordane (Technical),ND,false,0.10,ug/L,0.1,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Dieldrin,ND,false,0.020,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Endrin,ND,false,0.10,ug/L,2,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Heptachlor,ND,false,0.010,ug/L,0.01,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Heptachlor Epoxide,ND,false,0.010,ug/L,0.01,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Hexachlorobenzene,ND,false,0.50,ug/L,1,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Hexachlorocyclopentadiene,ND,false,1.0,ug/L,50,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Lindane,ND,false,0.20,ug/L,0.2,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Methoxychlor,ND,false,10,ug/L,30,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,PCB Aroclor Screen,ND,false,0.50,ug/L,0.5,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 505,Toxaphene,ND,false,1.0,ug/L,3,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 515.4,"2,4,5-T",ND,false,1.0,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 515.4,"2,4,5-TP (Silvex)",ND,false,1.0,ug/L,50,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 515.4,"2,4-D",ND,false,10,ug/L,70,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 515.4,Bentazon,ND,false,2.0,ug/L,18,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 515.4,Dalapon,ND,false,10,ug/L,200,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 515.4,Dicamba,ND,false,1.5,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 515.4,Dinoseb,ND,false,2.0,ug/L,7,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 515.4,Pentachlorophenol,ND,false,0.20,ug/L,1,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 515.4,Picloram,ND,false,1.0,ug/L,500,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Alachlor,ND,false,1.0,ug/L,2,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Atrazine,ND,false,0.50,ug/L,1,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Benzo(a)pyrene,ND,false,0.10,ug/L,0.2,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Bis(2-ethylhexyl) adipate,ND,false,5.0,ug/L,400,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Bis(2-ethylhexyl) phthalate,ND,false,3.0,ug/L,4,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Bromacil,ND,false,10,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Butachlor,ND,false,0.38,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Diazinon,ND,false,0.25,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Dimethoate,ND,false,10,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Metolachlor,ND,false,0.50,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Metribuzin,ND,false,0.50,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Molinate,ND,false,2.0,ug/L,20,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Propachlor,ND,false,0.50,ug/L,,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Simazine,ND,false,1.0,ug/L,4,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 525.3,Thiobencarb,ND,false,1.0,ug/L,70,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 547,Glyphosate,ND,false,25,ug/L,700,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 548.1,Endothall,ND,false,45,ug/L,100,2025_08_05_R1WTP_Triennial.pdf
+R1WTP,R1WTP-SW,SIG0505-01,2025-08-05,Surface Water,EPA 549.2,Diquat,ND,false,4.0,ug/L,20,2025_08_05_R1WTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 504.1,Dibromochloropropane (DBCP),ND,false,0.010,ug/L,0.2,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 504.1,Ethylene Dibromide (EDB),ND,false,0.020,ug/L,0.05,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Aldrin,ND,false,0.075,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Chlordane (Technical),ND,false,0.10,ug/L,0.1,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Dieldrin,ND,false,0.020,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Endrin,ND,false,0.10,ug/L,2,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Heptachlor,ND,false,0.010,ug/L,0.01,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Heptachlor Epoxide,ND,false,0.010,ug/L,0.01,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Hexachlorobenzene,ND,false,0.50,ug/L,1,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Hexachlorocyclopentadiene,ND,false,1.0,ug/L,50,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Lindane,ND,false,0.20,ug/L,0.2,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Methoxychlor,ND,false,10,ug/L,30,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,PCB Aroclor Screen,ND,false,0.50,ug/L,0.5,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 505,Toxaphene,ND,false,1.0,ug/L,3,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 515.4,"2,4,5-T",ND,false,1.0,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 515.4,"2,4,5-TP (Silvex)",ND,false,1.0,ug/L,50,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 515.4,"2,4-D",ND,false,10,ug/L,70,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 515.4,Bentazon,ND,false,2.0,ug/L,18,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 515.4,Dalapon,ND,false,10,ug/L,200,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 515.4,Dicamba,ND,false,1.5,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 515.4,Dinoseb,ND,false,2.0,ug/L,7,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 515.4,Pentachlorophenol,ND,false,0.20,ug/L,1,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 515.4,Picloram,ND,false,1.0,ug/L,500,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Alachlor,ND,false,1.0,ug/L,2,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Atrazine,ND,false,0.50,ug/L,1,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Benzo(a)pyrene,ND,false,0.10,ug/L,0.2,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Bis(2-ethylhexyl) adipate,ND,false,5.0,ug/L,400,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Bis(2-ethylhexyl) phthalate,ND,false,3.0,ug/L,4,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Bromacil,ND,false,10,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Butachlor,ND,false,0.38,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Diazinon,ND,false,0.25,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Dimethoate,ND,false,10,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Metolachlor,ND,false,0.50,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Metribuzin,ND,false,0.50,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Molinate,ND,false,2.0,ug/L,20,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Propachlor,ND,false,0.50,ug/L,,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Simazine,ND,false,1.0,ug/L,4,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 525.3,Thiobencarb,ND,false,1.0,ug/L,70,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 547,Glyphosate,ND,false,25,ug/L,700,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 548.1,Endothall,ND,false,45,ug/L,100,2025_08_05_RAWTP_Triennial.pdf
+RAWTP,RAWTP-SW,SIG0502-01,2025-08-05,Surface Water,EPA 549.2,Diquat,ND,false,4.0,ug/L,20,2025_08_05_RAWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 504.1,Dibromochloropropane (DBCP),ND,false,0.010,ug/L,0.2,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 504.1,Ethylene Dibromide (EDB),ND,false,0.020,ug/L,0.05,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Aldrin,ND,false,0.075,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Chlordane (Technical),ND,false,0.10,ug/L,0.1,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Dieldrin,ND,false,0.020,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Endrin,ND,false,0.10,ug/L,2,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Heptachlor,ND,false,0.010,ug/L,0.01,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Heptachlor Epoxide,ND,false,0.010,ug/L,0.01,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Hexachlorobenzene,ND,false,0.50,ug/L,1,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Hexachlorocyclopentadiene,ND,false,1.0,ug/L,50,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Lindane,ND,false,0.20,ug/L,0.2,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Methoxychlor,ND,false,10,ug/L,30,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,PCB Aroclor Screen,ND,false,0.50,ug/L,0.5,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 505,Toxaphene,ND,false,1.0,ug/L,3,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 515.4,"2,4,5-T",ND,false,1.0,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 515.4,"2,4,5-TP (Silvex)",ND,false,1.0,ug/L,50,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 515.4,"2,4-D",ND,false,10,ug/L,70,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 515.4,Bentazon,ND,false,2.0,ug/L,18,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 515.4,Dalapon,ND,false,10,ug/L,200,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 515.4,Dicamba,ND,false,1.5,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 515.4,Dinoseb,ND,false,2.0,ug/L,7,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 515.4,Pentachlorophenol,ND,false,0.20,ug/L,1,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 515.4,Picloram,ND,false,1.0,ug/L,500,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Alachlor,ND,false,1.0,ug/L,2,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Atrazine,ND,false,0.50,ug/L,1,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Benzo(a)pyrene,ND,false,0.10,ug/L,0.2,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Bis(2-ethylhexyl) adipate,ND,false,5.0,ug/L,400,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Bis(2-ethylhexyl) phthalate,ND,false,3.0,ug/L,4,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Bromacil,ND,false,10,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Butachlor,ND,false,0.38,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Diazinon,ND,false,0.25,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Dimethoate,ND,false,10,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Metolachlor,ND,false,0.50,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Metribuzin,ND,false,0.50,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Molinate,ND,false,2.0,ug/L,20,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Propachlor,ND,false,0.50,ug/L,,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Simazine,ND,false,1.0,ug/L,4,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 525.3,Thiobencarb,ND,false,1.0,ug/L,70,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 547,Glyphosate,ND,false,25,ug/L,700,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 548.1,Endothall,ND,false,45,ug/L,100,2025_08_12_EDHWTP_Triennial.pdf
+EDHWTP,EDHWTP-SW,SIG0506-01,2025-08-12,Surface Water,EPA 549.2,Diquat,ND,false,4.0,ug/L,20,2025_08_12_EDHWTP_Triennial.pdf

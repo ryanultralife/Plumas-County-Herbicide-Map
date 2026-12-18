@@ -1,0 +1,43 @@
+report_year,analyte,sample_phase,result,units,is_detect,source_file
+2020,Glyphosate,Pre Treatment,ND,µg/L,false,2020 Annual Self Monitoring Report- NCFCWCD.pdf
+2020,Glyphosate,During Treatment,ND,µg/L,false,2020 Annual Self Monitoring Report- NCFCWCD.pdf
+2020,Glyphosate,Post Treatment,ND,µg/L,false,2020 Annual Self Monitoring Report- NCFCWCD.pdf
+2020,Imazapyr,Pre Treatment,ND,mg/L,false,2020 Annual Self Monitoring Report- NCFCWCD.pdf
+2020,Imazapyr,During Treatment,0.039,mg/L,true,2020 Annual Self Monitoring Report- NCFCWCD.pdf
+2020,Imazapyr,Post Treatment,0.00027,mg/L,true,2020 Annual Self Monitoring Report- NCFCWCD.pdf
+2021,Glyphosate,Pre Treatment,ND,µg/L,false,2021 Annual Monitoring Report - NCFCWCD.pdf
+2021,Glyphosate,During Treatment,ND,µg/L,false,2021 Annual Monitoring Report - NCFCWCD.pdf
+2021,Glyphosate,Post Treatment,ND,µg/L,false,2021 Annual Monitoring Report - NCFCWCD.pdf
+2021,Imazapyr,Pre Treatment,0.0012,mg/L,true,2021 Annual Monitoring Report - NCFCWCD.pdf
+2021,Imazapyr,During Treatment,0.0012,mg/L,true,2021 Annual Monitoring Report - NCFCWCD.pdf
+2021,Imazapyr,Post Treatment,0.0018,mg/L,true,2021 Annual Monitoring Report - NCFCWCD.pdf
+2022,Glyphosate,Pre Treatment,ND,TUL µg/L,false,2022 Annual Monitoring Report - NCFCWCD.pdf
+2022,Glyphosate,During Treatment,ND,TUL µg/L,false,2022 Annual Monitoring Report - NCFCWCD.pdf
+2022,Glyphosate,Post Treatment,ND,TUL µg/L,false,2022 Annual Monitoring Report - NCFCWCD.pdf
+2022,Imazapyr,Pre Treatment,ND,SWOA mg/L,false,2022 Annual Monitoring Report - NCFCWCD.pdf
+2022,Imazapyr,During Treatment,0.0099,SWOA mg/L,true,2022 Annual Monitoring Report - NCFCWCD.pdf
+2022,Imazapyr,Post Treatment,0.011,SWOA mg/L,true,2022 Annual Monitoring Report - NCFCWCD.pdf
+2023,Glyphosate,Pre Treatment,ND,µg/L,false,2023 Annual Monitoring Report - NCFCWCD.pdf
+2023,Glyphosate,During Treatment,ND1,µg/L,false,2023 Annual Monitoring Report - NCFCWCD.pdf
+2023,Glyphosate,Post Treatment,ND1,µg/L,false,2023 Annual Monitoring Report - NCFCWCD.pdf
+2023,Imazapyr,Pre Treatment,ND,SWOA mg/L,false,2023 Annual Monitoring Report - NCFCWCD.pdf
+2023,Imazapyr,During Treatment,0.024,SWOA mg/L,true,2023 Annual Monitoring Report - NCFCWCD.pdf
+2023,Imazapyr,Post Treatment,0.013,SWOA mg/L,true,2023 Annual Monitoring Report - NCFCWCD.pdf
+2024,Glyphosate,Pre Treatment,ND,µg/L,false,2024 Annual Monitoring Report - NCFCWCD.pdf
+2024,Glyphosate,During Treatment,ND1,µg/L,false,2024 Annual Monitoring Report - NCFCWCD.pdf
+2024,Glyphosate,Post Treatment,ND1,µg/L,false,2024 Annual Monitoring Report - NCFCWCD.pdf
+2024,Imazapyr,Pre Treatment,ND,SWOA mg/L,false,2024 Annual Monitoring Report - NCFCWCD.pdf
+2024,Imazapyr,During Treatment,0.024,SWOA mg/L,true,2024 Annual Monitoring Report - NCFCWCD.pdf
+2024,Imazapyr,Post Treatment,0.013,SWOA mg/L,true,2024 Annual Monitoring Report - NCFCWCD.pdf
+2025,Glyphosate,Pre Treatment,ND,µg/L,false,2025 Annual Monitoring Report - NCFCWCD.pdf
+2025,Glyphosate,During Treatment,ND1,µg/L,false,2025 Annual Monitoring Report - NCFCWCD.pdf
+2025,Glyphosate,Post Treatment,ND,µg/L,false,2025 Annual Monitoring Report - NCFCWCD.pdf
+2025,Imazapyr,Pre Treatment,ND,µg/L,false,2025 Annual Monitoring Report - NCFCWCD.pdf
+2025,Imazapyr,During Treatment,ND,µg/L,false,2025 Annual Monitoring Report - NCFCWCD.pdf
+2025,Imazapyr,Post Treatment,1.8,µg/L,true,2025 Annual Monitoring Report - NCFCWCD.pdf
+2026,Glyphosate,Pre Treatment,ND,µg/L,false,2026 Annual Monitoring Report - NCFCWCDNapa_CAG 99005_Final 2026 Annual Report.pdf
+2026,Glyphosate,During Treatment,ND1,µg/L,false,2026 Annual Monitoring Report - NCFCWCDNapa_CAG 99005_Final 2026 Annual Report.pdf
+2026,Glyphosate,Post Treatment,ND1,µg/L,false,2026 Annual Monitoring Report - NCFCWCDNapa_CAG 99005_Final 2026 Annual Report.pdf
+2026,Imazapyr,Pre Treatment,ND,mg/L,false,2026 Annual Monitoring Report - NCFCWCDNapa_CAG 99005_Final 2026 Annual Report.pdf
+2026,Imazapyr,During Treatment,ND,mg/L,false,2026 Annual Monitoring Report - NCFCWCDNapa_CAG 99005_Final 2026 Annual Report.pdf
+2026,Imazapyr,Post Treatment,4.6,mg/L,true,2026 Annual Monitoring Report - NCFCWCDNapa_CAG 99005_Final 2026 Annual Report.pdf

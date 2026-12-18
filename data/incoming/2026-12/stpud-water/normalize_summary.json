@@ -1,0 +1,35 @@
+{
+  "agency": "South Tahoe Public Utility District (STPUD)",
+  "pwsid": "CA0910002",
+  "classification": "reference_or_monitoring_only",
+  "loaded": false,
+  "pdfs_total": 36,
+  "unique_pdfs": 36,
+  "duplicate_pdfs": [],
+  "total_pages": 1666,
+  "unique_wells_or_samples": 25,
+  "date_range": [
+    "2018-11-27",
+    "2025-06-30"
+  ],
+  "methods_parsed": {
+    "EPA 1613B": 42,
+    "EPA 505": 890,
+    "EPA 515.4": 16,
+    "EPA 525.2": 337,
+    "EPA 531.2": 57,
+    "EPA 547": 69,
+    "EPA 548.1": 9,
+    "EPA 549.2": 21,
+    "EPA-DW 515.4": 135
+  },
+  "soc_analyte_rows_total": 1576,
+  "soc_detects_total": 0,
+  "soc_detects_sample": [],
+  "location_precision": "drinking_water_well_name",
+  "confidence": "high",
+  "privacy_withheld": [
+    "Staff Attn names on laboratory cover pages and data sheets",
+    "Client and laboratory street addresses, phone numbers, and fax numbers"
+  ]
+}
