@@ -9,7 +9,11 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@SprayMap">
+<meta name="twitter:title" content="SprayMap California — Statewide Pesticide-Use Map">
+<meta name="twitter:description" content="13 million reported pesticide applications mapped across California, 2020-2023 statewide and through 2026 in the Northern Sierra. See what was sprayed near you, by whom, and who to contact.">
 <meta name="twitter:image" content="https://www.spraymapca.org/og.png">
+<meta property="og:site_name" content="SprayMap California">
 <link rel="canonical" href="https://www.spraymapca.org/">
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -23,6 +27,17 @@
 #nav{position:fixed;top:0;left:0;right:0;height:46px;background:#2E5E3A;z-index:2000;display:flex;align-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 #nav button{flex:1;height:46px;border:0;background:transparent;color:#cfe3d2;font:bold 10px Arial;padding:0 1px;line-height:1.1}
 #nav button.active{background:#1d3f27;color:#fff;border-bottom:3px solid #fd8d3c}
+#nav a.navx{flex:0 0 auto;display:flex;align-items:center;gap:5px;align-self:stretch;padding:0 11px;color:#cfe3d2;text-decoration:none;font:bold 11px/1 Arial,Helvetica,sans-serif;border-left:1px solid rgba(255,255,255,.18);white-space:nowrap}
+#nav a.navx:hover,#nav a.navx:focus-visible{background:#1d3f27;color:#fff}
+#nav a.navx:focus-visible{outline:3px solid #fd8d3c;outline-offset:-3px}
+#nav a.navx svg{display:block;width:13px;height:13px;fill:currentColor;flex:0 0 auto}
+@media(max-width:720px){#nav a.navx{padding:0 12px}#nav a.navx span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
+a.xfollow{display:inline-flex;align-items:center;gap:5px;color:#2E5E3A;font-weight:bold;text-decoration:none;vertical-align:middle}
+a.xfollow:hover{text-decoration:underline}
+a.xfollow:focus-visible{outline:3px solid #fd8d3c;outline-offset:2px;border-radius:4px}
+a.xfollow svg{width:13px;height:13px;fill:currentColor;display:block;flex:0 0 auto}
+.hm-social{font-size:13px;margin:2px 0 0}
+#donateModal a.xfollow{margin-top:10px;font-size:13px;justify-content:center;width:100%}
 #mapview,#dataview,#sciview,#workview,#ledgerview{position:fixed;top:82px;left:0;right:0;bottom:0}
 #map{width:100%;height:100%}
 #dataview,#sciview,#workview,#ledgerview{overflow:auto;background:#f4f6f4;display:none;-webkit-overflow-scrolling:touch}
@@ -155,7 +170,7 @@ html.embed #embedBtn{display:none}
 @media(prefers-reduced-motion:reduce){.hm-card,.hm-btn{transition:none}}
 </style></head>
 <body>
-<div id="nav"><button id="bhome" onclick="show('home')">Home</button><button id="bmap" class="active" onclick="show('map')">Map</button><button id="bdata" onclick="show('data')">Data &amp; Trends</button><button id="bsci" onclick="show('sci')">Herbicides &amp; Science</button><button id="bwork" onclick="show('work')" style="display:none" title="Hidden for now">Working Forests</button><button id="braw" onclick="show('raw')">Source Data</button><button id="bled" onclick="show('ledger')">Transparency</button></div>
+<div id="nav"><button id="bhome" onclick="show('home')">Home</button><button id="bmap" class="active" onclick="show('map')">Map</button><button id="bdata" onclick="show('data')">Data &amp; Trends</button><button id="bsci" onclick="show('sci')">Herbicides &amp; Science</button><button id="bwork" onclick="show('work')" style="display:none" title="Hidden for now">Working Forests</button><button id="braw" onclick="show('raw')">Source Data</button><button id="bled" onclick="show('ledger')">Transparency</button><a class="navx" href="https://x.com/SprayMap" target="_blank" rel="noopener noreferrer" aria-label="@SprayMap on X" title="@SprayMap on X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>@SprayMap</span></a></div>
 <div id="homeview" role="region" aria-label="SprayMap California home"><div class="hm">
 <div class="hm-hero">
  <div>
@@ -190,6 +205,7 @@ html.embed #embedBtn{display:none}
  <button type="button" class="hm-card" onclick="homeJoin()"><h3>Join, contact or donate</h3>Get updates, help with work parties, send us records, or support the project.</button>
 </div>
 <p class="hm-foot">Pesticide Use Reports cover reported agricultural and many commercial applications; they do not cover everything (for example most home use, and federal applications on federal land, which we request separately). Numbers on this page are read live from the same database as the map.</p>
+<p class="hm-social"><a class="xfollow" href="https://x.com/SprayMap" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>@SprayMap on X</a></p>
 </div></div>
 <script>/* Land on Home only for a bare visit; any deep link (?tab, ?county, ?region, ?ll, ?method, ?donate) goes straight to its view. */
 (function(){try{var q=new URLSearchParams(location.search),h=(location.hash&&location.hash.indexOf('=')>0)?new URLSearchParams(location.hash.slice(1)):new URLSearchParams('');
@@ -2316,7 +2332,7 @@ function renderLedger(d){
    +['Transparency','Community participation','Scientific integrity','Environmental stewardship','Local leadership','Respectful dialogue','Accountability']
       .map(function(v){return '<span class="bdg" style="background:#2E5E3A">'+v+'</span>';}).join('')+'</div>';
   h+='<p><b>What we do.</b> Environmental monitoring &mdash; tracking herbicide &amp; pesticide applications, monitoring water, and maintaining publicly accessible data resources like this map &mdash; alongside community education, forest &amp; watershed stewardship, civic engagement, and youth leadership.</p>';
-  h+='<p><b>Contact.</b> Questions, a tip about spraying near you, or want to get involved? Email <a href="mailto:spraymapca@gmail.com?subject='+encodeURIComponent('SprayMap California — contact')+'">spraymapca@gmail.com</a></p>';
+  h+='<p><b>Contact.</b> Questions, a tip about spraying near you, or want to get involved? Email <a href="mailto:spraymapca@gmail.com?subject='+encodeURIComponent('SprayMap California — contact')+'">spraymapca@gmail.com</a> &middot; <a class="xfollow" href="https://x.com/SprayMap" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>@SprayMap</a></p>';
   h+='<p class="note" style="font-style:italic;margin-top:8px">Local Voices. Healthy Lands. Strong Communities.</p>';
   h+='</div>';
   h+='<div class="ltitle">Transparency Ledger</div>';
@@ -2421,6 +2437,7 @@ window.DONATE_CONFIG = {
       '<div style="font:bold 15px Arial;color:#1d3f27">Contact</div>'+
       '<div style="font-size:12.5px;color:#555;margin:3px 0 8px">Questions, a tip about spraying near you, or a correction to the map.</div>'+
       '<a class="donateBtn contact" href="mailto:spraymapca@gmail.com?subject='+encodeURIComponent('SprayMap California — contact')+'">Email spraymapca@gmail.com</a>'+
+      '<a class="xfollow" href="https://x.com/SprayMap" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>@SprayMap on X</a>'+
       '</div>'+
       '<div style="margin-top:14px">'+
       '<div style="font:bold 15px Arial;color:#1d3f27">Network</div>'+
