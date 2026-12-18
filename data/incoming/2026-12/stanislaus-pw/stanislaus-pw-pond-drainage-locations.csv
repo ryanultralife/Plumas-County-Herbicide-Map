@@ -1,0 +1,73 @@
+source_page,row_no,community,list_section,pond_id,road_name,cross_street,parcel_no,csa_no,pump,zone,location_precision,confidence,load_status
+2,1,Ceres,ponds,C-1,Pecos Ct,Pecos Ave,38017040,,Y,,road / cross-street level; street address withheld,high,not loaded
+2,2,Ceres,ponds,C-2,Solar Ave,Orbit Ln,39035041,,N,,road / cross-street level; street address withheld,high,not loaded
+2,3,Ceres,ponds,C-3,Orlando Dr,Wesley Dr,3935024,,N,,road / cross-street level; street address withheld,high,not loaded
+2,4,Denair,ponds,D-1,Corona Way,Mill St,24021034,,N,2,road / cross-street level; street address withheld,high,not loaded
+2,5,Denair,ponds,D-2,Chalmer Way,Katella Dr,24020015,,N,2,road / cross-street level; street address withheld,high,not loaded
+2,6,Denair,ponds,D-3,Brandi Way,N Gratton Rd,24016027,,N,2,road / cross-street level; street address withheld,high,not loaded
+2,7,Denair,ponds,D-4,Arden Ct,Greenview Dr,24014031,,N,2,road / cross-street level; street address withheld,high,not loaded
+2,8,Denair,ponds,D-5,Windgate Dr,N. Sperry Rd,24014066,,N,2,road / cross-street level; street address withheld,high,not loaded
+2,9,Denair,ponds,D-6,Merced Ave,Hawthorne St,24028036,,N,2,road / cross-street level; street address withheld,high,not loaded
+2,10,Denair,ponds,D-7,Romie Way,Walton St,24055043,,N,2,road / cross-street level; street address withheld,high,not loaded
+2,11,Denair,ponds,,McCauly Ave,Salluce Dr,24058072,19,Y,2,road / cross-street level; street address withheld,high,not loaded
+2,12,Denair,ponds,,John Michael Ln,Jeffery Ct,24036017,19,Y,2,road / cross-street level; street address withheld,high,not loaded
+2,13,Denair,drainage easements,,Little Bob Ct,,,,,,road / cross-street level; street address withheld,high,not loaded
+2,14,Denair,drainage easements,,Kristi Drive,,,,,,road / cross-street level; street address withheld,high,not loaded
+2,15,Del Rio,ponds,M-6,Hillcrest Dr,Avenida Del Rio,4088004,,N,,road / cross-street level; street address withheld,high,not loaded
+2,16,Del Rio,ponds,M-7,Sherry Ct,Sherry Ln,4085049,,N,,road / cross-street level; street address withheld,high,not loaded
+2,17,Del Rio,ponds,M-8,Country Club Dr,Avenida Del Rio,4007029,,N,,road / cross-street level; street address withheld,high,not loaded
+2,18,Del Rio,ponds,M-5,Hartley Dr,Walnut Woods Dr,4004058,,N,,road / cross-street level; street address withheld,high,not loaded
+2,19,Del Rio,ponds,M-11,Hartley Dr,Grove Pointe Way,4087012,,N,,road / cross-street level; street address withheld,high,not loaded
+2,20,Empire,ponds,E-1,Cameron Way,Estates Dr,9039001,,N,,road / cross-street level; street address withheld,high,not loaded
+2,21,Empire,ponds,E-2,Ravenna Way,Estates Dr,9037025,,N,,road / cross-street level; street address withheld,high,not loaded
+2,22,Empire,ponds,E-3,Estates Dr,Church St,9041049,,N,,road / cross-street level; street address withheld,high,not loaded
+2,23,Empire,ponds,E-4,Mary Lou Dr,Frona Dr,9041049,8,N,,road / cross-street level; street address withheld,high,not loaded
+2,24,Empire,ponds,,South Ave,S. Abbie St,9021015,,Y,,road / cross-street level; street address withheld,high,not loaded
+2,25,Grayson,ponds,G-1,Stakes St,Hito Dr,16041001,,Y,,road / cross-street level; street address withheld,high,not loaded
+2,26,Keyes,ponds,K-1,Starlite Dr,Rhode Rd,41062008,5,N,,road / cross-street level; street address withheld,high,not loaded
+2,27,Keyes,ponds,K-3,Sunset Terrace,Greendale Dr,45064043,27,N,,road / cross-street level; street address withheld,high,not loaded
+2,28,Keyes,ponds,,10th St,Lucinda Ave,45021037,27,Y,,road / cross-street level; street address withheld,high,not loaded
+2,29,Keyes,ponds,,Anna St,10th St,45021038,27,Y,,road / cross-street level; street address withheld,high,not loaded
+2,30,Keyes,ponds,,Cora Way,No Name Yet,45076004,27,N,,road / cross-street level; street address withheld,high,not loaded
+2,31,Keyes,ponds,,Washington Rd,Nunes Rd,,,,,road / cross-street level; street address withheld,high,not loaded
+2,32,Keyes,drainage easements,,Keyes Rd at Jessup,,,,,,road / cross-street level; street address withheld,high,not loaded
+2,33,Keyes,drainage easements,,Tenth St at N Oora,,,,,,road / cross-street level; street address withheld,high,not loaded
+2,34,Modesto,ponds,M-1,Souza Ave,Montague Ave,38011055,9,N,,road / cross-street level; street address withheld,high,not loaded
+2,35,Modesto,ponds,M-2,Auto Center Ct,McHenry Ave,82009026,7,Y,,road / cross-street level; street address withheld,high,not loaded
+2,36,Modesto,ponds,M-3,Farrar Ave,Mariposa Rd,36008025,,N,,road / cross-street level; street address withheld,high,not loaded
+2,37,Modesto,ponds,M-4,Parklawn Ave,Pearson Ave,86008001,,N,,road / cross-street level; street address withheld,high,not loaded
+2,38,Modesto,ponds,M-9,Galaxy Way,Stratos Way,46011011,,N,,road / cross-street level; street address withheld,high,not loaded
+3,39,Modesto,ponds,M-10,Wells Ave,McHenry Ave,46009001,,Y,,road / cross-street level; street address withheld,high,not loaded
+3,40,Modesto,ponds,M-12,Pentacost Dr,Charity Way,4065030,,N,,road / cross-street level; street address withheld,high,not loaded
+3,41,Modesto,ponds,M-13,North Star Way,Spyres Way,46004041,20,N,,road / cross-street level; street address withheld,high,not loaded
+3,42,Modesto,drainage easements,,Morgan Rd/Hatch Rd,,,,,,road / cross-street level; street address withheld,high,not loaded
+3,43,Modesto,drainage easements,,Emerald Rd Woodland Rd,,,,,,road / cross-street level; street address withheld,high,not loaded
+3,44,Modesto,drainage easements,,Woodland Ave Devon,,,,,,road / cross-street level; street address withheld,high,not loaded
+3,45,Oakdale,ponds,O-1,Mountain Oak Rd,Orange Blossom Rd,010034029 & 010034028,,N,,road / cross-street level; street address withheld,high,not loaded
+3,46,Oakdale,ponds,O-2,St Andrews Dr,Atlas Rd,010046013 & 010064003,,N,,road / cross-street level; street address withheld,high,not loaded
+3,47,Oakdale,ponds,O-3,Rio Casa Dr,Rio Sombra,10044015,,N,,road / cross-street level; street address withheld,high,not loaded
+3,48,Oakdale,ponds,O-4,Rio Sombra Dr,Morris Hunter Dr,10050017,,N,,road / cross-street level; street address withheld,high,not loaded
+3,49,Oakdale,ponds,O-5,Ranchwood Ct,Wild Oak Dr,10055007,,N,,road / cross-street level; street address withheld,high,not loaded
+3,50,Oakdale,ponds,O-6,Country Oak Ct,Orange Blossom Rd,10063001,,N,,road / cross-street level; street address withheld,high,not loaded
+3,51,Oakdale,ponds,O-7,Wild Oak Dr,Demegasso Dr,100680071,16,Y,,road / cross-street level; street address withheld,high,not loaded
+3,52,Oakdale,ponds,O-8,Atlas Rd,HWY 108/120,10032085,18,N,,road / cross-street level; street address withheld,high,not loaded
+3,53,Oakdale,ponds,O-9,Sommer Pl,Rio Sombra,010033042 & 010033026,,N,,road / cross-street level; street address withheld,high,not loaded
+3,54,Oakdale,ponds,O-10,Hidden Glen Ct,Wamble Rd,10066006,,N,,road / cross-street level; street address withheld,high,not loaded
+3,55,Oakdale,drainage easements,,North Hills Ct,E/Oak View Dr,006-081-061,,,,road / cross-street level; street address withheld,high,not loaded
+3,56,Oakdale,drainage easements,,Stanislaus River Dr,N/Lancaster,,,,,road / cross-street level; street address withheld,high,not loaded
+3,57,Oakdale,drainage easements,,Gilbert Rd,E/28 Mile Rd,,,,,road / cross-street level; street address withheld,high,not loaded
+3,58,Oakdale,drainage easements,,Richardson Rd,Peach Blossom Estates,,,,,road / cross-street level; street address withheld,high,not loaded
+3,59,Salida,ponds,S-1,Greenleaf Ct,Sisk Rd,135030008,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,60,Salida,ponds,S-2,Durley Dr,Wessex Ln,136020030,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,61,Salida,ponds,S-3,Alyssa Ave,Creekpaum Dr,135003027-28-29,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,62,Salida,ponds,S-4,Zinfandel Dr,Escamillia,135004021,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,63,Salida,ponds,S-5,Zinfandel Dr,Parks Ave,135005023,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,64,Salida,ponds,S-6,Stillwater Dr,Capewood Dr,135008065-66-67,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,65,Salida,ponds,S-7,Danielle Ct,Danielle Pl,135010049-50-51,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,66,Salida,ponds,S-8,Killgrew Dr,Almsbury Dr,135021018,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,67,Salida,ponds,S-9,Kiernan Ct,Kiernan Ave,136019039,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,68,Salida,ponds,S-10,Stoddard Dr,Technology Dr,135043021,4,Y,,road / cross-street level; street address withheld,high,not loaded
+3,69,Salida,ponds,S-11,Wincanton Rd,Dunster Dr,135028001,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,70,Salida,ponds,S-12,Toomes Rd,Whitestone Way,136003001,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,71,Salida,ponds,S-13,Ciccarelli Rd,Toomes Rd,136001014,4,N,,road / cross-street level; street address withheld,high,not loaded
+3,72,Turlock,ponds,T-1,Evelle Ln,S. Johnson Rd,43052002,,N,,road / cross-street level; street address withheld,high,not loaded
