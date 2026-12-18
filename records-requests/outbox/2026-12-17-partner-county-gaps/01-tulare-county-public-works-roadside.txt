@@ -1,0 +1,31 @@
+STATUS: DRAFTED — unsent Gmail draft in the spraymapca inbox (Gmail draft ID r-2918619903458267706)
+TO: Tulare County Resource Management Agency <[RMA public information request email]>
+SUBJECT: California Public Records Act request - roadside herbicide application records, IPM policy and pest control adviser recommendations, 2020-present (Tulare County Public Works)
+TRACKER ROW: tulare-pw-roadside
+CHANNEL: email
+LAW: California Public Records Act, Gov. Code §§ 7920.000 and 7922.535
+PREPARED: 2026-12-17
+PUBLIC REPO: agencies are named at office level; individual staff names and personal contact details are not used.
+WHY EMAIL: The Tulare County Resource Management Agency contact page (https://tularecounty.ca.gov/rma/contact-us) says: "To make a public information request, please e-mail" the RMA public information request address, and also links the county NextRequest portal (https://countyoftulareca.nextrequest.com).
+EVIDENCE OF HERBICIDE USE: The Tulare County Agricultural Commissioner operator roster on file (data/incoming/2026-07/tulare-2020-2026.csv) lists "TULARE COUNTY ROADS" with a restricted materials permit. The Notice of Exemption for the Tulare County Roadside Hazardous Fuels Control Project (CEQAnet SCH 2026100253, posted 2026-10-08, applicant Tulare County Public Works) includes "weed abatement by pulling, mowing, or lawful herbicide application" along about 400 miles of county road rights-of-way (https://ceqanet.lci.ca.gov/2026100253). The 2026-12-04 wave had skipped Tulare County roads for lack of public evidence (records-requests/outbox/2026-12-04-statewide-w1/README.md).
+BACKGROUND: First request to Tulare County Public Works. No earlier request to this department was found in data/records_requests.json or the spraymapca mailbox. Item 5 asks for written pest control adviser recommendations (DPR CAC letter 26-16). Template: records-requests/templates/city-county-public-property-pca.md. The Gmail draft has no typed signature because Gmail adds the signature itself; the signature below is for reference.
+
+--- body ---
+
+Dear Tulare County Resource Management Agency public records staff,
+
+We run spraymapca.org, a public, noncommercial map of California's reported pesticide use and of the water testing done near it. We are building out Tulare County so residents can see the herbicide use and the water monitoring in their area in one place.
+
+Under the California Public Records Act (Gov. Code section 7920.000 et seq.), please provide the following records held by Tulare County Public Works (Resource Management Agency) concerning herbicide or pesticide application by County crews or contractors on county-maintained road rights-of-way, roadsides, roadside drainage ditches and road yards, for January 1, 2020 to the present:
+   1. Herbicide and pesticide application records or spray logs: date, road name and segment or limits, product name and EPA registration number, amount applied, acres or miles treated, target pest or vegetation, application method, and the applicator (County crew or contractor);
+   2. The monthly pesticide use reports submitted to the Tulare County Agricultural Commissioner for these applications, for the same period, and any restricted materials permits held for roadside applications;
+   3. Any roadside vegetation management plan, integrated pest management plan, or herbicide-use policy in effect during the period, including records for the Tulare County Roadside Hazardous Fuels Control Project (CEQAnet SCH 2026100253), whose description includes weed abatement by lawful herbicide application;
+   4. Contracts, task orders or work orders for roadside herbicide application;
+   5. Written pest control adviser (PCA) recommendations for pesticide use on property owned or maintained by Tulare County Public Works, including recommendations prepared by agency staff and recommendations prepared by a contractor or pest control business, and contractor or agency work orders that contain the elements of a written recommendation, together with the name and license number of the licensed adviser shown on each record. DPR County Agricultural Commissioner letter 26-16 (September 15, 2026) explains that public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (Food and Agricultural Code section 12003; 3 CCR section 6556), and that the adviser keeps a copy for one year (Food and Agricultural Code section 12004). Please provide these records for the period the agency is required to retain them and, in any case, for the past year to the present (from December 17, 2025 to the present).
+If no herbicide was applied, or no such records exist, for a given area or period, a short statement saying so fully answers that part. CSV or Excel files, or scans or PDFs of recommendations and logs, are preferred.
+
+This request serves the public interest in transparency and is not for commercial use. Please advise of any direct-cost fees before they exceed $25. Under Gov. Code section 7922.535, please let us know within 10 days whether disclosable records exist and when they will be produced.
+
+Thank you,
+SprayMap California
+spraymapca@gmail.com · spraymapca.org
