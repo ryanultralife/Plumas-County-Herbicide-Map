@@ -3092,6 +3092,76 @@
       "outcome": null,
       "effect": null,
       "notes": "New request after the Solano County Water Agency's 2026-12-16 reply that it keeps no herbicide records and referred us to the Solano Irrigation District (sid-canal-herbicide) and the Solano Resource Conservation District (see scwa-herbicide). The district publishes no records portal or records inbox; its board meeting agendas direct the public to the district's general inbox, and its website contact page offers a contact form. Sent 2026-12-16 (about 4:58 PM PT) by email from the spraymapca inbox to the district's general inbox. Asks for herbicide application records or spray logs, monthly pesticide use reports, vegetation management or invasive plant control plans and project maps, and contracts or task orders, January 1, 2020 to the present, modeled on the standard water-agency and district herbicide requests. 10-day determination under Gov. Code section 7922.535 due 2026-12-28 (the tenth calendar day, 2026-12-26, is a Saturday). Follow-up 2026-12-28 if no acknowledgement or determination."
+    },
+    {
+      "id": "tulare-pw-roadside",
+      "agency": "Tulare County Public Works (Resource Management Agency)",
+      "county": "Tulare",
+      "program": "Roadside herbicide application records, monthly use reports, IPM policy, contracts, and written pest control adviser (PCA) recommendations, 2020-present",
+      "channel": "email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[gap-fill 2026-12-17] New CPRA request drafted, not sent. Unsent Gmail draft r-2918619903458267706 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-17-partner-county-gaps/01-tulare-county-public-works-roadside.txt. No earlier request to this agency was found in this tracker or the spraymapca mailbox. Official channel: email to the RMA public information request address named on https://tularecounty.ca.gov/rma/contact-us; the county NextRequest portal (https://countyoftulareca.nextrequest.com) is also offered. Evidence: the Tulare County operator roster on file lists TULARE COUNTY ROADS with a restricted materials permit, and the Notice of Exemption for the Tulare County Roadside Hazardous Fuels Control Project (CEQAnet SCH 2026100253, posted 2026-10-08) includes weed abatement by lawful herbicide application on county road rights-of-way. The 2026-12-04 statewide wave 1 had skipped Tulare County roads for lack of public evidence. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the county agricultural commissioner, the IPM or vegetation plan, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 17, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-17-partner-county-gaps/README.md. Not sent or submitted."
+    },
+    {
+      "id": "pvid-canal-herbicide",
+      "agency": "Potter Valley Irrigation District",
+      "county": "Mendocino",
+      "program": "Canal herbicide and aquatic pesticide application records, IPM policy, contracts, and written pest control adviser (PCA) recommendations, 2020-present",
+      "channel": "email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[gap-fill 2026-12-17] New CPRA request drafted, not sent. Unsent Gmail draft r-2551183722551715967 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-17-partner-county-gaps/02-potter-valley-irrigation-district.txt. No earlier request to this agency was found in this tracker or the spraymapca mailbox. Official channel: district email listed in the Mendocino LAFCo 2024 Municipal Service Review for the district; the district contact page lists address and phone only, and no records portal was found. Evidence: the district's February 17, 2021 customer letter describes main-canal treatments with the aquatic herbicides Nautique (copper) and Clearcast (imazamox); the Mendocino permit site export lists the district as a permit operator. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the county agricultural commissioner, the IPM or vegetation plan, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 17, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-17-partner-county-gaps/README.md. Not sent or submitted."
+    },
+    {
+      "id": "kdwcd-canal-herbicide",
+      "agency": "Kaweah Delta Water Conservation District",
+      "county": "Tulare",
+      "program": "Canal and river herbicide and aquatic pesticide application records, IPM policy, contracts, and written pest control adviser (PCA) recommendations, 2020-present",
+      "channel": "email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[gap-fill 2026-12-17] New CPRA request drafted, not sent. Unsent Gmail draft r-6754893518924581727 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-17-partner-county-gaps/03-kaweah-delta-water-conservation-district.txt. No earlier request to this agency was found in this tracker or the spraymapca mailbox. Official channel: general district inbox listed as General District Info on https://kdwcd.com/contact-us. Evidence: CEQAnet SCH 2004031036, Kaweah River Aquatic Herbicide Program, names the district as the agency that prepared the CEQA document for glyphosate applications to the Kaweah River and its distributaries; the Tulare County operator roster on file lists the district. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the county agricultural commissioner, the IPM or vegetation plan, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 17, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-17-partner-county-gaps/README.md. Not sent or submitted."
+    },
+    {
+      "id": "cid-canal-herbicide",
+      "agency": "Consolidated Irrigation District",
+      "county": "Fresno / Tulare",
+      "program": "Canal herbicide application records, IPM policy, contracts, and written pest control adviser (PCA) recommendations, 2020-present",
+      "channel": "email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[gap-fill 2026-12-17] New CPRA request drafted, not sent. Unsent Gmail draft r-1146815285284281056 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-17-partner-county-gaps/04-consolidated-irrigation-district.txt. No earlier request to this agency was found in this tracker or the spraymapca mailbox. Official channel: general district email listed on https://cidwater.com/contact-us/. Evidence: the Tulare County operator roster on file lists the district as a pesticide operator. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the county agricultural commissioner, the IPM or vegetation plan, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 17, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-17-partner-county-gaps/README.md. Not sent or submitted."
+    },
+    {
+      "id": "sweetwater-authority-herbicide",
+      "agency": "Sweetwater Authority",
+      "county": "San Diego",
+      "program": "Reservoir and facility herbicide and aquatic pesticide application records, IPM policy, contracts, and written pest control adviser (PCA) recommendations, 2020-present",
+      "channel": "NextRequest portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[gap-fill 2026-12-17] New CPRA request drafted, not sent. Copy: records-requests/outbox/2026-12-17-partner-county-gaps/05-sweetwater-authority-portal.txt. No earlier request to this agency was found in this tracker or the spraymapca mailbox. Official channel: https://sweetwaterauthorityca.nextrequest.com/requests/new, linked from the Authority's Public Records Request page (https://www.sweetwater.org/216/Public-Records-Request), which asks requesters to submit new requests through the portal. Portal-ready text prepared, not submitted. Evidence: the State Water Board weed control permit page lists the Authority's Notice of Intent and Aquatic Pesticide Application Plan (comments due 2026-10-15); the San Diego County permit site export lists the Authority as a permit operator. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the county agricultural commissioner, the IPM or vegetation plan, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 17, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-17-partner-county-gaps/README.md. Not sent or submitted."
     }
   ]
 }
