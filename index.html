@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://server.arcgisonline.com">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css"/>
 <script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/visitor-geo.js"></script>
 <style>html,body{height:100%;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
 #nav{position:fixed;top:0;left:0;right:0;height:46px;background:#2E5E3A;z-index:2000;display:flex;align-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 #nav button{flex:1;height:46px;border:0;background:transparent;color:#cfe3d2;font:bold 10px Arial;padding:0 1px;line-height:1.1}
@@ -45,6 +46,13 @@ td:first-child,th:first-child{text-align:left}tr.tot td{font-weight:bold;backgro
 .leaflet-control-layers{max-height:calc(100vh - 170px);overflow-y:auto}
 #mapStat{cursor:pointer}#mapStat .msfull{display:none}#mapStat.msopen .msfull{display:inline}@media (hover:hover){#mapStat:hover .msfull{display:inline}}#mapStat .msi{font-weight:bold;color:#2E5E3A}#mapStat .msi::before{content:"▸"}.leaflet-control-layers{position:relative}.lyr-collapse{display:none;position:absolute;top:2px;right:6px;cursor:pointer;color:#2E5E3A;font-weight:bold;font-size:15px;line-height:1;padding:1px 3px;z-index:1000}.leaflet-control-layers-expanded .lyr-collapse{display:block}
 @media(max-width:560px){.leaflet-control-layers{max-height:52vh;font-size:12px}#mapStat{white-space:normal!important;max-width:86vw;text-align:center;line-height:1.35;font-size:12px}}
+.locate-ctl button{display:flex;align-items:center;gap:5px;min-height:30px;background:#fff;color:#1d3f27;border:0;cursor:pointer;font:bold 12px/1 Arial,Helvetica,sans-serif;padding:6px 9px;white-space:nowrap}
+.locate-ctl button:hover{background:#f3f7f3}
+.locate-ctl button:focus-visible{outline:3px solid #fd8d3c;outline-offset:2px}
+.locate-ctl button:disabled{opacity:.6;cursor:default}
+.locate-ctl svg{display:block;flex:0 0 auto;max-width:none}
+.locate-note{position:absolute;z-index:1000;left:50%;bottom:22px;transform:translateX(-50%);display:none;max-width:min(420px,90%);box-sizing:border-box;background:rgba(255,255,255,.96);color:#1d3f27;font:13px/1.35 Arial,Helvetica,sans-serif;text-align:center;padding:7px 12px;border-radius:8px;box-shadow:0 1px 5px rgba(0,0,0,.28);pointer-events:none}
+.locate-note.on{display:block}
 .legend i{width:14px;height:14px;display:inline-block;margin-right:6px;border:1px solid #555;vertical-align:middle}
 .legend .ring{width:12px;height:12px;border-radius:50%;background:#fd8d3c;display:inline-block;vertical-align:middle}
 .note{font-size:12px;color:#888;margin-top:6px}.datedbanner{background:#fff7e6;border:1px solid #ffd591;border-left:4px solid #fd8d3c;border-radius:8px;padding:10px 12px;margin-bottom:14px;font-size:13px;color:#5c3b00;line-height:1.45}#rawview{position:fixed;top:82px;left:0;right:0;bottom:0;overflow:auto;background:#f4f6f4;display:none;-webkit-overflow-scrolling:touch}.rawctrls{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 8px}.rawctrls input,.rawctrls select,.rawctrls button{font-size:13px;padding:7px 9px;border:1px solid #cfd8cf;border-radius:6px;background:#fff}.rawctrls input{flex:1 1 220px}.rawctrls button{background:#2E5E3A;color:#fff;border-color:#2E5E3A;cursor:pointer;font-weight:bold}.rawtbl{border-collapse:collapse;width:100%;font-size:12px}.rawtbl th,.rawtbl td{border:1px solid #e3e3e3;padding:4px 7px;text-align:left;white-space:nowrap}.rawtbl th{position:sticky;top:0;background:#2E5E3A;color:#fff;cursor:pointer;user-select:none}.rawtbl td{color:#222}.rawtbl tbody tr:nth-child(even){background:#fafbfa}
@@ -1002,6 +1010,7 @@ function clearPlacePick(){SCOPE.place=null; var b=document.getElementById('place
 function onScopeRegion(v){clearPlacePick(); setScope(v||null,null);}
 function onScopeCounty(v){clearPlacePick(); var r=v?(COUNTY_REGION[v]||SCOPE.region):SCOPE.region; setScope(r,v||null);}
 function setScope(region,county){
+  _viewChosen=true;   /* a region, county, or place pick owns the view; IP centering must not follow it */
   SCOPE.region=region||null; SCOPE.county=county||null;
   var rs=document.getElementById('scopeRegion'); if(rs) rs.value=SCOPE.region||'';
   populateCountyOptions();
@@ -1186,7 +1195,7 @@ function mapCells(){
    janky. Above THIN_LIMIT cells: zoomed in -> draw only the (padded) viewport; zoomed
    out -> draw the busiest THIN_LIMIT sections (the big dots dominate visually anyway)
    and say so in the status pill. Popups stay per-cell exact — nothing is aggregated. */
-var THIN_LIMIT=6000, DRAW_NOTE='', _progView=false;
+var THIN_LIMIT=6000, DRAW_NOTE='', _progView=false, _userMovedMap=false, _viewChosen=false, _geoApplied=false, _visitorGeo=null;
 /* Dot radius scales with the reported AMOUNT applied (pounds of active ingredient),
    not the application count. sqrt keeps huge cells from swamping the map; a floor of
    3.5px keeps every location visible even when pounds are 0/unreported (e.g. federal
@@ -1216,6 +1225,7 @@ function drawSet(){
 }
 
 function buildMap(){
+  releaseImplicitCounty();
   var topo=L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenTopoMap (CC-BY-SA), OpenStreetMap'});
   /* CARTO's keyless basemaps now return an 'API KEY REQUIRED' tile (2026-11), so Streets uses Esri's keyless
      World Street Map (same server as Satellite). Variable kept as 'carto' to keep the diff small. */
@@ -1225,6 +1235,9 @@ function buildMap(){
   /* A finger that slides a few pixels was counted as a drag (threshold 3px), and the
      canvas then discards the click. 22px still pans when someone means to pan. */
   try{ if(map.dragging&&map.dragging._draggable) map.dragging._draggable.options.clickTolerance=22; }catch(e){}
+  wireVisitorViewGuards();
+  addLocateControl();
+  startVisitorGeo();
   /* tolerance widens the canvas hit target. Drawn dots bottom out near 4px, which a thumb cannot hit. */
   var canvas=L.canvas({padding:0.5,tolerance:18});
   /* Streams & water live in their OWN pane at z-index 350 — above ANY basemap (tilePane=200,
@@ -1712,17 +1725,143 @@ function rebuildLayers(){
     else {g.clearLayers();g._built=false;}                            /* hidden: reset to lazy; overlayadd rebuilds on demand */
   }
 }
+/* A drag, pinch, wheel, or zoom-control use before /api/geo returns keeps whatever
+   view the visitor chose. Programmatic setView does not fire dragstart. */
+function wireVisitorViewGuards(){
+  if(!map||map._visitorGuards) return;
+  map._visitorGuards=true;
+  map.on('dragstart', function(){_userMovedMap=true;});
+  map.on('boxzoomstart', function(){_userMovedMap=true;});
+  var el=map.getContainer();
+  el.addEventListener('wheel', function(){_userMovedMap=true;}, {passive:true, capture:true});
+  el.addEventListener('dblclick', function(){_userMovedMap=true;}, true);
+  el.addEventListener('touchstart', function(ev){if(ev.touches&&ev.touches.length>1) _userMovedMap=true;}, {passive:true, capture:true});
+  el.addEventListener('keydown', function(e){
+    var k=e.key;
+    if(k==='+'||k==='-'||k==='='||k==='Add'||k==='Subtract') _userMovedMap=true;
+  }, true);
+  if(map.zoomControl&&map.zoomControl.getContainer){
+    var z=map.zoomControl.getContainer();
+    z.addEventListener('pointerdown', function(){_userMovedMap=true;}, true);
+    z.addEventListener('click', function(){_userMovedMap=true;}, true);
+  }
+}
+function showLocateNotice(msg){
+  if(!map) return;
+  var host=map.getContainer();
+  var n=host.querySelector('.locate-note');
+  if(!n){
+    n=document.createElement('div');
+    n.className='locate-note';
+    n.setAttribute('role','status');
+    n.setAttribute('aria-live','polite');
+    host.appendChild(n);
+  }
+  n.textContent=msg;
+  n.classList.add('on');
+  clearTimeout(n._hide);
+  n._hide=setTimeout(function(){n.classList.remove('on');},4500);
+}
+function addLocateControl(){
+  if(!map||!window.L) return;
+  var Locate=L.Control.extend({
+    options:{position:'topleft'},
+    onAdd:function(){
+      var wrap=L.DomUtil.create('div','leaflet-bar locate-ctl');
+      var btn=L.DomUtil.create('button','locate-me',wrap);
+      btn.type='button';
+      btn.title='Locate me';
+      btn.setAttribute('aria-label','Locate me');
+      btn.innerHTML='<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="2.1" fill="none" stroke="#1d3f27" stroke-width="1.4"/><circle cx="7" cy="7" r="5.1" fill="none" stroke="#1d3f27" stroke-width="1.3"/><path d="M7 .6v2M7 11.4v2M.6 7h2M11.4 7h2" stroke="#1d3f27" stroke-width="1.3" stroke-linecap="round"/></svg><span>Locate me</span>';
+      L.DomEvent.disableClickPropagation(wrap);
+      L.DomEvent.disableScrollPropagation(wrap);
+      L.DomEvent.on(btn,'click',function(e){L.DomEvent.stop(e); locateMe();});
+      return wrap;
+    }
+  });
+  new Locate().addTo(map);
+}
+/* Device location only. Never called on load — the button is the only caller. */
+function locateMe(){
+  _userMovedMap=true;
+  if(!navigator.geolocation||typeof navigator.geolocation.getCurrentPosition!=='function'){
+    showLocateNotice('This browser can\u2019t share a device location. The map stays where it is.');
+    return;
+  }
+  var btn=document.querySelector('#map .locate-me');
+  if(btn){btn.disabled=true; btn.setAttribute('aria-busy','true');}
+  function done(){if(btn){btn.disabled=false; btn.removeAttribute('aria-busy');}}
+  navigator.geolocation.getCurrentPosition(function(pos){
+    done();
+    var c=pos&&pos.coords, lat=c&&c.latitude, lon=c&&c.longitude;
+    if(!window.SprayGeo||!SprayGeo.inCaliforniaBounds(lat,lon)){
+      showLocateNotice('That location is outside California, so the map was left as it is.');
+      return;
+    }
+    if(!map) return;
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    map.setView([+lat,+lon], SprayGeo.VISITOR_ZOOM, {animate:!reduce});
+  }, function(err){
+    done();
+    showLocateNotice(err&&err.code===1?'Location access is off, so the map stays where it is.':'Your location didn\u2019t come through. The map stays where it is.');
+  }, {enableHighAccuracy:false, timeout:8000, maximumAge:120000});
+}
+/* The page starts filtered to Plumas so the first paint can be one small request.
+   That is not a deep link. A bare visit has to be able to open on the visitor's
+   California town, or on the statewide view when we can't tell where they are.
+   An explicit county, region, place, ll, or embed keeps the filter it asked for. */
+function releaseImplicitCounty(){
+  if(!window.SprayGeo) return;
+  if(SprayGeo.explicitMapLink(DEEPLINK)||document.documentElement.classList.contains('embed')) return;
+  if(SCOPE.region||SCOPE.place||SCOPE.county!=='Plumas') return;
+  SCOPE.county=null;
+  var note=document.getElementById('scopeNote');
+  if(note) note.textContent=scopeNoteText();
+}
+function applyVisitorCenter(animate){
+  if(!window.SprayGeo||!map||_geoApplied||_userMovedMap||_viewChosen) return false;
+  if(SprayGeo.explicitMapLink(DEEPLINK)||document.documentElement.classList.contains('embed')) return false;
+  if(SCOPE.county||SCOPE.region||SCOPE.place||map._popup) return false;
+  if(!SprayGeo.ipLooksLikeCalifornia(_visitorGeo)) return false;
+  _geoApplied=true;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  map.setView([+_visitorGeo.lat,+_visitorGeo.lon], SprayGeo.VISITOR_ZOOM, {animate:!!animate&&!reduce});
+  return true;
+}
+function startVisitorGeo(){
+  if(!window.SprayGeo||!window.fetch) return;
+  if(SprayGeo.explicitMapLink(DEEPLINK)||document.documentElement.classList.contains('embed')) return;
+  var settled=false;
+  var ctrl=window.AbortController?new AbortController():null;
+  var timer=setTimeout(function(){settled=true; if(ctrl){try{ctrl.abort();}catch(e){}}}, SprayGeo.GEO_TIMEOUT_MS);
+  var opts={cache:'no-store'};
+  if(ctrl) opts.signal=ctrl.signal;
+  fetch('/api/geo', opts).then(function(r){if(!r.ok) throw 0; return r.json();}).then(function(g){
+    if(settled) return;
+    settled=true; clearTimeout(timer);
+    _visitorGeo=g;
+    applyVisitorCenter(true);
+  }).catch(function(){clearTimeout(timer);});
+}
 function fitScope(){
   if(!map) return;
   if(DEEPLINK&&DEEPLINK.view){var _v=DEEPLINK.view; DEEPLINK.view=null; _progView=true; setTimeout(function(){_progView=false;},400); map.setView([_v.lat,_v.lng],_v.z,{animate:false}); return;}
   var pl=SCOPE.place&&PLACE_BY[SCOPE.place];
   if(pl){_progView=true; setTimeout(function(){_progView=false;},400); map.setView([pl.lat,pl.lng],pl.z||11,{animate:false}); return;}
-  _progView=true; setTimeout(function(){_progView=false;},400);  /* the one moveend this fit triggers is ours to skip */
   var cs=scopedCells();
   if((SCOPE.region||SCOPE.county)&&cs.length){
+    _progView=true; setTimeout(function(){_progView=false;},400);
     var lats=cs.map(function(p){return p.lat;}), lons=cs.map(function(p){return p.lon;});
     map.fitBounds([[Math.min.apply(null,lats),Math.min.apply(null,lons)],[Math.max.apply(null,lats),Math.max.apply(null,lons)]],{padding:[28,28],maxZoom:11,animate:false});
-  } else { map.setView([37.6,-119.6],6,{animate:false}); }
+    return;
+  }
+  /* Leave a California IP fix, or a view the visitor already moved, alone.
+     An explicit scope change (_viewChosen) still recenters on that scope. */
+  if(map._popup) _userMovedMap=true;
+  if(!_viewChosen && (_userMovedMap || _geoApplied)) return;
+  if(!_viewChosen && applyVisitorCenter(true)) return;
+  _progView=true; setTimeout(function(){_progView=false;},400);
+  map.setView([37.6,-119.6],6,{animate:false});
 }
 function scopeYears(cs){var mn=9999,mx=0;(cs||[]).forEach(function(p){var c=p.c||{};for(var k in c){var y=+k.split('|')[0];if(!y)continue;if(y<mn)mn=y;var lbs=(c[k]&&c[k][1])||0;/* a post-2024 year counts only where REPORTED pounds exist: FACTS planned/accomplished treatments carry acres (0 lbs) so they can't push the label past reported use, but Plumas' county-supplied 2025-2026 PUR does */ if(y<=2024||lbs>0){if(y>mx)mx=y;}}});return mx?(mn===mx?String(mn):mn+'&ndash;'+mx):'';}
 function updateMapStat(){
@@ -2499,7 +2638,7 @@ function rawCSV(){
         set('hmLbs',fmtBig(t.lbs),(+t.lbs).toLocaleString()+' lbs');
         set('hmCells',(+t.cells).toLocaleString());
         var d=t.as_of?new Date(t.as_of):null;
-        set('hmAsOf','Live totals from the map database'+(d&&!isNaN(d)?', read '+d.toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'}):'')+'. Statewide Pesticide Use Reports 2020\u20132023 (2024 for the Northern Sierra), Plumas County reports through 2026, and USFS records.');
+        set('hmAsOf','Live totals from the map database'+(d&&!isNaN(d)?', read '+d.toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'}):'')+'. Statewide Pesticide Use Reports 2020\u20132025, Plumas County reports through 2026, and USFS records.');
       }).catch(function(){['hmMapped','hmLbs','hmCells'].forEach(function(i){set(i,'\u2014');}); set('hmAsOf','Live totals are unavailable right now; the map has the full numbers.');});
     fetch('data/records_requests.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();})
       .then(function(j){var rows=(j&&j.requests)||[]; set('hmReq',rows.filter(function(r){return !!r.sent;}).length.toLocaleString());})
