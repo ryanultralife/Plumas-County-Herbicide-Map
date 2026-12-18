@@ -17,7 +17,7 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Californians for Pesticide Reform - Santa Barbara | Santa Barbara | 2026-12-17 | Intro sent |
 | Sierra Club Tuolumne Group | Tuolumne | 2026-12-17 | Intro sent |
 | TC-CAPS | Tulare | 2026-12-17 | Intro sent |
-| SAFE (via NEC) | Trinity | 2026-12-17 | Intro sent |
+| SAFE (via NEC) | Trinity | 2026-12-17 | Intro sent; replied 12/17 (about 3:05 PM PT) asking whether it may put the Trinity County map on its site; reply draft unsent |
 | Los Angeles Times (environment desk) | Orange | 2026-12-17 | Intro sent |
 | The Plumas Sun | Plumas | 2026-12-17 | Intro sent |
 | Reveal | Statewide (forests) | 2026-12-17 | Intro sent |
