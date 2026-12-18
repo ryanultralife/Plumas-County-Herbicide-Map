@@ -1,0 +1,29 @@
+STATUS: DRAFTED — unsent Gmail draft in the spraymapca inbox (Gmail draft ID r-9051739884195628954)
+TO: New Hampshire Department of Transportation (NHDOT), Right-to-Know requests <info@dot.nh.gov>
+SUBJECT: New Hampshire Right-to-Know Law request (RSA 91-A) - roadside and right-of-way herbicide application records, vegetation management plans and contracts, 2020-present (NHDOT)
+TRACKER ROW: nhdot-roadside
+CHANNEL: email
+LAW: New Hampshire Right-to-Know Law, RSA 91-A
+PREPARED: 2026-12-18
+PUBLIC REPO: agencies are named at office level; individual staff names and personal contact details are not used.
+WHY EMAIL: The NHDOT Contact Us page (https://www.dot.nh.gov/about-nh-dot/contact-us) says "Right to Know requests: Please email:" followed by the NHDOT general information email (live page returned a 403 bot-check response; wording confirmed from the archived copy of the official page).
+SIGNATURE: Gmail appends the account signature automatically, so no typed signature is included in the draft body.
+BACKGROUND: First request to this agency. No earlier SprayMap request to this agency was found in data/records_requests.json or the spraymapca mailbox.
+
+--- body ---
+
+Dear NHDOT Right-to-Know staff,
+
+We run spraymapca.org, a public, noncommercial map of reported pesticide and herbicide applications and nearby water-quality monitoring, expanding from California nationwide so residents can see public-land, roadside and municipal herbicide use in one place.
+
+Under the New Hampshire Right-to-Know Law (RSA 91-A), please provide the following records held by NHDOT concerning herbicide and pesticide application and vegetation management by NHDOT crews or contractors on state highway roadsides, rights-of-way, medians, interchanges, rest areas and other NHDOT-maintained property statewide, for January 1, 2020 to the present:
+   1. Roadside and right-of-way herbicide and pesticide application records or spray logs: date, location (route or road name and milepost, mile marker or segment limits, and district, region or county where recorded), product name and EPA registration number, amount applied, area or length treated, target vegetation or pest, application method, and the applicator (NHDOT crew or contractor);
+   2. The NHDOT integrated vegetation management (IVM) or integrated pest management (IPM) plan, policy, manual or program guidance covering herbicide use, including district or region vegetation management programs, and any annual or seasonal roadside vegetation management or herbicide use reports or summaries prepared under it;
+   3. Contracts, task orders, work orders or bid documents for roadside or right-of-way herbicide application, mowing with herbicide treatment, or vegetation management, including contractor-submitted application reports where held by the department;
+   4. Any GIS layers, maps or inventories of treated roadside segments, invasive or noxious weed treatment areas, or herbicide-free or reduced-spray zones maintained by NHDOT.
+
+If no herbicide or pesticide was applied, or no such records exist, for a given area or period, a short statement saying so fully answers that part. Electronic copies in CSV or Excel, GIS files (shapefile or GeoJSON) where maintained, or PDF are preferred.
+
+This request serves the public interest in transparency and is not for commercial use. We request a waiver or reduction of any fees on that basis, and ask that you advise us of any direct-cost fees before they exceed $25. Under RSA 91-A:4, IV, please make the records available, deny the request in writing with reasons, or acknowledge receipt with a statement of the time reasonably necessary to determine whether the request shall be granted or denied, within 5 business days.
+
+Thank you for your time and assistance.
