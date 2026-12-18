@@ -1,0 +1,28 @@
+{
+  "agency": "Nevada Irrigation District",
+  "counties": [
+    "Nevada",
+    "Placer"
+  ],
+  "loaded": false,
+  "total_pdfs": 7,
+  "monitoring_rows_extracted": 317,
+  "rows_by_year": {
+    "2020": 57,
+    "2021": 48,
+    "2022": 48,
+    "2023": 53,
+    "2024": 57,
+    "2025": 54
+  },
+  "rows_by_county": {
+    "Nevada": 104,
+    "Placer": 213
+  },
+  "classification_overall": "reference_or_monitoring_only",
+  "note": "Water-quality monitoring results under the NPDES Aquatic Pesticide Permit (not application records for public.applications). Source PDFs contain a known latitude typo (54 deg N instead of 38 deg N) on some Sailors Ravine rows in 2022-2025; raw DMS strings are preserved verbatim without alteration.",
+  "privacy_redactions": [
+    "Employee surname column completely stripped from all 2020-2025 monitoring rows",
+    "PRA response letter correspondence excluded from tabular output"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "agency": "Washoe County, Nevada",
+  "request_id": "#26-3749",
+  "state": "NV",
+  "loaded": false,
+  "total_files": 37,
+  "files_by_extension": {
+    ".docx": 19,
+    ".pdf": 18
+  },
+  "classification_overall": "nv_only_out_of_scope",
+  "scope_note": "SprayMap California covers California's 58 counties only. Washoe County, Nevada is out of scope for California map loads; files are inventoried by SHA-256 only and not transcribed."
+}

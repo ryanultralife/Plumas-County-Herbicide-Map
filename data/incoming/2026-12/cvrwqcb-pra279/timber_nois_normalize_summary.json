@@ -1,0 +1,31 @@
+{
+  "agency": "Central Valley Regional Water Quality Control Board (Region 5)",
+  "pra_id": "PRA 279 \u2014 Dec 14, 2026 SprayMap Files.zip (Timber Herbicide NOIs)",
+  "loaded": false,
+  "total_zip_files": 41,
+  "notification_files_normalized": 25,
+  "notifications_by_year": {
+    "2018": 1,
+    "2019": 1,
+    "2020": 5,
+    "2021": 5,
+    "2022": 3,
+    "2023": 6,
+    "2024": 2,
+    "2026": 2
+  },
+  "notifications_by_operator": {
+    "Sierra Pacific Industries": 1,
+    "Sierra Pacific Industries - Camino District": 7,
+    "Sierra Pacific Industries - Martell District": 5,
+    "Sierra Pacific Industries - Tahoe District": 3,
+    "Timberland Operator (Redacted if Private Individual)": 7,
+    "UC Berkeley Center for Forestry (Blodgett Forest)": 2
+  },
+  "classification_overall": "reference_or_monitoring_only",
+  "note": "Planned timber herbicide Notices of Intent (2018-2026), not confirmed application reports. Sampling/ files in the same zip are already normalized in cvrwqcb-pra279-sampling-results.csv; Dec 17 CFIP/VMP zips are already normalized in cvrwqcb-pra279-cfip-vmp-plans.csv.",
+  "privacy_redactions": [
+    "All private individual landowner/forester names, Water Board staff names, emails, phone numbers, and street addresses stripped",
+    "Outlook .msg email headers and bodies excluded (inventoried by filename/SHA-256 only)"
+  ]
+}

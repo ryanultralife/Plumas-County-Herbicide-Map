@@ -1,0 +1,30 @@
+{
+  "agency": "San Joaquin County Public Works (Partial Production)",
+  "county": "San Joaquin",
+  "loaded": false,
+  "final_production_expected": "2026-12-28",
+  "raw_files_inventoried": 25,
+  "channel_maintenance_mspur_rows": 87,
+  "channel_maintenance_rows_by_year": {
+    "2021": 21,
+    "2022": 18,
+    "2023": 11,
+    "2024": 23,
+    "2025": 10,
+    "2026": 4
+  },
+  "herbicide_epa_reference_rows": 14,
+  "roadside_sample_transcription_rows": 27,
+  "spray_sheets_total_pages_needs_transcription": 1472,
+  "ag_pesticide_reports_total_pages_needs_transcription": 60,
+  "files_by_classification": {
+    "needs_transcription": 14,
+    "reference_or_monitoring_only": 10,
+    "summary_only_or_pur_duplicate": 1
+  },
+  "classification_overall": "summary_only_or_pur_duplicate (Channel Maintenance MSPUR) + needs_transcription (1,472-page handwritten Spray Sheets & 60-page scanned Ag Pesticide Reports; awaiting 2026-12-28 final production)",
+  "privacy_redactions": [
+    "Entered By and Submitted By staff usernames stripped from SJC Channel Maintenance.xlsx",
+    "No applicator names, signatures, or private street addresses included"
+  ]
+}
