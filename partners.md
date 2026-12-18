@@ -33,6 +33,14 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | ECOSLO | San Luis Obispo | 2026-12-17 | Intro sent (daily run) |
 | Comité Cívico del Valle | Imperial | 2026-12-17 | Intro sent (daily run) |
 | Friends of the Eel River | Mendocino | 2026-12-17 | Intro sent (daily run) |
+| Foothill Conservancy | Amador, Calaveras | 2026-12-18 | Intro sent (daily run) |
+| Friends of the Napa River | Napa | 2026-12-18 | Intro sent (daily run) |
+| Friends of the Inyo | Inyo, Mono | 2026-12-18 | Intro sent (daily run) |
+| Mono Lake Committee | Mono | 2026-12-18 | Intro sent (daily run) |
+| Save Mount Diablo | Contra Costa | 2026-12-18 | Intro sent (daily run) |
+| Surfrider Foundation — San Mateo County Chapter | San Mateo | 2026-12-18 | Intro sent (daily run) |
+| Poison Free Malibu | Los Angeles | 2026-12-18 | Intro sent (daily run) |
+| Center for Community Action and Environmental Justice (CCAEJ) | Riverside, San Bernardino | 2026-12-18 | Intro sent (daily run) |
 | Feather River Action! | Plumas | - | ON HOLD per Ryan - do not contact |
 
 ## Contact-form only (not emailed)
@@ -42,6 +50,9 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 - Heal the Bay (Los Angeles)
 - Pesticide Action & Agroecology Network (Alameda)
 
+- Restore the Delta (San Joaquin)
+
 ## Run log
 
 - 2026-12-17: 22 approved drafts sent (18 intros, 3 follow-ups, 1 reply to EPIC); daily run sent 5 intros (Yolo, Butte, San Luis Obispo, Imperial, Mendocino).
+- 2026-12-18: daily run sent 8 intros (Amador/Calaveras, Napa, Inyo/Mono, Mono, Contra Costa, San Mateo, Los Angeles, Riverside/San Bernardino); 0 follow-ups due; 1 contact-form-only logged (Restore the Delta).
