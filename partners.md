@@ -9,7 +9,7 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Creek Team OC | Orange | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
 | Valley Improvement Projects (VIP) | Stanislaus | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
 | Central California Environmental Justice Network (CCEJN) | Fresno, Kern | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
-| EPIC (Environmental Protection Information Center) | Humboldt | 2026-12-04 | Partner: replied yes 12/5; map added to EPIC herbicide-report community toolkit 12/17 |
+| EPIC (Environmental Protection Information Center) | Humboldt | 2026-12-04 | Partner: replied yes 12/5; map added to EPIC herbicide-report community toolkit 12/17; EPIC replied 12/18 asking about the lower Klamath watersheds (Green Diamond THPs around the Yurok Reservation, Bald Hills, Redwood Valley and the Redwood National Park area) and whether file folders can be shared through Google Drive; reply not yet drafted, sharing decision pending |
 | CleanEarth4Kids | San Diego | 2026-12-17 | Intro sent |
 | YardSmartMarin | Marin | 2026-12-17 | Intro sent |
 | Communities United for Water Protection | Humboldt | 2026-12-17 | Replied 12/17: asked about Siskiyou/Trinity data (Klamath) - for Ryan |
@@ -17,7 +17,7 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Californians for Pesticide Reform - Santa Barbara | Santa Barbara | 2026-12-17 | Intro sent |
 | Sierra Club Tuolumne Group | Tuolumne | 2026-12-17 | Intro sent |
 | TC-CAPS | Tulare | 2026-12-17 | Intro sent |
-| SAFE (via NEC) | Trinity | 2026-12-17 | Intro sent; replied 12/17 asking whether it may put the Trinity County map on its site; reply draft unsent |
+| SAFE (via NEC) | Trinity | 2026-12-17 | Intro sent; replied 12/17 asking whether it may put the Trinity County map on its site; reply draft is still an unsent Gmail draft as of the 2026-12-18 morning |
 | Los Angeles Times (environment desk) | Orange | 2026-12-17 | Intro sent |
 | The Plumas Sun | Plumas | 2026-12-17 | Intro sent |
 | Reveal | Statewide (forests) | 2026-12-17 | Intro sent |
