@@ -76,3 +76,26 @@ Dropped from the committed files: agent name, mailing and physical address colum
 ## Load (pending IO recovery)
 
 Names: `DBURL=... python build/enrich_operator_names.py --only incoming_local` picks up the roster CSV. No application rows are prepared in this folder, so no `map_agg` rebuild or `CELLS_KEY` bump follows from it.
+
+---
+
+## Supplemental CPRA #26-7881 direct-submitted NOIs (2021–2025)
+
+A supplemental release from the San Diego County Agricultural Commissioner (CPRA #26-7881) containing **274** direct-submitted Notice of Intent (NOI) files (272 PDFs totaling **963** PDF pages, plus 1 `.docx` and 1 `.doc`; 965 total document pages). These are NOIs submitted directly to the County (paper/PDF DPR PR-ENF-126X forms, monthly multi-site pest-control schedules, internal AWM IPC 3 CCR 6618(b)(1) memos, CalAgPermits web printouts, and County AWM-217 phone forms) rather than exclusively through CalAgPermits.
+
+**Classification:** `reference_or_monitoring_only` (planned notices of intent). **Not loaded** (`loaded: false`) and **not loadable into `public.applications`**, because NOIs record planned applications rather than confirmed pesticide use reports.
+
+### Files added
+
+| File | Description |
+|---|---|
+| `san-diego-noi-direct-26-7881.csv` | 1,698 normalized NOI records extracted from the 274 files (one row per NOI form page or per agency/permit block on multi-site monthly schedules). |
+| `san-diego-noi-direct-manifest.csv` | Privacy-scrubbed manifest of all 274 source files with SHA-256 checksums, page counts, extraction methods, document types, row counts, and confidence labels. |
+| `noi_direct_normalize_summary.json` | Machine-readable QA, OCR coverage, overlap, and privacy redaction summary (`loaded: false`). |
+| `../normalize_san_diego_noi_direct.py` | Reproducible normalizer script (byte-for-byte deterministic on rerun). |
+
+### Extraction, overlap, and confidence summary
+
+- **Extraction & OCR coverage:** Of the 272 PDFs (963 pages), 70 were extracted from embedded text/AcroForm widgets only, 195 via Tesseract OCR (with automatic orientation correction for rotated scans), and 7 via mixed text+OCR (176 text pages, 789 OCR pages including stamped scans and the 1 DOCX + 1 DOC). Confidence breakdown across the 1,698 rows: **62 high**, **1,605 medium**, **31 low** (1 row flagged `needs_transcription`; the `.doc` file is a duplicate of its paired PDF whose form textboxes are extracted in the PDF row).
+- **Overlap with `san-diego-notice-of-intent.csv`:** 38 unique `37X####` permit numbers were extracted (all 38 match `san-diego-permit-sites.csv`). Of those, **32** also appear in the CalAgPermits NOI export (`1,136` permit-overlap rows + `8` exact `WEB...` document-number matches), while **6** are **net-new permits** (`37N0343`, `37N1223`, `37R0009`, `37R0891`, `37R6302`, `37R7202`) accounting for **520** rows not present in the CalAgPermits NOI export. 50 rows are marked `Denied` (including no-RMP/expired-RMP denials).
+- **Privacy scrubbing:** Private individual grower/landowner names are withheld as `Private landowner (withheld)` (17 rows); business, public agency, school district, park, golf course, cemetery, and ranch/farm entity names are retained. All individual applicator/PCA/QAL/QAC names and license numbers, county staff names and reviewer initials, street addresses, phone/fax numbers, emails, and raw filenames containing personal surnames are stripped (240 manifest labels redacted). Raw delivery files are never committed.
