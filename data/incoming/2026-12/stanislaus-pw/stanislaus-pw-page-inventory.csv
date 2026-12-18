@@ -1,0 +1,85 @@
+source_page,page_type,content,data_rows,load_status
+1,2025 pre-emergent spray road list,"15 roads, 181 acres",15,not loaded
+2,pond and drainage easement location lists,Ceres through Modesto (part),38,not loaded
+3,pond and drainage easement location lists,Modesto (rest) through Turlock,34,not loaded
+4,printed non-ag monthly summary pesticide use report,1/2020,6,not loaded
+5,printed non-ag monthly summary pesticide use report,2/2020,5,not loaded
+6,printed non-ag monthly summary pesticide use report,3/2020,3,not loaded
+7,printed non-ag monthly summary pesticide use report,4/2020,3,not loaded
+8,printed non-ag monthly summary pesticide use report,5/2020,4,not loaded
+9,printed non-ag monthly summary pesticide use report,6/2020,2,not loaded
+10,printed non-ag monthly summary pesticide use report,7/2020,1,not loaded
+11,printed non-ag monthly summary pesticide use report,8/2020,2,not loaded
+12,printed non-ag monthly summary pesticide use report,9/2020,1,not loaded
+13,printed non-ag monthly summary pesticide use report,10/2020,1,not loaded
+14,printed non-ag monthly summary pesticide use report,11/2020; report table has no product lines and Total Applications is blank,0,not loaded
+15,printed non-ag monthly summary pesticide use report,12/2020,4,not loaded
+16,printed non-ag monthly summary pesticide use report,1/2021,5,not loaded
+17,printed non-ag monthly summary pesticide use report,2/2021,2,not loaded
+18,printed non-ag monthly summary pesticide use report,3/2021,4,not loaded
+19,printed non-ag monthly summary pesticide use report,4/2021,3,not loaded
+20,printed non-ag monthly summary pesticide use report,5/2021,3,not loaded
+21,printed non-ag monthly summary pesticide use report,6/2021,3,not loaded
+22,printed non-ag monthly summary pesticide use report,7/2021,3,not loaded
+23,printed non-ag monthly summary pesticide use report,7/2021; duplicate scan of p.22 (same document number and report timestamp); excluded from the combined monthly file,3,not loaded
+24,printed non-ag monthly summary pesticide use report,8/2021,1,not loaded
+25,printed non-ag monthly summary pesticide use report,9/2021,1,not loaded
+26,printed non-ag monthly summary pesticide use report,10/2021,3,not loaded
+27,printed non-ag monthly summary pesticide use report,11/2021,3,not loaded
+28,printed non-ag monthly summary pesticide use report,12/2021,4,not loaded
+29,printed non-ag monthly summary pesticide use report,1/2022,3,not loaded
+30,printed non-ag monthly summary pesticide use report,2/2022,3,not loaded
+31,printed non-ag monthly summary pesticide use report,3/2022,3,not loaded
+32,printed non-ag monthly summary pesticide use report,4/2022,4,not loaded
+33,printed non-ag monthly summary pesticide use report,"5/2022; line application counts sum to 6, header Total Applications is 3 (as printed)",2,not loaded
+34,printed non-ag monthly summary pesticide use report,6/2022,3,not loaded
+35,printed non-ag monthly summary pesticide use report,7/2022,3,not loaded
+36,printed non-ag monthly summary pesticide use report,8/2022,2,not loaded
+37,printed non-ag monthly summary pesticide use report,9/2022,2,not loaded
+38,printed non-ag monthly summary pesticide use report,10/2022,2,not loaded
+39,printed non-ag monthly summary pesticide use report,11/2022,1,not loaded
+40,printed non-ag monthly summary pesticide use report,12/2022,3,not loaded
+41,printed non-ag monthly summary pesticide use report,2/2023; no January 2023 report in the release,4,not loaded
+42,printed non-ag monthly summary pesticide use report,3/2023,1,not loaded
+43,printed non-ag monthly summary pesticide use report,4/2023,3,not loaded
+44,printed non-ag monthly summary pesticide use report,5/2023,4,not loaded
+45,printed non-ag monthly summary pesticide use report,6/2023,1,not loaded
+46,printed non-ag monthly summary pesticide use report,7/2023,3,not loaded
+47,printed non-ag monthly summary pesticide use report,8/2023,3,not loaded
+48,printed non-ag monthly summary pesticide use report,9/2023,4,not loaded
+49,printed non-ag monthly summary pesticide use report,10/2023; report table has no product lines and Total Applications is blank,0,not loaded
+50,printed non-ag monthly summary pesticide use report,11/2023,4,not loaded
+51,printed non-ag monthly summary pesticide use report,12/2023,1,not loaded
+52,printed non-ag monthly summary pesticide use report,1/2024,4,not loaded
+53,printed non-ag monthly summary pesticide use report,2/2024,6,not loaded
+54,printed non-ag monthly summary pesticide use report,3/2024,7,not loaded
+55,CalAgPermits monthly summary screen,4/2024,3,not loaded
+56,CalAgPermits monthly summary screen,5/2024,5,not loaded
+57,CalAgPermits monthly summary screen,7/2024,3,not loaded
+58,CalAgPermits monthly summary screen,8/2024,3,not loaded
+59,CalAgPermits monthly summary screen,10/2024,4,not loaded
+60,CalAgPermits monthly summary screen,11/2024,5,not loaded
+61,CalAgPermits monthly summary screen,12/2024,6,not loaded
+62,CalAgPermits monthly summary screen,1/2025,5,not loaded
+63,CalAgPermits monthly summary screen,2/2025,5,not loaded
+64,CalAgPermits monthly summary screen,3/2025,4,not loaded
+65,CalAgPermits monthly summary screen,4/2025,5,not loaded
+66,CalAgPermits monthly summary screen,5/2025,3,not loaded
+67,CalAgPermits monthly summary screen,6/2025,2,not loaded
+68,CalAgPermits monthly summary screen,7/2025,5,not loaded
+69,CalAgPermits monthly summary screen,8/2025,4,not loaded
+70,CalAgPermits monthly summary screen,9/2025,5,not loaded
+71,CalAgPermits monthly summary screen,10/2025,6,not loaded
+72,CalAgPermits monthly summary screen,11/2025,7,not loaded
+73,CalAgPermits monthly summary screen,12/2025,6,not loaded
+74,CalAgPermits monthly summary screen,1/2026,7,not loaded
+75,CalAgPermits monthly summary screen,2/2026,6,not loaded
+76,CalAgPermits monthly summary screen,3/2026,4,not loaded
+77,CalAgPermits monthly summary screen,4/2026,4,not loaded
+78,CalAgPermits monthly summary screen,5/2026,4,not loaded
+79,CalAgPermits monthly summary screen,6/2026,4,not loaded
+80,CalAgPermits monthly summary screen,7/2026,5,not loaded
+81,CalAgPermits monthly summary screen,8/2026,6,not loaded
+82,CalAgPermits monthly summary screen,9/2026,5,not loaded
+83,CalAgPermits monthly summary screen,10/2026,4,not loaded
+84,CalAgPermits monthly summary screen,11/2026,5,not loaded

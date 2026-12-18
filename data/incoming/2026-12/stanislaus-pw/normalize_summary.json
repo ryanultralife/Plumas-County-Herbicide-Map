@@ -1,0 +1,47 @@
+{
+ "source": {
+  "file": "Responsive Records - PRA 2026-0059.pdf",
+  "sha256": "329b9b07c671b766cef780bca5a7a231a96c019b3112cf12dfe2438f54357fc9",
+  "sha256_matches_manifest": true,
+  "pages": 84,
+  "pages_with_text_layer": 0
+ },
+ "status": "not loaded",
+ "page_layout_verified": {
+  "1": "2025 pre-emergent spray road list",
+  "2-3": "pond and drainage easement location lists",
+  "4-54": "printed non-agricultural monthly summary pesticide use reports, Jan 2020 - Mar 2024",
+  "55-84": "CalAgPermits monthly summary screens, Apr 2024 - Nov 2026",
+  "intake_note_difference": "intake listed printed reports as pp.4-55; p.55 is the first CalAgPermits screen (Apr 2024)"
+ },
+ "outputs": {
+  "stanislaus-pw-2025-preemergent-roads.csv": 15,
+  "stanislaus-pw-pond-drainage-locations.csv": 72,
+  "stanislaus-pw-monthly-summary-printed-2020-2024.csv": 148,
+  "stanislaus-pw-monthly-summary-calagpermits-2024-2026.csv": 140,
+  "stanislaus-pw-monthly-summary-combined-2020-2026.csv": 283,
+  "stanislaus-pw-page-inventory.csv": 84
+ },
+ "checks": {
+  "road_list_acres_sum": 181,
+  "pages_where_line_counts_do_not_sum_to_header_total": [
+   33
+  ]
+ },
+ "illegible_or_blank_values": 0,
+ "flagged": {
+  "duplicate_page": "p.23 duplicates p.22 (July 2021); kept in the printed file, excluded from the combined file",
+  "empty_reports": "pp.14 (Nov 2020) and 49 (Oct 2023) have no product lines and a blank total",
+  "header_total_mismatch": "p.33 line counts sum to 6 vs header 3 (kept as printed)",
+  "missing_months": "Jan 2023 has no printed report; Jun 2024 and Sep 2024 have no CalAgPermits screen"
+ },
+ "overlap": {
+  "printed_2020_2024": "every product line matches CDPR PUR rows for permit 5005528 (product, quantity, application count, month); already in statewide PUR 2020-2024",
+  "calagpermits_2024_2025": "every product line matches CDPR PUR 2024 / the CDPR PUR 2025 extract for permit 5005528",
+  "calagpermits_2026": "no PUR or county open-data rows found for permit 5005528 in 2026; new months but monthly-summary grain",
+  "printed_vs_calagpermits": "no shared months: printed ends Mar 2024, screens start Apr 2024",
+  "stanislaus_county_open_data_2025_2026": "no rows for permit 5005528 found"
+ },
+ "load_recommendation": "not loadable as applications (monthly summaries, no date, site, road or location); usable as a monthly summary reference only; 2020-2025 duplicates PUR already held, so do not add to applications",
+ "withheld": "street addresses and address-bearing location descriptions on pp.2-3; report preparer name on CalAgPermits screens; agency street address and phone printed on report headers"
+}
