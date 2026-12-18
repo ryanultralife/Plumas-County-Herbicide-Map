@@ -1,0 +1,30 @@
+STATUS: PREPARED FOR PORTAL SUBMISSION — not yet submitted
+TO: Arizona Department of Transportation, via the ADOT Records Center (GovQA)
+PORTAL: https://azdot.govqa.us/WEBAPP/_rs/supporthome.aspx
+SUBJECT: Arizona public records request (A.R.S. section 39-121 et seq.) - roadside and right-of-way herbicide application records, vegetation management plans and contracts, 2020-present (ADOT)
+TRACKER ROW: adot-roadside
+CHANNEL: GovQA portal
+LAW: Arizona Public Records Law, A.R.S. § 39-121 et seq.
+PREPARED: 2026-12-18
+PUBLIC REPO: agencies are named at office level; individual staff names and personal contact details are not used.
+WHY PORTAL: The ADOT Public Information and Records Request page (https://azdot.gov/adot-news/public-information-and-records-request) says to submit public records requests through the Public Records Center (https://azdot.govqa.us/WEBAPP/_rs/supporthome.aspx, titled "Records Center | Department of Transportation"), with mail as an alternative.
+BACKGROUND: First request to this agency. No earlier SprayMap request to this agency was found in data/records_requests.json or the spraymapca mailbox.
+
+--- body ---
+
+Dear Arizona Department of Transportation public records staff,
+
+We run spraymapca.org, a public, noncommercial map of reported pesticide and herbicide applications and nearby water-quality monitoring, expanding from California across Western states so residents can see public-land, roadside and municipal herbicide use in one place.
+
+Under the Arizona Public Records Law (A.R.S. section 39-121 et seq.), please provide the following records held by the Arizona Department of Transportation concerning herbicide and pesticide application and vegetation management by ADOT crews or contractors on state highway roadsides, rights-of-way, medians, interchanges, rest areas and other ADOT-maintained property statewide, for January 1, 2020 to the present:
+   1. Roadside and right-of-way herbicide and pesticide application records or spray logs: date, location (route or road name and milepost, postmile or segment limits where recorded), product name and EPA registration number, amount applied, area or length treated, target vegetation or pest, application method, and the applicator (agency crew or contractor);
+   2. The ADOT integrated vegetation management (IVM) or integrated pest management (IPM) plan, policy or program guidance covering herbicide use, and any annual or seasonal roadside vegetation management or herbicide use reports or summaries prepared under it;
+   3. Contracts, task orders, work orders or bid documents for roadside or right-of-way herbicide application or vegetation management, including contractor-submitted application reports where held by ADOT;
+   4. Any GIS layers, maps or inventories of treated roadside segments, noxious weed treatment areas or herbicide-free or reduced-spray zones maintained by ADOT.
+If no herbicide or pesticide was applied, or no such records exist, for a given area or period, a short statement saying so fully answers that part. Electronic copies in CSV or Excel, GIS files (shapefile or GeoJSON) where maintained, or PDF are preferred.
+
+This request is made for a non-commercial purpose under A.R.S. section 39-121.03 and serves the public interest in transparency. Please advise of any fees before they exceed $25. Under A.R.S. section 39-121.01, please respond promptly.
+
+Thank you,
+SprayMap California
+spraymapca@gmail.com · spraymapca.org
