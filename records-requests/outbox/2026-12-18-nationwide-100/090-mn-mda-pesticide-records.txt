@@ -1,0 +1,28 @@
+STATUS: DRAFTED — unsent Gmail draft in the spraymapca inbox (Gmail draft ID r1959824458209820076)
+TO: Minnesota Department of Agriculture (MDA), Data Practices <[MDA Data Practices Manager/DPCO email]>
+SUBJECT: Minnesota Government Data Practices Act request (Minn. Stat. Chapter 13) - statewide pesticide application, inspection and right-of-way application records, 2020-present (MDA)
+TRACKER ROW: mn-mda-pesticide-records
+CHANNEL: email
+LAW: Minnesota Government Data Practices Act (MGDPA), Minn. Stat. Ch. 13
+PREPARED: 2026-12-18
+PUBLIC REPO: agencies are named at office level; individual staff names and personal contact details are not used.
+WHY EMAIL: The MDA Requests for Data from MDA page (https://www.mda.state.mn.us/home/requests-data-mda, archived August 2026) says to fill out and submit the data request form in writing, either via email or U.S. Mail, and directs requests to MDA's Data Practices Manager/DPCO.
+SIGNATURE: Gmail appends the account signature automatically, so no typed signature is included in the draft body.
+BACKGROUND: First request to this agency. No earlier SprayMap request to this agency was found in data/records_requests.json or the spraymapca mailbox.
+
+--- body ---
+
+Dear Minnesota Department of Agriculture records staff,
+
+We run spraymapca.org, a public, noncommercial map of reported pesticide and herbicide applications and nearby water-quality monitoring, expanding from California nationwide so residents can see public-land, roadside and municipal herbicide use in one place.
+
+Under the Minnesota Government Data Practices Act (Minn. Stat. Chapter 13), please provide the following records held by the Minnesota Department of Agriculture concerning pesticide and herbicide applications and pesticide regulation statewide, for January 1, 2020 to the present:
+   1. Pesticide and herbicide inspection, investigation and application records, including records of applications by commercial and noncommercial applicators and public agencies, showing date, location (site, road, right-of-way or field, with county, address or legal description where recorded), product name and EPA registration number, amount applied, area treated, target pest or vegetation, application method, and the applicator or business;
+   2. Records of right-of-way, roadside, aquatic, turf and ornamental, and forestry pesticide applications by licensed applicators that MDA holds, including inspection reports of such applications;
+   3. Records of noxious weed, invasive species or other herbicide applications by MDA or its cooperators, including treatment locations;
+   4. Any database extracts, summaries or compilations MDA maintains of the records above, statewide.
+If no such records exist for a given category or period, a short statement saying so fully answers that part. Electronic copies in CSV or Excel, GIS files (shapefile or GeoJSON) where maintained, or PDF are preferred.
+
+This request serves the public interest in transparency and is not for commercial use. We request a waiver or reduction of any fees on that basis, and ask that you advise us of any direct-cost fees before they exceed $25.
+
+Thank you for your time and assistance.

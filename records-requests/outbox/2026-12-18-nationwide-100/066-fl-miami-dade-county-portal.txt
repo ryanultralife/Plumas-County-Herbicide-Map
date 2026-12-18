@@ -1,0 +1,31 @@
+STATUS: PREPARED FOR PORTAL SUBMISSION — not yet submitted
+TO: Miami-Dade County, via the Miami-Dade County Public Records System (GovQA portal)
+PORTAL: https://miamidadecounty.govqa.us/WEBAPP/_rs/supporthome.aspx
+SUBJECT: Florida Public Records Act request (Fla. Stat. Ch. 119) - parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, 2020-present (Miami-Dade County)
+TRACKER ROW: miami-dade-county-fl-herbicide
+CHANNEL: GovQA portal
+LAW: Florida Public Records Act, Fla. Stat. Ch. 119
+PREPARED: 2026-12-18
+PUBLIC REPO: agencies are named at office level; individual staff names and personal contact details are not used.
+WHY PORTAL: The Miami-Dade County Request Public Records page (https://www.miamidade.gov/global/publicrecords/search.page, viewed through its December 2026 archived copy because the live site returned HTTP 403 to automated fetches) says to submit public records requests and track them online, and links the Miami-Dade County Public Records System at https://miamidadecounty.govqa.us/WEBAPP/_rs/supporthome.aspx.
+BACKGROUND: First request to this agency. No earlier SprayMap request to this agency was found in data/records_requests.json or the spraymapca mailbox.
+
+--- body ---
+
+Dear Miami-Dade County public records staff,
+
+We run spraymapca.org, a public, noncommercial map of reported pesticide and herbicide applications and nearby water-quality monitoring, expanding from California nationwide so residents can see public-land, roadside and municipal herbicide use in one place.
+
+Under the Florida Public Records Act (Chapter 119, Florida Statutes), please provide the following records held by Miami-Dade County concerning pesticide and herbicide application by County crews or contractors on property owned, leased or maintained by Miami-Dade County, including parks, medians, drainage channels, ditches and street rights-of-way, for January 1, 2020 to the present:
+   1. Pesticide and herbicide application records or spray logs for parks and recreation areas, including turf, sports fields, playgrounds, trails, natural areas and landscaped beds: date, location (park or site name, with address where recorded), product name and EPA registration number, amount applied, area treated, target pest or vegetation, application method, and the applicator (government crew or contractor);
+   2. Pesticide and herbicide application records or spray logs for public works, streets, rights-of-way, medians, sidewalks, drainage channels, ditches, canals and stormwater facilities, with the same details;
+   3. The County's integrated pest management (IPM) or vegetation management policy, plan or program description covering pesticide and herbicide use on its property, and any annual IPM or pesticide use reports prepared under it;
+   4. Contracts, task orders or work orders for pesticide or herbicide application on County property, including contractor-submitted application reports where held by the County.
+
+If no herbicide or pesticide was applied, or no such records exist, for a given area or period, a short statement saying so fully answers that part. Electronic copies in CSV or Excel, GIS files (shapefile or GeoJSON) where maintained, or PDF are preferred.
+
+This request serves the public interest in transparency and is not for commercial use. We request a waiver or reduction of any fees on that basis, and ask that you advise us of any direct-cost fees before they exceed $25. Please acknowledge this request and respond within a reasonable time, as provided by Chapter 119, Florida Statutes.
+
+Thank you,
+SprayMap California
+spraymapca@gmail.com · spraymapca.org

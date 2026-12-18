@@ -1,0 +1,31 @@
+STATUS: PREPARED FOR PORTAL SUBMISSION — not yet submitted
+TO: Hennepin County, Compliance (Data Practices), via the Hennepin County data request portal (GovQA)
+PORTAL: https://hennepincountymn.govqa.us/WEBAPP/_rs/supporthome.aspx
+SUBJECT: Minnesota Government Data Practices Act request (Minn. Stat. Chapter 13) - county road, right-of-way, park and facility pesticide and herbicide application records, IPM policy and contracts, 2020-present (Hennepin County)
+TRACKER ROW: hennepin-county-herbicide
+CHANNEL: GovQA portal
+LAW: Minnesota Government Data Practices Act (MGDPA), Minn. Stat. Ch. 13
+PREPARED: 2026-12-18
+PUBLIC REPO: agencies are named at office level; individual staff names and personal contact details are not used.
+WHY PORTAL: The Hennepin County Data practices requests page (https://www.hennepincounty.gov/government/about/research-data/data-requests/data-practices-requests) says to request data using Hennepin County's online data request portal, linked to https://hennepincountymn.govqa.us/WEBAPP/_rs/supporthome.aspx.
+BACKGROUND: First request to this agency. No earlier SprayMap request to this agency was found in data/records_requests.json or the spraymapca mailbox.
+
+--- body ---
+
+Dear Hennepin County records staff,
+
+We run spraymapca.org, a public, noncommercial map of reported pesticide and herbicide applications and nearby water-quality monitoring, expanding from California nationwide so residents can see public-land, roadside and municipal herbicide use in one place.
+
+Under the Minnesota Government Data Practices Act (Minn. Stat. Chapter 13), please provide the following records held by Hennepin County concerning pesticide and herbicide application by County crews or contractors on property owned or maintained by the County, including county roads and rights-of-way, ditches, drainage facilities, parks and County facilities, for January 1, 2020 to the present:
+   1. Pesticide and herbicide application records or spray logs for county roads, rights-of-way, shoulders, medians, ditches and drainage facilities: date, location (road name, segment or milepoint where recorded), product name and EPA registration number, amount applied, area or length treated, target pest or vegetation, application method, and the applicator (County crew or contractor);
+   2. Pesticide and herbicide application records or spray logs for County parks, trails, natural areas, grounds and facilities, with the same details;
+   3. The County's integrated pest management (IPM), integrated vegetation management or noxious weed control policy, plan or program description covering pesticide and herbicide use, and any annual IPM, weed control or pesticide use reports prepared under it;
+   4. Contracts, task orders or work orders for pesticide or herbicide application on County property, including contractor-submitted application reports where held by the County;
+   5. Any GIS layers, maps or inventories of treated areas maintained by the County.
+If no herbicide or pesticide was applied, or no such records exist, for a given area or period, a short statement saying so fully answers that part. Electronic copies in CSV or Excel, GIS files (shapefile or GeoJSON) where maintained, or PDF are preferred.
+
+This request serves the public interest in transparency and is not for commercial use. We request a waiver or reduction of any fees on that basis, and ask that you advise us of any direct-cost fees before they exceed $25.
+
+Thank you,
+SprayMap California
+spraymapca@gmail.com · spraymapca.org
