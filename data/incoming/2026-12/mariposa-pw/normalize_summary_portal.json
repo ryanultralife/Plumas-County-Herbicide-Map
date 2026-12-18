@@ -1,0 +1,20 @@
+{
+  "agency": "Mariposa County Public Works",
+  "request_id": "CPRA #26-1697 (2026-12-18 portal batch)",
+  "classification": "reference_or_monitoring_only",
+  "loaded": false,
+  "files_total": 24,
+  "daily_inspection_reports_2026_01": 8,
+  "pca_recommendation_lines": 17,
+  "planned_road_rows_2020_2024": 761,
+  "owner_control_files_withheld": 3,
+  "note": "The 8 Jan 2026 DOCX daily inspection reports document road-by-road roadside weed abatement by Central Sierra Enterprise (Jan 14-27, 2026) but contain no product names or quantities; they pair as route context with the Jan 2026 MSPUR already in mariposa-monthly-summary-2026-01.csv (which has product totals but no road breakdown). Neither alone yields dated per-road product quantities for public.applications.",
+  "location_precision": "county_road_names_without_per_road_quantities",
+  "confidence": "medium",
+  "privacy_withheld": [
+    "3 Owner Control (no-spray) lists (2020, 2023, 2024) \u2014 private landowner names, street addresses, phones, APNs",
+    "Inspector names and contractor crew/sprayer/driver/laborer names from Jan 2026 DOCX daily reports",
+    "PCA/QAL license numbers, staff names, emails, phones, and business street addresses from PCA recommendations",
+    "Owner Control notes and APNs from road list spreadsheets"
+  ]
+}

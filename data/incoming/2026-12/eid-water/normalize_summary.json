@@ -1,0 +1,41 @@
+{
+  "agency": "El Dorado Irrigation District (EID)",
+  "request_id": "PRR-2026-272",
+  "classification": "reference_or_monitoring_only",
+  "loaded": false,
+  "files_total": 10,
+  "lab_reports": 9,
+  "correspondence_files": 1,
+  "wtp_sites": [
+    "EDHWTP",
+    "R1WTP",
+    "RAWTP"
+  ],
+  "sample_dates": [
+    "2022-05-03",
+    "2022-05-10",
+    "2022-05-17",
+    "2025-05-06",
+    "2025-05-15",
+    "2025-08-05",
+    "2025-08-12"
+  ],
+  "methods_parsed": {
+    "EPA 504.1": 18,
+    "EPA 505": 108,
+    "EPA 515.4": 81,
+    "EPA 525.3": 135,
+    "EPA 547": 9,
+    "EPA 548.1": 9,
+    "EPA 549.2": 9
+  },
+  "soc_analyte_rows_total": 369,
+  "soc_detects_total": 0,
+  "soc_detects": [],
+  "location_precision": "water_treatment_plant_intake",
+  "confidence": "high",
+  "privacy_withheld": [
+    "BSK lab Report To and Sampled By staff names",
+    "All email addresses, phone numbers, and staff names from the June 2026 USFS/EID board meeting invitation email"
+  ]
+}

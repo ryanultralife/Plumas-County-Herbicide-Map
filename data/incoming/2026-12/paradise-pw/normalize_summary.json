@@ -1,0 +1,23 @@
+{
+  "agency": "Town of Paradise Public Works",
+  "request_id": "CPRA #26-923",
+  "permit_no_observed": "0407053",
+  "county": "Butte",
+  "classification": "needs_transcription",
+  "loaded": false,
+  "files_total": 14,
+  "scanned_packets_needing_transcription": 11,
+  "scanned_pages_needing_transcription": 471,
+  "priority_2026_packet": "0092_001.pdf (34 pages, image-only)",
+  "fall_2026_contractor_mspur_rows": 7,
+  "no_spray_files_withheld": 2,
+  "pur_overlap_note": "2020-2025 MSPUR monthly summaries overlap CDPR PUR 2020-2025 (Butte County, Permit 0407053), though the handwritten daily Activity Sheets add road-level locations. 0092_001.pdf (34p) and Spray report for Fall 2026.pdf (2p, transcribed) cover 2026, which is net-new vs PUR.",
+  "location_precision": "county_level_for_mspur; road_level_in_untranscribed_handwritten_activity_sheets",
+  "confidence": "high_for_fall_2026_mspur",
+  "privacy_withheld": [
+    "No Spray Zones.pdf (12 pages of private resident street addresses)",
+    "Town of Paradise No Spray Map.pdf",
+    "Individual contractor operator name, street address, phone, and license # on Spray report for Fall 2026.pdf",
+    "Staff names on handwritten PW Activity Sheets"
+  ]
+}

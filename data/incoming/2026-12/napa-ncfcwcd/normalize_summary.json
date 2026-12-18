@@ -1,0 +1,31 @@
+{
+  "agency": "Napa County Flood Control and Water Conservation District (NCFCWCD)",
+  "request_id": "CPRA #26-2007",
+  "permit": "Statewide General NPDES Permit CAG990005 (Water Quality Order 2013-0002-DWQ)",
+  "classification": "loadable_applications",
+  "loaded": false,
+  "files_total": 11,
+  "annual_reports": 7,
+  "years_covered": "2020-2026",
+  "application_rows_total": 356,
+  "application_rows_by_year": {
+    "2020": 39,
+    "2021": 47,
+    "2022": 49,
+    "2023": 17,
+    "2024": 59,
+    "2025": 64,
+    "2026": 81
+  },
+  "herbicide_rows_total": 286,
+  "adjuvant_rows_total": 69,
+  "receiving_water_rows": 42,
+  "pur_overlap_note": "2026 rows (81 rows) are 100% net-new (not in CDPR PUR 2020-2025). 2020-2025 rows provide named-waterbody precision lacking in non-ag PUR county summaries; check for county-total overlap before loading 2020-2025 alongside PUR.",
+  "location_precision": "named_waterbody_and_reach",
+  "confidence": "high",
+  "privacy_withheld": [
+    "staff names",
+    "contact emails and phone numbers",
+    "laboratory Attn lines and street addresses"
+  ]
+}
