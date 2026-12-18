@@ -27,7 +27,9 @@ a{color:#58a6ff}
 .wrap{max-width:1180px;margin:0 auto;padding:20px 16px 48px}
 header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
 .brand{display:inline-block;background:#12351f;color:#3fb950;border:1px solid #238636;border-radius:6px;padding:4px 12px;font-weight:700;letter-spacing:.06em;font-size:13px;text-decoration:none}
-.top nav a{margin-left:14px;text-decoration:none;font-size:14px}
+.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.top nav a{margin-left:0;text-decoration:none;font-size:14px}
+.state-switch-btn{border:1px solid #30363d;border-radius:8px;background:#111a2b;color:#e6edf3;padding:7px 10px;font:700 13px/1.2 inherit;cursor:pointer}
 h1{font-size:34px;margin:0 0 4px}
 .sub{color:#9da7b3;margin:0 0 18px}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start}
@@ -59,8 +61,10 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 .card .t strong{display:block;font-size:17px}
 .card .t span{font-size:13px;color:#9da7b3}
 </style>
+<script src="/js/us-states.js"></script>
+<script src="/js/state-switcher.js"></script>
 </head><body><div class="wrap">
-<header class="top"><a class="brand" href="/">SPRAYMAP</a><nav><a href="/states/">All state maps</a><a href="/">Live map</a><a href="https://x.com/SprayMap">@SprayMap on X</a></nav></header>
+<header class="top"><a class="brand" href="/?state=ca">SPRAYMAP</a><nav><button type="button" class="state-switch-btn" data-state-switcher="open">Switch state</button><a href="/states/">All state maps</a><a href="/?state=ca">Live map</a><a href="https://x.com/SprayMap">@SprayMap on X</a></nav></header>
 <h1>Michigan</h1><p class="sub">Public herbicide &amp; pesticide spray map, built from public records</p>
 <div class="layout">
 <figure class="map"><a href="/states/maps/mi.png"><img src="/states/maps/mi.png" width="1540" height="946" alt="Michigan public herbicide and pesticide spray map by SprayMap"></a></figure>
@@ -68,9 +72,9 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 <div class="stat"><div class="k" style="color:#e3b341">USGS glyphosate (2013–2019 high est.)</div><div class="v">36.67M lbs</div><div class="n">Across 83 counties</div></div>
 <div class="stat"><div class="k" style="color:#3fb950">USFS national forests (FY2020–2027)</div><div class="v">2,205 chemical treatments</div><div class="n">7.0K acres reported</div></div>
 <div class="top3"><h2>Top counties by glyphosate (2013–2019)</h2><ol><li><span>Sanilac County</span><span>2.34M lbs</span></li><li><span>Huron County</span><span>2.11M lbs</span></li><li><span>Saginaw County</span><span>1.98M lbs</span></li></ol></div>
-<div class="actions"><a class="btn primary" href="/">Explore the live SprayMap map</a><a class="btn secondary" href="https://x.com/SprayMap">Follow @SprayMap on X</a><a class="btn secondary" href="/states/">See all state maps</a></div>
+<div class="actions"><a class="btn primary" href="/?state=ca">Explore the live SprayMap map</a><a class="btn secondary" href="https://x.com/SprayMap">Follow @SprayMap on X</a><a class="btn secondary" href="/states/">See all state maps</a></div>
 <p class="sources">Sources: USGS PNSP (2013–2019) | USFS FACTS (FY2020–2027) | Verified public records via spraymapca.org</p>
 <p class="note">USGS figures are estimated agricultural glyphosate use by county (high estimate), summed 2013–2019. Other counts are public records of treatments, notices or applications from the agencies named.</p>
 </aside></div>
-<footer>SprayMap maps public herbicide and pesticide records. <a href="/">Explore the live map</a> &middot; <a href="/states/">All state maps</a> &middot; <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
+<footer>SprayMap maps public herbicide and pesticide records. <a href="/?state=ca">Explore the live map</a> &middot; <a href="/states/">All state maps</a> &middot; <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
 </div></body></html>
