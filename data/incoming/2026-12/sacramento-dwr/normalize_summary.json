@@ -1,0 +1,36 @@
+{
+  "agency": "Sacramento County Department of Water Resources",
+  "request_id": "#26-8902",
+  "county": "Sacramento",
+  "loaded": false,
+  "total_pdfs": 70,
+  "mspur_rows_extracted": 193,
+  "mspur_rows_by_year": {
+    "2020": 14,
+    "2022": 5,
+    "2023": 42,
+    "2024": 46,
+    "2025": 45,
+    "2026": 41
+  },
+  "unparsed_mspur_pdfs": [],
+  "files_by_classification": {
+    "needs_transcription": 15,
+    "reference_or_monitoring_only": 10,
+    "summary_only_or_pur_duplicate": 45
+  },
+  "files_by_doc_type": {
+    "apap_annual_report": 6,
+    "aquatic_noi": 1,
+    "aquatic_noi_scan": 1,
+    "aquatic_pesticide_application_plan": 2,
+    "daily_spray_log_scan": 11,
+    "monthly_summary_mspur": 45,
+    "monthly_summary_mspur_scan": 4
+  },
+  "classification_overall": "summary_only_or_pur_duplicate (45 text MSPURs) + reference_or_monitoring_only (10 APAP/Annual Reports/NOIs) + needs_transcription (11 scanned North/South spray logs totaling 269 pages + 4 scanned MSPURs)",
+  "privacy_redactions": [
+    "Operator street address and phone number stripped from all MSPUR rows",
+    "No staff names, emails, or signatures extracted from APAP/annual reports"
+  ]
+}

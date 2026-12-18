@@ -1,0 +1,26 @@
+{
+  "agency": "Ventura County Public Works Agency (Roads & Transportation)",
+  "request_id": "#26-5484",
+  "county": "Ventura",
+  "loaded": false,
+  "total_files": 13,
+  "activity_p414_pesticide_rows": 1340,
+  "activity_p414_rows_by_year": {
+    "2020": 251,
+    "2021": 188,
+    "2022": 143,
+    "2023": 171,
+    "2024": 201,
+    "2025": 161,
+    "2026": 225
+  },
+  "activity_p414_2026_post_pur_rows": 225,
+  "roundup_annual_summary_rows": 7,
+  "road_worksheet_segment_rows": 439,
+  "monthly_pur_scanned_pdfs_pages": 238,
+  "classification_overall": "summary_only_or_pur_duplicate (2020-2025 P414 & monthly PURs + Roundup summary) + loadable_applications_after_geocoding (2026 P414 confirmed dated pesticide rows lack PLSS/lat-lon coordinates)",
+  "privacy_redactions": [
+    "All 1,413 labor rows (employee names and employee IDs) completely excluded from Activity P414 extraction",
+    "Equipment IDs and internal labor/unit cost columns excluded"
+  ]
+}

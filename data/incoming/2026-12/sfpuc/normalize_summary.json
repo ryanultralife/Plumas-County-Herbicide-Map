@@ -1,0 +1,15 @@
+{
+  "agency": "San Francisco Public Utilities Commission (SFPUC / Hetch Hetchy Water & Power)",
+  "request_id": "#26-12220",
+  "issuing_county": "Tuolumne",
+  "loaded": false,
+  "total_pdfs": 2,
+  "permit_site_rows": 4,
+  "duplicate_of_tuolumne_oin_csv_rows": 4,
+  "contains_application_records": false,
+  "classification_overall": "reference_or_monitoring_only",
+  "overlap_note": "Both PDFs are Tuolumne County OIN permits (55-24-5535403 and 55-25-5535403) for CITY & COUNTY SAN FRANCISCO, duplicating Permit #5535403 rows already normalized in data/incoming/2026-12/tuolumne/tuolumne-oin-permit-sites.csv. No pesticide application records are included.",
+  "privacy_redactions": [
+    "Site street address, office addresses, phone/fax numbers, and signatures stripped"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "agency": "San Bernardino County Public Works / Flood Control District",
+  "request_id": "#26-36639",
+  "county": "San Bernardino",
+  "loaded": false,
+  "top_level_files": 13,
+  "apap_appendix_a_rows_extracted": 771,
+  "apap_rows_by_year": {
+    "2020": 82,
+    "2021": 59,
+    "2022": 95,
+    "2023": 165,
+    "2024": 180,
+    "2025": 190
+  },
+  "flood_ops_and_zone1_zips_identical": true,
+  "classification_overall": "reference_or_monitoring_only (APAP Annual Reports 2020-2025 & MOUs/permits; aquatic applications overlap CDPR PUR 2020-2025 and lack PLSS coordinates) + needs_transcription (7 scanned 2020-2026 Flood Ops PDFs + 2 scanned Herbicide Application PDFs)",
+  "privacy_redactions": [
+    "Search Criteria sheets and staff emails already stripped in sibling san-bernardino/ normalization",
+    "No staff names, signatures, or personal contact details extracted from APAP reports or MOUs"
+  ]
+}

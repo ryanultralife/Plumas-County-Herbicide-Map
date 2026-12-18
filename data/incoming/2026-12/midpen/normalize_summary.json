@@ -1,0 +1,27 @@
+{
+  "agency": "Midpeninsula Regional Open Space District",
+  "batch": "First Batch (2026-12-15)",
+  "counties": [
+    "San Mateo",
+    "Santa Clara"
+  ],
+  "loaded": false,
+  "total_mspur_pdfs": 16,
+  "rows_extracted": 19,
+  "nonzero_product_rows": 11,
+  "zero_use_report_rows": 8,
+  "rows_by_year": {
+    "2023": 2,
+    "2025": 1,
+    "2026": 16
+  },
+  "rows_by_county": {
+    "San Mateo": 9,
+    "Santa Clara": 10
+  },
+  "classification_overall": "summary_only_or_pur_duplicate",
+  "privacy_redactions": [
+    "Operator street address and phone number stripped from all MSPUR rows",
+    "PRA request correspondence PDF excluded from tabular output"
+  ]
+}
