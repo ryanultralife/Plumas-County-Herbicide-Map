@@ -20,6 +20,8 @@
 <meta name="twitter:image:alt" content="Oregon public herbicide and pesticide spray map by SprayMap">
 <meta name="theme-color" content="#0b1220">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232E5E3A'/%3E%3Ccircle cx='16' cy='14' r='6' fill='%23ff5a1f'/%3E%3Crect x='14.5' y='19' width='3' height='8' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
+<script src="/js/us-states.js"></script>
+<script src="/js/state-switcher.js"></script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0b1220;color:#e6edf3;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
@@ -58,11 +60,16 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 .card .t{padding:10px 12px}
 .card .t strong{display:block;font-size:17px}
 .card .t span{font-size:13px;color:#9da7b3}
+.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.states-gallery-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 16px}
+.states-gallery-tools input{flex:1 1 220px;min-width:180px;font:15px inherit;padding:10px 12px;border-radius:8px;border:1px solid #30363d;background:#111a2b;color:#e6edf3}
 </style>
 </head><body><div class="wrap">
-<header class="top"><a class="brand" href="/">SPRAYMAP</a><nav><a href="/">Live map</a><a href="https://x.com/SprayMap">@SprayMap on X</a></nav></header>
-<h1>State spray maps</h1><p class="sub">Localized herbicide &amp; pesticide spray maps for 49 US states built from public records (plus California on the <a href="/">live interactive map</a> — all 50 states covered).</p>
+<header class="top"><a class="brand" href="/?state=ca">SPRAYMAP</a><nav><button type="button" class="state-switch-btn" data-state-switcher="open">Switch state</button><a href="/?state=ca">Live map</a><a href="https://x.com/SprayMap">@SprayMap on X</a></nav></header>
+<h1>State spray maps</h1><p class="sub">Localized herbicide &amp; pesticide spray maps for all 50 US states. California is the live interactive map; every other state has its own public-records page.</p>
+<div class="states-gallery-tools"><input id="statesGallerySearch" type="search" placeholder="Find a state" aria-label="Find a state" autocomplete="off"></div>
 <div class="grid">
+<a class="card" href="/?state=ca"><img src="/og.png" width="1200" height="630" loading="lazy" alt="California live pesticide spray map"><div class="t"><strong>California</strong><span>Live interactive map of reported applications</span></div></a>
 <a class="card" href="/states/alabama/"><img src="/states/maps/al.png" width="1540" height="946" loading="lazy" alt="Alabama public herbicide and pesticide spray map"><div class="t"><strong>Alabama</strong><span>USGS glyphosate 2013–2019: 16.30M lbs</span></div></a>
 <a class="card" href="/states/alaska/"><img src="/states/maps/ak.png" width="1540" height="946" loading="lazy" alt="Alaska public herbicide and pesticide spray map"><div class="t"><strong>Alaska</strong><span>USFS FACTS FY2020–2027: 657 treatments</span></div></a>
 <a class="card" href="/states/arizona/"><img src="/states/maps/az.png" width="1540" height="946" loading="lazy" alt="Arizona public herbicide and pesticide spray map"><div class="t"><strong>Arizona</strong><span>USGS glyphosate 2013–2019: 4.11M lbs</span></div></a>
@@ -113,6 +120,6 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 <a class="card" href="/states/wisconsin/"><img src="/states/maps/wi.png" width="1540" height="946" loading="lazy" alt="Wisconsin public herbicide and pesticide spray map"><div class="t"><strong>Wisconsin</strong><span>USGS glyphosate 2013–2019: 41.70M lbs</span></div></a>
 <a class="card" href="/states/wyoming/"><img src="/states/maps/wy.png" width="1540" height="946" loading="lazy" alt="Wyoming public herbicide and pesticide spray map"><div class="t"><strong>Wyoming</strong><span>USGS glyphosate 2013–2019: 3.21M lbs</span></div></a>
 </div>
-<div class="actions" style="max-width:340px"><a class="btn primary" href="/">Explore the live SprayMap map</a><a class="btn secondary" href="https://x.com/SprayMap">Follow @SprayMap on X</a></div>
-<footer>SprayMap maps public herbicide and pesticide records. <a href="/">Explore the live map</a> &middot; <a href="/states/">All state maps</a> &middot; <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
+<div class="actions" style="max-width:340px"><a class="btn primary" href="/?state=ca">Explore the live SprayMap map</a><a class="btn secondary" href="https://x.com/SprayMap">Follow @SprayMap on X</a></div>
+<footer>SprayMap maps public herbicide and pesticide records. <a href="/?state=ca">Explore the live map</a> &middot; <a href="/states/">All state maps</a> &middot; <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
 </div></body></html>
