@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "about": "One row per data load that changed what the public site shows, newest first. Feeds the 'new data' bubble on the map (index.html loadIngestLog). Append with build/log_ingest.py after every load; 'date' is the day the data went live on the site. Numbers come from the load itself or the records-request tracker, never estimates. Started 2026-09-23 with that week's loads only; earlier loads are in git history and data/records_requests.json.",
   "kinds": {
     "applications": "New pesticide-use rows on the map",
@@ -8,6 +8,17 @@
     "fix": "A correction or filled-in field on rows already on the map"
   },
   "loads": [
+    {
+      "date": "2026-12-18",
+      "counties": [
+        "Marin",
+        "Yolo"
+      ],
+      "kind": "names",
+      "source": "Marin County Agricultural Commissioner permit roster and Yolo County Department of Agriculture restricted-material permit conditions roster (records replies, Dec 2026)",
+      "summary": "Operator names for 634 more operator IDs (186 Marin, 448 Yolo) from the privacy-scrubbed business and agency rosters, matched on the permit number within each county's own rows; 56 existing Yolo names were refreshed from Yolo's own roster, and 15 six-digit-permit operator IDs in Yolo were matched on the 10-character owner ID after checking the format. Individual operators were left out of both rosters before loading. Mapped Marin applications with a named operator went from 3 to 2,766 of 3,019; mapped Yolo applications from 220,061 to 258,491 of 269,353.",
+      "rows": 634
+    },
     {
       "date": "2026-12-16",
       "counties": [
