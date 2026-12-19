@@ -4165,11 +4165,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-12-18",
-      "status": "awaiting_us",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "No routine application records: WSDA replied 2026-12-18 that it does not collect routine application records from applicators. It holds application records only in drift-complaint case files, which would need a manual search through its records portal, and it does not waive copying fees.",
       "effect": null,
-      "notes": "[western-wave-1 2026-12-18] New Washington public records request drafted and sent by email. Official channel: email to Public Disclosure office. The WSDA Public Disclosure page (https://agr.wa.gov/Contact-Us/Public-Disclosure) lists the online Public Records Request Center (https://washingtonagr.mycusthelp.com/WEBAPP/_rs/supporthome.aspx) and says requests may also be made by email to the WSDA public disclosure office. Sent 2026-12-18 (about 11:58 AM PT) by email from the spraymapca inbox (Gmail draft r-3930769691294937209). Copy: records-requests/outbox/2026-12-18-western-wave-1/09-wa-wsda-pesticide-records.txt. Law cited: Washington Public Records Act, RCW Chapter 42.56. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: statewide pesticide/herbicide application and use records held by the agency, applicator records, agency and noxious weed herbicide logs, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md. [tracker 2026-12-18 afternoon] 2026-12-18 (about 11:58 AM PT): an automatic reply said the agency responds within five business days. About 12:13 PM PT WSDA replied that it does not collect routine application records from applicators, so it has no records for those items. Its compliance program holds application records only for alleged drift complaints, specific to the alleged application date, and searching every retained case file manually (retention 6 years) would take significant time. It does not waive copying fees. If we wish to proceed, it asked that the request be submitted through its Public Records Request Center linked from its Public Disclosure webpage, using an account created there. Whether to proceed with the manual-search portion through the portal is undecided. No reply drafted. Status sent -> awaiting_us."
+      "notes": "[western-wave-1 2026-12-18] New Washington public records request drafted and sent by email. Official channel: email to Public Disclosure office. The WSDA Public Disclosure page (https://agr.wa.gov/Contact-Us/Public-Disclosure) lists the online Public Records Request Center (https://washingtonagr.mycusthelp.com/WEBAPP/_rs/supporthome.aspx) and says requests may also be made by email to the WSDA public disclosure office. Sent 2026-12-18 (about 11:58 AM PT) by email from the spraymapca inbox (Gmail draft r-3930769691294937209). Copy: records-requests/outbox/2026-12-18-western-wave-1/09-wa-wsda-pesticide-records.txt. Law cited: Washington Public Records Act, RCW Chapter 42.56. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: statewide pesticide/herbicide application and use records held by the agency, applicator records, agency and noxious weed herbicide logs, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md. [tracker 2026-12-18 afternoon] 2026-12-18 (about 11:58 AM PT): an automatic reply said the agency responds within five business days. About 12:13 PM PT WSDA replied that it does not collect routine application records from applicators, so it has no records for those items. Its compliance program holds application records only for alleged drift complaints, specific to the alleged application date, and searching every retained case file manually (retention 6 years) would take significant time. It does not waive copying fees. If we wish to proceed, it asked that the request be submitted through its Public Records Request Center linked from its Public Disclosure webpage, using an account created there. Whether to proceed with the manual-search portion through the portal is undecided. No reply drafted. Status sent -> awaiting_us. [tracker 2026-12-18 evening] Closed without pursuing the portal search for drift-complaint case files: WSDA does not collect routine application records, the manual case-file search carries non-waived copying fees, and Washington routine spray records are covered by other sources (state forestry aerial spray records, federal data, and Washington cities, counties and WSDOT). Status awaiting_us -> refused (no routine records)."
     },
     {
       "id": "wa-dnr-forest-herbicide",
@@ -5107,7 +5107,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Maryland public records request drafted, not sent. Official channel: Email (MDA PIA representative). Email to the MDA PIA representative listed in the Maryland Attorney General's PIA Manual Appendix J and the MDA Staff Directory (individual staff address redacted). Unsent Gmail draft saved (Gmail draft ID r-5924715188636646323). Copy: records-requests/outbox/2026-12-18-nationwide-100/050-md-mda-pesticide-records.txt. Law cited: Maryland Public Information Act (PIA), Md. Code, Gen. Prov. § 4-101 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox."
+      "notes": "[nationwide-100 2026-12-18] New Maryland public records request drafted, not sent. Official channel: Email (MDA PIA representative). Email to the MDA PIA representative listed in the Maryland Attorney General's PIA Manual Appendix J and the MDA Staff Directory (individual staff address redacted). Unsent Gmail draft saved (Gmail draft ID r-5924715188636646323). Copy: records-requests/outbox/2026-12-18-nationwide-100/050-md-mda-pesticide-records.txt. Law cited: Maryland Public Information Act (PIA), Md. Code, Gen. Prov. § 4-101 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [tracker 2026-12-18 evening] Bounce verified in the spraymapca inbox: at about 12:45 PM PT on 2026-12-18 a delivery failure notice (550 5.7.1, message blocked; the recipient's server said the email address is not valid) was returned for the message sent to the Maryland MDA PIA representative (individual staff address redacted). The request was not delivered by email; a working records channel is still needed."
     },
     {
       "id": "mdot-sha-roadside",
@@ -5611,7 +5611,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Minnesota public records request drafted, not sent. Official channel: Email to the MDA Data Practices Manager/DPCO listed at https://www.mda.state.mn.us/home/requests-data-mda (individual staff address redacted; MDA accepts data request forms in writing by email or U.S. Mail). Unsent Gmail draft saved (Gmail draft ID r1959824458209820076). Copy: records-requests/outbox/2026-12-18-nationwide-100/090-mn-mda-pesticide-records.txt. Law cited: Minnesota Government Data Practices Act (MGDPA), Minn. Stat. Ch. 13. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: statewide pesticide inspection, use and applicator records, right-of-way and public agency herbicide applications, database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox."
+      "notes": "[nationwide-100 2026-12-18] New Minnesota public records request drafted, not sent. Official channel: Email to the MDA Data Practices Manager/DPCO listed at https://www.mda.state.mn.us/home/requests-data-mda (individual staff address redacted; MDA accepts data request forms in writing by email or U.S. Mail). Unsent Gmail draft saved (Gmail draft ID r1959824458209820076). Copy: records-requests/outbox/2026-12-18-nationwide-100/090-mn-mda-pesticide-records.txt. Law cited: Minnesota Government Data Practices Act (MGDPA), Minn. Stat. Ch. 13. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: statewide pesticide inspection, use and applicator records, right-of-way and public agency herbicide applications, database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [tracker 2026-12-18 evening] Bounce verified in the spraymapca spam folder: at about 12:46 PM PT on 2026-12-18 the Minnesota state mail postmaster returned an \"Undeliverable\" notice for the Minnesota MDA request sent at about 12:46 PM PT to the MDA Data Practices address (individual staff address redacted). The request was not delivered by email; a working records channel is still needed."
     },
     {
       "id": "mndot-roadside",
@@ -5858,12 +5858,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (Public Records)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New WI public records request drafted, not sent. Official channel: Email (DATCPPublicRecords@Wisconsin.gov). The DATCP Public Notice: Access to Records (https://datcp.wi.gov/Documents/DATCPPublicRecordsPolicy.pdf), provided pursuant to Wis. Stat. § 19.34, directs requests for access to public records to DATCP Public Records at its general office email address. Unsent Gmail draft saved (Gmail draft ID r5690596931563151851). Copy: records-requests/outbox/2026-12-18-nationwide-50state/001-wi-datcp-pesticide-records.txt. Law cited: Wisconsin Public Records Law, Wis. Stat. §§ 19.31–19.39. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New WI public records request drafted, not sent. Official channel: Email (DATCPPublicRecords@Wisconsin.gov). The DATCP Public Notice: Access to Records (https://datcp.wi.gov/Documents/DATCPPublicRecordsPolicy.pdf), provided pursuant to Wis. Stat. § 19.34, directs requests for access to public records to DATCP Public Records at its general office email address. Unsent Gmail draft saved (Gmail draft ID r5690596931563151851). Copy: records-requests/outbox/2026-12-18-nationwide-50state/001-wi-datcp-pesticide-records.txt. Law cited: Wisconsin Public Records Law, Wis. Stat. §§ 19.31–19.39. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "wi-wisdot-roadside",
@@ -5872,12 +5872,12 @@
       "program": "Roadside and right-of-way herbicide/pesticide application logs, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "Email (Open Records)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New WI public records request drafted, not sent. Official channel: Email (dotopenrecords@dot.wi.gov). The WisDOT Open Records page (https://wisconsindot.gov/Pages/about-wisdot/open-rec/default.aspx) says to submit a request for public records by email to the department's open records address (general office address). Unsent Gmail draft saved (Gmail draft ID r5099475048703062513). Copy: records-requests/outbox/2026-12-18-nationwide-50state/002-wi-wisdot-roadside.txt. Law cited: Wisconsin Public Records Law, Wis. Stat. §§ 19.31–19.39. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide/pesticide application logs, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New WI public records request drafted, not sent. Official channel: Email (dotopenrecords@dot.wi.gov). The WisDOT Open Records page (https://wisconsindot.gov/Pages/about-wisdot/open-rec/default.aspx) says to submit a request for public records by email to the department's open records address (general office address). Unsent Gmail draft saved (Gmail draft ID r5099475048703062513). Copy: records-requests/outbox/2026-12-18-nationwide-50state/002-wi-wisdot-roadside.txt. Law cited: Wisconsin Public Records Law, Wis. Stat. §§ 19.31–19.39. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide/pesticide application logs, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "milwaukee-wi-dpw-herbicide",
@@ -5886,12 +5886,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Email (Open Records)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New WI public records request drafted, not sent. Official channel: Email (DPWOpenrecords@milwaukee.gov). The City of Milwaukee Open Records page (https://city.milwaukee.gov/cityattorney/resources/open-records) says each City department maintains its own records and requests may be made by email, and recommends directing requests to the department most likely to hold them. The City's DNS Open Records Guide (https://city.milwaukee.gov/ImageLibrary/Groups/dnsAuthors/Administration/docs/DNSOpenRecordsGuide1.pdf) lists the Department of Public Works open records email (general office address) for DPW records. Unsent Gmail draft saved (Gmail draft ID r-7048830654777435529). Copy: records-requests/outbox/2026-12-18-nationwide-50state/003-wi-city-of-milwaukee-dpw-herbicide.txt. Law cited: Wisconsin Public Records Law, Wis. Stat. §§ 19.31–19.39. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New WI public records request drafted, not sent. Official channel: Email (DPWOpenrecords@milwaukee.gov). The City of Milwaukee Open Records page (https://city.milwaukee.gov/cityattorney/resources/open-records) says each City department maintains its own records and requests may be made by email, and recommends directing requests to the department most likely to hold them. The City's DNS Open Records Guide (https://city.milwaukee.gov/ImageLibrary/Groups/dnsAuthors/Administration/docs/DNSOpenRecordsGuide1.pdf) lists the Department of Public Works open records email (general office address) for DPW records. Unsent Gmail draft saved (Gmail draft ID r-7048830654777435529). Copy: records-requests/outbox/2026-12-18-nationwide-50state/003-wi-city-of-milwaukee-dpw-herbicide.txt. Law cited: Wisconsin Public Records Law, Wis. Stat. §§ 19.31–19.39. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "madison-wi-city-herbicide",
@@ -5928,12 +5928,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (FOIA)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (MDARD-FOIA@Michigan.gov). The MDARD Freedom of Information Act Process page (https://www.michigan.gov/mdard/about/foia) says FOIA requests can be submitted to MDARD online, via email, or by mail, and lists the MDARD FOIA email (general office address). MDARD notes that requests should include a name, phone number and mailing address. Unsent Gmail draft saved (Gmail draft ID r9099144325643365583). Copy: records-requests/outbox/2026-12-18-nationwide-50state/006-mi-mdard-pesticide-records.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (MDARD-FOIA@Michigan.gov). The MDARD Freedom of Information Act Process page (https://www.michigan.gov/mdard/about/foia) says FOIA requests can be submitted to MDARD online, via email, or by mail, and lists the MDARD FOIA email (general office address). MDARD notes that requests should include a name, phone number and mailing address. Unsent Gmail draft saved (Gmail draft ID r9099144325643365583). Copy: records-requests/outbox/2026-12-18-nationwide-50state/006-mi-mdard-pesticide-records.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "mi-mdot-roadside",
@@ -5942,12 +5942,12 @@
       "program": "Roadside and right-of-way herbicide/pesticide application logs, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "Email (FOIA)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (MDOT-FOIA@Michigan.gov). The MDOT Freedom of Information Act page (https://www.michigan.gov/mdot/foia) says FOIA requests to MDOT may be submitted by email or mail and lists the MDOT FOIA email in the Office of Communications (general office address). MDOT notes that requests should include a name, phone number and mailing address. Unsent Gmail draft saved (Gmail draft ID r2411241584339198273). Copy: records-requests/outbox/2026-12-18-nationwide-50state/007-mi-mdot-roadside.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide/pesticide application logs, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (MDOT-FOIA@Michigan.gov). The MDOT Freedom of Information Act page (https://www.michigan.gov/mdot/foia) says FOIA requests to MDOT may be submitted by email or mail and lists the MDOT FOIA email in the Office of Communications (general office address). MDOT notes that requests should include a name, phone number and mailing address. Unsent Gmail draft saved (Gmail draft ID r2411241584339198273). Copy: records-requests/outbox/2026-12-18-nationwide-50state/007-mi-mdot-roadside.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide/pesticide application logs, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "detroit-mi-city-herbicide",
@@ -5956,12 +5956,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Email (FOIA Division)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (FOIA@detroitmi.gov). The City of Detroit Non-Police Freedom of Information Act Request page (https://detroitmi.gov/departments/law-department/submit-foia-request/non-police-freedom-information-act-request) lists email submission to the Law Department FOIA Division at its general FOIA office address, as an alternative to its online form. Unsent Gmail draft saved (Gmail draft ID r-4325806258329101931). Copy: records-requests/outbox/2026-12-18-nationwide-50state/008-mi-city-of-detroit-herbicide.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (FOIA@detroitmi.gov). The City of Detroit Non-Police Freedom of Information Act Request page (https://detroitmi.gov/departments/law-department/submit-foia-request/non-police-freedom-information-act-request) lists email submission to the Law Department FOIA Division at its general FOIA office address, as an alternative to its online form. Unsent Gmail draft saved (Gmail draft ID r-4325806258329101931). Copy: records-requests/outbox/2026-12-18-nationwide-50state/008-mi-city-of-detroit-herbicide.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "grand-rapids-mi-city-herbicide",
@@ -5970,12 +5970,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Email (City Attorney's Office (FOIA))",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (foiareq@grcity.us). The City of Grand Rapids Freedom of Information Act Request page (https://www.grandrapidsmi.gov/departments/attorneys-office/freedom-of-information-act-request/) lists the City Attorney's Office FOIA email (general office address) for City records requests. Unsent Gmail draft saved (Gmail draft ID r7873564358817572537). Copy: records-requests/outbox/2026-12-18-nationwide-50state/009-mi-city-of-grand-rapids-herbicide.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (foiareq@grcity.us). The City of Grand Rapids Freedom of Information Act Request page (https://www.grandrapidsmi.gov/departments/attorneys-office/freedom-of-information-act-request/) lists the City Attorney's Office FOIA email (general office address) for City records requests. Unsent Gmail draft saved (Gmail draft ID r7873564358817572537). Copy: records-requests/outbox/2026-12-18-nationwide-50state/009-mi-city-of-grand-rapids-herbicide.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "oh-oda-pesticide-records",
@@ -5984,12 +5984,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (Office of Chief Legal Counsel (Public Records))",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New OH public records request drafted, not sent. Official channel: Email (AGRpublicrecords@agri.ohio.gov). The Ohio Department of Agriculture Public Records page (https://agri.ohio.gov/divisions/dairy/Public-Records-Site-Area) says a public records request form or a writing detailing the request can be submitted via email to the ODA public records address (general office address). Unsent Gmail draft saved (Gmail draft ID r-2305302671573317394). Copy: records-requests/outbox/2026-12-18-nationwide-50state/010-oh-oda-pesticide-records.txt. Law cited: Ohio Public Records Act, Ohio Rev. Code § 149.43. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New OH public records request drafted, not sent. Official channel: Email (AGRpublicrecords@agri.ohio.gov). The Ohio Department of Agriculture Public Records page (https://agri.ohio.gov/divisions/dairy/Public-Records-Site-Area) says a public records request form or a writing detailing the request can be submitted via email to the ODA public records address (general office address). Unsent Gmail draft saved (Gmail draft ID r-2305302671573317394). Copy: records-requests/outbox/2026-12-18-nationwide-50state/010-oh-oda-pesticide-records.txt. Law cited: Ohio Public Records Act, Ohio Rev. Code § 149.43. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "oh-odot-roadside",
@@ -6068,12 +6068,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Email (Office of Corporation Counsel (Public Access))",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New IN public records request drafted, not sent. Official channel: Email (pac@indy.gov). The indy.gov Request a Public Record page (https://www.indy.gov/activity/request-a-public-record) explains how to request city-county records and lists the Office of Corporation Counsel contact email (general office address) under \"Get In Touch\". Written requests are accepted. Unsent Gmail draft saved (Gmail draft ID r-908600462837205193). Copy: records-requests/outbox/2026-12-18-nationwide-50state/016-in-city-of-indianapolis-herbicide.txt. Law cited: Indiana Access to Public Records Act, Ind. Code § 5-14-3. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New IN public records request drafted, not sent. Official channel: Email (pac@indy.gov). The indy.gov Request a Public Record page (https://www.indy.gov/activity/request-a-public-record) explains how to request city-county records and lists the Office of Corporation Counsel contact email (general office address) under \"Get In Touch\". Written requests are accepted. Unsent Gmail draft saved (Gmail draft ID r-908600462837205193). Copy: records-requests/outbox/2026-12-18-nationwide-50state/016-in-city-of-indianapolis-herbicide.txt. Law cited: Indiana Access to Public Records Act, Ind. Code § 5-14-3. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "fort-wayne-in-city-herbicide",
@@ -6096,12 +6096,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (Pesticide Bureau)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New IA public records request drafted, not sent. Official channel: Email (pesticides@iowaagriculture.gov). The IDALS Pesticide Bureau page (https://iowaagriculture.gov/pesticide-bureau) lists the Pesticide Bureau email (general office address) for questions. IDALS does not publish a separate records email or portal; Iowa Code Chapter 22 permits requests to be made electronically to the lawful custodian, so the request is addressed to the Pesticide Bureau with a request to forward it to the Department's records custodian if appropriate. Unsent Gmail draft saved (Gmail draft ID r3233350658432408280). Copy: records-requests/outbox/2026-12-18-nationwide-50state/018-ia-idals-pesticide-records.txt. Law cited: Iowa Open Records Law, Iowa Code Ch. 22. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New IA public records request drafted, not sent. Official channel: Email (pesticides@iowaagriculture.gov). The IDALS Pesticide Bureau page (https://iowaagriculture.gov/pesticide-bureau) lists the Pesticide Bureau email (general office address) for questions. IDALS does not publish a separate records email or portal; Iowa Code Chapter 22 permits requests to be made electronically to the lawful custodian, so the request is addressed to the Pesticide Bureau with a request to forward it to the Department's records custodian if appropriate. Unsent Gmail draft saved (Gmail draft ID r3233350658432408280). Copy: records-requests/outbox/2026-12-18-nationwide-50state/018-ia-idals-pesticide-records.txt. Law cited: Iowa Open Records Law, Iowa Code Ch. 22. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "ia-iowa-dot-roadside",
@@ -6138,12 +6138,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Email (City Clerk's Office)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New IA public records request drafted, not sent. Official channel: Email (cityclerk@cedar-rapids.org). The City of Cedar Rapids Public Records page (https://www.cedar-rapids.org/local_government/about_city_government/public_records.php) says that to request records, contact the City Clerk's Office using the contact information provided, which lists the City Clerk's Office email (general office address). Cedar Rapids is the listed backup for Iowa. Unsent Gmail draft saved (Gmail draft ID r6992988593733711240). Copy: records-requests/outbox/2026-12-18-nationwide-50state/021-ia-city-of-cedar-rapids-herbicide.txt. Law cited: Iowa Open Records Law, Iowa Code Ch. 22. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New IA public records request drafted, not sent. Official channel: Email (cityclerk@cedar-rapids.org). The City of Cedar Rapids Public Records page (https://www.cedar-rapids.org/local_government/about_city_government/public_records.php) says that to request records, contact the City Clerk's Office using the contact information provided, which lists the City Clerk's Office email (general office address). Cedar Rapids is the listed backup for Iowa. Unsent Gmail draft saved (Gmail draft ID r6992988593733711240). Copy: records-requests/outbox/2026-12-18-nationwide-50state/021-ia-city-of-cedar-rapids-herbicide.txt. Law cited: Iowa Open Records Law, Iowa Code Ch. 22. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "mo-mda-pesticide-records",
@@ -6152,12 +6152,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New MO public records request drafted, not sent. Official channel: Email (aginfo@mda.mo.gov). The Missouri Department of Agriculture Contact page (https://agriculture.mo.gov/contact/) lists the Department's general email (office address). MDA does not publish a separate Sunshine Law email or portal; the request asks that it be routed to the Department's custodian of records. Unsent Gmail draft saved (Gmail draft ID r2205607695639594453). Copy: records-requests/outbox/2026-12-18-nationwide-50state/022-mo-mda-pesticide-records.txt. Law cited: Missouri Sunshine Law, RSMo Ch. 610. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New MO public records request drafted, not sent. Official channel: Email (aginfo@mda.mo.gov). The Missouri Department of Agriculture Contact page (https://agriculture.mo.gov/contact/) lists the Department's general email (office address). MDA does not publish a separate Sunshine Law email or portal; the request asks that it be routed to the Department's custodian of records. Unsent Gmail draft saved (Gmail draft ID r2205607695639594453). Copy: records-requests/outbox/2026-12-18-nationwide-50state/022-mo-mda-pesticide-records.txt. Law cited: Missouri Sunshine Law, RSMo Ch. 610. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "mo-modot-roadside",
@@ -6544,12 +6544,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (KDA official custodian of records email)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Kentucky public records request drafted, not sent. Official channel: Email (KDA official custodian of records email). 302 KAR 2:010, Access to public records of the Kentucky Department of Agriculture (https://apps.legislature.ky.gov/law/kar/titles/302/002/010/), names the Commissioner of Agriculture as official custodian and gives the email address for the official custodian of records (general office address). The regulation says requests for copies shall be made in writing using the Request to Inspect Public Records form. Unsent Gmail draft saved (Gmail draft ID r1760754481206309210). Copy: records-requests/outbox/2026-12-18-nationwide-50state/050-ky-kda-pesticide-records.txt. Law cited: Kentucky Open Records Act, KRS 61.870 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. 302 KAR 2:010 says requests for copies use the Attorney General's Request to Inspect Public Records form; attach the completed form before sending. KY nuance: since 2021 the Kentucky Open Records Act (KRS 61.872) limits requests to residents of the Commonwealth as defined in KRS 61.870(10); Lexington's page states every request must contain a statement of how the requester is a Kentucky resident."
+      "notes": "[nationwide-50state 2026-12-18] New Kentucky public records request drafted, not sent. Official channel: Email (KDA official custodian of records email). 302 KAR 2:010, Access to public records of the Kentucky Department of Agriculture (https://apps.legislature.ky.gov/law/kar/titles/302/002/010/), names the Commissioner of Agriculture as official custodian and gives the email address for the official custodian of records (general office address). The regulation says requests for copies shall be made in writing using the Request to Inspect Public Records form. Unsent Gmail draft saved (Gmail draft ID r1760754481206309210). Copy: records-requests/outbox/2026-12-18-nationwide-50state/050-ky-kda-pesticide-records.txt. Law cited: Kentucky Open Records Act, KRS 61.870 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. 302 KAR 2:010 says requests for copies use the Attorney General's Request to Inspect Public Records form; attach the completed form before sending. KY nuance: since 2021 the Kentucky Open Records Act (KRS 61.872) limits requests to residents of the Commonwealth as defined in KRS 61.870(10); Lexington's page states every request must contain a statement of how the requester is a Kentucky resident. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "kytc-roadside",
@@ -6558,12 +6558,12 @@
       "program": "Roadside and right-of-way herbicide application records, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "Email (KYTC Open Records email)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Kentucky public records request drafted, not sent. Official channel: Email (KYTC Open Records email). The KYTC Open Records page (https://transportation.ky.gov/LegalServices/Pages/Open-Record.aspx) says requests for copies or review of public records in KYTC custody must be made in writing to the Office of Legal Services, Attn: Open Records, and provides a \"Request an Open Record\" email link to the KYTC open records email address (general office address). Unsent Gmail draft saved (Gmail draft ID r-3670738519233162766). Copy: records-requests/outbox/2026-12-18-nationwide-50state/051-ky-kytc-roadside.txt. Law cited: Kentucky Open Records Act, KRS 61.870 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application records, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. KY nuance: since 2021 the Kentucky Open Records Act (KRS 61.872) limits requests to residents of the Commonwealth as defined in KRS 61.870(10); Lexington's page states every request must contain a statement of how the requester is a Kentucky resident."
+      "notes": "[nationwide-50state 2026-12-18] New Kentucky public records request drafted, not sent. Official channel: Email (KYTC Open Records email). The KYTC Open Records page (https://transportation.ky.gov/LegalServices/Pages/Open-Record.aspx) says requests for copies or review of public records in KYTC custody must be made in writing to the Office of Legal Services, Attn: Open Records, and provides a \"Request an Open Record\" email link to the KYTC open records email address (general office address). Unsent Gmail draft saved (Gmail draft ID r-3670738519233162766). Copy: records-requests/outbox/2026-12-18-nationwide-50state/051-ky-kytc-roadside.txt. Law cited: Kentucky Open Records Act, KRS 61.870 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application records, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. KY nuance: since 2021 the Kentucky Open Records Act (KRS 61.872) limits requests to residents of the Commonwealth as defined in KRS 61.870(10); Lexington's page states every request must contain a statement of how the requester is a Kentucky resident. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "louisville-metro-herbicide",
@@ -6586,12 +6586,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on public property, 2020-present",
       "channel": "Email (LFUCG open records email)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Kentucky public records request drafted, not sent. Official channel: Email (LFUCG open records email). The Lexington open records request page (https://www.lexingtonky.gov/open-records-request) lists, under General records request or records from multiple divisions, electronic submission by online open records request form (JustFOIA) or by submitting a written request to the Council Clerk's open records email address (general office address). Unsent Gmail draft saved (Gmail draft ID r-381351945107341361). Copy: records-requests/outbox/2026-12-18-nationwide-50state/053-ky-lexington-fayette-herbicide.txt. Law cited: Kentucky Open Records Act, KRS 61.870 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on public property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. KY nuance: since 2021 the Kentucky Open Records Act (KRS 61.872) limits requests to residents of the Commonwealth as defined in KRS 61.870(10); Lexington's page states every request must contain a statement of how the requester is a Kentucky resident."
+      "notes": "[nationwide-50state 2026-12-18] New Kentucky public records request drafted, not sent. Official channel: Email (LFUCG open records email). The Lexington open records request page (https://www.lexingtonky.gov/open-records-request) lists, under General records request or records from multiple divisions, electronic submission by online open records request form (JustFOIA) or by submitting a written request to the Council Clerk's open records email address (general office address). Unsent Gmail draft saved (Gmail draft ID r-381351945107341361). Copy: records-requests/outbox/2026-12-18-nationwide-50state/053-ky-lexington-fayette-herbicide.txt. Law cited: Kentucky Open Records Act, KRS 61.870 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on public property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. KY nuance: since 2021 the Kentucky Open Records Act (KRS 61.872) limits requests to residents of the Commonwealth as defined in KRS 61.870(10); Lexington's page states every request must contain a statement of how the requester is a Kentucky resident. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "ga-gda-pesticide-records",
@@ -6600,12 +6600,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (GDA Open Records)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Georgia public records request drafted, not sent. Official channel: Email (Open Records Coordinator). The GDA Open Records Requests page (https://agr.georgia.gov/open-records-requests) lists the GDA Open Records Coordinator contact with the department's general open records email address, alongside its online Open Records Request form. Unsent Gmail draft saved (Gmail draft ID r6627511774272641836). Copy: records-requests/outbox/2026-12-18-nationwide-50state/054-ga-gda-pesticide-records.txt. Law cited: Georgia Open Records Act, O.C.G.A. § 50-18-70 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New Georgia public records request drafted, not sent. Official channel: Email (Open Records Coordinator). The GDA Open Records Requests page (https://agr.georgia.gov/open-records-requests) lists the GDA Open Records Coordinator contact with the department's general open records email address, alongside its online Open Records Request form. Unsent Gmail draft saved (Gmail draft ID r6627511774272641836). Copy: records-requests/outbox/2026-12-18-nationwide-50state/054-ga-gda-pesticide-records.txt. Law cited: Georgia Open Records Act, O.C.G.A. § 50-18-70 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "ga-gdot-roadside",
@@ -6614,12 +6614,12 @@
       "program": "Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "Email (GDOT Open Records)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Georgia public records request drafted, not sent. Official channel: Email (Open Records). The GDOT Customer Service Portal (https://gadot.service-now.com/gsp) links \"Open Records Requests\" to the GDOT Offices & Divisions page (https://www.dot.ga.gov/GDOT/Pages/OfficeDivisionDetails.aspx?officeID=31), which provides the GDOT Open Records Request form (https://www.dot.ga.gov/AboutGeorgia/Offices/Documents/LegalServices/OpenRecordsRequest.pdf); the form says to complete and return it by mail, email, or fax to the GDOT Office of Legal Services at its general open records email address. Unsent Gmail draft saved (Gmail draft ID r3131802553591688328). Copy: records-requests/outbox/2026-12-18-nationwide-50state/055-ga-gdot-roadside.txt. Law cited: Georgia Open Records Act, O.C.G.A. § 50-18-70 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New Georgia public records request drafted, not sent. Official channel: Email (Open Records). The GDOT Customer Service Portal (https://gadot.service-now.com/gsp) links \"Open Records Requests\" to the GDOT Offices & Divisions page (https://www.dot.ga.gov/GDOT/Pages/OfficeDivisionDetails.aspx?officeID=31), which provides the GDOT Open Records Request form (https://www.dot.ga.gov/AboutGeorgia/Offices/Documents/LegalServices/OpenRecordsRequest.pdf); the form says to complete and return it by mail, email, or fax to the GDOT Office of Legal Services at its general open records email address. Unsent Gmail draft saved (Gmail draft ID r3131802553591688328). Copy: records-requests/outbox/2026-12-18-nationwide-50state/055-ga-gdot-roadside.txt. Law cited: Georgia Open Records Act, O.C.G.A. § 50-18-70 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "atlanta-ga-city-herbicide",
@@ -6628,12 +6628,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts, 2020-present",
       "channel": "Email (City of Atlanta Open Records, Parks & Recreation; cc Public Works and Transportation)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Georgia public records request drafted, not sent. Official channel: Email (Parks & Recreation Open Records). The City of Atlanta Requests for Public Records (ORR/FOIA) page (https://www.atlantaga.gov/government/departments/law/open-records-request-documents) says requests should be directed to the official designated custodians, and the City's Open Records Officer Search Portal (https://web.atlantaga.gov/orr/) lists departmental open records email addresses (general office addresses) for Parks & Recreation, Public Works and Transportation. Unsent Gmail draft saved (Gmail draft ID r-8719510533107402227). Copy: records-requests/outbox/2026-12-18-nationwide-50state/056-ga-city-of-atlanta-herbicide.txt. Law cited: Georgia Open Records Act, O.C.G.A. § 50-18-70 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New Georgia public records request drafted, not sent. Official channel: Email (Parks & Recreation Open Records). The City of Atlanta Requests for Public Records (ORR/FOIA) page (https://www.atlantaga.gov/government/departments/law/open-records-request-documents) says requests should be directed to the official designated custodians, and the City's Open Records Officer Search Portal (https://web.atlantaga.gov/orr/) lists departmental open records email addresses (general office addresses) for Parks & Recreation, Public Works and Transportation. Unsent Gmail draft saved (Gmail draft ID r-8719510533107402227). Copy: records-requests/outbox/2026-12-18-nationwide-50state/056-ga-city-of-atlanta-herbicide.txt. Law cited: Georgia Open Records Act, O.C.G.A. § 50-18-70 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "savannah-ga-city-herbicide",
@@ -6712,12 +6712,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (Clemson University FOIA)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New South Carolina public records request drafted, not sent. Official channel: Email (Office of General Counsel (FOIA)). The Clemson University Office of General Counsel page (https://www.clemson.edu/administration/ogc/) links the Clemson University Policy on Freedom of Information Act Requests (https://www.clemson.edu/administration/ogc/documents/FOIA.pdf), which states that all requests for records must be made in writing and submitted to the University's FOIA email address (general office address) or mailed to the Office of the General Counsel. Unsent Gmail draft saved (Gmail draft ID r-5692306026601064750). Copy: records-requests/outbox/2026-12-18-nationwide-50state/062-sc-clemson-dpr-pesticide-records.txt. Law cited: South Carolina Freedom of Information Act (FOIA), S.C. Code § 30-4-10 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New South Carolina public records request drafted, not sent. Official channel: Email (Office of General Counsel (FOIA)). The Clemson University Office of General Counsel page (https://www.clemson.edu/administration/ogc/) links the Clemson University Policy on Freedom of Information Act Requests (https://www.clemson.edu/administration/ogc/documents/FOIA.pdf), which states that all requests for records must be made in writing and submitted to the University's FOIA email address (general office address) or mailed to the Office of the General Counsel. Unsent Gmail draft saved (Gmail draft ID r-5692306026601064750). Copy: records-requests/outbox/2026-12-18-nationwide-50state/062-sc-clemson-dpr-pesticide-records.txt. Law cited: South Carolina Freedom of Information Act (FOIA), S.C. Code § 30-4-10 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "sc-scdot-roadside",
@@ -6726,12 +6726,12 @@
       "program": "Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "Email (SCDOT FOIA)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New South Carolina public records request drafted, not sent. Official channel: Email (FOIA). The SCDOT Freedom of Information Act page (https://www.scdot.org/inside/freedom-of-information-act.html) says to request copies of SCDOT public records by email to the SCDOT FOIA office at its general FOIA email address, and its FAQ says FOIA requests may be submitted to that address. Unsent Gmail draft saved (Gmail draft ID r-566235058354563077). Copy: records-requests/outbox/2026-12-18-nationwide-50state/063-sc-scdot-roadside.txt. Law cited: South Carolina Freedom of Information Act (FOIA), S.C. Code § 30-4-10 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New South Carolina public records request drafted, not sent. Official channel: Email (FOIA). The SCDOT Freedom of Information Act page (https://www.scdot.org/inside/freedom-of-information-act.html) says to request copies of SCDOT public records by email to the SCDOT FOIA office at its general FOIA email address, and its FAQ says FOIA requests may be submitted to that address. Unsent Gmail draft saved (Gmail draft ID r-566235058354563077). Copy: records-requests/outbox/2026-12-18-nationwide-50state/063-sc-scdot-roadside.txt. Law cited: South Carolina Freedom of Information Act (FOIA), S.C. Code § 30-4-10 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "charleston-sc-city-herbicide",
@@ -6782,12 +6782,12 @@
       "program": "Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "Email (TDOT Legal Division public records address)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Tennessee public records request drafted, not sent. Official channel: Email (TDOT Legal Division public records address). The TDOT Public Records Requests page (https://www.tn.gov/tdot/transportation-legal/transportation-legal-public-records-requests.html) says to make requests for TDOT public records by contacting the Legal Division by email at its public records request address (general office address), and states the Department has seven business days to respond or advise when records can be made available. Unsent Gmail draft saved (Gmail draft ID r-4343728748793547141). Copy: records-requests/outbox/2026-12-18-nationwide-50state/067-tn-tdot-roadside.txt. Law cited: Tennessee Public Records Act, T.C.A. § 10-7-503 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Tennessee residency nuance: the TPRA opens records to citizens of Tennessee (T.C.A. § 10-7-503(a)(2)(A)); a Tennessee-resident requester or local partner may be needed if TDOT asks for proof of citizenship."
+      "notes": "[nationwide-50state 2026-12-18] New Tennessee public records request drafted, not sent. Official channel: Email (TDOT Legal Division public records address). The TDOT Public Records Requests page (https://www.tn.gov/tdot/transportation-legal/transportation-legal-public-records-requests.html) says to make requests for TDOT public records by contacting the Legal Division by email at its public records request address (general office address), and states the Department has seven business days to respond or advise when records can be made available. Unsent Gmail draft saved (Gmail draft ID r-4343728748793547141). Copy: records-requests/outbox/2026-12-18-nationwide-50state/067-tn-tdot-roadside.txt. Law cited: Tennessee Public Records Act, T.C.A. § 10-7-503 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Tennessee residency nuance: the TPRA opens records to citizens of Tennessee (T.C.A. § 10-7-503(a)(2)(A)); a Tennessee-resident requester or local partner may be needed if TDOT asks for proof of citizenship. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "nashville-tn-metro-herbicide",
@@ -6838,12 +6838,12 @@
       "program": "Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "Email (ALDOT Public Records address)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Alabama public records request drafted, not sent. Official channel: Email (ALDOT Public Records address). The ALDOT Public Records page (https://www.aldot.gov/business/legal/PublicRecords.html) says a public-records request may be submitted by completing the Alabama Open Records Request Form and emailing it to the ALDOT public records address (general office address); ALDOT acknowledges requests within 10 days and requires a $20 research and retrieval fee before a substantive response. Unsent Gmail draft saved (Gmail draft ID r5254748643763596490). Copy: records-requests/outbox/2026-12-18-nationwide-50state/071-al-aldot-roadside.txt. Law cited: Alabama Open Records Act, Ala. Code § 36-12-40 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Alabama residency nuance: since October 1, 2024, Alabama limits public records access to Alabama residents (Ala. Code § 36-12-43); ALDOT may require the request form and proof of residency. ALDOT also requires a $20 research and retrieval fee before a substantive response, so the fee-notice request applies."
+      "notes": "[nationwide-50state 2026-12-18] New Alabama public records request drafted, not sent. Official channel: Email (ALDOT Public Records address). The ALDOT Public Records page (https://www.aldot.gov/business/legal/PublicRecords.html) says a public-records request may be submitted by completing the Alabama Open Records Request Form and emailing it to the ALDOT public records address (general office address); ALDOT acknowledges requests within 10 days and requires a $20 research and retrieval fee before a substantive response. Unsent Gmail draft saved (Gmail draft ID r5254748643763596490). Copy: records-requests/outbox/2026-12-18-nationwide-50state/071-al-aldot-roadside.txt. Law cited: Alabama Open Records Act, Ala. Code § 36-12-40 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Alabama residency nuance: since October 1, 2024, Alabama limits public records access to Alabama residents (Ala. Code § 36-12-43); ALDOT may require the request form and proof of residency. ALDOT also requires a $20 research and retrieval fee before a substantive response, so the fee-notice request applies. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "huntsville-al-city-herbicide",
@@ -6894,12 +6894,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (City of Hattiesburg public records address)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Mississippi public records request drafted, not sent. Official channel: Email (City of Hattiesburg public records address). The City of Hattiesburg Public Records Request page (https://www.hattiesburgms.com/public-records-request/) says requests can be made in person or by email, that all records other than police and fire records may be made to the Public Records Officer in the City Clerk's office, and that email requests should be sent to the City's public records address (general office address). Unsent Gmail draft saved (Gmail draft ID r-8385419508750201484). Copy: records-requests/outbox/2026-12-18-nationwide-50state/075-ms-city-of-hattiesburg-herbicide.txt. Law cited: Mississippi Public Records Act, Miss. Code Ann. § 25-61-1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Backup city used in place of the Mississippi Department of Agriculture and Commerce (MDAC), whose published public records request form says to submit by U.S. mail and which lists no records email or portal."
+      "notes": "[nationwide-50state 2026-12-18] New Mississippi public records request drafted, not sent. Official channel: Email (City of Hattiesburg public records address). The City of Hattiesburg Public Records Request page (https://www.hattiesburgms.com/public-records-request/) says requests can be made in person or by email, that all records other than police and fire records may be made to the Public Records Officer in the City Clerk's office, and that email requests should be sent to the City's public records address (general office address). Unsent Gmail draft saved (Gmail draft ID r-8385419508750201484). Copy: records-requests/outbox/2026-12-18-nationwide-50state/075-ms-city-of-hattiesburg-herbicide.txt. Law cited: Mississippi Public Records Act, Miss. Code Ann. § 25-61-1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Backup city used in place of the Mississippi Department of Agriculture and Commerce (MDAC), whose published public records request form says to submit by U.S. mail and which lists no records email or portal. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "ar-dept-agriculture-pesticide-records",
@@ -6908,12 +6908,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (Arkansas Department of Agriculture FOIA address)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Arkansas public records request drafted, not sent. Official channel: Email (Arkansas Department of Agriculture FOIA address). The Arkansas Department of Agriculture FOIA Requests page (https://agriculture.arkansas.gov/resources/public-information/foia-requests/) says requests can be made in person, by phone, mail, or email using the contact information provided, and lists the department's FOIA email address (general office address). Unsent Gmail draft saved (Gmail draft ID r1927307403187478557). Copy: records-requests/outbox/2026-12-18-nationwide-50state/076-ar-arkansas-dept-agriculture-pesticide-records.txt. Law cited: Arkansas Freedom of Information Act, Ark. Code Ann. § 25-19-101 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Arkansas citizenship nuance: the Arkansas FOIA limits access to citizens of Arkansas (Ark. Code Ann. § 25-19-105(a)(1)(A)), and the department's FOIA page says only citizens of Arkansas may request access; an Arkansas-citizen requester or local partner may be needed."
+      "notes": "[nationwide-50state 2026-12-18] New Arkansas public records request drafted, not sent. Official channel: Email (Arkansas Department of Agriculture FOIA address). The Arkansas Department of Agriculture FOIA Requests page (https://agriculture.arkansas.gov/resources/public-information/foia-requests/) says requests can be made in person, by phone, mail, or email using the contact information provided, and lists the department's FOIA email address (general office address). Unsent Gmail draft saved (Gmail draft ID r1927307403187478557). Copy: records-requests/outbox/2026-12-18-nationwide-50state/076-ar-arkansas-dept-agriculture-pesticide-records.txt. Law cited: Arkansas Freedom of Information Act, Ark. Code Ann. § 25-19-101 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Arkansas citizenship nuance: the Arkansas FOIA limits access to citizens of Arkansas (Ark. Code Ann. § 25-19-105(a)(1)(A)), and the department's FOIA page says only citizens of Arkansas may request access; an Arkansas-citizen requester or local partner may be needed. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "ar-ardot-roadside",
@@ -6964,12 +6964,12 @@
       "program": "Roadside and right-of-way herbicide application logs, vegetation management plans, policies and contracts, 2020-present",
       "channel": "Email (NMDOT Records Custodian)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New NM public records request drafted, not sent. Official channel: Email (NMDOT Records Custodian office address). The NMDOT Inspection of Public Records (IPRA) page (https://www.dot.nm.gov/contact-us/inspection-of-public-records/) says IPRA requests should be submitted electronically to the NMDOT Records Custodian. Unsent Gmail draft saved (Gmail draft ID r8679607511403156059). Copy: records-requests/outbox/2026-12-18-nationwide-50state/080-nm-nmdot-roadside.txt. Law cited: New Mexico Inspection of Public Records Act, NMSA 1978, §§ 14-2-1 to 14-2-12. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, policies and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New NM public records request drafted, not sent. Official channel: Email (NMDOT Records Custodian office address). The NMDOT Inspection of Public Records (IPRA) page (https://www.dot.nm.gov/contact-us/inspection-of-public-records/) says IPRA requests should be submitted electronically to the NMDOT Records Custodian. Unsent Gmail draft saved (Gmail draft ID r8679607511403156059). Copy: records-requests/outbox/2026-12-18-nationwide-50state/080-nm-nmdot-roadside.txt. Law cited: New Mexico Inspection of Public Records Act, NMSA 1978, §§ 14-2-1 to 14-2-12. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, policies and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "albuquerque-nm-city-herbicide",
@@ -6992,12 +6992,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (Public Records Request)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New WY public records request drafted, not sent. Official channel: Email (WDA public records request office address). The WDA Related Forms page (https://agriculture.wy.gov/about-us/general-information/index.php?section=nrp-forms&docid=1394) directs any and all public records requests to that address. Unsent Gmail draft saved (Gmail draft ID r-4106409276479816755). Copy: records-requests/outbox/2026-12-18-nationwide-50state/082-wy-wda-pesticide-records.txt. Law cited: Wyoming Public Records Act, Wyo. Stat. § 16-4-201 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New WY public records request drafted, not sent. Official channel: Email (WDA public records request office address). The WDA Related Forms page (https://agriculture.wy.gov/about-us/general-information/index.php?section=nrp-forms&docid=1394) directs any and all public records requests to that address. Unsent Gmail draft saved (Gmail draft ID r-4106409276479816755). Copy: records-requests/outbox/2026-12-18-nationwide-50state/082-wy-wda-pesticide-records.txt. Law cited: Wyoming Public Records Act, Wyo. Stat. § 16-4-201 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "wy-wydot-roadside",
@@ -7076,12 +7076,12 @@
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (NDDA general office email)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New ND public records request drafted, not sent. Official channel: Email (NDDA general office address published on https://www.ndda.nd.gov/contact). North Dakota law allows records requests by any available medium, including email (https://attorneygeneral.nd.gov/open-records-meetings/requesting-public-records/). Unsent Gmail draft saved (Gmail draft ID r3969464778312638460). Copy: records-requests/outbox/2026-12-18-nationwide-50state/088-nd-ndda-pesticide-records.txt. Law cited: North Dakota Open Records Statute, N.D.C.C. § 44-04-18. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New ND public records request drafted, not sent. Official channel: Email (NDDA general office address published on https://www.ndda.nd.gov/contact). North Dakota law allows records requests by any available medium, including email (https://attorneygeneral.nd.gov/open-records-meetings/requesting-public-records/). Unsent Gmail draft saved (Gmail draft ID r3969464778312638460). Copy: records-requests/outbox/2026-12-18-nationwide-50state/088-nd-ndda-pesticide-records.txt. Law cited: North Dakota Open Records Statute, N.D.C.C. § 44-04-18. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "nd-nddot-roadside",
@@ -7160,12 +7160,12 @@
       "program": "Pesticide Control Program pesticide-use permits, applicator and inspection records, and public agency application records, 2020-present",
       "channel": "Email (DEC records coordinator)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New AK public records request drafted, not sent. Official channel: Email (DEC records coordinator, [official agency records email]). The Alaska DEC Public Records Request Form linked from https://dec.alaska.gov/online-services/ directs requesters to contact DEC's records coordinator for assistance directing a request. Unsent Gmail draft saved (Gmail draft ID r190184506476862320). Copy: records-requests/outbox/2026-12-18-nationwide-50state/094-ak-dec-pesticide-control-records.txt. Law cited: Alaska Public Records Act, AS 40.25.110 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Pesticide Control Program pesticide-use permits, applicator and inspection records, and public agency application records, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New AK public records request drafted, not sent. Official channel: Email (DEC records coordinator, [official agency records email]). The Alaska DEC Public Records Request Form linked from https://dec.alaska.gov/online-services/ directs requesters to contact DEC's records coordinator for assistance directing a request. Unsent Gmail draft saved (Gmail draft ID r190184506476862320). Copy: records-requests/outbox/2026-12-18-nationwide-50state/094-ak-dec-pesticide-control-records.txt. Law cited: Alaska Public Records Act, AS 40.25.110 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Pesticide Control Program pesticide-use permits, applicator and inspection records, and public agency application records, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "ak-city-and-borough-of-juneau-herbicide",
@@ -7174,12 +7174,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (Office of the City Clerk)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New AK public records request drafted, not sent. Official channel: Email (Office of the City Clerk, City.Clerk@juneau.gov), listed on the CBJ Municipal Records page (https://juneau.org/clerk/municipal-records). Backup for Alaska DOT&PF (no verifiable DOT&PF records email or portal found). Unsent Gmail draft saved (Gmail draft ID r-8881361213291605588). Copy: records-requests/outbox/2026-12-18-nationwide-50state/095-ak-city-and-borough-of-juneau-herbicide.txt. Law cited: Alaska Public Records Act, AS 40.25.110 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New AK public records request drafted, not sent. Official channel: Email (Office of the City Clerk, City.Clerk@juneau.gov), listed on the CBJ Municipal Records page (https://juneau.org/clerk/municipal-records). Backup for Alaska DOT&PF (no verifiable DOT&PF records email or portal found). Unsent Gmail draft saved (Gmail draft ID r-8881361213291605588). Copy: records-requests/outbox/2026-12-18-nationwide-50state/095-ak-city-and-borough-of-juneau-herbicide.txt. Law cited: Alaska Public Records Act, AS 40.25.110 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "ak-municipality-of-anchorage-herbicide",
@@ -7202,12 +7202,12 @@
       "program": "Pesticides Branch restricted use pesticide use reports, applicator, right-of-way and public agency application records, 2020-present",
       "channel": "Email (Office of the Chairperson general inquiries)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New HI public records request drafted, not sent. Official channel: Email (Office of the Chairperson general inquiries, hdoa.info@hawaii.gov), listed on https://dab.hawaii.gov/contact/; no UIPA-specific address or portal found on the DAB site. Unsent Gmail draft saved (Gmail draft ID r3794495720014528799). Copy: records-requests/outbox/2026-12-18-nationwide-50state/097-hi-dab-pesticides-branch-pesticide-records.txt. Law cited: Hawaii Uniform Information Practices Act (UIPA), HRS Ch. 92F. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Pesticides Branch restricted use pesticide use reports, applicator, right-of-way and public agency application records, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New HI public records request drafted, not sent. Official channel: Email (Office of the Chairperson general inquiries, hdoa.info@hawaii.gov), listed on https://dab.hawaii.gov/contact/; no UIPA-specific address or portal found on the DAB site. Unsent Gmail draft saved (Gmail draft ID r3794495720014528799). Copy: records-requests/outbox/2026-12-18-nationwide-50state/097-hi-dab-pesticides-branch-pesticide-records.txt. Law cited: Hawaii Uniform Information Practices Act (UIPA), HRS Ch. 92F. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Pesticides Branch restricted use pesticide use reports, applicator, right-of-way and public agency application records, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "hi-hdot-roadside",
@@ -7216,12 +7216,12 @@
       "program": "Roadside and right-of-way herbicide application records, vegetation management plans and contracts, 2020-present",
       "channel": "Email (Public Affairs Office UIPA address)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New HI public records request drafted, not sent. Official channel: Email (Public Affairs Office, dotpao@hawaii.gov), designated for UIPA/FOIA requests on https://hidot.hawaii.gov/contact/. Unsent Gmail draft saved (Gmail draft ID r1693277728125147784). Copy: records-requests/outbox/2026-12-18-nationwide-50state/098-hi-hdot-roadside.txt. Law cited: Hawaii Uniform Information Practices Act (UIPA), HRS Ch. 92F. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application records, vegetation management plans and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New HI public records request drafted, not sent. Official channel: Email (Public Affairs Office, dotpao@hawaii.gov), designated for UIPA/FOIA requests on https://hidot.hawaii.gov/contact/. Unsent Gmail draft saved (Gmail draft ID r1693277728125147784). Copy: records-requests/outbox/2026-12-18-nationwide-50state/098-hi-hdot-roadside.txt. Law cited: Hawaii Uniform Information Practices Act (UIPA), HRS Ch. 92F. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application records, vegetation management plans and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "hi-honolulu-env-herbicide",
@@ -7230,12 +7230,12 @@
       "program": "ENV facility, stormwater and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (ENV government records address)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-18",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New HI public records request drafted, not sent. Official channel: Email (ENV, env@honolulu.gov), designated for electronic 92F/UIPA requests on https://www.honolulu.gov/env/request-for-government-records-92f/. Scope limited to ENV-held records because each Honolulu agency handles its own 92F requests and no UIPA email/portal was verified for Parks and Recreation or Facility Maintenance. Unsent Gmail draft saved (Gmail draft ID r2518037887183564377). Copy: records-requests/outbox/2026-12-18-nationwide-50state/099-hi-honolulu-env-herbicide.txt. Law cited: Hawaii Uniform Information Practices Act (UIPA), HRS Ch. 92F. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: ENV facility, stormwater and drainage pesticide and herbicide application records, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New HI public records request drafted, not sent. Official channel: Email (ENV, env@honolulu.gov), designated for electronic 92F/UIPA requests on https://www.honolulu.gov/env/request-for-government-records-92f/. Scope limited to ENV-held records because each Honolulu agency handles its own 92F requests and no UIPA email/portal was verified for Parks and Recreation or Facility Maintenance. Unsent Gmail draft saved (Gmail draft ID r2518037887183564377). Copy: records-requests/outbox/2026-12-18-nationwide-50state/099-hi-honolulu-env-herbicide.txt. Law cited: Hawaii Uniform Information Practices Act (UIPA), HRS Ch. 92F. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: ENV facility, stormwater and drainage pesticide and herbicide application records, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent."
     },
     {
       "id": "hi-county-of-maui-herbicide",
