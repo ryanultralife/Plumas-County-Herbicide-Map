@@ -1,0 +1,353 @@
+{
+ "county": "Yolo",
+ "county_code": "57",
+ "status": "prepared, not loaded",
+ "loaded": false,
+ "datasets": {
+  "yolo-rmp-permit-conditions-2020-2026.csv": {
+   "source_files": {
+    "Request_Item_2_2020_2021.xlsx": 8240,
+    "Request_Item_2_2022_2023.xlsx": 7221,
+    "Request_Item_2_2024_2026.xlsx": 12704
+   },
+   "rows_in": 28165,
+   "rows_out": 28165,
+   "columns_dropped": [
+    "Agent Name",
+    "Mailing Address",
+    "City",
+    "State",
+    "Zip",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Phone",
+    "Alternate Phone",
+    "Cell",
+    "Fax",
+    "Email"
+   ],
+   "unnamed_empty_columns_not_written": 1,
+   "columns_kept": [
+    "Permit Type",
+    "Permit Number",
+    "Permit Year",
+    "Version",
+    "Revision Type",
+    "Version Date",
+    "Operator",
+    "Permit Status",
+    "Issue Date",
+    "Effective Date",
+    "Expiration Date",
+    "Status",
+    "Ag/Non-Ag",
+    "Possession",
+    "Permit Active",
+    "Condition Code",
+    "Condition Name"
+   ],
+   "scrubbed_cells": {},
+   "operator_names_withheld_rows": {
+    "individual": 7232,
+    "family_trust": 120,
+    "individual_name_on_mixed_permit": 146,
+    "former_personal_name_in_business_name_removed": 7,
+    "street_address_business_name": 5
+   },
+   "permits": 619,
+   "by_permit_year": {
+    "2020": 4331,
+    "2021": 3909,
+    "2022": 3643,
+    "2023": 3578,
+    "2024": 4131,
+    "2025": 4370,
+    "2026": 4203
+   },
+   "permit_types": {
+    "RMP": 28165
+   },
+   "has_site_or_location_columns": false,
+   "classification": "permit_conditions_roster (restricted-material permit conditions; no sites, no use records)",
+   "loadable_to_applications": false,
+   "loaded": false
+  },
+  "yolo-roadside-monthly-summary-2020-2021.csv": {
+   "source_file": "MSPUR_SprayProgram.xlsx",
+   "source_sheet": "MonthySummaryResults",
+   "rows_in": 35,
+   "rows_out": 35,
+   "columns_dropped": [
+    "License #",
+    "License Type",
+    "Operator"
+   ],
+   "columns_kept": [
+    "Permit #",
+    "Permittee",
+    "Month/Year",
+    "Product",
+    "EPA Reg No",
+    "Quantity Used",
+    "Quantity Units",
+    "# Appl.",
+    "Commodity Code",
+    "Commodity",
+    "Treated Amount",
+    "Treated Units",
+    "Document #"
+   ],
+   "months": [
+    "2020-01",
+    "2020-02",
+    "2020-03",
+    "2020-11",
+    "2020-12",
+    "2021-01",
+    "2021-05",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-10",
+    "2021-11",
+    "2021-12"
+   ],
+   "permits": [
+    "570000A"
+   ],
+   "has_location": false,
+   "classification": "monthly_summary_pur_overlap (county monthly summary PUR lines; no location)",
+   "loadable_to_applications": false,
+   "loaded": false
+  },
+  "yolo-roadside-right-of-way-2020-2022.csv": {
+   "source_file": "Right of Way Pesticide Use 2020-2022.xlsx",
+   "rows_by_sheet": {
+    "2020": 34,
+    "2021": 32,
+    "2022": 4
+   },
+   "rows_out": 70,
+   "district_split_rows_where_split_does_not_sum_to_quantity": 0,
+   "classification": "monthly_summary_pur_overlap (monthly right-of-way use; location is county spray district 1-6 only)",
+   "loadable_to_applications": false,
+   "loaded": false
+  },
+  "yolo-roadside-right-of-way-district-splits-2020-2022.csv": {
+   "rows_out": 104,
+   "note": "one row per district named on a right-of-way line; district_quantity only where the cell gives one in parentheses"
+  },
+  "yolo-roadside-pur-forms-2020-2022.csv": {
+   "source_files": {
+    "2020 PUR Spray Program.pdf": {
+     "pages": 7,
+     "pages_with_text_layer": 0
+    },
+    "2021 PUR Spray Program.pdf": {
+     "pages": 5,
+     "pages_with_text_layer": 0
+    },
+    "2022 PUR Spray Program.pdf": {
+     "pages": 2,
+     "pages_with_text_layer": 0
+    }
+   },
+   "rows_out": 35,
+   "months": [
+    "2020-04",
+    "2020-05",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2020-09",
+    "2020-10",
+    "2021-01",
+    "2021-02",
+    "2021-03",
+    "2021-04",
+    "2021-09",
+    "2022-01",
+    "2022-06"
+   ],
+   "classification": "monthly_summary_pur_overlap (monthly summary PUR forms; no location)",
+   "loadable_to_applications": false,
+   "loaded": false
+  }
+ },
+ "roster": {
+  "file": "yolo-rmp-permit-conditions-roster-2020-2026.csv",
+  "permits": 426,
+  "loaded": false,
+  "permits_in_item2": 619,
+  "withheld_individual_permits": 191,
+  "withheld_family_trust_permits": 2,
+  "six_character_permits": 5,
+  "overlap_with_existing_yolo_monthly_summary_roster": 76,
+  "existing_yolo_roster_permits": 161,
+  "by_issuing_county_prefix": {
+   "57": 342,
+   "48": 19,
+   "06": 19,
+   "34": 11,
+   "51": 11,
+   "39": 6,
+   "04": 4,
+   "50": 2,
+   "31": 2,
+   "11": 2,
+   "03": 2,
+   "35": 1,
+   "49": 1,
+   "10": 1,
+   "58": 1,
+   "00": 1,
+   "24": 1
+  }
+ },
+ "roadside_crosscheck": {
+  "file": "yolo-roadside-source-crosscheck.csv",
+  "months_in_right_of_way_workbook": [
+   "2020-01",
+   "2020-02",
+   "2020-03",
+   "2020-04",
+   "2020-05",
+   "2020-06",
+   "2020-07",
+   "2020-08",
+   "2020-09",
+   "2020-10",
+   "2020-11",
+   "2020-12",
+   "2021-01",
+   "2021-02",
+   "2021-03",
+   "2021-04",
+   "2021-05",
+   "2021-06",
+   "2021-07",
+   "2021-08",
+   "2021-09",
+   "2021-10",
+   "2021-11",
+   "2021-12",
+   "2022-01"
+  ],
+  "months_in_monthly_summary_export": [
+   "2020-01",
+   "2020-02",
+   "2020-03",
+   "2020-11",
+   "2020-12",
+   "2021-01",
+   "2021-05",
+   "2021-06",
+   "2021-07",
+   "2021-08",
+   "2021-10",
+   "2021-11",
+   "2021-12"
+  ],
+  "months_in_pur_form_pdfs": [
+   "2020-04",
+   "2020-05",
+   "2020-06",
+   "2020-07",
+   "2020-08",
+   "2020-09",
+   "2020-10",
+   "2021-01",
+   "2021-02",
+   "2021-03",
+   "2021-04",
+   "2021-09",
+   "2022-01",
+   "2022-06"
+  ],
+  "month_product_groups_with_quantity_differences": [
+   {
+    "month": "2020-01",
+    "epa_reg_base": "62719-527",
+    "right_of_way_workbook": [
+     [
+      320,
+      "QT"
+     ]
+    ],
+    "monthly_summary_export": [
+     [
+      360,
+      "QT"
+     ]
+    ],
+    "pur_form_pdf": []
+   },
+   {
+    "month": "2020-02",
+    "epa_reg_base": "34704-50045",
+    "right_of_way_workbook": [
+     [
+      260,
+      "QT"
+     ]
+    ],
+    "monthly_summary_export": [
+     [
+      320,
+      "QT"
+     ]
+    ],
+    "pur_form_pdf": []
+   },
+   {
+    "month": "2021-06",
+    "epa_reg_base": "432-1561",
+    "right_of_way_workbook": [
+     [
+      98,
+      "OZ"
+     ]
+    ],
+    "monthly_summary_export": [
+     [
+      96,
+      "OZ"
+     ]
+    ],
+    "pur_form_pdf": []
+   },
+   {
+    "month": "2022-01",
+    "epa_reg_base": "34704-50045",
+    "right_of_way_workbook": [
+     [
+      100,
+      "QT"
+     ],
+     [
+      180,
+      "QT"
+     ]
+    ],
+    "monthly_summary_export": [],
+    "pur_form_pdf": [
+     [
+      180,
+      "QT"
+     ]
+    ]
+   }
+  ]
+ },
+ "district_map": {
+  "file": "Yolo District Spray Map.pdf",
+  "pages": 1,
+  "pages_with_text_layer": 0,
+  "content": "scanned county map titled 'Yolo District Map' with district numbers drawn on it; reference only, not digitized, no geometry derived",
+  "normalized_to": "none (reference)"
+ },
+ "loadable_to_applications": false
+}
