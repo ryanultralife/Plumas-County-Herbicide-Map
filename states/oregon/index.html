@@ -20,6 +20,9 @@
 <meta name="twitter:image:alt" content="Oregon public herbicide and pesticide spray map by SprayMap">
 <meta name="theme-color" content="#0b1220">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232E5E3A'/%3E%3Ccircle cx='16' cy='14' r='6' fill='%23ff5a1f'/%3E%3Crect x='14.5' y='19' width='3' height='8' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://aykhwsermojstiyrfcnv.supabase.co" crossorigin>
+<link rel="stylesheet" href="../../vendor/leaflet/leaflet.css"/>
+<script src="../../vendor/leaflet/leaflet.js"></script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0b1220;color:#e6edf3;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
@@ -36,6 +39,7 @@ h1{font-size:34px;margin:0 0 4px}
 @media(max-width:900px){.layout{grid-template-columns:1fr}}
 .map{margin:0;background:#0d1526;border:1px solid #1f2a3d;border-radius:12px;overflow:hidden}
 .map img{display:block;width:100%;height:auto}
+.map-static{display:none}
 .panel{background:#111a2b;border:1px solid #1f2a3d;border-radius:12px;padding:16px 18px}
 .stat{padding:10px 0;border-bottom:1px solid #1f2a3d}
 .stat .k{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
@@ -53,21 +57,70 @@ h1{font-size:34px;margin:0 0 4px}
 .sources{font-size:12px;color:#8b949e;margin-top:18px}
 .note{font-size:13px;color:#9da7b3;margin-top:14px}
 footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d;padding-top:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
-.card{display:block;background:#111a2b;border:1px solid #1f2a3d;border-radius:12px;overflow:hidden;text-decoration:none;color:#e6edf3}
-.card:hover{border-color:#3fb950}
-.card img{display:block;width:100%;height:auto;aspect-ratio:1540/946;object-fit:cover}
-.card .t{padding:10px 12px}
-.card .t strong{display:block;font-size:17px}
-.card .t span{font-size:13px;color:#9da7b3}
+.filterbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;padding:8px 10px;background:#111a2b;border:1px solid #1f2a3d;border-radius:10px}
+.filterbar label{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#9da7b3}
+.filterbar select,.filterbar button{font:700 13px/1.2 inherit;border-radius:8px;cursor:pointer}
+.filterbar select{background:#0d1526;color:#e6edf3;border:1px solid #30363d;padding:7px 8px;max-width:100%}
+.filterbar button{border:1px solid #30363d;background:#0d1526;color:#e6edf3;padding:7px 10px}
+.filterbar button.on{background:#12351f;border-color:#238636;color:#3fb950}
+.filterbar #embedBtn{margin-left:auto;background:#238636;border-color:#238636;color:#fff}
+#orStat{font-size:12px;color:#e3b341;font-weight:700}
+#orMap{width:100%;height:min(72vh,680px);background:#0d1526}
+.legend{display:flex;flex-wrap:wrap;gap:10px 14px;margin:8px 0 0;font-size:12px;color:#9da7b3}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.legend .aerial{background:#ff5a1f;box-shadow:0 0 0 2px #ffe08a}
+.legend .ferns{background:#58a6ff}
+.legend .usfs{background:#3fb950}
+.legend .blm{background:#c084fc}
+#embedCredit{display:none;position:absolute;left:8px;bottom:18px;z-index:450;background:rgba(11,18,32,.88);border:1px solid #30363d;border-radius:6px;padding:3px 8px;font:12px/1.3 inherit;color:#e6edf3;text-decoration:none}
+.map-live{position:relative}
+html.embed,html.embed body{height:100%;overflow:hidden;background:#0b1220}
+html.embed .wrap{max-width:none;margin:0;padding:0;height:100%;display:flex;flex-direction:column}
+html.embed header.top,html.embed h1,html.embed .sub,html.embed figure.map,html.embed aside.panel,html.embed footer,html.embed .legend,html.embed #embedBtn{display:none!important}
+html.embed .layout{display:block;flex:1;min-height:0}
+html.embed .layout>div{height:100%}
+html.embed .filterbar{margin:0;border-radius:0;border-left:0;border-right:0;border-top:0}
+html.embed .map-live,html.embed #orMap{height:100%;min-height:0;border:0;border-radius:0}
+html.embed #embedCredit{display:block}
+.leaflet-container{background:#0b1220;font:13px/1.4 inherit}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#111a2b;color:#e6edf3}
+.leaflet-popup-content{margin:10px 12px}
+.leaflet-control-attribution{background:rgba(11,18,32,.8)!important;color:#9da7b3!important}
+.leaflet-control-attribution a{color:#58a6ff!important}
 </style>
+<script>
+(function(){
+  try{
+    if(new URLSearchParams(location.search).get('embed')==='1') document.documentElement.classList.add('embed');
+  }catch(e){}
+})();
+</script>
 <script src="/js/us-states.js"></script>
 <script src="/js/state-switcher.js"></script>
+<script src="/js/oregon-map.js"></script>
 </head><body><div class="wrap">
 <header class="top"><a class="brand" href="/?state=ca">SPRAYMAP</a><nav><button type="button" class="state-switch-btn" data-state-switcher="open">Switch state</button><a href="/states/">All state maps</a><a href="/?state=ca">Live map</a><a href="https://x.com/SprayMap">@SprayMap on X</a></nav></header>
 <h1>Oregon</h1><p class="sub">Public herbicide &amp; pesticide spray map, built from public records</p>
+<div class="filterbar" id="orFilters">
+<label for="orLayer">Layer</label>
+<select id="orLayer" aria-label="Map layer">
+<option value="all">All layers</option>
+<option value="aerial">Aerial / Helicopter (ODF FERNS)</option>
+<option value="ferns">ODF FERNS (All Forestry)</option>
+<option value="usfs">USFS National Forests</option>
+<option value="blm">BLM Treatments</option>
+</select>
+<button type="button" id="btnCoast" aria-pressed="false">Coast Range</button>
+<button type="button" id="btnAll" aria-pressed="true">All Oregon</button>
+<button type="button" id="embedBtn">Embed</button>
+<span id="orStat">Loading Oregon records…</span>
+</div>
 <div class="layout">
-<figure class="map"><a href="/states/maps/or.png"><img src="/states/maps/or.png" width="1540" height="946" alt="Oregon public herbicide and pesticide spray map by SprayMap"></a></figure>
+<div>
+<figure class="map map-static"><a href="/states/maps/or.png"><img src="/states/maps/or.png" width="1540" height="946" alt="Oregon public herbicide and pesticide spray map by SprayMap"></a></figure>
+<div class="map map-live"><div id="orMap" role="application" aria-label="Interactive Oregon spray map"></div><a id="embedCredit" href="https://www.spraymapca.org/states/oregon/" target="_blank" rel="noopener">SprayMap</a></div>
+<p class="legend" aria-hidden="true"><span><i class="aerial"></i>Aerial / helicopter</span><span><i class="ferns"></i>ODF FERNS</span><span><i class="usfs"></i>USFS FACTS</span><span><i class="blm"></i>BLM</span></p>
+</div>
 <aside class="panel">
 <div class="stat"><div class="k" style="color:#e3b341">USGS glyphosate (2013–2019 high est.)</div><div class="v">9.34M lbs</div><div class="n">Across 36 counties</div></div>
 <div class="stat"><div class="k" style="color:#58a6ff">State / local public records</div><div class="v">51,609 records (11,593 aerial)</div><div class="n">OR ODF FERNS Forestry Notices (2020–2026)</div></div>
@@ -79,4 +132,184 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 <p class="note">USGS figures are estimated agricultural glyphosate use by county (high estimate), summed 2013–2019. Other counts are public records of treatments, notices or applications from the agencies named.</p>
 </aside></div>
 <footer>SprayMap maps public herbicide and pesticide records. <a href="/?state=ca">Explore the live map</a> &middot; <a href="/states/">All state maps</a> &middot; <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
-</div></body></html>
+</div>
+<noscript><style>.map-static{display:block!important}.map-live,.filterbar,.legend{display:none!important}</style></noscript>
+<script>
+(function(){
+var SB_URL='https://aykhwsermojstiyrfcnv.supabase.co';
+var SB_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF5a2h3c2VybW9qc3RpeXJmY252Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzNTU3MDIsImV4cCI6MjA5NzkzMTcwMn0.XPBmdHPv0CswsHFynPwhjj3DatzlWIXY2DSPGJOz_WQ';
+var CELLS_URL=SB_URL+'/rest/v1/oregon_map_agg?select=lat,lon,src,n,aerial_n,acres,min_yr,max_yr,county,top_operator,top_chemical&order=lat.asc,lon.asc';
+var OM=window.OregonMap;
+var Q=OM.parseQuery(location.search);
+var CELLS=[];
+var map=null;
+var layerGroup=null;
+var canvas=null;
+var state={layer:Q.layer, region:Q.region};
+
+function $(id){return document.getElementById(id);}
+function setStatus(text){var el=$('orStat'); if(el) el.textContent=text;}
+
+function pagedFetch(url){
+  var H={apikey:SB_KEY,Authorization:'Bearer '+SB_KEY};
+  function seq(from,acc){
+    return fetch(url,{headers:Object.assign({Range:from+'-'+(from+999)},H)})
+      .then(function(r){if(!r.ok)throw 0;return r.json();})
+      .then(function(rows){acc=acc.concat(rows);return rows.length<1000?acc:seq(from+1000,acc);});
+  }
+  return fetch(url,{headers:Object.assign({Range:'0-999',Prefer:'count=exact'},H)}).then(function(r){
+    if(!r.ok)throw 0;
+    var total=parseInt(((r.headers.get('content-range')||'').split('/')[1]),10);
+    return r.json().then(function(first){
+      if(!(total>0)) return first.length<1000?first:seq(1000,first);
+      if(first.length>=total) return first;
+      var starts=[]; for(var from=1000;from<total;from+=1000) starts.push(from);
+      function get(f,attempt){
+        return fetch(url,{headers:Object.assign({Range:f+'-'+(f+999)},H)})
+          .then(function(r2){if(!r2.ok)throw 0;return r2.json();})
+          .catch(function(e){if(attempt<1) return get(f,attempt+1); throw e;});
+      }
+      var idx=0, pages=new Array(starts.length);
+      function worker(){
+        if(idx>=starts.length) return Promise.resolve();
+        var my=idx++; return get(starts[my],0).then(function(rows){pages[my]=rows;return worker();});
+      }
+      var workers=[]; for(var w=0;w<Math.min(6,starts.length);w++) workers.push(worker());
+      return Promise.all(workers).then(function(){return first.concat.apply(first,pages);});
+    });
+  });
+}
+
+function currentBounds(){
+  if(!map) return null;
+  var b=map.getBounds();
+  return {south:b.getSouth(), north:b.getNorth(), west:b.getWest(), east:b.getEast()};
+}
+
+function visibleCells(){
+  var bounds=currentBounds();
+  return CELLS.filter(function(cell){
+    return OM.matchesLayer(cell, state.layer) && OM.inBounds(cell, bounds);
+  });
+}
+
+function updateStats(){
+  if(!CELLS.length){setStatus('Loading Oregon records…'); return;}
+  setStatus(OM.formatStats(OM.summarize(visibleCells(), state.layer)));
+}
+
+function syncButtons(){
+  var coast=$('btnCoast'), all=$('btnAll');
+  if(coast){coast.classList.toggle('on', state.region==='coast-range'); coast.setAttribute('aria-pressed', state.region==='coast-range'?'true':'false');}
+  if(all){all.classList.toggle('on', state.region!=='coast-range'); all.setAttribute('aria-pressed', state.region!=='coast-range'?'true':'false');}
+}
+
+function syncUrl(){
+  if(!map) return;
+  var c=map.getCenter();
+  var q=OM.buildQuery({
+    region: state.region,
+    layer: state.layer,
+    ll: {lat:c.lat, lon:c.lng},
+    z: map.getZoom(),
+    embed: Q.embed
+  });
+  try{ history.replaceState(null,'', location.pathname+q); }catch(e){}
+}
+
+function drawCells(){
+  if(!layerGroup) return;
+  layerGroup.clearLayers();
+  CELLS.forEach(function(cell){
+    if(!OM.matchesLayer(cell, state.layer)) return;
+    if(!isFinite(+cell.lat)||!isFinite(+cell.lon)) return;
+    var marker=L.circleMarker([+cell.lat,+cell.lon], Object.assign({renderer:canvas}, OM.styleFor(cell)));
+    marker.bindPopup(function(){return OM.popupHtml(cell);},{maxWidth:320});
+    marker.addTo(layerGroup);
+  });
+  updateStats();
+}
+
+function flyPreset(region){
+  state.region=region==='coast-range'?'coast-range':'';
+  var preset=state.region==='coast-range'?OM.COAST_RANGE:OM.STATEWIDE;
+  map.setView([preset.lat, preset.lon], preset.z);
+  syncButtons();
+  syncUrl();
+}
+
+function copyText(text, btn, doneLabel){
+  function done(){
+    if(!btn) return;
+    var prev=btn.textContent;
+    btn.textContent=doneLabel;
+    setTimeout(function(){btn.textContent=prev;}, 1600);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done, function(){window.prompt('Copy this:', text); done();});
+  }else{
+    window.prompt('Copy this:', text); done();
+  }
+}
+
+function embedView(){
+  var c=map.getCenter();
+  var html=OM.embedSnippet({
+    origin: location.origin,
+    pathname: location.pathname,
+    region: state.region,
+    layer: state.layer,
+    ll: {lat:c.lat, lon:c.lng},
+    z: map.getZoom()
+  });
+  copyText(html, $('embedBtn'), 'Copied');
+}
+
+function buildMap(){
+  var dark=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Tiles &copy; Esri'});
+  var topo=L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenTopoMap (CC-BY-SA), OpenStreetMap'});
+  map=L.map('orMap',{center:[Q.view.lat,Q.view.lon],zoom:Q.view.z,preferCanvas:true,layers:[dark]});
+  L.control.layers({'Dark':dark,'Topo':topo},null,{position:'topright'}).addTo(map);
+  try{ if(map.dragging&&map.dragging._draggable) map.dragging._draggable.options.clickTolerance=22; }catch(e){}
+  canvas=L.canvas({padding:0.5,tolerance:16});
+  layerGroup=L.layerGroup().addTo(map);
+  map.on('moveend', function(){ updateStats(); syncUrl(); });
+  setTimeout(function(){ map.invalidateSize(); }, 50);
+}
+
+function boot(){
+  if(Q.embed) document.documentElement.classList.add('embed');
+  var live=document.querySelector('.map-live');
+  var still=document.querySelector('figure.map-static');
+  if(live) live.style.display='block';
+  if(still && window.L) still.style.display='none';
+  var layerSel=$('orLayer');
+  if(layerSel){
+    layerSel.value=state.layer;
+    layerSel.addEventListener('change', function(){
+      state.layer=OM.parseQuery('?layer='+encodeURIComponent(layerSel.value)).layer;
+      layerSel.value=state.layer;
+      drawCells();
+      syncUrl();
+    });
+  }
+  $('btnCoast').addEventListener('click', function(){ flyPreset('coast-range'); });
+  $('btnAll').addEventListener('click', function(){ flyPreset(''); });
+  $('embedBtn').addEventListener('click', embedView);
+  syncButtons();
+  if(!window.L){ setStatus('Map library failed to load'); return; }
+  buildMap();
+  pagedFetch(CELLS_URL).then(function(rows){
+    CELLS=rows||[];
+    drawCells();
+    syncUrl();
+  }).catch(function(){
+    setStatus('Could not load Oregon records');
+  });
+}
+
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', boot);
+else boot();
+})();
+</script>
+</body></html>
