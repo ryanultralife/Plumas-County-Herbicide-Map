@@ -9,7 +9,7 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Creek Team OC | Orange | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
 | Valley Improvement Projects (VIP) | Stanislaus | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
 | Central California Environmental Justice Network (CCEJN) | Fresno, Kern | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
-| EPIC (Environmental Protection Information Center) | Humboldt | 2026-12-04 | Partner: replied yes 12/5; map added to EPIC herbicide-report community toolkit 12/17; EPIC replied 12/18 asking about the lower Klamath watersheds (Green Diamond THPs around the Yurok Reservation, Bald Hills, Redwood Valley and the Redwood National Park area) and whether file folders can be shared through Google Drive; reply not yet drafted, sharing decision pending |
+| EPIC (Environmental Protection Information Center) | Humboldt | 2026-12-04 | Partner: replied yes 12/5; map added to EPIC herbicide-report community toolkit 12/17; replied 12/18 asking about lower Klamath watersheds and Google Drive folders (data sent 12/18); replied 12/19 asking to schedule a Zoom walkthrough of SprayMap features (reply draft pending for Ryan) |
 | CleanEarth4Kids | San Diego | 2026-12-17 | Intro sent |
 | YardSmartMarin | Marin | 2026-12-17 | Intro sent |
 | Communities United for Water Protection | Humboldt | 2026-12-17 | Replied 12/17: asked about Siskiyou/Trinity data (Klamath) - for Ryan |
@@ -41,6 +41,14 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Surfrider Foundation — San Mateo County Chapter | San Mateo | 2026-12-18 | Intro sent (daily run) |
 | Poison Free Malibu | Los Angeles | 2026-12-18 | Intro sent (daily run) |
 | Center for Community Action and Environmental Justice (CCAEJ) | Riverside, San Bernardino | 2026-12-18 | Intro sent (daily run) |
+| Smith River Alliance | Del Norte | 2026-12-19 | Intro sent (daily run) |
+| Solano Land Trust | Solano | 2026-12-19 | Intro sent (daily run) |
+| Shasta Land Trust | Shasta | 2026-12-19 | Intro sent (daily run) |
+| Friends of the River | Sacramento | 2026-12-19 | Intro sent (daily run) |
+| Santa Clara Valley Bird Alliance | Santa Clara | 2026-12-19 | Intro sent (daily run) |
+| Golden Gate Bird Alliance | Alameda | 2026-12-19 | Intro sent (daily run) |
+| Ventura Land Trust | Ventura | 2026-12-19 | Intro sent (daily run) |
+| Lassen Land and Trails Trust | Lassen | 2026-12-19 | Intro sent (daily run) |
 | Feather River Action! | Plumas | - | ON HOLD per Ryan - do not contact |
 
 ## Contact-form only (not emailed)
@@ -51,8 +59,12 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 - Pesticide Action & Agroecology Network (Alameda)
 
 - Restore the Delta (San Joaquin)
+- American River Conservancy (El Dorado)
+- Save the American River Association (Sacramento)
+- Sierra Foothill Conservancy (Madera, Mariposa)
 
 ## Run log
 
 - 2026-12-17: 22 approved drafts sent (18 intros, 3 follow-ups, 1 reply to EPIC); daily run sent 5 intros (Yolo, Butte, San Luis Obispo, Imperial, Mendocino).
 - 2026-12-18: daily run sent 8 intros (Amador/Calaveras, Napa, Inyo/Mono, Mono, Contra Costa, San Mateo, Los Angeles, Riverside/San Bernardino); 0 follow-ups due; 1 contact-form-only logged (Restore the Delta).
+- 2026-12-19: daily run sent 8 intros (Del Norte, Solano, Shasta, Sacramento, Santa Clara, Alameda, Ventura, Lassen); 0 follow-ups due; 3 contact-form-only logged (American River Conservancy, Save the American River Association, Sierra Foothill Conservancy); EPIC replied 12/19 asking to schedule a Zoom walkthrough.
