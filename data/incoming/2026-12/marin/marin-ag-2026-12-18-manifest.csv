@@ -1,0 +1,4 @@
+file,bytes,type,pages_or_rows,text_layer,sha256,source_message,role
+PermitsSitesCommodities-Marin-2020-present.xlsx,192672,xlsx,PermitSiteCommSearchResults: 1279 nonempty rows incl. header,,a19168e6f002a56258c9baac1d6cc1436b63ee0ee8c8e07f120b075cb8ee93d1,1a28b9cd900504d3,"items 1 and 4: permits, sites and commodities"
+Notices of Intent-Marin-2020-present.pdf,3756025,pdf,13 pages,no (scanned),a4f933e9de6bb0ec80fa7d4fcd05465c2eb1477a1b339d4a05f0f27dd10a7044,1a28b9cd900504d3,"item 3: notices of intent, scanned"
+PermitConditions-Sites-Marin-2020-present.xlsx,150321,xlsx,SitesConditionsSearchResults: 25 nonempty rows incl. header; Condition 2 4-D Phenoxy text: empty,,790fbcffd4951604ee183ec059c394716db530fde05c1b367647fff14f2c9a49,1a28b9cd900504d3,item 2: permit conditions and sites
