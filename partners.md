@@ -49,6 +49,14 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Golden Gate Bird Alliance | Alameda | 2026-12-19 | Intro sent (daily run) |
 | Ventura Land Trust | Ventura | 2026-12-19 | Intro sent (daily run) |
 | Lassen Land and Trails Trust | Lassen | 2026-12-19 | Intro sent (daily run) |
+| Siskiyou Land Trust | Siskiyou | 2026-12-20 | Intro sent (daily run) |
+| Lake County Land Trust | Lake | 2026-12-20 | Intro sent (daily run) |
+| Placer Land Trust | Placer | 2026-12-20 | Intro sent (daily run) |
+| Sierra Streams Institute | Nevada | 2026-12-20 | Intro sent (daily run) |
+| San Joaquin Audubon Society | San Joaquin | 2026-12-20 | Intro sent (daily run) |
+| Upper Merced River Watershed Council | Mariposa | 2026-12-20 | Intro sent (daily run) |
+| Sutter Buttes Regional Land Trust | Sutter | 2026-12-20 | Intro sent (daily run) |
+| San Benito Agricultural Land Trust | San Benito | 2026-12-20 | Intro sent (daily run) |
 | Feather River Action! | Plumas | - | ON HOLD per Ryan - do not contact |
 
 ## Contact-form only (not emailed)
@@ -68,3 +76,4 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 - 2026-12-17: 22 approved drafts sent (18 intros, 3 follow-ups, 1 reply to EPIC); daily run sent 5 intros (Yolo, Butte, San Luis Obispo, Imperial, Mendocino).
 - 2026-12-18: daily run sent 8 intros (Amador/Calaveras, Napa, Inyo/Mono, Mono, Contra Costa, San Mateo, Los Angeles, Riverside/San Bernardino); 0 follow-ups due; 1 contact-form-only logged (Restore the Delta).
 - 2026-12-19: daily run sent 8 intros (Del Norte, Solano, Shasta, Sacramento, Santa Clara, Alameda, Ventura, Lassen); 0 follow-ups due; 3 contact-form-only logged (American River Conservancy, Save the American River Association, Sierra Foothill Conservancy); EPIC replied 12/19 asking to schedule a Zoom walkthrough.
+- 2026-12-20: daily run sent 8 intros (Siskiyou, Lake, Placer, Nevada, San Joaquin, Mariposa, Sutter, San Benito); 0 follow-ups due; 0 contact-form-only logged.
