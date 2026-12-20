@@ -1,0 +1,28 @@
+STATUS: DRAFTED — unsent Gmail draft in the spraymapca inbox (Gmail draft ID r-3400898584496955185)
+TO: Ashland County (WI), Public Records <publicrecords@ashlandcountywi.gov>
+SUBJECT: Wisconsin Public Records Law (Wis. Stat. §§ 19.31-19.39) request - pesticide and herbicide application logs, IPM policy and contracts, 2020-present (Ashland County)
+TRACKER ROW: wi-ashland-county-herbicide-alt
+CHANNEL: email
+LAW: Wisconsin Public Records Law (Wis. Stat. §§ 19.31-19.39)
+PREPARED: 2026-12-20
+PUBLIC REPO: agencies are named at office level; individual staff names and personal contact details are not used.
+WHY EMAIL: Official Ashland County Community information page (https://ashlandcountywi.gov/helpful_links), under Public Records Request, says that for public records requests other than Sheriff's Office records, email the county public-records mailbox with the request form filled out. That mailbox is on the ashlandcountywi.gov domain, which has working MX records. Replaces bounced publicrecords@co.ashland.wi.us (domain co.ashland.wi.us has no MX record).
+SIGNATURE: Gmail appends the account signature automatically, so no typed signature is included in the draft body.
+BACKGROUND: Bounce-recovery alternate channel for wi-ashland-county-herbicide (2026-12-20 email to publicrecords@co.ashland.wi.us bounced because the domain could not be found).
+
+--- body ---
+
+Dear Ashland County public records staff,
+
+We run spraymapca.org, a public, noncommercial map of reported pesticide and herbicide applications and nearby water-quality monitoring, expanding from California to all 50 states.
+
+Under Wisconsin Public Records Law (Wis. Stat. §§ 19.31-19.39), please provide electronic copies of records from January 1, 2020 to the present showing pesticide and herbicide applications by or on behalf of Ashland County:
+   1. Pesticide and herbicide application records or spray logs for county roadsides, rights-of-way, parks, trails, drainage channels, weed-control, mosquito-control and public facilities: date, road/route or site location, product name and EPA registration number, active ingredient, amount applied, area treated, target pest or vegetation, application method, and applicator (county crew or contractor);
+   2. Ashland County's integrated pest management (IPM) or vegetation management policy, plan or program description covering pesticide and herbicide use, and any annual IPM or pesticide use reports;
+   3. Contracts, task orders, work orders or bid documents for pesticide or herbicide application or vegetation management on Ashland County property, including contractor-submitted application reports;
+   4. Any GIS layers, maps or inventories of treated areas, roadside spray routes, aquatic/drainage treatment zones, or herbicide-free/buffer zones maintained by Ashland County.
+If no herbicide or pesticide was applied, or no such records exist, for a given area or period, a short statement saying so fully answers that part. Electronic copies in CSV or Excel, GIS files (shapefile or GeoJSON) where maintained, or PDF are preferred.
+
+This request serves the public interest in transparency and is not for commercial use. We request a waiver or reduction of any fees on that basis, and ask that you advise us of any direct-cost fees before they exceed $25. Please respond as soon as practicable and without delay under Wis. Stat. § 19.35(4)(a).
+
+Thank you for your time and assistance.
