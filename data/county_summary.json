@@ -2446,7 +2446,7 @@
        "rows": 80
       }
      ],
-     "note": "Basin maintenance records with no coordinates. Amounts are fluid ounces of product from the TOTAL OZ column; pounds of active ingredient are not derived.",
+     "note": "Basin maintenance records with no coordinates. Amounts are fluid ounces of product from the TOTAL OZ column; pounds of active ingredient are not derived. Overlap check 2026-12-21 against the 71 state PUR rows with Orange County Water District as operator (2020 and 2022-2025, all Orange County, none with coordinates): 74 of these rows do not overlap; 6 are ambiguous (February-May 2024, same month as a PUR Roundup QuikPro glyphosate row). None loaded: the rows have no coordinates, report fluid ounces of product rather than pounds, and the site has no loader for this source. See data/incoming/2026-12/ocwd/ocwd-pur-overlap-check.csv.",
      "files": "data/incoming/2026-12/ocwd/"
     }
    ],
@@ -2884,7 +2884,7 @@
        "rows": 16
       }
      ],
-     "note": "Basin maintenance records with no coordinates. Amounts are fluid ounces of product from the TOTAL OZ column; pounds of active ingredient are not derived.",
+     "note": "Basin maintenance records with no coordinates. Amounts are fluid ounces of product from the TOTAL OZ column; pounds of active ingredient are not derived. Overlap check 2026-12-21 against the 71 state PUR rows with Orange County Water District as operator (2020 and 2022-2025, all Orange County, none with coordinates): 14 of these rows do not overlap; 2 are ambiguous (February-May 2024, same month as a PUR Roundup QuikPro glyphosate row). None loaded: the rows have no coordinates, report fluid ounces of product rather than pounds, and the site has no loader for this source. See data/incoming/2026-12/ocwd/ocwd-pur-overlap-check.csv.",
      "files": "data/incoming/2026-12/ocwd/"
     }
    ],
