@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-21",
  "statewide": {
   "apps": 19998617,
-  "named": 15797416,
+  "named": 15801462,
   "pct": 79.0,
   "public_counties": [
    "Colusa",
@@ -419,8 +419,8 @@
   },
   "Yolo": {
    "apps": 269353,
-   "named": 258491,
-   "pct": 96.0,
+   "named": 262537,
+   "pct": 97.5,
    "region": "sacramento-valley",
    "access": "download"
   },

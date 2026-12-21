@@ -1,0 +1,217 @@
+{
+ "county": "Yolo",
+ "county_code": "57",
+ "sources": {
+  "Request_Item_1.xlsx": {
+   "bytes": 34703329,
+   "sha256": "3bc7f5f5423d74410059cab8cfdb131af267a2578517472b58cadee40d088a9b",
+   "sheet": "PermitSiteCommSearchResults",
+   "rows": 165736
+  },
+  "Request_Item_3.xlsx": {
+   "bytes": 5834662,
+   "sha256": "ecd1fd42b9ef73f3c39f0ab4c418e971a57fd6d84fff4f79cca58b91a2f8823e",
+   "sheet": "NoticeOfIntent",
+   "rows": 28942
+  }
+ },
+ "datasets": {
+  "yolo-permit-site-commodity-2020-2026.csv": {
+   "rows_in": 165736,
+   "rows_out": 165736,
+   "columns_dropped": [
+    "Agent Name",
+    "Mailing Address",
+    "City",
+    "State",
+    "Zip",
+    "Physical Add. 1",
+    "Physical Add. 2",
+    "Phys. City",
+    "Phys. State",
+    "Phys. Zip",
+    "Phone",
+    "Alternate Phone",
+    "Cell",
+    "Fax",
+    "Email",
+    "Location Narrative",
+    "Site Name"
+   ],
+   "unnamed_empty_columns_not_written": 1,
+   "columns_kept": [
+    "Permit Type",
+    "Permit Number",
+    "Permit Year",
+    "Version",
+    "Revision Type",
+    "Version Date",
+    "Operator",
+    "Issue Date",
+    "Effective Date",
+    "Expiration Date",
+    "Status",
+    "Permit Active",
+    "Site-ID",
+    "Size",
+    "Units",
+    "GIS Acres",
+    "M",
+    "T",
+    "R",
+    "S",
+    "Site Active",
+    "Commodity",
+    "Comm Code",
+    "Qualifier",
+    "Planted Size",
+    "Planted Units",
+    "From Date",
+    "To Date",
+    "Block",
+    "Commodity Active"
+   ],
+   "scrubbed_cells": {},
+   "operator_names_withheld_rows": {
+    "individual": 25051,
+    "family_trust": 517,
+    "individual_name_on_mixed_permit": 246,
+    "street_address_business_name": 1,
+    "personal_name_before_farm_name_removed": 30,
+    "former_personal_name_in_business_name_removed": 6
+   },
+   "permits": 954,
+   "permit_site_pairs": 9754,
+   "by_permit_year": {
+    "2020": 23492,
+    "2021": 21719,
+    "2022": 21745,
+    "2023": 23339,
+    "2024": 24582,
+    "2025": 25755,
+    "2026": 25104
+   },
+   "permit_types": {
+    "RMP": 155282,
+    "Op-Id": 10454
+   },
+   "rows_with_plss_section": 165736,
+   "classification": "permit_site_roster (permits, sites and commodities with PLSS section; not use records)",
+   "loadable_to_applications": false,
+   "loaded": false
+  },
+  "yolo-notices-of-intent-2020-2026.csv": {
+   "rows_in": 28942,
+   "rows_out": 28942,
+   "columns_dropped": [
+    "Block ID",
+    "Site Location",
+    "Site Name",
+    "Environmental Changes",
+    "Applicator Name",
+    "Applicator License #",
+    "Applicator License Type",
+    "Applicator Address",
+    "Submitted By",
+    "Entered By"
+   ],
+   "unnamed_empty_columns_not_written": 0,
+   "columns_kept": [
+    "Permit #",
+    "Permitee",
+    "Site Number",
+    "Meridian",
+    "Township",
+    "Range",
+    "Section",
+    "Application Date",
+    "Application Time",
+    "Commodity Code",
+    "Commodity",
+    "Planted Amount",
+    "Planted Units",
+    "EPA Reg No",
+    "Product Name",
+    "Restricted",
+    "Application Rate",
+    "Dilution",
+    "Quantity Used",
+    "Quantity Units",
+    "Treated Amount",
+    "Treated Units",
+    "Appl. Method",
+    "Fume Code",
+    "Target Pest",
+    "Document #",
+    "Submitted Date",
+    "TimeStamp Date",
+    "TimeStamp Time"
+   ],
+   "scrubbed_cells": {
+    "Target Pest:personal_name": 1
+   },
+   "operator_names_withheld_rows": {
+    "individual": 4711,
+    "personal_name_before_farm_name_removed": 8,
+    "individual_name_on_mixed_permit": 62,
+    "family_trust": 63
+   },
+   "permits": 257,
+   "notices_document_numbers": 17380,
+   "by_application_year": {
+    "2020": 2561,
+    "2021": 1848,
+    "2022": 3513,
+    "2023": 5552,
+    "2024": 4945,
+    "2025": 5162,
+    "2026": 5361
+   },
+   "restricted": {
+    "None": 14018,
+    "Cal": 5244,
+    "Both": 9386,
+    "Fed": 294
+   },
+   "application_method": {
+    "Ground": 16872,
+    "Fumigation": 8700,
+    "Aircraft": 2505,
+    "Other": 862,
+    "": 3
+   },
+   "rows_with_plss_section": 28942,
+   "permit_numbers_lowercased_in_source": 6307,
+   "classification": "planned_noi (notices of intent: planned restricted-material and other applications; not use records)",
+   "loadable_to_applications": false,
+   "loaded": false
+  }
+ },
+ "noi_site_crosscheck_with_item1": {
+  "same_permit_site_same_plss": 28922,
+  "same_permit_site_different_plss": 0,
+  "permit_site_not_in_item1": 20
+ },
+ "roster": {
+  "file": "yolo-permit-sites-noi-roster-2020-2026.csv",
+  "permits": 635,
+  "six_character_permits": 8,
+  "permits_in_items_1_and_3": 958,
+  "withheld_individual_permits": 320,
+  "withheld_family_trust_permits": 2,
+  "mixed_permits": [
+   "0600128",
+   "0600138",
+   "570515A",
+   "570855A",
+   "571414A",
+   "571809A"
+  ],
+  "already_in_earlier_yolo_rosters": 467,
+  "not_in_earlier_yolo_rosters": 168
+ },
+ "privacy": {
+  "individual_permits_withheld": 320,
+  "family_trust_permits_withheld": 2
+ }
+}
