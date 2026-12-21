@@ -83,3 +83,34 @@ July 2020 dates and area names. Blank sheets were checked by eye as well.
 The email wrappers carry sender and recipient names, email addresses and phone numbers. None of that
 is in these outputs; top-level files appear by file name only. The sheets carry no personal names.
 No raw files are committed.
+
+## Overlap check against state PUR rows (2026-12-21)
+
+The site database holds 71 CDPR PUR rows with Orange County Water District as the operator
+(permit 303071; 2020: 3, 2022: 12, 2023: 14, 2024: 25, 2025: 17). All are Orange County, all are
+monthly summary rows dated the 1st of the month, and none has coordinates. Their products are
+Lifeline (glufosinate-ammonium, 30 rows), Sureguard / Sureguard SC / Alligare Flumigard SC
+(flumioxazin, 30), Roundup QuikPro (glyphosate, monoammonium salt, 9 rows in January-May and
+October 2024 and March-May 2025), Suppress (capric acid, 1) and Sedgehammer+ (halosulfuron-methyl, 1).
+No PUR row for this operator reports triclopyr.
+
+Each of the 96 sheet rows was compared with those PUR rows on county, month, product or active
+ingredient, and amount. The result is in `ocwd-pur-overlap-check.csv`, one line per sheet row.
+
+| Classification | Rows | Rule |
+|---|---|---|
+| overlap | 0 | no sheet row matches a PUR row on product or active ingredient and amount |
+| ambiguous | 8 | glyphosate rows in February-May 2024, the same months as PUR Roundup QuikPro rows; the products differ (Roundup Custom vs Roundup QuikPro) and the units differ (fluid ounces of product vs pounds of active ingredient), so overlap can be neither confirmed nor ruled out |
+| non-overlap | 88 | triclopyr rows (3), and glyphosate rows in months with no PUR glyphosate row for this operator |
+
+By county as written: Orange 74 non-overlap and 6 ambiguous; Riverside 14 non-overlap and 2 ambiguous.
+
+Amounts cannot be compared directly: the sheets give fluid ounces of product and PUR gives pounds of
+active ingredient, and no pounds are derived here.
+
+**Not loaded.** None of the 96 rows is in the database. The non-overlapping rows also stay unloaded:
+they have no coordinates, so they could only be county-level records; their amounts are fluid ounces
+of product; and the repo has no loader for this source. Loading them as a new source would also need
+`build/gen_county_summary.py` to stop listing them as "received, not loaded", or the county panel
+would count them twice. They remain listed in `data/county_summary.json` as received, not loaded,
+and are shown in the county panel as held records.

@@ -1,0 +1,97 @@
+record_id,month,application_date,county_as_written,area_as_written,product,active_ingredient,amount_oz,pur_ocwd_row_in_month,pur_ocwd_glyphosate_row_in_month,classification,reason
+ocwd-001,2020-01,2020-01-14,Orange,Conrock Basin,Roundup Custom,glyphosate,270,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-002,2020-01,2020-01-22,Orange,Santiago Basin,Roundup Custom,glyphosate,190,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-003,2020-01,2020-01-23,Orange,Santiago Basin,Roundup Custom,glyphosate,200,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-004,2020-01,2020-01-27,Orange,Boat House,Roundup Custom,glyphosate,60,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-005,2020-01,2020-01-27,Orange,Burns Basin,Roundup Custom,glyphosate,120,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-006,2020-01,2020-01-28,Orange,Burns Basin,Roundup Custom,glyphosate,120,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-007,2020-04,2020-04-01,Orange,Conrock Basin,Roundup Custom,glyphosate,170,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-008,2020-04,2020-04-01,Orange,Conrock Basin,Roundup Custom,glyphosate,40,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-009,2020-05,2020-05-07,Riverside,OCWD office,Roundup Custom,glyphosate,30,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-010,2020-05,2020-05-08,Orange,Conrock Basin,Roundup Custom,glyphosate,210,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-011,2020-05,2020-05-08,Orange,Conrock Basin,Roundup Custom,glyphosate,32,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-012,2020-06,2020-06-19,Orange,Conrock Basin,Roundup Custom,glyphosate,340,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-013,2020-06,2020-06-19,Orange,Conrock Basin,Roundup Custom,glyphosate,200,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-014,2020-07,2020-07-03,Orange,Huckleberry,Roundup Custom,glyphosate,20,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-015,2020-07,2020-07-06,Orange,Huckleberry,Roundup Custom,glyphosate,34,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-016,2020-07,2020-07-13,Orange,Huckleberry,Roundup Custom,glyphosate,30,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-017,2020-07,2020-07-20,Orange,Conrock,Roundup Custom,glyphosate,300,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-018,2020-07,2020-07-27,Orange,5 Coves Marsh,Roundup Custom,glyphosate,40,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-019,2020-07,2020-07-28,Riverside,Prado 17,Roundup Custom,glyphosate,100,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-020,2020-08,2020-08-11,Orange,Huckleberry,Roundup Custom,glyphosate,80,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-021,2020-08,2020-08-11,Orange,Huckleberry,Roundup Custom,glyphosate,34,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-022,2020-08,2020-08-12,Orange,Huckleberry,Roundup Custom,glyphosate,70,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-023,2020-08,2020-08-25,Orange,Conrock Basin,Roundup Custom,glyphosate,10,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-024,2020-09,2020-09-09,Orange,Conrock Basin,Roundup Custom,glyphosate,10,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-025,2020-09,2020-09-09,Orange,Conrock Basin,Roundup Custom,glyphosate,30,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-026,2020-09,2020-09-15,Orange,Huckleberry Basin,Roundup Custom,glyphosate,20,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-027,2020-09,2020-09-15,Orange,Five Coves Marsh,Roundup Custom,glyphosate,170,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-028,2020-11,2020-11-02,Orange,Huckleberry Basin,Roundup Custom,glyphosate,40,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-029,2020-11,2020-11-02,Orange,Conrock Basin,Roundup Custom,glyphosate,30,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-030,2020-11,2020-11-03,Orange,Five Coves Marsh,Roundup Custom,glyphosate,30,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-031,2020-11,2020-11-03,Orange,Pump Station,Roundup Custom,glyphosate,10,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-032,2020-11,2020-11-03,Orange,Santiago Basin,Roundup Custom,glyphosate,10,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-033,2021-02,2021-02-08,Orange,Santiago Basin,Roundup Custom,glyphosate,140,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-034,2021-02,2021-02-10,Orange,Huckleberry Basin,Roundup Custom,glyphosate,320,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-035,2021-02,2021-02-11,Orange,Huckleberry Basin,Roundup Custom,glyphosate,370,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-036,2021-02,2021-02-19,Orange,Conrock Basin,Roundup Custom,glyphosate,220,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-037,2021-02,2021-02-26,Orange,Boat House,Roundup Custom,glyphosate,60,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-038,2021-02,2021-02-26,Orange,Pump Station,Roundup Custom,glyphosate,40,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-039,2021-04,2021-04-05,Orange,Mills Pond,Roundup Custom,glyphosate,50,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-040,2021-04,2021-04-08,Orange,Huckleberry Basin,Roundup Custom,glyphosate,110,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-041,2021-04,2021-04-09,Orange,Conrock Basin,Roundup Custom,glyphosate,220,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-042,2021-04,2021-04-14,Riverside,Prado 18,Roundup Custom,glyphosate,240,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-043,2021-06,2021-06-09,Orange,Huckleberry Basin,Roundup Custom,glyphosate,20,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-044,2021-08,2021-08-16,Riverside,Prado Garden,Roundup Custom,glyphosate,10,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-045,2022-01,2022-01-04,Orange,Huckleberry Basin,Roundup Custom,glyphosate,120,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-046,2022-01,2022-01-27,Orange,Burns Basin,Roundup Custom,glyphosate,60,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-047,2022-01,2022-01-31,Orange,Burns Basin,Roundup Custom,glyphosate,70,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-048,2022-02,2022-02-14,Orange,Burns Basin,Roundup Custom,glyphosate,80,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-049,2022-02,2022-02-21,Orange,Huckleberry Basin,Roundup Custom,glyphosate,160,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-050,2022-02,2022-02-22,Orange,Huckleberry Basin,Roundup Custom,glyphosate,70,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-051,2022-04,2022-04-14,Orange,Conrock Basin,Roundup Custom,glyphosate,160,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-052,2022-04,2022-04-29,Orange,Five Coves Marsh,Roundup Custom,glyphosate,20,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-053,2022-05,2022-05-23,Orange,Prado 19,Ranger Pro,glyphosate,175,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-054,2022-06,2022-06-27,Orange,Huckleberry Basin,Roundup Custom,glyphosate,40,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-055,2022-06,2022-06-28,Riverside,Prado Pheasant Field,Roundup Custom,glyphosate,80,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-056,2022-06,2022-06-30,Riverside,Prado Pheasant Field,Roundup Custom,glyphosate,100,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-057,2022-07,2022-07-14,Riverside,Prado 19,Ranger Pro,glyphosate,110,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-058,2022-07,2022-07-22,Riverside,Prado 19,Ranger Pro,glyphosate,20,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-059,2022-08,2022-08-01,Riverside,Endemic,Ranger Pro,glyphosate,60,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-060,2022-08,2022-08-30,Riverside,Native Garden Endemic,Ranger Pro,glyphosate,120,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-061,2023-02,2023-02-14,Orange,Huckleberry,Roundup Custom,glyphosate,130,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-062,2023-06,2023-06-08,Riverside,Prado 20,Ranger Pro,glyphosate,80,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-063,2023-06,2023-06-12,Riverside,Prado 20,Ranger Pro,glyphosate,100,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-064,2023-06,2023-06-13,Orange,Mills Pond,Roundup Custom,glyphosate,100,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-065,2023-06,2023-06-13,Orange,Conrock,Roundup Custom,glyphosate,60,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-066,2023-06,2023-06-14,Orange,Huckleberry,Roundup Custom,glyphosate,90,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-067,2023-09,2023-09-11,Orange,Huckleberry Basin,Roundup Custom,glyphosate,160,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-068,2023-09,2023-09-12,Orange,Huckleberry,Roundup Custom,glyphosate,230,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-069,2023-10,2023-10-20,Orange,Huckleberry,Roundup Custom,glyphosate,20,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-070,2023-10,2023-10-23,Orange,Huckleberry,Roundup Custom,glyphosate,50,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-071,2024-02,2024-02-15,Orange,Santiago Basin,Roundup Custom,glyphosate,120,yes,yes,ambiguous,same month as an OCWD PUR Roundup QuikPro (glyphosate) row; product differs and units differ (oz product vs lb AI)
+ocwd-072,2024-02,2024-02-16,Riverside,Prado Demonstration Garden,Roundup Custom,glyphosate,130,yes,yes,ambiguous,"same month as an OCWD PUR Roundup QuikPro (glyphosate) row; product differs and units differ (oz product vs lb AI); county written Riverside, PUR rows are Orange, and Prado-site counties are written inconsistently"
+ocwd-073,2024-02,2024-02-23,Orange,Conrock Basin,Roundup Custom,glyphosate,180,yes,yes,ambiguous,same month as an OCWD PUR Roundup QuikPro (glyphosate) row; product differs and units differ (oz product vs lb AI)
+ocwd-074,2024-02,2024-02-24,Orange,Conrock Basin,Roundup Custom,glyphosate,190,yes,yes,ambiguous,same month as an OCWD PUR Roundup QuikPro (glyphosate) row; product differs and units differ (oz product vs lb AI)
+ocwd-075,2024-02,2024-02-26,Orange,Huckleberry Basin,Roundup Custom,glyphosate,250,yes,yes,ambiguous,same month as an OCWD PUR Roundup QuikPro (glyphosate) row; product differs and units differ (oz product vs lb AI)
+ocwd-076,2024-03,2024-03-01,Orange,Huckleberry Basin,Roundup Custom,glyphosate,350,yes,yes,ambiguous,same month as an OCWD PUR Roundup QuikPro (glyphosate) row; product differs and units differ (oz product vs lb AI)
+ocwd-077,2024-04,2024-04-15,Orange,Santiago Basin,Roundup Custom,glyphosate,390,yes,yes,ambiguous,same month as an OCWD PUR Roundup QuikPro (glyphosate) row; product differs and units differ (oz product vs lb AI)
+ocwd-078,2024-05,2024-05-30,Riverside,Prado Demonstration Garden,Roundup Custom,glyphosate,280,yes,yes,ambiguous,"same month as an OCWD PUR Roundup QuikPro (glyphosate) row; product differs and units differ (oz product vs lb AI); county written Riverside, PUR rows are Orange, and Prado-site counties are written inconsistently"
+ocwd-079,2024-07,2024-07-02,Orange,Conrock Basin,Roundup Custom,glyphosate,100,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-080,2024-12,2024-12-02,Orange,Santiago Basin,Triclopyr 4,triclopyr,128,yes,no,non-overlap,triclopyr is not among the active ingredients in the OCWD PUR rows
+ocwd-081,2024-12,2024-12-06,Orange,Santiago Basin,Triclopyr 4,triclopyr,64,yes,no,non-overlap,triclopyr is not among the active ingredients in the OCWD PUR rows
+ocwd-082,2025-06,2025-06-19,Orange,Prado Research Plot,Roundup Custom,glyphosate,10,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-083,2025-07,2025-07-07,Orange,Santiago Basin,Triclopyr 4,triclopyr,25,no,no,non-overlap,triclopyr is not among the active ingredients in the OCWD PUR rows
+ocwd-084,2025-07,2025-07-08,Riverside,Prado Garden,Roundup Custom,glyphosate,50,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-085,2025-07,2025-07-28,Riverside,Prado 22,Roundup Custom,glyphosate,90,no,no,non-overlap,no OCWD PUR glyphosate row in this month; no OCWD PUR row in this month
+ocwd-086,2025-12,2025-12-03,Orange,Prado 23,Roundup Custom,glyphosate,60,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-087,2025-12,2025-12-11,Orange,Huckleberry,Roundup Custom,glyphosate,220,yes,no,non-overlap,no OCWD PUR glyphosate row in this month; the PUR rows this month are other active ingredients
+ocwd-088,2026-02,2026-02-06,Orange,Prado 22,Roundup Custom,glyphosate,120,no,no,non-overlap,no OCWD PUR glyphosate row in this month; PUR in the database ends in 2025
+ocwd-089,2026-02,2026-02-13,Orange,Mills Pond,Roundup Custom,glyphosate,220,no,no,non-overlap,no OCWD PUR glyphosate row in this month; PUR in the database ends in 2025
+ocwd-090,2026-02,2026-02-24,Orange,Fern Island,Roundup Custom,glyphosate,130,no,no,non-overlap,no OCWD PUR glyphosate row in this month; PUR in the database ends in 2025
+ocwd-091,2026-02,2026-02-25,Orange,Fern Island,Roundup Custom,glyphosate,160,no,no,non-overlap,no OCWD PUR glyphosate row in this month; PUR in the database ends in 2025
+ocwd-092,2026-02,2026-02-26,Orange,Fern Island,Roundup Custom,glyphosate,30,no,no,non-overlap,no OCWD PUR glyphosate row in this month; PUR in the database ends in 2025
+ocwd-093,2026-03,2026-03-03,Orange,Prado HQ,Roundup Custom,glyphosate,120,no,no,non-overlap,no OCWD PUR glyphosate row in this month; PUR in the database ends in 2025
+ocwd-094,2026-04,2026-04-17,Orange,Prado 23,Roundup Custom,glyphosate,70,no,no,non-overlap,no OCWD PUR glyphosate row in this month; PUR in the database ends in 2025
+ocwd-095,2026-04,2026-04-20,Orange,Prado 23,Roundup Custom,glyphosate,160,no,no,non-overlap,no OCWD PUR glyphosate row in this month; PUR in the database ends in 2025
+ocwd-096,2026-04,2026-04-22,Orange,Prado 22,Roundup Custom,glyphosate,60,no,no,non-overlap,no OCWD PUR glyphosate row in this month; PUR in the database ends in 2025
