@@ -1,0 +1,7 @@
+source_file,page_no,date,location_code,waterbody_type,product_name,active_ingredient,rate,total_applied,area_treated,target_weed,method,agency_code
+oc_7,1,2024-10-24,F01 S01,creek,Roundup,glyphosate,64 oz,128 oz,0.5 ac,All vegetation,Hand spray,QSI
+oc_7,2,2024-12-17,G00 D02,,Roundup Pro,glyphosate,64 oz,192 oz,1 acre per 100 gal,All vegetation,,QSI
+oc_7,3,2024-12-17,G02,,Roundup,glyphosate,32 oz,32 oz,1.03 ac,All vegetation,,QSI
+oc_8,1,2025-05-07,F03,,AquaMaster,glyphosate,64 oz,256 oz,1 acre = 100 gal,All vegetation,,QSI
+oc_8,2,2025-07-28,L03,,AquaMaster,glyphosate,64 oz,256 oz,1 acre = 100 gal,All vegetation,Hand spray,QSI
+oc_8,3,2025-07-22,J01,,AquaMaster,glyphosate,64 oz,256 oz,1 acre = 100 gal,All vegetation,Hand spray,QSI
