@@ -1,0 +1,105 @@
+organization_id,organization_name,location_id,location_name,location_type,huc8,lat,lon,state_fips,county_fips,provider
+USGS-MA,USGS Massachusetts Water Science Center,USGS-01109145,"MOUNT HOPE BAY NEAR NORTH TIVERTON, RI",Estuary,01090004,41.67371328000000,-71.2133800000000,44,005,NWIS
+USGS-MA,USGS Massachusetts Water Science Center,USGS-01117160,"EAST PASSAGE NARRAGANSETT BAY NEAR JAMESTOWN, RI",Estuary,01090004,41.51260207000000,-71.3494970000000,44,005,NWIS
+USGS-MA,USGS Massachusetts Water Science Center,USGS-413220071115501,RI-LTW  142,Well,01090004,41.53899177000000,-71.1981017000000,44,005,NWIS
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0003-A,Narragansett Bay,Estuary,01090004,41.4790000,-71.3260000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0007-A,Narragansett Bay,Estuary,01090004,41.4940000,-71.3240000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0009-B,Sakonnet River,Estuary,01090004,41.4730000,-71.1990000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0011-A,Narragansett Bay,Estuary,01090004,41.5150000,-71.3660000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0013-A,Sakonnet River,Estuary,01090004,41.5140000,-71.2020000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0017-B,Narragansett Bay,Estuary,01090004,41.5540000,-71.3140000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0019-A,Sakonnet River,Estuary,01090004,41.5590000,-71.2130000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0021-A,Narragansett Bay,Estuary,01090004,41.5970000,-71.3660000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0023-A,Sakonnet River,Estuary,01090004,41.5960000,-71.2390000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0027-A,Narragansett Bay,Estuary,01090004,41.6210000,-71.3580000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI00-0029-A,Sakonnet River,Estuary,01090004,41.6140000,-71.2400000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0004-B,Sakonnet River,Estuary,01090004,41.4710000,-71.2060000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0006-A,Narragansett Bay,Estuary,01090004,41.5070000,-71.3580000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0008-A,Sakonnet River,Estuary,01090004,41.4960000,-71.2220000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0012-A,Narragansett Bay,Estuary,01090004,41.5290000,-71.3190000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0016-A,Narragansett Bay,Estuary,01090004,41.5630000,-71.3590000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0018-A,Sakonnet River,Estuary,01090004,41.5660000,-71.2140000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0022-A,Narragansett Bay,Estuary,01090004,41.6100000,-71.2990000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0024-A,Sakonnet River,Estuary,01090004,41.5920000,-71.2100000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0028-A,Narragansett Bay,Estuary,01090004,41.6440000,-71.2720000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-RI01-0032-A,Narragansett Bay,Estuary,01090004,41.6770000,-71.3390000,44,005,STORET
+EMAP_CS,Environmental Monitoring and Assessment Program,EMAP_CS-VA93-718,Narragansett Bay,Estuary,01090004,41.5710000,-71.3510000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI03-0301-A,Narragansett Bay,Estuary,01090004,41.4490000000,-71.3730000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI03-0308-A,Sakonnet River,Estuary,01090004,41.5610000000,-71.2310000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI03-0311-A,Narragansett Bay,Estuary,01090004,41.6050000000,-71.2910000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI03-0313-A,Narragansett Bay,Estuary,01090004,41.6260000000,-71.3720000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI03-0321-A,Narragansett Bay,Estuary,01090004,41.4630000000,-71.3880000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI03-0327-A,Sakonnet River,Estuary,01090004,41.5790000000,-71.2300000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI03-0361-A,Narragansett Bay,Estuary,01090004,41.4760000000,-71.3810000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI03-0371-A,Narragansett Bay,Estuary,01090004,41.5960000000,-71.3630000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI03-0375-A,Narragansett Bay,Estuary,01090004,41.6590000000,-71.3750000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0304-A,Narragansett Bay,Estuary,01090004,41.4980000000,-71.3250000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0307-A,Narragansett Bay,Estuary,01090004,41.5660000000,-71.3440000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0314-A,Narragansett Bay,Estuary,01090004,41.6410000000,-71.3000000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0324-B,Sakonnet River,Estuary,01090004,41.4880000000,-71.2430000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0328-A,Sakonnet River,Estuary,01090004,41.5780000000,-71.2090000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0330-A,Narragansett Bay,Estuary,01090004,41.6470000000,-71.3700000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0461-A,Narragansett Bay,Estuary,01090004,41.4760000000,-71.3810000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0469-A,Narragansett Bay,Estuary,01090004,41.5250000000,-71.3420000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0471-A,Narragansett Bay,Estuary,01090004,41.5960000000,-71.3630000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0475-A,Narragansett Bay,Estuary,01090004,41.6590000000,-71.3750000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0483-A,Sakonnet River,Estuary,01090004,41.5680000000,-71.2190000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0486-A,Narragansett Bay,Estuary,01090004,41.4607000000,-71.3767000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI04-0487-A,Sakonnet River,Estuary,01090004,41.5012000000,-71.2159000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0001-A,Narragansett Bay,Estuary,01090004,41.6040000000,-71.2940000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0002-A,Sakonnet River,Estuary,01090004,41.6060000000,-71.2350000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0004-C,Narragansett Bay,Estuary,01090004,41.5250000000,-71.3260000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0006-C,Narragansett Bay,Estuary,01090004,41.4830000000,-71.3410000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0008-A,Sakonnet River,Estuary,01090004,41.4840000000,-71.2280000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0009-A,Sakonnet River,Estuary,01090004,41.5200000000,-71.2240000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0010-A,Narragansett Bay,Estuary,01090004,41.5190000000,-71.3630000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0012-A,Narragansett Bay,Estuary,01090004,41.6200000000,-71.3600000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0014-A,Narragansett Bay,Estuary,01090004,41.4780000000,-71.3630000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0015-A,Narragansett Bay,Estuary,01090004,41.6270000000,-71.2860000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0020-A,Narragansett Bay,Estuary,01090004,41.4520000000,-71.4110000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0021-A,Narragansett Bay,Estuary,01090004,41.6360000000,-71.2690000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0022-A,Narragansett Bay,Estuary,01090004,41.5400000000,-71.3520000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0024-A,Narragansett Bay,Estuary,01090004,41.5780000000,-71.3410000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0561-A,Narragansett Bay,Estuary,01090004,41.4760000000,-71.3810000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0569-A,Narragansett Bay,Estuary,01090004,41.5250000000,-71.3420000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0571-A,Narragansett Bay,Estuary,01090004,41.5960000000,-71.3630000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0575-A,Narragansett Bay,Estuary,01090004,41.6590000000,-71.3750000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0577-A,Narragansett Bay,Estuary,01090004,41.6700000000,-71.3340000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0583-A,Sakonnet River,Estuary,01090004,41.5680000000,-71.2190000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0586-A,Narragansett Bay,Estuary,01090004,41.4607000000,-71.3767000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI05-0587-A,Sakonnet River,Estuary,01090004,41.5012000000,-71.2159000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0027-B,Narragansett Bay,Estuary,01090004,41.6430000000,-71.3430000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0036-A,Narragansett Bay,Estuary,01090004,41.6250000000,-71.3370000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0037-A,Sakonnet River,Estuary,01090004,41.4690000000,-71.2280000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0038-A,Sakonnet River,Estuary,01090004,41.6310000000,-71.2340000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0039-A,Narragansett Bay,Estuary,01090004,41.5460000000,-71.3200000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0040-A,Sakonnet River,Estuary,01090004,41.5750000000,-71.2270000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0041-A,Narragansett Bay,Estuary,01090004,41.5780000000,-71.3790000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0042-A,Narragansett Bay,Estuary,01090004,41.5800000000,-71.3070000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0043-A,Narragansett Bay,Estuary,01090004,41.5550000000,-71.3930000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0045-A,Narragansett Bay,Estuary,01090004,41.5280000000,-71.3450000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0047-A,Narragansett Bay,Estuary,01090004,41.5080000000,-71.3850000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0048-A,Narragansett Bay,Estuary,01090004,41.6210000000,-71.3050000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0049-A,Sakonnet River,Estuary,01090004,41.4780000000,-71.2010000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0050-A,Sakonnet River,Estuary,01090004,41.5380000000,-71.2350000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0661-A,Narragansett Bay,Estuary,01090004,41.4760000000,-71.3810000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0669-A,Narragansett Bay,Estuary,01090004,41.5250000000,-71.3420000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0671-A,Narragansett Bay,Estuary,01090004,41.5960000000,-71.3630000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0675-A,Narragansett Bay,Estuary,01090004,41.6590000000,-71.3750000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0677-A,Narragansett Bay,Estuary,01090004,41.6700000000,-71.3340000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0683-A,Sakonnet River,Estuary,01090004,41.5680000000,-71.2190000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0686-A,Narragansett Bay,Estuary,01090004,41.4607000000,-71.3767000000,44,005,STORET
+EMAP_CS_WQX,Environmental Monitoring and Assessment Program,EMAP_CS_WQX-RI06-0687-A,Sakonnet River,Estuary,01090004,41.5012000000,-71.2159000000,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCA_RI-10105,NCA_RI-10105,Ocean,01090004,41.5101620000,-71.3502623200,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCA_RI-10107,NCA_RI-10107,Ocean,01090004,41.6153954100,-71.3494291400,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCA_RI-10109,NCA_RI-10109,Ocean,01090004,41.6137851100,-71.2160845600,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCA_RI-10123,NCA_RI-10123,Ocean,01090004,41.5593702100,-71.2313613800,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCA_RI-10124,NCA_RI-10124,Ocean,01090004,41.4905814600,-71.3593157500,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCA_RI-10126,NCA_RI-10126,Ocean,01090004,41.6731631900,-71.2185376200,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCCA10-1579,NCCA10-1579,Other-Surface Water,01090004,41.5102840000,-71.3504710000,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCCA10-1581,NCCA10-1581,Other-Surface Water,01090004,41.6152120000,-71.3491740000,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCCA10-1583,NCCA10-1583,Other-Surface Water,01090004,41.6136170000,-71.2159000000,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCCA10-1586,NCCA10-1586,Other-Surface Water,01090004,41.5523140000,-71.2192110000,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCCA10-1587,NCCA10-1587,Other-Surface Water,01090004,41.6336330000,-71.3598330000,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCCA10-1589,NCCA10-1589,Other-Surface Water,01090004,41.4906500000,-71.2143670000,44,005,STORET
+NARS_WQX,EPA National Aquatic Resources Survey (NARS),NARS_WQX-NCCA10-2586,NCCA10-2586,Other-Surface Water,01090004,41.5781670000,-71.3871500000,44,005,STORET

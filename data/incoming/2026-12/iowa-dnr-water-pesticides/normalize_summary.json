@@ -1,0 +1,81 @@
+{
+  "results_url": "https://www.waterqualitydata.us/data/Result/search?organization=21IOWA_WQX&characteristicType=Organics%2C%20Pesticide&siteType=Stream&siteType=Lake%2C%20Reservoir%2C%20Impoundment&startDateLo=01-01-2020&mimeType=csv&zip=no",
+  "stations_url": "https://www.waterqualitydata.us/data/Station/search?organization=21IOWA_WQX&characteristicType=Organics%2C%20Pesticide&siteType=Stream&siteType=Lake%2C%20Reservoir%2C%20Impoundment&startDateLo=01-01-2020&mimeType=csv&zip=no",
+  "raw_results_sha256": "2355ac6874a5e7e1bdaa056e3c3826d639407852ccce521f3b1ac6326879ceb9",
+  "raw_stations_sha256": "025443ab3630cc10a261ee9bb2a4d102cb640e553d2a2565f0042b20686ebba7",
+  "normalized_results_csv": "iowa-dnr-surface-water-pesticides-2020-2026.csv",
+  "normalized_results_sha256": "910258d452163a55adfffe1624f87c9e31553af428edee2e3c40ecb0cec8247f",
+  "normalized_stations_csv": "iowa-dnr-surface-water-stations-2020-2026.csv",
+  "normalized_stations_sha256": "194f6e9547a88c3db49549d1e836b7504a4f3b733349a90d59b42ad2ef7f9f32",
+  "station_count": 62,
+  "result_count": 15466,
+  "detected_count": 430,
+  "min_date": "2020-01-06",
+  "max_date": "2025-04-08",
+  "by_org": {
+    "21IOWA_WQX": 15466
+  },
+  "by_year": {
+    "2020": 3370,
+    "2024": 9598,
+    "2025": 2498
+  },
+  "by_site_type": {
+    "River/Stream": 15209,
+    "Canal Drainage": 257
+  },
+  "top_detected_chemicals": [
+    [
+      "Metolachlor",
+      164
+    ],
+    [
+      "Atrazine",
+      111
+    ],
+    [
+      "Acetochlor",
+      72
+    ],
+    [
+      "N,N-Diethyl-m-toluamide",
+      34
+    ],
+    [
+      "2-Chloro-4-isopropylamino-6-amino-s-triazine",
+      24
+    ],
+    [
+      "Dimethenamid",
+      8
+    ],
+    [
+      "Dicamba",
+      6
+    ],
+    [
+      "Dichlorprop",
+      4
+    ],
+    [
+      "2,4-D",
+      3
+    ],
+    [
+      "S-Ethyl dipropylthiocarbamate",
+      1
+    ],
+    [
+      "Bentazon",
+      1
+    ],
+    [
+      "Simazine",
+      1
+    ],
+    [
+      "Dinoseb",
+      1
+    ]
+  ]
+}

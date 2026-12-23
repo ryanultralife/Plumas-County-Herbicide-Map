@@ -1,0 +1,84 @@
+{
+  "source_url": "https://gis.dep.pa.gov/depgisprd/rest/services/emappa/eMapPA_External/MapServer/289",
+  "raw_feature_count": 8050,
+  "raw_features_sha256": "42cf12361edff74fe1d451b188020d0e1e61611b63424a5045b4586c95f500b8",
+  "normalized_csv": "pa-dep-pesticide-treatment-areas.csv",
+  "normalized_csv_sha256": "d3e743f5b4e391bce0f934306513e5aa755adeb90e60eae8b04086eb212978a6",
+  "total_rows": 4585,
+  "with_valid_pa_coords": 4563,
+  "organization_rows": 2364,
+  "private_individual_withheld_rows": 2221,
+  "by_program": {
+    "PA DEP Chapter 91 / Pesticide Treatment Area": 4399,
+    "NPDES Individual Pesticide Permit": 92,
+    "PA DEP Pesticide Treatment Area (ROW/Utility)": 58,
+    "NPDES PAG-15 Pesticide General Permit": 36
+  },
+  "by_sub_status": {
+    "ACTIVE": 4526,
+    "INACTIVE": 53,
+    "Unavailable": 6
+  },
+  "top_counties": [
+    [
+      "Lancaster",
+      165
+    ],
+    [
+      "Adams",
+      122
+    ],
+    [
+      "York",
+      97
+    ],
+    [
+      "Berks",
+      82
+    ],
+    [
+      "Cumberland",
+      67
+    ],
+    [
+      "Franklin",
+      64
+    ],
+    [
+      "Dauphin",
+      59
+    ],
+    [
+      "Lebanon",
+      54
+    ],
+    [
+      "Perry",
+      17
+    ],
+    [
+      "Bedford",
+      16
+    ],
+    [
+      "Blair",
+      15
+    ],
+    [
+      "Westmoreland",
+      14
+    ],
+    [
+      "Huntingdon",
+      13
+    ],
+    [
+      "Somerset",
+      10
+    ],
+    [
+      "Chester",
+      9
+    ]
+  ]
+}
