@@ -1,0 +1,63 @@
+{
+  "zip_sha256": "4bb79e967807f4003464793340b1b04c6926b8a6ba6e5aba0da7699cfacab21b",
+  "purchase_orders": 18,
+  "product_lines": 107,
+  "checks": {},
+  "po_total_usd_sum": 405217.74,
+  "pos_with_product_lines": [
+    "20925",
+    "20926",
+    "21759",
+    "21760",
+    "23099",
+    "23209",
+    "23306",
+    "24118",
+    "24119"
+  ],
+  "line_checks": {
+    "qty_x_price_yes": 35,
+    "qty_x_price_no": 1
+  },
+  "po_checks": {
+    "20925": [
+      "22053.70",
+      "yes"
+    ],
+    "20926": [
+      "25164.45",
+      "yes"
+    ],
+    "21759": [
+      "29150.20",
+      "yes"
+    ],
+    "21760": [
+      "28946.14",
+      "yes"
+    ],
+    "23099": [
+      "98671.45 (cases needed x cost per case, computed)",
+      "no"
+    ],
+    "23209": [
+      "63934.10 (cases needed x cost per case, computed)",
+      "no"
+    ],
+    "23306": [
+      "32381.78 (cases needed x cost per case, computed)",
+      "no"
+    ],
+    "24118": [
+      "25491.25",
+      "yes"
+    ],
+    "24119": [
+      "27412.00",
+      "yes"
+    ]
+  },
+  "raw_files_found": 18,
+  "raw_files_matched": 18,
+  "pages_match_transcription": true
+}
