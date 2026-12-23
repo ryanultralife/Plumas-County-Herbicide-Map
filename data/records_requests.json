@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "about": "Public-records paper trail for SprayMap California. One row per request to a public agency: what we asked, when, what came back, and whether it is on the site yet. Agencies are named at office level; individual staff are not published. Dates are day-precise where confirmed from the spraymapca inbox, month-precise (YYYY-MM) where reconstructed. 'sent'/'acknowledged' rows with no reply after 30 days are shown as follow-up due. Maintained by the monthly data-asks task; humans commit.",
   "status_legend": {
     "drafted": "letter written, not yet sent",
@@ -1939,11 +1939,11 @@
       "channel": "NextRequest portal",
       "ref": "26-887",
       "sent": "2026-12-04",
-      "status": "acknowledged",
-      "received": null,
+      "status": "delivered",
+      "received": "2026-12-23",
       "outcome": "Routed to the Environmental Health Department (2026-12-14); status email to follow; no determination or records yet.",
       "effect": null,
-      "notes": "Filed 2026-12-04 on Kings County NextRequest. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/19-kings-pw-herbicide-portal.txt. Official channel: https://countyofkingsca.nextrequest.com/ — department \"Public Works\". Kings County takes public records requests through its NextRequest portal (https://countyofkingsca.nextrequest.com/), which lists Public Works as a department. A Kings County Public Works job bulletin lists obtaining herbicide spraying permits and keeping spray logs among its duties. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-887, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/36-kings-pw-herbicide-followup.txt). Draft ID r-1664220828138264733. [sweep 2026-12-15] 2026-12-14 (about 10:39 PM PT): the County posted a message on NextRequest #26-887 saying it is continuing to review the request and has routed it to the Environmental Health Department, and that we will receive an email about the status of records. No determination, date or records yet. Status sent -> acknowledged. The unsent 2026-12-14 follow-up draft is not needed unless nothing further arrives."
+      "notes": "Filed 2026-12-04 on Kings County NextRequest. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w2/19-kings-pw-herbicide-portal.txt. Official channel: https://countyofkingsca.nextrequest.com/ — department \"Public Works\". Kings County takes public records requests through its NextRequest portal (https://countyofkingsca.nextrequest.com/), which lists Public Works as a department. A Kings County Public Works job bulletin lists obtaining herbicide spraying permits and keeping spray logs among its duties. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-887, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/36-kings-pw-herbicide-followup.txt). Draft ID r-1664220828138264733. [sweep 2026-12-15] 2026-12-14 (about 10:39 PM PT): the County posted a message on NextRequest #26-887 saying it is continuing to review the request and has routed it to the Environmental Health Department, and that we will receive an email about the status of records. No determination, date or records yet. Status sent -> acknowledged. The unsent 2026-12-14 follow-up draft is not needed unless nothing further arrives. [tracker 2026-12-23] 2026-12-23: Kings County Public Works released records for #26-887 (monthly summary results workbook). Received 2026-12-23; normalization and loading pending. Status acknowledged -> delivered."
     },
     {
       "id": "krcd-herbicide",
@@ -2419,7 +2419,7 @@
       "received": "2026-12-22",
       "outcome": null,
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349c32131075). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r4790399026700644011. Channel: Glenn County's Public Works contact page lists this main office inbox (https://www.countyofglenn.net/government/departments/public-works/contact-us), and the county accepts requests without its optional form. The Vegetative Environmental Management recommendations are written by the Agriculture Department, so the email asks Public Works to include or forward them. Copy: records-requests/outbox/2026-12-04-statewide-w3/21-glenn-pw-roadside.txt. The county's Vegetative Environmental Management page and 2026 chemical purchase RFP document roadside herbicide use by the Road Department. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-14] 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-14-followups/54-glenn-pw-roadside-followup.txt). Draft ID r2549793049157363709. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [sweep 2026-12-14 midday] 2026-12-14 (about 10:00 AM PT): the County replied by email that it has responsive documents and is compiling them, and anticipates responsive, non-protected documents will be available on or before 2026-12-28 because of the volume. It listed exemptions it may assert (privilege, personnel or similar files, preliminary drafts, financial information, deliberative process and privacy) and said it may later respond that it does not possess responsive records. Status sent -> acknowledged. [sweep 2026-12-22 catch-up] 2026-12-22 (about 4:49 PM PT): the County Counsel's office replied that the responsive records are in a SharePoint folder and that the County considers the request complete. The shared folder could not be downloaded without signing in, so the files are not yet retrieved, normalized or loaded. Status acknowledged -> delivered (records released; download pending). 2026-12-22 SharePoint link received (needs browser sign-in to retrieve files). [2026-12-22] Roadside herbicide records retrieved: 217 PDFs (386 pages). 17 monthly summary use reports for 2022-2026 (13 months from 2022-2025 are already on the site as state PUR rows for this operator; 4 are 2026 months; all are county-level rights-of-way totals); 118 handwritten VEM timecards and daily logs for 2021-2026 (scans, not transcribed); a timecard audit trail with dates and road codes but no product or amount; purchase bids, agreements and invoices; training records. Nothing loaded. Normalized in data/incoming/2026-12/glenn-pw/. Status stays delivered (received, not yet on site)."
+      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349c32131075). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r4790399026700644011. Channel: Glenn County's Public Works contact page lists this main office inbox (https://www.countyofglenn.net/government/departments/public-works/contact-us), and the county accepts requests without its optional form. The Vegetative Environmental Management recommendations are written by the Agriculture Department, so the email asks Public Works to include or forward them. Copy: records-requests/outbox/2026-12-04-statewide-w3/21-glenn-pw-roadside.txt. The county's Vegetative Environmental Management page and 2026 chemical purchase RFP document roadside herbicide use by the Road Department. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-14] 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-14-followups/54-glenn-pw-roadside-followup.txt). Draft ID r2549793049157363709. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [sweep 2026-12-14 midday] 2026-12-14 (about 10:00 AM PT): the County replied by email that it has responsive documents and is compiling them, and anticipates responsive, non-protected documents will be available on or before 2026-12-28 because of the volume. It listed exemptions it may assert (privilege, personnel or similar files, preliminary drafts, financial information, deliberative process and privacy) and said it may later respond that it does not possess responsive records. Status sent -> acknowledged. [sweep 2026-12-22 catch-up] 2026-12-22 (about 4:49 PM PT): the County Counsel's office replied that the responsive records are in a SharePoint folder and that the County considers the request complete. The shared folder could not be downloaded without signing in, so the files are not yet retrieved, normalized or loaded. Status acknowledged -> delivered (records released; download pending). 2026-12-22 SharePoint link received (needs browser sign-in to retrieve files). [2026-12-22] Roadside herbicide records retrieved: 217 PDFs (386 pages). 17 monthly summary use reports for 2022-2026 (13 months from 2022-2025 are already on the site as state PUR rows for this operator; 4 are 2026 months; all are county-level rights-of-way totals); 118 handwritten VEM timecards and daily logs for 2021-2026 (scans, not transcribed); a timecard audit trail with dates and road codes but no product or amount; purchase bids, agreements and invoices; training records. Nothing loaded. Normalized in data/incoming/2026-12/glenn-pw/. Status stays delivered (received, not yet on site). [tracker 2026-12-23] 2026-12-23 morning sweep lists the Glenn County Public Works release as received. The release was already logged on 2026-12-22 (received 2026-12-22); received date left as 2026-12-22. Status stays delivered."
     },
     {
       "id": "yuba-ag-sites",
@@ -3535,11 +3535,11 @@
       "channel": "NextRequest portal",
       "ref": "26-5461",
       "sent": "2026-12-17",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[cities-wave-1 2026-12-17] New CPRA request drafted, not sent. Official channel: NextRequest portal. The City of Sacramento processes Public Records Act requests through its official NextRequest portal (https://cityofsacramentoca.nextrequest.com/). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-17-cities-wave-1/27-city-of-sacramento-pca-portal.txt. No earlier request to this City was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Sacramento County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 17, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-17-cities-wave-1/README.md. [portal 2026-12-17] Submitted 2026-12-17 (6:31 PM PT) via official portal, ref 26-5461. Status drafted -> sent. 10-day determination under Gov. Code section 7922.535 due 2026-12-28."
+      "notes": "[cities-wave-1 2026-12-17] New CPRA request drafted, not sent. Official channel: NextRequest portal. The City of Sacramento processes Public Records Act requests through its official NextRequest portal (https://cityofsacramentoca.nextrequest.com/). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-17-cities-wave-1/27-city-of-sacramento-pca-portal.txt. No earlier request to this City was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Sacramento County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 17, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-17-cities-wave-1/README.md. [portal 2026-12-17] Submitted 2026-12-17 (6:31 PM PT) via official portal, ref 26-5461. Status drafted -> sent. 10-day determination under Gov. Code section 7922.535 due 2026-12-28. [tracker 2026-12-23] 2026-12-23: agency tracking number 26-5461 recorded. Estimated completion 2027-01-28. Status sent -> acknowledged."
     },
     {
       "id": "city-of-oakland-pca",
@@ -4501,11 +4501,11 @@
       "channel": "Email (recorder@provo.gov)",
       "ref": null,
       "sent": "2026-12-18",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Utah public records request drafted, not sent. Official channel: email to recorder@provo.gov. The Provo City GRAMA Request page (https://www.provo.gov/694/GRAMA-Request) says the City Recorder handles GRAMA requests and provides an \"Email the City Recorder\" contact for the City Recorder's Office (general office address). Unsent Gmail draft r-3727468517542729601 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-18-nationwide-100/004-ut-provo-herbicide.txt. Law cited: Utah Government Records Access and Management Act (GRAMA), Utah Code § 63G-2-101 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [sweep 2026-12-22 catch-up] 2026-12-21 (about 12:58 PM PT): the City said the GRAMA request lacks required requester information. Contact-info decision pending; not answered. Status sent -> awaiting_us."
+      "notes": "[nationwide-100 2026-12-18] New Utah public records request drafted, not sent. Official channel: email to recorder@provo.gov. The Provo City GRAMA Request page (https://www.provo.gov/694/GRAMA-Request) says the City Recorder handles GRAMA requests and provides an \"Email the City Recorder\" contact for the City Recorder's Office (general office address). Unsent Gmail draft r-3727468517542729601 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-18-nationwide-100/004-ut-provo-herbicide.txt. Law cited: Utah Government Records Access and Management Act (GRAMA), Utah Code § 63G-2-101 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [sweep 2026-12-22 catch-up] 2026-12-21 (about 12:58 PM PT): the City said the GRAMA request lacks required requester information. Contact-info decision pending; not answered. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "ut-ogden-herbicide",
@@ -4683,11 +4683,11 @@
       "channel": "Email (cityclerk@meridiancity.org)",
       "ref": null,
       "sent": "2026-12-18",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Idaho public records request drafted, not sent. Official channel: email to cityclerk@meridiancity.org. The City of Meridian Public Records page (https://meridiancity.org/city-clerk/public-records/) says the City Clerk is the City's custodian of records designated to receive public records requests, gives the City Clerk's Office email, and lists that office for general records requests. Unsent Gmail draft r10518267936223121 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-18-nationwide-100/017-id-city-of-meridian-herbicide.txt. Law cited: Idaho Public Records Act, Idaho Code Title 74, Chapter 1. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [inbox catch-up 2026-12-22] 2026-12-18: agency asks for requester name and contact details. Status sent -> awaiting_us."
+      "notes": "[nationwide-100 2026-12-18] New Idaho public records request drafted, not sent. Official channel: email to cityclerk@meridiancity.org. The City of Meridian Public Records page (https://meridiancity.org/city-clerk/public-records/) says the City Clerk is the City's custodian of records designated to receive public records requests, gives the City Clerk's Office email, and lists that office for general records requests. Unsent Gmail draft r10518267936223121 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-18-nationwide-100/017-id-city-of-meridian-herbicide.txt. Law cited: Idaho Public Records Act, Idaho Code Title 74, Chapter 1. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [inbox catch-up 2026-12-22] 2026-12-18: agency asks for requester name and contact details. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "id-achd-roadside",
@@ -5005,11 +5005,11 @@
       "channel": "Email (City of Bangor Public Access Officer)",
       "ref": null,
       "sent": "2026-12-18",
-      "status": "sent",
+      "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Maine public records request drafted, not sent. Official channel: Email (City of Bangor Public Access Officer). Email to the City of Bangor Public Access Officer (https://www.bangormaine.gov/701/FOAA-Requests; individual staff address redacted). Unsent Gmail draft saved (Gmail draft ID r-1452323243983473242). Copy: records-requests/outbox/2026-12-18-nationwide-100/043-me-city-of-bangor-herbicide.txt. Law cited: Maine Freedom of Access Act (FOAA), 1 M.R.S. § 400 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox."
+      "notes": "[nationwide-100 2026-12-18] New Maine public records request drafted, not sent. Official channel: Email (City of Bangor Public Access Officer). Email to the City of Bangor Public Access Officer (https://www.bangormaine.gov/701/FOAA-Requests; individual staff address redacted). Unsent Gmail draft saved (Gmail draft ID r-1452323243983473242). Copy: records-requests/outbox/2026-12-18-nationwide-100/043-me-city-of-bangor-herbicide.txt. Law cited: Maine Freedom of Access Act (FOAA), 1 M.R.S. § 400 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [tracker 2026-12-23] 2026-12-23: City of Bangor quoted a $50 fee for the records (fee deferred). Fee decision pending; not answered. Status sent -> awaiting_us."
     },
     {
       "id": "nhdot-roadside",
@@ -5465,13 +5465,13 @@
       "county": "Fairfax County, VA",
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on County property, 2020-present",
       "channel": "Email (Fairfax County countywide FOIA email)",
-      "ref": null,
+      "ref": "VFOIA-147301",
       "sent": "2026-12-18",
-      "status": "sent",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "Denied on residency grounds under Va. Code § 2.2-3704(A).",
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Virginia FOIA request drafted, not sent. Official channel: Email to FOIA@fairfaxcounty.gov. The Fairfax County Virginia Freedom of Information Act page (https://www.fairfaxcounty.gov/publicaffairs/foia) lists FOIA emails for County agencies including the Park Authority, Public Works and Environmental Services, and Transportation, and directs requests for agencies or entities not listed to the Countywide FOIA Officer at the countywide FOIA email; the countywide email is used so one request can be routed to each department holding responsive records. Unsent Gmail draft saved (Gmail draft ID r415163351821638485). Copy: records-requests/outbox/2026-12-18-nationwide-100/079-va-fairfax-county.txt. Law cited: Virginia Freedom of Information Act, Va. Code § 2.2-3700 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on County property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Virginia FOIA (Va. Code section 2.2-3704) grants access to citizens of the Commonwealth and representatives of the media; the agency page notes this citizenship provision. The request states its public-interest, noncommercial research and public-information purpose, and if the agency asks for requester eligibility or a Virginia contact, that should be reviewed before responding. [sent 2026-12-18] Sent from spraymapca mailbox."
+      "notes": "[nationwide-100 2026-12-18] New Virginia FOIA request drafted, not sent. Official channel: Email to FOIA@fairfaxcounty.gov. The Fairfax County Virginia Freedom of Information Act page (https://www.fairfaxcounty.gov/publicaffairs/foia) lists FOIA emails for County agencies including the Park Authority, Public Works and Environmental Services, and Transportation, and directs requests for agencies or entities not listed to the Countywide FOIA Officer at the countywide FOIA email; the countywide email is used so one request can be routed to each department holding responsive records. Unsent Gmail draft saved (Gmail draft ID r415163351821638485). Copy: records-requests/outbox/2026-12-18-nationwide-100/079-va-fairfax-county.txt. Law cited: Virginia Freedom of Information Act, Va. Code § 2.2-3700 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on County property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Virginia FOIA (Va. Code section 2.2-3704) grants access to citizens of the Commonwealth and representatives of the media; the agency page notes this citizenship provision. The request states its public-interest, noncommercial research and public-information purpose, and if the agency asks for requester eligibility or a Virginia contact, that should be reviewed before responding. [sent 2026-12-18] Sent from spraymapca mailbox. [tracker 2026-12-23] 2026-12-23: denied on residency grounds under Va. Code § 2.2-3704(A) (VFOIA-147301). Status sent -> refused."
     },
     {
       "id": "la-ldaf-pesticide-records",
@@ -5479,13 +5479,13 @@
       "county": "Statewide, LA",
       "program": "Statewide pesticide inspection, enforcement and applicator records, right-of-way and public agency herbicide applications, database extracts, 2020-present",
       "channel": "Email (LDAF public records email)",
-      "ref": null,
+      "ref": "#A247",
       "sent": "2026-12-18",
-      "status": "awaiting_us",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "Closed without records: LDAF says it has no electronic extract of the requested records (#A247).",
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Louisiana public records request drafted, not sent. Official channel: Email to publicrecords@ldaf.state.la.us. The LDAF Public records request page (https://www.ldaf.la.gov/about/contact/public-records) offers a Request public records form and lists the LDAF public records email under Contact info for the Custodian of Records. Unsent Gmail draft saved (Gmail draft ID r6122931211138033543). Copy: records-requests/outbox/2026-12-18-nationwide-100/080-la-ldaf-pesticide-records.txt. Law cited: Louisiana Public Records Law, La. R.S. 44:1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide inspection, enforcement and applicator records, right-of-way and public agency herbicide applications, database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. 2026-12-21 Clarification Letter (Ref #A247): quotes uniform fee schedule ($0.25/page emailed) and asks if requester will narrow scope by date range, geographic area, record type, or applicator."
+      "notes": "[nationwide-100 2026-12-18] New Louisiana public records request drafted, not sent. Official channel: Email to publicrecords@ldaf.state.la.us. The LDAF Public records request page (https://www.ldaf.la.gov/about/contact/public-records) offers a Request public records form and lists the LDAF public records email under Contact info for the Custodian of Records. Unsent Gmail draft saved (Gmail draft ID r6122931211138033543). Copy: records-requests/outbox/2026-12-18-nationwide-100/080-la-ldaf-pesticide-records.txt. Law cited: Louisiana Public Records Law, La. R.S. 44:1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide inspection, enforcement and applicator records, right-of-way and public agency herbicide applications, database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. 2026-12-21 Clarification Letter (Ref #A247): quotes uniform fee schedule ($0.25/page emailed) and asks if requester will narrow scope by date range, geographic area, record type, or applicator. [tracker 2026-12-23] 2026-12-23: LDAF (#A247) replied that it has no electronic extract of the requested records; no records produced. Status awaiting_us -> refused."
     },
     {
       "id": "ladotd-roadside",
@@ -5929,11 +5929,11 @@
       "channel": "Email (FOIA)",
       "ref": null,
       "sent": "2026-12-18",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (MDARD-FOIA@Michigan.gov). The MDARD Freedom of Information Act Process page (https://www.michigan.gov/mdard/about/foia) says FOIA requests can be submitted to MDARD online, via email, or by mail, and lists the MDARD FOIA email (general office address). MDARD notes that requests should include a name, phone number and mailing address. Unsent Gmail draft saved (Gmail draft ID r9099144325643365583). Copy: records-requests/outbox/2026-12-18-nationwide-50state/006-mi-mdard-pesticide-records.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22: the Department sent a response and a letter about missing contact information. Contact-info decision pending; not answered. Status sent -> awaiting_us. 2026-12-22 letters citing MCL 15.233(1): requires requester complete name, USPS-compliant postal address, and agent individual contact info."
+      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (MDARD-FOIA@Michigan.gov). The MDARD Freedom of Information Act Process page (https://www.michigan.gov/mdard/about/foia) says FOIA requests can be submitted to MDARD online, via email, or by mail, and lists the MDARD FOIA email (general office address). MDARD notes that requests should include a name, phone number and mailing address. Unsent Gmail draft saved (Gmail draft ID r9099144325643365583). Copy: records-requests/outbox/2026-12-18-nationwide-50state/006-mi-mdard-pesticide-records.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22: the Department sent a response and a letter about missing contact information. Contact-info decision pending; not answered. Status sent -> awaiting_us. 2026-12-22 letters citing MCL 15.233(1): requires requester complete name, USPS-compliant postal address, and agent individual contact info. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "mi-mdot-roadside",
@@ -5957,11 +5957,11 @@
       "channel": "Email (FOIA Division)",
       "ref": null,
       "sent": "2026-12-18",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (FOIA@detroitmi.gov). The City of Detroit Non-Police Freedom of Information Act Request page (https://detroitmi.gov/departments/law-department/submit-foia-request/non-police-freedom-information-act-request) lists email submission to the Law Department FOIA Division at its general FOIA office address, as an alternative to its online form. Unsent Gmail draft saved (Gmail draft ID r-4325806258329101931). Copy: records-requests/outbox/2026-12-18-nationwide-50state/008-mi-city-of-detroit-herbicide.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 11:21 AM PT): the City asked for full name and mailing address. Contact-info decision pending; not answered. Status sent -> awaiting_us."
+      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (FOIA@detroitmi.gov). The City of Detroit Non-Police Freedom of Information Act Request page (https://detroitmi.gov/departments/law-department/submit-foia-request/non-police-freedom-information-act-request) lists email submission to the Law Department FOIA Division at its general FOIA office address, as an alternative to its online form. Unsent Gmail draft saved (Gmail draft ID r-4325806258329101931). Copy: records-requests/outbox/2026-12-18-nationwide-50state/008-mi-city-of-detroit-herbicide.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 11:21 AM PT): the City asked for full name and mailing address. Contact-info decision pending; not answered. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "grand-rapids-mi-city-herbicide",
@@ -5969,13 +5969,13 @@
       "county": "Kent County, MI",
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Email (City Attorney's Office (FOIA))",
-      "ref": null,
+      "ref": "PR-2026-1376",
       "sent": "2026-12-18",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (foiareq@grcity.us). The City of Grand Rapids Freedom of Information Act Request page (https://www.grandrapidsmi.gov/departments/attorneys-office/freedom-of-information-act-request/) lists the City Attorney's Office FOIA email (general office address) for City records requests. Unsent Gmail draft saved (Gmail draft ID r7873564358817572537). Copy: records-requests/outbox/2026-12-18-nationwide-50state/009-mi-city-of-grand-rapids-herbicide.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:52 AM PT): City of Grand Rapids FOIA replied, opening by quoting MCL 15.233 Sec. 3 on written requests. The rest of the message was not read in this run, so the status is unchanged. [inbox catch-up 2026-12-22] 2026-12-21: city says a FOIA request must include the requester name, address and contact information. Status sent -> awaiting_us."
+      "notes": "[nationwide-50state 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (foiareq@grcity.us). The City of Grand Rapids Freedom of Information Act Request page (https://www.grandrapidsmi.gov/departments/attorneys-office/freedom-of-information-act-request/) lists the City Attorney's Office FOIA email (general office address) for City records requests. Unsent Gmail draft saved (Gmail draft ID r7873564358817572537). Copy: records-requests/outbox/2026-12-18-nationwide-50state/009-mi-city-of-grand-rapids-herbicide.txt. Law cited: Michigan Freedom of Information Act, MCL 15.231 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:52 AM PT): City of Grand Rapids FOIA replied, opening by quoting MCL 15.233 Sec. 3 on written requests. The rest of the message was not read in this run, so the status is unchanged. [inbox catch-up 2026-12-22] 2026-12-21: city says a FOIA request must include the requester name, address and contact information. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged. [tracker 2026-12-23] 2026-12-23: agency tracking number PR-2026-1376 recorded."
     },
     {
       "id": "oh-oda-pesticide-records",
@@ -6249,13 +6249,13 @@
       "county": "Statewide, PA",
       "program": "Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present",
       "channel": "Email (PDA Right-to-Know email)",
-      "ref": null,
+      "ref": "RTK #261261",
       "sent": "2026-12-18",
       "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Pennsylvania public records request drafted, not sent. Official channel: Email (PDA Right-to-Know email). The PDA Right-to-Know Law Policy page (https://www.agriculture.pa.gov/right-to-know/Pages/default.aspx) states that a written RTKL request to PDA may be submitted by e-mail to the PDA Agency Open Records Officer at its Right-to-Know email address (general office address). Unsent Gmail draft saved (Gmail draft ID r519310335793368031). Copy: records-requests/outbox/2026-12-18-nationwide-50state/029-pa-pda-pesticide-records.txt. Law cited: Pennsylvania Right-to-Know Law, 65 P.S. § 67.101 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [ack 2026-12-18] 2026-12-18 (about 6:29 PM PT): PDA Right-to-Know Law (RTKL) Office confirmed receipt (automatic reply plus a reply in the same thread) and said requests are processed under the RTKL; correspondence received after 5 PM or when the Office is closed is marked received the next business day. Status sent -> acknowledged."
+      "notes": "[nationwide-50state 2026-12-18] New Pennsylvania public records request drafted, not sent. Official channel: Email (PDA Right-to-Know email). The PDA Right-to-Know Law Policy page (https://www.agriculture.pa.gov/right-to-know/Pages/default.aspx) states that a written RTKL request to PDA may be submitted by e-mail to the PDA Agency Open Records Officer at its Right-to-Know email address (general office address). Unsent Gmail draft saved (Gmail draft ID r519310335793368031). Copy: records-requests/outbox/2026-12-18-nationwide-50state/029-pa-pda-pesticide-records.txt. Law cited: Pennsylvania Right-to-Know Law, 65 P.S. § 67.101 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [ack 2026-12-18] 2026-12-18 (about 6:29 PM PT): PDA Right-to-Know Law (RTKL) Office confirmed receipt (automatic reply plus a reply in the same thread) and said requests are processed under the RTKL; correspondence received after 5 PM or when the Office is closed is marked received the next business day. Status sent -> acknowledged. [tracker 2026-12-23] 2026-12-23: requester details given or clarified. Agency reference RTK #261261. Status stays acknowledged."
     },
     {
       "id": "penndot-roadside",
@@ -7971,13 +7971,13 @@
       "county": "Washtenaw County, MI",
       "program": "Parks, natural area preservation, public services, street and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (City Clerk FOIA)",
-      "ref": null,
+      "ref": "5100",
       "sent": "2026-12-19",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-3 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (cityclerk@a2gov.org), verified on https://www.a2gov.org/city-clerk/records-request-foia/. Unsent Gmail draft saved (Gmail draft ID r5425115613180207356). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/052-mi-city-of-ann-arbor-herbicide.txt. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, natural area preservation, public services, street and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [ack 2026-12-19] Automatic reply received at about 8:45 AM PT on 2026-12-19 from the Ann Arbor City Clerk's Office, stating that FOIA requests will be answered within five business days after the day received. The office listed holiday closures on December 24, 25 and 31, 2026 and January 1, 2027. Status sent -> acknowledged. [intake 2026-12-21 morning] 2026-12-21 (about 8:01 AM PT): Ann Arbor said Michigan FOIA requires the requestor full name and address, plus contact information such as phone or email. Status acknowledged -> awaiting_us."
+      "notes": "[nationwide-wave-3 2026-12-18] New MI public records request drafted, not sent. Official channel: Email (cityclerk@a2gov.org), verified on https://www.a2gov.org/city-clerk/records-request-foia/. Unsent Gmail draft saved (Gmail draft ID r5425115613180207356). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/052-mi-city-of-ann-arbor-herbicide.txt. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, natural area preservation, public services, street and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [ack 2026-12-19] Automatic reply received at about 8:45 AM PT on 2026-12-19 from the Ann Arbor City Clerk's Office, stating that FOIA requests will be answered within five business days after the day received. The office listed holiday closures on December 24, 25 and 31, 2026 and January 1, 2027. Status sent -> acknowledged. [intake 2026-12-21 morning] 2026-12-21 (about 8:01 AM PT): Ann Arbor said Michigan FOIA requires the requestor full name and address, plus contact information such as phone or email. Status acknowledged -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged. [tracker 2026-12-23] 2026-12-23: agency tracking number 5100 recorded."
     },
     {
       "id": "mi-city-of-lansing-herbicide",
@@ -8057,11 +8057,11 @@
       "channel": "Email (County KORA Officer)",
       "ref": null,
       "sent": "2026-12-19",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-3 2026-12-18] New KS public records request drafted, not sent. Official channel: Email (kora-fio@sedgwick.gov), verified on https://www.sedgwickcounty.org/kora/. Unsent Gmail draft saved (Gmail draft ID r3286259982273035565). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/058-ks-sedgwick-county-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County parks, public works roadsides and noxious weed control pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency asks for requester name and contact details. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-3 2026-12-18] New KS public records request drafted, not sent. Official channel: Email (kora-fio@sedgwick.gov), verified on https://www.sedgwickcounty.org/kora/. Unsent Gmail draft saved (Gmail draft ID r3286259982273035565). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/058-ks-sedgwick-county-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County parks, public works roadsides and noxious weed control pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency asks for requester name and contact details. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged. [tracker 2026-12-23] 2026-12-23: Sedgwick County acknowledged the request and forwarded it to Public Works."
     },
     {
       "id": "mn-dakota-county-herbicide",
@@ -8225,11 +8225,11 @@
       "channel": "Email (County FOIA Officer)",
       "ref": null,
       "sent": "2026-12-19",
-      "status": "awaiting_us",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "Denied on residency grounds under Va. Code § 2.2-3704(A).",
       "effect": null,
-      "notes": "[nationwide-wave-3 2026-12-18] New VA public records request drafted, not sent. Official channel: Email (FOIAofficer@arlingtonva.us), verified on https://www.arlingtonva.us/Government/Programs/FOIA/Requests. Unsent Gmail draft saved (Gmail draft ID r4514660965768358229). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/070-va-arlington-county-herbicide.txt. Law cited: Virginia Freedom of Information Act (Va. Code § 2.2-3700 et seq.). VA FOIA caveat: Va. Code § 2.2-3704(A) grants statutory FOIA rights to Virginia citizens and qualifying media; agencies may still fulfill non-resident public-interest requests voluntarily. Scope: County parks, natural resources, Department of Environmental Services roadsides and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [ack 2026-12-19] Automatic reply received at about 8:45 AM PT on 2026-12-19 from the Arlington County FOIA Officer, confirming the FOIA Officer mailbox was reached and noting that the County may charge reasonable fees not exceeding its actual cost and will provide an advance fee estimate on request or if costs are expected to exceed $200. Status sent -> acknowledged. [inbox catch-up 2026-12-22] 2026-12-21: Arlington County asked for the requester legal address. Contact-info decision pending; not answered. Status acknowledged -> awaiting_us."
+      "notes": "[nationwide-wave-3 2026-12-18] New VA public records request drafted, not sent. Official channel: Email (FOIAofficer@arlingtonva.us), verified on https://www.arlingtonva.us/Government/Programs/FOIA/Requests. Unsent Gmail draft saved (Gmail draft ID r4514660965768358229). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/070-va-arlington-county-herbicide.txt. Law cited: Virginia Freedom of Information Act (Va. Code § 2.2-3700 et seq.). VA FOIA caveat: Va. Code § 2.2-3704(A) grants statutory FOIA rights to Virginia citizens and qualifying media; agencies may still fulfill non-resident public-interest requests voluntarily. Scope: County parks, natural resources, Department of Environmental Services roadsides and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [ack 2026-12-19] Automatic reply received at about 8:45 AM PT on 2026-12-19 from the Arlington County FOIA Officer, confirming the FOIA Officer mailbox was reached and noting that the County may charge reasonable fees not exceeding its actual cost and will provide an advance fee estimate on request or if costs are expected to exceed $200. Status sent -> acknowledged. [inbox catch-up 2026-12-22] 2026-12-21: Arlington County asked for the requester legal address. Contact-info decision pending; not answered. Status acknowledged -> awaiting_us. [tracker 2026-12-23] 2026-12-22: requester details given to the agency. 2026-12-23: denied on residency grounds under Va. Code § 2.2-3704(A). Status awaiting_us -> refused."
     },
     {
       "id": "va-loudoun-county-herbicide",
@@ -8265,13 +8265,13 @@
       "county": "Independent City (Chesapeake), VA",
       "program": "Parks, public works, street and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (City FOIA Office)",
-      "ref": null,
+      "ref": "#R-2026-2163",
       "sent": "2026-12-19",
-      "status": "acknowledged",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "Denied on residency grounds under Va. Code § 2.2-3704(A).",
       "effect": null,
-      "notes": "[nationwide-wave-3 2026-12-18] New VA public records request drafted, not sent. Official channel: Email (FOIA@cityofchesapeake.net), verified on https://cityofchesapeake.net/foia. Unsent Gmail draft saved (Gmail draft ID r-2206620601134897442). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/073-va-city-of-chesapeake-herbicide.txt. Law cited: Virginia Freedom of Information Act (Va. Code § 2.2-3700 et seq.). VA FOIA caveat: Va. Code § 2.2-3704(A) grants statutory FOIA rights to Virginia citizens and qualifying media; agencies may still fulfill non-resident public-interest requests voluntarily. Scope: Parks, public works, street and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [ack 2026-12-19] Automatic reply received at about 8:45 AM PT on 2026-12-19 from the Chesapeake FOIA office, noting that FOIA requests can also be submitted through the City's JustFOIA portal (https://cityofchesapeake.justfoia.com/publicportal/home/newrequest) and that the City requires requesters to provide their name and legal address under Va. Code Section 2.2-3704(A), otherwise the request may be delayed or denied. Status sent -> acknowledged."
+      "notes": "[nationwide-wave-3 2026-12-18] New VA public records request drafted, not sent. Official channel: Email (FOIA@cityofchesapeake.net), verified on https://cityofchesapeake.net/foia. Unsent Gmail draft saved (Gmail draft ID r-2206620601134897442). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/073-va-city-of-chesapeake-herbicide.txt. Law cited: Virginia Freedom of Information Act (Va. Code § 2.2-3700 et seq.). VA FOIA caveat: Va. Code § 2.2-3704(A) grants statutory FOIA rights to Virginia citizens and qualifying media; agencies may still fulfill non-resident public-interest requests voluntarily. Scope: Parks, public works, street and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [ack 2026-12-19] Automatic reply received at about 8:45 AM PT on 2026-12-19 from the Chesapeake FOIA office, noting that FOIA requests can also be submitted through the City's JustFOIA portal (https://cityofchesapeake.justfoia.com/publicportal/home/newrequest) and that the City requires requesters to provide their name and legal address under Va. Code Section 2.2-3704(A), otherwise the request may be delayed or denied. Status sent -> acknowledged. [tracker 2026-12-23] 2026-12-22: requester details given to the agency. 2026-12-23: denied on residency grounds under Va. Code § 2.2-3704(A) (#R-2026-2163). Status acknowledged -> refused."
     },
     {
       "id": "va-city-of-alexandria-herbicide",
@@ -8279,13 +8279,13 @@
       "county": "Independent City (Alexandria), VA",
       "program": "Parks, Recreation & Cultural Activities, Transportation & Environmental Services roadsides and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (City FOIA Office)",
-      "ref": null,
+      "ref": "W030741-122326",
       "sent": "2026-12-19",
-      "status": "awaiting_us",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "Denied on residency grounds under Va. Code § 2.2-3704(A).",
       "effect": null,
-      "notes": "[nationwide-wave-3 2026-12-18] New VA public records request drafted, not sent. Official channel: Email (FOIArequests@alexandriava.gov), verified on https://www.alexandriava.gov/FOIA. Unsent Gmail draft saved (Gmail draft ID r8976312704272095997). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/074-va-city-of-alexandria-herbicide.txt. Law cited: Virginia Freedom of Information Act (Va. Code § 2.2-3700 et seq.). VA FOIA caveat: Va. Code § 2.2-3704(A) grants statutory FOIA rights to Virginia citizens and qualifying media; agencies may still fulfill non-resident public-interest requests voluntarily. Scope: Parks, Recreation & Cultural Activities, Transportation & Environmental Services roadsides and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:06 AM PT): City of Alexandria FOIA office asked for the requester legal address and telephone number before processing. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-3 2026-12-18] New VA public records request drafted, not sent. Official channel: Email (FOIArequests@alexandriava.gov), verified on https://www.alexandriava.gov/FOIA. Unsent Gmail draft saved (Gmail draft ID r8976312704272095997). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/074-va-city-of-alexandria-herbicide.txt. Law cited: Virginia Freedom of Information Act (Va. Code § 2.2-3700 et seq.). VA FOIA caveat: Va. Code § 2.2-3704(A) grants statutory FOIA rights to Virginia citizens and qualifying media; agencies may still fulfill non-resident public-interest requests voluntarily. Scope: Parks, Recreation & Cultural Activities, Transportation & Environmental Services roadsides and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:06 AM PT): City of Alexandria FOIA office asked for the requester legal address and telephone number before processing. Status sent -> awaiting_us. [tracker 2026-12-23] 2026-12-22: requester details given to the agency. 2026-12-23: denied on residency grounds under Va. Code § 2.2-3704(A) (W030741-122326). Status awaiting_us -> refused."
     },
     {
       "id": "ma-city-of-somerville-herbicide",
@@ -8519,11 +8519,11 @@
       "channel": "Email (City FOIA Office)",
       "ref": null,
       "sent": "2026-12-19",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-4 2026-12-19] New WV public records request drafted, not sent. Official channel: Email (foia@parkersburgwv.gov), verified on https://cms2.revize.com/revize/parkersburg/Document%20Center/Contact/FOIA%20Request%20Policy%20042026.pdf. Unsent Gmail draft saved (Gmail draft ID r5064229228821260354). Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/011-wv-parkersburg-city-herbicide.txt. Law cited: West Virginia Freedom of Information Act (W. Va. Code § 29B-1-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, public works roadsides, rights-of-way and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 12:36 PM PT or 2:23 PM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency asks for requester name and contact details. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-4 2026-12-19] New WV public records request drafted, not sent. Official channel: Email (foia@parkersburgwv.gov), verified on https://cms2.revize.com/revize/parkersburg/Document%20Center/Contact/FOIA%20Request%20Policy%20042026.pdf. Unsent Gmail draft saved (Gmail draft ID r5064229228821260354). Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/011-wv-parkersburg-city-herbicide.txt. Law cited: West Virginia Freedom of Information Act (W. Va. Code § 29B-1-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, public works roadsides, rights-of-way and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 12:36 PM PT or 2:23 PM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency asks for requester name and contact details. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "wv-wheeling-city-herbicide",
@@ -8743,11 +8743,11 @@
       "channel": "Email (NCDA&CS Pesticide Section)",
       "ref": null,
       "sent": "2026-12-19",
-      "status": "sent",
-      "received": null,
+      "status": "delivered",
+      "received": "2026-12-23",
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-4 2026-12-19] New NC public records request drafted, not sent. Official channel: Email ([official agency records email]), verified on https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/pesticide/contacts. Individual staff email redacted in public repo. Unsent Gmail draft saved (Gmail draft ID r-8273095187339092654). Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/027-nc-ncdacs-pesticide-records.txt. Law cited: North Carolina Public Records Law (N.C.G.S. Ch. 132). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide regulatory records, commercial/right-of-way/aquatic application reports, aerial/special permits, enforcement summaries and pesticide incident reports, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 12:36 PM PT or 2:23 PM PT); confirmed in the Sent folder. Status drafted -> sent."
+      "notes": "[nationwide-wave-4 2026-12-19] New NC public records request drafted, not sent. Official channel: Email ([official agency records email]), verified on https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/pesticide/contacts. Individual staff email redacted in public repo. Unsent Gmail draft saved (Gmail draft ID r-8273095187339092654). Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/027-nc-ncdacs-pesticide-records.txt. Law cited: North Carolina Public Records Law (N.C.G.S. Ch. 132). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide regulatory records, commercial/right-of-way/aquatic application reports, aerial/special permits, enforcement summaries and pesticide incident reports, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 12:36 PM PT or 2:23 PM PT); confirmed in the Sent folder. Status drafted -> sent. [tracker 2026-12-23] 2026-12-23: NCDA&CS released a workbook of closed pesticide investigations and citizen inquiries since 2020. Received 2026-12-23; normalization pending. These are investigation/inquiry records, likely for documentation rather than mapping. Status sent -> delivered."
     },
     {
       "id": "nc-forest-service-herbicide",
@@ -9625,11 +9625,11 @@
       "channel": "Email (ANR FPR Public Records)",
       "ref": null,
       "sent": "2026-12-19",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-5 2026-12-19] New VT public records request drafted, not sent. Unsent Gmail draft ID: r517329385870893134 (Label_2 / Records Requests). Official channel: Email ([official agency records email]), verified on https://anr.vermont.gov/about-us/public-records. Copy: records-requests/outbox/2026-12-19-nationwide-wave-5/019-vt-anr-fpr-forestry-herbicide.txt. Law cited: Vermont Public Records Act (1 V.S.A. §§ 315–320). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State forests, state parks and recreation lands pesticide and herbicide application records, invasive plant treatments, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 6:18-6:19 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:14 and 7:19 AM PT): Vermont Department of Forests, Parks and Recreation confirmed receipt on Dec 21, 2026, said it provides documents as PDFs rather than GIS, Excel, or other digital formats, and asked whether there is a price ceiling. A follow-up said the holiday period may make the response take longer than usual. Status sent -> acknowledged. [sweep 2026-12-22 catch-up] 2026-12-21 (about 12:57 PM PT): the Department asked to verify that a person submitted the request before processing. Contact-info decision pending; not answered. Status acknowledged -> awaiting_us."
+      "notes": "[nationwide-wave-5 2026-12-19] New VT public records request drafted, not sent. Unsent Gmail draft ID: r517329385870893134 (Label_2 / Records Requests). Official channel: Email ([official agency records email]), verified on https://anr.vermont.gov/about-us/public-records. Copy: records-requests/outbox/2026-12-19-nationwide-wave-5/019-vt-anr-fpr-forestry-herbicide.txt. Law cited: Vermont Public Records Act (1 V.S.A. §§ 315–320). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State forests, state parks and recreation lands pesticide and herbicide application records, invasive plant treatments, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 6:18-6:19 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:14 and 7:19 AM PT): Vermont Department of Forests, Parks and Recreation confirmed receipt on Dec 21, 2026, said it provides documents as PDFs rather than GIS, Excel, or other digital formats, and asked whether there is a price ceiling. A follow-up said the holiday period may make the response take longer than usual. Status sent -> acknowledged. [sweep 2026-12-22 catch-up] 2026-12-21 (about 12:57 PM PT): the Department asked to verify that a person submitted the request before processing. Contact-info decision pending; not answered. Status acknowledged -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged. [tracker 2026-12-23] 2026-12-23: Vermont Forests, Parks and Recreation acknowledged the request; cost estimate pending."
     },
     {
       "id": "vt-south-burlington-city-herbicide",
@@ -10129,11 +10129,11 @@
       "channel": "Email (City Clerk KORA)",
       "ref": null,
       "sent": "2026-12-19",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-5 2026-12-19] New KS public records request drafted, not sent. Unsent Gmail draft ID: r3823265108326450450 (Label_2 / Records Requests). Official channel: Email (cityclerk@lawrenceks.gov), verified on https://www.lawrenceks.gov/City/CC/Public-Records. Copy: records-requests/outbox/2026-12-19-nationwide-wave-5/055-ks-lawrence-city-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, public works roadsides, medians and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 6:18-6:19 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:43 AM PT): City of Lawrence said KORA allows an agency to require the requestor name and address, asked that this be submitted by Thursday, December 24, and said the request will be closed for non-response if it is not received by then. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-5 2026-12-19] New KS public records request drafted, not sent. Unsent Gmail draft ID: r3823265108326450450 (Label_2 / Records Requests). Official channel: Email (cityclerk@lawrenceks.gov), verified on https://www.lawrenceks.gov/City/CC/Public-Records. Copy: records-requests/outbox/2026-12-19-nationwide-wave-5/055-ks-lawrence-city-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, public works roadsides, medians and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 6:18-6:19 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:43 AM PT): City of Lawrence said KORA allows an agency to require the requestor name and address, asked that this be submitted by Thursday, December 24, and said the request will be closed for non-response if it is not received by then. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "ks-wyandotte-kck-herbicide",
@@ -10829,11 +10829,11 @@
       "channel": "Email (Mississippi Forestry Commission)",
       "ref": null,
       "sent": "2026-12-19",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-6 2026-12-19] New MS public records request drafted, not sent. Unsent Gmail draft ID: r6821611022226172724 (Label_2 / Records Requests). Official channel: Email (comments@mfc.ms.gov), verified on https://www.mfc.ms.gov/contact/. Copy: records-requests/outbox/2026-12-19-nationwide-wave-6/033-ms-forestry-commission-herbicide.txt. Law cited: Mississippi Public Records Act (Miss. Code Ann. § 25-61-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State forest lands, forestry vegetation management, invasive weed control and public-land pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 7:43-7:45 PM PT); confirmed in the Sent folder. Status drafted -> sent."
+      "notes": "[nationwide-wave-6 2026-12-19] New MS public records request drafted, not sent. Unsent Gmail draft ID: r6821611022226172724 (Label_2 / Records Requests). Official channel: Email (comments@mfc.ms.gov), verified on https://www.mfc.ms.gov/contact/. Copy: records-requests/outbox/2026-12-19-nationwide-wave-6/033-ms-forestry-commission-herbicide.txt. Law cited: Mississippi Public Records Act (Miss. Code Ann. § 25-61-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State forest lands, forestry vegetation management, invasive weed control and public-land pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 7:43-7:45 PM PT); confirmed in the Sent folder. Status drafted -> sent. [tracker 2026-12-23] 2026-12-23: Mississippi Forestry Commission acknowledged the request (preliminary assessment). Status sent -> acknowledged."
     },
     {
       "id": "ms-desoto-county-herbicide",
@@ -11235,11 +11235,11 @@
       "channel": "Email (City of Myrtle Beach FOIA Office)",
       "ref": null,
       "sent": "2026-12-19",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-6 2026-12-19] New SC public records request drafted, not sent. Unsent Gmail draft ID: r612812555765618188 (Label_2 / Records Requests). Official channel: Email (FOIA@cityofmyrtlebeach.com), verified on https://www.cityofmyrtlebeach.com/government/foia.php. Copy: records-requests/outbox/2026-12-19-nationwide-wave-6/062-sc-myrtle-beach-city-herbicide.txt. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. § 30-4-10 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 7:43-7:45 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 10:12 AM PT): the City asked for name and address. Contact-info decision pending; not answered. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-6 2026-12-19] New SC public records request drafted, not sent. Unsent Gmail draft ID: r612812555765618188 (Label_2 / Records Requests). Official channel: Email (FOIA@cityofmyrtlebeach.com), verified on https://www.cityofmyrtlebeach.com/government/foia.php. Copy: records-requests/outbox/2026-12-19-nationwide-wave-6/062-sc-myrtle-beach-city-herbicide.txt. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. § 30-4-10 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 7:43-7:45 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 10:12 AM PT): the City asked for name and address. Contact-info decision pending; not answered. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "sd-gfp-parks-wildlife-herbicide",
@@ -11417,11 +11417,11 @@
       "channel": "Email (City of Topeka)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-7 2026-12-19] New KS public records request drafted, not sent. Unsent Gmail draft ID: r-8832695860837002608 (Label_2 / Records Requests). Official channel: Email (cclerk@topeka.org), verified on https://s3.amazonaws.com/cot-wp-uploads/wp-content/uploads/cityclerk/KORARequestForm.pdf. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/002-ks-topeka-city-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:16 AM PT): City of Topeka said it received the request, forwarded it to the proper departments, and will respond within three business days. Status sent -> acknowledged. [sweep 2026-12-22 catch-up] 2026-12-21 (about 11:04 AM PT): the City asked for name and address before processing. Contact-info decision pending; not answered. Status acknowledged -> awaiting_us."
+      "notes": "[nationwide-wave-7 2026-12-19] New KS public records request drafted, not sent. Unsent Gmail draft ID: r-8832695860837002608 (Label_2 / Records Requests). Official channel: Email (cclerk@topeka.org), verified on https://s3.amazonaws.com/cot-wp-uploads/wp-content/uploads/cityclerk/KORARequestForm.pdf. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/002-ks-topeka-city-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:16 AM PT): City of Topeka said it received the request, forwarded it to the proper departments, and will respond within three business days. Status sent -> acknowledged. [sweep 2026-12-22 catch-up] 2026-12-21 (about 11:04 AM PT): the City asked for name and address before processing. Contact-info decision pending; not answered. Status acknowledged -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "ks-emporia-city-herbicide",
@@ -12241,13 +12241,13 @@
       "county": "Monroe County, NY",
       "program": "Aquatic herbicide, algaecide, reservoir, watershed, canal, levee and facility pesticide/herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (Monroe County Water Authority)",
-      "ref": null,
+      "ref": "26-66",
       "sent": "2026-12-20",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-7 2026-12-19] New NY public records request drafted, not sent. Unsent Gmail draft ID: r-1271104082177987743 (Label_2 / Records Requests). Official channel: Email (foil@mcwa.com), verified on https://www.monroecounty.gov/communications-foil-info. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/061-ny-monroe-county-water-authority-herbicide.txt. Law cited: New York Freedom of Information Law (FOIL, N.Y. Pub. Off. Law Art. 6). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Aquatic herbicide, algaecide, reservoir, watershed, canal, levee and facility pesticide/herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent."
+      "notes": "[nationwide-wave-7 2026-12-19] New NY public records request drafted, not sent. Unsent Gmail draft ID: r-1271104082177987743 (Label_2 / Records Requests). Official channel: Email (foil@mcwa.com), verified on https://www.monroecounty.gov/communications-foil-info. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/061-ny-monroe-county-water-authority-herbicide.txt. Law cited: New York Freedom of Information Law (FOIL, N.Y. Pub. Off. Law Art. 6). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Aquatic herbicide, algaecide, reservoir, watershed, canal, levee and facility pesticide/herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [tracker 2026-12-23] 2026-12-23: agency tracking number 26-66 recorded. Due 2027-01-25. Status sent -> acknowledged."
     },
     {
       "id": "ny-broome-county-herbicide",
@@ -12285,11 +12285,11 @@
       "channel": "Email (Genesee County)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-7 2026-12-19] New MI public records request drafted, not sent. Unsent Gmail draft ID: r-4784817591884975937 (Label_2 / Records Requests). Official channel: Email (foia@geneseecountymi.gov), verified on https://www.geneseecountymi.gov/government/freedom_of_information.php. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/064-mi-genesee-county-herbicide.txt. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 11:35 AM PT): the County said anonymous FOIA requests are not permitted. Contact-info decision pending; not answered. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-7 2026-12-19] New MI public records request drafted, not sent. Unsent Gmail draft ID: r-4784817591884975937 (Label_2 / Records Requests). Official channel: Email (foia@geneseecountymi.gov), verified on https://www.geneseecountymi.gov/government/freedom_of_information.php. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/064-mi-genesee-county-herbicide.txt. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 11:35 AM PT): the County said anonymous FOIA requests are not permitted. Contact-info decision pending; not answered. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "mi-sterling-heights-city-herbicide",
@@ -12297,13 +12297,13 @@
       "county": "Macomb County, MI",
       "program": "Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (City of Sterling Heights)",
-      "ref": null,
+      "ref": "26-844",
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-7 2026-12-19] New MI public records request drafted, not sent. Unsent Gmail draft ID: r-4322558379408919620 (Label_2 / Records Requests). Official channel: Email (foia@sterlingheights.gov), verified on https://www.sterlingheights.gov/1558/Freedom-of-Information-Act. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/065-mi-sterling-heights-city-herbicide.txt. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 8:03 AM PT): Sterling Heights cited Michigan FOIA Section 15.233(1), that a request from a person other than an individual who qualifies as indigent must include the requesting... The snippet indicates an identifying-information requirement. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-7 2026-12-19] New MI public records request drafted, not sent. Unsent Gmail draft ID: r-4322558379408919620 (Label_2 / Records Requests). Official channel: Email (foia@sterlingheights.gov), verified on https://www.sterlingheights.gov/1558/Freedom-of-Information-Act. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/065-mi-sterling-heights-city-herbicide.txt. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 8:03 AM PT): Sterling Heights cited Michigan FOIA Section 15.233(1), that a request from a person other than an individual who qualifies as indigent must include the requesting... The snippet indicates an identifying-information requirement. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged. [tracker 2026-12-23] 2026-12-23: agency tracking number 26-844 recorded."
     },
     {
       "id": "mi-huron-clinton-metroparks-herbicide",
@@ -12915,11 +12915,11 @@
       "channel": "Email (City of Saratoga Springs)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New UT public records request drafted, not sent. Unsent Gmail draft ID: r-5826106826059317542 (Label_2 / Records Requests). Official channel: Email (grama@saratogasprings-ut.gov), verified on https://www.saratogasprings-ut.gov/169/GRAMA-Requests. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/036-ut-saratoga-springs-city-herbicide.txt. Law cited: Utah Government Records Access and Management Act (GRAMA, Utah Code § 63G-2-101 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22 (about 10:15 AM PT): the City cannot fulfill the GRAMA request without the requester name, address and phone. Contact-info decision pending; not answered. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-8 2026-12-20] New UT public records request drafted, not sent. Unsent Gmail draft ID: r-5826106826059317542 (Label_2 / Records Requests). Official channel: Email (grama@saratogasprings-ut.gov), verified on https://www.saratogasprings-ut.gov/169/GRAMA-Requests. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/036-ut-saratoga-springs-city-herbicide.txt. Law cited: Utah Government Records Access and Management Act (GRAMA, Utah Code § 63G-2-101 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22 (about 10:15 AM PT): the City cannot fulfill the GRAMA request without the requester name, address and phone. Contact-info decision pending; not answered. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "ut-west-bountiful-city-herbicide",
@@ -13097,11 +13097,11 @@
       "channel": "Email (Caddo Parish)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New LA public records request drafted, not sent. Unsent Gmail draft ID: r1190788685477681061 (Label_2 / Records Requests). Official channel: Email (caddoprr@caddo.org), verified on https://caddo.gov/public-information/public-records-requests/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/049-la-caddo-parish-herbicide.txt. Law cited: Louisiana Public Records Law (La. R.S. 44:1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 8:09 AM PT): Caddo Parish said it received the public records request and asked which individual is the point of contact at SprayMap, meaning a first and last name. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-8 2026-12-20] New LA public records request drafted, not sent. Unsent Gmail draft ID: r1190788685477681061 (Label_2 / Records Requests). Official channel: Email (caddoprr@caddo.org), verified on https://caddo.gov/public-information/public-records-requests/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/049-la-caddo-parish-herbicide.txt. Law cited: Louisiana Public Records Law (La. R.S. 44:1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 8:09 AM PT): Caddo Parish said it received the public records request and asked which individual is the point of contact at SprayMap, meaning a first and last name. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "la-st-tammany-parish-herbicide",
@@ -13115,7 +13115,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New LA public records request drafted, not sent. Unsent Gmail draft ID: r-2313775297351016423 (Label_2 / Records Requests). Official channel: Email (prr@stpgov.org), verified on https://www.stpgov.org/complaints___requests/a_public_records_request.php. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/050-la-st-tammany-parish-herbicide.txt. Law cited: Louisiana Public Records Law (La. R.S. 44:1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22 (about 1:59 PM PT): request 13135-2026. The Parish sent an estimate of about 4 weeks with its fee schedule. Fee decision pending; not answered. Status sent -> awaiting_us. 2026-12-22 initial response (Ref #13135-2026) from 22nd Judicial District ADA; estimates 4 weeks (~2027-01-19) for search/review and cost estimate."
+      "notes": "[nationwide-wave-8 2026-12-20] New LA public records request drafted, not sent. Unsent Gmail draft ID: r-2313775297351016423 (Label_2 / Records Requests). Official channel: Email (prr@stpgov.org), verified on https://www.stpgov.org/complaints___requests/a_public_records_request.php. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/050-la-st-tammany-parish-herbicide.txt. Law cited: Louisiana Public Records Law (La. R.S. 44:1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22 (about 1:59 PM PT): request 13135-2026. The Parish sent an estimate of about 4 weeks with its fee schedule. Fee decision pending; not answered. Status sent -> awaiting_us. 2026-12-22 initial response (Ref #13135-2026) from 22nd Judicial District ADA; estimates 4 weeks (~2027-01-19) for search/review and cost estimate. [tracker 2026-12-22] 2026-12-22: requester details given."
     },
     {
       "id": "la-bossier-parish-herbicide",
@@ -13265,11 +13265,11 @@
       "channel": "Email (New Mexico State Land Office)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New NM public records request drafted, not sent. Unsent Gmail draft ID: r3549667166166528510 (Label_2 / Records Requests). Official channel: Email (ipra@nmslo.gov), verified on https://www.nmstatelands.org/ipra-request/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/061-nm-slo-herbicide-records.txt. Law cited: New Mexico Inspection of Public Records Act (IPRA, NMSA 1978, § 14-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox 2026-12-20] Agency records management office replied 2026-12-20 requesting a requester name, mailing address, and telephone number to process the IPRA request, and noting office closures December 21-25, 2026 and January 1, 2027. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-8 2026-12-20] New NM public records request drafted, not sent. Unsent Gmail draft ID: r3549667166166528510 (Label_2 / Records Requests). Official channel: Email (ipra@nmslo.gov), verified on https://www.nmstatelands.org/ipra-request/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/061-nm-slo-herbicide-records.txt. Law cited: New Mexico Inspection of Public Records Act (IPRA, NMSA 1978, § 14-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox 2026-12-20] Agency records management office replied 2026-12-20 requesting a requester name, mailing address, and telephone number to process the IPRA request, and noting office closures December 21-25, 2026 and January 1, 2027. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "nm-state-parks-herbicide",
@@ -13293,11 +13293,11 @@
       "channel": "Email (New Mexico Department of Game and Fish)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New NM public records request drafted, not sent. Unsent Gmail draft ID: r-682655520246266976 (Label_2 / Records Requests). Official channel: Email (dgf.ipra@dgf.nm.gov), verified on https://wildlife.dgf.nm.gov/home/contact/public-records-request/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/063-nm-dgf-herbicide-records.txt. Law cited: New Mexico Inspection of Public Records Act (IPRA, NMSA 1978, § 14-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 2:12 PM PT): the Department asked for a telephone number, which IPRA requires along with name and address. Contact-info decision pending; not answered. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-8 2026-12-20] New NM public records request drafted, not sent. Unsent Gmail draft ID: r-682655520246266976 (Label_2 / Records Requests). Official channel: Email (dgf.ipra@dgf.nm.gov), verified on https://wildlife.dgf.nm.gov/home/contact/public-records-request/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/063-nm-dgf-herbicide-records.txt. Law cited: New Mexico Inspection of Public Records Act (IPRA, NMSA 1978, § 14-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 2:12 PM PT): the Department asked for a telephone number, which IPRA requires along with name and address. Contact-info decision pending; not answered. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "nm-chaves-county-herbicide",
@@ -13307,11 +13307,11 @@
       "channel": "Email (Chaves County)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New NM public records request drafted, not sent. Unsent Gmail draft ID: r-7097046696138348521 (Label_2 / Records Requests). Official channel: Email (IPRA@chavescounty.gov), verified on https://www.chavescounty.gov/how_do_i/request/to_inspect_public_records.php. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/064-nm-chaves-county-herbicide.txt. Law cited: New Mexico Inspection of Public Records Act (IPRA, NMSA 1978, § 14-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 8:13 AM PT): Chaves County said the request is incomplete and, under Section 14-2-8(C) NMSA 1978, asked for name, address, and phone number. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-8 2026-12-20] New NM public records request drafted, not sent. Unsent Gmail draft ID: r-7097046696138348521 (Label_2 / Records Requests). Official channel: Email (IPRA@chavescounty.gov), verified on https://www.chavescounty.gov/how_do_i/request/to_inspect_public_records.php. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/064-nm-chaves-county-herbicide.txt. Law cited: New Mexico Inspection of Public Records Act (IPRA, NMSA 1978, § 14-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 8:13 AM PT): Chaves County said the request is incomplete and, under Section 14-2-8(C) NMSA 1978, asked for name, address, and phone number. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged. [tracker 2026-12-23] 2026-12-23: Chaves County acknowledged the request."
     },
     {
       "id": "nm-torrance-county-herbicide",
@@ -13347,13 +13347,13 @@
       "county": "Curry County, NM",
       "program": "Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (City of Clovis)",
-      "ref": null,
+      "ref": "26-1060",
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New NM public records request drafted, not sent. Unsent Gmail draft ID: r-1325350889391195368 (Label_2 / Records Requests). Official channel: Email (cityclerk@cityofclovis.org), verified on https://www.clovisnm.gov/241/Inspection-of-Public-Records. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/067-nm-clovis-city-herbicide.txt. Law cited: New Mexico Inspection of Public Records Act (IPRA, NMSA 1978, § 14-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 8:37 AM PT): the City requires name, address and phone before processing and will treat the request as withdrawn if there is no response within 10 days (about 2026-12-31). Contact-info decision pending; not answered. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-8 2026-12-20] New NM public records request drafted, not sent. Unsent Gmail draft ID: r-1325350889391195368 (Label_2 / Records Requests). Official channel: Email (cityclerk@cityofclovis.org), verified on https://www.clovisnm.gov/241/Inspection-of-Public-Records. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/067-nm-clovis-city-herbicide.txt. Law cited: New Mexico Inspection of Public Records Act (IPRA, NMSA 1978, § 14-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 8:37 AM PT): the City requires name, address and phone before processing and will treat the request as withdrawn if there is no response within 10 days (about 2026-12-31). Contact-info decision pending; not answered. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged. [tracker 2026-12-23] 2026-12-23: agency tracking number 26-1060 recorded."
     },
     {
       "id": "nm-edgewood-town-herbicide",
@@ -13375,13 +13375,13 @@
       "county": "Statewide, WI",
       "program": "State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present",
       "channel": "Email (Wisconsin Department of Natural Resources)",
-      "ref": null,
+      "ref": "26PRR13698",
       "sent": "2026-12-20",
       "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New WI public records request drafted, not sent. Unsent Gmail draft ID: r4210704228334042625 (Label_2 / Records Requests). Official channel: Email (DNRRecordsResponse@wisconsin.gov), verified on https://dnr.wisconsin.gov/contact/OpenRecordsRequest.html. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/069-wi-dnr-herbicide-records.txt. Law cited: Wisconsin Public Records Law (Wis. Stat. §§ 19.31-19.39). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [auto-reply 2026-12-20] Automatic confirmation received at about 10:53 AM PT on 2026-12-20 from the Wisconsin DNR records response mailbox: the email was received and will be reviewed in the order received. [tracker 2026-12-20] Wisconsin DNR automated receipt confirmation received 2026-12-20."
+      "notes": "[nationwide-wave-8 2026-12-20] New WI public records request drafted, not sent. Unsent Gmail draft ID: r4210704228334042625 (Label_2 / Records Requests). Official channel: Email (DNRRecordsResponse@wisconsin.gov), verified on https://dnr.wisconsin.gov/contact/OpenRecordsRequest.html. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/069-wi-dnr-herbicide-records.txt. Law cited: Wisconsin Public Records Law (Wis. Stat. §§ 19.31-19.39). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [auto-reply 2026-12-20] Automatic confirmation received at about 10:53 AM PT on 2026-12-20 from the Wisconsin DNR records response mailbox: the email was received and will be reviewed in the order received. [tracker 2026-12-20] Wisconsin DNR automated receipt confirmation received 2026-12-20. [tracker 2026-12-23] 2026-12-23: agency tracking number 26PRR13698 recorded."
     },
     {
       "id": "wi-doa-herbicide-records",
@@ -13657,11 +13657,11 @@
       "channel": "Email (Henrico County FOIA)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-9 2026-12-20] New VA public records request drafted, not sent. Unsent Gmail draft ID: r-3104813927293005808 (Label_2 / Records Requests). Official channel: Email (henricoway@henrico.gov), verified on https://henrico.gov/government/freedom-information-act-foia/contact-information/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-9/012-va-henrico-county-herbicide.txt. Law cited: Virginia Freedom of Information Act (Va. Code § 2.2-3700 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 2:42-2:43 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:04 AM PT): Henrico County said it received the request and will forward it once the requester provides a name and legal address, which the county seeks under Va. Code section 2.2-3704(A) before proceeding. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-9 2026-12-20] New VA public records request drafted, not sent. Unsent Gmail draft ID: r-3104813927293005808 (Label_2 / Records Requests). Official channel: Email (henricoway@henrico.gov), verified on https://henrico.gov/government/freedom-information-act-foia/contact-information/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-9/012-va-henrico-county-herbicide.txt. Law cited: Virginia Freedom of Information Act (Va. Code § 2.2-3700 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County roadsides, parks, drainage channels, weed-control, mosquito-control and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 2:42-2:43 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:04 AM PT): Henrico County said it received the request and will forward it once the requester provides a name and legal address, which the county seeks under Va. Code section 2.2-3704(A) before proceeding. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "va-suffolk-city-herbicide",
@@ -14943,13 +14943,13 @@
       "county": "Tompkins County, NY",
       "program": "Municipal parks, rights-of-way, roadsides, stormwater/drainage channels, trails, golf courses and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (City of Ithaca)",
-      "ref": null,
+      "ref": "26-1476",
       "sent": "2026-12-20",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-10 2026-12-20] New NY public records request drafted, not sent. Unsent Gmail draft ID: r-2850874267648378578 (Label_2 / Records Requests). Official channel: Email (clerk@cityofithaca.org), verified on https://www.cityofithaca.org/182/Freedom-of-Information-Law-Requests. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/029-ny-ithaca-city-herbicide.txt. Law cited: New York Freedom of Information Law (Public Officers Law Art. 6, §§ 84–90). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, rights-of-way, roadsides, stormwater/drainage channels, trails, golf courses and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent."
+      "notes": "[nationwide-wave-10 2026-12-20] New NY public records request drafted, not sent. Unsent Gmail draft ID: r-2850874267648378578 (Label_2 / Records Requests). Official channel: Email (clerk@cityofithaca.org), verified on https://www.cityofithaca.org/182/Freedom-of-Information-Law-Requests. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/029-ny-ithaca-city-herbicide.txt. Law cited: New York Freedom of Information Law (Public Officers Law Art. 6, §§ 84–90). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, rights-of-way, roadsides, stormwater/drainage channels, trails, golf courses and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [tracker 2026-12-23] 2026-12-23: agency tracking number 26-1476 recorded. Status sent -> acknowledged."
     },
     {
       "id": "ny-suffolk-county-water-authority-herbicide",
@@ -15085,11 +15085,11 @@
       "channel": "Email (Lower Platte North NRD)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-10 2026-12-20] New NE public records request drafted, not sent. Unsent Gmail draft ID: r4850370763483740932 (Label_2 / Records Requests). Official channel: Email (lpnnrd@lpnnrd.org), verified on https://lpnnrd.org/contact/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/039-ne-lower-platte-north-nrd-herbicide.txt. Law cited: Nebraska Public Records Statutes (Neb. Rev. Stat. § 84-712 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Water supply watersheds, reservoirs, aqueducts, drainage/river corridors, aquatic weed-control, rights-of-way and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22 (about 9:45 AM PT): the NRD acknowledged the request and asked for name, address, phone and requester classification. Contact-info decision pending; not answered. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-10 2026-12-20] New NE public records request drafted, not sent. Unsent Gmail draft ID: r4850370763483740932 (Label_2 / Records Requests). Official channel: Email (lpnnrd@lpnnrd.org), verified on https://lpnnrd.org/contact/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/039-ne-lower-platte-north-nrd-herbicide.txt. Law cited: Nebraska Public Records Statutes (Neb. Rev. Stat. § 84-712 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Water supply watersheds, reservoirs, aqueducts, drainage/river corridors, aquatic weed-control, rights-of-way and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22 (about 9:45 AM PT): the NRD acknowledged the request and asked for name, address, phone and requester classification. Contact-info decision pending; not answered. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
     },
     {
       "id": "ne-lower-republican-nrd-herbicide",
@@ -15657,13 +15657,13 @@
       "county": "Suffolk County, NY",
       "program": "Roadside herbicide and pesticide application records for county roads, with emphasis on eastern Suffolk County (Peconic estuary towns), including product, date, road segment, quantity, applicator and contracts, 2020-present",
       "channel": "Suffolk County FOIL portal (Suffolk 311)",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "SR 26-00221498",
+      "sent": "2026-12-22",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[suffolk-dpw 2026-12-22] New NY FOIL request drafted, not submitted. Official channel: Suffolk County FOIL portal (https://suffolk.my.site.com/public/s/?c__st=FOILALL), select Department of Public Works. The DPW FAQ (https://www.suffolkcountyny.gov/Departments/Public-Works/FAQ) says DPW records can be requested online through the county Freedom of Information Request Portal, and the Suffolk County District Attorney FOIL page (https://www.suffolkcountyda.org/foil-request/) points other county departments to this portal. No published DPW records access officer email was found. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-22-suffolk-dpw/01-ny-suffolk-dpw-roadside-herbicide-portal.txt. Law cited: New York Freedom of Information Law (Public Officers Law Art. 6, sections 84-90, including section 87). No earlier request to Suffolk County DPW was found in this tracker or the spraymapca mailbox; ny-suffolk-county-water-authority-herbicide is a different agency. Background: an eastern Long Island watershed group asked whether Suffolk County DPW roadside herbicide records are available. Scope: roadside herbicide and pesticide application records for county roads, 2020-present, emphasizing eastern Suffolk County and the Peconic estuary towns: product, date, road segment, quantity, applicator, annual reports, contracts and vegetation management policy. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25; acknowledgement requested within five business days under Public Officers Law section 89(3)(a)."
+      "notes": "[suffolk-dpw 2026-12-22] New NY FOIL request drafted, not submitted. Official channel: Suffolk County FOIL portal (https://suffolk.my.site.com/public/s/?c__st=FOILALL), select Department of Public Works. The DPW FAQ (https://www.suffolkcountyny.gov/Departments/Public-Works/FAQ) says DPW records can be requested online through the county Freedom of Information Request Portal, and the Suffolk County District Attorney FOIL page (https://www.suffolkcountyda.org/foil-request/) points other county departments to this portal. No published DPW records access officer email was found. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-22-suffolk-dpw/01-ny-suffolk-dpw-roadside-herbicide-portal.txt. Law cited: New York Freedom of Information Law (Public Officers Law Art. 6, sections 84-90, including section 87). No earlier request to Suffolk County DPW was found in this tracker or the spraymapca mailbox; ny-suffolk-county-water-authority-herbicide is a different agency. Background: an eastern Long Island watershed group asked whether Suffolk County DPW roadside herbicide records are available. Scope: roadside herbicide and pesticide application records for county roads, 2020-present, emphasizing eastern Suffolk County and the Peconic estuary towns: product, date, road segment, quantity, applicator, annual reports, contracts and vegetation management policy. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25; acknowledgement requested within five business days under Public Officers Law section 89(3)(a). [tracker 2026-12-23] Filed 2026-12-22 through the Suffolk County FOIL portal as SR 26-00221498; response expected 2026-12-30. Status drafted -> acknowledged."
     },
     {
       "id": "mi-egle-herbicide-records",
@@ -15687,11 +15687,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-12-22",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Michigan Freedom of Information Act (MCL 15.231 et seq.). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.michigan.gov/dnr/about/dnr-freedom-of-information-act-process."
+      "notes": "[2026-12-22-batch] Sent via email under Michigan Freedom of Information Act (MCL 15.231 et seq.). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.michigan.gov/dnr/about/dnr-freedom-of-information-act-process. [tracker 2026-12-23] 2026-12-23: requester details given or clarified. Status sent -> acknowledged."
     },
     {
       "id": "mi-grand-traverse-county-herbicide",
@@ -15701,11 +15701,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-12-22",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Michigan Freedom of Information Act (MCL 15.231 et seq.). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.gtcountymi.gov/693/FOIA-Requests."
+      "notes": "[2026-12-22-batch] Sent via email under Michigan Freedom of Information Act (MCL 15.231 et seq.). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.gtcountymi.gov/693/FOIA-Requests. [tracker 2026-12-23] 2026-12-23: requester details given or clarified. Status sent -> acknowledged."
     },
     {
       "id": "mi-oakland-county-wrc-herbicide",
@@ -15771,11 +15771,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-12-22",
-      "status": "sent",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "County Clerk produced no records and referred us to the Highway Department and the Planning/Parks departments.",
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Wisconsin Public Records Law (Wis. Stat. §§ 19.31–19.39). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://wisconsincountyclerks.org/counties/ozaukee-county/."
+      "notes": "[2026-12-22-batch] Sent via email under Wisconsin Public Records Law (Wis. Stat. §§ 19.31–19.39). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://wisconsincountyclerks.org/counties/ozaukee-county/. [tracker 2026-12-23] 2026-12-23: the Ozaukee County Clerk's Office referred the request to the County Highway Department and the Planning/Parks departments. No records from the Clerk; follow-up with the referred departments is a separate step. Status sent -> refused."
     },
     {
       "id": "me-dmr-herbicide-records",
@@ -15825,13 +15825,13 @@
       "county": "New York County (Hudson River), NY",
       "program": "Waterfront park grounds, landscaping, and vegetation-management herbicide/pesticide application logs, IPM policy, and contracts, 2020-present",
       "channel": "email",
-      "ref": null,
+      "ref": "R000308-122326",
       "sent": "2026-12-22",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under New York Freedom of Information Law (Public Officers Law Art. 6, §§ 84–90). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://hudsonriverpark.org/foil/."
+      "notes": "[2026-12-22-batch] Sent via email under New York Freedom of Information Law (Public Officers Law Art. 6, §§ 84–90). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://hudsonriverpark.org/foil/. [tracker 2026-12-23] 2026-12-23: agency tracking number R000308-122326 recorded. Status sent -> acknowledged."
     },
     {
       "id": "ny-beacon-city-herbicide",
@@ -15841,11 +15841,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-12-22",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under New York Freedom of Information Law (Public Officers Law Art. 6, §§ 84–90). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://beaconny.gov/index.php/departments/city-clerk/."
+      "notes": "[2026-12-22-batch] Sent via email under New York Freedom of Information Law (Public Officers Law Art. 6, §§ 84–90). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://beaconny.gov/index.php/departments/city-clerk/. [tracker 2026-12-23] 2026-12-23: City of Beacon acknowledged the request through its JustFOIA portal. Status sent -> acknowledged."
     },
     {
       "id": "tx-edwards-aquifer-authority-herbicide",
@@ -15853,13 +15853,13 @@
       "county": "Edwards Aquifer Region (Multi-County), TX",
       "program": "Herbicide/pesticide application logs, recharge-zone vegetation management records, water-quality herbicide monitoring, IPM policy, and contracts, 2020-present",
       "channel": "email",
-      "ref": null,
+      "ref": "R001542-122326",
       "sent": "2026-12-22",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Texas Public Information Act (Tex. Gov't Code Ch. 552). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.edwardsaquifer.org/divisions/administration-financial-services/."
+      "notes": "[2026-12-22-batch] Sent via email under Texas Public Information Act (Tex. Gov't Code Ch. 552). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.edwardsaquifer.org/divisions/administration-financial-services/. [tracker 2026-12-23] 2026-12-23: agency tracking number R001542-122326 recorded. Status sent -> acknowledged."
     },
     {
       "id": "tx-comal-county-herbicide",
@@ -15881,13 +15881,13 @@
       "county": "Hays County (Edwards Aquifer), TX",
       "program": "County road right-of-way, parks, and grounds herbicide/pesticide application logs, IPM policy, and contracts, 2020-present",
       "channel": "email",
-      "ref": null,
+      "ref": "R007077-122326",
       "sent": "2026-12-22",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Texas Public Information Act (Tex. Gov't Code Ch. 552). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.hayscountytx.gov/846/Media-Inquiries."
+      "notes": "[2026-12-22-batch] Sent via email under Texas Public Information Act (Tex. Gov't Code Ch. 552). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.hayscountytx.gov/846/Media-Inquiries. [tracker 2026-12-23] 2026-12-23: agency tracking number R007077-122326 recorded. Status sent -> acknowledged."
     },
     {
       "id": "tx-sabine-river-authority-herbicide",
@@ -15953,11 +15953,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-12-22",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Oregon Public Records Law (ORS 192.311–192.478). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.oregon.gov/oprd/AO/Pages/AU-records.aspx."
+      "notes": "[2026-12-22-batch] Sent via email under Oregon Public Records Law (ORS 192.311–192.478). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.oregon.gov/oprd/AO/Pages/AU-records.aspx. [tracker 2026-12-23] 2026-12-23: Oregon Parks and Recreation Department acknowledged the request. Status sent -> acknowledged."
     },
     {
       "id": "or-clackamas-county-herbicide",
@@ -16023,11 +16023,11 @@
       "channel": "email",
       "ref": null,
       "sent": "2026-12-22",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Pennsylvania Right-to-Know Law (65 P.S. §§ 67.101–67.3104). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.paturnpike.com/media-center/right-to-know-requests."
+      "notes": "[2026-12-22-batch] Sent via email under Pennsylvania Right-to-Know Law (65 P.S. §§ 67.101–67.3104). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.paturnpike.com/media-center/right-to-know-requests. [tracker 2026-12-23] 2026-12-23: requester details given or clarified. Status sent -> acknowledged."
     },
     {
       "id": "oh-odnr-parks-forestry-herbicide",
