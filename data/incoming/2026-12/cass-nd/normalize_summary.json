@@ -1,0 +1,63 @@
+{
+  "unique_shapefiles": 616,
+  "byte_duplicate_shapefiles": 263,
+  "excluded_files": {
+    "duplicate of 2020_Walker Cass-6-23-20-2A_PT (same points)": 1,
+    "sample/test export (subset of the 2021 Walker sections)": 1,
+    "reprojected copy of the 2022_Cass job point layers (same points, NAD83 State Plane)": 41,
+    "logger test file (named test / herbicide test)": 10,
+    "subset of the \"Cass County\" section export (same SECTION_IDs)": 3,
+    "three \"Test Chemical Load\" hose-reel points": 1,
+    "section rows labelled Test Chemical Load": 8,
+    "logger file whose points are contained in another logger file (re-export/subset)": 4
+  },
+  "kept_files": 415,
+  "kept_files_by_kind": {
+    "spraysync_sections": 7,
+    "gps_logger_points": 408
+  },
+  "grid_rows": 39750,
+  "grid_rows_by_operator_year": {
+    "Cass County Weed Control 2020": 173,
+    "Cass County Weed Control 2022": 114,
+    "Cass County Weed Control 2023": 194,
+    "Cass County Weed Control 2024": 58,
+    "Cass County Weed Control 2025": 37,
+    "J & J Spraying 2020": 1912,
+    "J & J Spraying 2021": 2197,
+    "J & J Spraying 2022": 1694,
+    "J & J Spraying 2023": 1802,
+    "J & J Spraying 2024": 1740,
+    "J & J Spraying 2025": 1809,
+    "Walker's Lawncare LLC 2020": 4565,
+    "Walker's Lawncare LLC 2021": 4111,
+    "Walker's Lawncare LLC 2022": 3561,
+    "Walker's Lawncare LLC 2023": 4076,
+    "Walker's Lawncare LLC 2024": 4096,
+    "Walker's Lawncare LLC 2025": 3859,
+    "Walker's Lawncare LLC 2026": 3752
+  },
+  "grid_rows_by_kind": {
+    "gps_logger_points": 16218,
+    "gps_logger_points+spraysync_sections": 178,
+    "spraysync_sections": 23354
+  },
+  "date_min": "2020-05-26",
+  "date_max": "2026-09-20",
+  "rows_dated_from_filename": 2405,
+  "acres_sum_sections": 28499.5,
+  "source_points_or_sections": 3876752,
+  "jj_log_rows": 508,
+  "jj_log_rows_by_year": {
+    "2023": 38,
+    "2024": 153,
+    "2025": 145,
+    "2026": 172
+  },
+  "jj_log_acres_by_year": {
+    "2023": 1304,
+    "2024": 4700,
+    "2025": 4588,
+    "2026": 5300
+  }
+}
