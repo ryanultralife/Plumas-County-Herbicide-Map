@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-22",
  "about": "County-level summary for the map's county layer. Per county: rows in the site database (2020-2026) split into rows with a map point and rows without one, by source, with amounts in the unit each source reports; records received but not loaded; operator-name coverage; and records requests that name the county. Amounts are never converted between units. Built by build/gen_county_summary.py.",
- "db_rows_total": 24291385,
+ "db_rows_total": 24309374,
  "request_status_legend": {
   "drafted": "letter written, not yet sent",
   "sent": "request delivered to the agency, no substantive reply yet",
@@ -2386,9 +2386,9 @@
    "held_rows": 0
   },
   "Orange": {
-   "rows": 355705,
-   "mapped": 23408,
-   "unmapped": 332297,
+   "rows": 373694,
+   "mapped": 41321,
+   "unmapped": 332373,
    "sources": [
     {
      "id": "pur",
@@ -2428,6 +2428,26 @@
        "rows": 11
       }
      ]
+    },
+    {
+     "id": "cpra-caltrans-d12",
+     "label": "Caltrans District 12 roadside herbicide work orders (records request R056701)",
+     "status": "loaded",
+     "rows": 17989,
+     "mapped": 17913,
+     "unmapped": 76,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-02",
+     "d1": "2026-12-15",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 51131.63,
+       "rows": 13225
+      }
+     ],
+     "acres": 14103.4
     }
    ],
    "held": [
@@ -2473,7 +2493,7 @@
      "id": "caltrans-d12",
      "agency": "Caltrans District 12",
      "program": "Roadside herbicide application records on state highways in Orange County, 2020-present",
-     "status": "acknowledged"
+     "status": "ingested"
     },
     {
      "id": "orange-ag-sites",
@@ -4261,7 +4281,21 @@
      "acres": 9948012.6
     }
    ],
-   "held": [],
+   "held": [
+    {
+     "id": "caltrans-d10",
+     "label": "Caltrans District 10 chemical control work orders, SR-99 landscape",
+     "status": "received, not loaded",
+     "rows": 295,
+     "placed": 293,
+     "unplaced": 2,
+     "y0": 2020,
+     "y1": 2026,
+     "amounts": [],
+     "note": "Work-order activity rows, not application amounts: the IMMS work order list has no product or product-quantity columns. Production is in acres (1,032 acres). They most likely describe part of the District 10 use that CDPR PUR already reports by month.",
+     "files": "data/incoming/2026-12/caltrans-d10/"
+    }
+   ],
    "naming": {
     "apps": 917996,
     "named": 822912,
@@ -4291,7 +4325,7 @@
      "id": "caltrans-d10",
      "agency": "Caltrans District 10",
      "program": "Roadside herbicide application records on state highways in Stanislaus County, 2020-present",
-     "status": "sent"
+     "status": "delivered"
     },
     {
      "id": "tid-canal-herbicide",
@@ -4312,7 +4346,7 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 0,
+   "held_rows": 295,
    "pur2025_note": "PUR 2025 rows for this county were left out of the statewide extract because county data is used instead."
   },
   "Sutter": {
