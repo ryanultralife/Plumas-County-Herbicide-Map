@@ -15,20 +15,28 @@ try:
 except ImportError:
     requests = None
 
-# CAL FIRE Timber Harvesting Plans (All) WGS84 hosted feature layer [ds816].
-# Verified 2026-06; fields: COUNTY, THP_YEAR, THP_NUM, TIMBEROWNR/LANDOWNER,
+# CAL FIRE Timber Harvesting Plans, public view, layer 0 "THPs" (approved plans,
+# most recent 15 years; layer 2 "THPs_Historical" holds 1997-2010). The previous
+# CAL_FIRE_Timber_Harvesting_Plans_All_WGS84 layer [ds816] now returns
+# {"error":{"code":400,"message":"Invalid URL"}}.
+# Verified 2026-12-23; fields: COUNTY, THP_YEAR, THP_NUM, HD_NUM, TIMBEROWNR/LANDOWNER,
 # GIS_ACRES, SILVI_CAT/SILVI_1 (silviculture), PLAN_STAT, APPROVED.
+# THP polygons carry no herbicide or spray detail: reference/context only.
 ENDPOINT = ("https://services1.arcgis.com/jUJYIo9tSA7EHvfZ/ArcGIS/rest/services/"
-            "CAL_FIRE_Timber_Harvesting_Plans_All_WGS84/FeatureServer/0/query")
+            "CAL_FIRE_Timber_Harvest_Plans_Service_view_Public/FeatureServer/0/query")
 MIN_YEAR = 2020
 
 
 def _page(where, offset):
     params = {"where": where, "outFields": "*", "returnGeometry": "true",
               "outSR": "4326", "f": "json", "resultOffset": offset, "resultRecordCount": 1000}
+    params["orderByFields"] = "OBJECTID"  # stable paging
     r = requests.get(ENDPOINT + "?" + urllib.parse.urlencode(params), timeout=180)
     r.raise_for_status()
-    return r.json()
+    d = r.json()
+    if "error" in d:  # ArcGIS reports failures in a 200 response body
+        raise RuntimeError(f"ArcGIS error: {d['error']}")
+    return d
 
 
 def pull(region_key, region):
