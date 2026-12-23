@@ -202,10 +202,10 @@ def main():
             rows_lab.append(dict(map_sheet=l['map'], label_text=l['label_text'], linear_feet=l['linear_feet'], continues_on=l['continues_on'], record_id=rid))
     cols = list(out_rows[0].keys())
     with open(os.path.join(a.out, 'hattiesburg-ms-ditch-spray-areas.csv'), 'w', newline='') as fh:
-        w = csv.DictWriter(fh, cols); w.writeheader(); w.writerows(out_rows)
+        w = csv.DictWriter(fh, cols, lineterminator='\n'); w.writeheader(); w.writerows(out_rows)
     rows_lab.sort(key=lambda r: (r['map_sheet'], r['record_id'], r['linear_feet']))
     with open(os.path.join(a.out, 'hattiesburg-ms-ditch-spray-labels.csv'), 'w', newline='') as fh:
-        w = csv.DictWriter(fh, ['map_sheet', 'label_text', 'linear_feet', 'continues_on', 'record_id']); w.writeheader(); w.writerows(rows_lab)
+        w = csv.DictWriter(fh, ['map_sheet', 'label_text', 'linear_feet', 'continues_on', 'record_id'], lineterminator='\n'); w.writeheader(); w.writerows(rows_lab)
     import glob as _g
     docs = []
     roles = [
@@ -232,7 +232,7 @@ def main():
                          duplicate_of=seen.get(h, ""), committed="no (raw file held outside git)"))
         seen.setdefault(h, fn)
     with open(os.path.join(a.out, 'hattiesburg-ms-documents.csv'), 'w', newline='') as fh:
-        w = csv.DictWriter(fh, list(docs[0].keys())); w.writeheader(); w.writerows(docs)
+        w = csv.DictWriter(fh, list(docs[0].keys()), lineterminator='\n'); w.writeheader(); w.writerows(docs)
     summ = dict(map_pieces=n, areas=len(out_rows), labels=len(rows_lab),
                 labels_per_sheet={i: len(per_map[i]['labels']) for i in range(1, 6)},
                 pieces_per_sheet={i: len(per_map[i]['parts']) for i in range(1, 6)},
