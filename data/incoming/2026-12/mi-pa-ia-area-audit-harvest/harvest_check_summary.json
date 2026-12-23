@@ -1,0 +1,1870 @@
+{
+ "checked_at_utc": "2026-12-23T21:49:21+00:00",
+ "note": "Monitoring results, not applications. Catalogue only; nothing loaded or staged.",
+ "gis": {
+  "mi_ingham_org_services": {
+   "url": "https://services3.arcgis.com/ySzhFSJfYeginRjx/arcgis/rest/services",
+   "count": 48,
+   "keyword_hits": [
+    "Montgomery_Drain_Treatment_Pond",
+    "Treatment_Pond_Floating_Islands"
+   ]
+  },
+  "mi_lansing_org_services": {
+   "url": "https://services1.arcgis.com/pNPbgWy7hpfFGWoZ/arcgis/rest/services",
+   "count": 307,
+   "keyword_hits": []
+  },
+  "mi_meridian_twp_org_services": {
+   "url": "https://services3.arcgis.com/HRPzojnqx690rKLQ/arcgis/rest/services",
+   "count": 94,
+   "keyword_hits": [
+    "2024_Spray_Treatment",
+    "ChipandFogTreatment2122_parcels1"
+   ]
+  },
+  "mi_lansing_mow_count": 533,
+  "mi_meridian_2024_spray_treatment_count": 98,
+  "mi_ago_searches": {
+   "Ingham County herbicide": {
+    "count": 0,
+    "titles": []
+   },
+   "Lansing herbicide": {
+    "count": 0,
+    "titles": []
+   },
+   "Ingham County spray": {
+    "count": 0,
+    "titles": []
+   },
+   "Lansing spray": {
+    "count": 0,
+    "titles": []
+   },
+   "Ingham mosquito": {
+    "count": 0,
+    "titles": []
+   },
+   "Lansing mosquito": {
+    "count": 0,
+    "titles": []
+   },
+   "MDOT herbicide": {
+    "count": 0,
+    "titles": []
+   }
+  },
+  "mi_egle_services": [
+   "EGLE/AUID2024OpenData",
+   "EGLE/AirQualityMonitoringData",
+   "EGLE/AqdOpenData",
+   "EGLE/ConcentratedAnimalFeedingOperations",
+   "EGLE/DamInventoryOpenData",
+   "EGLE/DistrictsOpenData",
+   "EGLE/DwOpenData",
+   "EGLE/FcmpOpenData",
+   "EGLE/GrmdOpenData",
+   "EGLE/MHF",
+   "EGLE/MREMPOpenData",
+   "EGLE/MiEnviro",
+   "EGLE/MiEnviroBasemap",
+   "EGLE/MmdOpenData",
+   "EGLE/NGWMN",
+   "EGLE/NGWMNOpenData",
+   "EGLE/OceOpenData",
+   "EGLE/PfasOpenData",
+   "EGLE/PublicWaterSupplySamplingOpenData",
+   "EGLE/PwsServiceLineReplacementOpenData",
+   "EGLE/RRDOpenData",
+   "EGLE/SWASMonitoringWatersheds",
+   "EGLE/Storet",
+   "EGLE/TMDLOpenData",
+   "EGLE/WetlandsMapViewer",
+   "EGLE/WrdOpenData"
+  ],
+  "pa_penndot_folders": [
+   "aprasgis",
+   "basemaps",
+   "crashgis",
+   "fmr",
+   "geocoder",
+   "giscore",
+   "hbmsgis",
+   "hpmsmobile",
+   "lottr",
+   "mapcore",
+   "mapcorepro",
+   "networks",
+   "opendata",
+   "paprojects",
+   "pasoils",
+   "pcit",
+   "poweroutages",
+   "projectpath",
+   "stamppqaqc",
+   "tds",
+   "test",
+   "transitmap",
+   "tsams",
+   "Utilities",
+   "winterconditions"
+  ],
+  "pa_penndot_opendata_services": [
+   "opendata/bondedroads",
+   "opendata/countyboundary",
+   "opendata/evregistrationscounty",
+   "opendata/evregistrationszip",
+   "opendata/exitsandendpoints",
+   "opendata/interstatemilemarkers",
+   "opendata/legislativedistrictshouse",
+   "opendata/legislativedistrictssenate",
+   "opendata/legislativedistrictsuscongressional",
+   "opendata/municipalboundaries",
+   "opendata/pabikeroutes",
+   "opendata/parkandride",
+   "opendata/penndotengineeringdistricts",
+   "opendata/penndotfacilities",
+   "opendata/pennsylvaniabridges",
+   "opendata/pennsylvanialocalbridges",
+   "opendata/pennsylvanialocalroads",
+   "opendata/pennsylvaniastatebridges",
+   "opendata/planningpartnerboundary",
+   "opendata/postedroads",
+   "opendata/raillines",
+   "opendata/railroadcrossing",
+   "opendata/rmspipe",
+   "opendata/roadwayadmin",
+   "opendata/roadwayintersections",
+   "opendata/roadwaysegments",
+   "opendata/roadwayshoulder",
+   "opendata/roadwaytraffic",
+   "opendata/schooldistrictboundaries",
+   "opendata/schooldistrictiu",
+   "opendata/stateboundary",
+   "opendata/transportationprojectslines",
+   "opendata/transportationprojectspoints",
+   "opendata/urbanareas",
+   "opendata/urbanareas2000",
+   "opendata/urbanareas2010",
+   "opendata/urbanareas2020",
+   "opendata/usbikeroutes"
+  ],
+  "pa_penndot_keyword_hits": [],
+  "pa_ago_searches": {
+   "PennDOT herbicide": {
+    "count": 0
+   },
+   "PennDOT spray": {
+    "count": 0
+   },
+   "PennDOT roadside": {
+    "count": 0
+   },
+   "SRBC pesticide": {
+    "count": 0
+   },
+   "SRBC herbicide": {
+    "count": 0
+   }
+  },
+  "ia_dot_services": {
+   "count": 246,
+   "keyword_hits": [
+    "RoadsideVegetation",
+    "WeedSprayLocations_NonEditable"
+   ]
+  },
+  "ia_dot_spray_locations_count": 51,
+  "ia_dot_weed_locations_count": 1923,
+  "ia_dot_weed_locations_by_district": {
+   "features": 1923,
+   "unique_objectids": 1923,
+   "by_district": {
+    "1": 7,
+    "2": 1068,
+    "5": 2,
+    "6": 845,
+    "outside": 1
+   },
+   "by_district_year": {
+    "1|2022": 7,
+    "2|1899": 132,
+    "2|2022": 936,
+    "5|2020": 2,
+    "6|1899": 13,
+    "6|2020": 826,
+    "6|2021": 5,
+    "6|2022": 1,
+    "outside|2022": 1
+   }
+  },
+  "ia_dot_Weed_Spray": {
+   "code": 499,
+   "message": "Token Required",
+   "messageCode": "GWM_0003",
+   "details": [
+    "Token Required"
+   ]
+  },
+  "ia_dot_WeedSpray2022": {
+   "code": 400,
+   "message": "Invalid URL",
+   "details": [
+    "Invalid URL"
+   ]
+  }
+ },
+ "monitoring_wqp": {
+  "MI": {
+   "wqp_query_url": "https://www.waterqualitydata.us/data/Result/search?statecode=US%3A26&characteristicType=Organics%2C%20Pesticide&mimeType=csv&zip=yes",
+   "raw_result_csv_sha256": "be065d754db6257c6d3c4a9a2bcdaf8ea8b0742491b3739c9c7ee7d9e0484a9b",
+   "rows_all_orgs": 369106,
+   "orgs_present": [
+    "11NPSWRD_WQX",
+    "21MICH",
+    "21MICH_WRD",
+    "EPA_GLNPO",
+    "GNLK01_WQX",
+    "HANNAHWQ",
+    "HANNAHWQ_WQX",
+    "INSTOR_WQX",
+    "LTBBWATR_WQX",
+    "NARS_WQX",
+    "OST_SHPD",
+    "STORLVD_WQX",
+    "USGS-MI",
+    "USGS-TX",
+    "USGS-WI",
+    "WIDNR_WQX"
+   ],
+   "orgs": {
+    "21MICH": {
+     "org": "21MICH",
+     "org_name": "Michigan Department of Environmental Quality",
+     "pesticide_results_all_media": 2954,
+     "sites_all_media": 91,
+     "media": {
+      "Water": 1801,
+      "Sediment": 1153
+     },
+     "years": [
+      "1998",
+      "2004"
+     ],
+     "water_results": 1801,
+     "herbicide_water_results": 0,
+     "herbicide_water_sites": 0,
+     "herbicide_water_years": null,
+     "herbicide_water_by_year": {},
+     "herbicide_analytes": 0,
+     "top_herbicide_analytes": [],
+     "herbicide_water_detections_numeric_gt0": 0,
+     "top_detected_herbicides": [],
+     "top_water_analytes": [
+      [
+       "p,p'-DDT",
+       317
+      ],
+      [
+       "Chlordane",
+       268
+      ],
+      [
+       "Endrin ketone",
+       72
+      ],
+      [
+       ".beta.-Hexachlorocyclohexane",
+       54
+      ],
+      [
+       "Endrin aldehyde",
+       54
+      ],
+      [
+       "Heptachlor epoxide",
+       54
+      ],
+      [
+       "Mirex",
+       54
+      ],
+      [
+       "Dieldrin",
+       52
+      ],
+      [
+       "Aldrin",
+       51
+      ],
+      [
+       "p,p'-DDD",
+       51
+      ],
+      [
+       "p,p'-DDE",
+       50
+      ],
+      [
+       "Endrin",
+       49
+      ]
+     ]
+    },
+    "21MICH_WRD": {
+     "org": "21MICH_WRD",
+     "org_name": "Michigan EGLE - WRD  (State)",
+     "pesticide_results_all_media": 38,
+     "sites_all_media": 17,
+     "media": {
+      "Water": 38
+     },
+     "years": [
+      "2023",
+      "2025"
+     ],
+     "water_results": 38,
+     "herbicide_water_results": 0,
+     "herbicide_water_sites": 0,
+     "herbicide_water_years": null,
+     "herbicide_water_by_year": {},
+     "herbicide_analytes": 0,
+     "top_herbicide_analytes": [],
+     "herbicide_water_detections_numeric_gt0": 0,
+     "top_detected_herbicides": [],
+     "top_water_analytes": [
+      [
+       "Discharge, River/Stream",
+       20
+      ],
+      [
+       "Carbon disulfide",
+       3
+      ],
+      [
+       "1,2-Dichloroethane",
+       3
+      ],
+      [
+       "1,2,3-Trichloropropane",
+       3
+      ],
+      [
+       "1,2-Dibromo-3-chloropropane",
+       3
+      ],
+      [
+       "1,2-Dichloropropane",
+       3
+      ],
+      [
+       "Acrylonitrile",
+       3
+      ]
+     ]
+    },
+    "USGS-MI": {
+     "org": "USGS-MI",
+     "org_name": "USGS Michigan Water Science Center",
+     "pesticide_results_all_media": 198294,
+     "sites_all_media": 952,
+     "media": {
+      "Water": 196282,
+      "Other": 14,
+      "Sediment": 1885,
+      "Biological Tissue": 113
+     },
+     "years": [
+      "1967",
+      "2023"
+     ],
+     "water_results": 196282,
+     "herbicide_water_results": 40817,
+     "herbicide_water_sites": 819,
+     "herbicide_water_years": [
+      "1967",
+      "2023"
+     ],
+     "herbicide_water_by_year": {
+      "1967": 1,
+      "1968": 4,
+      "1969": 4,
+      "1970": 2,
+      "1971": 16,
+      "1972": 7,
+      "1973": 6,
+      "1974": 42,
+      "1975": 88,
+      "1976": 105,
+      "1977": 125,
+      "1978": 73,
+      "1979": 52,
+      "1980": 45,
+      "1981": 196,
+      "1982": 192,
+      "1983": 6,
+      "1984": 29,
+      "1985": 116,
+      "1986": 279,
+      "1987": 244,
+      "1988": 101,
+      "1989": 106,
+      "1990": 4,
+      "1991": 247,
+      "1992": 43,
+      "1993": 21,
+      "1994": 5,
+      "1995": 6,
+      "1996": 971,
+      "1997": 803,
+      "1998": 718,
+      "2000": 78,
+      "2001": 499,
+      "2002": 286,
+      "2003": 567,
+      "2004": 848,
+      "2005": 654,
+      "2006": 702,
+      "2007": 319,
+      "2008": 308,
+      "2009": 308,
+      "2010": 704,
+      "2011": 468,
+      "2012": 572,
+      "2013": 1879,
+      "2014": 2019,
+      "2015": 5361,
+      "2016": 6225,
+      "2017": 3201,
+      "2018": 3081,
+      "2019": 6060,
+      "2020": 392,
+      "2021": 551,
+      "2022": 574,
+      "2023": 504
+     },
+     "herbicide_analytes": 60,
+     "top_herbicide_analytes": [
+      [
+       "Atrazine",
+       2108
+      ],
+      [
+       "Metolachlor",
+       1896
+      ],
+      [
+       "Prometon",
+       1866
+      ],
+      [
+       "2,4-D",
+       1664
+      ],
+      [
+       "Simazine",
+       1460
+      ],
+      [
+       "Bromacil",
+       1372
+      ],
+      [
+       "Cyanazine",
+       1176
+      ],
+      [
+       "Metribuzin",
+       1135
+      ],
+      [
+       "Tebuthiuron",
+       1089
+      ],
+      [
+       "Acetochlor",
+       1084
+      ],
+      [
+       "Alachlor",
+       1081
+      ],
+      [
+       "Pendimethalin",
+       1008
+      ]
+     ],
+     "herbicide_water_detections_numeric_gt0": 7114,
+     "top_detected_herbicides": [
+      [
+       "Atrazine",
+       1325
+      ],
+      [
+       "Metolachlor",
+       1134
+      ],
+      [
+       "2,4-D",
+       586
+      ],
+      [
+       "Prometon",
+       583
+      ],
+      [
+       "2-Hydroxyatrazine",
+       471
+      ],
+      [
+       "Simazine",
+       467
+      ],
+      [
+       "Diuron",
+       283
+      ],
+      [
+       "Deethylhydroxyatrazine",
+       273
+      ]
+     ],
+     "top_water_analytes": [
+      [
+       "Diazinon",
+       2547
+      ],
+      [
+       "Atrazine",
+       2108
+      ],
+      [
+       "Carbaryl",
+       1947
+      ],
+      [
+       "Metolachlor",
+       1896
+      ],
+      [
+       "Prometon",
+       1866
+      ],
+      [
+       "Chlorpyrifos",
+       1859
+      ],
+      [
+       "Malathion",
+       1797
+      ],
+      [
+       "2,4-D",
+       1664
+      ],
+      [
+       "Metalaxyl",
+       1484
+      ],
+      [
+       "Simazine",
+       1460
+      ],
+      [
+       "Dieldrin",
+       1374
+      ],
+      [
+       "Bromacil",
+       1372
+      ]
+     ]
+    }
+   }
+  },
+  "PA": {
+   "wqp_query_url": "https://www.waterqualitydata.us/data/Result/search?statecode=US%3A42&characteristicType=Organics%2C%20Pesticide&mimeType=csv&zip=yes",
+   "raw_result_csv_sha256": "acc5a7708d6ca714ee4644a9645d71b37e6969d1a8359bfa2365690289e07444",
+   "rows_all_orgs": 365122,
+   "orgs_present": [
+    "11NPSWRD_WQX",
+    "211WVOWR",
+    "21NYDECA_WQX",
+    "21PA_WQX",
+    "31DELRBC",
+    "31DELRBC_WQX",
+    "DRBC",
+    "EMAP_CS",
+    "EMAP_CS_WQX",
+    "EMAP_GRE",
+    "EPA_GLNPO",
+    "MDE_EASP",
+    "NARS_WQX",
+    "NJDEP_DSREH",
+    "NJDEP_PESTICIDES",
+    "OST_SHPD",
+    "USGS-MD",
+    "USGS-NJ",
+    "USGS-NY",
+    "USGS-PA",
+    "USGS-VA"
+   ],
+   "orgs": {
+    "21PA_WQX": {
+     "org": "21PA_WQX",
+     "org_name": "PA DEPARTMENT OF ENVIRONMENTAL PROTECTION",
+     "pesticide_results_all_media": 42027,
+     "sites_all_media": 600,
+     "media": {
+      "Water": 4875,
+      "Tissue": 34622,
+      "Sediment": 2530
+     },
+     "years": [
+      "1999",
+      "2024"
+     ],
+     "water_results": 4875,
+     "herbicide_water_results": 0,
+     "herbicide_water_sites": 0,
+     "herbicide_water_years": null,
+     "herbicide_water_by_year": {},
+     "herbicide_analytes": 0,
+     "top_herbicide_analytes": [],
+     "herbicide_water_detections_numeric_gt0": 0,
+     "top_detected_herbicides": [],
+     "top_water_analytes": [
+      [
+       "trans-Nonachlor",
+       394
+      ],
+      [
+       "Aldrin",
+       192
+      ],
+      [
+       "p,p'-DDD",
+       192
+      ],
+      [
+       "cis-Chlordane",
+       192
+      ],
+      [
+       "Lindane",
+       192
+      ],
+      [
+       "Endrin",
+       192
+      ],
+      [
+       "Methoxychlor",
+       192
+      ],
+      [
+       "p,p'-DDT",
+       192
+      ],
+      [
+       "Heptachlor epoxide",
+       192
+      ],
+      [
+       ".alpha.-Hexachlorocyclohexane",
+       192
+      ],
+      [
+       "Dieldrin",
+       192
+      ],
+      [
+       "Heptachlor",
+       192
+      ]
+     ]
+    },
+    "USGS-PA": {
+     "org": "USGS-PA",
+     "org_name": "USGS Pennsylvania Water Science Center",
+     "pesticide_results_all_media": 305524,
+     "sites_all_media": 3258,
+     "media": {
+      "Water": 291853,
+      "Other": 706,
+      "Sediment": 10796,
+      "Biological Tissue": 2169
+     },
+     "years": [
+      "1938",
+      "2023"
+     ],
+     "water_results": 291853,
+     "herbicide_water_results": 62840,
+     "herbicide_water_sites": 1617,
+     "herbicide_water_years": [
+      "1938",
+      "2023"
+     ],
+     "herbicide_water_by_year": {
+      "1938": 3,
+      "1968": 2,
+      "1969": 2,
+      "1970": 2,
+      "1971": 5,
+      "1972": 11,
+      "1973": 9,
+      "1974": 13,
+      "1975": 14,
+      "1976": 54,
+      "1977": 304,
+      "1978": 513,
+      "1979": 472,
+      "1980": 1349,
+      "1981": 555,
+      "1982": 164,
+      "1983": 1435,
+      "1984": 1375,
+      "1985": 516,
+      "1986": 428,
+      "1987": 466,
+      "1988": 351,
+      "1989": 260,
+      "1990": 804,
+      "1991": 680,
+      "1992": 723,
+      "1993": 4500,
+      "1994": 3816,
+      "1995": 3486,
+      "1996": 543,
+      "1997": 1510,
+      "1998": 864,
+      "1999": 1964,
+      "2000": 3368,
+      "2001": 1124,
+      "2002": 561,
+      "2003": 1058,
+      "2004": 667,
+      "2005": 1077,
+      "2006": 704,
+      "2007": 617,
+      "2008": 879,
+      "2009": 1484,
+      "2010": 1184,
+      "2011": 231,
+      "2012": 574,
+      "2013": 1311,
+      "2014": 1418,
+      "2015": 2742,
+      "2016": 1416,
+      "2017": 2791,
+      "2018": 3622,
+      "2019": 3615,
+      "2020": 1507,
+      "2021": 2000,
+      "2022": 881,
+      "2023": 816
+     },
+     "herbicide_analytes": 67,
+     "top_herbicide_analytes": [
+      [
+       "Atrazine",
+       5391
+      ],
+      [
+       "Simazine",
+       5050
+      ],
+      [
+       "Cyanazine",
+       4628
+      ],
+      [
+       "Metolachlor",
+       4436
+      ],
+      [
+       "Alachlor",
+       4048
+      ],
+      [
+       "Prometon",
+       4032
+      ],
+      [
+       "Metribuzin",
+       2873
+      ],
+      [
+       "Pendimethalin",
+       2723
+      ],
+      [
+       "Tebuthiuron",
+       2561
+      ],
+      [
+       "Acetochlor",
+       2323
+      ],
+      [
+       "Propazine",
+       2066
+      ],
+      [
+       "2,4-D",
+       1357
+      ]
+     ],
+     "herbicide_water_detections_numeric_gt0": 13632,
+     "top_detected_herbicides": [
+      [
+       "Atrazine",
+       3620
+      ],
+      [
+       "Metolachlor",
+       2426
+      ],
+      [
+       "Simazine",
+       2277
+      ],
+      [
+       "Prometon",
+       1503
+      ],
+      [
+       "Alachlor",
+       654
+      ],
+      [
+       "Cyanazine",
+       514
+      ],
+      [
+       "Tebuthiuron",
+       330
+      ],
+      [
+       "Acetochlor",
+       323
+      ]
+     ],
+     "top_water_analytes": [
+      [
+       "Atrazine",
+       5391
+      ],
+      [
+       "Simazine",
+       5050
+      ],
+      [
+       "Cyanazine",
+       4628
+      ],
+      [
+       "Metolachlor",
+       4436
+      ],
+      [
+       "Alachlor",
+       4048
+      ],
+      [
+       "Prometon",
+       4032
+      ],
+      [
+       "Dieldrin",
+       3640
+      ],
+      [
+       "Carbaryl",
+       3589
+      ],
+      [
+       "Malathion",
+       3515
+      ],
+      [
+       "Diazinon",
+       3488
+      ],
+      [
+       "p,p'-DDE",
+       3307
+      ],
+      [
+       "Carbofuran",
+       3181
+      ]
+     ]
+    }
+   }
+  },
+  "IA": {
+   "wqp_query_url": "https://www.waterqualitydata.us/data/Result/search?statecode=US%3A19&characteristicType=Organics%2C%20Pesticide&mimeType=csv&zip=yes",
+   "raw_result_csv_sha256": "8f9007a8231c409fa33eda5ec20cc614411a6ed3f9851a071905917219f68750",
+   "rows_all_orgs": 1355551,
+   "orgs_present": [
+    "11NPSWRD_WQX",
+    "21IOWA",
+    "21IOWA_WQX",
+    "21NEB001_WQX",
+    "COEOMAHA_WQX",
+    "EMAP_GRE",
+    "EPA_R7_WQX",
+    "IASNAPST",
+    "IASNAPST_WQX",
+    "ILRIVERWATCH",
+    "IL_EPA_WQX",
+    "IOWACITY_WQX",
+    "IOWAGW_WQX",
+    "IOWAST_WQX",
+    "MDC",
+    "MESKWAKI_DNR",
+    "MNDA_PESTICIDE",
+    "MNPCA",
+    "NARS_WQX",
+    "NEIARCD",
+    "NEIARCD_WQX",
+    "OST_SHPD",
+    "SDDENR_WQX",
+    "SRA",
+    "USGS-IA",
+    "USGS-KS",
+    "USGS-MN",
+    "USGS-MO",
+    "USGS-SD",
+    "USGS-TX",
+    "WIDNR_WQX"
+   ],
+   "orgs": {
+    "21IOWA_WQX": {
+     "org": "21IOWA_WQX",
+     "org_name": "Iowa DNR Surface Water Monitoring Data  (State)",
+     "pesticide_results_all_media": 324204,
+     "sites_all_media": 754,
+     "media": {
+      "Water": 317498,
+      "Sediment": 6706
+     },
+     "years": [
+      "1991",
+      "2025"
+     ],
+     "water_results": 317498,
+     "herbicide_water_results": 131768,
+     "herbicide_water_sites": 640,
+     "herbicide_water_years": [
+      "1991",
+      "2025"
+     ],
+     "herbicide_water_by_year": {
+      "1991": 122,
+      "1992": 103,
+      "1993": 114,
+      "1994": 116,
+      "1995": 117,
+      "1996": 118,
+      "1997": 116,
+      "1998": 194,
+      "1999": 1914,
+      "2000": 6293,
+      "2001": 11437,
+      "2002": 13124,
+      "2003": 13058,
+      "2004": 13357,
+      "2005": 13663,
+      "2006": 10187,
+      "2008": 1277,
+      "2009": 159,
+      "2012": 7826,
+      "2013": 17652,
+      "2014": 10423,
+      "2015": 432,
+      "2016": 70,
+      "2017": 55,
+      "2018": 1720,
+      "2019": 2601,
+      "2020": 1629,
+      "2024": 3093,
+      "2025": 798
+     },
+     "herbicide_analytes": 23,
+     "top_herbicide_analytes": [
+      [
+       "Metolachlor",
+       12579
+      ],
+      [
+       "Alachlor",
+       12573
+      ],
+      [
+       "Acetochlor",
+       12565
+      ],
+      [
+       "Atrazine",
+       11807
+      ],
+      [
+       "Cyanazine",
+       10615
+      ],
+      [
+       "Metribuzin",
+       10615
+      ],
+      [
+       "Simazine",
+       10412
+      ],
+      [
+       "Propazine",
+       9746
+      ],
+      [
+       "Prometon",
+       9743
+      ],
+      [
+       "Pendimethalin",
+       4447
+      ],
+      [
+       "Bromacil",
+       4447
+      ],
+      [
+       "2,4-D",
+       2644
+      ]
+     ],
+     "herbicide_water_detections_numeric_gt0": 20050,
+     "top_detected_herbicides": [
+      [
+       "Atrazine",
+       6693
+      ],
+      [
+       "Metolachlor",
+       4656
+      ],
+      [
+       "Acetochlor",
+       2440
+      ],
+      [
+       "Acetochlor ESA",
+       1410
+      ],
+      [
+       "Metolachlor OA",
+       1372
+      ],
+      [
+       "Acetochlor OA",
+       1341
+      ],
+      [
+       "Alachlor ESA",
+       1173
+      ],
+      [
+       "Alachlor OA",
+       397
+      ]
+     ],
+     "top_water_analytes": [
+      [
+       "Metolachlor",
+       12579
+      ],
+      [
+       "Alachlor",
+       12573
+      ],
+      [
+       "Acetochlor",
+       12565
+      ],
+      [
+       "Atrazine",
+       11807
+      ],
+      [
+       "Dimethenamid",
+       11724
+      ],
+      [
+       "2-Chloro-4-isopropylamino-6-amino-s-triazine",
+       10637
+      ],
+      [
+       "Trifluralin",
+       10616
+      ],
+      [
+       "Cyanazine",
+       10615
+      ],
+      [
+       "Metribuzin",
+       10615
+      ],
+      [
+       "Butylate",
+       10615
+      ],
+      [
+       "Simazine",
+       10412
+      ],
+      [
+       "Propachlor",
+       9756
+      ]
+     ]
+    },
+    "21IOWA": {
+     "org": "21IOWA",
+     "org_name": "Iowa Dept. of  Natural Resources",
+     "pesticide_results_all_media": 250821,
+     "sites_all_media": 574,
+     "media": {
+      "Water": 244036,
+      "Sediment": 6785
+     },
+     "years": [
+      "1991",
+      "2008"
+     ],
+     "water_results": 244036,
+     "herbicide_water_results": 91436,
+     "herbicide_water_sites": 461,
+     "herbicide_water_years": [
+      "1991",
+      "2008"
+     ],
+     "herbicide_water_by_year": {
+      "1991": 26,
+      "1992": 103,
+      "1993": 539,
+      "1994": 712,
+      "1995": 657,
+      "1996": 598,
+      "1997": 398,
+      "1998": 584,
+      "1999": 1937,
+      "2000": 8182,
+      "2001": 12221,
+      "2002": 14679,
+      "2003": 11902,
+      "2004": 13374,
+      "2005": 13704,
+      "2006": 10187,
+      "2007": 356,
+      "2008": 1277
+     },
+     "herbicide_analytes": 19,
+     "top_herbicide_analytes": [
+      [
+       "Atrazine",
+       9601
+      ],
+      [
+       "Metolachlor",
+       8512
+      ],
+      [
+       "Alachlor",
+       8512
+      ],
+      [
+       "Cyanazine",
+       8431
+      ],
+      [
+       "Metribuzin",
+       8430
+      ],
+      [
+       "Acetochlor",
+       8351
+      ],
+      [
+       "Simazine",
+       7463
+      ],
+      [
+       "Propazine",
+       6790
+      ],
+      [
+       "Prometon",
+       6784
+      ],
+      [
+       "Bromacil",
+       2413
+      ],
+      [
+       "Pendimethalin",
+       2396
+      ],
+      [
+       "2,4-D",
+       2285
+      ]
+     ],
+     "herbicide_water_detections_numeric_gt0": 11037,
+     "top_detected_herbicides": [
+      [
+       "Atrazine",
+       6132
+      ],
+      [
+       "Metolachlor",
+       2819
+      ],
+      [
+       "Acetochlor",
+       1371
+      ],
+      [
+       "Propazine",
+       102
+      ],
+      [
+       "Cyanazine",
+       91
+      ],
+      [
+       "Simazine",
+       89
+      ],
+      [
+       "Prometon",
+       80
+      ],
+      [
+       "Alachlor",
+       71
+      ]
+     ],
+     "top_water_analytes": [
+      [
+       "Atrazine",
+       9601
+      ],
+      [
+       "Metolachlor",
+       8512
+      ],
+      [
+       "Alachlor",
+       8512
+      ],
+      [
+       "Trifluralin",
+       8432
+      ],
+      [
+       "Butylate",
+       8431
+      ],
+      [
+       "Cyanazine",
+       8431
+      ],
+      [
+       "Metribuzin",
+       8430
+      ],
+      [
+       "2-Chloro-4-isopropylamino-6-amino-s-triazine",
+       8385
+      ],
+      [
+       "2-Chloro-6-ethylamino-4-amino-s-triazine",
+       8352
+      ],
+      [
+       "Acetochlor",
+       8351
+      ],
+      [
+       "Simazine",
+       7463
+      ],
+      [
+       "Dimethenamid",
+       6897
+      ]
+     ]
+    },
+    "USGS-IA": {
+     "org": "USGS-IA",
+     "org_name": "USGS Iowa Water Science Center",
+     "pesticide_results_all_media": 560641,
+     "sites_all_media": 2305,
+     "media": {
+      "Water": 555829,
+      "Other": 400,
+      "Sediment": 3614,
+      "Biological Tissue": 780,
+      "Air": 18
+     },
+     "years": [
+      "1912",
+      "2024"
+     ],
+     "water_results": 555829,
+     "herbicide_water_results": 166189,
+     "herbicide_water_sites": 2192,
+     "herbicide_water_years": [
+      "1958",
+      "2024"
+     ],
+     "herbicide_water_by_year": {
+      "1958": 5,
+      "1968": 1,
+      "1969": 2,
+      "1970": 4,
+      "1971": 4,
+      "1972": 11,
+      "1973": 19,
+      "1974": 1,
+      "1975": 1,
+      "1977": 1,
+      "1982": 218,
+      "1983": 182,
+      "1984": 714,
+      "1985": 1848,
+      "1986": 1918,
+      "1987": 2198,
+      "1988": 3549,
+      "1989": 5788,
+      "1990": 9107,
+      "1991": 6716,
+      "1992": 1740,
+      "1993": 2033,
+      "1994": 966,
+      "1995": 3515,
+      "1996": 5642,
+      "1997": 6830,
+      "1998": 5918,
+      "1999": 2689,
+      "2000": 1737,
+      "2001": 4294,
+      "2002": 5309,
+      "2003": 4425,
+      "2004": 7631,
+      "2005": 5534,
+      "2006": 5043,
+      "2007": 5520,
+      "2008": 3128,
+      "2009": 2356,
+      "2010": 2362,
+      "2011": 2915,
+      "2012": 3554,
+      "2013": 16198,
+      "2014": 5681,
+      "2015": 3781,
+      "2016": 3876,
+      "2017": 4796,
+      "2018": 3871,
+      "2019": 3570,
+      "2020": 2277,
+      "2021": 2735,
+      "2022": 2149,
+      "2023": 1803,
+      "2024": 24
+     },
+     "herbicide_analytes": 67,
+     "top_herbicide_analytes": [
+      [
+       "Atrazine",
+       13299
+      ],
+      [
+       "Metolachlor",
+       13135
+      ],
+      [
+       "Alachlor",
+       12886
+      ],
+      [
+       "Metribuzin",
+       12798
+      ],
+      [
+       "Cyanazine",
+       12364
+      ],
+      [
+       "Prometon",
+       9010
+      ],
+      [
+       "Simazine",
+       8519
+      ],
+      [
+       "Acetochlor",
+       7233
+      ],
+      [
+       "Desisopropyl atrazine",
+       6192
+      ],
+      [
+       "Propazine",
+       5635
+      ],
+      [
+       "Pendimethalin",
+       4564
+      ],
+      [
+       "Tebuthiuron",
+       4129
+      ]
+     ],
+     "herbicide_water_detections_numeric_gt0": 44946,
+     "top_detected_herbicides": [
+      [
+       "Atrazine",
+       8940
+      ],
+      [
+       "Metolachlor",
+       6388
+      ],
+      [
+       "Acetochlor",
+       3295
+      ],
+      [
+       "Prometon",
+       2629
+      ],
+      [
+       "Desisopropyl atrazine",
+       2265
+      ],
+      [
+       "Cyanazine",
+       2000
+      ],
+      [
+       "Alachlor",
+       1804
+      ],
+      [
+       "Simazine",
+       1734
+      ]
+     ],
+     "top_water_analytes": [
+      [
+       "Atrazine",
+       13299
+      ],
+      [
+       "Metolachlor",
+       13135
+      ],
+      [
+       "Alachlor",
+       12886
+      ],
+      [
+       "Metribuzin",
+       12798
+      ],
+      [
+       "Cyanazine",
+       12364
+      ],
+      [
+       "Prometon",
+       9010
+      ],
+      [
+       "Trifluralin",
+       8883
+      ],
+      [
+       "2-Chloro-4-isopropylamino-6-amino-s-triazine",
+       8697
+      ],
+      [
+       "Simazine",
+       8519
+      ],
+      [
+       "Acetochlor",
+       7233
+      ],
+      [
+       "Butylate",
+       7089
+      ],
+      [
+       "Desisopropyl atrazine",
+       6192
+      ]
+     ]
+    },
+    "IOWAST_WQX": {
+     "org": "IOWAST_WQX",
+     "org_name": "Iowa State University of Science and Technology",
+     "pesticide_results_all_media": 688,
+     "sites_all_media": 43,
+     "media": {
+      "Water": 688
+     },
+     "years": [
+      "2014",
+      "2015"
+     ],
+     "water_results": 688,
+     "herbicide_water_results": 344,
+     "herbicide_water_sites": 43,
+     "herbicide_water_years": [
+      "2014",
+      "2015"
+     ],
+     "herbicide_water_by_year": {
+      "2014": 128,
+      "2015": 216
+     },
+     "herbicide_analytes": 4,
+     "top_herbicide_analytes": [
+      [
+       "Atrazine",
+       86
+      ],
+      [
+       "Acetochlor",
+       86
+      ],
+      [
+       "Propazine",
+       86
+      ],
+      [
+       "Metolachlor",
+       86
+      ]
+     ],
+     "herbicide_water_detections_numeric_gt0": 84,
+     "top_detected_herbicides": [
+      [
+       "Atrazine",
+       63
+      ],
+      [
+       "Metolachlor",
+       14
+      ],
+      [
+       "Acetochlor",
+       6
+      ],
+      [
+       "Propazine",
+       1
+      ]
+     ],
+     "top_water_analytes": [
+      [
+       "Atrazine",
+       86
+      ],
+      [
+       "Acetochlor",
+       86
+      ],
+      [
+       "Dimethenamid",
+       86
+      ],
+      [
+       "Aminomethylphosphonic acid",
+       86
+      ],
+      [
+       "Propazine",
+       86
+      ],
+      [
+       "Metolachlor",
+       86
+      ],
+      [
+       "2-Chloro-4-isopropylamino-6-amino-s-triazine",
+       86
+      ],
+      [
+       "2-Chloro-4,6-diamino-s-triazine",
+       86
+      ]
+     ]
+    },
+    "NEIARCD_WQX": {
+     "org": "NEIARCD_WQX",
+     "org_name": "Northeast Iowa RC&D (USDA)",
+     "pesticide_results_all_media": 341,
+     "sites_all_media": 11,
+     "media": {
+      "Water": 341
+     },
+     "years": [
+      "2004",
+      "2008"
+     ],
+     "water_results": 341,
+     "herbicide_water_results": 341,
+     "herbicide_water_sites": 11,
+     "herbicide_water_years": [
+      "2004",
+      "2008"
+     ],
+     "herbicide_water_by_year": {
+      "2004": 62,
+      "2005": 68,
+      "2006": 63,
+      "2007": 78,
+      "2008": 70
+     },
+     "herbicide_analytes": 1,
+     "top_herbicide_analytes": [
+      [
+       "Atrazine",
+       341
+      ]
+     ],
+     "herbicide_water_detections_numeric_gt0": 269,
+     "top_detected_herbicides": [
+      [
+       "Atrazine",
+       269
+      ]
+     ],
+     "top_water_analytes": [
+      [
+       "Atrazine",
+       341
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "srbc_portal": {
+  "portal": "https://mdw.srbc.net/waterqualityportal",
+  "projects_listed": 101,
+  "projects_with_zero_water_chemistry_stations": [
+   "EEL-12",
+   "FJ Sayers",
+   "Methane",
+   "NRSA 18-19",
+   "RIV-17",
+   "RIV-18",
+   "Sun Pipe"
+  ],
+  "unique_water_chemistry_results": 186719,
+  "distinct_parameters": 180,
+  "pesticide_or_herbicide_results": 0,
+  "parameters": [
+   "",
+   "1,1,1,2-TETRACHLOROETHANE",
+   "1,1,1-TRICHLOROETHANE",
+   "1,1,2,2-TETRACHLOROETHANE",
+   "1,1,2-TRICHLOROETHANE",
+   "1,1-DICHLOROETHANE",
+   "1,1-DICHLOROETHENE",
+   "1,1-DICHLOROPROPENE",
+   "1,1-DIMETHYLETHYLBENZENE (TERT-BUTYLBENZENE)",
+   "1,2,3-TRICHLOROBENZENE",
+   "1,2,3-TRICHLOROPROPANE",
+   "1,2,4-TRICHLOROBENZENE",
+   "1,2,4-TRIMETHYLBENZENE",
+   "1,2-DIBROMO-3-CHLOROPROPANE (DBCP)",
+   "1,2-DIBROMOETHANE (EDB)",
+   "1,2-DICHLOROBENZENE",
+   "1,2-DICHLOROETHANE",
+   "1,2-DICHLOROPROPANE",
+   "1,3,5-TRIMETHYLBENZENE",
+   "1,3-DICHLOROBENZENE",
+   "1,3-DICHLOROPROPANE",
+   "1,4-DICHLOROBENZENE",
+   "1-METHYLETHYLBENZENE (ISOPROPYLBENZENE)",
+   "1-METHYLPROPYLBENZENE (SEC-BUTYLBENZENE)",
+   "2,2-DICHLOROPROPANE",
+   "2-BUTANONE (MEK)",
+   "2-HEXANONE",
+   "2-METHOXY-2-METHYLPROPANE (MTBE)",
+   "4-ISOPROPYLTOLUENE",
+   "4-METHYL-2-PENTANONE (MIBK)",
+   "ACETONE",
+   "Acidity",
+   "Alkalinity",
+   "Alkalinity, Bicarbonate",
+   "Alkalinity, Carbonate",
+   "Alkalinity, Total",
+   "Aluminum",
+   "Aluminum D",
+   "Aluminum T",
+   "Aluminum, T",
+   "Aluminum, Total",
+   "Ammonia-N",
+   "Ammonia-N D",
+   "Ammonia-N T",
+   "Arsenic",
+   "Ash Free Dry Mass",
+   "BENZENE",
+   "BOD",
+   "BOD5",
+   "BROMOBENZENE",
+   "BROMOCHLOROMETHANE",
+   "BROMODICHLOROMETHANE",
+   "BROMOFORM",
+   "BROMOMETHANE",
+   "Barium",
+   "Barium, Total",
+   "Bromide",
+   "CARBON TETRACHLORIDE",
+   "CHLOROBENZENE",
+   "CHLOROETHANE",
+   "CHLOROETHENE",
+   "CHLOROFORM",
+   "CHLOROMETHANE",
+   "CIS-1,2-DICHLOROETHENE",
+   "CIS-1,3-DICHLOROPROPENE",
+   "COD",
+   "Cadmium, T",
+   "Calcium Hardness",
+   "Calcium T",
+   "Calcium, Total",
+   "Carbon Dioxide, Total",
+   "Chloride",
+   "Chlorophyll a",
+   "Chromium, T",
+   "Color, platinum-cobalt",
+   "Copper T",
+   "D Org Carbon",
+   "D Phosphorus",
+   "DIBROMOCHLOROMETHANE",
+   "DIBROMOMETHANE",
+   "DICHLORODIFLUOROMETHANE",
+   "DICHLOROMETHANE (METHYLENE CHLORIDE)",
+   "Depth",
+   "Dissolved N",
+   "Dissolved Organic Carbons",
+   "Dissolved Oxygen",
+   "E. Coli",
+   "ETHYLBENZENE",
+   "Enterococci",
+   "Fecal Coliform",
+   "Ferrous Iron",
+   "Flow",
+   "Fluoride T",
+   "Gross Alpha",
+   "Gross Beta",
+   "HEXACHLORO-1,3-BUTADIENE",
+   "Hardness",
+   "Hardness T",
+   "Hot Acidity",
+   "Iron",
+   "Iron D",
+   "Iron T",
+   "Kjeld Nitrogen",
+   "Kjeld Nitrogen D",
+   "Kjeldahl Nitrogen",
+   "Lead T",
+   "Lithium",
+   "M/P-XYLENE",
+   "Magnesium",
+   "Magnesium T",
+   "Magnesium, Total",
+   "Manganese",
+   "Manganese D",
+   "Manganese T",
+   "Mercury T",
+   "Mercury, D",
+   "N-BUTYLBENZENE",
+   "N-PROPYLBENZENE",
+   "NAPTHALENE",
+   "Nickel T",
+   "Nitrate-N",
+   "Nitrate-N D",
+   "Nitrate-N T",
+   "Nitrate/Nitrite-N",
+   "Nitrite-N",
+   "Nitrite-N D",
+   "Nitrite-N T",
+   "Nitrogen",
+   "Nitrogen TOT",
+   "O-CHLOROTOLUENE",
+   "O-XYLENE",
+   "Oil & Grease",
+   "Organic N",
+   "Orthophosphate",
+   "Orthophosphate, Dissolved",
+   "P Ortho Diss",
+   "P-CHLOROTOLUENE",
+   "Phaeophytin",
+   "Phos T Ortho",
+   "Phosphorus",
+   "Phosphorus D",
+   "Phosphorus T",
+   "Phosphorus, Dissolved",
+   "Phosphorus, Total",
+   "Potassium T",
+   "Potassium, Total",
+   "Residue, TOT",
+   "STYRENE",
+   "Secchi depth",
+   "Sett Solids",
+   "Silica T",
+   "Sodium",
+   "Sodium T",
+   "Sodium, Total",
+   "Specific Con",
+   "Specific Conductivity",
+   "Strontium",
+   "Sulfate",
+   "Sulfate T",
+   "Suspended Sediment",
+   "T Org Carbon",
+   "T Susp Solid",
+   "TDS@105C",
+   "TOLUENE",
+   "TRANS-1,2-DICHLOROETHENE",
+   "TRANS-1,3-DICHLOROPROPENE",
+   "TRICHLOROETHENE",
+   "TRICHLOROFLUOROMETHANE",
+   "TSS",
+   "Total Chlorine",
+   "Total Dissolved Solids",
+   "Total Organic Carbon, Dissolved",
+   "Total Solids",
+   "Turbidity",
+   "Unionized Ammonia",
+   "Water Temperature",
+   "Zinc T",
+   "pH",
+   "pH - Field",
+   "t-Butyl Alcohol"
+  ]
+ }
+}
