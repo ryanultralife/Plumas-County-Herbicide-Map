@@ -1,86 +1,94 @@
-# Oregon ODF FERNS notifications: existing staged source and refresh path
+# Oregon ODF FERNS notifications: staged sources, privacy withholding and refresh path
 
-Checked 2026-12-23 (PT). Nothing was loaded or changed in Supabase for this note.
+ODF FERNS (Forest Activity Electronic Reporting and Notification System) records are **notifications of planned operations, not confirmed applications**. A landowner or operator files a notification before an operation. The planned start and end dates can span many months or a whole year. The service has no chemical or product field.
 
-## What these records are
+Service: https://gis.odf.oregon.gov/ags1/rest/services/Public/FERNSNotifications/MapServer (layers 0 all polygons, 1 all lines, 2 all points).
 
-ODF FERNS (Forest Activity Electronic Reporting and Notification System) records are **notifications of planned operations, not confirmed applications**. A landowner or operator files a notification before an operation. The planned start and end dates can span many months or a whole year. The service has no chemical or product field. `IsHeliSpray` marks helicopter spray.
+Activity filter used for both staged sources: `ActType LIKE '%erbicide%' OR ActType LIKE '%nsecticide%' OR ActType LIKE '%ungicide%' OR ActType LIKE '%odenticide%' OR ActType LIKE '%epellent%' OR IsHeliSpray=1`.
 
-## Existing staged source (verified in `staging.*`)
+## Staged sources (`staging.*` only)
 
-| Item | Value |
-|---|---|
-| `staging.sources` id | 6 |
-| `source_key` | `or_ferns_2020_2026` |
-| Name | Oregon ODF FERNS Chemical & Helicopter Notifications (2020-2026) |
-| URL | https://gis.odf.oregon.gov/ags1/rest/services/Public/FERNSNotifications/MapServer |
-| Pulled at | 2026-12-18 11:30 PT |
-| `row_count` | 51,609 |
-| Source notes | NOAP polygons (48,942), lines (993) and points (1,674) for 2020-2026, filtered to herbicide/insecticide/fungicide/rodenticide/repellent or `IsHeliSpray=1` |
-| Rows in `staging.state_records` | 51,609 (51,609 distinct `record_id`), notification years 2020-2026 |
-| Distinct notifications (`raw_props.noap_id`) | 18,759 |
-| Helicopter rows (`helicopter = true`) | 11,593 |
-| Rows with coordinates | 49,934 (all 1,674 point rows and 1 line row have none) |
-| On the Oregon map | `public.oregon_map_agg`, `src = 'ODF FERNS'`: 49,934 records, 11,593 aerial, 8,524 cells |
+| | `or_ferns_2020_2026` | `or_ferns_pre2020` |
+|---|---|---|
+| `staging.sources` id | 6 | 131 |
+| Coverage | notification years 2020-2026 | notification years 2014-2019, plus 5 undated features whose planned start is before 2020 |
+| Rows before this update | 51,609 | 0 (not staged) |
+| Rows after this update | 51,609 (unchanged) | 27,489 (25,728 polygons, 705 lines, 1,056 points) |
+| Distinct notifications (`raw_props.noap_id`) | 18,759 | 14,521 |
+| Notification IDs shared with the other source | 0 | 0 |
+| Rows with coordinates | 49,934 | 27,489 |
+| Operator withheld as `Private individual (withheld)` | 31,121 rows (787 distinct values) | 19,218 rows |
+| Helicopter true / false / unknown (NULL) | 11,593 / 35,832 / 4,184 | 0 / 22,455 / 5,034 |
 
-The cited figures of 51,609 and 49,934 are each correct. 51,609 is the staged row count, and 49,934 is the subset with coordinates that the map draws. Of the 51,609 rows, 50,406 are herbicide activities. The other 1,203 are rodenticide (939), animal repellent (243), insecticide (20) and fungicide (1).
+`staging.sources` id 6 keeps its id, key, name and `row_count` (51,609). Only the `operator`, `helicopter` and free-text fields of its rows changed.
 
-| Activity | Rows |
-|---|---|
-| Herbicide Application (Unit) | 47,739 |
-| Herbicide Application (County-wide roadside or spot treatment for noxious weeds) | 1,674 |
-| Herbicide Application (Road) | 993 |
-| Rodenticide Application | 939 |
-| Animal Repellent Application | 243 |
-| Insecticide Application | 20 |
-| Fungicide Application | 1 |
+The pre-2020 rows were deduplicated against id 6 by notification ID (`raw_props.noap_id`) and by `record_id`: no overlap, so all 27,489 were inserted once. Each pre-2020 row carries `raw_props.record_kind = 'notification_of_planned_operation'`.
 
-Row keys: `record_id` is `<polygon|line|point>:<Id>`, where `Id` is the service feature ID. The notification ID is `raw_props.noap_id`, and the notification number is `raw_props.noap_identifier`. One notification can have several unit features.
+Pre-2020 rows by year: 2014 384, 2015 6,452, 2016 5,329, 2017 5,300, 2018 5,029, 2019 4,995, plus the 5 undated features.
 
-Labeling: the source name says "Notifications", and the Oregon state page says "OR ODF FERNS Forestry Notices (2020-2026)". Neither says outright "planned operations, not confirmed applications". The map counts these rows in its record totals like the other sources.
+Pre-2020 activities: Herbicide Application (Unit) 24,667; Rodenticide 888; Herbicide Application (Road) 705; county-wide noxious weed herbicide 606; county-wide roadside or spot herbicide 450; Animal Repellent 170; Insecticide 2; Fungicide 1.
 
-## Live pull, 2026-12-23
+### 2027 notifications not staged
 
-- Service: https://gis.odf.oregon.gov/ags1/rest/services/Public/FERNSNotifications/MapServer, layers 0 (all polygons), 1 (all lines) and 2 (all points).
-- Query: `where=ActType LIKE '%erbicide%' OR ActType LIKE '%nsecticide%' OR ActType LIKE '%ungicide%' OR ActType LIKE '%odenticide%' OR ActType LIKE '%epellent%' OR IsHeliSpray=1`. IDs came from `returnIdsOnly=true`, and attributes were then fetched by `objectIds` in pages of 1,000 (the service `maxRecordCount` is 2,000). No geometry was requested for the comparison.
-- Live totals, all years: 74,855 polygons, 1,699 lines and 2,735 points, for 79,289 features.
-- Live totals, notification years 2020-2026: **51,609 features**, the same as staged.
-- SHA256 of the live attribute harvest (`live_ferns.json`, sorted JSON): `d430ff8e26987fe93459486e4f8bdb78c02f41c52d33029c3ebfab17801c5fac`
+The live service also has 185 features (40 notifications, all "Herbicide Application (Unit)") with notification year 2027, submitted 2026-12-15 to 2026-12-22. FERNS notifications are filed ahead of planned work, so these were not staged. They go into the yearly refresh once 2027 is over.
 
-## Comparison by feature key and notification ID
+### Earlier check (2026-12-23, before this update)
 
-| Measure | Count |
-|---|---|
-| Staged features | 51,609 |
-| Live features, 2020-2026 | 51,609 |
-| New feature keys in live | 0 |
-| Staged feature keys missing from live | 0 |
-| Changed features (notification ID, unit ID, notification number, start/end date, activity, year, helicopter) | 0 |
-| Staged notification IDs | 18,759 |
-| Live notification IDs, 2020-2026 | 18,759 |
-| New notification IDs | 0 |
-| Staged notification IDs missing from live | 0 |
+The 2020-2026 source was compared with the live service by feature key and notification ID: 51,609 staged, 51,609 live, 0 new, 0 missing, 0 changed. It was current, so nothing was added to it. `refresh_or_ferns.py` in this folder is the read-only refresh check.
 
-The staged source is **current** for its 2020-2026 scope, so no rows were inserted, updated or added as a second source.
+## Privacy: operator withholding
 
-Notes:
-- Helicopter flag: in the live service, `IsHeliSpray` is 1 (yes), 0 (no), null, or **-1** on 4,184 staged-window features (1,516 in 2025 and 2,668 in 2026). The field has no coded-value domain, so what -1 means is not documented. The staged rows store -1 as `helicopter = false`. Counting only `IsHeliSpray = 1` as aerial, staged and live agree exactly (11,593). If -1 were later confirmed to mean helicopter, the aerial count would rise. That is unresolved.
-- Outside the staged scope, the live service also has 27,680 matching features: notification years 2014-2019 (27,484), 2027 (185 features from 40 notifications, submitted 2026-12-15 to 2026-12-22) and 11 with no notification year. These were not staged, because the existing source covers 2020-2026. Whether to extend the scope is a separate decision.
-- 45 live features were edited after the 2026-12-18 pull, and all of them are 2027 notifications.
+The `operator` column comes from FERNS `OperatorName`. Many values are private individuals' names. Those were replaced with `Private individual (withheld)` in both Oregon FERNS sources. Business, agency and tribal names are kept.
 
-## Refresh path
+Classifier: `classify_or_ferns_operator.py` (conservative; anything not clearly an organization is withheld). In order:
 
-Run `refresh_or_ferns.py` in this folder. It reads only and never writes to the database.
+1. Blank or "None": left blank.
+2. Family, living, revocable or testamentary trusts, "estate of" and "trustee": withheld as private.
+3. Kept as an organization only if the value is in a short list of known company names, contains an organization, agency or tribal word (for example Inc, LLC, Forestry, Timber, Lumber, Farms, Department, District, County, State, SWCD, Tribe), starts with a known company or agency account code (for example RRC, WY, WTHI, HRC), or names an agency (ODF, SWCD, State Forests, a district).
+4. The placeholder "OO OO" is not a person's name. In `or_ferns_pre2020` it is stored as `Unknown operator (not named)` (1,109 rows). In id 6 it was left as "OO OO" / "oo oo" (870 rows).
+5. Everything else, including uncertain values, is withheld.
 
-1. Export the staged rows (the query is in the script docstring) to a JSON list.
-2. `python3 refresh_or_ferns.py --out live_ferns.json --staged staged_or_ferns.json`
-3. If it reports no differences, the source is current.
-4. If it reports differences, update `or_ferns_2020_2026` in place by `record_id`. Insert only new keys and update changed ones. Do not add a second source or a second copy. Keep the records labeled as notifications of planned operations. Refresh `public.oregon_map_agg` only as part of the normal Oregon map refresh.
+Counts for id 6 before the update, by distinct operator value: private 787 values / 31,121 rows; organization 98 / 19,616; placeholder 2 / 870; blank 1 / 2. One business value that had a personal contact name appended (12 rows) was stored as the business name only.
+
+Counts for pre-2020 rows: private 19,218 withheld; organization 7,156; placeholder 1,109; blank 6.
+
+Anonymized examples (shapes only, no real names):
+- Withheld: a first and last name; a last name followed by a first name; a first name, middle initial and last name; two people joined by "&"; a surname followed by "Family Trust".
+- Kept: "Starker Forests Inc.", "Roseburg Resources Company", "Western Helicopter Services, Inc.", "Santiam State Forests", "Clackamas SWCD", "ODF Tillamook", a company account code followed by a district name.
+
+Free text: FERNS `OperationName` and `UnitName` are free-text labels, and some contain private individuals' names or personal trusts. Both fields were removed from `raw_props` in both Oregon FERNS sources (flags `operation_name_removed` / `unit_name_removed` record whether a value existed). They are also left out of the committed pre-2020 file. A staging backup of the id 6 rows taken before the update (`staging.or_ferns_backup_20261223`, readable only by the database owner) keeps the original operator values; its free-text fields were removed too.
+
+The Oregon map files in `states/` contain no operator names.
+
+**Not yet reflected on the live Oregon map:** the interactive map reads `public.oregon_map_agg`, which still holds the operator values from before withholding and does not yet include `or_ferns_pre2020`. `public.*` was not changed here. The public Oregon map will show the withheld operators and the pre-2020 notifications only after `public.oregon_map_agg` is refreshed.
+
+## Helicopter flag: `IsHeliSpray` = -1
+
+In the live service, `IsHeliSpray` is 1, 0, null or -1. On the 2020-2026 rows, -1 appears on 4,184 features (1,516 in 2025 and 2,668 in 2026).
+
+Checked for a definition of -1:
+- The service metadata (`MapServer/info/metadata`) and the layer metadata for layers 0-2: abstract and disclaimer only, no field definitions.
+- The field list of layer 0 on the public MapServer: `IsHeliSpray`, alias "Is Heli Spray", type small integer, **domain null** (no coded values).
+- ODF's `Management_Notification_View` feature service (https://services.arcgis.com/uUvqNMGPm7axC2dD/arcgis/rest/services/Management_Notification_View/FeatureServer): same field, no description.
+- ODF FERNS external user manual (https://www.oregon.gov/odf/aboutodf/documents/external%20user%20manualv2.pdf): no mention of the helicopter field or its values.
+
+**No documentation defining -1 was found.** The 4,184 rows are therefore staged as unknown: `helicopter` is NULL, with `raw_props.helicopter_status = 'unknown'` and `raw_props.is_heli_spray_raw = -1`. They are not counted as helicopter and not counted as ground. The aerial count stays **11,593** (only `IsHeliSpray = 1`).
+
+Pre-2020 rows have `IsHeliSpray` 0 on 22,455 and null on 5,034, with no 1 and no -1. Null is staged as unknown (`helicopter` NULL), so no pre-2020 row is counted as helicopter.
+
+## Files
+
+- `refresh_or_ferns.py`: read-only refresh check against the live service.
+- `classify_or_ferns_operator.py`: operator classifier described above.
+- `or_ferns_pre2020_normalized.csv.gz`: the 27,489 pre-2020 rows as staged, without the free-text name fields. SHA256 of the uncompressed CSV: `4748a37531f80623a0dbe6d2aec8cd40b20efc42b28e4c80153d5ee58081f7f4`.
+- `render_or_map.py`: renders `states/maps/or.png` (1540x946 RGBA) from staged Oregon points. Usage: `python3 render_or_map.py <county shapefile base> <ferns points json> <glyphosate json> <other points json> <out.png>`.
+
+## Oregon state page and map image
+
+`states/maps/or.png` was regenerated from staging. It draws the 2020-2026 and 2014-2019 FERNS notifications, labels them as notifications of planned operations, not confirmed applications, and shows 79,098 notifications in total (51,609 + 27,489), with 11,593 helicopter and 4,184 with unknown helicopter status.
+
+`states/oregon/index.html` now calls the FERNS records notifications of planned operations, not confirmed applications, and notes that 2014-2019 notifications are staged separately and not yet in the interactive map totals. Its counts still match the interactive map (51,609 records, 11,593 aerial) until `public.oregon_map_agg` is refreshed. The state switcher and the `/?state=ca` links are unchanged.
 
 ## License and terms
 
 Oregon GEO states that state geospatial data is in the public domain and free to use, and advises reading each dataset's metadata (https://www.oregon.gov/eis/geo/pages/faq.aspx). The FERNS service metadata names Oregon Department of Forestry as the source and states no separate license.
-
-## Privacy note
-
-The staged rows carry an `operator` value taken from FERNS `OperatorName`, and some of those values are individuals' names. `public.oregon_map_agg` exposes the most common operator per cell as `top_operator`. This note does not change that. It is flagged here for review.
