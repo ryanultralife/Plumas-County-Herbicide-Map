@@ -1,0 +1,55 @@
+{
+ "source": "CAL FIRE Timber Harvesting Plans, public view (FeatureServer layers 0 THPs and 2 THPs_Historical)",
+ "pulled": "2026-12-23",
+ "classification": "context_only_planned_or_permitted_harvest_plans_not_pesticide_applications",
+ "loaded_to_public_applications": false,
+ "staged_in_staging": false,
+ "map_changed": false,
+ "rows": 175436,
+ "distinct_plans_hd_num": 11704,
+ "layers": {
+  "THPs (approved, most recent 15 years)": {
+   "polygons": 78526,
+   "distinct_plans_hd_num": 3452,
+   "years": [
+    2011,
+    2026
+   ],
+   "gis_acres_sum": 1492106.8,
+   "plan_status_polygons": {
+    "Completed": 46584,
+    "Approved": 28789,
+    "Unlogged": 2823,
+    "Withdrawn": 329,
+    "(blank)": 1
+   }
+  },
+  "THPs_Historical (1997-2010)": {
+   "polygons": 96910,
+   "distinct_plans_hd_num": 8252,
+   "years": [
+    1997,
+    2010
+   ],
+   "gis_acres_sum": 2494121.5,
+   "plan_status_polygons": {
+    "Completed": 90927,
+    "Unlogged": 5339,
+    "Withdrawn": 638,
+    "Approved": 6
+   }
+  }
+ },
+ "timber_owner_type": {
+  "organization_or_agency": 151689,
+  "private_individual": 21118,
+  "mixed": 2629
+ },
+ "landowner_type": {
+  "organization_or_agency": 149033,
+  "private_individual": 20673,
+  "mixed": 5730
+ },
+ "rows_with_any_withheld_owner": 26733,
+ "sha256_csv_gz": "61dc0d450218dcc67ccbdca9b6a72b8b63f2a262bf1228d3ba6dcfeb888807ff"
+}
