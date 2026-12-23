@@ -1,0 +1,85 @@
+{
+  "request": "Glenn County Public Works Agency roadside herbicide application records, 2020-present",
+  "request_row": "glenn-pw-roadside",
+  "received": "2026-12-22",
+  "archive_sha256": "514abfbec792075c669dc092e13cbef0502229823db561b26085befd2f3b5959",
+  "files": 217,
+  "pages": 386,
+  "groups": {
+    "chemical_bids_rfps": {
+      "files": 7,
+      "pages": 80,
+      "scans": 0
+    },
+    "monthly_summary_reports": {
+      "files": 17,
+      "pages": 17,
+      "scans": 0
+    },
+    "purchase_agreements_invoices": {
+      "files": 72,
+      "pages": 118,
+      "scans": 45
+    },
+    "safety_training": {
+      "files": 1,
+      "pages": 10,
+      "scans": 1
+    },
+    "timecards_daily_logs": {
+      "files": 118,
+      "pages": 130,
+      "scans": 118
+    },
+    "inventory_count": {
+      "files": 1,
+      "pages": 1,
+      "scans": 1
+    },
+    "timecard_audit_trail": {
+      "files": 1,
+      "pages": 30,
+      "scans": 0
+    }
+  },
+  "mspur_reports": 17,
+  "mspur_product_lines": 92,
+  "mspur_months": [
+    "2022-01",
+    "2022-02",
+    "2022-03",
+    "2022-04",
+    "2022-12",
+    "2023-11",
+    "2023-12",
+    "2024-12",
+    "2025-01",
+    "2025-03",
+    "2025-04",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-10",
+    "2026-11"
+  ],
+  "mspur_overlap": {
+    "not on site": 4,
+    "overlap": 13
+  },
+  "audit_trail_rows": 1501,
+  "audit_trail_date_range": [
+    "2019-07-01",
+    "2026-11-10"
+  ],
+  "audit_trail_by_activity": {
+    "HAULING EQUIPMENT": 99,
+    "SW REPORTING/TESTING/MONITORING": 4,
+    "WEED CONTROL SPRAYING": 1398
+  },
+  "audit_trail_spray_rows_with_road_code": 1317,
+  "audit_trail_spray_rows_without_road_code": 81,
+  "audit_trail_distinct_road_codes": 318,
+  "loaded_rows": 0,
+  "status": "received, not loaded"
+}
