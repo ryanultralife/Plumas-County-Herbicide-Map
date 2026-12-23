@@ -1,0 +1,91 @@
+{
+  "results_url": "https://www.waterqualitydata.us/data/Result/search?statecode=US%3A19&providers=NWIS&characteristicType=Organics%2C%20Pesticide&siteType=Stream&startDateLo=01-01-2020&mimeType=csv&zip=no",
+  "stations_url": "https://www.waterqualitydata.us/data/Station/search?statecode=US%3A19&providers=NWIS&characteristicType=Organics%2C%20Pesticide&siteType=Stream&startDateLo=01-01-2020&mimeType=csv&zip=no",
+  "raw_results_sha256": "e2353012801e708d2c14f4c2b20d68578b3ec9d852f20319a65aede63cb4e5b7",
+  "raw_stations_sha256": "d919f9b1b91ac9f260952043387cf1303d519f130173d15927ca3eded8c66c41",
+  "normalized_results_csv": "iowa-usgs-river-pesticides-2020-2026.csv",
+  "normalized_results_sha256": "a13c7fc0ae15b805f4fa4f732103ac4b96d26f8e6026b2d8bd9e5fb995e7dc92",
+  "normalized_stations_csv": "iowa-usgs-river-stations-2020-2026.csv",
+  "normalized_stations_sha256": "e427cd82fe2066fa5ef8ad9613c23163c85b5cdb7bd2de19f3abc4874ef7c314",
+  "station_count": 22,
+  "result_count": 23597,
+  "detected_count": 6505,
+  "min_date": "2020-01-13",
+  "max_date": "2024-01-09",
+  "by_org": {
+    "USGS-IA": 23597
+  },
+  "by_year": {
+    "2020": 5539,
+    "2021": 6792,
+    "2022": 5515,
+    "2023": 5669,
+    "2024": 82
+  },
+  "by_site_type": {
+    "Stream": 23433,
+    "Stream: Ditch": 164
+  },
+  "top_detected_chemicals": [
+    [
+      "Metolachlor",
+      276
+    ],
+    [
+      "Carbofuran-D3",
+      275
+    ],
+    [
+      "Malathion-D10",
+      275
+    ],
+    [
+      "Butachlor ESA",
+      275
+    ],
+    [
+      "Metochlor ESA",
+      274
+    ],
+    [
+      "Atrazine",
+      273
+    ],
+    [
+      "Acetochlor OA",
+      263
+    ],
+    [
+      "2-Chloro-4-isopropylamino-6-amino-s-triazine",
+      260
+    ],
+    [
+      "Hydroxymetolachlor",
+      258
+    ],
+    [
+      "2-Hydroxyatrazine",
+      253
+    ],
+    [
+      "Dechlorometolachlor",
+      251
+    ],
+    [
+      "Dimethenamid",
+      235
+    ],
+    [
+      "Metolachlor OA",
+      233
+    ],
+    [
+      "Azoxystrobin",
+      210
+    ],
+    [
+      "Deethylhydroxyatrazine",
+      193
+    ]
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "results_url": "https://www.waterqualitydata.us/data/Result/search?statecode=US%3A44&countycode=US%3A44%3A005&characteristicType=Organics%2C%20Pesticide&mimeType=csv&zip=no",
+  "stations_url": "https://www.waterqualitydata.us/data/Station/search?statecode=US%3A44&countycode=US%3A44%3A005&characteristicType=Organics%2C%20Pesticide&mimeType=csv&zip=no",
+  "raw_results_sha256": "5fe5b62bc8b4f7eea44c7170d8daf4b825cc0f2776580c96414dc646f3ba8f66",
+  "raw_stations_sha256": "b5208fcdb0a8d3464f8974b716622adf8db8cebb8e06336526d08cd586d73786",
+  "normalized_results_csv": "ri-newport-county-wqp-pesticides.csv",
+  "normalized_results_sha256": "56ea89bda0301ec71d8a4702d98fb6bca3093b3571fd2f96dd87fa7da1ff2fac",
+  "normalized_stations_csv": "ri-newport-county-wqp-stations.csv",
+  "normalized_stations_sha256": "e4fa3739c5b0e63ea8936fa11555892360d89f89de622de755fd8e650e45a951",
+  "station_count": 104,
+  "result_count": 3004,
+  "detected_count": 2244,
+  "min_date": "1969-09-08",
+  "max_date": "2016-05-26",
+  "by_org": {
+    "EMAP_CS_WQX": 1660,
+    "NARS_WQX": 716,
+    "EMAP_CS": 506,
+    "USGS-MA": 122
+  },
+  "by_year": {
+    "1969": 11,
+    "1971": 17,
+    "1972": 20,
+    "1973": 40,
+    "1993": 23,
+    "2000": 253,
+    "2001": 230,
+    "2003": 300,
+    "2004": 400,
+    "2005": 520,
+    "2006": 440,
+    "2010": 392,
+    "2015": 324,
+    "2016": 34
+  },
+  "by_site_type": {
+    "Estuary": 2254,
+    "Other-Surface Water": 392,
+    "Ocean": 324,
+    "Well": 34
+  },
+  "top_detected_chemicals": [
+    [
+      "p,p'-DDE",
+      115
+    ],
+    [
+      "Endrin",
+      110
+    ],
+    [
+      "Aldrin",
+      109
+    ],
+    [
+      "p,p'-DDD",
+      109
+    ],
+    [
+      "p,p'-DDT",
+      109
+    ],
+    [
+      "Heptachlor",
+      109
+    ],
+    [
+      "Dieldrin",
+      108
+    ],
+    [
+      "Heptachlor epoxide",
+      108
+    ],
+    [
+      "Toxaphene",
+      107
+    ],
+    [
+      "cis-Chlordane",
+      106
+    ],
+    [
+      "o,p'-DDE",
+      105
+    ],
+    [
+      "trans-Nonachlor",
+      105
+    ],
+    [
+      ".alpha.-Endosulfan",
+      104
+    ],
+    [
+      "Hexachlorobenzene",
+      104
+    ],
+    [
+      "o,p'-DDD",
+      104
+    ]
+  ]
+}

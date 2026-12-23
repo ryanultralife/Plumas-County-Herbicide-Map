@@ -1,0 +1,63 @@
+organization_id,organization_name,location_id,location_name,location_type,huc8,lat,lon,state_fips,county_fips,provider
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10030001,Upper Iowa River near Dorchester,River/Stream,07060002,43.4214980000,-91.5089170000,19,005,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10030002,Yellow River at Ion,River/Stream,07060001,43.1117790000,-91.2649210000,19,005,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10040002,Chariton River near Rathbun,River/Stream,10280201,40.8107200000,-92.8828500000,19,007,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10070001,Beaver Creek near Cedar Falls,River/Stream,07080205,42.5735200000,-92.5067100000,19,013,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10070002,Wolf Creek at La Porte City,River/Stream,07080205,42.3157480000,-92.1937980000,19,013,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10070003,West Fork Cedar River at Finchford,River/Stream,07080204,42.6289730000,-92.5436660000,19,013,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10070004,Black Hawk Creek at Waterloo,River/Stream,07080205,42.4694750000,-92.4136050000,19,013,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10090001,Cedar River at Janesville,River/Stream,07080201,42.6495860000,-92.4665500000,19,017,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10100001,Wapsipinicon River near Otterville,River/Stream,07080102,42.5121570000,-91.9740350000,19,019,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10120001,Shell Rock River at Shell Rock,River/Stream,07080202,42.7115430000,-92.5814290000,19,023,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10180001,Little Sioux River near Larrabee,River/Stream,10230003,42.8647430000,-95.4635930000,19,035,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10220001,Turkey River at Garber,River/Stream,07060004,42.7395470000,-91.2619760000,19,043,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10220002,Volga River near Elkport,River/Stream,07060004,42.7497290000,-91.2767800000,19,043,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10220003,Bloody Run Creek near Marquette,River/Stream,07060001,43.0415050000,-91.2080830000,19,043,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10250001,South Raccoon River near Redfield,River/Stream,07100007,41.5797400000,-94.1829170000,19,049,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10270001,Thompson Fork - Grand River at Davis City,River/Stream,10280102,40.6406710000,-93.8078700000,19,053,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10300001,Little Sioux River near Milford,River/Stream,10230003,43.3189120000,-95.1813310000,19,059,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10340001,Cedar River at Midway,River/Stream,07080201,43.0089490000,-92.6024160000,19,067,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10360001,East Nishnabotna River near Shenandoah,River/Stream,10240003,40.7856730000,-95.3848910000,19,071,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10360003,Nishnabotna River at Hamburg,River/Stream,10240004,40.6017440000,-95.6456210000,19,071,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10400001,Boone River near Stratford,River/Stream,07100005,42.3411600000,-93.8924500000,19,079,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10420001,Iowa River near Gifford,River/Stream,07080207,42.3102130000,-93.0756810000,19,083,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10430001,Boyer River near Missouri Valley,River/Stream,10230007,41.5731270000,-95.8452290000,19,085,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10430002,Soldier River at Pisgah,River/Stream,10230001,41.8305830000,-95.9315640000,19,085,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10440001,Cedar Creek near Oakland Mills,River/Stream,07080107,40.9253940000,-91.6737020000,19,087,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10460001,West Fork Des Moines River near Humboldt,River/Stream,07100002,42.6747200000,-94.2072500000,19,091,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10490001,North Fork Maquoketa River near Hurstville,River/Stream,07060006,42.0901780000,-90.6721220000,19,097,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10490004,Maquoketa River near Maquoketa,River/Stream,07060006,42.0707370000,-90.6954040000,19,097,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10490005,Maquoketa River near Spragueville,River/Stream,07060006,42.1014000000,-90.5178200000,19,097,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10500001,Indian Creek near Mingo,River/Stream,07080105,41.7461570000,-93.2260940000,19,099,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10520001,Old Mans Creek near Iowa City,River/Stream,07080209,41.6065260000,-91.6156280000,19,103,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10540001,North Skunk River near Hayesville,River/Stream,07080106,41.2837530000,-92.2573950000,19,107,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10550001,East Fork Des Moines River near St. Joseph,River/Stream,07100003,42.9513860000,-94.2334040000,19,109,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10560002,Skunk River at Augusta,River/Stream,07080107,40.7534000000,-91.2755900000,19,111,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10570001,Cedar River near Cedar Rapids,River/Stream,07080206,41.9257420000,-91.5505860000,19,113,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10580002,Iowa River near Lone Tree,River/Stream,07080209,41.4238650000,-91.4790900000,19,103,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10580003,Iowa River at Wapello,River/Stream,07080209,41.1803310000,-91.1821470000,19,115,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10620001,South Skunk River near Oskaloosa,River/Stream,07080105,41.3552570000,-92.6571450000,19,123,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10630002,Cedar Creek near Bussey,River/Stream,07100009,41.2190700000,-92.9079050000,19,125,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10630003,Whitebreast Creek near Melcher-Dallas,River/Stream,07100008,41.2466870000,-93.2901140000,19,125,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10640002,Iowa River near Marshalltown,River/Stream,07080208,42.0507990000,-92.8465770000,19,127,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10650001,West Nishnabotna River near Malvern,River/Stream,10240002,40.9872770000,-95.5279080000,19,129,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10670001,Monona-Harrison Ditch near Turin,Canal Drainage,10230004,41.9649880000,-95.9921860000,19,133,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10670002,Maple River at Mapleton,River/Stream,10230005,42.1714250000,-95.7961370000,19,133,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10670003,Little Sioux River near Turin,River/Stream,10230003,41.9650820000,-95.9728770000,19,133,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10700001,Cedar River near Conesville,River/Stream,07080206,41.4093590000,-91.2901710000,19,139,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10730001,West Nodaway River at Shambaugh,River/Stream,10240009,40.6593370000,-95.0282730000,19,145,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10730002,East Nodaway River near Clarinda,River/Stream,10240010,40.7274350000,-94.9797500000,19,145,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10750001,Floyd River near James,River/Stream,10230002,42.5763700000,-96.3123300000,19,149,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10770001,Beaver Creek at Johnston,River/Stream,07100004,41.6882530000,-93.7355000000,19,153,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10810001,North Raccoon River near Lake View,River/Stream,07100006,42.3400010000,-94.9857120000,19,161,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10820001,Wapsipinicon River near De Witt,River/Stream,07080103,41.7665330000,-90.5349100000,19,163,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10840001,Rock River near Hawarden,River/Stream,10170204,43.0839080000,-96.4451210000,19,167,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10850002,South Skunk River near Cambridge,River/Stream,07080105,41.9503800000,-93.5510130000,19,169,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10890001,Des Moines River at Keosauqua,River/Stream,07100009,40.7282320000,-91.9606150000,19,177,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10910001,Middle River near Indianola,River/Stream,07100008,41.4246890000,-93.5872850000,19,181,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10910002,North River near Norwalk (R57),River/Stream,07100008,41.4578060000,-93.6550210000,19,181,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10910003,South River near Ackworth,River/Stream,07100008,41.3722940000,-93.4307230000,19,181,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10920001,English River at Riverside,River/Stream,07080209,41.4755350000,-91.5803520000,19,183,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10970001,Little Sioux River near Smithland,River/Stream,10230003,42.2671700000,-95.8939200000,19,193,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-10970002,West Fork Ditch near Hornick,Canal Drainage,10230004,42.2270000000,-96.0778000000,19,193,STORET
+21IOWA_WQX,Iowa DNR Surface Water Monitoring Data  (State),21IOWA_WQX-14000359,North River near Norwalk (Hwy 28),River/Stream,07100008,41.4498900000,-93.6842100000,19,181,STORET
