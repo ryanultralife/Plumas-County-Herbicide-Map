@@ -1,0 +1,164 @@
+{
+ "source_pdf_pages": 390,
+ "work_orders": 4785,
+ "product_quantity_rows": 17989,
+ "rows_by_year": {
+  "2020": 3505,
+  "2021": 2755,
+  "2022": 2799,
+  "2023": 3225,
+  "2024": 2271,
+  "2025": 1713,
+  "2026": 1721
+ },
+ "rows_by_county": {
+  "Orange": 17989
+ },
+ "lbs_ai_loaded_by_year": {
+  "2020": 10511.7,
+  "2021": 7268.4,
+  "2022": 7300.5,
+  "2023": 8701.4,
+  "2024": 6783.3,
+  "2025": 5660.4,
+  "2026": 4905.8
+ },
+ "rows_with_amount": 13225,
+ "lbs_ai_loaded_total": 51131.6,
+ "lbs_ai_reported_by_caltrans_total": 67640.5,
+ "top_products": [
+  [
+   "ROUNDUP PRO CONCENTRATE",
+   2295
+  ],
+  [
+   "GALLERY SC",
+   1804
+  ],
+  [
+   "FUSILADE II TURF & ORNAMENTAL",
+   1732
+  ],
+  [
+   "QUEST",
+   1431
+  ],
+  [
+   "ACTIVATOR 90",
+   1387
+  ],
+  [
+   "IN-PLACE",
+   1316
+  ],
+  [
+   "DIMENSION ULTRA 40WP",
+   1181
+  ],
+  [
+   "TRANSLINE",
+   1052
+  ],
+  [
+   "MILESTONE",
+   995
+  ],
+  [
+   "TELAR XP",
+   894
+  ],
+  [
+   "DIMENSION 2EW",
+   868
+  ],
+  [
+   "GALLERY 75DF",
+   596
+  ],
+  [
+   "LONTREL TURF AND ORNAMENTAL",
+   406
+  ],
+  [
+   "GOALTENDER",
+   258
+  ],
+  [
+   "ROUNDUP PROMAX",
+   248
+  ]
+ ],
+ "activity_codes": {
+  "E12040": 12969,
+  "C21040": 4822,
+  "YC0000": 105,
+  "T40040": 62,
+  "E11040": 10,
+  "YE0000": 7,
+  "C22040": 5,
+  "C20040": 3,
+  "E24040": 3,
+  "D30050": 2,
+  "T40010": 1
+ },
+ "placed_rows": 17913,
+ "unplaced_rows": 76,
+ "placement_rate": 0.9958,
+ "placed_by_confidence": {
+  "approx-segment-midpoint": 12671,
+  "low-mixed-prefix": 726,
+  "low-prefix-mismatch": 1229,
+  "low-long-range-midpoint": 3274,
+  "low-snapped": 13
+ },
+ "unplaced_reasons": {
+  "no postmile (yard / park-and-ride / rest area)": 62,
+  "postmile not found on Caltrans SHN layer": 14
+ },
+ "parse_checks": {
+  "work orders": 4785,
+  "duplicate work order numbers": 0,
+  "rows missing oz or lbs": 2,
+  "acres mismatch (WO acres but UOM not ACRE)": 33
+ },
+ "parse_stats": {
+  "pages": 390,
+  "work order reprinted at page top": 348,
+  "extra quantity sub-row": 82,
+  "quantity rows": 17989
+ },
+ "parse_failures": [
+  {
+   "why": "quantity row missing oz or lbs",
+   "wo": "8046515",
+   "part": "6840-00387",
+   "oz": "144",
+   "lbs": null
+  },
+  {
+   "why": "quantity row missing oz or lbs",
+   "wo": "8197893",
+   "part": "6840-00387",
+   "oz": "42",
+   "lbs": null
+  }
+ ],
+ "parse_failure_count": 2,
+ "lbs_per_oz_spread_over_5pct": {
+  "6840-10313": 1.111,
+  "6840-25796": 1.109,
+  "6840-30137": 1.111,
+  "6840-11430": 1.067,
+  "6840-23841": 1.111,
+  "6840-21759": 1.249,
+  "6840-30568": 1.068,
+  "6840-30493": 1.066,
+  "6840-21468": 1.309,
+  "6840-34186": 2.012,
+  "6840-23981": 1.053,
+  "6840-21443": 2.396,
+  "6840-25772": 1.288,
+  "6840-00084": 1.345,
+  "6840-33424": 1.499
+ }
+}

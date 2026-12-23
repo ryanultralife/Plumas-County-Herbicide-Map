@@ -1,0 +1,45 @@
+{
+ "source_pdf_pages": 12,
+ "rows_parsed": 295,
+ "rows_written": 295,
+ "distinct_work_orders": 295,
+ "work_date_range": [
+  "2020-12-03",
+  "2026-10-15"
+ ],
+ "rows_by_year": {
+  "2020": 3,
+  "2021": 28,
+  "2022": 60,
+  "2023": 76,
+  "2024": 52,
+  "2025": 41,
+  "2026": 34,
+  "undated": 1
+ },
+ "date_notes": {
+  "month and day written, no year": 2,
+  "year corrected": 9,
+  "no date in the record": 1
+ },
+ "production_acres_total": 1032.0,
+ "flags": {
+  "maintenance_or_inventory_flag": 1,
+  "product_named_in_comment": 85
+ },
+ "placed_rows": 293,
+ "unplaced_rows": 2,
+ "placed_by_confidence": {
+  "approx-segment-midpoint": 278,
+  "low-gap-endpoint-average": 11,
+  "low-long-range-midpoint": 3,
+  "low-snapped": 1
+ },
+ "unplaced_reasons": {
+  "no postmile (yard / park-and-ride / rest area)": 2
+ },
+ "notes": [
+  "Work-order activity rows, not applications: the report has no product or product-quantity columns.",
+  "The Comments column is not written; only the work date and yes/no flags derived from it are kept."
+ ]
+}
