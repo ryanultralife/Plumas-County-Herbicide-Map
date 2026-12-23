@@ -7565,13 +7565,13 @@
       "county": "Bexar County, TX",
       "program": "County parks, public works, roadsides and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R030467-122326",
+      "sent": "2026-12-23",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-3 2026-12-18] New TX public records request drafted, not sent. Official channel: GovQA portal (https://bexarcountytx.govqa.us/WEBAPP/_rs/supporthome.aspx), verified on https://bexarcountytx.govqa.us/WEBAPP/_rs/supporthome.aspx. Portal-ready file prepared; not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/023-tx-bexar-county-herbicide-portal.txt. Law cited: Texas Public Information Act (Tex. Gov't Code Ch. 552). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County parks, public works, roadsides and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [partners 2026-12-23] Still not submitted. An Edwards Aquifer region partner was told on 2026-12-18 that Central Texas requests were being prepared. Portal-ready copy with field values placed at records-requests/outbox/2026-12-23-partners/03-tx-bexar-county-herbicide-portal.txt for portal filing."
+      "notes": "[nationwide-wave-3 2026-12-18] New TX public records request drafted, not sent. Official channel: GovQA portal (https://bexarcountytx.govqa.us/WEBAPP/_rs/supporthome.aspx), verified on https://bexarcountytx.govqa.us/WEBAPP/_rs/supporthome.aspx. Portal-ready file prepared; not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/023-tx-bexar-county-herbicide-portal.txt. Law cited: Texas Public Information Act (Tex. Gov't Code Ch. 552). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: County parks, public works, roadsides and drainage pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [partners 2026-12-23] Still not submitted. An Edwards Aquifer region partner was told on 2026-12-18 that Central Texas requests were being prepared. Portal-ready copy with field values placed at records-requests/outbox/2026-12-23-partners/03-tx-bexar-county-herbicide-portal.txt for portal filing. [tracker 2026-12-23] Filed through the Bexar County GovQA portal on 2026-12-23 as R030467-122326; requester details given; electronic delivery. Status drafted -> acknowledged."
     },
     {
       "id": "tx-tarrant-county-herbicide",
@@ -15670,14 +15670,14 @@
       "agency": "Michigan Department of Environment, Great Lakes, and Energy (EGLE), FOIA Office",
       "county": "Statewide, MI",
       "program": "Aquatic herbicide permits (ANC/NPDES), surface-water monitoring, and pesticide/herbicide application reports, 2020-present",
-      "channel": "email",
-      "ref": null,
-      "sent": "2026-12-22",
-      "status": "sent",
+      "channel": "GovQA portal",
+      "ref": "E703774-122326",
+      "sent": "2026-12-23",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Michigan Freedom of Information Act (MCL 15.231 et seq.). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.michigan.gov/egle/contact/foia."
+      "notes": "[2026-12-22-batch] Sent via email under Michigan Freedom of Information Act (MCL 15.231 et seq.). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.michigan.gov/egle/contact/foia. [tracker 2026-12-23] EGLE returned the 2026-12-22 email request as incomplete under MCL 15.233(1) (needs a complete mailing address and a registered email) and pointed to its FOIA Request Center. Resubmitted there on 2026-12-23 as E703774-122326 with requester details given, scoped to ANC/NPDES permit treatment reports and surface-water herbicide monitoring, 2020-present. Status sent -> acknowledged."
     },
     {
       "id": "mi-dnr-herbicide-records",
@@ -16581,13 +16581,13 @@
       "county": "Humboldt / Del Norte",
       "program": "Timber harvest plan herbicide application, disclosure and monitoring records, lower Klamath area (Yurok Reservation, Bald Hills, Redwood Valley, Redwood National and State Parks), Green Diamond Resource Company plans, 2020-present",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R029431-122326",
+      "sent": "2026-12-23",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[partners 2026-12-23] New CPRA request prepared for portal submission, not submitted. Official channel: https://calfire.govqa.us/ (CAL FIRE accepts PRA requests only through its GovQA portal or by mail). Portal-ready text with field values: records-requests/outbox/2026-12-23-partners/01-ca-calfire-lower-klamath-thp-herbicide-portal.txt; plan list to attach: records-requests/outbox/2026-12-23-partners/green_diamond_thp_lower_klamath_2015_2026.csv. Background: a Humboldt County partner asked for lower Klamath timber harvest plan herbicide data. Related CAL FIRE requests have different scopes: calfire-pra (R029064-120426) asks for forest-management unit costs and a CalTREES export of plan identifiers for Plumas and Northern Sierra counties; calfire-forest-health-grants (R029065-120426) covers four Dixie Fire grants; calfire-state-forests-herbicide (R029072-120426) covers Demonstration State Forests. None asks for Humboldt or Del Norte THP herbicide records. Scope: herbicide application, disclosure, notice and inspection records tied to THPs and other timber plans, January 1, 2020 to present, naming the same 349 Green Diamond plan numbers as ncrwqcb-lower-klamath-timber-herbicide. Electronic format preferred; public-interest, noncommercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[partners 2026-12-23] New CPRA request prepared for portal submission, not submitted. Official channel: https://calfire.govqa.us/ (CAL FIRE accepts PRA requests only through its GovQA portal or by mail). Portal-ready text with field values: records-requests/outbox/2026-12-23-partners/01-ca-calfire-lower-klamath-thp-herbicide-portal.txt; plan list to attach: records-requests/outbox/2026-12-23-partners/green_diamond_thp_lower_klamath_2015_2026.csv. Background: a Humboldt County partner asked for lower Klamath timber harvest plan herbicide data. Related CAL FIRE requests have different scopes: calfire-pra (R029064-120426) asks for forest-management unit costs and a CalTREES export of plan identifiers for Plumas and Northern Sierra counties; calfire-forest-health-grants (R029065-120426) covers four Dixie Fire grants; calfire-state-forests-herbicide (R029072-120426) covers Demonstration State Forests. None asks for Humboldt or Del Norte THP herbicide records. Scope: herbicide application, disclosure, notice and inspection records tied to THPs and other timber plans, January 1, 2020 to present, naming the same 349 Green Diamond plan numbers as ncrwqcb-lower-klamath-timber-herbicide. Electronic format preferred; public-interest, noncommercial fee waiver requested with notice before fees exceed $25. [tracker 2026-12-23] Filed through the CAL FIRE records portal on 2026-12-23 as R029431-122326; requester details given; electronic delivery. Status drafted -> acknowledged."
     },
     {
       "id": "tx-saws-herbicide",
@@ -16595,13 +16595,13 @@
       "county": "Bexar County, TX",
       "program": "SAWS properties, easements, rights-of-way, well fields and Edwards Aquifer lands: pesticide and herbicide application records, aquatic herbicide use, IPM policy, contracts and maps, 2020-present",
       "channel": "GovQA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R007160-122326",
+      "sent": "2026-12-23",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[partners 2026-12-23] New Texas public information request prepared for portal submission, not submitted. Official channel: SAWS Open Records Center portal (https://saws.govqa.us/), linked as \"Submit Request Online\" from https://www.saws.org/openrecords/. The portal links to a login page; if submitting requires creating an account, stop and note it. Portal-ready text with field values: records-requests/outbox/2026-12-23-partners/04-tx-saws-herbicide-portal.txt. Background: an Edwards Aquifer region partner was told on 2026-12-18 that TxDOT and Central Texas municipal requests were being prepared. No earlier request to SAWS was found in this tracker, the spraymapca Sent folder or Drafts. Electronic format preferred; public-interest, noncommercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[partners 2026-12-23] New Texas public information request prepared for portal submission, not submitted. Official channel: SAWS Open Records Center portal (https://saws.govqa.us/), linked as \"Submit Request Online\" from https://www.saws.org/openrecords/. The portal links to a login page; if submitting requires creating an account, stop and note it. Portal-ready text with field values: records-requests/outbox/2026-12-23-partners/04-tx-saws-herbicide-portal.txt. Background: an Edwards Aquifer region partner was told on 2026-12-18 that TxDOT and Central Texas municipal requests were being prepared. No earlier request to SAWS was found in this tracker, the spraymapca Sent folder or Drafts. Electronic format preferred; public-interest, noncommercial fee waiver requested with notice before fees exceed $25. [tracker 2026-12-23] Filed through the SAWS Open Records Center (GovQA) on 2026-12-23 as R007160-122326; requester details given; electronic delivery. Status drafted -> acknowledged."
     },
     {
       "id": "tx-new-braunfels-city-herbicide",
@@ -16609,13 +16609,13 @@
       "county": "Comal / Guadalupe Counties, TX",
       "program": "Municipal roads and rights-of-way, drainage, parks, water and utility properties: pesticide and herbicide application records, IPM policy, contracts and maps, 2020-present",
       "channel": "Portal (Open Records Center)",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "C001499-122326",
+      "sent": "2026-12-23",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[partners 2026-12-23] New Texas public information request prepared for portal submission, not submitted. Official channel: the City of New Braunfels Open Records Center (https://www.newbraunfels.gov/4089/Open-Records-Requests), which says requests must be in writing and may be made online with the forms there. Portal-ready text with field values: records-requests/outbox/2026-12-23-partners/05-tx-new-braunfels-herbicide-portal.txt. If the portal requires creating an account, stop and note it. Background: an Edwards Aquifer region partner was told on 2026-12-18 that TxDOT and Central Texas municipal requests were being prepared. No earlier request to this city was found in this tracker, the spraymapca Sent folder or Drafts. Electronic format preferred; public-interest, noncommercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[partners 2026-12-23] New Texas public information request prepared for portal submission, not submitted. Official channel: the City of New Braunfels Open Records Center (https://www.newbraunfels.gov/4089/Open-Records-Requests), which says requests must be in writing and may be made online with the forms there. Portal-ready text with field values: records-requests/outbox/2026-12-23-partners/05-tx-new-braunfels-herbicide-portal.txt. If the portal requires creating an account, stop and note it. Background: an Edwards Aquifer region partner was told on 2026-12-18 that TxDOT and Central Texas municipal requests were being prepared. No earlier request to this city was found in this tracker, the spraymapca Sent folder or Drafts. Electronic format preferred; public-interest, noncommercial fee waiver requested with notice before fees exceed $25. [tracker 2026-12-23] Filed through the City of New Braunfels Records Center (GovQA) on 2026-12-23 as C001499-122326; requester details given; electronic delivery. Status drafted -> acknowledged."
     },
     {
       "id": "tx-san-marcos-city-herbicide",
