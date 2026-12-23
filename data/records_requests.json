@@ -7369,13 +7369,13 @@
       "county": "Riverside County, CA",
       "program": "Parks, public works, street/drainage pesticide and herbicide application logs, IPM policy, contracts and PCA recommendations, 2020-present",
       "channel": "MyCustHelp portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "W013441-122326",
+      "sent": "2026-12-23",
+      "status": "filed",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-3 2026-12-18] New CA public records request drafted, not sent. Official channel: MyCustHelp portal (https://temeculaca.mycusthelp.com/WEBAPP/_rs/RequestSelect.aspx), verified on https://temeculaca.gov/1108/Public-Records-Request-Center. Portal-ready file prepared; not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/009-ca-city-of-temecula-herbicide-portal.txt. Law cited: California Public Records Act (Cal. Gov. Code § 7920.000 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street/drainage pesticide and herbicide application logs, IPM policy, contracts and PCA recommendations, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [tracker 2026-12-23] Portal account creation started; filing not completed because the portal requires a password set from an email link. Left drafted."
+      "notes": "[nationwide-wave-3 2026-12-18] New CA public records request drafted, not sent. Official channel: MyCustHelp portal (https://temeculaca.mycusthelp.com/WEBAPP/_rs/RequestSelect.aspx), verified on https://temeculaca.gov/1108/Public-Records-Request-Center. Portal-ready file prepared; not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/009-ca-city-of-temecula-herbicide-portal.txt. Law cited: California Public Records Act (Cal. Gov. Code § 7920.000 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street/drainage pesticide and herbicide application logs, IPM policy, contracts and PCA recommendations, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [tracker 2026-12-23] Portal account creation started; filing not completed because the portal requires a password set from an email link. Left drafted. [2026-12-23] Filed on temeculaca.mycusthelp.com; delivery via email. Confirmation email received."
     },
     {
       "id": "tx-city-of-plano-herbicide",
@@ -9601,7 +9601,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-5 2026-12-19] New RI public records request drafted, not submitted. Official channel: Portal (https://cityofnewport.nextrequest.com/), verified on https://cityofnewport.nextrequest.com/. Copy: records-requests/outbox/2026-12-19-nationwide-wave-5/017-ri-newport-city-herbicide.txt. Law cited: Rhode Island Access to Public Records Act (R.I. Gen. Laws § 38-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, public works roadsides, medians and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [gaps 2026-12-23] Check: still drafted, not submitted. Portal-ready text is present at records-requests/outbox/2026-12-19-nationwide-wave-5/017-ri-newport-city-herbicide.txt and the portal https://cityofnewport.nextrequest.com/ responded on 2026-12-23. Newport Water Division is a division of the City of Newport Department of Utilities, and the City's Access Public Records page (https://www.newportri.gov/APRA) routes City records requests to this same portal; no separate Water Division records contact was found, so no separate Newport Water request was drafted. The drafted letter covers City property generally but does not name watershed or reservoir lands; watershed and reservoir records can be added to this request before it is submitted if wanted."
+      "notes": "[nationwide-wave-5 2026-12-19] New RI public records request drafted, not submitted. Official channel: Portal (https://cityofnewport.nextrequest.com/), verified on https://cityofnewport.nextrequest.com/. Copy: records-requests/outbox/2026-12-19-nationwide-wave-5/017-ri-newport-city-herbicide.txt. Law cited: Rhode Island Access to Public Records Act (R.I. Gen. Laws § 38-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, public works roadsides, medians and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [gaps 2026-12-23] Check: still drafted, not submitted. Portal-ready text is present at records-requests/outbox/2026-12-19-nationwide-wave-5/017-ri-newport-city-herbicide.txt and the portal https://cityofnewport.nextrequest.com/ responded on 2026-12-23. Newport Water Division is a division of the City of Newport Department of Utilities, and the City's Access Public Records page (https://www.newportri.gov/APRA) routes City records requests to this same portal; no separate Water Division records contact was found, so no separate Newport Water request was drafted. The drafted letter covers City property generally but does not name watershed or reservoir lands; watershed and reservoir records can be added to this request before it is submitted if wanted. [2026-12-23] Scope of the portal-ready text updated to add the Newport Water Division's source-water reservoirs and surrounding watershed property (new item 5); still drafted, not submitted."
     },
     {
       "id": "ri-east-providence-city-herbicide",
@@ -15684,14 +15684,14 @@
       "agency": "Michigan Department of Natural Resources (DNR), FOIA Office",
       "county": "Statewide, MI",
       "program": "State forest, state park, wildlife area, and aquatic herbicide/pesticide application logs, IPM policy, and contractor records, 2020-present",
-      "channel": "email",
-      "ref": null,
+      "channel": "GovQA portal (michigandnr.govqa.us)",
+      "ref": "N005763-122326",
       "sent": "2026-12-22",
-      "status": "acknowledged",
+      "status": "filed",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Michigan Freedom of Information Act (MCL 15.231 et seq.). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.michigan.gov/dnr/about/dnr-freedom-of-information-act-process. [tracker 2026-12-23] 2026-12-23: requester details given or clarified. Status sent -> acknowledged."
+      "notes": "[2026-12-22-batch] Sent via email under Michigan Freedom of Information Act (MCL 15.231 et seq.). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.michigan.gov/dnr/about/dnr-freedom-of-information-act-process. [tracker 2026-12-23] 2026-12-23: requester details given or clarified. Status sent -> acknowledged. [2026-12-23] Dec 22 email returned for missing full requester name/mailing address; refiled on DNR FOIA portal, confirmation received 2026-12-23. Response due within 5 business days (extension up to 10 more). Requester details given."
     },
     {
       "id": "mi-grand-traverse-county-herbicide",
@@ -17140,14 +17140,14 @@
       "agency": "Kossuth County (IA), Secondary Roads / County Engineer (Public Records)",
       "county": "Kossuth County, IA",
       "program": "County roadsides, rights-of-way, county weed commissioner noxious weed control, conservation areas and parks, drainage and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
-      "channel": "Email (Kossuth County Secondary Roads / County Engineer office)",
+      "channel": "email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-23",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[gaps 2026-12-23] New IA public records request drafted, not sent. Unsent Gmail draft ID: r3953796273080964351 (Label_2 / Records Requests). Official channel: email to the County Engineer's office generic mailbox (Secondary Roads), listed on https://www.kossuthcounty.iowa.gov/secondary-roads/. The county publishes no separate open-records email or portal, and its other listed addresses are individual staff addresses, which are not used. One letter covering secondary roads and the county weed commissioner, conservation and parks, drainage and any county-operated golf courses, with a request to route parts held by other county offices. Copy: records-requests/outbox/2026-12-23-gaps/01-ia-kossuth-county-herbicide.txt. Law cited: Iowa Open Records Law (Iowa Code Chapter 22). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. County ranking from USGS preliminary 2019 county-level estimates of agricultural glyphosate use (EPest-high), USGS NAWQA Pesticide National Synthesis Project, https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level (ScienceBase doi 10.5066/P9EDTHQL). Kossuth County ranked 1st in Iowa."
+      "notes": "[gaps 2026-12-23] New IA public records request drafted, not sent. Unsent Gmail draft ID: r3953796273080964351 (Label_2 / Records Requests). Official channel: email to the County Engineer's office generic mailbox (Secondary Roads), listed on https://www.kossuthcounty.iowa.gov/secondary-roads/. The county publishes no separate open-records email or portal, and its other listed addresses are individual staff addresses, which are not used. One letter covering secondary roads and the county weed commissioner, conservation and parks, drainage and any county-operated golf courses, with a request to route parts held by other county offices. Copy: records-requests/outbox/2026-12-23-gaps/01-ia-kossuth-county-herbicide.txt. Law cited: Iowa Open Records Law (Iowa Code Chapter 22). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. County ranking from USGS preliminary 2019 county-level estimates of agricultural glyphosate use (EPest-high), USGS NAWQA Pesticide National Synthesis Project, https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level (ScienceBase doi 10.5066/P9EDTHQL). Kossuth County ranked 1st in Iowa. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a45435f3dbeaa); labeled Records Requests. Status drafted -> sent."
     },
     {
       "id": "ia-pottawattamie-county-herbicide",
@@ -17168,28 +17168,28 @@
       "agency": "Des Moines Water Works (IA), Customer Service (Public Records)",
       "county": "Polk County, IA",
       "program": "Source-water and watershed lands, reservoirs, treatment facilities, rights-of-way and easements pesticide and herbicide application records, herbicide monitoring results, IPM policy and contracts, 2020-present",
-      "channel": "Email (Des Moines Water Works Customer Service)",
+      "channel": "email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-23",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[gaps 2026-12-23] New IA public records request drafted, not sent. Unsent Gmail draft ID: r-2300391460581519736 (Label_2 / Records Requests). Official channel: email to the generic Customer Service mailbox published on https://dmww.com/customers/services_information/contact_dmww.php. The Des Moines Water Works Water Service Rules and Regulations, Section 516 (Public Records), say requests may be made by electronic means and are handled by the Customer Service office. Copy: records-requests/outbox/2026-12-23-gaps/03-ia-des-moines-water-works-herbicide.txt. Law cited: Iowa Open Records Law (Iowa Code Chapter 22). No earlier request to this agency was found in this tracker or the spraymapca mailbox. The City of Des Moines (des-moines-ia-city-herbicide) is a separate agency."
+      "notes": "[gaps 2026-12-23] New IA public records request drafted, not sent. Unsent Gmail draft ID: r-2300391460581519736 (Label_2 / Records Requests). Official channel: email to the generic Customer Service mailbox published on https://dmww.com/customers/services_information/contact_dmww.php. The Des Moines Water Works Water Service Rules and Regulations, Section 516 (Public Records), say requests may be made by electronic means and are handled by the Customer Service office. Copy: records-requests/outbox/2026-12-23-gaps/03-ia-des-moines-water-works-herbicide.txt. Law cited: Iowa Open Records Law (Iowa Code Chapter 22). No earlier request to this agency was found in this tracker or the spraymapca mailbox. The City of Des Moines (des-moines-ia-city-herbicide) is a separate agency. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a454468e80001); labeled Records Requests. Status drafted -> sent."
     },
     {
       "id": "ri-north-tiverton-fire-district-herbicide",
       "agency": "North Tiverton Fire District (RI), Water Department (APRA)",
       "county": "Newport County, RI",
       "program": "Watershed and source-water lands, wells, treatment facilities, rights-of-way and easements pesticide and herbicide application records, herbicide monitoring results, IPM policy and contracts, 2020-present",
-      "channel": "Email (North Tiverton Fire District APRA)",
+      "channel": "email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-23",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[gaps 2026-12-23] New RI public records request drafted, not sent. Unsent Gmail draft ID: r-2993493817573399782 (Label_2 / Records Requests). Official channel: email to the District APRA mailbox named on the District APRA Request Form, linked from https://northtivertonwater.org/access-to-public-records/. The form has no signature line; if requester contact details are requested, requester details given. Copy: records-requests/outbox/2026-12-23-gaps/04-ri-north-tiverton-fire-district-herbicide.txt. Law cited: Rhode Island Access to Public Records Act (R.I. Gen. Laws § 38-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox. The Town of Tiverton (ri-tiverton-town-herbicide, sent 2026-12-20) is a separate agency."
+      "notes": "[gaps 2026-12-23] New RI public records request drafted, not sent. Unsent Gmail draft ID: r-2993493817573399782 (Label_2 / Records Requests). Official channel: email to the District APRA mailbox named on the District APRA Request Form, linked from https://northtivertonwater.org/access-to-public-records/. The form has no signature line; if requester contact details are requested, requester details given. Copy: records-requests/outbox/2026-12-23-gaps/04-ri-north-tiverton-fire-district-herbicide.txt. Law cited: Rhode Island Access to Public Records Act (R.I. Gen. Laws § 38-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox. The Town of Tiverton (ri-tiverton-town-herbicide, sent 2026-12-20) is a separate agency. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a4544f774cb11); labeled Records Requests. Status drafted -> sent."
     },
     {
       "id": "ri-stone-bridge-fire-district-herbicide",
@@ -17210,14 +17210,14 @@
       "agency": "Pennsylvania Public Utility Commission (PA PUC), Open Records Office",
       "county": "Statewide, PA",
       "program": "Utility right-of-way vegetation management plans, reports, filings, complaints, orders and guidance concerning herbicide or pesticide use on utility rights-of-way, 2020-present",
-      "channel": "Email (PA PUC Open Records Office)",
+      "channel": "email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-23",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[gaps 2026-12-23] New PA public records request drafted, not sent. Unsent Gmail draft ID: r-283889689269533820 (Label_2 / Records Requests). Official channel: email to the Open Records Office mailbox named on https://www.puc.pa.gov/filing-resources/issues-laws-regulations/right-to-know-policies-and-procedures/. The Office of Open Records request form is optional. The policy asks for the requester's name and address for the response: requester details given. Copy: records-requests/outbox/2026-12-23-gaps/06-pa-puc-utility-row-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox."
+      "notes": "[gaps 2026-12-23] New PA public records request drafted, not sent. Unsent Gmail draft ID: r-283889689269533820 (Label_2 / Records Requests). Official channel: email to the Open Records Office mailbox named on https://www.puc.pa.gov/filing-resources/issues-laws-regulations/right-to-know-policies-and-procedures/. The Office of Open Records request form is optional. The policy asks for the requester's name and address for the response: requester details given. Copy: records-requests/outbox/2026-12-23-gaps/06-pa-puc-utility-row-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a45455ed6a398); labeled Records Requests. Requester name and mailing address were included in the email (requester details given), as the PA Right-to-Know policy asks. Status drafted -> sent."
     }
   ]
 }
