@@ -2,7 +2,7 @@
 
 Released by the Tahoe City Public Utility District on 2026-12-22 by email, in reply to the source-water monitoring request (tracker row `tcpud-source-water`). The email attached two PDFs: a 2-page table of glyphosate results (`Glyphosate Results.pdf`) and a 28-page scanned 2018 monitoring-waiver packet covering SOC, VOC, IOC, asbestos and cyanide, which lists waivers rather than sample results.
 
-Prepared, **not loaded** into the site. Water-monitoring results, not application records.
+Loaded on 2026-12-22 into `data/water_monitoring.json` as the `tahoe_city_pud` entry (17 results, all ND), in the same shape as the `chester_pud` entry. Water-monitoring results, not application records. The site page does not yet read this entry.
 
 | File | Rows | What |
 |---|---:|---|
