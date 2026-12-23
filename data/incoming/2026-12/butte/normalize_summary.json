@@ -1,0 +1,165 @@
+{
+ "files_in_release": 79,
+ "duplicate_copies": 4,
+ "duplicate_copies_identical": 4,
+ "unique_files": 75,
+ "by_category_unique": {
+  "no_spray_agreement": 29,
+  "spray_list": 5,
+  "monthly_pur": 36,
+  "calfire_escape_routes": 1,
+  "photo": 1,
+  "no_spray_agreement_form": 1,
+  "no_spray_list": 1,
+  "scanned_report": 1
+ },
+ "withheld_files": {
+  "redacted_no_spray_agreements": 29,
+  "redacted_no_spray_agreement_duplicate_copies": 1,
+  "no_spray_agreement_forms": 1,
+  "no_spray_lists": 1,
+  "no_spray_list_duplicate_copies": 1
+ },
+ "monthly_reports": 36,
+ "monthly_report_lines": 110,
+ "line_counts_match_report_item_counts": true,
+ "report_months": [
+  "2022-01",
+  "2022-02",
+  "2022-03",
+  "2022-04",
+  "2022-05",
+  "2022-06",
+  "2022-09",
+  "2022-12",
+  "2023-01",
+  "2023-03",
+  "2023-04",
+  "2023-05",
+  "2023-06",
+  "2023-07",
+  "2023-08",
+  "2023-12",
+  "2024-01",
+  "2024-02",
+  "2024-03",
+  "2024-04",
+  "2024-05",
+  "2024-06",
+  "2024-10",
+  "2024-12",
+  "2025-01",
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-08",
+  "2025-12",
+  "2026-01",
+  "2026-03",
+  "2026-04",
+  "2026-07"
+ ],
+ "draft_reports": [
+  "2025-06"
+ ],
+ "lines_missing_unit": 1,
+ "lines_with_area": 0,
+ "lines_with_application_count": 0,
+ "gallons_by_year": {
+  "2022": 1520.5,
+  "2023": 1195.0,
+  "2024": 1027.5,
+  "2025": 1204.0,
+  "2026": 333.5
+ },
+ "spray_list_hashes_match_butte_pw": {
+  "2020_Spray_List_Road_Names_All_Dist_s.xlsx": true,
+  "2021_Spray_List_Road_Names_All_Dist_s.xlsx": true,
+  "2023_Spray_List_Road_Names_All_Dist_s.xlsx": true,
+  "2025_Spray_List_Road_Names_All_Dist_s.xlsx": true,
+  "2022_Spray_List_Road_Names_All_Dist_s.xlsx": true,
+  "Cal_Fire_Emergency_Escape_Routes.xlsx": true
+ },
+ "overlap": {
+  "state_pur_rows_for_permit_2022_2025": 108,
+  "delivered_lines": 110,
+  "by_status": {
+   "in_state_pur|pounds match gallons x product pounds-per-gallon": 93,
+   "in_state_pur|same month and product; state PUR row has no pounds (adjuvant)": 5,
+   "not_in_state_pur|report is a draft, not submitted to DPR": 3,
+   "not_in_state_pur|no state PUR rows for this permit in this month": 9
+  },
+  "state_pur_rows_not_matched_to_a_delivered_line": 9,
+  "unmatched_state_pur_rows": [
+   {
+    "month": "2024-03",
+    "product": "GARLON 4 ULTRA",
+    "lbs": "177.6821",
+    "app_id": "pur:2024:480306"
+   },
+   {
+    "month": "2024-03",
+    "product": "ROUNDUP PRO CONCENTRATE HERBICIDE",
+    "lbs": "200.4688",
+    "app_id": "pur:2024:480305"
+   },
+   {
+    "month": "2023-04",
+    "product": "GARLON 4",
+    "lbs": "168.6139",
+    "app_id": "pur:2023:2676052"
+   },
+   {
+    "month": "2023-04",
+    "product": "ROUNDUP PRO CONCENTRATE HERBICIDE",
+    "lbs": "235.5508",
+    "app_id": "pur:2023:2676051"
+   },
+   {
+    "month": "2023-05",
+    "product": "GARLON 4",
+    "lbs": "84.3069",
+    "app_id": "pur:2023:2676054"
+   },
+   {
+    "month": "2023-05",
+    "product": "ROUNDUP PRO CONCENTRATE HERBICIDE",
+    "lbs": "117.7754",
+    "app_id": "pur:2023:2676053"
+   },
+   {
+    "month": "2024-05",
+    "product": "GARLON 4 ULTRA",
+    "lbs": "651.5011",
+    "app_id": "pur:2024:1232481"
+   },
+   {
+    "month": "2024-05",
+    "product": "ROUNDUP PRO CONCENTRATE HERBICIDE",
+    "lbs": "175.4102",
+    "app_id": "pur:2024:1232480"
+   },
+   {
+    "month": "2025-05",
+    "product": "GARLON 4 ULTRA",
+    "lbs": "29.6137",
+    "app_id": "pur:2025:1253624"
+   }
+  ],
+  "lbs_per_gallon_learned": {
+   "ROUNDUPPROCONCENTRATEHERBICIDE|GLYPHOSATE, ISOPROPYLAMINE SALT": 5.01172,
+   "ESPLANADE200SC|INDAZIFLAM": 1.66621,
+   "CLEANTRAXX|PENOXSULAM": 0.08286,
+   "ELEMENT4|TRICLOPYR, BUTOXYETHYL ESTER": 5.54281,
+   "GARLON4ULTRA|TRICLOPYR, BUTOXYETHYL ESTER": 5.92274,
+   "VASTLAN|TRICLOPYR CHOLINE": 5.58012,
+   "CLEANTRAXX|OXYFLUORFEN": 3.92932,
+   "GARLON4|TRICLOPYR, BUTOXYETHYL ESTER": 5.43916,
+   "CAPSTONE|AMINOPYRALID, TRIISOPROPANOLAMINE SALT": 0.18866,
+   "HERBIMAX|None": 7.05801,
+   "CAPSTONE|TRICLOPYR, TRIETHYLAMINE SALT": 1.37842
+  }
+ }
+}
