@@ -1,0 +1,17 @@
+county,county_fips,tceq_213_zones,eaa_zones_recharge_contributing,in_tceq_213_regulatory_zones,county_area_acres_approx
+Bandera,48019,Contributing Zone (57.3 ac),Contributing Zone (Southern) (510507.4 ac),yes,510507
+Bexar,48029,Recharge Zone (80299.7 ac); Contributing Zone (112211.8 ac); Contributing Zone within the Transition Zone (2798.1 ac); Transition Zone (42189.6 ac),Contributing Zone within the Transition Zone (Southern) (2798.1 ac); Recharge Zone (Southern) (80299.7 ac); Contributing Zone (Southern) (112367.5 ac),yes,804692
+Blanco,48031,,Contributing Zone (Southern) (109519.2 ac),no,456831
+Burnet,48053,Contributing Zone (315.1 ac),Contributing Zone (Northern) (306896.7 ac),yes,653001
+Comal,48091,Recharge Zone (120422 ac); Contributing Zone (199351.1 ac); Contributing Zone within the Transition Zone (4094.7 ac); Transition Zone (17172.6 ac),Contributing Zone within the Transition Zone (Southern) (4094.7 ac); Recharge Zone (Southern) (120422 ac); Contributing Zone (Southern) (199714.7 ac),yes,368066
+Edwards,48137,,Contributing Zone (Southern) (582106.3 ac),no,1357198
+Gillespie,48171,,Contributing Zone (Southern) (24579.6 ac),no,679290
+Hays,48209,Recharge Zone (101091.2 ac); Contributing Zone (206843.3 ac); Contributing Zone within the Transition Zone (9934.5 ac); Transition Zone (19436.5 ac),Contributing Zone (Barton Springs) (41636.2 ac); Recharge Zone (Barton Springs) (21969.2 ac); Contributing Zone within the Transition Zone (Southern) (8936 ac); Recharge Zone (Southern) (77559.1 ac); Contributing Zone (Southern) (165355.8 ac),yes,434319
+Kendall,48259,Recharge Zone (6.8 ac); Contributing Zone (5.5 ac),Recharge Zone (Southern) (6.8 ac); Contributing Zone (Southern) (409043.3 ac),yes,424337
+Kerr,48265,,Contributing Zone (Southern) (551690.6 ac),no,708642
+Kinney,48271,Recharge Zone (76043.7 ac); Contributing Zone (111500.4 ac),Recharge Zone (Southern) (76043.7 ac); Contributing Zone (Southern) (114833.5 ac),yes,872978
+Medina,48325,Recharge Zone (139353.5 ac); Contributing Zone (89985.9 ac); Transition Zone (13339.1 ac),Recharge Zone (Southern) (139353.5 ac); Contributing Zone (Southern) (90420.3 ac),yes,857356
+Real,48385,,Contributing Zone (Southern) (411777.1 ac),no,447938
+Travis,48453,Recharge Zone (32131.6 ac); Contributing Zone (58546.3 ac); Contributing Zone within the Transition Zone (1045.3 ac); Transition Zone (18846.5 ac),Contributing Zone (Northern) (891.4 ac); Recharge Zone (Northern) (30795 ac); Contributing Zone (Barton Springs) (59535.4 ac); Recharge Zone (Barton Springs) (21278.3 ac),yes,655906
+Uvalde,48463,Recharge Zone (287647 ac); Contributing Zone (213075.1 ac),Recharge Zone (Southern) (287647 ac); Contributing Zone (Southern) (213505.5 ac),yes,1001404
+Williamson,48491,Recharge Zone (144784.9 ac); Contributing Zone (178325 ac); Transition Zone (14016.2 ac),Contributing Zone (Northern) (145853 ac); Recharge Zone (Northern) (162502 ac),yes,727155
