@@ -1,0 +1,23 @@
+{
+  "manifest_files": 33,
+  "manifest_sha256_ok": 33,
+  "invoices": 25,
+  "invoice_pages": 323,
+  "invoice_lines": 90,
+  "jobs": 25,
+  "applications": 273,
+  "application_product_rows": 580,
+  "job_target_rows": 196,
+  "schedule_rows": 26,
+  "bid_price_rows": 24,
+  "invoices_with_lines_matching_total": 25,
+  "jobs_application_count_matches_report": 25,
+  "applications_missing_date": 0,
+  "applications_low_confidence": 0,
+  "pages_by_type": {
+    "invoice | yes": 25,
+    "job report | yes": 25,
+    "application | yes": 273,
+    "application (continued) | yes": 1
+  }
+}
