@@ -1,0 +1,111 @@
+year,month,document,line,product,amount,unit,submittal_status,overlap,state_pur_app_id,state_pur_lbs,note
+2022,1,WEB223480812,3,ROUNDUP PRO CONCENTRATE HERBICIDE,240.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:36097,1202.8127,pounds match gallons x product pounds-per-gallon
+2022,1,WEB223480812,2,ESPLANADE 200 SC,32.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:36096,53.3187,pounds match gallons x product pounds-per-gallon
+2022,1,WEB223480812,1,CLEANTRAXX,160.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:36099,13.2570,pounds match gallons x product pounds-per-gallon
+2022,2,WEB223492821,6,ELEMENT 4,2.5,Gallon,Submitted to DPR,in_state_pur,pur:2022:227490,13.8570,pounds match gallons x product pounds-per-gallon
+2022,2,WEB223492821,5,GARLON 4ULTRA,35.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:227491,207.2958,pounds match gallons x product pounds-per-gallon
+2022,2,WEB223492821,4,VASTLAN,15.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:227492,83.7018,pounds match gallons x product pounds-per-gallon
+2022,2,WEB223492821,3,ROUNDUP PRO CONCENTRATE HERBICIDE,135.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:227489,676.5821,pounds match gallons x product pounds-per-gallon
+2022,2,WEB223492821,2,ESPLANADE 200 SC,18.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:227488,29.9917,pounds match gallons x product pounds-per-gallon
+2022,2,WEB223492821,1,CLEANTRAXX,90.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:227493,353.6392,pounds match gallons x product pounds-per-gallon
+2022,3,WEB223509970,5,ELEMENT 4,30.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:464269,166.2843,pounds match gallons x product pounds-per-gallon
+2022,3,WEB223509970,4,GARLON 4,60.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:464268,326.3494,pounds match gallons x product pounds-per-gallon
+2022,3,WEB223509970,3,CLEANTRAXX,95.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:464270,373.2858,pounds match gallons x product pounds-per-gallon
+2022,3,WEB223509970,2,ESPLANADE 200 SC,19.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:464266,31.6580,pounds match gallons x product pounds-per-gallon
+2022,3,WEB223509970,1,ROUNDUP PRO CONCENTRATE HERBICIDE,172.5,Gallon,Submitted to DPR,in_state_pur,pur:2022:464267,864.5216,pounds match gallons x product pounds-per-gallon
+2022,4,WEB223527270,4,CAPSTONE,20.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:736657,3.7732,pounds match gallons x product pounds-per-gallon
+2022,4,WEB223527270,3,CLEANTRAXX,10.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:736658,0.8286,pounds match gallons x product pounds-per-gallon
+2022,4,WEB223527270,2,ROUNDUP PRO CONCENTRATE HERBICIDE,65.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:736681,325.7618,pounds match gallons x product pounds-per-gallon
+2022,4,WEB223527270,1,ESPLANADE 200 SC,2.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:736680,3.3324,pounds match gallons x product pounds-per-gallon
+2022,5,WEB223548037,3,ELEMENT 4,10.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:1168519,55.4281,pounds match gallons x product pounds-per-gallon
+2022,5,WEB223548037,2,CAPSTONE,30.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:1168520,5.6598,pounds match gallons x product pounds-per-gallon
+2022,5,WEB223548037,1,ROUNDUP PRO CONCENTRATE HERBICIDE,60.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:1168518,300.7032,pounds match gallons x product pounds-per-gallon
+2022,6,WEB223557998,2,CAPSTONE,90.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:1272818,16.9795,pounds match gallons x product pounds-per-gallon
+2022,6,WEB223557998,1,ROUNDUP PRO CONCENTRATE HERBICIDE,90.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:1272817,451.0548,pounds match gallons x product pounds-per-gallon
+2022,9,WEB223619230,1,ELEMENT 4,5.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:2978699,27.7140,pounds match gallons x product pounds-per-gallon
+2022,12,WEB233663038,4,ESPLANADE 200 SC,2.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:3734152,3.3324,pounds match gallons x product pounds-per-gallon
+2022,12,WEB233663038,3,ROUNDUP PRO CONCENTRATE HERBICIDE,15.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:3734153,75.1758,pounds match gallons x product pounds-per-gallon
+2022,12,WEB233663038,2,CLEANTRAXX,10.0,Gallon,Submitted to DPR,in_state_pur,pur:2022:3734154,0.8286,pounds match gallons x product pounds-per-gallon
+2022,12,WEB233663038,1,HERBIMAX,7.5,Gallon,Submitted to DPR,in_state_pur,pur:2022:3734151,52.9351,pounds match gallons x product pounds-per-gallon
+2023,1,WEB233671131,3,ROUNDUP PRO CONCENTRATE HERBICIDE,45.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:12907,225.5274,pounds match gallons x product pounds-per-gallon
+2023,1,WEB233671131,2,ESPLANADE 200 SC,6.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:12906,9.9972,pounds match gallons x product pounds-per-gallon
+2023,1,WEB233671131,1,CLEANTRAXX,30.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:12908,117.8797,pounds match gallons x product pounds-per-gallon
+2023,3,WEB233702190,3,CLEANTRAXX,45.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:416771,176.8196,pounds match gallons x product pounds-per-gallon
+2023,3,WEB233702190,2,ESPLANADE 200 SC,9.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:416769,14.9959,pounds match gallons x product pounds-per-gallon
+2023,3,WEB233702190,1,ROUNDUP PRO CONCENTRATE HERBICIDE,97.5,Gallon,Submitted to DPR,in_state_pur,pur:2023:416770,488.6426,pounds match gallons x product pounds-per-gallon
+2023,4,WEB233719932,3,ELEMENT 4,62.5,Gallon,Submitted to DPR,in_state_pur,pur:2023:671424,346.4255,pounds match gallons x product pounds-per-gallon
+2023,4,WEB233719932,2,CAPSTONE,75.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:671425,103.3814,pounds match gallons x product pounds-per-gallon
+2023,4,WEB233719932,1,ROUNDUP PRO CONCENTRATE HERBICIDE,137.5,Gallon,Submitted to DPR,in_state_pur,pur:2023:671442,689.1114,pounds match gallons x product pounds-per-gallon
+2023,5,WEB233738900,2,ROUNDUP PRO CONCENTRATE HERBICIDE,174.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:1076647,872.0392,pounds match gallons x product pounds-per-gallon
+2023,5,WEB233738900,1,CAPSTONE,180.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:1076648,248.1154,pounds match gallons x product pounds-per-gallon
+2023,6,WEB233798375,2,ROUNDUP PRO CONCENTRATE HERBICIDE,39.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:2797293,195.4571,pounds match gallons x product pounds-per-gallon
+2023,6,WEB233798375,1,GARLON 4ULTRA,26.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:2797294,153.9912,pounds match gallons x product pounds-per-gallon
+2023,7,WEB233768735,3,ROUNDUP PRO CONCENTRATE HERBICIDE,2.5,Gallon,Submitted to DPR,in_state_pur,pur:2023:2048662,12.5293,pounds match gallons x product pounds-per-gallon
+2023,7,WEB233768735,2,HERBIMAX,2.5,Gallon,Submitted to DPR,in_state_pur,,,same month and product; state PUR row has no pounds (adjuvant)
+2023,7,WEB233768735,1,VASTLAN,7.5,Gallon,Submitted to DPR,in_state_pur,pur:2023:2048663,41.8509,pounds match gallons x product pounds-per-gallon
+2023,8,WEB233798379,2,ROUNDUP PRO CONCENTRATE HERBICIDE,19.5,Gallon,Submitted to DPR,in_state_pur,pur:2023:2797295,97.7285,pounds match gallons x product pounds-per-gallon
+2023,8,WEB233798379,1,GARLON 4ULTRA,13.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:2797296,76.9956,pounds match gallons x product pounds-per-gallon
+2023,12,WEB243848387,4,CLEANTRAXX,80.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:3764302,314.3460,pounds match gallons x product pounds-per-gallon
+2023,12,WEB243848387,3,ESPLANADE 200 SC,16.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:3764299,26.6593,pounds match gallons x product pounds-per-gallon
+2023,12,WEB243848387,2,ROUNDUP PRO CONCENTRATE HERBICIDE,120.0,Gallon,Submitted to DPR,in_state_pur,pur:2023:3764300,601.4063,pounds match gallons x product pounds-per-gallon
+2023,12,WEB243848387,1,GARLON 4ULTRA,7.5,Gallon,Submitted to DPR,in_state_pur,pur:2023:3764301,44.4205,pounds match gallons x product pounds-per-gallon
+2024,1,WEB243863145,3,CLEANTRAXX,45.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:15141,176.8196,pounds match gallons x product pounds-per-gallon
+2024,1,WEB243863145,2,ESPLANADE 200 SC,9.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:15139,14.9959,pounds match gallons x product pounds-per-gallon
+2024,1,WEB243863145,1,ROUNDUP PRO CONCENTRATE HERBICIDE,67.5,Gallon,Submitted to DPR,in_state_pur,pur:2024:15140,338.2911,pounds match gallons x product pounds-per-gallon
+2024,2,WEB243890173,3,CLEANTRAXX,50.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:235837,196.4662,pounds match gallons x product pounds-per-gallon
+2024,2,WEB243890173,2,ESPLANADE 200 SC,10.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:235835,16.6621,pounds match gallons x product pounds-per-gallon
+2024,2,WEB243890173,1,ROUNDUP PRO CONCENTRATE HERBICIDE,75.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:235836,375.8790,pounds match gallons x product pounds-per-gallon
+2024,3,WEB243896170,3,CLEANTRAXX,65.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:480309,255.4061,pounds match gallons x product pounds-per-gallon
+2024,3,WEB243896170,2,ESPLANADE 200 SC,13.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:480307,21.6607,pounds match gallons x product pounds-per-gallon
+2024,3,WEB243896170,1,ROUNDUP PRO CONCENTRATE HERBICIDE,97.5,Gallon,Submitted to DPR,in_state_pur,pur:2024:480308,488.6426,pounds match gallons x product pounds-per-gallon
+2024,4,WEB243912329,4,ROUNDUP PRO CONCENTRATE HERBICIDE,30.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:793797,150.3516,pounds match gallons x product pounds-per-gallon
+2024,4,WEB243912329,3,ESPLANADE 200 SC,2.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:793796,3.3324,pounds match gallons x product pounds-per-gallon
+2024,4,WEB243912329,2,CAPSTONE,30.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:793798,41.3526,pounds match gallons x product pounds-per-gallon
+2024,4,WEB243912329,1,CLEANTRAXX,10.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:793799,39.2933,pounds match gallons x product pounds-per-gallon
+2024,5,WEB243931792,2,GARLON 4ULTRA,30.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:1232483,177.6821,pounds match gallons x product pounds-per-gallon
+2024,5,WEB243931792,1,ROUNDUP PRO CONCENTRATE HERBICIDE,40.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:1232482,200.4688,pounds match gallons x product pounds-per-gallon
+2024,6,WEB243941148,3,CAPSTONE,7.5,Gallon,Submitted to DPR,in_state_pur,pur:2024:1393443,10.3381,pounds match gallons x product pounds-per-gallon
+2024,6,WEB243941148,2,ROUNDUP PRO CONCENTRATE HERBICIDE,12.5,Gallon,Submitted to DPR,in_state_pur,pur:2024:1393442,62.6465,pounds match gallons x product pounds-per-gallon
+2024,6,WEB243941148,1,HERBIMAX,7.5,Gallon,Submitted to DPR,in_state_pur,,,same month and product; state PUR row has no pounds (adjuvant)
+2024,10,WEB244007481,5,HERBIMAX,5.0,Gallon,Submitted to DPR,in_state_pur,,,same month and product; state PUR row has no pounds (adjuvant)
+2024,10,WEB244007481,4,GARLON 4ULTRA,5.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:3335642,29.6137,pounds match gallons x product pounds-per-gallon
+2024,10,WEB244007481,3,VASTLAN,5.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:3335644,27.9006,pounds match gallons x product pounds-per-gallon
+2024,10,WEB244007481,2,CAPSTONE,30.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:3335643,41.3526,pounds match gallons x product pounds-per-gallon
+2024,10,WEB244007481,1,ROUNDUP PRO CONCENTRATE HERBICIDE,30.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:3335641,150.3516,pounds match gallons x product pounds-per-gallon
+2024,12,WEB254046317,3,ESPLANADE 200 SC,26.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:4166014,43.3214,pounds match gallons x product pounds-per-gallon
+2024,12,WEB254046317,2,CLEANTRAXX,130.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:4166016,510.8122,pounds match gallons x product pounds-per-gallon
+2024,12,WEB254046317,1,ROUNDUP PRO CONCENTRATE HERBICIDE,195.0,Gallon,Submitted to DPR,in_state_pur,pur:2024:4166015,977.2853,pounds match gallons x product pounds-per-gallon
+2025,1,WEB254063497,3,CLEANTRAXX,110.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:2272198,432.2257,pounds match gallons x product pounds-per-gallon
+2025,1,WEB254063497,2,ESPLANADE 200 SC,22.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:2272196,36.6566,pounds match gallons x product pounds-per-gallon
+2025,1,WEB254063497,1,ROUNDUP PRO CONCENTRATE HERBICIDE,165.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:2272197,826.9337,pounds match gallons x product pounds-per-gallon
+2025,2,WEB254083169,3,ESPLANADE 200 SC,22.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:261038,36.6566,pounds match gallons x product pounds-per-gallon
+2025,2,WEB254083169,2,CLEANTRAXX,110.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:261040,432.2257,pounds match gallons x product pounds-per-gallon
+2025,2,WEB254083169,1,ROUNDUP PRO CONCENTRATE HERBICIDE,165.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:261039,826.9337,pounds match gallons x product pounds-per-gallon
+2025,3,WEB254096506,6,HERBIMAX,2.5,Gallon,Submitted to DPR,in_state_pur,,,same month and product; state PUR row has no pounds (adjuvant)
+2025,3,WEB254096506,5,CLEANTRAXX,5.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:536538,19.6466,pounds match gallons x product pounds-per-gallon
+2025,3,WEB254096506,4,ESPLANADE 200 SC,1.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:536534,1.6662,pounds match gallons x product pounds-per-gallon
+2025,3,WEB254096506,3,CAPSTONE,30.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:536537,41.3526,pounds match gallons x product pounds-per-gallon
+2025,3,WEB254096506,2,GARLON 4ULTRA,20.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:536536,118.4547,pounds match gallons x product pounds-per-gallon
+2025,3,WEB254096506,1,ROUNDUP PRO CONCENTRATE HERBICIDE,60.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:536535,300.7032,pounds match gallons x product pounds-per-gallon
+2025,4,WEB254113369,4,CAPSTONE,90.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:877167,124.0577,pounds match gallons x product pounds-per-gallon
+2025,4,WEB254113369,3,ESPLANADE 200 SC,1.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:877165,1.6662,pounds match gallons x product pounds-per-gallon
+2025,4,WEB254113369,2,CLEANTRAXX,5.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:877168,19.6466,pounds match gallons x product pounds-per-gallon
+2025,4,WEB254113369,1,ROUNDUP PRO CONCENTRATE HERBICIDE,97.5,Gallon,Submitted to DPR,in_state_pur,pur:2025:877166,488.6426,pounds match gallons x product pounds-per-gallon
+2025,5,WEB254128992,2,HERBIMAX,2.5,Gallon,Submitted to DPR,in_state_pur,,,same month and product; state PUR row has no pounds (adjuvant)
+2025,5,WEB254128992,1,GARLON 4,5.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:1287802,27.1958,pounds match gallons x product pounds-per-gallon
+2025,6,WEB254143528,3,CAPSTONE,30.0,,Draft,not_in_state_pur,,,"report is a draft, not submitted to DPR"
+2025,6,WEB254143528,2,ROUNDUP PRO CONCENTRATE HERBICIDE,60.0,Gallon,Draft,not_in_state_pur,,,"report is a draft, not submitted to DPR"
+2025,6,WEB254143528,1,GARLON 4ULTRA,22.5,Gallon,Draft,not_in_state_pur,,,"report is a draft, not submitted to DPR"
+2025,8,WEB254177688,1,GARLON 4ULTRA,2.5,Gallon,Submitted to DPR,in_state_pur,pur:2025:2866395,14.8069,pounds match gallons x product pounds-per-gallon
+2025,12,WEB264244984,3,CLEANTRAXX,65.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:4221725,255.4061,pounds match gallons x product pounds-per-gallon
+2025,12,WEB264244984,2,ESPLANADE 200 SC,13.0,Gallon,Submitted to DPR,in_state_pur,pur:2025:4221723,21.6607,pounds match gallons x product pounds-per-gallon
+2025,12,WEB264244984,1,ROUNDUP PRO CONCENTRATE HERBICIDE,97.5,Gallon,Submitted to DPR,in_state_pur,pur:2025:4221724,488.6426,pounds match gallons x product pounds-per-gallon
+2026,1,WEB264260621,3,CLEANTRAXX,105.0,Gallon,Submitted to DPR,not_in_state_pur,,,no state PUR rows for this permit in this month
+2026,1,WEB264260621,2,ESPLANADE 200 SC,21.0,Gallon,Submitted to DPR,not_in_state_pur,,,no state PUR rows for this permit in this month
+2026,1,WEB264260621,1,ROUNDUP PRO CONCENTRATE HERBICIDE,157.5,Gallon,Submitted to DPR,not_in_state_pur,,,no state PUR rows for this permit in this month
+2026,3,WEB264296615,2,ROUNDUP PRO CONCENTRATE HERBICIDE,5.0,Gallon,Submitted to DPR,not_in_state_pur,,,no state PUR rows for this permit in this month
+2026,3,WEB264296615,1,GARLON 4,5.0,Gallon,Submitted to DPR,not_in_state_pur,,,no state PUR rows for this permit in this month
+2026,4,WEB264315207,1,GARLON 4,2.5,Gallon,Submitted to DPR,not_in_state_pur,,,no state PUR rows for this permit in this month
+2026,7,WEB264364269,3,CAPSTONE,5.0,Gallon,Submitted to DPR,not_in_state_pur,,,no state PUR rows for this permit in this month
+2026,7,WEB264364269,2,GARLON 4ULTRA,12.5,Gallon,Submitted to DPR,not_in_state_pur,,,no state PUR rows for this permit in this month
+2026,7,WEB264364269,1,ROUNDUP PRO CONCENTRATE HERBICIDE,20.0,Gallon,Submitted to DPR,not_in_state_pur,,,no state PUR rows for this permit in this month
