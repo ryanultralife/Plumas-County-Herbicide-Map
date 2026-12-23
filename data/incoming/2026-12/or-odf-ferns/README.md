@@ -45,7 +45,7 @@ Classifier: `classify_or_ferns_operator.py` (conservative; anything not clearly 
 1. Blank or "None": left blank.
 2. Family, living, revocable or testamentary trusts, "estate of" and "trustee": withheld as private.
 3. Kept as an organization only if the value is in a short list of known company names, contains an organization, agency or tribal word (for example Inc, LLC, Forestry, Timber, Lumber, Farms, Department, District, County, State, SWCD, Tribe), starts with a known company or agency account code (for example RRC, WY, WTHI, HRC), or names an agency (ODF, SWCD, State Forests, a district).
-4. The placeholder "OO OO" is not a person's name. In `or_ferns_pre2020` it is stored as `Unknown operator (not named)` (1,109 rows). In id 6 it was left as "OO OO" / "oo oo" (870 rows).
+4. The placeholder "OO OO" is not a person's name. It is stored as `Unknown operator (not named)` in both sources: `or_ferns_pre2020` (1,109 rows) and id 6 `or_ferns_2020_2026` (870 rows: 866 "OO OO" and 4 "oo oo").
 5. Everything else, including uncertain values, is withheld.
 
 Counts for id 6 before the update, by distinct operator value: private 787 values / 31,121 rows; organization 98 / 19,616; placeholder 2 / 870; blank 1 / 2. One business value that had a personal contact name appended (12 rows) was stored as the business name only.
@@ -92,3 +92,7 @@ Pre-2020 rows have `IsHeliSpray` 0 on 22,455 and null on 5,034, with no 1 and no
 ## License and terms
 
 Oregon GEO states that state geospatial data is in the public domain and free to use, and advises reading each dataset's metadata (https://www.oregon.gov/eis/geo/pages/faq.aspx). The FERNS service metadata names Oregon Department of Forestry as the source and states no separate license.
+
+## Placeholder follow-up (2026-12-23)
+
+In id 6 `or_ferns_2020_2026`, the 870 rows whose operator was the placeholder "OO OO" or "oo oo" were changed to `Unknown operator (not named)`, matching `or_ferns_pre2020`. No other rows changed. id 6 still has 51,609 rows, 31,121 of them withheld as `Private individual (withheld)`. The 2 id 6 rows and 6 pre-2020 rows with a blank operator were left blank.
