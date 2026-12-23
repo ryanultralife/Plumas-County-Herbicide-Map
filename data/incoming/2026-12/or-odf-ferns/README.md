@@ -60,7 +60,7 @@ Free text: FERNS `OperationName` and `UnitName` are free-text labels, and some c
 
 The Oregon map files in `states/` contain no operator names.
 
-**Not yet reflected on the live Oregon map:** the interactive map reads `public.oregon_map_agg`, which still holds the operator values from before withholding and does not yet include `or_ferns_pre2020`. `public.*` was not changed here. The public Oregon map will show the withheld operators and the pre-2020 notifications only after `public.oregon_map_agg` is refreshed.
+**Live Oregon map:** `public.oregon_map_agg` has since been refreshed. It now includes `or_ferns_pre2020` and the withheld operator values (see the page update below).
 
 ## Helicopter flag: `IsHeliSpray` = -1
 
@@ -85,9 +85,11 @@ Pre-2020 rows have `IsHeliSpray` 0 on 22,455 and null on 5,034, with no 1 and no
 
 ## Oregon state page and map image
 
-`states/maps/or.png` was regenerated from staging. It draws the 2020-2026 and 2014-2019 FERNS notifications, labels them as notifications of planned operations, not confirmed applications, and shows 79,098 notifications in total (51,609 + 27,489), with 11,593 helicopter and 4,184 with unknown helicopter status.
+Updated 2026-12-23 after `public.oregon_map_agg` was refreshed. The refreshed view holds **77,423 ODF FERNS records (11,593 aerial) for 2014-2026, in 10,331 cells**. These figures were checked read-only against the view.
 
-`states/oregon/index.html` now calls the FERNS records notifications of planned operations, not confirmed applications, and notes that 2014-2019 notifications are staged separately and not yet in the interactive map totals. Its counts still match the interactive map (51,609 records, 11,593 aerial) until `public.oregon_map_agg` is refreshed. The state switcher and the `/?state=ca` links are unchanged.
+The difference from the 79,098 staged rows (51,609 + 27,489) is 1,675 rows in `or_ferns_2020_2026` that have no coordinates: 1,674 point features and 1 line feature. The view only includes rows with coordinates inside the Oregon bounding box, and no staged row with coordinates falls outside it. All 27,489 pre-2020 rows have coordinates.
+
+`states/oregon/index.html` and `states/maps/or.png` now show 77,423 records (11,593 aerial) and describe FERNS as covering 2014-2026. Both keep the label "planned operations, not confirmed applications" and the note that 4,184 notifications have unknown helicopter status. The earlier note that 2014-2019 notifications were not yet in the map is removed. The state switcher and the `/?state=ca` links are unchanged.
 
 ## License and terms
 

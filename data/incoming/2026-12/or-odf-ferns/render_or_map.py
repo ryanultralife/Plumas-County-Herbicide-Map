@@ -108,9 +108,9 @@ card_ax.text(0.06, 0.720, "9.34M lbs", color="#e6edf3", fontsize=21, fontweight=
 card_ax.text(0.06, 0.692, "Across 36 counties", color="#9da7b3", fontsize=10)
 
 card_ax.text(0.06, 0.642, "ODF FERNS FORESTRY NOTIFICATIONS (2014-2026)", color="#58a6ff", fontsize=9.8, fontweight="bold")
-card_ax.text(0.06, 0.600, "79,098 notifications", color="#e6edf3", fontsize=21, fontweight="bold")
+card_ax.text(0.06, 0.600, "77,423 notifications", color="#e6edf3", fontsize=21, fontweight="bold")
 card_ax.text(0.06, 0.570, "Planned operations, not confirmed applications", color="#f0b4be", fontsize=9.8)
-card_ax.text(0.06, 0.546, "2020-2026: 51,609 (11,593 helicopter)", color="#9da7b3", fontsize=9.6)
+card_ax.text(0.06, 0.546, "2020-2026: 49,934 on map (11,593 helicopter)", color="#9da7b3", fontsize=9.6)
 card_ax.text(0.06, 0.523, "2014-2019: 27,489; 4,184 helicopter status unknown", color="#9da7b3", fontsize=9.6)
 
 card_ax.text(0.06, 0.470, "USFS NATIONAL FORESTS (FY2020-2027)", color="#3fb950", fontsize=9.8, fontweight="bold")
