@@ -662,5 +662,357 @@
         "mcl": "700"
       }
     ]
+  },
+  "tahoe_city_pud": {
+    "title": "Tahoe City Public Utility District glyphosate results, wells, springs and intakes, February 22, 2024 to September 17, 2026",
+    "credit": "Tahoe City Public Utility District, glyphosate results table released by California Public Records Act response, December 22, 2026.",
+    "nd_note": "\"ND\" means glyphosate was not detected at or above the reporting level, and does not mean the chemical is absent at every level.",
+    "source": {
+      "released_by": "Tahoe City Public Utility District",
+      "released": "2026-12-22",
+      "method": "California Public Records Act response",
+      "request_row": "tcpud-source-water"
+    },
+    "summary": "All 17 glyphosate samples collected 2024-02-22 to 2026-09-17 at wells, springs and intakes of eight water systems were not detected (ND).",
+    "findings": [
+      "Glyphosate: ND in all 17 samples (reporting level 25 ug/L for 10 samples run by EPA 547 in 2024; 6 or 6.0 ug/L for 7 samples run by EPA 547 or EPA 548 in 2024 and 2026).",
+      "Water systems sampled: Tahoe City Main, Alpine Peaks, Timberland, Tahoe Swiss Village, Madden Creek, McKinney/Quail, Tahoe Cedars and Rubicon.",
+      "Two of the samples are from intakes (Mckinney/Quail), the rest from wells and one spring."
+    ],
+    "not_tested": "The release covers glyphosate only; the 28-page 2018 monitoring-waiver packet sent with it lists waivers (SOC, VOC, IOC, asbestos, cyanide) rather than sample results.",
+    "publication": "Not yet shown on the site; added here as the structured record of the release.",
+    "scope": "Glyphosate results only.",
+    "units": "ug/L (micrograms per liter). The reporting level column (rl) is the reporting level printed on the District's table.",
+    "locations": [
+      {
+        "location": "Highlands Wells 1&2",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_012_012",
+        "sampled": "09/17/2024"
+      },
+      {
+        "location": "Tahoe Tavern Well",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_006_006",
+        "sampled": "09/19/2024"
+      },
+      {
+        "location": "Well 4",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_020_020",
+        "sampled": "11/19/2024"
+      },
+      {
+        "location": "Tahoe City Well 3",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_008_008",
+        "sampled": "11/21/2024"
+      },
+      {
+        "location": "Tahoe City Well 2",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_007_007",
+        "sampled": "12/03/2024"
+      },
+      {
+        "location": "Riley Spring",
+        "water_system_name": "Alpine Peaks",
+        "ps_code": "CA3110044",
+        "sampled": "05/14/2024"
+      },
+      {
+        "location": "Timberland Well",
+        "water_system_name": "Timberland",
+        "ps_code": "CA3100029",
+        "sampled": "02/05/2026"
+      },
+      {
+        "location": "Grand Ave Well",
+        "water_system_name": "Tahoe Swiss Village",
+        "ps_code": "CA3110042_006_006",
+        "sampled": "09/17/2026"
+      },
+      {
+        "location": "St Michaels Well",
+        "water_system_name": "Tahoe Swiss Village",
+        "ps_code": "CA3110042_005_005",
+        "sampled": "09/17/2026"
+      },
+      {
+        "location": "Silver Street Well",
+        "water_system_name": "Madden Creek",
+        "ps_code": "CA3110043_001_001",
+        "sampled": "02/22/2024"
+      },
+      {
+        "location": "Crystal Way Well-Raw",
+        "water_system_name": "Mckinney/Quail",
+        "ps_code": "CA3110011_009_009",
+        "sampled": "03/26/2024"
+      },
+      {
+        "location": "Intake",
+        "water_system_name": "Mckinney/Quail",
+        "ps_code": "CA3110011_001_001",
+        "sampled": "06/17/2026"
+      },
+      {
+        "location": "Intake - Raw",
+        "water_system_name": "Mckinney/Quail",
+        "ps_code": "CA3110011_011_011",
+        "sampled": "09/17/2026"
+      },
+      {
+        "location": "Elm Street Well",
+        "water_system_name": "Tahoe Cedars",
+        "ps_code": "CA3110013_001_001",
+        "sampled": "09/17/2026"
+      },
+      {
+        "location": "Rubicon Well 02 - Lakeview",
+        "water_system_name": "Rubicon",
+        "ps_code": "CA0910012_004_004",
+        "sampled": "07/18/2024"
+      },
+      {
+        "location": "Rubicon Well 3 - Ridge",
+        "water_system_name": "Rubicon",
+        "ps_code": "CA0910012_006_006",
+        "sampled": "07/18/2024"
+      },
+      {
+        "location": "Rubicon Well 1 - Silvertip - Raw",
+        "water_system_name": "Rubicon",
+        "ps_code": "CA0910012_003_003",
+        "sampled": "08/06/2024"
+      }
+    ],
+    "results_count": 17,
+    "detections": 0,
+    "results_file": "data/incoming/2026-12/tcpud-water/tcpud-glyphosate-results-2024-2026.csv",
+    "source_file": "Glyphosate Results.pdf (released by email 2026-12-22; held outside git)",
+    "results": [
+      {
+        "location": "Highlands Wells 1&2",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_012_012",
+        "sample_date": "09/17/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "09/23/2024"
+      },
+      {
+        "location": "Tahoe Tavern Well",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_006_006",
+        "sample_date": "09/19/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "09/25/2024"
+      },
+      {
+        "location": "Well 4",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_020_020",
+        "sample_date": "11/19/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "11/27/2024"
+      },
+      {
+        "location": "Tahoe City Well 3",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_008_008",
+        "sample_date": "11/21/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "11/27/2024"
+      },
+      {
+        "location": "Tahoe City Well 2",
+        "water_system_name": "Tahoe City Main",
+        "ps_code": "CA3110010_007_007",
+        "sample_date": "12/03/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "12/09/2024"
+      },
+      {
+        "location": "Riley Spring",
+        "water_system_name": "Alpine Peaks",
+        "ps_code": "CA3110044",
+        "sample_date": "05/14/2024",
+        "method": "EPA 548",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "6",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "05/21/2024"
+      },
+      {
+        "location": "Timberland Well",
+        "water_system_name": "Timberland",
+        "ps_code": "CA3100029",
+        "sample_date": "02/05/2026",
+        "method": "EPA 548",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "6",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "02/11/2026"
+      },
+      {
+        "location": "Grand Ave Well",
+        "water_system_name": "Tahoe Swiss Village",
+        "ps_code": "CA3110042_006_006",
+        "sample_date": "09/17/2026",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "6.0",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "09/23/2026"
+      },
+      {
+        "location": "St Michaels Well",
+        "water_system_name": "Tahoe Swiss Village",
+        "ps_code": "CA3110042_005_005",
+        "sample_date": "09/17/2026",
+        "method": "EPA 548",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "6.0",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "09/23/2026"
+      },
+      {
+        "location": "Silver Street Well",
+        "water_system_name": "Madden Creek",
+        "ps_code": "CA3110043_001_001",
+        "sample_date": "02/22/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "02/29/2024"
+      },
+      {
+        "location": "Crystal Way Well-Raw",
+        "water_system_name": "Mckinney/Quail",
+        "ps_code": "CA3110011_009_009",
+        "sample_date": "03/26/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "04/01/2024"
+      },
+      {
+        "location": "Intake",
+        "water_system_name": "Mckinney/Quail",
+        "ps_code": "CA3110011_001_001",
+        "sample_date": "06/17/2026",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "6.0",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "06/22/2026"
+      },
+      {
+        "location": "Intake - Raw",
+        "water_system_name": "Mckinney/Quail",
+        "ps_code": "CA3110011_011_011",
+        "sample_date": "09/17/2026",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "6.0",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "09/23/2026"
+      },
+      {
+        "location": "Elm Street Well",
+        "water_system_name": "Tahoe Cedars",
+        "ps_code": "CA3110013_001_001",
+        "sample_date": "09/17/2026",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "6.0",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "09/23/2026"
+      },
+      {
+        "location": "Rubicon Well 02 - Lakeview",
+        "water_system_name": "Rubicon",
+        "ps_code": "CA0910012_004_004",
+        "sample_date": "07/18/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "07/24/2024"
+      },
+      {
+        "location": "Rubicon Well 3 - Ridge",
+        "water_system_name": "Rubicon",
+        "ps_code": "CA0910012_006_006",
+        "sample_date": "07/18/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "07/24/2024"
+      },
+      {
+        "location": "Rubicon Well 1 - Silvertip - Raw",
+        "water_system_name": "Rubicon",
+        "ps_code": "CA0910012_003_003",
+        "sample_date": "08/06/2024",
+        "method": "EPA 547",
+        "analyte": "Glyphosate",
+        "result": "ND",
+        "rl": "25",
+        "units": "ug/L",
+        "qualifier": "ND (not detected at or above the reporting level)",
+        "analysis_date": "08/13/2024"
+      }
+    ]
   }
 }
