@@ -141,3 +141,22 @@ all mailing and street addresses. Operator names on the monthly reports ("COLGAT
 None defined yet. The monthly report lines could become county-month use records for the two
 operator IDs, after the overlap check against PUR 2025. The work orders, recommendation and
 notice are reference records. No `map_agg` rebuild or `CELLS_KEY` bump.
+
+
+## Supplemental delivery 2026-12-21
+
+Sent by the Yuba Water Agency on 2026-12-21 by email as a zip file (`Zip file.zip`, SHA-256 `15ba2cea4b4ad53d73eb49fbbfcf7a518ebf606a4caf60eed4b852f71284d647`), replying to our follow-up on the records released 2026-12-15 (tracker row `yuba-water-herbicide`). The zip holds 72 files: 67 HTML work-order reports for the agency's six-month vegetation-management preventive maintenance at Colgate Plant (CP), Log Cabin (LC), Lake Francis (LF), Narrows 1 (N1), Narrows 2 (N2), New Bullards Bar / Oregon Peak (NBB) and Our House (OH), and 5 PDF site sheets listing the sites and the planned herbicide products and quantities for each facility.
+
+Prepared, **not loaded**. These are work orders, not measured application records: each says "See attachment for herbicides and quantities", and the quantities on the PDF site sheets are planned amounts.
+
+| File | Rows | What |
+|---|---:|---|
+| `yuba-water-work-orders-2021-2026.csv` | 67 | one row per work order: work order number, status, facility, reason, requested / last PM / target dates, first and last labor dates, labor days, labor entries, regular and overtime hours |
+| `yuba-water-2026-12-21-file-manifest.csv` | 72 | file name, size and SHA-256 of every file in the zip |
+
+## Notes
+
+- Labor dates run from 2021-12-08 to 2026-05-21. 65 work orders are Closed; 2 (fall 2021, Lake Francis and New Bullards Bar) are Canceled (Incomplete) and have no labor dates.
+- None of these 67 work orders repeats the 7 fall-2026 work orders staged from the 2026-12-15 delivery in `data/incoming/2026-12/yuba-water/`.
+- The agency said it is still looking for the 2020 monthly pesticide use reports and will update us.
+- Privacy: labor tables in the work orders name individual crew members, and task rows carry staff initials. Both were dropped; only dates, counts and summed hours are kept. The raw files are not committed.
