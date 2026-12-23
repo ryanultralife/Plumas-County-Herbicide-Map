@@ -82,3 +82,7 @@ The inventory count sheet is a stock count, not an application record.
 ## Withheld
 
 The timecards and daily logs carry employee names, handwritten comments and vehicle mileage, and many timecard file names carry staff initials. Timecard files are listed by a sequence number, year folder and date only; no names, initials, comments or mileage are written. The monthly reports carry the operator's mailing address. Purchase and training documents carry contact names and details. None of these are written here. No raw files are committed.
+
+## 2026-12-23 re-download check
+
+A second archive downloaded on 2026-12-23 (`glenn_county_public_works_2026-12-23.zip`, 38,222,453 bytes, SHA-256 `9f41851db932dbf85f6c827aff2b8d4730fd9cbb013a547f2db35eeb3cb807fc`) extracts to the exact same 217 PDFs: all 217 file SHA-256 hashes match `glenn-pw-file-inventory.csv` byte-for-byte. Zero new files were present and zero rows were loaded.

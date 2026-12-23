@@ -1,0 +1,115 @@
+dimension,value,count
+classification,(blank),396
+classification,Herbicide,390
+classification,Insecticide,96
+classification,N/A,92
+classification,Fungicide,15
+classification,Herbicide + Insecticide,13
+classification,Fumigant,13
+classification,Fungicide + Insecticide,12
+classification,Growth Regulator,10
+classification,Other,9
+classification,Rodenticide,5
+classification,Fungicide + Herbicide + Insecticide,3
+classification,Unknown,3
+classification,Defoliant,2
+classification,Fertilizer,2
+classification,Disinfectant,2
+classification,Growth Regulator + Insecticide,2
+classification,Bactericide,1
+classification,Bacteriacide,1
+classification,Miticide,1
+classification,Herbicide + Pgr,1
+classification,Fungicide + Pgr,1
+classification,Herbicide Insecticide,1
+classification,Insecticide + Rodenticide,1
+classification,Insecticide + Miticide,1
+classification,Fungicide + Herbicide,1
+classification,Herbicides + Rup,1
+classification,Herbicide + Sterilant,1
+classification,Fungicide + Growth Regulator,1
+classification,Disinfectant + Fungicide,1
+classification,Seed,1
+method_of_application,Ground,882
+method_of_application,Aerial,82
+method_of_application,N/A,48
+method_of_application,Spill,20
+method_of_application,Disposal,16
+method_of_application,Storage,14
+method_of_application,Vandalism,10
+method_of_application,Baiting,4
+method_of_application,(blank),2
+method_of_application,Unknown,1
+complaint_type,GROUND,552
+complaint_type,GROUND - License,131
+complaint_type,AERIAL,70
+complaint_type,GROUND - Human Illness,53
+complaint_type,GROUND - Bee Kill,51
+complaint_type,GROUND - R of W - Utility,32
+complaint_type,VANDALISM,27
+complaint_type,DISPOSAL,22
+complaint_type,SPILL,20
+complaint_type,RESIDUE,18
+complaint_type,DEALER - Sale,16
+complaint_type,GROUND - R of W - Road,15
+complaint_type,GROUND - WP,12
+complaint_type,GROUND - Fish Kill,11
+complaint_type,AERIAL - Human Contact,10
+complaint_type,SALE,6
+complaint_type,N/A,5
+complaint_type,FIRE,5
+complaint_type,DEALER - Storage,4
+complaint_type,VANDALISM - Dog Kill,3
+complaint_type,SALE - Use,2
+complaint_type,AERIAL - Bee kill,2
+complaint_type,GROUND - R of W - RR,2
+complaint_type,AERIAL - Bee Kill,1
+complaint_type,Ground - License,1
+complaint_type,AERIAL - Fish Kill,1
+complaint_type,DEALER - License,1
+complaint_type,GROUND-Crab Kill,1
+complaint_type,AERIAL - License,1
+complaint_type,Storage,1
+complaint_type,DEALER,1
+complaint_type,GROUND - Bird Kill,1
+complaint_type,GROUND - R of W,1
+ag_non_ag,Non-Ag,656
+ag_non_ag,Ag,343
+ag_non_ag,(blank),78
+ag_non_ag,N/A,1
+ag_non_ag,Dealer (DLR),1
+use_site,(blank),367
+use_site,DOW,220
+use_site,FRM,187
+use_site,LWC,139
+use_site,ROW,54
+use_site,N/A,21
+use_site,OTH,17
+use_site,GFC,14
+use_site,DLR,11
+use_site,MUN,10
+use_site,FOR,8
+use_site,SCH,7
+use_site,GNH,6
+use_site,NUR,4
+use_site,MKP,3
+use_site,PRK,3
+use_site,UNK,2
+use_site,Lawn,1
+use_site,GRH,1
+use_site,"FRM, MKP",1
+use_site,HOS,1
+use_site,unknown,1
+use_site,"GFC, FRM",1
+investigation_type,UNG,523
+investigation_type,(blank),277
+investigation_type,UAG,270
+investigation_type,DLR,5
+investigation_type,MKP,3
+investigation_type,N/A,1
+reason,FC,725
+reason,(blank),276
+reason,NS,72
+reason,FCA,4
+reason,DLR,1
+reason,N/A,1
