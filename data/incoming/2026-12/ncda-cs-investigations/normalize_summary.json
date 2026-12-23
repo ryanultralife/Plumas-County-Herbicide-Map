@@ -1,0 +1,29 @@
+{
+  "source_file": "IRtbl2020toPresentClosed.xlsx",
+  "source_sha256": "851fd4ef4055582ac0b591b32b16e56c40a136846ee5d44058e400a934e86f81",
+  "source_bytes": 543441,
+  "sheet": "Irtbl",
+  "total_cases": 1079,
+  "investigations": 437,
+  "citizen_inquiries": 642,
+  "herbicide_mentioning_cases": 411,
+  "cases_with_samples": 236,
+  "cases_with_civil_penalty": 151,
+  "civil_penalty_usd_total": 203704.0,
+  "distinct_counties_normalized": 107,
+  "date_year_fallbacks_to_irnumber": 4,
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "mappable_rows": 0,
+  "staged_rows": 0,
+  "status": "document_only_not_mappable",
+  "reason_not_mappable": "Enforcement investigation and citizen inquiry case log; contains no pesticide application quantities (lbs, gallons, or acres), no application coordinates or sections, and includes unsubstantiated complaints, no-detects, withdrawals, licensing, storage, and disposal cases. Only PII-free aggregate counts are committed."
+}
