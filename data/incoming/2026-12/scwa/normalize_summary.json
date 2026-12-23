@@ -1,0 +1,24 @@
+{
+ "source_sha256": {
+  "2020 SCWA No Use Letter.pdf": "ff20c8173ffa38db11c73cfb1de15b78160ccf3094219e4d43c690a4a8f6be83",
+  "2021 SCWA No Use Letter.pdf": "581e27d470da5982e286c61eaf007751e530dd936eb318dec1c2980a9ff0c97e",
+  "2022 SCWA Annual Report.pdf": "fc79f55fc69e54be375e4121ee9a55aef125041f9f180b3180c87a21f82d7a63",
+  "2023 Solano County WA Annual Report.pdf": "d46db3f41ab9e51653bfd3044fdc42a8d55c4c62c77313d7aa070724adf7e54d",
+  "2024 Solano County WA - Annual Report.pdf": "558782186b089293335a4147b95ed9530b479a8984e5f41a178dea937e0358e0",
+  "2025 Solano County WA - Annual Report.pdf": "5adc796bbe27a50d9134c15884e49cffee1dde55a618439f9a4eb95379bf8c09"
+ },
+ "reports": 6,
+ "no_use_years": [
+  2020,
+  2021
+ ],
+ "monitored_treatments": 4,
+ "monitoring_samples": 20,
+ "samples_by_year": {
+  "2022": 5,
+  "2023": 5,
+  "2024": 5,
+  "2025": 5
+ },
+ "loaded_rows": 0
+}
