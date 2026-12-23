@@ -1,0 +1,68 @@
+work_order,status,facility_code,season_label,account,facility,reason,requested_date,last_pm_date,target_date,labor_first_date,labor_last_date,labor_days,labor_entries,labor_reg_hours,labor_ot_hours,source_file
+9800,Closed,CP,Veg,CP-CIVL-RMNT,Colgate Plant,PM-6-Month Colgate Facilities Vegetation Management,2022-03-16,2022-05-10,2022-05-16,2022-05-19,2022-05-19,1,1,40.0,0.0,CP Veg 05.22.HTM
+11274,Closed,CP,Veg,CP-CIVL-RMNT,Colgate Plant,PM-6-Month Colgate Facilities Vegetation Management,2022-09-16,2022-08-25,2022-11-15,2022-12-19,2022-12-19,1,1,20.0,0.0,CP Veg 11.22.HTM
+12680,Closed,CP,Veg,CP-CIVL-RMNT,Colgate Plant,PM-6-Month Colgate Facilities Vegetation Management,2023-03-16,2023-04-25,2023-05-15,2023-05-22,2023-05-22,1,1,40.0,0.0,CP Veg 05.23.HTM
+13959,Closed,CP,Veg,CP-CIVL-RMNT,Colgate Plant,PM-6-Month Colgate Facilities Vegetation Management,2023-09-16,2023-09-27,2023-11-15,2023-10-13,2023-10-13,1,1,47.0,0.0,CP Veg 11.23.HTM
+15100,Closed,CP,Veg,CP-CIVL-RMNT,Colgate Plant,PM-6-Month Colgate Facilities Vegetation Management,2024-03-16,2024-04-09,2024-05-15,2024-04-20,2024-05-29,2,3,95.0,10.0,CP Veg 05.24.HTM
+16280,Closed,CP,Veg,CP-CIVL-RMNT,Colgate Plant,PM-6-Month Colgate Facilities Vegetation Management,2024-09-16,2024-06-17,2024-11-18,2024-10-07,2024-10-07,1,1,8.0,4.0,CP Veg 11.24.HTM
+17415,Closed,CP,Veg,CP-CIVL-RMNT,Colgate Plant,PM-6-Month Colgate Facilities Vegetation Management,2025-03-16,2025-05-15,2025-05-15,2025-04-16,2025-05-08,7,7,50.5,0.0,CP Veg 05.25.HTM
+18566,Closed,CP,Veg,CP-CIVL-RMNT,Colgate Plant,PM-6-Month Colgate Facilities Vegetation Management,2025-09-16,2025-10-10,2025-11-17,2025-09-24,2025-10-08,4,5,30.0,7.0,CP Veg 11.25.HTM
+19768,Closed,CP,Veg,CP-CIVL-RMNT,Colgate Plant,PM-6-Month Colgate Facilities Vegetation Management,2026-03-16,2026-01-08,2026-05-18,2026-03-25,2026-04-28,4,4,26.5,0.0,CP Veg 05.26.HTM
+9802,Closed,LC,Veg,WA-LOGC-RMNT,Log Cabin,PM-6-Month Log Cabin Vegetation Management,2022-03-16,2022-05-12,2022-05-16,2022-05-19,2022-05-19,1,1,1.0,0.0,LC Veg 05.22.HTM
+11276,Closed,LC,Veg,WA-LOGC-RMNT,Log Cabin,PM-6-Month Log Cabin Vegetation Management,2022-09-16,2022-05-19,2022-11-15,2023-01-04,2023-01-04,1,1,2.0,0.0,LC Veg 11.22.HTM
+12682,Closed,LC,Veg,WA-LOGC-RMNT,Log Cabin,PM-6-Month Log Cabin Vegetation Management,2023-03-16,2023-01-10,2023-05-15,2023-05-02,2023-05-02,1,1,10.0,0.0,LC Veg 05.23.HTM
+13961,Closed,LC,Veg,WA-LOGC-RMNT,Log Cabin,PM-6-Month Log Cabin Vegetation Management,2023-09-16,2023-05-02,2023-11-15,2023-10-30,2023-10-30,1,1,3.0,0.0,LC Veg 11.23.HTM
+15102,Closed,LC,Veg,WA-LOGC-RMNT,Log Cabin,PM-6-Month Log Cabin Vegetation Management,2024-03-16,2023-10-30,2024-05-15,2024-05-29,2024-05-29,1,1,10.0,0.0,LC Veg 05.24.HTM
+16282,Closed,LC,Veg,WA-LOGC-RMNT,Log Cabin,PM-6-Month Log Cabin Vegetation Management,2024-09-16,2024-05-29,2024-11-18,2024-10-30,2024-10-30,1,1,6.0,0.0,LC Veg 11.24.HTM
+17417,Closed,LC,Veg,WA-LOGC-RMNT,Log Cabin,PM-6-Month Log Cabin Vegetation Management,2025-03-16,2024-10-30,2025-05-15,2025-05-27,2025-05-27,1,2,10.0,0.0,LC Veg 05.25.HTM
+18568,Closed,LC,Veg,WA-LOGC-RMNT,Log Cabin,PM-6-Month Log Cabin Vegetation Management,2025-09-16,2025-05-27,2025-11-17,2025-11-11,2025-11-11,1,2,0.0,9.0,LC Veg 11.25.HTM
+19770,Closed,LC,Veg,WA-LOGC-RMNT,Log Cabin,PM-6-Month Log Cabin Vegetation Management,2026-03-16,2025-11-11,2026-05-18,2026-05-06,2026-05-21,4,7,55.0,0.0,LC Veg 05.26.HTM
+8448,Canceled (Incomplete),LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2021-09-29,2022-10-14,2021-11-15,,,0,0,0,0,LF Veg 11.21.HTM
+9798,Closed,LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2022-03-16,2022-10-14,2022-05-16,2022-04-27,2022-04-27,1,1,4.0,0.0,LF Veg 05.22.HTM
+11272,Closed,LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2022-09-16,2022-10-14,2022-11-15,2022-11-28,2022-11-28,1,1,6.0,0.0,LF Veg 11.22.HTM
+12678,Closed,LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2023-03-16,2022-12-19,2023-05-15,2023-05-02,2023-05-02,1,1,10.0,0.0,LF Veg 05.23.HTM
+13957,Closed,LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2023-09-16,2023-05-02,2023-11-15,2023-11-01,2023-11-01,1,1,6.0,0.0,LF Veg 11.23.HTM
+15098,Closed,LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2024-03-16,2023-11-01,2024-05-15,2024-05-16,2024-05-16,1,2,34.0,0.0,LF Veg 05.24.HTM
+16278,Closed,LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2024-09-16,2024-05-29,2024-11-18,2025-01-07,2025-01-07,1,1,20.0,0.0,LF Veg 11.24.HTM
+17413,Closed,LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2025-03-16,2025-01-07,2025-05-15,2025-05-02,2025-06-04,2,3,17.0,0.0,LF Veg 05.25.HTM
+18564,Closed,LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2025-09-16,2025-06-04,2025-11-17,2025-10-09,2025-10-10,2,2,9.5,0.0,LF Veg 11.25.HTM
+19766,Closed,LF,Veg,RC-RECR-RMNT,Lake Francis,PM-6-Month Lake Francis Vegetation Management,2026-03-16,2025-10-10,2026-05-18,2026-05-12,2026-05-12,1,2,8.0,0.0,LF Veg 05.26.HTM
+8447,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2021-09-29,,2021-11-15,2021-12-08,2021-12-08,1,1,4.0,0.0,N1 Veg 11.21.HTM
+9797,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2022-03-16,2021-12-08,2022-05-16,2022-05-17,2022-05-17,1,1,10.0,0.0,N1 Veg 05.22.HTM
+11271,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2022-09-16,2022-05-17,2022-11-15,2022-11-28,2022-11-28,1,1,2.0,0.0,N1 Veg 11.22.HTM
+12677,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2023-03-16,2022-11-28,2023-05-15,2023-05-02,2023-05-02,1,1,10.0,0.0,N1 Veg 05.23.HTM
+13956,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2023-09-16,2023-05-22,2023-11-15,2023-11-01,2023-11-01,1,3,20.0,0.0,N1 Veg 11.23.HTM
+15097,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2024-03-16,2023-11-01,2024-05-15,2024-04-14,2024-04-14,1,1,5.0,0.0,N1 Veg 05.24.HTM
+16277,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2024-09-16,2024-04-25,2024-11-18,2024-10-28,2024-10-28,1,2,20.0,0.0,N1 Veg 11.24.HTM
+17412,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2025-03-16,2024-10-28,2025-05-15,2025-05-01,2025-05-27,2,4,15.0,0.0,N1 Veg 05.25.HTM
+18563,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2025-09-16,2025-05-27,2025-11-17,2025-11-01,2025-11-03,2,3,16.0,6.0,N1 Veg 11.25.HTM
+19765,Closed,N1,Veg,N1-CIVL-RMNT,Narrows 1,PM-6-Month N1 Vegetation Management,2026-03-16,2025-11-03,2026-05-18,2026-04-14,2026-04-15,2,3,17.0,0.0,N1 Veg 05.26.HTM
+8445,Closed,N2,Veg,N2-CIVL-RMNT,Narrows 2,PM-6-Month N2 Vegetation Management,2021-09-29,2021-03-04,2021-11-15,2021-12-08,2021-12-08,1,1,10.0,0.0,N2 Veg 11.21.HTM
+9795,Closed,N2,Veg,N2-CIVL-RMNT,Narrows 2,PM-6-Month N2 Vegetation Management,2022-03-16,2021-12-08,2022-05-16,2022-04-27,2022-04-27,1,1,10.0,0.0,N2 Veg 05.22.HTM
+11269,Closed,N2,Veg,N2-CIVL-RMNT,Narrows 2,PM-6-Month N2 Vegetation Management,2022-09-16,2022-06-02,2022-11-15,2022-11-17,2022-11-17,1,1,4.0,0.0,N2 Veg 11.22.HTM
+13954,Closed,N2,Veg,N2-CIVL-RMNT,Narrows 2,PM-6-Month N2 Vegetation Management,2023-09-16,2023-04-26,2023-11-15,2023-10-12,2023-10-30,2,2,20.0,0.0,N2 Veg 11.23.HTM
+15095,Closed,N2,Veg,N2-CIVL-RMNT,Narrows 2,PM-6-Month N2 Vegetation Management,2024-03-16,2023-10-30,2024-05-15,2024-04-20,2024-04-20,1,1,31.0,3.5,N2 Veg 05.24.HTM
+16275,Closed,N2,Veg,N2-CIVL-RMNT,Narrows 2,PM-6-Month N2 Vegetation Management,2024-09-16,2024-04-20,2024-11-18,2024-10-30,2024-10-30,1,1,6.0,0.0,N2 Veg 11.24.HTM
+17410,Closed,N2,Veg,N2-CIVL-RMNT,Narrows 2,PM-6-Month N2 Vegetation Management,2025-03-16,2024-12-31,2025-05-15,2025-04-24,2025-05-13,4,5,30.0,0.0,N2 Veg 05.25.HTM
+18561,Closed,N2,Veg,N2-CIVL-RMNT,Narrows 2,PM-6-Month N2 Vegetation Management,2025-09-16,2025-05-13,2025-11-17,2025-10-30,2025-11-04,3,4,26.0,9.5,N2 Veg 11.25.HTM
+19763,Closed,N2,Veg,N2-CIVL-RMNT,Narrows 2,PM-6-Month N2 Vegetation Management,2026-03-16,2025-11-05,2026-05-18,2026-04-14,2026-04-20,4,6,34.0,0.0,N2 Veg 05.26.HTM
+8446,Canceled (Incomplete),NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-6-Month NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2021-09-29,2022-01-05,2021-11-15,,,0,0,0,0,NBB Veg 11.21.HTM
+9796,Closed,NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-6-Month NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2022-03-16,2022-06-07,2022-05-16,2022-05-17,2022-05-17,1,1,40.0,0.0,NBB Veg 05.22.HTM
+11270,Closed,NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-6-Month NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2022-09-16,2023-05-04,2022-11-15,2022-11-28,2022-11-28,1,1,40.0,0.0,NBB Veg 11.22.HTM
+12676,Closed,NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-6-Month NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2023-03-16,2023-05-04,2023-05-15,2023-05-22,2023-05-22,1,1,40.0,0.0,NBB Veg 05.23.HTM
+13955,Closed,NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-6-Month NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2023-09-16,2023-09-12,2023-11-15,2023-10-30,2023-10-30,1,1,50.0,0.0,NBB Veg 11.23.HTM
+15096,Closed,NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-3-Year NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2024-03-16,2024-01-11,2024-05-15,2024-05-29,2024-05-29,1,4,78.0,0.0,NBB Veg 05.24.HTM
+16276,Closed,NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-6-Month NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2024-09-16,2025-05-01,2024-11-18,2024-10-13,2024-10-13,1,1,62.0,18.0,NBB Veg 11.24.HTM
+17411,Closed,NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-6-Month NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2025-03-16,2025-05-01,2025-05-15,2025-04-30,2025-06-06,4,7,28.5,16.0,NBB Veg 05.25.HTM
+18562,Closed,NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-6-Month NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2025-09-16,2025-09-04,2025-11-17,2025-09-30,2025-11-15,11,13,46.0,26.5,NBB Veg 11.25.HTM
+19764,Closed,NBB,Veg,WA-BDAM-RMNT,New Bullards Bar Dam,"PM-6-Month NBB Facilities, Cottage Creek, and Oregon Peak Vegetation Management",2026-03-16,2025-12-29,2026-05-18,2026-04-23,2026-05-12,5,7,47.0,0.0,NBB Veg 05.26.HTM
+8451,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2021-09-29,2022-10-14,2021-11-15,2021-12-08,2021-12-08,1,1,1.0,0.0,OH Veg 11.21.HTM
+9801,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2022-03-16,2022-10-14,2022-05-16,2022-05-19,2022-05-19,1,1,1.0,0.0,OH Veg 05.22.HTM
+11275,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2022-09-16,2022-10-14,2022-11-15,2023-01-04,2023-01-04,1,1,2.0,0.0,OH Veg 11.22.HTM
+12681,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2023-03-16,2023-01-10,2023-05-15,2023-05-02,2023-05-02,1,2,20.0,0.0,OH Veg 05.23.HTM
+13960,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2023-09-16,2023-05-02,2023-11-15,2023-10-30,2023-10-30,1,1,4.0,0.0,OH Veg 11.23.HTM
+15101,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2024-03-16,2023-10-30,2024-05-15,2024-05-29,2024-05-29,1,1,10.0,0.0,OH Veg 05.24.HTM
+16281,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2024-09-16,2024-05-29,2024-11-18,2024-10-26,2024-10-28,2,2,0.0,16.0,OH Veg 11.24.HTM
+17416,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2025-03-16,2024-10-28,2025-05-15,2025-05-27,2025-05-27,1,2,10.0,0.0,OH Veg 05.25.HTM
+18567,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2025-09-16,2025-05-27,2025-11-17,2025-11-10,2025-11-10,1,2,11.0,0.0,OH Veg 11.25.HTM
+19769,Closed,OH,Veg,WA-OURH-RMNT,Our House,PM-6-Month Our House Vegetation Management,2026-03-16,2025-11-10,2026-05-18,2026-05-06,2026-05-06,1,1,4.0,0.0,OH Veg 05.26.HTM
