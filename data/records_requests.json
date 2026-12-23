@@ -15943,7 +15943,7 @@
       "received": null,
       "outcome": "No records: OWRD confirmed it is not the custodian of herbicide or water-quality records and referred us to Oregon DEQ.",
       "effect": null,
-      "notes": "[2026-12-22-batch] Sent via email under Oregon Public Records Law (ORS 192.311–192.478). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.oregon.gov/owrd/aboutus/pages/public-records-request.aspx. [sweep 2026-12-23 afternoon] 2026-12-23 (12:17 PM PT sweep): Oregon Water Resources Department confirmed it is not the custodian of herbicide/water-quality records and referred us to Oregon DEQ. Thank-you sent. Status sent -> refused. [referrals 2026-12-23] The referred agency, Oregon Department of Environmental Quality, was already asked: or-deq-herbicide-records was sent by email on 2026-12-22 to the DEQ public records mailbox and is awaiting a reply. No duplicate request to Oregon DEQ was drafted. Status unchanged."
+      "notes": "[2026-12-22-batch] Sent via email under Oregon Public Records Law (ORS 192.311–192.478). Scope: herbicide/pesticide application logs, permits/monitoring, IPM policy, and contracts, 2020-present; electronic format requested with fee-waiver request and $25 advance notice. Official contact page: https://www.oregon.gov/owrd/aboutus/pages/public-records-request.aspx. [sweep 2026-12-23 afternoon] 2026-12-23 (12:17 PM PT sweep): Oregon Water Resources Department confirmed it is not the custodian of herbicide/water-quality records and referred us to Oregon DEQ. Thank-you sent. Status sent -> refused. [referrals 2026-12-23] The referred agency, Oregon Department of Environmental Quality, was already asked: or-deq-herbicide-records was sent by email on 2026-12-22 to the DEQ public records mailbox and is awaiting a reply. No duplicate request to Oregon DEQ was drafted. Status unchanged. [oha-dwp 2026-12-23] The OHA Drinking Water Program, also suggested by OWRD, is staged as or-oha-drinking-water-herbicide (unsent Gmail draft, not sent). Status unchanged."
     },
     {
       "id": "or-oprd-parks-herbicide",
@@ -17218,6 +17218,20 @@
       "outcome": null,
       "effect": null,
       "notes": "[gaps 2026-12-23] New PA public records request drafted, not sent. Unsent Gmail draft ID: r-283889689269533820 (Label_2 / Records Requests). Official channel: email to the Open Records Office mailbox named on https://www.puc.pa.gov/filing-resources/issues-laws-regulations/right-to-know-policies-and-procedures/. The Office of Open Records request form is optional. The policy asks for the requester's name and address for the response: requester details given. Copy: records-requests/outbox/2026-12-23-gaps/06-pa-puc-utility-row-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a45455ed6a398); labeled Records Requests. Requester name and mailing address were included in the email (requester details given), as the PA Right-to-Know policy asks. Status drafted -> sent."
+    },
+    {
+      "id": "or-oha-drinking-water-herbicide",
+      "agency": "Oregon Health Authority (OHA), Public Records Team (Drinking Water Services)",
+      "county": "Statewide, OR",
+      "program": "Pesticide and herbicide detection and monitoring results for public drinking water systems, pesticide/herbicide monitoring schedules and assessments, applications by or reported to the program, and related correspondence or investigations, 2020-present",
+      "channel": "Email (OHA Public Records Team)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[oha-dwp 2026-12-23] New OR public records request drafted, not sent. Follow-up to the Oregon Water Resources Department referral: on 2026-12-23 OWRD said it is not the custodian of herbicide or water-quality records and suggested Oregon DEQ or the OHA Drinking Water Program (see or-owrd-herbicide-records). Oregon DEQ was already asked on 2026-12-22 (or-deq-herbicide-records). Unsent Gmail draft ID: r6675283434993582417 (Label_2 / Records Requests). Official channel: email to the generic OHA public records mailbox listed on the OHA Public Records Request page (https://www.oregon.gov/oha/ERD/Pages/Records.aspx). OHA policy OHA-010-010, Public Record Requests and Fees, linked from that page, says records may be requested by submitting a request to the OHA public records mailbox. The page also offers an online request form, which is not used. The policy asks for requester contact information: requester details given. The odhsoha.oregon.gov domain has working MX records (checked 2026-12-23 via DNS-over-HTTPS). Copy: records-requests/outbox/2026-12-23-oha-dwp/01-or-oha-drinking-water-herbicide.txt. Law cited: Oregon Public Records Law (ORS 192.311 to 192.478). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up to OHA. Scope: pesticide and herbicide detection and monitoring results for public drinking water systems, monitoring schedules and assessments, pesticide or herbicide applications by or reported to the program, and related correspondence, complaints or investigations, 2020-present. Electronic CSV, Excel, database extracts or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees are incurred."
     }
   ]
 }
