@@ -1,0 +1,15 @@
+layer,geometry,source_file_label,month_label,features,swath_union_acres_derived,track_length_km,rep_lat,rep_lon,county
+0,spray track lines,(no source file recorded),August,5,,90.07,33.5841,-87.20055,Walker
+1,spray swath polygons,(no source file recorded),August,1206,38.19,,33.64807,-87.21352,Walker
+0,spray track lines,37 Track no. 1 edit.kml,June,1,,8.75,33.64196,-87.21304,Walker
+0,spray track lines,37 Track no. 1.kml,June,3,,32.66,33.5703,-87.20073,Walker
+0,spray track lines,37 Track no. 2.kml,June,2,,4.09,33.56063,-87.19146,Walker
+0,spray track lines,37 Track no. 3.kml,June,1,,7.14,33.57205,-87.18782,Jefferson
+0,spray track lines,37 Track no. 4.kml,June,1,,6.58,33.55326,-87.1854,Jefferson
+0,spray track lines,37 Tracks 1.kml/Tracks,June,1,,9.4,33.60634,-87.23143,Walker
+0,spray track lines,37 Tracks 2.kml/Tracks,June,1,,4.96,33.57981,-87.20169,Jefferson
+1,spray swath polygons,Document/file19b537ec077,June,399,11.39,,33.56423,-87.17977,Jefferson
+1,spray swath polygons,Document/file19b543f8abb1,June,384,10.07,,33.62321,-87.2415,Walker
+1,spray swath polygons,Document/file19b54924a952,June,365,6.97,,33.64808,-87.21366,Walker
+1,spray swath polygons,Document/file19b55e914cb5,June,400,11.1,,33.59096,-87.21826,Walker
+1,spray swath polygons,Document/filec0c5fa1a278,June,277,7.9,,33.5365,-87.23655,Jefferson
