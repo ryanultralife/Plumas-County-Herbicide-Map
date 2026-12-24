@@ -1,0 +1,13 @@
+substation_name,report_alias,lat,lon,loc_quality,source
+Airport-Redding Substation,Airport Sub,40.518383,-122.315655,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+Beltline Substation,Beltline and Oasis,40.633632,-122.392096,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+Canby Substation,Canby Sub,40.575745,-122.353792,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+College View Substation,College View,40.617576,-122.323538,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+East Redding Substation,East Redding,40.569925,-122.314334,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+Eureka Way Substation,Eureka Way,40.583904,-122.437518,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+Moore Substation,Moore Road,40.535517,-122.377088,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+Oregon Substation,Oregon Street,40.586416,-122.395366,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+Redding Power Substation,Redding Power,40.510046,-122.424455,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+Sulphur Creek Substation,Sulphur Creek,40.601877,-122.382822,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+Texas Springs Substation,Texas Springs,40.525014,-122.428875,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)
+Waldon Substation,Waldon / Calif,40.575100,-122.389553,approx-substation-centroid,Public ArcGIS Substations FeatureServer (e735ea84afed42f29f72a4601d3c7617)

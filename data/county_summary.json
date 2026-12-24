@@ -3868,8 +3868,8 @@
    "held_rows": 0
   },
   "Shasta": {
-   "rows": 57271,
-   "mapped": 25382,
+   "rows": 57517,
+   "mapped": 25628,
    "unmapped": 31889,
    "sources": [
     {
@@ -3910,6 +3910,20 @@
        "rows": 892
       }
      ]
+    },
+    {
+     "id": "cpra-redding-reu",
+     "label": "City of Redding / Redding Electric Utility (PRR-2026-732)",
+     "status": "loaded",
+     "rows": 246,
+     "mapped": 246,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-04",
+     "d1": "2026-11-01",
+     "amounts": [],
+     "acres": 0.0
     }
    ],
    "held": [],

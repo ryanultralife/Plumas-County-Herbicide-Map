@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-24",
  "statewide": {
-  "apps": 20016737,
-  "named": 15819529,
+  "apps": 20016983,
+  "named": 15819775,
   "pct": 79.0,
   "public_counties": [
    "Colusa",
@@ -334,9 +334,9 @@
    "access": "download"
   },
   "Shasta": {
-   "apps": 25930,
-   "named": 20164,
-   "pct": 77.8,
+   "apps": 26176,
+   "named": 20410,
+   "pct": 78.0,
    "region": "shasta-cascade",
    "access": "request"
   },
