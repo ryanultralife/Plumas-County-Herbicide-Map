@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-24",
+  "floor": 100,
+  "floor_note": "Current floor before the Dec 26 ramp, which starts at 150.",
+  "emails_sent": 66,
+  "portals_filed": 57,
+  "requests_total_today": 123,
+  "limit_hit": false,
+  "limit_message": "",
+  "note": "No Gmail sending-limit message was confirmed in this run. Partner outreach was already at 26 earlier on Dec 24, above the 24 floor; this run sent no partner emails."
+}
