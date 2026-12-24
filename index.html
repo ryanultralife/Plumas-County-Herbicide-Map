@@ -811,7 +811,7 @@ var CELLS_URL_PREV=SB_URL+'/rest/v1/map_agg?select=lat,lon,county,region,n,lbs,a
 var CELLS_KEY_PREV='map_agg:v20-pur2022:n,lbs,acres,c,ai,src,owners,meth';
 /* n_approx = rows in the cell whose point is only approximate (roadside work placed at the midpoint of a road stretch). Until map_agg is rebuilt with that column the request 400s and the loader falls back to the previous column set, so the map never breaks. */
 var CELLS_URL=SB_URL+'/rest/v1/map_agg?select=lat,lon,county,region,n,lbs,acres,c,ai,src,owners,meth,n_approx&order=lat.asc,lon.asc';
-var CELLS_KEY='map_agg:v23-caltrans-d12:n,lbs,acres,c,ai,src,owners,meth,n_approx';
+var CELLS_KEY='map_agg:v24-angeles-nf-facts:n,lbs,acres,c,ai,src,owners,meth,n_approx';
 var CELLS_KEY_BASE='map_agg:v13-tahoe2022:n,lbs,acres,c,ai,src,owners';
 /* Set to true in the same PR that ships the map_agg rebuild carrying n_approx. While false the loader goes straight to the previous column set, so every first visit no longer sends a request that 400s ("column map_agg.n_approx does not exist"). */
 var MAP_AGG_HAS_APPROX=true;
