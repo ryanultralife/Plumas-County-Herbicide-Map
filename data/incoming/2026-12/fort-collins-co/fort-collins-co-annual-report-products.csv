@@ -1,0 +1,147 @@
+year,area_id,product,epa_reg_no,quantity,unit,method
+2020,1,Captain XTR,67690-9,93.0,Gal,boat and backpack sprayer
+2020,1,Aquathol K,70506-176,9.0,Gal,backpack sprayer
+2020,1,Sonar One,67690-45,17,lb,shore broadcast
+2020,1,SeClear Granular,67690-72,100,lb,shore broadcast
+2020,1,Green Clean Pro,70299-15,200,lb,shore broadcast
+2020,2,Garlon 3a,62719-37,1.44,Gal,Backpack Sprayer
+2020,3,Altosid,2724-375/448,14.94,lb,Hand
+2020,3,BVA2 Larviciding Oil,70589-1,9.19,Gal,Backpack
+2020,3,Vectobac G and Gs,73049-10,"7,499.5",lb,Backpack
+2021,1,Garlon 3a,62719-37,4.73,Gal,Backpack Sprayer
+2021,1,Rodeo,62719-324,0.125,Gal,Backpack Sprayer
+2021,2,Altosid,2724-375/448,6.7,lb,Hand
+2021,2,BVA2 Larviciding Oil,70589-1,17.4,Gal,Backpack
+2021,2,Vectobac G and Gs,73049-10,"4,944.6",lb,Backpack
+2021,2,Aqua Perm-X UL 30-30,89459-76,157.0,Gal,Truck Mounted ULV
+2021,3,Captain XTR,67690-9,129.75,gal,Boat and backpack
+2021,3,Aquathol K,70506-176,13.5,gal,Boat and backpack
+2021,3,Aquathol Super K Granular,70506-191,15,lbs,shore broadcast
+2021,3,Reward,100-1091,7.25,gal,boat and backpack
+2021,3,SeClear,67690-55,127.5,gal,backpack sprayer
+2021,3,SeClear Granular,67690-72,250,lb,shore broadcast
+2021,3,Sonar One,67690-45,15,lb,shore broadcast
+2021,3,Cutrine Granular,8959-12,300,lb,shore broadcast
+2021,3,Green Clean Pro,70299-15,240,lb,shore broadcast
+2021,3,Clearcast,241-437-67690,0.19,gal,backpack sprayer
+2021,3,Stingray,279-3279-67690,0.008,gal,backpack sprayer
+2021,3,Nautique,67690-10,1.5,gal,backpack sprayer
+2021,3,Harpoon,8959-54,1.75,gal,backpack
+2022,1,Altosid,2724-375/448,1.1,lb,Hand
+2022,1,BVA2 Larviciding Oil,70589-1,13.0,Gal,Backpack
+2022,1,Vectobac G and Gs,73049-10,"7,142.9",lb,Backpack
+2022,1,Aqua Perm-X UL 30-30,89459-76,221.5,Gal,Truck Mounted ULV
+2022,2,Garlon 3a,62719-37,4.16,Gal,Backpack Sprayer
+2022,3a,Captain XTR,67690-9,7.5,Gal,backpack sprayer
+2022,3a,Cutrine Granular,8959-12,150,lb,shore broadcast
+2022,3a,Sonar One,67690-45,15,lb,shore broadcast
+2022,3a,SeClear Granular,67690-72,50,lb,shore broadcast
+2022,3b,Captain XTR,67690-9,4.5,Gal,backpack sprayer
+2022,3b,Aquathol K,70506-176,5.25,Gal,backpack sprayer
+2022,3b,SeClear Granular,67690-72,50,lb,shore broadcast
+2022,3b,Cutrine Granular,8959-12,30,lb,shore broadcast
+2022,3b,Clipper,59639-161,0.5,lb,backpack sprayer
+2022,3c,Captain XTR,67690-9,40,Gal,boat sprayer application
+2022,3c,SeClear,67690-55,65,Gal,boat sprayer application
+2022,3d,Captain XTR,67690-9,8.5,Gal,boat and backpack sprayer
+2022,3d,SeClear Granular,67690-72,75,lb,shoreline broadcast
+2022,3e,Captain XTR,67690-9,14,Gal,boat and backpack sprayer
+2022,3e,Cutrine Granular,8959-12,30,lb,shore broadcast
+2022,3f,Captain XTR,67690-9,4,Gal,backpack sprayer
+2022,3f,Aquathol K,70506-176,4.5,Gal,backpack sprayer
+2022,3f,Harpoon Granular,8959-55,40,Gal,broadcast from boat
+2022,3f,Nautique,67690-10,1.5,Gal,backpack sprayer
+2023,1,Altosid,2724-375/448,0.39,lb,Hand
+2023,1,BVA2 Larviciding Oil,70589-1,22.0,Gal,Backpack
+2023,1,Vectobac G and Gs,73049-10,"10,402.8",lb,Backpack
+2023,1,Aqua Perm-X UL 30-30,89459-76,278.5,Gal,Truck Mounted ULV
+2023,2,Cutrine Plus,67690-93,123.5,Gal,Tank sprayer from boat
+2023,2,Garlon 3a,62719-37,2.93,Gal,Backpack sprayer
+2023,2,Habitat,241-426,0.5,Gal,Backpack Sprayer
+2023,2,Milestone,62719-519,0.11,Gal,Backpack Sprayer (to water's edge only)
+2023,3a,Captain XTR,67690-9,7,Gal,backpack sprayer
+2023,3a,Cutrine Granular,8959-12,60,lb,shore broadcast
+2023,3a,Sonar One,67690-45,15,lb,shore broadcast
+2023,3a,SeClear Granular,67690-72,50,lb,shore broadcast
+2023,3b,Captain XTR,67690-9,60,Gal,boat sprayer application
+2023,3b,Aquathol K,70506-176,9,Gal,boat sprayer application
+2023,3b,Reward,100-1091,5,Gal,boat sprayer application
+2023,3b,Green Clean Pro,70299-15,50,lb,broadcast from boat
+2023,3c,Captain XTR,67690-9,5.5,Gal,boat and backpack sprayer
+2023,3c,SeClear Granular,67690-72,50,lb,shoreline broadcast
+2023,3d,Captain XTR,67690-9,10,Gal,backpack sprayer
+2023,3d,Aquathol K,70506-176,3,Gal,backpack sprayer
+2023,3d,Harpoon Granular,8959-55,80,Gal,broadcast from boat
+2023,3d,Reward,100-1091,0.5,Gal,backpack sprayer
+2023,3e,Captain XTR,67690-9,10,Gal,backpack sprayer
+2023,3e,Green Clean Pro,70299-15,150,lb,shore broadcast
+2023,3f,Captain XTR,67690-9,5,Gal,boat and backpack sprayer
+2023,3f,Cutrine Granular,8959-12,90,lb,shore broadcast
+2023,3f,SeClear,67690-55,5,Gal,backpack sprayer
+2023,3f,SeClear Granular,67690-72,50,lb,shore broadcast
+2023,3g,Captain XTR,67690-9,6,Gal,boat sprayer application
+2023,3h,Captain XTR,67690-9,30,Gal,boat sprayer application
+2023,3h,SeClear,67690-55,70,Gal,boat sprayer application
+2023,3i,Captain XTR,67690-9,5.5,Gal,backpack sprayer
+2023,3i,Aquathol K,70506-176,3,Gal,backpack sprayer
+2023,3i,SeClear Granular,67690-72,100,lb,shore broadcast
+2023,3i,Cutrine Granular,8959-12,30,lb,shore broadcast
+2023,3i,Reward,100-1091,0.25,Gal,backpack sprayer
+2023,4,Copperhead,83220-2,.46,lb,Herbicide Lance
+2023,4,Tribune,100-1390,3.55,Gal,"Backpack, boom, boomless"
+2023,4,Hardball,5905-549,3.19,Gal,"Backpack, boom, boomless"
+2023,4,Dyne Amic,,4.53,Gal,"Backpack, boom, boomless"
+2023,4,Garlon 3a,62719-37,11.75,Gal,"Backpack, boom, boomless"
+2023,4,Total Weeder64,71368-1,3.50,as printed on continuation list (Gallons or Pounds),"Backpack, boom, boomless"
+2023,4,Total Aquasweep,228-316,2.00,as printed on continuation list (Gallons or Pounds),"Backpack, boom, boomless"
+2024,1,Altosid,2724-375/448,0.41,lb,Hand
+2024,1,BVA2 Larviciding Oil,70589-1,8.3,Gal,Backpack
+2024,1,Vectobac G and Gs,73049-10,"5,992.5",lb,Backpack
+2024,2,Garlon 3A,62719-37,0.4,Gal,Backpack Sprayer
+2024,2,Rodeo,62719-327,0.125,Gal,Backpack Sprayer
+2024,2,Glystar Plus,42750-61,0.004,Gal,Backpack Sprayer (Not applied to surface water)
+2024,3a,Captain XTR,67690-9,5,Gal,backpack sprayer
+2024,3a,Cutrine Granular,8959-12,120,lb,shore broadcast
+2024,3a,SeClear,67690-55,2.5,Gal,backpack sprayer
+2024,3a,SeClear Granular,67690-72,150,lb,shore broadcast
+2024,3a,Green Clean Pro,70299-15,25,lb,shoreline broadcast
+2024,3b,Captain XTR,67690-9,4.5,Gal,backpack sprayer
+2024,3b,Aquathol K,70506-176,3.5,Gal,backpack sprayer
+2024,3b,Green Clean Pro,70299-15,50,lb,shore broadcast
+2024,3b,Cutrine Granular,8959-12,90,lb,shore broadcast
+2024,3b,Clearcast,241-437-67690,1,gals,backpack sprayer
+2024,3b,Stingray,279-3279-67690,0.14,gals (18oz),backpack sprayer
+2024,3c,Captain XTR,67690-9,31,Gal,boat sprayer application
+2024,3c,Aquathol K,70506-176,18.5,Gal,boat sprayer application
+2024,3c,Reward,100-1091,3,Gal,boat sprayer application
+2024,3d,Captain XTR,67690-9,49.5,Gal,boat sprayer application
+2024,3d,Aquathol K,70506-176,5,Gal,boat sprayer application
+2024,3d,Cutrine Granular,67690-94,270,lb,boat broadcast application
+2024,3d,Clearcast,241-437-67690,0.75,Gal,boat sprayer application
+2024,3d,Stingray,279-3279-67690,0.06,Gal,boat sprayer application
+2024,3e,Captain XTR,67690-9,4,Gal,boat and backpack sprayer
+2024,3e,SeClear Granular,67690-72,50,lb,shoreline broadcast
+2024,3e,Green Clean Pro,70299-15,50,lb,shoreline broadcast
+2024,3f,Captain XTR,67690-9,11.5,Gal,boat and backpack sprayer
+2024,3f,Cutrine Granular,8959-12,90,lb,shore broadcast
+2024,3g,Green Clean Pro,70299-15,50,lb,shore broadcast
+2024,3h,Captain XTR,67690-9,8.75,Gal,backpack sprayer
+2024,3h,Aquathol K,70506-176,1,Gal,backpack sprayer
+2024,3h,Harpoon Granular,8959-55,120,lb,broadcast from boat
+2024,3h,Reward,100-1091,0.5,Gal,backpack sprayer
+2024,3h,Harpoon,67690-99,1.5,Gal,backpack sprayer
+2024,3i,Captain XTR,67690-9,19,Gal,boat sprayer application
+2024,3i,Aquathol K,70506-176,7,Gal,boat sprayer application
+2024,3i,Reward,100-1091,1.75,Gal,boat sprayer application
+2024,3i,Cutrine Granular,67690-94,120,lb,boat broadcast application
+2024,4,Aquasweep,EPA#228-316,10.69,Gal,"Backpack, boom, boomless"
+2024,4,Escort,EPA3432-1549,1.375,lb,"Backpack, boom, boomless"
+2024,4,Open Sight,EPA#62719-597,5.625,lb,"Backpack, boom, boomless"
+2024,4,Overdrive,EPA#7969-150,9.625,lb,"Backpack, boom, boomless"
+2024,4,Quinstar 4l,EPA#42750-MO-001,3.44,Gal,"Backpack, boom, boomless"
+2024,4,Vista,EPA#62719-586,1.6,gal,"Backpack, boom, boomless"
+2024,4,Dyne amic,,22,gal,"Backpack, boom, boomless"
+2025,1,Altosid,2724-375/448,0.45,lb,Hand
+2025,1,BVA2 Larviciding Oil,70589-1,50.2,Gal,Backpack
+2025,1,Vectobac G and Gs,73049-10,"3,789.7",lb,Backpack
+2025,1,Aqua PermX 30-30,89459-76,302.5,Gal,Truck ULV
