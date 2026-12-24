@@ -17940,12 +17940,12 @@
       "program": "Pesticide application records, monthly PURs, IPM policy, contracts (2020-present) and written PCA recommendations (2025-12-24 to present) on City property, including streets, parks, water and utility facilities, and City-operated golf courses",
       "channel": "MyCustHelp portal",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[ca-cities-wave-4 2026-12-24] New CPRA request drafted, not submitted. Official channel: MyCustHelp portal (https://comptonca.mycusthelp.com/WEBAPP/_rs/supporthome.aspx). The City of Compton Public Records Request page (https://www.comptoncity.org/departments/city-clerk/public-records-request) redirects to the City's MyCustHelp Public Records Center. Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-morning/09-city-of-compton-pca-portal.txt. No earlier request to this City was found in this tracker, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Los Angeles County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-morning/README.md. [portal 2026-12-24] Not submitted through the portal: the City's MyCustHelp portal would not complete submission and returned no reference number, although the portal account exists. The same request text, with a line noting that the portal would not complete submission, was prepared as an email to the City Clerk's Office public email address listed on the Office of the City Clerk page (https://www.comptoncity.org/departments/city-clerk). Email draft prepared, not sent. Status stays drafted."
+      "notes": "[ca-cities-wave-4 2026-12-24] New CPRA request drafted, not submitted. Official channel: MyCustHelp portal (https://comptonca.mycusthelp.com/WEBAPP/_rs/supporthome.aspx). The City of Compton Public Records Request page (https://www.comptoncity.org/departments/city-clerk/public-records-request) redirects to the City's MyCustHelp Public Records Center. Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-morning/09-city-of-compton-pca-portal.txt. No earlier request to this City was found in this tracker, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Los Angeles County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-morning/README.md. [portal 2026-12-24] Not submitted through the portal: the City's MyCustHelp portal would not complete submission and returned no reference number, although the portal account exists. The same request text, with a line noting that the portal would not complete submission, was prepared as an email to the City Clerk's Office public email address listed on the Office of the City Clerk page (https://www.comptoncity.org/departments/city-clerk). Email draft prepared, not sent. Status stays drafted. [sent 2026-12-24] Sent by email to the City Clerk's Office about 9:58 AM PT on 2026-12-24 because the portal failed; verified in the spraymapca Sent folder. Status drafted -> sent."
     },
     {
       "id": "city-of-rialto-pca",
@@ -17973,7 +17973,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[ca-cities-wave-4 2026-12-24] New CPRA request drafted, not submitted. Official channel: JustFOIA portal (https://norwalkca.justfoia.com/publicportal/home/newrequest). The City of Norwalk Public Records page (https://norwalkca.gov/departments_services/city_clerk/public_records.php) says records requests may be made using the City's online Public Records Request program, linked to the JustFOIA new request page, or by visiting the department. The records email on that page is listed for questions or help with the online form, so the portal is used. Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-morning/11-city-of-norwalk-pca-portal.txt. No earlier request to this City was found in this tracker, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Los Angeles County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-morning/README.md. [portal 2026-12-24] Submitted through the City's JustFOIA portal on 2026-12-24 from a portal account. Reference number PRR-2026-626. A duplicate submission, PRR-2026-627, was filed the same day by mistake; a note asking the City to close the duplicate and keep PRR-2026-626 has been drafted, not sent. Status drafted -> sent."
+      "notes": "[ca-cities-wave-4 2026-12-24] New CPRA request drafted, not submitted. Official channel: JustFOIA portal (https://norwalkca.justfoia.com/publicportal/home/newrequest). The City of Norwalk Public Records page (https://norwalkca.gov/departments_services/city_clerk/public_records.php) says records requests may be made using the City's online Public Records Request program, linked to the JustFOIA new request page, or by visiting the department. The records email on that page is listed for questions or help with the online form, so the portal is used. Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-morning/11-city-of-norwalk-pca-portal.txt. No earlier request to this City was found in this tracker, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Los Angeles County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-morning/README.md. [portal 2026-12-24] Submitted through the City's JustFOIA portal on 2026-12-24 from a portal account. Reference number PRR-2026-626. A duplicate submission, PRR-2026-627, was filed the same day by mistake; a note asking the City to close the duplicate and keep PRR-2026-626 has been sent 2026-12-24. Status drafted -> sent. [sent check 2026-12-24] The duplicate-closure note was sent about 9:58 AM PT on 2026-12-24 as a reply to the JustFOIA confirmation's Reply-To address; verified in the spraymapca Sent folder."
     },
     {
       "id": "city-of-south-gate-pca",
@@ -18001,7 +18001,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[ca-cities-wave-4 2026-12-24] New CPRA request drafted, not submitted. Official channel: JustFOIA portal (https://westminsterca.justfoia.com/publicportal/home/newrequest). The City of Westminster Public Records Requests page (https://www.westminster-ca.gov/departments/city-clerk/public-records-requests) answers \"How do I request copies of the City's Public Records?\" with a link to the City's JustFOIA new request form. Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-morning/13-city-of-westminster-pca-portal.txt. No earlier request to this City was found in this tracker, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Orange County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-morning/README.md. [portal 2026-12-24] Submitted through the City's JustFOIA portal on 2026-12-24 from a portal account. Reference number PRR-2026-935. A duplicate submission, PRR-2026-936, was filed the same day by mistake; a note asking the City to close the duplicate and keep PRR-2026-935 has been drafted, not sent. Status drafted -> sent."
+      "notes": "[ca-cities-wave-4 2026-12-24] New CPRA request drafted, not submitted. Official channel: JustFOIA portal (https://westminsterca.justfoia.com/publicportal/home/newrequest). The City of Westminster Public Records Requests page (https://www.westminster-ca.gov/departments/city-clerk/public-records-requests) answers \"How do I request copies of the City's Public Records?\" with a link to the City's JustFOIA new request form. Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-morning/13-city-of-westminster-pca-portal.txt. No earlier request to this City was found in this tracker, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Orange County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-morning/README.md. [portal 2026-12-24] Submitted through the City's JustFOIA portal on 2026-12-24 from a portal account. Reference number PRR-2026-935. A duplicate submission, PRR-2026-936, was filed the same day by mistake; a note asking the City to close the duplicate and keep PRR-2026-935 has been sent 2026-12-24. Status drafted -> sent. [sent check 2026-12-24] The duplicate-closure note was sent about 9:58 AM PT on 2026-12-24 as a reply to the JustFOIA confirmation's Reply-To address; verified in the spraymapca Sent folder."
     },
     {
       "id": "city-of-indio-pca",
@@ -18464,6 +18464,118 @@
       "outcome": null,
       "effect": null,
       "notes": "[aoi 2026-12-24] Skipped, not prepared: Lawrence Public Schools is a school district, and school districts are drafted only when their records office takes email. The district Records Requests page (https://www.usd497.org/parents-and-students/contact-or-request/records-requests) says written requests go to the custodian of the record and offers a form with a signature line, but publishes no records office email for requests. No letter, draft or portal text prepared. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Batch notes: records-requests/outbox/2026-12-24-aoi-mi-ks-vt-ct/README.md."
+    },
+    {
+      "id": "ks-usace-kansas-city-district-aquatic-herbicide",
+      "agency": "U.S. Army Corps of Engineers, Kansas City District (CENWK), FOIA Office",
+      "county": "Multi-County (Kansas reservoirs and lakes, KS)",
+      "program": "Aquatic herbicide and pesticide application records, vegetation-management records, NPDES pesticide general permit records, IPM plans, contracts and GIS for District reservoirs and lakes, 2020-present",
+      "channel": "Email (USACE Kansas City District FOIA Office)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[ks-gaps 2026-12-24] New FOIA request drafted, not sent. Gap source: PR #314 found no public USACE Kansas reservoir aquatic herbicide records and named USACE Kansas City District aquatic herbicide and vegetation treatment records as a request candidate. Unsent Gmail draft saved in the spraymapca mailbox (Label_2 / Records Requests). Official channel: Email (foia-nwk@usace.army.mil), verified on https://www.usace.army.mil/FOIA/Offices.aspx and the District FOIA page (https://www.nwk.usace.army.mil/About/Offices/Office-of-Counsel/Freedom-of-Information-Act). Copy: records-requests/outbox/2026-12-24-ks-gaps/01-ks-usace-kansas-city-district-aquatic-herbicide.txt. Law cited: federal Freedom of Information Act (5 U.S.C. § 552). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Scope: aquatic herbicide and pesticide application records at District reservoirs and lakes, January 1, 2020 to present, including products, amounts, dates, locations or GIS, applicator and contract records, and NPDES pesticide general permit records. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-24-ks-gaps/README.md."
+    },
+    {
+      "id": "ks-shawnee-county-weed-herbicide",
+      "agency": "Shawnee County (KS), County Clerk's Office (Freedom of Information Officer), for the Weed Department",
+      "county": "Shawnee County, KS",
+      "program": "Noxious weed and roadside herbicide spray logs, application records, noxious weed reports, policies, contracts and GIS or maps of treated areas, 2020-present",
+      "channel": "Email (Shawnee County Clerk's Office)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[ks-gaps 2026-12-24] New KS KORA request drafted, not sent. Unsent Gmail draft saved in the spraymapca mailbox (Label_2 / Records Requests). Official channel: email to the County Clerk's Office, the County Freedom of Information Officer (https://www.snco.gov/clerk/). The Clerk's open records form has a signature line but is not stated to be required, so it is not used. Copy: records-requests/outbox/2026-12-24-ks-gaps/02-ks-shawnee-county-weed-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Scope: Shawnee County noxious weed and roadside spraying, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-24-ks-gaps/README.md."
+    },
+    {
+      "id": "ks-riley-county-weed-herbicide",
+      "agency": "Riley County (KS), Noxious Weed/Hazardous Waste Department",
+      "county": "Riley County, KS",
+      "program": "Noxious weed and roadside herbicide spray logs, application records, noxious weed reports, policies, contracts and GIS or maps of treated areas, 2020-present",
+      "channel": "Email (Riley County Weed Department)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[ks-gaps 2026-12-24] New KS KORA request drafted, not sent. Unsent Gmail draft saved in the spraymapca mailbox (Label_2 / Records Requests). Official channel: email to the Riley County Weed Department contact listed by the County Weed Directors Association of Kansas (http://www.cwdak.org/countyweed/northeast/index.htm); individual staff address used only as the Gmail draft recipient and not reproduced here. The County site offers only contact forms, and the Clerk contact form is protected by reCAPTCHA, so the forms are not used. Copy: records-requests/outbox/2026-12-24-ks-gaps/03-ks-riley-county-weed-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Scope: Riley County noxious weed and roadside spraying, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-24-ks-gaps/README.md."
+    },
+    {
+      "id": "ks-reno-county-weed-herbicide",
+      "agency": "Reno County (KS), Noxious Weed Division (Public Works Department)",
+      "county": "Reno County, KS",
+      "program": "Noxious weed and roadside herbicide spray logs, application records, noxious weed reports, policies, contracts and GIS or maps of treated areas, 2020-present",
+      "channel": "Email (Reno County Noxious Weed Division)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[ks-gaps 2026-12-24] New KS KORA request drafted, not sent. Unsent Gmail draft saved in the spraymapca mailbox (Label_2 / Records Requests). Official channel: email to the Reno County Public Works weed supervisor contact listed by the County Weed Directors Association of Kansas (http://www.cwdak.org/countyweed/southcentral/index.htm); individual staff address used only as the Gmail draft recipient and not reproduced here. The County site publishes no general records email. Copy: records-requests/outbox/2026-12-24-ks-gaps/04-ks-reno-county-weed-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Scope: Reno County noxious weed and roadside spraying, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-24-ks-gaps/README.md."
+    },
+    {
+      "id": "ks-leavenworth-county-weed-herbicide",
+      "agency": "Leavenworth County (KS), designated records custodians (County Administrator and County Counselor), for the Weed Department",
+      "county": "Leavenworth County, KS",
+      "program": "Noxious weed and roadside herbicide spray logs, application records, noxious weed reports, policies, contracts and GIS or maps of treated areas, 2020-present",
+      "channel": "Not prepared",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[ks-gaps 2026-12-24] Skipped, not prepared: the Leavenworth County open records policy included in the County Open Records Request form (https://www.leavenworthcounty.gov/Department/Clerk/Document%20Center/Open%20Records%20Request.pdf) says the estimated fee must be paid before the County processes the request or provides access to records (advance payment of fees required). No letter, draft or portal text prepared. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Batch notes: records-requests/outbox/2026-12-24-ks-gaps/README.md."
+    },
+    {
+      "id": "ks-butler-county-weed-herbicide",
+      "agency": "Butler County (KS), County Clerk (Freedom of Information Officer), for the Weed Department",
+      "county": "Butler County, KS",
+      "program": "Noxious weed and roadside herbicide spray logs, application records, noxious weed reports, policies, contracts and GIS or maps of treated areas, 2020-present",
+      "channel": "Not prepared",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[ks-gaps 2026-12-24] Skipped, not prepared: the Butler County Open Records Policy AR-16-01 (https://www.bucoks.gov/DocumentCenter/View/7) says requests for records that the custodian determines are not readily available shall be made in writing on forms designated by the County Clerk, and the County Request for Copies of Open Records form (https://bucoks.gov/DocumentCenter/View/6) includes a certificate of compliance with K.S.A. 45-220(c). The County site could not be read directly in this run because of a browser check, so these points are from search-indexed excerpts of those documents. No letter, draft or portal text prepared. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Batch notes: records-requests/outbox/2026-12-24-ks-gaps/README.md."
+    },
+    {
+      "id": "ks-saline-county-weed-herbicide",
+      "agency": "Saline County (KS), County Clerk's Office / KORA custodian, for noxious weed records",
+      "county": "Saline County, KS",
+      "program": "Noxious weed and roadside herbicide spray logs, application records, noxious weed reports, policies, contracts and GIS or maps of treated areas, 2020-present",
+      "channel": "Not prepared",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[ks-gaps 2026-12-24] Skipped, not prepared: the Saline County KORA Information page (https://www.salinecountyks.gov/kora-information) says the estimated fees must be paid before the agency processes the request or provides access to the records (advance payment of fees required). No letter, draft or portal text prepared. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Batch notes: records-requests/outbox/2026-12-24-ks-gaps/README.md."
+    },
+    {
+      "id": "ks-crawford-county-weed-herbicide",
+      "agency": "Crawford County (KS), County Clerk (Local Freedom of Information Officer), for the Weed Department",
+      "county": "Crawford County, KS",
+      "program": "Noxious weed and roadside herbicide spray logs, application records, noxious weed reports, policies, contracts and GIS or maps of treated areas, 2020-present",
+      "channel": "Not prepared",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[ks-gaps 2026-12-24] Skipped, not prepared: the Crawford County Open Records page (https://www.crawfordcountykansas.org/open-records1.html) says all open records requests shall be affirmed by the requesting party that the information will not be used for commercial purposes, and shall be hand-delivered or mailed, or submitted through the County online form. The online form (linked from that page) requires a certification, and the PDF request form (http://www.crawfordcountykansas.org/uploads/6/2/7/8/62784259/openrecordsrequest.pdf) has a certification and signature line. No letter, draft or portal text prepared. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Batch notes: records-requests/outbox/2026-12-24-ks-gaps/README.md."
     }
   ]
 }
