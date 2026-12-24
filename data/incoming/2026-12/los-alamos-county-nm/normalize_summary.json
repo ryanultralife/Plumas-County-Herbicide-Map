@@ -1,0 +1,27 @@
+{
+ "pdf_files": 9,
+ "pages": 458,
+ "zip_sha256": "07a848ac3f302787d0f89af3e6692a514cd0d8075376a12bd5beb9006553c67f",
+ "documents": 76,
+ "invoices": 73,
+ "service_ticket_invoices": 1,
+ "account_statements": 1,
+ "services_agreements": 1,
+ "invoice_billing_lines": 2757,
+ "statement_billing_lines": 89,
+ "statement_lines_repeating_invoice": 0,
+ "billing_lines_by_description": {
+  "Pest - Monthly Service": 2699,
+  "PestFree365+ Maintenance": 76,
+  "Pest Control Maintenance": 55,
+  "Resale Items": 7,
+  "Pest Service Corrective": 4,
+  "General Pest Control - Corrective": 4,
+  "Carpenter Ant Treatment - Corrective": 1
+ },
+ "invoice_service_date_min": "2020-01-03",
+ "invoice_service_date_max": "2026-08-27",
+ "billing_lines_without_readable_date": 35,
+ "application_records": 0,
+ "staged_rows": 0
+}
