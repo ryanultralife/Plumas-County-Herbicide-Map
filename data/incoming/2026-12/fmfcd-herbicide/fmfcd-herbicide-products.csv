@@ -1,0 +1,804 @@
+record_id,source_page,record_status,product,active_ingredient,active_ingredient_basis,kind,amount,unit,amount_basis,amount_text_as_written,epa_reg_no,confidence
+fmfcd-p001,1,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),AM 3 qts,,medium
+fmfcd-p001,1,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),G3A 2 qts,,medium
+fmfcd-p001,1,record,Activator 90,,,adjuvant,2,qt,as written (total or rate not stated),A90 2 qts,,medium
+fmfcd-p002,2,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,AquaMaster 3 qt per acre,,medium
+fmfcd-p002,2,record,Activator 90,,,adjuvant,,,,,,medium
+fmfcd-p002,2,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,,,,,,medium
+fmfcd-p003,3,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,25.5,,as written (total or rate not stated),AquaMaster 25.5,,medium
+fmfcd-p003,3,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,15.5,,as written (total or rate not stated),Garlon 15.5,,medium
+fmfcd-p003,3,record,Activator 90,,,adjuvant,8,gal,as written (total or rate not stated),Activator 8 gallon,,medium
+fmfcd-p004,4,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,32,oz,as written (total or rate not stated),AquaMaster 32 onz,,medium
+fmfcd-p004,4,record,Activator 90,,,adjuvant,20,oz,as written (total or rate not stated),Activator 20 onz,,medium
+fmfcd-p004,4,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,25,oz,as written (total or rate not stated),Garlon 25 onz,,medium
+fmfcd-p005,5,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),AM 3 qts,,medium
+fmfcd-p005,5,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),G3A 2 qts,,medium
+fmfcd-p005,5,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,A90 2 qts per 100 gal,,medium
+fmfcd-p006,6,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),AM 3 qts,,medium
+fmfcd-p006,6,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),G3A 2 qts,,medium
+fmfcd-p006,6,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,A90 2 qts per 100 gal,,medium
+fmfcd-p007,7,record,Activator 90,,,adjuvant,12.5,g (as written),as written (total or rate not stated),Activator 90 12.5 G,,medium
+fmfcd-p007,7,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,38,gal,as written (total or rate not stated),AquaMaster 38 gallons,,medium
+fmfcd-p007,7,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,25,gal,as written (total or rate not stated),Garlon 3A 25 gallons,,medium
+fmfcd-p008,8,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),AM 3 qts,,medium
+fmfcd-p008,8,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),G3A 2 qts,,medium
+fmfcd-p008,8,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,A90 2 qts per 100 gal,,medium
+fmfcd-p009,9,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),AM 3 qts,,medium
+fmfcd-p009,9,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),G3A 2 qts,,medium
+fmfcd-p009,9,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,A90 2 qts per 100 gal/acre,,medium
+fmfcd-p010,10,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),AM 3 qts,,medium
+fmfcd-p010,10,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),G3A 2 qts,,medium
+fmfcd-p010,10,record,Activator 90,,,adjuvant,2,qt,as written (total or rate not stated),A90 2 qts,,medium
+fmfcd-p011,11,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),AM 3 qts,,medium
+fmfcd-p011,11,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),G3A 2 qts,,medium
+fmfcd-p011,11,record,Activator 90,,,adjuvant,2,qt,as written (total or rate not stated),A90 2 qts,,medium
+fmfcd-p012,12,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p012,12,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p012,12,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p013,13,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p013,13,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p013,13,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p014,14,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p014,14,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p014,14,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p015,15,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p015,15,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p015,15,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p016,16,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p016,16,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p016,16,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p017,17,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p017,17,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p017,17,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p018,18,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p018,18,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p018,18,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p019,19,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p019,19,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p019,19,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p020,20,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p020,20,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p020,20,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p021,21,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p021,21,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p021,21,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p022,22,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p022,22,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p022,22,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p023,23,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p023,23,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p023,23,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p024,24,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p024,24,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p024,24,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p025,25,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p025,25,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p025,25,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,AquaMaster 2 qts/acre,,medium
+fmfcd-p026,26,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p026,26,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,rate per acre,Esplanade 4 oz/acre,,medium
+fmfcd-p026,26,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p027,27,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Aquamaster 3 qt/ac,,medium
+fmfcd-p027,27,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 3A 2 qt/ac,,medium
+fmfcd-p027,27,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qt/100 gal,,medium
+fmfcd-p028,28,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Aquamaster 3 qt/ac,,medium
+fmfcd-p028,28,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 2 qt/ac,,medium
+fmfcd-p028,28,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 2 qt/100 gal,,medium
+fmfcd-p029,29,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Aquamaster 3 qt/ac,,medium
+fmfcd-p029,29,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 3A 2 qt/ac,,medium
+fmfcd-p029,29,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qt/100 gal,,medium
+fmfcd-p030,30,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,AquaMaster 3 qts/acre,,medium
+fmfcd-p030,30,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 3A 2 qts/acre,,medium
+fmfcd-p030,30,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal water,,medium
+fmfcd-p031,31,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,AquaMaster 3 qts/acre,,medium
+fmfcd-p031,31,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 3A 2 qts/acre,,medium
+fmfcd-p031,31,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal water,,medium
+fmfcd-p032,32,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Aquamaster 3 qt/ac,,medium
+fmfcd-p032,32,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 2 qt/ac,,medium
+fmfcd-p032,32,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 2 qt/100 gal,,medium
+fmfcd-p033,33,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Aquamaster 3 qt/ac,,medium
+fmfcd-p033,33,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 3A 2 qt/ac,,medium
+fmfcd-p033,33,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qt/100 gal,,medium
+fmfcd-p034,34,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Aquamaster 3 qt/ac,,medium
+fmfcd-p034,34,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 2 qt/ac,,medium
+fmfcd-p034,34,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 2 qt/100 gal,,medium
+fmfcd-p035,35,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),AquaMaster 3 qts,,medium
+fmfcd-p035,35,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Garlon 3A 2 qts,,medium
+fmfcd-p035,35,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal water,,medium
+fmfcd-p036,36,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,AquaMaster 3 qts/acre,,medium
+fmfcd-p036,36,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 3A 2 qts/acre,,medium
+fmfcd-p036,36,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal water,,medium
+fmfcd-p037,37,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Aquamaster 3 qt/ac,,medium
+fmfcd-p037,37,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 2 qt/ac,,medium
+fmfcd-p037,37,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 2 qt/100 gal,,medium
+fmfcd-p038,38,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Aquamaster 3 qt/ac,,medium
+fmfcd-p038,38,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 2 qt/ac,,medium
+fmfcd-p038,38,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 2 qt/100 gal,,medium
+fmfcd-p039,39,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,16.42,gal,as written (total or rate not stated),AquaMaster 16.42 gal,,medium
+fmfcd-p039,39,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,10.95,gal,as written (total or rate not stated),Garlon 3A 10.95 gal,,medium
+fmfcd-p039,39,record,Activator 90,,,adjuvant,10.95,gal,as written (total or rate not stated),Activator 90 10.95 gal,,medium
+fmfcd-p041,41,possible duplicate,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,rates: Aquamaster 3 qts/acre,,medium
+fmfcd-p041,41,possible duplicate,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 3A 2 qts/acre,,medium
+fmfcd-p041,41,possible duplicate,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qt/100 gal,,medium
+fmfcd-p042,42,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p042,42,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Glyphosate 3 qts/acre,,medium
+fmfcd-p042,42,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO 1 qt/acre,,medium
+fmfcd-p042,42,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal water,,medium
+fmfcd-p043,43,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p043,43,record,Glyphosate (product as written),glyphosate,product label,herbicide,3,qt,rate per acre,Glyphosate 3 qts/acre,,medium
+fmfcd-p043,43,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per 100 gal water,MSO 1 qt/100 gal H2O,,medium
+fmfcd-p043,43,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal H2O,,medium
+fmfcd-p044,44,record,Glyphosate (product as written),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),Glyphosate 3 qts,,medium
+fmfcd-p044,44,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Triclopyr 2 qts,,medium
+fmfcd-p044,44,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO 1 qt/acre,,medium
+fmfcd-p044,44,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal,,medium
+fmfcd-p045,45,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Triclopyr 2 qts,,medium
+fmfcd-p045,45,record,Glyphosate (product as written),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),Glyphosate 3 qts,,medium
+fmfcd-p045,45,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per 100 gal water,MSO 1 qt/100 gal water,,medium
+fmfcd-p046,46,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p046,46,record,Glyphosate (product as written),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),Glyphosate 3 qts,,medium
+fmfcd-p046,46,record,Methylated seed oil (MSO),,,adjuvant,2,qt,as written (total or rate not stated),MSO 2 qts,,medium
+fmfcd-p046,46,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qt/100 gal H2O,,medium
+fmfcd-p047,47,record,Glyphosate (product as written),glyphosate,product label,herbicide,3,qt,as written (total or rate not stated),Glyphosate 3 qts,,medium
+fmfcd-p047,47,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Triclopyr 2 qts,,medium
+fmfcd-p047,47,record,Methylated seed oil (MSO),,,adjuvant,1,qt,as written (total or rate not stated),MSO 1 qt,,medium
+fmfcd-p047,47,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal water,,medium
+fmfcd-p048,48,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p048,48,record,Glyphosate (product as written),glyphosate,product label,herbicide,3,qt,rate per acre,Glyphosate 3 qts/acre,,medium
+fmfcd-p048,48,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per 100 gal water,MSO 1 qt/100 gal water,,medium
+fmfcd-p048,48,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal water,,medium
+fmfcd-p049,49,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p049,49,record,Glyphosate (product as written),glyphosate,product label,herbicide,3,qt,rate per acre,Glyphosate 3 qts/acre,,medium
+fmfcd-p049,49,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO 1 qt/acre,,medium
+fmfcd-p050,50,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p050,50,record,Glyphosate (product as written),glyphosate,product label,herbicide,3,qt,rate per acre,Glyphosate 3 qts/acre,,medium
+fmfcd-p050,50,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO 1 qt/acre,,medium
+fmfcd-p050,50,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal,,medium
+fmfcd-p051,51,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p051,51,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p051,51,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p052,52,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p052,52,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p052,52,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p053,53,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p053,53,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p053,53,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p054,54,"no application (water body dry, all values 0)",Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),rates: Triclopyr 2 qts,,medium
+fmfcd-p054,54,"no application (water body dry, all values 0)",AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Aquamaster 2 qts,,medium
+fmfcd-p054,54,"no application (water body dry, all values 0)",Activator 90,,,adjuvant,2,qt,as written (total or rate not stated),Activator 90 2 qts,,medium
+fmfcd-p055,55,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 oz,,medium
+fmfcd-p055,55,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p055,55,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p056,56,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p056,56,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p056,56,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p073,73,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,all chemicals 2 qts/acre,,medium
+fmfcd-p073,73,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,all chemicals 2 qts/acre,,medium
+fmfcd-p073,73,record,Activator 90,,,adjuvant,2,qt,rate per acre,all chemicals 2 qts/acre,,medium
+fmfcd-p073,73,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per acre,all chemicals 2 qts/acre,,medium
+fmfcd-p074,74,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr/Garlon 2 qts/acre,,medium
+fmfcd-p074,74,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per acre,MSO & Activator 90 2 qts/acre,,medium
+fmfcd-p074,74,record,Activator 90,,,adjuvant,2,qt,rate per acre,MSO & Activator 90 2 qts/acre,,medium
+fmfcd-p074,74,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,3,qt,rate per acre,Aquamaster & Glyphosate 3 qts/acre,,medium
+fmfcd-p057,57,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p057,57,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p057,57,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p058,58,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p058,58,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p058,58,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p059,59,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p059,59,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p059,59,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p060,60,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p060,60,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p060,60,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p061,61,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p061,61,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p061,61,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p062,62,"no application (water body dry, all values 0)",Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),rates: Triclopyr 2 qts,,medium
+fmfcd-p062,62,"no application (water body dry, all values 0)",AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Aquamaster 2 qts,,medium
+fmfcd-p062,62,"no application (water body dry, all values 0)",Activator 90,,,adjuvant,2,qt,as written (total or rate not stated),Activator 90 2 qts,,medium
+fmfcd-p063,63,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p063,63,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p063,63,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p064,64,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p064,64,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p064,64,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p065,65,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 fl oz,,medium
+fmfcd-p065,65,record,Esplanade 200 SC,indaziflam,product label,herbicide,4,oz,as written (total or rate not stated),Esplanade 4 fl oz,,medium
+fmfcd-p065,65,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p066,66,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,AquaMaster 2 qts/acre,,medium
+fmfcd-p066,66,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Garlon 3A 2 qts/acre,,medium
+fmfcd-p066,66,record,Activator 90,,,adjuvant,2,qt,rate per acre,Activator 90 2 qts/acre,,medium
+fmfcd-p067,67,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr & Garlon 2 qts/acre,,medium
+fmfcd-p067,67,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,AquaMaster & Glyphosate 54 2 qts/acre,,medium
+fmfcd-p067,67,record,Activator 90,,,adjuvant,2,qt,rate per acre,MSO & Activator 90 2 qts/acre,,medium
+fmfcd-p067,67,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per acre,MSO & Activator 90 2 qts/acre,,medium
+fmfcd-p068,68,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr & Garlon 2 qts/acre,,medium
+fmfcd-p068,68,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,AquaMaster & Glyphosate 54 2 qts/acre,,medium
+fmfcd-p068,68,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per acre,MSO & Activator 90 2 qts/acre,,medium
+fmfcd-p068,68,record,Activator 90,,,adjuvant,2,qt,rate per acre,MSO & Activator 90 2 qts/acre,,medium
+fmfcd-p069,69,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr & Garlon 2 qts/acre,,medium
+fmfcd-p069,69,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,AquaMaster & Glyphosate 2 qts/acre,,medium
+fmfcd-p069,69,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per acre,MSO & Activator 90 2 qts/acre,,medium
+fmfcd-p069,69,record,Activator 90,,,adjuvant,2,qt,rate per acre,MSO & Activator 90 2 qts/acre,,medium
+fmfcd-p070,70,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,all chemicals 2 qts/acre,,medium
+fmfcd-p070,70,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,all chemicals 2 qts/acre,,medium
+fmfcd-p070,70,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per acre,all chemicals 2 qts/acre,,medium
+fmfcd-p070,70,record,Activator 90,,,adjuvant,2,qt,rate per acre,all chemicals 2 qts/acre,,medium
+fmfcd-p071,71,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p071,71,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p071,71,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per acre,MSO 2 qts/acre,,medium
+fmfcd-p072,72,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,aquatic mix all chemicals 2 qts/acre,,medium
+fmfcd-p072,72,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,aquatic mix all chemicals 2 qts/acre,,medium
+fmfcd-p072,72,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per acre,aquatic mix all chemicals 2 qts/acre,,medium
+fmfcd-p072,72,record,Activator 90,,,adjuvant,2,qt,rate per acre,aquatic mix all chemicals 2 qts/acre,,medium
+fmfcd-p075,75,record,Glyphosate (product as written),glyphosate,product label,herbicide,6.2,gal,as written (total or rate not stated),Glyphosate 6.2 gal,,medium
+fmfcd-p075,75,record,Triclopyr (product as written),triclopyr,product label,herbicide,3.1,gal,as written (total or rate not stated),Triclopyr 3.1 gal,,medium
+fmfcd-p075,75,record,Dyne-Amic,,,adjuvant,3.1,gal,as written (total or rate not stated),Dyne-Amic 3.1 gal,,medium
+fmfcd-p076,76,record,Glyphosate (product as written),glyphosate,product label,herbicide,1.8,gal,as written (total or rate not stated),Glyphosate 1.8 gal,,medium
+fmfcd-p076,76,record,Triclopyr (product as written),triclopyr,product label,herbicide,0.9,gal,as written (total or rate not stated),Triclopyr 0.9 gal,,medium
+fmfcd-p076,76,record,Dyne-Amic,,,adjuvant,0.9,gal,as written (total or rate not stated),Dyne-Amic 0.9 gal,,medium
+fmfcd-p077,77,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,gal,as written (total or rate not stated),Glyphosate 2 gal,,medium
+fmfcd-p077,77,record,Triclopyr (product as written),triclopyr,product label,herbicide,1,gal,as written (total or rate not stated),Triclopyr 1 gal,,medium
+fmfcd-p077,77,record,Dyne-Amic,,,adjuvant,1,gal,as written (total or rate not stated),Dyne-Amic 1 gal,,medium
+fmfcd-p078,78,record,Glyphosate (product as written),glyphosate,product label,herbicide,2.5,gal,as written (total or rate not stated),Glyphosate 2.5 gal,,medium
+fmfcd-p078,78,record,Triclopyr (product as written),triclopyr,product label,herbicide,1.25,gal,as written (total or rate not stated),Triclopyr 1.25 gal,,medium
+fmfcd-p078,78,record,Dyne-Amic,,,adjuvant,1.25,gal,as written (total or rate not stated),Dyne-Amic 1.25 gal,,medium
+fmfcd-p079,79,record,Glyphosate (product as written),glyphosate,product label,herbicide,7.5,gal,as written (total or rate not stated),Glyphosate 7.5 gal,,medium
+fmfcd-p079,79,record,Triclopyr (product as written),triclopyr,product label,herbicide,3.75,gal,as written (total or rate not stated),Triclopyr 3.75 gal,,medium
+fmfcd-p079,79,record,Dyne-Amic,,,adjuvant,3.75,gal,as written (total or rate not stated),Dyne-Amic 3.75 gal,,medium
+fmfcd-p080,80,record,Glyphosate (product as written),glyphosate,product label,herbicide,3.64,gal,as written (total or rate not stated),Glyphosate 3.64 gal,,medium
+fmfcd-p080,80,record,Triclopyr (product as written),triclopyr,product label,herbicide,1.82,gal,as written (total or rate not stated),Triclopyr 1.82 gal,,medium
+fmfcd-p080,80,record,Dyne-Amic,,,adjuvant,1.82,gal,as written (total or rate not stated),Dyne-Amic 1.82 gal,,medium
+fmfcd-p081,81,record,Glyphosate (product as written),glyphosate,product label,herbicide,1.12,gal,as written (total or rate not stated),Glyphosate 1.12 gal,,medium
+fmfcd-p081,81,record,Triclopyr (product as written),triclopyr,product label,herbicide,0.56,gal,as written (total or rate not stated),Triclopyr 0.56 gal,,medium
+fmfcd-p081,81,record,Dyne-Amic,,,adjuvant,0.56,gal,as written (total or rate not stated),Dyne-Amic 0.56 gal,,medium
+fmfcd-p082,82,record,Glyphosate (product as written),glyphosate,product label,herbicide,2.6,gal,as written (total or rate not stated),Glyphosate 2.6 gal,,medium
+fmfcd-p082,82,record,Triclopyr (product as written),triclopyr,product label,herbicide,1.3,gal,as written (total or rate not stated),Triclopyr 1.3 gal,,medium
+fmfcd-p082,82,record,Dyne-Amic,,,adjuvant,1.3,gal,as written (total or rate not stated),Dyne-Amic 1.3 gal,,medium
+fmfcd-p083,83,record,Glyphosate (product as written),glyphosate,product label,herbicide,6.12,gal,as written (total or rate not stated),Glyphosate 6.12 gal,,medium
+fmfcd-p083,83,record,Triclopyr (product as written),triclopyr,product label,herbicide,3.06,gal,as written (total or rate not stated),Triclopyr 3.06 gal,,medium
+fmfcd-p083,83,record,Dyne-Amic,,,adjuvant,3.06,gal,as written (total or rate not stated),Dyne-Amic 3.06 gal,,medium
+fmfcd-p084,84,record,Glyphosate (product as written),glyphosate,product label,herbicide,4.50,gal,as written (total or rate not stated),Glyphosate 4.50 gal,,medium
+fmfcd-p084,84,record,Triclopyr (product as written),triclopyr,product label,herbicide,2.24,gal,as written (total or rate not stated),Triclopyr 2.24 gal,,medium
+fmfcd-p084,84,record,Dyne-Amic,,,adjuvant,2.24,gal,as written (total or rate not stated),Dyne-Amic 2.24 gal,,medium
+fmfcd-p085,85,record,Glyphosate (product as written),glyphosate,product label,herbicide,1.5,gal,as written (total or rate not stated),Glyphosate 1.5 gal,,medium
+fmfcd-p085,85,record,Triclopyr (product as written),triclopyr,product label,herbicide,0.75,gal,as written (total or rate not stated),Triclopyr 0.75 gal,,medium
+fmfcd-p085,85,record,Dyne-Amic,,,adjuvant,,,,,,medium
+fmfcd-p086,86,record,Method,aminocyclopyrachlor,product label,herbicide,22.7,oz,as written (total or rate not stated),Method 22.7 oz,,medium
+fmfcd-p086,86,record,Esplanade 200 SC,indaziflam,product label,herbicide,9.08,oz,as written (total or rate not stated),Esplanade 9.08 oz,,medium
+fmfcd-p086,86,record,Glyphosate (product as written),glyphosate,product label,herbicide,1.1,gal,as written (total or rate not stated),Glyphosate 1.1 gallons,,medium
+fmfcd-p087,87,record,Esplanade 200 SC,indaziflam,product label,herbicide,10.2,oz,as written (total or rate not stated),Esplanade 10.2 oz,,medium
+fmfcd-p087,87,record,Method,aminocyclopyrachlor,product label,herbicide,25.6,oz,as written (total or rate not stated),Method 25.6 oz,,medium
+fmfcd-p087,87,record,Glyphosate (product as written),glyphosate,product label,herbicide,1.28,gal,as written (total or rate not stated),Glyphosate 1.28 gal,,medium
+fmfcd-p088,88,record,Method,aminocyclopyrachlor,product label,herbicide,15.6,oz,as written (total or rate not stated),Method 15.6 oz,,medium
+fmfcd-p088,88,record,Glyphosate (product as written),glyphosate,product label,herbicide,0.78,gal,as written (total or rate not stated),Glyphosate 0.78 gallons (earlier figure crossed out),,medium
+fmfcd-p088,88,record,Esplanade 200 SC,indaziflam,product label,herbicide,6.24,oz,as written (total or rate not stated),Esplanade 6.24 oz,,medium
+fmfcd-p089,89,record,Method,aminocyclopyrachlor,product label,herbicide,11,oz,as written (total or rate not stated),Method 11 oz,,medium
+fmfcd-p089,89,record,Esplanade 200 SC,indaziflam,product label,herbicide,4.4,oz,as written (total or rate not stated),Esplanade 4.4 oz,,medium
+fmfcd-p089,89,record,Glyphosate (product as written),glyphosate,product label,herbicide,2.2,qt,as written (total or rate not stated),Glyphosate 2.2 qts,,medium
+fmfcd-p090,90,record,Method,aminocyclopyrachlor,product label,herbicide,28,oz,as written (total or rate not stated),Method 28 oz,,medium
+fmfcd-p090,90,record,Esplanade 200 SC,indaziflam,product label,herbicide,11.24,oz,as written (total or rate not stated),Esplanade 11.24 oz,,medium
+fmfcd-p090,90,record,Glyphosate (product as written),glyphosate,product label,herbicide,1.4,gal,as written (total or rate not stated),Glyphosate 1.4 gallons,,medium
+fmfcd-p091,91,record,Esplanade 200 SC,indaziflam,product label,herbicide,8,oz,as written (total or rate not stated),Esplanade 8 oz,,medium
+fmfcd-p091,91,record,Method,aminocyclopyrachlor,product label,herbicide,20,oz,as written (total or rate not stated),Method 20 oz,,medium
+fmfcd-p091,91,record,Glyphosate (product as written),glyphosate,product label,herbicide,1,gal,as written (total or rate not stated),Glyphosate 1 gallon,,medium
+fmfcd-p092,92,record,Esplanade 200 SC,indaziflam,product label,herbicide,10.4,oz,as written (total or rate not stated),Esplanade 10.4 oz,,medium
+fmfcd-p092,92,record,Method,aminocyclopyrachlor,product label,herbicide,26,oz,as written (total or rate not stated),Method 26 oz,,medium
+fmfcd-p092,92,record,Glyphosate (product as written),glyphosate,product label,herbicide,1.3,gal,as written (total or rate not stated),Glyphosate 1.3 gal,,medium
+fmfcd-p093,93,record,Method,aminocyclopyrachlor,product label,herbicide,19,oz,as written (total or rate not stated),Method 19 oz,,medium
+fmfcd-p093,93,record,Esplanade 200 SC,indaziflam,product label,herbicide,7.6,oz,as written (total or rate not stated),Esplanade 7.6 oz,,medium
+fmfcd-p093,93,record,Glyphosate (product as written),glyphosate,product label,herbicide,95,oz,as written (total or rate not stated),Glyphosate 95 oz,,medium
+fmfcd-p094,94,record,Method,aminocyclopyrachlor,product label,herbicide,23,oz,as written (total or rate not stated),Method 23 oz,,medium
+fmfcd-p094,94,record,Esplanade 200 SC,indaziflam,product label,herbicide,9.2,oz,as written (total or rate not stated),Esplanade 9.2 oz,,medium
+fmfcd-p094,94,record,Glyphosate (product as written),glyphosate,product label,herbicide,1.15,gal,as written (total or rate not stated),Glyphosate 1.15 gal,,medium
+fmfcd-p095,95,record,Method,aminocyclopyrachlor,product label,herbicide,92.8,oz,as written (total or rate not stated),Method 92.8 oz,,medium
+fmfcd-p095,95,record,Esplanade 200 SC,indaziflam,product label,herbicide,37.2,oz,as written (total or rate not stated),Esplanade 37.2 oz,,medium
+fmfcd-p095,95,record,Glyphosate (product as written),glyphosate,product label,herbicide,4.7,gal,as written (total or rate not stated),Glyphosate 4.7 gallons,,medium
+fmfcd-p096,96,record,Method,aminocyclopyrachlor,product label,herbicide,156,oz,as written (total or rate not stated),Method 156 oz,,medium
+fmfcd-p096,96,record,Esplanade 200 SC,indaziflam,product label,herbicide,62.4,oz,as written (total or rate not stated),Esplanade 62.4 oz,,medium
+fmfcd-p096,96,record,Glyphosate (product as written),glyphosate,product label,herbicide,7.8,gal,as written (total or rate not stated),Glyphosate 7.8 gallons,,medium
+fmfcd-p097,97,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p097,97,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p097,97,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per 100 gal water,MSO 1 qt/100 gallons of water,,medium
+fmfcd-p097,97,record,Activator 90,,,adjuvant,2,qt,rate per acre,Activator 90 2 qts (per acre,,medium
+fmfcd-p098,98,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per 100 gal water,MSO 1 qt/100 gallons of water,,medium
+fmfcd-p098,98,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p098,98,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p098,98,record,Activator 90,,,adjuvant,2,qt,as written (total or rate not stated),Activator 90 2 qts (partly cut off),,medium
+fmfcd-p099,99,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO 1 qt/acre,,medium
+fmfcd-p099,99,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p099,99,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre (partly cut off),,medium
+fmfcd-p099,99,record,Activator 90,,,adjuvant,,,,,,medium
+fmfcd-p100,100,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p100,100,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 54 2 qts/acre,,medium
+fmfcd-p100,100,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO 1 qt/acre,,medium
+fmfcd-p100,100,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gallons of water,,medium
+fmfcd-p101,101,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p101,101,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p101,101,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per 100 gal water,MSO 1 qt/100 gallons of water,,medium
+fmfcd-p102,102,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p102,102,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p102,102,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per 100 gal water,MSO 1 qt/100 gallons of water,,medium
+fmfcd-p103,103,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO 1 qt/acre,,medium
+fmfcd-p103,103,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p103,103,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p104,104,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p104,104,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p104,104,record,Activator 90,,,adjuvant,2,qt,rate per acre,Active 90 2 qts/acre,,medium
+fmfcd-p105,105,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p105,105,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p105,105,record,Activator 90,,,adjuvant,2,qt,rate per acre,Active 90 2 qts/acre,,medium
+fmfcd-p106,106,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p106,106,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p106,106,record,Activator 90,,,adjuvant,2,qt,rate per acre,Active 90 2 qts/acre,,medium
+fmfcd-p107,107,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,terrestrial: Triclopyr 2 qts/acre,,medium
+fmfcd-p107,107,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,1.5,qt,rate per acre,Glyphosate 5.4 1.5 qts/acre,,medium
+fmfcd-p107,107,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per 100 gal water,MSO 1 qt/100 gallons of water,,medium
+fmfcd-p107,107,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gallons of water,,medium
+fmfcd-p108,108,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,triclopyr 2 qts/acre,,medium
+fmfcd-p108,108,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,aquatic: glyphosate 2 qts/acre,,medium
+fmfcd-p108,108,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gallons,,medium
+fmfcd-p108,108,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts/100 (gallons),,medium
+fmfcd-p109,109,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p109,109,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,1.5,qt,rate per acre,Glyphosate 1.5 qts/acre,,medium
+fmfcd-p109,109,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts/100 gallons of H2O,,medium
+fmfcd-p110,110,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p110,110,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p110,110,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gallons of water,,medium
+fmfcd-p111,111,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p111,111,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p111,111,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal of water,,medium
+fmfcd-p112,112,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p112,112,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p112,112,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal of water,,medium
+fmfcd-p113,113,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p113,113,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p113,113,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal of water,,medium
+fmfcd-p114,114,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p114,114,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p114,114,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal of water,,medium
+fmfcd-p115,115,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p115,115,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p115,115,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal of water,,medium
+fmfcd-p116,116,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p116,116,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p116,116,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal of water,,medium
+fmfcd-p117,117,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p117,117,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p117,117,record,Activator 90,,,adjuvant,2,qt,rate per 100 gal water,Activator 90 2 qts/100 gal of water,,medium
+fmfcd-p118,118,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p118,118,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p118,118,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,NON 2 qts per 100 gal of H2O,,medium
+fmfcd-p119,119,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),A-glyphosate 2 qts,,medium
+fmfcd-p119,119,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),A-triclopyr 2 qts,,medium
+fmfcd-p119,119,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,NON 2 qts per every 100g of H2O,,medium
+fmfcd-p120,120,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Tri 2 qts,,medium
+fmfcd-p120,120,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Gly 2 qts,,medium
+fmfcd-p120,120,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,NON 2 qts per every 100g of H2O,,medium
+fmfcd-p121,121,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Tri 2 qts,,medium
+fmfcd-p121,121,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Gly 2 qts,,medium
+fmfcd-p121,121,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,NON 2 qts per every 100g of water,,medium
+fmfcd-p122,122,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Tri 2 qts,,medium
+fmfcd-p122,122,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Gly 2 qts,,medium
+fmfcd-p122,122,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,as written (total or rate not stated),2 qts of nonylphenol per 100g of H2O,,medium
+fmfcd-p123,123,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Tri 2 qts,,medium
+fmfcd-p123,123,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Gly 2 qts,,medium
+fmfcd-p123,123,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,NON 2 qts per 100g of H2O,,medium
+fmfcd-p124,124,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Tri 2 qts,,medium
+fmfcd-p124,124,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Gly 2 qts,,medium
+fmfcd-p124,124,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,NON 2 qts for every 100g of H2O,,medium
+fmfcd-p125,125,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),A-glyphosate 2 qts,,medium
+fmfcd-p125,125,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),A-triclopyr 2 qts,,medium
+fmfcd-p125,125,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,NON 2 qts per 100g of H2O,,medium
+fmfcd-p126,126,record,Triclopyr (product as written),triclopyr,product label,herbicide,4.85,g (as written),as written (total or rate not stated),Triclopyr 4.85 g,,medium
+fmfcd-p126,126,record,Glyphosate (product as written),glyphosate,product label,herbicide,4.86,g (as written),as written (total or rate not stated),Glyphosate 4.86 g,,medium
+fmfcd-p126,126,record,Methylated seed oil (MSO),,,adjuvant,4.85,g (as written),as written (total or rate not stated),Methylated seed oil 4.85 g,,medium
+fmfcd-p127,127,record,Triclopyr (product as written),triclopyr,product label,herbicide,1.93,g (as written),as written (total or rate not stated),Triclopyr 1.93 g,,medium
+fmfcd-p127,127,record,Glyphosate (product as written),glyphosate,product label,herbicide,1.94,g (as written),as written (total or rate not stated),Glyphosate 1.94 g,,medium
+fmfcd-p127,127,record,Methylated seed oil (MSO),,,adjuvant,1.93,g (as written),as written (total or rate not stated),Methylated seed oil 1.93 g,,medium
+fmfcd-p128,128,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Triclopyr 2 qts,,medium
+fmfcd-p128,128,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p128,128,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,2 qts per 100g of H2O of surfactant,,medium
+fmfcd-p129,129,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),A-Gly 2 qts,,medium
+fmfcd-p129,129,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),A-Tri 2 qts,,medium
+fmfcd-p129,129,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,nonylphenol surfactant 2 qts per 100g of H2O,,medium
+fmfcd-p130,130,record,Triclopyr (product as written),triclopyr,product label,herbicide,7.43,g (as written),as written (total or rate not stated),Triclopyr 7.43 g,,medium
+fmfcd-p130,130,record,Glyphosate (product as written),glyphosate,product label,herbicide,7.37,g (as written),as written (total or rate not stated),Glyphosate 7.37 g,,medium
+fmfcd-p130,130,record,Methylated seed oil (MSO),,,adjuvant,7.37,g (as written),as written (total or rate not stated),Methylated seed oil 7.37 g,,medium
+fmfcd-p131,131,record,Triclopyr (product as written),triclopyr,product label,herbicide,44.2,oz,as written (total or rate not stated),Triclopyr 44.2 oz,,medium
+fmfcd-p131,131,record,Glyphosate (product as written),glyphosate,product label,herbicide,44.4,oz,as written (total or rate not stated),Glyphosate 44.4 oz,,medium
+fmfcd-p131,131,record,Methylated seed oil (MSO),,,adjuvant,44.2,oz,as written (total or rate not stated),Methylated seed oil 44.2 oz,,medium
+fmfcd-p132,132,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),A-triclopyr 2 qts,,medium
+fmfcd-p132,132,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),A-glyphosate 2 qts,,medium
+fmfcd-p132,132,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,nonylphenol surfactant 2 qts per 100 g of H2O,,medium
+fmfcd-p133,133,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Tri 2 qts,,medium
+fmfcd-p133,133,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Gly 2 qts,,medium
+fmfcd-p133,133,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,surfactant 2 qts per 100g of H2O,,medium
+fmfcd-p134,134,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Aquatic glyphosate 2 qts,,medium
+fmfcd-p134,134,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),aquatic triclopyr 2 qts,,medium
+fmfcd-p134,134,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,nonylphenol surfactant 2 qts per every 100g of water,,medium
+fmfcd-p135,135,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),A-triclopyr 2 qts,,medium
+fmfcd-p135,135,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),A-glyphosate 2 qts,,medium
+fmfcd-p135,135,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,nonylphenol surfactant 2 qts per 100g of H2O,,medium
+fmfcd-p136,136,record,Triclopyr (product as written),triclopyr,product label,herbicide,18.55,g (as written),as written (total or rate not stated),Triclopyr 18.55 g,,medium
+fmfcd-p136,136,record,Glyphosate (product as written),glyphosate,product label,herbicide,18.79,g (as written),as written (total or rate not stated),Glyphosate 18.79 g,,medium
+fmfcd-p136,136,record,Methylated seed oil (MSO),,,adjuvant,18.79,g (as written),as written (total or rate not stated),Methylated seed oil 18.79 g,,medium
+fmfcd-p137,137,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Triclopyr 2 qts,,medium
+fmfcd-p137,137,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p137,137,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,nonylphenol surfactant 2 qts per 100g of water,,medium
+fmfcd-p138,138,record,Garlon 3A (aquatic triclopyr),triclopyr,product label,herbicide,2,qt,as written (total or rate not stated),Aquatic triclopyr 2 qts,,medium
+fmfcd-p138,138,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),aquatic glyphosate 2 qts,,medium
+fmfcd-p138,138,record,Nonylphenol surfactant (as written),,,adjuvant,2,qt,rate per 100 gal water,nonylphenol surfactant 2 qts per 100g of H2O,,medium
+fmfcd-p139,139,record,Triclopyr (product as written),triclopyr,product label,herbicide,15.4,oz,as written (total or rate not stated),Triclopyr 15.4 oz,,medium
+fmfcd-p139,139,record,Glyphosate (product as written),glyphosate,product label,herbicide,15.4,oz,as written (total or rate not stated),Glyphosate 15.4 oz,,medium
+fmfcd-p139,139,record,Methylated seed oil (MSO),,,adjuvant,15.4,oz,as written (total or rate not stated),Methylated seed oil 15.4 oz,,medium
+fmfcd-p140,140,record,Roundup (as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p140,140,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p140,140,record,No Foam A,,,adjuvant,,,,,,medium
+fmfcd-p141,141,record,Roundup (as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p141,141,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p141,141,record,No Foam A,,,adjuvant,,,,,,medium
+fmfcd-p141,141,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p142,142,record,Roundup (as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p142,142,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p142,142,record,Methylated seed oil (MSO),,,adjuvant,,,,,,medium
+fmfcd-p143,143,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p143,143,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p143,143,record,Methylated seed oil (MSO),,,adjuvant,,,,,,medium
+fmfcd-p143,143,record,Roundup (as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p144,144,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p144,144,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p144,144,record,Methylated seed oil (MSO),,,adjuvant,,,,,,medium
+fmfcd-p145,145,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p145,145,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p145,145,record,Methylated seed oil (MSO),,,adjuvant,,,,,,medium
+fmfcd-p146,146,record,Roundup (as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p146,146,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p146,146,record,No Foam A,,,adjuvant,,,,,,medium
+fmfcd-p146,146,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p147,147,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p147,147,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p147,147,record,Methylated seed oil (MSO),,,adjuvant,,,,,,medium
+fmfcd-p148,148,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p148,148,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p148,148,record,Methylated seed oil (MSO),,,adjuvant,,,,,,medium
+fmfcd-p149,149,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p149,149,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p149,149,record,Methylated seed oil (MSO),,,adjuvant,,,,,,medium
+fmfcd-p150,150,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p150,150,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p150,150,record,Methylated seed oil (MSO),,,adjuvant,,,,,,medium
+fmfcd-p151,151,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p151,151,record,Glyphosate (product as written),glyphosate,product label,herbicide,,,"combined total for the herbicides, not split by product",,,medium
+fmfcd-p151,151,record,Methylated seed oil (MSO),,,adjuvant,,,,,,medium
+fmfcd-p152,152,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p152,152,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p152,152,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p152,152,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of water,,medium
+fmfcd-p153,153,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p153,153,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p153,153,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p153,153,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qt/acre,,medium
+fmfcd-p153,153,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of water,,medium
+fmfcd-p154,154,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p154,154,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p154,154,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p154,154,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p154,154,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts/100 gallons of water,,medium
+fmfcd-p155,155,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p155,155,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p155,155,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p155,155,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p155,155,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts/100 gallons of water,,medium
+fmfcd-p156,156,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p156,156,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p156,156,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p156,156,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p156,156,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts/100 gallons of water,,medium
+fmfcd-p157,157,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p157,157,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p157,157,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p157,157,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p157,157,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts/100 gallons of water,,medium
+fmfcd-p158,158,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p158,158,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p158,158,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p158,158,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qt/acre,,medium
+fmfcd-p158,158,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of water,,medium
+fmfcd-p159,159,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p159,159,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p159,159,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p159,159,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p159,159,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts/100 gallons of water,,medium
+fmfcd-p160,160,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p160,160,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p160,160,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p160,160,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p160,160,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts/100 gallons of water,,medium
+fmfcd-p161,161,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p161,161,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p161,161,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p161,161,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p161,161,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts/100 gallons of water,,medium
+fmfcd-p162,162,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p162,162,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p162,162,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qt/acre,,medium
+fmfcd-p162,162,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p162,162,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of water,,medium
+fmfcd-p163,163,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p163,163,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p163,163,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p163,163,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,,,,medium
+fmfcd-p163,163,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of water,,medium
+fmfcd-p164,164,record,Milestone,aminopyralid,product label,herbicide,7,oz,as written (total or rate not stated),Milestone 7 oz,,medium
+fmfcd-p164,164,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,as written (total or rate not stated),Esplanade 5 oz,,medium
+fmfcd-p164,164,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p164,164,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,,,,medium
+fmfcd-p164,164,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt per 100 gallons of H2O,,medium
+fmfcd-p165,165,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p165,165,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,as written (total or rate not stated),Esplanade 5 oz,,medium
+fmfcd-p165,165,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p165,165,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of water,,medium
+fmfcd-p165,165,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,,,,medium
+fmfcd-p166,166,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p166,166,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p166,166,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p166,166,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p166,166,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts/100 gallons of water,,medium
+fmfcd-p167,167,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qt/acre,,medium
+fmfcd-p167,167,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,as written (total or rate not stated),Glyphosate 2 qts,,medium
+fmfcd-p167,167,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of water,,medium
+fmfcd-p167,167,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p167,167,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p168,168,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p168,168,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p168,168,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qt/acre,,medium
+fmfcd-p168,168,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qt/acre,,medium
+fmfcd-p168,168,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p169,169,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p169,169,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p169,169,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qt/acre,,medium
+fmfcd-p169,169,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qt/acre,,medium
+fmfcd-p169,169,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p170,170,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p170,170,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p170,170,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per 100 gal water,Glyphosate 5.4 2 qts/100 gallons of H2O,,medium
+fmfcd-p170,170,record,No Foam A,,,adjuvant,,,,,,medium
+fmfcd-p171,171,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p171,171,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p171,171,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p171,171,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p171,171,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts/100 gallons of H2O,,medium
+fmfcd-p172,172,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p172,172,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p172,172,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p172,172,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p172,172,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p173,173,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p173,173,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p173,173,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qts/acre,,medium
+fmfcd-p173,173,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p173,173,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p174,174,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p174,174,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 200 SC 5 oz/acre,,medium
+fmfcd-p174,174,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qts/acre,,medium
+fmfcd-p174,174,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p175,175,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p175,175,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p175,175,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qt/acre,,medium
+fmfcd-p175,175,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qt/acre,,medium
+fmfcd-p175,175,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of water,,medium
+fmfcd-p176,176,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p176,176,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p176,176,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qt/acre,,medium
+fmfcd-p176,176,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qt/acre,,medium
+fmfcd-p176,176,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of water,,medium
+fmfcd-p177,177,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p177,177,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p177,177,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qt/acre,,medium
+fmfcd-p177,177,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qt/acre,,medium
+fmfcd-p177,177,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p178,178,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p178,178,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p178,178,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qt/acre,,medium
+fmfcd-p178,178,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qt/acre,,medium
+fmfcd-p178,178,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p179,179,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p179,179,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p179,179,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qt/acre,,medium
+fmfcd-p179,179,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qt/acre,,medium
+fmfcd-p179,179,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p180,180,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p180,180,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 200 SC 5 oz/acre,,medium
+fmfcd-p180,180,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qt/acre,,medium
+fmfcd-p180,180,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p180,180,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qt/acre,,medium
+fmfcd-p181,181,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p181,181,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p181,181,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qt/acre,,medium
+fmfcd-p181,181,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qt/acre,,medium
+fmfcd-p181,181,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p182,182,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p182,182,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 5 oz/acre,,medium
+fmfcd-p182,182,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 2 qt/acre,,medium
+fmfcd-p182,182,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qt/acre,,medium
+fmfcd-p182,182,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p183,183,record,Milestone,aminopyralid,product label,herbicide,7,oz,rate per acre,Milestone 7 oz/acre,,medium
+fmfcd-p183,183,record,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 200 SC 5 oz/acre,,medium
+fmfcd-p183,183,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,Glyphosate 5.4 2 qt/acre,,medium
+fmfcd-p183,183,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p183,183,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qt/100 gallons of H2O,,medium
+fmfcd-p184,184,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p184,184,record,Roundup (as written),glyphosate,product label,herbicide,2,qt,rate per acre,Roundup 2 qts/acre,,medium
+fmfcd-p184,184,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO Gold 1 qt/acre,,medium
+fmfcd-p185,185,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p185,185,record,Roundup (as written),glyphosate,product label,herbicide,2,qt,rate per acre,Roundup 2 qts/acre,,medium
+fmfcd-p185,185,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO Gold 1 qt/acre,,medium
+fmfcd-p186,186,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p186,186,record,Roundup (as written),glyphosate,product label,herbicide,2,qt,rate per acre,Roundup 2 qts/acre,,medium
+fmfcd-p186,186,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO Gold 1 qt/acre,,medium
+fmfcd-p187,187,record,Roundup (as written),glyphosate,product label,herbicide,2,qt,rate per acre,Roundup 2 qts/acre,,medium
+fmfcd-p187,187,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p187,187,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO Gold 1 qt/acre,,medium
+fmfcd-p188,188,record,Roundup (as written),glyphosate,product label,herbicide,2,qt,rate per acre,Roundup 2 qts/acre,,medium
+fmfcd-p188,188,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p188,188,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO Gold 1 qt/acre,,medium
+fmfcd-p189,189,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p189,189,record,Roundup (as written),glyphosate,product label,herbicide,2,qt,rate per acre,Roundup 2 qts/acre,,medium
+fmfcd-p189,189,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO Gold 1 qt/acre,,medium
+fmfcd-p190,190,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p190,190,record,Roundup (as written),glyphosate,product label,herbicide,2,qt,rate per acre,Roundup 2 qts/acre,,medium
+fmfcd-p190,190,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO Gold 1 qt/acre,,medium
+fmfcd-p191,191,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p191,191,record,Roundup (as written),glyphosate,product label,herbicide,2,qt,rate per acre,Roundup 2 qts/acre,,medium
+fmfcd-p191,191,record,Methylated seed oil (MSO),,,adjuvant,1,qt,rate per acre,MSO Gold 1 qt/acre,,medium
+fmfcd-p192,192,record,Roundup (as written),glyphosate,product label,herbicide,10,qt,as written (total or rate not stated),Roundup Custom 10 QTS,,medium
+fmfcd-p192,192,record,Triclopyr (product as written),triclopyr,product label,herbicide,10,qt,as written (total or rate not stated),Triclopyr 3 10 QTS,,medium
+fmfcd-p192,192,record,Methylated seed oil (MSO),,,adjuvant,10,qt,as written (total or rate not stated),MSO 10 QTS,,medium
+fmfcd-p192,192,record,Dye,,,adjuvant,,,,,,medium
+fmfcd-p193,193,possible duplicate,Roundup (as written),glyphosate,product label,herbicide,10,qt,as written (total or rate not stated),Roundup Custom 10 QTS,,medium
+fmfcd-p193,193,possible duplicate,Triclopyr (product as written),triclopyr,product label,herbicide,10,qt,as written (total or rate not stated),Triclopyr 3 10 QTS,,medium
+fmfcd-p193,193,possible duplicate,Methylated seed oil (MSO),,,adjuvant,10,qt,as written (total or rate not stated),MSO 10 QTS,,medium
+fmfcd-p193,193,possible duplicate,Dye,,,adjuvant,,,,,,medium
+fmfcd-p194,194,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p194,194,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,glyphosate & triclopyr 64 oz/acre,,medium
+fmfcd-p194,194,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,glyphosate & triclopyr 64 oz/acre,,medium
+fmfcd-p194,194,record,No Foam A,,,adjuvant,,,,,,medium
+fmfcd-p195,195,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p195,195,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p195,195,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p196,196,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p197,197,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p198,198,record,Milestone,aminopyralid,product label,herbicide,5,oz,as written (total or rate not stated),Milestone 5 oz,,medium
+fmfcd-p198,198,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,as written (total or rate not stated),Triclopyr and aquatic glyphosate 64 oz,,medium
+fmfcd-p198,198,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,as written (total or rate not stated),Triclopyr and aquatic glyphosate 64 oz,,medium
+fmfcd-p199,199,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p199,199,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr & aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p199,199,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,Triclopyr & aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p199,199,record,Nonylphenol surfactant (as written),,,adjuvant,,,,,,medium
+fmfcd-p199,199,record,No Foam A,,,adjuvant,,,,,,medium
+fmfcd-p200,200,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p201,201,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p201,201,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p201,201,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p202,202,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p202,202,record,No Foam A,,,adjuvant,,,,,,medium
+fmfcd-p203,203,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p203,203,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p203,203,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p204,204,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p204,204,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p204,204,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p205,205,record,Milestone,aminopyralid,product label,herbicide,,,,,,medium
+fmfcd-p205,205,record,Triclopyr (product as written),triclopyr,product label,herbicide,,,,,,medium
+fmfcd-p205,205,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,,,,,,medium
+fmfcd-p206,206,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p206,206,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p206,206,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p207,207,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p208,208,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p208,208,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p208,208,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p209,209,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p209,209,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr & aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p209,209,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,Triclopyr & aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p210,210,record,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p210,210,record,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p210,210,record,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,Triclopyr and aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p211,211,possible duplicate,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p211,211,possible duplicate,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 200SC 5 oz/acre,,medium
+fmfcd-p211,211,possible duplicate,Glyphosate (product as written),glyphosate,product label,herbicide,64,oz,rate per acre,glyphosate 64 oz/acre,,medium
+fmfcd-p212,212,possible duplicate,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone 5 oz/acre,,medium
+fmfcd-p212,212,possible duplicate,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Esplanade 200SC 5 oz/acre,,medium
+fmfcd-p212,212,possible duplicate,Glyphosate (product as written),glyphosate,product label,herbicide,64,oz,rate per acre,glyphosate 64 oz/acre,,medium
+fmfcd-p213,213,possible duplicate,Milestone,aminopyralid,product label,herbicide,5,oz,rate per acre,Milestone & Esplanade 5 oz/acre,,medium
+fmfcd-p213,213,possible duplicate,Triclopyr (product as written),triclopyr,product label,herbicide,64,oz,rate per acre,Triclopyr 64 oz/acre,,medium
+fmfcd-p213,213,possible duplicate,AquaMaster (aquatic glyphosate),glyphosate,product label,herbicide,64,oz,rate per acre,aquatic glyphosate 64 oz/acre,,medium
+fmfcd-p213,213,possible duplicate,Esplanade 200 SC,indaziflam,product label,herbicide,5,oz,rate per acre,Milestone & Esplanade 5 oz/acre,,medium
+fmfcd-p214,214,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qt/acre,,medium
+fmfcd-p214,214,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qt/acre,,medium
+fmfcd-p214,214,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qt per 100 gal of H2O,,medium
+fmfcd-p214,214,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qt per 100 gal of H2O,,medium
+fmfcd-p215,215,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p215,215,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p215,215,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p216,216,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p216,216,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p216,216,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO/No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p216,216,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO/No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p217,217,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p217,217,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p217,217,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal H2O,,medium
+fmfcd-p217,217,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts per 100 gal H2O,,medium
+fmfcd-p218,218,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p218,218,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p218,218,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts per 100 gal H2O,,medium
+fmfcd-p219,219,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p219,219,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p219,219,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p219,219,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p220,220,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p220,220,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p220,220,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal of H2O,,medium
+fmfcd-p221,221,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p221,221,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p221,221,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal of H2O,,medium
+fmfcd-p222,222,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p222,222,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p222,222,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal of H2O,,medium
+fmfcd-p223,223,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p223,223,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p223,223,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal of H2O,,medium
+fmfcd-p223,223,record,No Foam A,,,adjuvant,,,,,,medium
+fmfcd-p224,224,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p224,224,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p224,224,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO / No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p224,224,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO / No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p225,225,record,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p225,225,record,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p225,225,record,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p225,225,record,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p226,226,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qt/acre,,medium
+fmfcd-p226,226,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qt/acre,,medium
+fmfcd-p226,226,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qt per 100 gal of H2O,,medium
+fmfcd-p226,226,duplicate copy,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qt per 100 gal of H2O,,medium
+fmfcd-p227,227,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p227,227,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p227,227,duplicate copy,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p228,228,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p228,228,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p228,228,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO/No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p228,228,duplicate copy,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO/No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p229,229,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p229,229,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p229,229,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal H2O,,medium
+fmfcd-p229,229,duplicate copy,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts per 100 gal H2O,,medium
+fmfcd-p230,230,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p230,230,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p230,230,duplicate copy,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,No Foam A 2 qts per 100 gal H2O,,medium
+fmfcd-p231,231,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p231,231,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p231,231,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p231,231,duplicate copy,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p232,232,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p232,232,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 2 qts/acre,,medium
+fmfcd-p232,232,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal of H2O,,medium
+fmfcd-p233,233,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p233,233,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p233,233,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal of H2O,,medium
+fmfcd-p234,234,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p234,234,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p234,234,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal of H2O,,medium
+fmfcd-p235,235,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p235,235,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p235,235,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO 2 qts per 100 gal of H2O,,medium
+fmfcd-p235,235,duplicate copy,No Foam A,,,adjuvant,,,,,,medium
+fmfcd-p236,236,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p236,236,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p236,236,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO / No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p236,236,duplicate copy,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO / No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p237,237,duplicate copy,Glyphosate (product as written),glyphosate,product label,herbicide,2,qt,rate per acre,glyphosate 2 qts/acre,,medium
+fmfcd-p237,237,duplicate copy,Triclopyr (product as written),triclopyr,product label,herbicide,2,qt,rate per acre,Triclopyr 3 2 qts/acre,,medium
+fmfcd-p237,237,duplicate copy,Methylated seed oil (MSO),,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qts per 100 gal of H2O,,medium
+fmfcd-p237,237,duplicate copy,No Foam A,,,adjuvant,2,qt,rate per 100 gal water,MSO & No Foam A 2 qts per 100 gal of H2O,,medium
