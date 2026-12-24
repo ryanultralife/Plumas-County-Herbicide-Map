@@ -14,10 +14,10 @@ The portal texts say the portal's own form requirements were not inspected in th
 
 | File | Municipality | Channel | Status | Tracker row |
 |---|---|---|---|---|
-| 01-city-of-citrus-heights-pca.txt | City of Citrus Heights | Email, City Clerk | Unsent Gmail draft r-1232176360836837996 | city-of-citrus-heights-pca |
-| 02-town-of-apple-valley-pca.txt | Town of Apple Valley | Email, Town Clerk's Office | Unsent Gmail draft r-2768755041112397227 | town-of-apple-valley-pca |
-| 03-city-of-san-marcos-pca.txt | City of San Marcos | Email, City Clerk's Office | Unsent Gmail draft r-4247867554991236401 | city-of-san-marcos-pca |
-| 04-city-of-redondo-beach-pca.txt | City of Redondo Beach | Email, City Clerk's Office | Unsent Gmail draft r-3013684473712490615 | city-of-redondo-beach-pca |
+| 01-city-of-citrus-heights-pca.txt | City of Citrus Heights | Email, City Clerk | Unsent Gmail draft | city-of-citrus-heights-pca |
+| 02-town-of-apple-valley-pca.txt | Town of Apple Valley | Email, Town Clerk's Office | Unsent Gmail draft | town-of-apple-valley-pca |
+| 03-city-of-san-marcos-pca.txt | City of San Marcos | Email, City Clerk's Office | Unsent Gmail draft | city-of-san-marcos-pca |
+| 04-city-of-redondo-beach-pca.txt | City of Redondo Beach | Email, City Clerk's Office | Unsent Gmail draft | city-of-redondo-beach-pca |
 | 05-city-of-lancaster-pca-portal.txt | City of Lancaster | JustFOIA portal https://cityoflancasterca.justfoia.com/publicportal/home/newrequest | Portal text, not submitted | city-of-lancaster-pca |
 | 06-city-of-pomona-pca-portal.txt | City of Pomona | GovQA portal https://pomona.govqa.us/WEBAPP/_rs/SupportHome.aspx | Portal text, not submitted | city-of-pomona-pca |
 | 07-city-of-jurupa-valley-pca-portal.txt | City of Jurupa Valley | GovQA portal https://jurupavalleyca.govqa.us/WEBAPP/_rs/supporthome.aspx | Portal text, not submitted | city-of-jurupa-valley-pca |
@@ -59,17 +59,17 @@ The December 4 requests below had a 10-day follow-up sent on December 14 and a n
 
 | File | Agency | Channel | Status | Tracker row |
 |---|---|---|---|---|
-| 27-ltrid-canal-herbicide-second-followup.txt | Lower Tule River Irrigation District | Email, reply in the request thread | Unsent Gmail draft r1184744507072118260 | ltrid-canal-herbicide |
-| 28-merced-id-canal-herbicide-second-followup.txt | Merced Irrigation District | Email, reply in the request thread | Unsent Gmail draft r-72323605593307748 | merced-id-canal-herbicide |
-| 29-ycfcwcd-canal-herbicide-second-followup.txt | Yolo County Flood Control & Water Conservation District | Email, reply in the request thread | Unsent Gmail draft r1011276431880333892 | ycfcwcd-canal-herbicide |
-| 30-gcid-canal-herbicide-second-followup.txt | Glenn-Colusa Irrigation District | Email, reply in the request thread | Unsent Gmail draft r790624337891320379 | gcid-canal-herbicide |
-| 31-tehama-ag-sites-second-followup.txt | Tehama County Department of Agriculture | Email, reply in the request thread | Unsent Gmail draft r-5693401481648868568 | tehama-ag-sites |
-| 32-acid-canal-herbicide-second-followup.txt | Anderson-Cottonwood Irrigation District | Email, reply in the request thread | Unsent Gmail draft r8451657642015027941 | acid-canal-herbicide |
-| 33-lake-pw-roadside-second-followup.txt | Lake County Department of Public Works | Email, reply in the request thread | Unsent Gmail draft r-8368004536573173476 | lake-pw-roadside |
-| 34-tuolumne-pw-roadside-second-followup.txt | Tuolumne County Public Works | Email, reply in the request thread | Unsent Gmail draft r4960589657949808053 | tuolumne-pw-roadside |
-| 35-del-norte-ag-names-sites-second-followup.txt | Del Norte County Agricultural Commissioner | NextRequest #26-538 requester-notes address | Unsent Gmail draft r-6449960016502529417 | del-norte-ag-names-sites |
-| 36-lassen-ag-names-sites-second-followup.txt | Lassen County Department of Agriculture | Email, reply in the request thread | Unsent Gmail draft r3256656834403633621 | lassen-ag-names-sites |
-| 37-smud-row-herbicide-followup.txt | SMUD | Email, reply in the request thread | Unsent Gmail draft r-818493017738126797 | smud-row-herbicide |
+| 27-ltrid-canal-herbicide-second-followup.txt | Lower Tule River Irrigation District | Email, reply in the request thread | Unsent Gmail draft | ltrid-canal-herbicide |
+| 28-merced-id-canal-herbicide-second-followup.txt | Merced Irrigation District | Email, reply in the request thread | Unsent Gmail draft | merced-id-canal-herbicide |
+| 29-ycfcwcd-canal-herbicide-second-followup.txt | Yolo County Flood Control & Water Conservation District | Email, reply in the request thread | Unsent Gmail draft | ycfcwcd-canal-herbicide |
+| 30-gcid-canal-herbicide-second-followup.txt | Glenn-Colusa Irrigation District | Email, reply in the request thread | Unsent Gmail draft | gcid-canal-herbicide |
+| 31-tehama-ag-sites-second-followup.txt | Tehama County Department of Agriculture | Email, reply in the request thread | Unsent Gmail draft | tehama-ag-sites |
+| 32-acid-canal-herbicide-second-followup.txt | Anderson-Cottonwood Irrigation District | Email, reply in the request thread | Unsent Gmail draft | acid-canal-herbicide |
+| 33-lake-pw-roadside-second-followup.txt | Lake County Department of Public Works | Email, reply in the request thread | Unsent Gmail draft | lake-pw-roadside |
+| 34-tuolumne-pw-roadside-second-followup.txt | Tuolumne County Public Works | Email, reply in the request thread | Unsent Gmail draft | tuolumne-pw-roadside |
+| 35-del-norte-ag-names-sites-second-followup.txt | Del Norte County Agricultural Commissioner | NextRequest #26-538 requester-notes address | Unsent Gmail draft | del-norte-ag-names-sites |
+| 36-lassen-ag-names-sites-second-followup.txt | Lassen County Department of Agriculture | Email, reply in the request thread | Unsent Gmail draft | lassen-ag-names-sites |
+| 37-smud-row-herbicide-followup.txt | SMUD | Email, reply in the request thread | Unsent Gmail draft | smud-row-herbicide |
 
 Not drafted:
 - Siskiyou County Department of Agriculture (siskiyou-ag-names-sites): the County replied in the thread on 2026-12-22 that the request was forwarded to legal counsel and staff is working on it. Tracker note added; no follow-up.

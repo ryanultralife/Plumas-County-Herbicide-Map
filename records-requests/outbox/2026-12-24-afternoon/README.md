@@ -17,18 +17,18 @@ The portal texts say the portal's own form requirements were not inspected in th
 | 01-city-of-santa-maria-pca-portal.txt | City of Santa Maria | Santa Barbara | GovQA portal https://santamariaca.mycusthelp.com/WEBAPP/_rs/SupportHome.aspx | Portal text, not submitted | city-of-santa-maria-pca |
 | 02-city-of-tracy-pca-portal.txt | City of Tracy | San Joaquin | NextRequest portal https://cityoftracy.nextrequest.com/ | Portal text, not submitted | city-of-tracy-pca |
 | 03-city-of-hemet-pca-portal.txt | City of Hemet | Riverside | GovQA portal https://hemetca.govqa.us/WEBAPP/_rs/supporthome.aspx | Portal text, not submitted | city-of-hemet-pca |
-| 04-city-of-lakewood-pca.txt | City of Lakewood | Los Angeles | Email, City Clerk's Office (CityClerk@lakewoodca.gov) | Unsent Gmail draft r7398081259134689330 | city-of-lakewood-pca |
+| 04-city-of-lakewood-pca.txt | City of Lakewood | Los Angeles | Email, City Clerk's Office (CityClerk@lakewoodca.gov) | Unsent Gmail draft | city-of-lakewood-pca |
 | 05-city-of-mountain-view-pca-portal.txt | City of Mountain View | Santa Clara | NextRequest portal https://cityofmountainviewca.nextrequest.com/ | Portal text, not submitted | city-of-mountain-view-pca |
 | 06-city-of-tustin-pca-portal.txt | City of Tustin | Orange | NextRequest portal https://tustinca.nextrequest.com/ | Portal text, not submitted | city-of-tustin-pca |
 | 07-city-of-pleasanton-pca-portal.txt | City of Pleasanton | Alameda | GovQA portal https://pleasantonca.mycusthelp.com/WEBAPP/_rs/supporthome.aspx | Portal text, not submitted | city-of-pleasanton-pca |
 | 08-city-of-dublin-pca-portal.txt | City of Dublin | Alameda | NextRequest portal https://cityofdublinca.nextrequest.com/ | Portal text, not submitted | city-of-dublin-pca |
 | 09-city-of-baldwin-park-pca-portal.txt | City of Baldwin Park | Los Angeles | NextRequest portal https://cityofbaldwinparkca.nextrequest.com/ | Portal text, not submitted | city-of-baldwin-park-pca |
-| 10-city-of-palo-alto-pca.txt | City of Palo Alto | Santa Clara | Email, City Clerk's Office (City.Clerk@PaloAlto.gov) | Unsent Gmail draft r-2338786745530410199 | city-of-palo-alto-pca |
+| 10-city-of-palo-alto-pca.txt | City of Palo Alto | Santa Clara | Email, City Clerk's Office (City.Clerk@PaloAlto.gov) | Unsent Gmail draft | city-of-palo-alto-pca |
 | 11-city-of-san-clemente-pca-portal.txt | City of San Clemente | Orange | JustFOIA portal https://sanclementeca.justfoia.com/Forms/Launch/d705cbd6-1396-49b7-939e-8d86c5a87deb | Portal text, not submitted | city-of-san-clemente-pca |
 | 12-city-of-brentwood-pca-portal.txt | City of Brentwood | Contra Costa | NextRequest portal https://cityofbrentwood-ca.nextrequest.com/ | Portal text, not submitted | city-of-brentwood-pca |
 | 13-city-of-montebello-pca-portal.txt | City of Montebello | Los Angeles | NextRequest portal https://cityofmontebelloca.nextrequest.com/ | Portal text, not submitted | city-of-montebello-pca |
 | 14-city-of-porterville-pca-portal.txt | City of Porterville | Tulare | NextRequest portal https://portervilleca.nextrequest.com/ | Portal text, not submitted | city-of-porterville-pca |
-| 15-city-of-pico-rivera-pca.txt | City of Pico Rivera | Los Angeles | Email, City Clerk's Office (cityclerk@pico-rivera.org) | Unsent Gmail draft r7023599030012819325 | city-of-pico-rivera-pca |
+| 15-city-of-pico-rivera-pca.txt | City of Pico Rivera | Los Angeles | Email, City Clerk's Office (cityclerk@pico-rivera.org) | Unsent Gmail draft | city-of-pico-rivera-pca |
 | 16-city-of-encinitas-pca-portal.txt | City of Encinitas | San Diego | GovQA portal https://encinitasca.mycusthelp.com/WEBAPP/_rs/SupportHome.aspx | Portal text, not submitted | city-of-encinitas-pca |
 
 ### Not prepared this run

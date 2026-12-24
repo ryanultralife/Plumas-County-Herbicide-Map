@@ -14,10 +14,10 @@ Each request asks for application logs with locations, monthly use reports, the 
 
 | File | Agency | County | Channel (source) | Status | Tracker row |
 |---|---|---|---|---|---|
-| 01-tulare-county-public-works-roadside.txt | Tulare County Public Works (Resource Management Agency) | Tulare | Email, RMA public information request address (https://tularecounty.ca.gov/rma/contact-us); county NextRequest portal also offered | Unsent Gmail draft r-2918619903458267706 | tulare-pw-roadside |
-| 02-potter-valley-irrigation-district.txt | Potter Valley Irrigation District | Mendocino | Email, district email listed in the Mendocino LAFCo 2024 Municipal Service Review | Unsent Gmail draft r-2551183722551715967 | pvid-canal-herbicide |
-| 03-kaweah-delta-water-conservation-district.txt | Kaweah Delta Water Conservation District | Tulare | Email, general district inbox (https://kdwcd.com/contact-us) | Unsent Gmail draft r-6754893518924581727 | kdwcd-canal-herbicide |
-| 04-consolidated-irrigation-district.txt | Consolidated Irrigation District | Fresno / Tulare | Email, general district inbox (https://cidwater.com/contact-us/) | Unsent Gmail draft r-1146815285284281056 | cid-canal-herbicide |
+| 01-tulare-county-public-works-roadside.txt | Tulare County Public Works (Resource Management Agency) | Tulare | Email, RMA public information request address (https://tularecounty.ca.gov/rma/contact-us); county NextRequest portal also offered | Unsent Gmail draft | tulare-pw-roadside |
+| 02-potter-valley-irrigation-district.txt | Potter Valley Irrigation District | Mendocino | Email, district email listed in the Mendocino LAFCo 2024 Municipal Service Review | Unsent Gmail draft | pvid-canal-herbicide |
+| 03-kaweah-delta-water-conservation-district.txt | Kaweah Delta Water Conservation District | Tulare | Email, general district inbox (https://kdwcd.com/contact-us) | Unsent Gmail draft | kdwcd-canal-herbicide |
+| 04-consolidated-irrigation-district.txt | Consolidated Irrigation District | Fresno / Tulare | Email, general district inbox (https://cidwater.com/contact-us/) | Unsent Gmail draft | cid-canal-herbicide |
 | 05-sweetwater-authority-portal.txt | Sweetwater Authority | San Diego | NextRequest portal https://sweetwaterauthorityca.nextrequest.com/requests/new (linked from https://www.sweetwater.org/216/Public-Records-Request) | Portal text, not submitted | sweetwater-authority-herbicide |
 
 ## Duplicate check

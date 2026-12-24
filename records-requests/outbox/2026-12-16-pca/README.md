@@ -29,7 +29,7 @@ and Martinez, so this first batch covers those four.
 | File | City | Channel (from the City's own site) | Type | Status | Tracker row |
 |---|---|---|---|---|---|
 | 01-city-of-napa-pca-portal.txt | City of Napa | NextRequest portal https://cityofnapaca.nextrequest.com/ (linked from https://www.cityofnapa.org/302/Public-Records-Search) | New request | Portal text, not submitted | city-of-napa-pca |
-| 02-city-of-lodi-pca.txt | City of Lodi | Email to the City Clerk's Office, the custodian of records (https://www.lodi.gov/813/Public-Records); online form also offered | New request | Unsent Gmail draft r-59116308668721276 | city-of-lodi-pca |
+| 02-city-of-lodi-pca.txt | City of Lodi | Email to the City Clerk's Office, the custodian of records (https://www.lodi.gov/813/Public-Records); online form also offered | New request | Unsent Gmail draft | city-of-lodi-pca |
 | 03-city-of-concord-pca-portal.txt | City of Concord | NextRequest portal https://cityofconcordca.nextrequest.com/ (linked from the City Clerk FAQ, https://www.cityofconcord.org/FAQ.aspx?QID=66) | New request | Portal text, not submitted | city-of-concord-pca |
 | 04-city-of-martinez-pca-portal.txt | City of Martinez | NextRequest portal; the City's records page (https://www.cityofmartinez.org/how-do-i/public-record-request) says requests go through NextRequest, and https://cityofmartinezca.nextrequest.com/ identifies itself as the City of Martinez portal | New request | Portal text, not submitted | city-of-martinez-pca |
 

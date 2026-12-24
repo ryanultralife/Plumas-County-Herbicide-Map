@@ -6,37 +6,37 @@ Drafted requests for Tehama, Marin, Shasta, Siskiyou, Lake, Mendocino, Amador, T
 
 | File | Agency | County | Channel | Tracker row | Status |
 |---|---|---|---|---|---|
-| 01-tehama-ag-sites.txt | Tehama County Department of Agriculture | Tehama | Email, an individual office address (not repeated here) | tehama-ag-sites | Unsent Gmail draft r6894303022368924023 |
-| 02-rcd-tehama-herbicide.txt | Resource Conservation District of Tehama County | Tehama | Email, tcrcd@tehamacountyrcd.org | rcd-tehama-herbicide | Unsent Gmail draft r-6109870709720017626 |
-| 03-marin-ag-names-sites.txt | Marin County Department of Agriculture, Weights and Measures | Marin | Email, Marin.Dept.Ag@marincounty.gov | marin-ag-names-sites | Unsent Gmail draft r-4782858987907591392 |
+| 01-tehama-ag-sites.txt | Tehama County Department of Agriculture | Tehama | Email, an individual office address (not repeated here) | tehama-ag-sites | Unsent Gmail draft |
+| 02-rcd-tehama-herbicide.txt | Resource Conservation District of Tehama County | Tehama | Email, tcrcd@tehamacountyrcd.org | rcd-tehama-herbicide | Unsent Gmail draft |
+| 03-marin-ag-names-sites.txt | Marin County Department of Agriculture, Weights and Measures | Marin | Email, Marin.Dept.Ag@marincounty.gov | marin-ag-names-sites | Unsent Gmail draft |
 | 04-marin-ipm-herbicide-portal.txt | Marin County Parks (County IPM program; Parks and Public Works sites) | Marin | https://marincountyca.nextrequest.com/requests/new — department "Parks" if listed, otherwise unassigned | marin-ipm-herbicide | Portal copy, not submitted |
 | 05-shasta-ag-names-sites-portal.txt | Shasta County Department of Agriculture | Shasta | https://shastacountyca.nextrequest.com/requests/new — department "Agricultural Commissioner" | shasta-ag-names-sites | Portal copy, not submitted |
 | 06-shasta-pw-roadside-portal.txt | Shasta County Department of Public Works | Shasta | https://shastacountyca.nextrequest.com/requests/new — department "Public Works" | shasta-pw-roadside | Portal copy, not submitted |
-| 07-acid-canal-herbicide.txt | Anderson-Cottonwood Irrigation District | Shasta | Email, info@acidistrict.org | acid-canal-herbicide | Unsent Gmail draft r-7199732829060148017 |
+| 07-acid-canal-herbicide.txt | Anderson-Cottonwood Irrigation District | Shasta | Email, info@acidistrict.org | acid-canal-herbicide | Unsent Gmail draft |
 | 08-reu-row-herbicide-portal.txt | City of Redding (Redding Electric Utility) | Shasta | https://cityofredding.justfoia.com/publicportal — New Request | reu-row-herbicide | Portal copy, not submitted |
-| 09-siskiyou-ag-names-sites.txt | Siskiyou County Department of Agriculture | Siskiyou | Email, siskiyouag@co.siskiyou.ca.us | siskiyou-ag-names-sites | Unsent Gmail draft r2092192715605448576 |
+| 09-siskiyou-ag-names-sites.txt | Siskiyou County Department of Agriculture | Siskiyou | Email, siskiyouag@co.siskiyou.ca.us | siskiyou-ag-names-sites | Unsent Gmail draft |
 | 10-siskiyou-pw-roadside-portal.txt | Siskiyou County Department of Public Works | Siskiyou | https://siskiyoucountyca.govqa.us/WEBAPP/_rs/supporthome.aspx — department Public Works | siskiyou-pw-roadside | Portal copy, not submitted |
-| 11-lake-ag-names-sites.txt | Lake County Department of Agriculture | Lake | Email, lakeag@lakecountyca.gov | lake-ag-names-sites | Unsent Gmail draft r8116225230536261395 |
-| 12-lake-pw-roadside.txt | Lake County Department of Public Works | Lake | Email, PublicWorks@lakecountyca.gov | lake-pw-roadside | Unsent Gmail draft r4012510524555343028 |
+| 11-lake-ag-names-sites.txt | Lake County Department of Agriculture | Lake | Email, lakeag@lakecountyca.gov | lake-ag-names-sites | Unsent Gmail draft |
+| 12-lake-pw-roadside.txt | Lake County Department of Public Works | Lake | Email, PublicWorks@lakecountyca.gov | lake-pw-roadside | Unsent Gmail draft |
 | 13-mendocino-ag-sites-portal.txt | Mendocino County Department of Agriculture | Mendocino | https://mendocinocounty.nextrequest.com/requests/new — department "Agriculture" | mendocino-ag-sites | Portal copy, not submitted |
-| 14-amador-ag-names-sites.txt | Amador County Department of Agriculture | Amador | Email, agriculture@amadorgov.org | amador-ag-names-sites | Unsent Gmail draft r8006821265332707922 |
-| 15-amador-pw-roadside.txt | Amador County Transportation and Public Works | Amador | Email, records@amadorcounty.gov | amador-pw-roadside | Unsent Gmail draft r-2961726880992239520 |
-| 16-tuolumne-ag-names-sites.txt | Tuolumne County Agricultural Commissioner | Tuolumne | Email, AgCommissioner@tuolumnecounty.ca.gov | tuolumne-ag-names-sites | Unsent Gmail draft r-2173985211159867944 |
-| 17-tuolumne-pw-roadside.txt | Tuolumne County Public Works (Road Operations) | Tuolumne | Email, pw@tuolumnecounty.ca.gov | tuolumne-pw-roadside | Unsent Gmail draft r7696054947076667114 |
-| 18-tuolumne-rim-fire-herbicide.txt | Tuolumne County Administration Office (Rim Fire Master Stewardship Agreement) | Tuolumne | Email, an individual office address (not repeated here) | tuolumne-rim-fire-herbicide | Unsent Gmail draft r946738985152277236 |
-| 19-tud-ditch-herbicide.txt | Tuolumne Utilities District | Tuolumne | Email, customersvc@tudwater.com | tud-ditch-herbicide | Unsent Gmail draft r2311756518058164774 |
+| 14-amador-ag-names-sites.txt | Amador County Department of Agriculture | Amador | Email, agriculture@amadorgov.org | amador-ag-names-sites | Unsent Gmail draft |
+| 15-amador-pw-roadside.txt | Amador County Transportation and Public Works | Amador | Email, records@amadorcounty.gov | amador-pw-roadside | Unsent Gmail draft |
+| 16-tuolumne-ag-names-sites.txt | Tuolumne County Agricultural Commissioner | Tuolumne | Email, AgCommissioner@tuolumnecounty.ca.gov | tuolumne-ag-names-sites | Unsent Gmail draft |
+| 17-tuolumne-pw-roadside.txt | Tuolumne County Public Works (Road Operations) | Tuolumne | Email, pw@tuolumnecounty.ca.gov | tuolumne-pw-roadside | Unsent Gmail draft |
+| 18-tuolumne-rim-fire-herbicide.txt | Tuolumne County Administration Office (Rim Fire Master Stewardship Agreement) | Tuolumne | Email, an individual office address (not repeated here) | tuolumne-rim-fire-herbicide | Unsent Gmail draft |
+| 19-tud-ditch-herbicide.txt | Tuolumne Utilities District | Tuolumne | Email, customersvc@tudwater.com | tud-ditch-herbicide | Unsent Gmail draft |
 | 20-nevada-pw-roadside-portal.txt | Nevada County Department of Public Works | Nevada | https://nevadacountyca.govqa.us/WEBAPP/_rs/supporthome.aspx — Community Development Agency Records (Public Works) | nevada-pw-roadside | Portal copy, not submitted |
-| 21-calaveras-ag-names-sites.txt | Calaveras County Agriculture, Weights and Measures | Calaveras | Email, agpublic@calaverascounty.gov | calaveras-ag-names-sites | Unsent Gmail draft r-1277649224474142877 |
-| 22-calaveras-pw-roadside.txt | Calaveras County Department of Public Works | Calaveras | Email, PubWorks@CalaverasCounty.gov | calaveras-pw-roadside | Unsent Gmail draft r-6012047302704438232 |
-| 23-ccwd-herbicide.txt | Calaveras County Water District | Calaveras | Email, administration@ccwd.org | ccwd-herbicide | Unsent Gmail draft r5731220324399009393 |
-| 24-iid-herbicide.txt | Imperial Irrigation District | Imperial | Email, CPRA@iid.com | iid-herbicide | Unsent Gmail draft r2705710055927495565 |
+| 21-calaveras-ag-names-sites.txt | Calaveras County Agriculture, Weights and Measures | Calaveras | Email, agpublic@calaverascounty.gov | calaveras-ag-names-sites | Unsent Gmail draft |
+| 22-calaveras-pw-roadside.txt | Calaveras County Department of Public Works | Calaveras | Email, PubWorks@CalaverasCounty.gov | calaveras-pw-roadside | Unsent Gmail draft |
+| 23-ccwd-herbicide.txt | Calaveras County Water District | Calaveras | Email, administration@ccwd.org | ccwd-herbicide | Unsent Gmail draft |
+| 24-iid-herbicide.txt | Imperial Irrigation District | Imperial | Email, CPRA@iid.com | iid-herbicide | Unsent Gmail draft |
 | 25-del-norte-ag-names-sites-portal.txt | Del Norte County Agricultural Commissioner | Del Norte | https://delnortecountyca.nextrequest.com/requests/new — department "Agriculture" | del-norte-ag-names-sites | Portal copy, not submitted |
-| 26-lassen-ag-names-sites.txt | Lassen County Department of Agriculture | Lassen | Email, LCAGR@co.lassen.ca.us | lassen-ag-names-sites | Unsent Gmail draft r8947000484720659929 |
-| 27-modoc-ag-names-sites-row.txt | Modoc County Department of Agriculture | Modoc | Email, agcommissioner@co.modoc.ca.us | modoc-ag-names-sites-row | Unsent Gmail draft r5012050727559113412 |
-| 28-mariposa-ag-names-sites.txt | Mariposa County Agricultural Commissioner | Mariposa | Email, agcomm@mariposacounty.gov | mariposa-ag-names-sites | Unsent Gmail draft r7378584810843727542 |
+| 26-lassen-ag-names-sites.txt | Lassen County Department of Agriculture | Lassen | Email, LCAGR@co.lassen.ca.us | lassen-ag-names-sites | Unsent Gmail draft |
+| 27-modoc-ag-names-sites-row.txt | Modoc County Department of Agriculture | Modoc | Email, agcommissioner@co.modoc.ca.us | modoc-ag-names-sites-row | Unsent Gmail draft |
+| 28-mariposa-ag-names-sites.txt | Mariposa County Agricultural Commissioner | Mariposa | Email, agcomm@mariposacounty.gov | mariposa-ag-names-sites | Unsent Gmail draft |
 | 29-mariposa-pw-roadside-portal.txt | Mariposa County Department of Public Works | Mariposa | https://mariposacounty.nextrequest.com/requests/new — department "Public Works" | mariposa-pw-roadside | Portal copy, not submitted |
-| 30-trinity-ag-names-sites.txt | Trinity County Agriculture / Weights and Measures | Trinity | Email, an individual office address (not repeated here) | trinity-ag-names-sites | Unsent Gmail draft r7515302855838561445 |
-| 31-sierra-ag-names-sites.txt | Plumas-Sierra Counties Department of Agriculture (Sierra County) | Sierra | Email, an individual office address (not repeated here) | sierra-ag-names-sites | Unsent Gmail draft r651677170844016094 |
+| 30-trinity-ag-names-sites.txt | Trinity County Agriculture / Weights and Measures | Trinity | Email, an individual office address (not repeated here) | trinity-ag-names-sites | Unsent Gmail draft |
+| 31-sierra-ag-names-sites.txt | Plumas-Sierra Counties Department of Agriculture (Sierra County) | Sierra | Email, an individual office address (not repeated here) | sierra-ag-names-sites | Unsent Gmail draft |
 | 32-inyo-mono-ag-names-sites-portal.txt | Inyo/Mono Counties Agricultural Commissioner | Inyo / Mono | https://inyocountyca.nextrequest.com/requests/new — department "Agricultural Commissioner" | inyo-mono-ag-names-sites | Portal copy, not submitted |
 | 33-ladwp-eastern-sierra-herbicide-portal.txt | Los Angeles Department of Water and Power | Inyo / Mono | https://ladwpcpra-ca.nextrequest.com/requests/new — department "Los Angeles Department of Water and Power" | ladwp-eastern-sierra-herbicide | Portal copy, not submitted |
 

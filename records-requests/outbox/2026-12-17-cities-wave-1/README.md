@@ -17,14 +17,14 @@ Each request uses `records-requests/templates/city-county-public-property-pca.md
 
 | File | Municipality | County | Official channel | Status | Tracker row |
 |---|---|---|---|---|---|
-| 01-city-of-eureka-pca.txt | City of Eureka | Humboldt | Email to Office of the City Attorney (https://www.eurekaca.gov/393/Public-Records-Requests) | Unsent Gmail draft r-4725599205029906306 | city-of-eureka-pca |
-| 02-city-of-santa-cruz-pca.txt | City of Santa Cruz | Santa Cruz | Email to City Clerk's Office (https://www.santacruzca.gov/Government/City-Departments/City-Clerk/Public-Records-Request) | Unsent Gmail draft r-7341025425701908101 | city-of-santa-cruz-pca |
-| 03-city-of-santa-barbara-pca.txt | City of Santa Barbara | Santa Barbara | Email to City Clerk's Office (https://santabarbaraca.gov/government/city-hall/city-administrator/city-clerk) | Unsent Gmail draft r-3664205246333654170 | city-of-santa-barbara-pca |
-| 04-city-of-irvine-pca.txt | City of Irvine | Orange | Email to Office of Records (Irvine Quick Records) (https://cityofirvine.gov/city-clerks-office/welcome-irvine-quick-records) | Unsent Gmail draft r115305186177350737 | city-of-irvine-pca |
-| 05-city-of-placerville-pca.txt | City of Placerville | El Dorado | Email to City Clerk's Office (https://placerville.ca.gov/city-clerk) | Unsent Gmail draft r1775518157949246817 | city-of-placerville-pca |
-| 06-city-of-woodland-pca.txt | City of Woodland | Yolo | Email to City Clerk's Office (https://cityofwoodland.gov/730/Public-Records-Request) | Unsent Gmail draft r3757464325091173114 | city-of-woodland-pca |
-| 07-city-of-yreka-pca.txt | City of Yreka | Siskiyou | Email to City Clerk's Office (https://yrekaca.gov/156/City-Clerk) | Unsent Gmail draft r6731920288985265670 | city-of-yreka-pca |
-| 08-city-of-ukiah-pca.txt | City of Ukiah | Mendocino | Email to City Clerk's Office (https://cityofukiah.com/city-clerk/) | Unsent Gmail draft r5013335658112798490 | city-of-ukiah-pca |
+| 01-city-of-eureka-pca.txt | City of Eureka | Humboldt | Email to Office of the City Attorney (https://www.eurekaca.gov/393/Public-Records-Requests) | Unsent Gmail draft | city-of-eureka-pca |
+| 02-city-of-santa-cruz-pca.txt | City of Santa Cruz | Santa Cruz | Email to City Clerk's Office (https://www.santacruzca.gov/Government/City-Departments/City-Clerk/Public-Records-Request) | Unsent Gmail draft | city-of-santa-cruz-pca |
+| 03-city-of-santa-barbara-pca.txt | City of Santa Barbara | Santa Barbara | Email to City Clerk's Office (https://santabarbaraca.gov/government/city-hall/city-administrator/city-clerk) | Unsent Gmail draft | city-of-santa-barbara-pca |
+| 04-city-of-irvine-pca.txt | City of Irvine | Orange | Email to Office of Records (Irvine Quick Records) (https://cityofirvine.gov/city-clerks-office/welcome-irvine-quick-records) | Unsent Gmail draft | city-of-irvine-pca |
+| 05-city-of-placerville-pca.txt | City of Placerville | El Dorado | Email to City Clerk's Office (https://placerville.ca.gov/city-clerk) | Unsent Gmail draft | city-of-placerville-pca |
+| 06-city-of-woodland-pca.txt | City of Woodland | Yolo | Email to City Clerk's Office (https://cityofwoodland.gov/730/Public-Records-Request) | Unsent Gmail draft | city-of-woodland-pca |
+| 07-city-of-yreka-pca.txt | City of Yreka | Siskiyou | Email to City Clerk's Office (https://yrekaca.gov/156/City-Clerk) | Unsent Gmail draft | city-of-yreka-pca |
+| 08-city-of-ukiah-pca.txt | City of Ukiah | Mendocino | Email to City Clerk's Office (https://cityofukiah.com/city-clerk/) | Unsent Gmail draft | city-of-ukiah-pca |
 | 09-city-of-arcata-pca-portal.txt | City of Arcata | Humboldt | JustFOIA portal https://cityofarcata.justfoia.com/publicportal/home/newrequest (https://cityofarcata.org/285/Public-Records-Requests) | Portal text, not submitted | city-of-arcata-pca |
 | 10-city-of-petaluma-pca-portal.txt | City of Petaluma | Sonoma | NextRequest portal https://cityofpetalumaca.nextrequest.com/requests/new (https://cityofpetaluma.org/request-for-public-records/) | Portal text, not submitted | city-of-petaluma-pca |
 | 11-city-of-salinas-pca-portal.txt | City of Salinas | Monterey | NextRequest portal https://city-of-salinas-ca.nextrequest.com/requests/new (https://www.salinas.gov/City-Hall/Departments/City-Clerk) | Portal text, not submitted | city-of-salinas-pca |

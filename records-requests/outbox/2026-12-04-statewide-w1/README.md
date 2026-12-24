@@ -4,16 +4,16 @@ Drafted California Public Records Act requests to fill map gaps in Monterey, Fre
 
 | File | Agency | County | Channel | Tracker row | Status |
 |---|---|---|---|---|---|
-| 01-mcwra-herbicide.txt | Monterey County Water Resources Agency | Monterey | Email, mcwater@countyofmonterey.gov | mcwra-herbicide | Unsent Gmail draft r-552318020220074750 |
+| 01-mcwra-herbicide.txt | Monterey County Water Resources Agency | Monterey | Email, mcwater@countyofmonterey.gov | mcwra-herbicide | Unsent Gmail draft |
 | 02-caltrans-d5-portal.txt | Caltrans District 5 | Monterey / San Luis Obispo / Santa Barbara / Santa Cruz / San Benito | https://caltrans.mycusthelp.com/ — name "Caltrans District 5" in the request | caltrans-d5 | Portal copy, not submitted |
 | 03-fmfcd-herbicide-form.txt | Fresno Metropolitan Flood Control District | Fresno | https://www.fresnofloodcontrol.org/contact-us/ — "General Inquiries & Public Records Requests" form | fmfcd-herbicide | Form copy, not submitted |
 | 04-westlands-canal-herbicide-form.txt | Westlands Water District | Fresno | https://wwd.ca.gov/contact-us/ — choose "Public Record Act Requests" under "Question Regarding" | westlands-canal-herbicide | Form copy, not submitted |
-| 05-tulare-id-canal-herbicide.txt | Tulare Irrigation District | Tulare | Email, records contact listed on the agency's site (address not repeated here) | tulare-id-canal-herbicide | Unsent Gmail draft r6129359472714318378 |
-| 06-ltrid-canal-herbicide.txt | Lower Tule River Irrigation District | Tulare | Email, customerservice@ltrid.org | ltrid-canal-herbicide | Unsent Gmail draft r7527992402540914358 |
+| 05-tulare-id-canal-herbicide.txt | Tulare Irrigation District | Tulare | Email, records contact listed on the agency's site (address not repeated here) | tulare-id-canal-herbicide | Unsent Gmail draft |
+| 06-ltrid-canal-herbicide.txt | Lower Tule River Irrigation District | Tulare | Email, customerservice@ltrid.org | ltrid-canal-herbicide | Unsent Gmail draft |
 | 07-caltrans-d6-tulare-kings-madera-portal.txt | Caltrans District 6 | Tulare / Kings / Madera | https://caltrans.mycusthelp.com/ — name "Caltrans District 6" in the request | caltrans-d6-tulare-kings-madera | Portal copy, not submitted |
 | 08-la-ag-sites-form.txt | Los Angeles County Agricultural Commissioner/Weights & Measures | Los Angeles | Signed county "Request to Inspect or Copy Public Records" form (ink signature required by county ordinance); a photo or scan of the signed form is emailed to the department's public records contact, referencing this request text | la-ag-sites | Form copy, not submitted |
-| 09-lacpw-herbicide.txt | Los Angeles County Public Works (roads and Los Angeles County Flood Control District) | Los Angeles | Email, DPWPRRS@dpw.lacounty.gov | lacpw-herbicide | Unsent Gmail draft r-7885420822135417596 |
-| 10-metrolink-row-herbicide.txt | Southern California Regional Rail Authority (Metrolink) | Los Angeles / Orange / Ventura / San Bernardino / Riverside / San Diego | Email, PublicRecordsRequest@scrra.net | metrolink-row-herbicide | Unsent Gmail draft r3360628020153266578 |
+| 09-lacpw-herbicide.txt | Los Angeles County Public Works (roads and Los Angeles County Flood Control District) | Los Angeles | Email, DPWPRRS@dpw.lacounty.gov | lacpw-herbicide | Unsent Gmail draft |
+| 10-metrolink-row-herbicide.txt | Southern California Regional Rail Authority (Metrolink) | Los Angeles / Orange / Ventura / San Bernardino / Riverside / San Diego | Email, PublicRecordsRequest@scrra.net | metrolink-row-herbicide | Unsent Gmail draft |
 | 11-caltrans-d7-portal.txt | Caltrans District 7 | Los Angeles / Ventura | https://caltrans.mycusthelp.com/ — name "Caltrans District 7" in the request | caltrans-d7 | Portal copy, not submitted |
 | 12-sd-ag-sites-portal.txt | San Diego County Agriculture, Weights & Measures | San Diego | https://pra.sandiegocounty.gov/requests/new — Department: Agriculture, Weights & Measures | sd-ag-sites | Portal copy, not submitted |
 | 13-sd-dpw-roadside-portal.txt | County of San Diego Department of Public Works (Roadside Vegetation Management Program) | San Diego | https://pra.sandiegocounty.gov/requests/new — Department: Public Works (please also route to Agriculture, Weights & Measures, Integrated Pest Control Program) | sd-dpw-roadside | Portal copy, not submitted |
@@ -21,14 +21,14 @@ Drafted California Public Records Act requests to fill map gaps in Monterey, Fre
 | 15-caltrans-d11-portal.txt | Caltrans District 11 | San Diego / Imperial | https://caltrans.mycusthelp.com/ — name "Caltrans District 11" in the request | caltrans-d11 | Portal copy, not submitted |
 | 16-ocwd-herbicide-form.txt | Orange County Water District | Orange | https://www.ocwd.com/contact-us/public-records-request/general-public-records-request/ | ocwd-herbicide | Form copy, not submitted |
 | 17-ventura-pwa-herbicide-portal.txt | Ventura County Public Works Agency (roads and Ventura County Watershed Protection District) | Ventura | https://ventura.nextrequest.com/requests/new — Department: Public Works Agency | ventura-pwa-herbicide | Portal copy, not submitted |
-| 18-sj-pw-roadside.txt | San Joaquin County Department of Public Works | San Joaquin | Email, PWInfoSupport@sjgov.org | sj-pw-roadside | Unsent Gmail draft r-8125409563647846317 |
-| 19-ssjid-canal-herbicide.txt | South San Joaquin Irrigation District | San Joaquin | Email, records contact listed on the agency's site (address not repeated here) | ssjid-canal-herbicide | Unsent Gmail draft r-1404986448753096747 |
+| 18-sj-pw-roadside.txt | San Joaquin County Department of Public Works | San Joaquin | Email, PWInfoSupport@sjgov.org | sj-pw-roadside | Unsent Gmail draft |
+| 19-ssjid-canal-herbicide.txt | South San Joaquin Irrigation District | San Joaquin | Email, records contact listed on the agency's site (address not repeated here) | ssjid-canal-herbicide | Unsent Gmail draft |
 | 20-caltrans-d10-sj-merced-foothills-portal.txt | Caltrans District 10 | San Joaquin / Merced / Alpine / Amador / Calaveras / Mariposa / Tuolumne | https://caltrans.mycusthelp.com/ — name "Caltrans District 10" in the request | caltrans-d10-sj-merced-foothills | Portal copy, not submitted |
 | 21-sb-ag-sites-portal.txt | San Bernardino County Agriculture/Weights & Measures | San Bernardino | https://sanbernardinocounty.nextrequest.com/requests/new — Department: Agriculture/Weights & Measures | sb-ag-sites | Portal copy, not submitted |
 | 22-sb-dpw-herbicide-portal.txt | San Bernardino County Department of Public Works (roads and San Bernardino County Flood Control District) | San Bernardino | https://sanbernardinocounty.nextrequest.com/requests/new — Department: Public Works | sb-dpw-herbicide | Portal copy, not submitted |
 | 23-caltrans-d8-portal.txt | Caltrans District 8 | San Bernardino / Riverside | https://caltrans.mycusthelp.com/ — name "Caltrans District 8" in the request | caltrans-d8 | Portal copy, not submitted |
 | 24-merced-pw-roadside-form.txt | Merced County Department of Public Works | Merced | https://www.countyofmerced.com/forms.aspx?FID=184 — Public Records Act Request (Public Works Department) | merced-pw-roadside | Form copy, not submitted |
-| 25-merced-id-canal-herbicide.txt | Merced Irrigation District | Merced | Email, records contact listed on the agency's site (address not repeated here) | merced-id-canal-herbicide | Unsent Gmail draft r-8693516776399554680 |
+| 25-merced-id-canal-herbicide.txt | Merced Irrigation District | Merced | Email, records contact listed on the agency's site (address not repeated here) | merced-id-canal-herbicide | Unsent Gmail draft |
 
 Where an agency publishes only an individual's address as its records contact, the Gmail draft goes to that address but the address is not repeated in this repo.
 

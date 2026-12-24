@@ -34,7 +34,7 @@ Channel rule: where the agency's official public records page lists an official 
 
 | File | Agency | State | Official channel | Status | Tracker row |
 |---|---|---|---|---|---|
-| 01-nv-ndot-roadside.txt | Nevada Department of Transportation | Nevada | Email to Records Management Section (Public Records) (https://dot.nv.gov/doing-business/contact-us/public-records-request) | Unsent Gmail draft r-3478431301538293670 | ndot-roadside |
+| 01-nv-ndot-roadside.txt | Nevada Department of Transportation | Nevada | Email to Records Management Section (Public Records) (https://dot.nv.gov/doing-business/contact-us/public-records-request) | Unsent Gmail draft | ndot-roadside |
 | 02-or-odot-roadside-portal.txt | Oregon Department of Transportation | Oregon | ODOT GovQA portal https://odot.govqa.us/WEBAPP/_rs/supporthome.aspx (https://www.oregon.gov/odot/get-involved/pages/public-records.aspx) | Portal text, not submitted | odot-roadside |
 | 03-wa-wsdot-roadside-portal.txt | Washington State Department of Transportation | Washington | WSDOT Public Disclosure Request Center https://wsdot.mycusthelp.com/WEBAPP/_rs/supporthome.aspx (https://wsdot.wa.gov/about/contacts/public-disclosure) | Portal text, not submitted | wsdot-roadside |
 | 04-id-itd-roadside-portal.txt | Idaho Transportation Department | Idaho | ITD GovQA portal https://itdidaho.govqa.us/WEBAPP/_rs/ (https://itd.idaho.gov/service/public-records-requests/) | Portal text, not submitted | itd-roadside |
@@ -47,12 +47,12 @@ Channel rule: where the agency's official public records page lists an official 
 | File | Agency | State | Official channel | Status | Tracker row |
 |---|---|---|---|---|---|
 | (not drafted) | Arizona Department of Agriculture | Arizona | Unverified | Not drafted | (none) |
-| 09-wa-wsda-pesticide-records.txt | Washington State Department of Agriculture | Washington | Email to Public Disclosure office (https://agr.wa.gov/Contact-Us/Public-Disclosure) | Unsent Gmail draft r-3930769691294937209 | wsda-pesticide-records |
-| 10-wa-dnr-forest-herbicide.txt | Washington State Department of Natural Resources | Washington | Email to Public Disclosure Office (https://dnr.wa.gov/submit-public-disclosure-request) | Unsent Gmail draft r-8879595284103955771 | wa-dnr-forest-herbicide |
-| 11-nv-nda-statewide-pesticide-records.txt | Nevada Department of Agriculture | Nevada | Email to Public Records Officer (https://agri.nv.gov/Outreach/Public_Records/) | Unsent Gmail draft r1358599556717449122 | nda-statewide-pesticide-records |
-| 12-id-isda-pesticide-records.txt | Idaho State Department of Agriculture | Idaho | Email to Public Records (https://agri.idaho.gov/public-records-request/) | Unsent Gmail draft r7942171070639452179 | isda-pesticide-records |
+| 09-wa-wsda-pesticide-records.txt | Washington State Department of Agriculture | Washington | Email to Public Disclosure office (https://agr.wa.gov/Contact-Us/Public-Disclosure) | Unsent Gmail draft | wsda-pesticide-records |
+| 10-wa-dnr-forest-herbicide.txt | Washington State Department of Natural Resources | Washington | Email to Public Disclosure Office (https://dnr.wa.gov/submit-public-disclosure-request) | Unsent Gmail draft | wa-dnr-forest-herbicide |
+| 11-nv-nda-statewide-pesticide-records.txt | Nevada Department of Agriculture | Nevada | Email to Public Records Officer (https://agri.nv.gov/Outreach/Public_Records/) | Unsent Gmail draft | nda-statewide-pesticide-records |
+| 12-id-isda-pesticide-records.txt | Idaho State Department of Agriculture | Idaho | Email to Public Records (https://agri.idaho.gov/public-records-request/) | Unsent Gmail draft | isda-pesticide-records |
 | 13-mt-mda-pesticide-records-portal.txt | Montana Department of Agriculture | Montana | Montana Office of Public Information Requests portal (select the Department of Agriculture) https://mt-pir.arkcase.us/pir/portal/reading-room (https://doa.mt.gov/OPIR/agencies) | Portal text, not submitted | mda-pesticide-records |
-| 14-co-cda-pesticide-records.txt | Colorado Department of Agriculture | Colorado | Email to CORA liaison (https://ag.colorado.gov/cora-and-records-requests) | Unsent Gmail draft r-8143929492476446480 | cda-pesticide-records |
+| 14-co-cda-pesticide-records.txt | Colorado Department of Agriculture | Colorado | Email to CORA liaison (https://ag.colorado.gov/cora-and-records-requests) | Unsent Gmail draft | cda-pesticide-records |
 
 ### Major city
 
@@ -61,18 +61,18 @@ Channel rule: where the agency's official public records page lists an official 
 | 15-nv-city-of-reno-portal.txt | City of Reno | Nevada | Reno GovQA portal https://reno.govqa.us/WEBAPP/_rs/supporthome.aspx (https://www.reno.gov/government/departments/city-clerk/public-records/index.php) | Portal text, not submitted | reno-city-herbicide |
 | 16-nv-city-of-las-vegas-portal.txt | City of Las Vegas | Nevada | Las Vegas Nevada Public Records Center https://lasvegasnv.mycusthelp.com/WEBAPP/_rs/supporthome.aspx (https://www.lasvegasnevada.gov/Government/Transparency) | Portal text, not submitted | las-vegas-city-herbicide |
 | 17-or-city-of-portland-portal.txt | City of Portland | Oregon | City of Portland public records request portal (GovQA) https://portlandor.govqa.us/WEBAPP/_rs/supporthome.aspx (https://www.portland.gov/public-records/request) | Portal text, not submitted | portland-city-herbicide |
-| 18-or-city-of-eugene.txt | City of Eugene | Oregon | Email to City Recorder's Office (https://www.eugene-or.gov/519) | Unsent Gmail draft r-7793076557986823521 | eugene-city-herbicide |
+| 18-or-city-of-eugene.txt | City of Eugene | Oregon | Email to City Recorder's Office (https://www.eugene-or.gov/519) | Unsent Gmail draft | eugene-city-herbicide |
 | 19-wa-city-of-seattle-portal.txt | City of Seattle | Washington | City of Seattle Public Records Request Center https://city-seattle.mycusthelp.com/webapp/_rs/supporthome.aspx (https://www.seattle.gov/public-records/public-records-request-center) | Portal text, not submitted | seattle-city-herbicide |
-| 20-wa-city-of-tacoma.txt | City of Tacoma | Washington | Email to Public Records Office (https://tacoma.gov/government/departments/public-records-office/) | Unsent Gmail draft r-4816526800815578414 | tacoma-city-herbicide |
-| 21-wa-city-of-spokane.txt | City of Spokane | Washington | Email to Office of the City Clerk (https://my.spokanecity.org/administrative/public-records/) | Unsent Gmail draft r4345498531511751684 | spokane-city-herbicide |
+| 20-wa-city-of-tacoma.txt | City of Tacoma | Washington | Email to Public Records Office (https://tacoma.gov/government/departments/public-records-office/) | Unsent Gmail draft | tacoma-city-herbicide |
+| 21-wa-city-of-spokane.txt | City of Spokane | Washington | Email to Office of the City Clerk (https://my.spokanecity.org/administrative/public-records/) | Unsent Gmail draft | spokane-city-herbicide |
 | 22-id-city-of-boise-portal.txt | City of Boise | Idaho | City of Boise public records access form https://www.cityofboise.org/departments/city-clerk/public-records/public-records-access/ (https://www.cityofboise.org/departments/city-clerk/public-records/) | Portal text, not submitted | boise-city-herbicide |
 | 23-az-city-of-phoenix-portal.txt | City of Phoenix | Arizona | City of Phoenix GovQA portal https://cityofphoenixaz.govqa.us/WEBAPP/_rs/supporthome.aspx (https://www.phoenix.gov/administration/departments/communications/programs/public-records.html) | Portal text, not submitted | phoenix-city-herbicide |
-| 24-az-city-of-tucson.txt | City of Tucson | Arizona | Email to City Clerk's Office (https://www.tucsonaz.gov/Departments/Clerks/Public-Records) | Unsent Gmail draft r1591196793840989163 | tucson-city-herbicide |
+| 24-az-city-of-tucson.txt | City of Tucson | Arizona | Email to City Clerk's Office (https://www.tucsonaz.gov/Departments/Clerks/Public-Records) | Unsent Gmail draft | tucson-city-herbicide |
 | 25-mt-city-of-missoula-portal.txt | City of Missoula | Montana | City of Missoula NextRequest portal https://missoulamt.nextrequest.com/ (https://www.missoula.gov/292/Records) | Portal text, not submitted | missoula-city-herbicide |
 | 26-mt-city-of-bozeman-portal.txt | City of Bozeman | Montana | City of Bozeman records request form (Smartsheet) https://app.smartsheet.com/b/form/f02a394ba3824c4ca42fb3b2e3d2d4dc (https://www.bozemanmt.gov/departments/administration/city-clerk/records-request) | Portal text, not submitted | bozeman-city-herbicide |
 | 27-co-city-of-denver-portal.txt | City and County of Denver | Colorado | Denver Parks and Recreation and DOTI CORA web forms https://us.openforms.com/Form/9e300492-2ef4-4c3a-a69d-f806102ff2ca; DOTI CORA form https://us.openforms.com/Form/72b32f78-aafd-4753-85fc-01fc913cb9fc (https://www.denvergov.org/Open-Records-CORA) | Portal text, not submitted | denver-city-herbicide |
 | 28-co-city-of-boulder-portal.txt | City of Boulder | Colorado | City of Boulder Open Records Request form https://documents.bouldercolorado.gov/Forms/OpenRecordsRequest (https://bouldercolorado.gov/open-records-request) | Portal text, not submitted | boulder-city-herbicide |
-| 29-co-city-of-fort-collins.txt | City of Fort Collins | Colorado | Email to City Clerk's Office (CORA) (https://www.fortcollins.gov/Government/Records-and-Documents/Public-Records) | Unsent Gmail draft r-1167815326117473510 | fort-collins-city-herbicide |
+| 29-co-city-of-fort-collins.txt | City of Fort Collins | Colorado | Email to City Clerk's Office (CORA) (https://www.fortcollins.gov/Government/Records-and-Documents/Public-Records) | Unsent Gmail draft | fort-collins-city-herbicide |
 
 ## Batch by state
 

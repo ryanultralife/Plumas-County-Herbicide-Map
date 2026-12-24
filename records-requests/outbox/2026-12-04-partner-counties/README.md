@@ -9,14 +9,14 @@ Drafted California Public Records Act requests to fill map gaps in five partner 
 | 03-oc-agricultural-commissioner-portal.txt | Orange County Agricultural Commissioner | Orange | NextRequest portal, department OC Public Works | orange-ag-sites | Portal copy, not submitted |
 | 04-humboldt-agricultural-commissioner-portal.txt | Humboldt County Agricultural Commissioner | Humboldt | NextRequest portal (https://humboldtgov.nextrequest.com/requests/new) | humboldt-ag | Portal copy, not submitted |
 | 05-caltrans-d1-portal.txt | Caltrans District 1 | Humboldt | Caltrans Public Records Center | caltrans-d1 | Portal copy, not submitted |
-| 06-stanislaus-public-works.txt | Stanislaus County Department of Public Works | Stanislaus | Email, department inbox | stanislaus-pw-roadside | Unsent Gmail draft r-3557739754791813630 |
+| 06-stanislaus-public-works.txt | Stanislaus County Department of Public Works | Stanislaus | Email, department inbox | stanislaus-pw-roadside | Unsent Gmail draft |
 | 07-caltrans-d10-portal.txt | Caltrans District 10 | Stanislaus | Caltrans Public Records Center | caltrans-d10 | Portal copy, not submitted |
-| 08-turlock-irrigation-district.txt | Turlock Irrigation District | Stanislaus | Email, district records inbox | tid-canal-herbicide | Unsent Gmail draft r3645800276107584687 |
+| 08-turlock-irrigation-district.txt | Turlock Irrigation District | Stanislaus | Email, district records inbox | tid-canal-herbicide | Unsent Gmail draft |
 | 09-modesto-irrigation-district-form.txt | Modesto Irrigation District | Stanislaus | Online Public Records Act Request Form (https://www.mid.org/about-us/public-records-request/) | mid-canal-herbicide | Form copy, not submitted |
 | 10-caltrans-d6-portal.txt | Caltrans District 6 | Fresno / Kern | Caltrans Public Records Center | caltrans-d6 | Portal copy, not submitted |
-| 11-fresno-irrigation-district.txt | Fresno Irrigation District | Fresno | Email, district general inbox | fid-canal-herbicide | Unsent Gmail draft r5355051564993925231 |
+| 11-fresno-irrigation-district.txt | Fresno Irrigation District | Fresno | Email, district general inbox | fid-canal-herbicide | Unsent Gmail draft |
 | 12-caltrans-d9-portal.txt | Caltrans District 9 | Kern (eastern) | Caltrans Public Records Center | caltrans-d9 | Portal copy, not submitted |
-| 13-kern-county-water-agency.txt | Kern County Water Agency | Kern | Email, agency general inbox | kcwa-canal-herbicide | Unsent Gmail draft r4065256696159116359 |
+| 13-kern-county-water-agency.txt | Kern County Water Agency | Kern | Email, agency general inbox | kcwa-canal-herbicide | Unsent Gmail draft |
 
 ## Duplicate check
 

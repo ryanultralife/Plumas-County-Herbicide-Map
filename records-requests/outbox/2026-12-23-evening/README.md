@@ -8,17 +8,17 @@ Daily count: 117 new request rows were already added to the tracker on 2026-12-2
 
 | File | Agency | Channel | Gmail draft | Tracker row |
 |---|---|---|---|---|
-| 01-city-of-carlsbad-pca.txt | City of Carlsbad | Email, City Clerk office (clerk office address on the City Records page) | r2230966259863952237 | city-of-carlsbad-pca |
+| 01-city-of-carlsbad-pca.txt | City of Carlsbad | Email, City Clerk office (clerk office address on the City Records page) | unsent Gmail draft | city-of-carlsbad-pca |
 
 ## Thank-yous for releases received since 2026-12-21
 
 | File | Agency | Channel | Draft or posting | Tracker row |
 |---|---|---|---|---|
-| 02-cc-pw-flood-roadside-thank-you.txt | Contra Costa County Public Works | Email, reply in the request thread | Gmail draft r-7205213271432076379 | cc-pw-flood-roadside |
-| 03-oc-public-works-herbicide-thank-you.txt | OC Public Works | NextRequest requester-notes address for #26-8572 | Gmail draft r6589694944775274845 | oc-public-works-herbicide |
-| 04-co-adams-county-thank-you.txt | Adams County (CO) | Email, reply in the request thread | Gmail draft r6490485024710759749 | co-adams-county-herbicide |
-| 05-nd-cass-county-thank-you.txt | Cass County (ND) | Email, reply in the request thread | Gmail draft r3658984922674252335 | nd-cass-county-herbicide |
-| 06-oh-oda-thank-you.txt | Ohio Department of Agriculture | Email, reply in the request thread | Gmail draft r-2370594901365388206 | oh-oda-pesticide-records |
+| 02-cc-pw-flood-roadside-thank-you.txt | Contra Costa County Public Works | Email, reply in the request thread | Gmail draft | cc-pw-flood-roadside |
+| 03-oc-public-works-herbicide-thank-you.txt | OC Public Works | NextRequest requester-notes address for #26-8572 | Gmail draft | oc-public-works-herbicide |
+| 04-co-adams-county-thank-you.txt | Adams County (CO) | Email, reply in the request thread | Gmail draft | co-adams-county-herbicide |
+| 05-nd-cass-county-thank-you.txt | Cass County (ND) | Email, reply in the request thread | Gmail draft | nd-cass-county-herbicide |
+| 06-oh-oda-thank-you.txt | Ohio Department of Agriculture | Email, reply in the request thread | Gmail draft | oh-oda-pesticide-records |
 | 07-city-of-martinez-pca-thank-you-portal.txt | City of Martinez | NextRequest #26-466 message | Portal text, not posted | city-of-martinez-pca |
 | 08-caltrans-d12-thank-you-portal.txt | Caltrans District 12 | Public Records Center message on R056701-120426 | Portal text, not posted | caltrans-d12 |
 

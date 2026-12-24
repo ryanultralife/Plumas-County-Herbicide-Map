@@ -33,9 +33,9 @@ Resubmit via GovQA. On 2026-12-23 (3:33 PM PT) Oregon DEQ replied to the request
 
 | File | Tracker row | Recipient | Gmail draft ID |
 |---|---|---|---|
-| 02-il-champaign-county-admin-herbicide.txt | il-champaign-county-admin-herbicide | Champaign County Administration FOIA (generic CountyFOIA mailbox) | r-7063980039310129659 |
-| 03-il-lasalle-county-highway-parks-herbicide.txt | il-lasalle-county-highway-parks-herbicide | LaSalle County Board Office (generic mailbox listed for County Parks) | r6915541790947573403 |
-| 04-ca-san-jose-water-voluntary-request.txt | ca-san-jose-water-herbicide | San Jose Water customer service (generic mailbox) | r-5013955455283353408 |
+| 02-il-champaign-county-admin-herbicide.txt | il-champaign-county-admin-herbicide | Champaign County Administration FOIA (generic CountyFOIA mailbox) | unsent Gmail draft |
+| 03-il-lasalle-county-highway-parks-herbicide.txt | il-lasalle-county-highway-parks-herbicide | LaSalle County Board Office (generic mailbox listed for County Parks) | unsent Gmail draft |
+| 04-ca-san-jose-water-voluntary-request.txt | ca-san-jose-water-herbicide | San Jose Water customer service (generic mailbox) | unsent Gmail draft |
 
 - Champaign County Administration FOIA: the County Clerk FOIA Office referred the request there on 2026-12-23. The County departments FOIA contacts listing gives the generic CountyFOIA mailbox for Administrative Services and the County Board. Duplicate check: the earlier county request went to the County Clerk FOIA Office; no earlier request to County Administration was found in the tracker, the Sent folder or Drafts.
 - LaSalle County Highway Department and County Parks: the County Clerk's Office denied the request on 2026-12-23 as not maintained in the County Clerk's office. The FOIA Directory lists the generic Board Office mailbox for County Parks; the Highway Department entry is an individual staff address, which is not used. One letter to the Board Office covers both and asks it to route any part held elsewhere. No earlier request to these offices was found in the tracker, the Sent folder or Drafts.

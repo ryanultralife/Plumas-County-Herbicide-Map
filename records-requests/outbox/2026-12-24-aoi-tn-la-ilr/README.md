@@ -10,18 +10,18 @@ PUBLIC REPO: agencies are named at office level; individual staff names and pers
 
 | Copy | Agency | Channel | Gmail draft ID | Tracker row |
 |---|---|---|---|---|
-| 01-tva-aquatic-herbicide-foia.txt | Tennessee Valley Authority (TVA), FOIA Response Team | Email (FOIA@tva.gov), federal FOIA | r9169966268710510280 | `tva-aquatic-herbicide-foia` |
+| 01-tva-aquatic-herbicide-foia.txt | Tennessee Valley Authority (TVA), FOIA Response Team | Email (FOIA@tva.gov), federal FOIA | unsent Gmail draft | `tva-aquatic-herbicide-foia` |
 | 02-nps-grsm-eab-hwa-treatments-foia-portal.txt | National Park Service, Great Smoky Mountains NP (Southeast Region FOIA) | NPS FOIA Public Access Link (account required), federal FOIA | portal text | `nps-grsm-eab-hwa-pesticide-foia` |
-| 03-ca-metropolitan-water-district-herbicide.txt | Metropolitan Water District of Southern California | Email (public records administration address), CPRA | r4888661008939814409 | `ca-metropolitan-water-district-herbicide` |
-| 04-ar-washington-county-herbicide.txt | Washington County (AR), County Judge's Office | Email ([official agency records email]), AR FOIA | r-4925825195278707217 | `ar-washington-county-herbicide` |
-| 05-ar-benton-county-herbicide.txt | Benton County (AR), County Judge's Office | Email (County Judge office mailbox), AR FOIA | r5275797929705581737 | `ar-benton-county-herbicide` |
-| 06-ar-rogers-city-herbicide.txt | City of Rogers (AR), City Clerk | Email (generic City Clerk mailbox), AR FOIA | r-7009417222582613822 | `ar-rogers-city-herbicide` |
-| 07-ar-siloam-springs-city-herbicide.txt | City of Siloam Springs (AR), City Clerk's Office | Email ([official agency records email]), AR FOIA | r2692839822079112728 | `ar-siloam-springs-city-herbicide` |
-| 08-ar-deq-aquatic-pesticide-permits.txt | Arkansas Division of Environmental Quality, FOIA | Email (DEQ FOIA address), AR FOIA | r2995783193478259051 | `ar-deq-aquatic-pesticide-permits` |
+| 03-ca-metropolitan-water-district-herbicide.txt | Metropolitan Water District of Southern California | Email (public records administration address), CPRA | unsent Gmail draft | `ca-metropolitan-water-district-herbicide` |
+| 04-ar-washington-county-herbicide.txt | Washington County (AR), County Judge's Office | Email ([official agency records email]), AR FOIA | unsent Gmail draft | `ar-washington-county-herbicide` |
+| 05-ar-benton-county-herbicide.txt | Benton County (AR), County Judge's Office | Email (County Judge office mailbox), AR FOIA | unsent Gmail draft | `ar-benton-county-herbicide` |
+| 06-ar-rogers-city-herbicide.txt | City of Rogers (AR), City Clerk | Email (generic City Clerk mailbox), AR FOIA | unsent Gmail draft | `ar-rogers-city-herbicide` |
+| 07-ar-siloam-springs-city-herbicide.txt | City of Siloam Springs (AR), City Clerk's Office | Email ([official agency records email]), AR FOIA | unsent Gmail draft | `ar-siloam-springs-city-herbicide` |
+| 08-ar-deq-aquatic-pesticide-permits.txt | Arkansas Division of Environmental Quality, FOIA | Email (DEQ FOIA address), AR FOIA | unsent Gmail draft | `ar-deq-aquatic-pesticide-permits` |
 | 09-ok-deq-aquatic-pesticide-permits-portal.txt | Oklahoma Department of Environmental Quality, Central Records | Online Central Records Request Form (no captcha or account seen) | portal text | `ok-deq-aquatic-pesticide-permits` |
-| 10-ok-cherokee-county-herbicide.txt | Cherokee County (OK), County Clerk's Office | Email ([official agency records email]), OK Open Records Act | r6187375887937862484 | `ok-cherokee-county-herbicide` |
-| 11-ok-adair-county-herbicide.txt | Adair County (OK), County Clerk's Office | Email (generic County Clerk mailbox), OK Open Records Act | r-7550130315965154798 | `ok-adair-county-herbicide` |
-| 12-ok-delaware-county-herbicide.txt | Delaware County (OK), County Clerk's Office | Email ([official agency records email]), OK Open Records Act | r-797551055823523283 | `ok-delaware-county-herbicide` |
+| 10-ok-cherokee-county-herbicide.txt | Cherokee County (OK), County Clerk's Office | Email ([official agency records email]), OK Open Records Act | unsent Gmail draft | `ok-cherokee-county-herbicide` |
+| 11-ok-adair-county-herbicide.txt | Adair County (OK), County Clerk's Office | Email (generic County Clerk mailbox), OK Open Records Act | unsent Gmail draft | `ok-adair-county-herbicide` |
+| 12-ok-delaware-county-herbicide.txt | Delaware County (OK), County Clerk's Office | Email ([official agency records email]), OK Open Records Act | unsent Gmail draft | `ok-delaware-county-herbicide` |
 
 Scope notes:
 - TVA: asks for records of actual aquatic plant management applications (reservoir, date, location or area, acres, product, EPA registration number, amount, method, applicator) on Chickamauga, Guntersville, Melton Hill, Nickajack, Pickwick and Watts Bar, not the weekly treatment schedules or potential treatment maps, plus TVA rights-of-way and facility herbicide records, 2020-present.
