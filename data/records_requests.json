@@ -305,7 +305,7 @@
       "received": "2026-08-06",
       "outcome": "County requires a signed request form (print, sign in ink, return a photo/scan).",
       "effect": null,
-      "notes": "Auto-acknowledgement 2026-08-03; staff instructions 2026-08-06."
+      "notes": "Auto-acknowledgement 2026-08-03; staff instructions 2026-08-06. [aoi-tn-la-ilr 2026-12-24] Thread reviewed: the department's 2026-08-03 message asked for its \"Request to Inspect or Copy Public Records\" form signed in ink (no digital signatures), with a photo of the signed form accepted by email; the 2026-08-06 reply said the signed form would follow. No later department message found. No email reply drafted, because the ink-signature requirement is the open item and needs a person to sign. The permit sites request (la-ag-sites) can go on the same signed form. Status stays awaiting_us."
     },
     {
       "id": "butte",
@@ -1439,7 +1439,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/08-la-ag-sites-form.txt. Official channel: Signed county \"Request to Inspect or Copy Public Records\" form (ink signature required by county ordinance); a photo or scan of the signed form is emailed to the department's public records contact, referencing this request text. The department told us on 2026-08-03 that, by ordinance, requests need its form signed in ink; a photo of the signed form may be emailed and may reference a longer written request. The earlier operator-name request (tracker row los-angeles) is still awaiting that signed form, so both can go on one signed form. NEEDS A PERSON: the county form must be printed and signed in ink for SprayMap California before it is emailed. No Gmail draft was made because the signed form has to be attached. Not a duplicate: Tracker row los-angeles (sent 2026-08-03, awaiting_us) asks for the operator-ID to name roster and a Permits, Sites and Commodities export to attach names. This request asks for site location detail, restricted materials permits and notices of intent, and location detail for non-production monthly summary reports. Purpose: only 8.5% of Los Angeles County PUR rows for 2020-2023 on the map have coordinates (437,576 unmapped). Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing."
+      "notes": "Form-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/08-la-ag-sites-form.txt. Official channel: Signed county \"Request to Inspect or Copy Public Records\" form (ink signature required by county ordinance); a photo or scan of the signed form is emailed to the department's public records contact, referencing this request text. The department told us on 2026-08-03 that, by ordinance, requests need its form signed in ink; a photo of the signed form may be emailed and may reference a longer written request. The earlier operator-name request (tracker row los-angeles) is still awaiting that signed form, so both can go on one signed form. NEEDS A PERSON: the county form must be printed and signed in ink for SprayMap California before it is emailed. No Gmail draft was made because the signed form has to be attached. Not a duplicate: Tracker row los-angeles (sent 2026-08-03, awaiting_us) asks for the operator-ID to name roster and a Permits, Sites and Commodities export to attach names. This request asks for site location detail, restricted materials permits and notices of intent, and location detail for non-production monthly summary reports. Purpose: only 8.5% of Los Angeles County PUR rows for 2020-2023 on the map have coordinates (437,576 unmapped). Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [aoi-tn-la-ilr 2026-12-24] Still drafted, not submitted. No Gmail draft exists because the signed county form must be attached; form-ready copy: records-requests/outbox/2026-12-04-statewide-w1/08-la-ag-sites-form.txt."
     },
     {
       "id": "lacpw-herbicide",
@@ -6787,7 +6787,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Tennessee public records request drafted, not sent. Official channel: Email (TDOT Legal Division public records address). The TDOT Public Records Requests page (https://www.tn.gov/tdot/transportation-legal/transportation-legal-public-records-requests.html) says to make requests for TDOT public records by contacting the Legal Division by email at its public records request address (general office address), and states the Department has seven business days to respond or advise when records can be made available. Unsent Gmail draft saved (Gmail draft ID r-4343728748793547141). Copy: records-requests/outbox/2026-12-18-nationwide-50state/067-tn-tdot-roadside.txt. Law cited: Tennessee Public Records Act, T.C.A. § 10-7-503 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Tennessee residency nuance: the TPRA opens records to citizens of Tennessee (T.C.A. § 10-7-503(a)(2)(A)); a Tennessee-resident requester or local partner may be needed if TDOT asks for proof of citizenship. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 9:53 AM PT): TDOT denied the request because no proof of Tennessee citizenship was provided. Residency decision pending. Status sent -> awaiting_us."
+      "notes": "[nationwide-50state 2026-12-18] New Tennessee public records request drafted, not sent. Official channel: Email (TDOT Legal Division public records address). The TDOT Public Records Requests page (https://www.tn.gov/tdot/transportation-legal/transportation-legal-public-records-requests.html) says to make requests for TDOT public records by contacting the Legal Division by email at its public records request address (general office address), and states the Department has seven business days to respond or advise when records can be made available. Unsent Gmail draft saved (Gmail draft ID r-4343728748793547141). Copy: records-requests/outbox/2026-12-18-nationwide-50state/067-tn-tdot-roadside.txt. Law cited: Tennessee Public Records Act, T.C.A. § 10-7-503 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Tennessee residency nuance: the TPRA opens records to citizens of Tennessee (T.C.A. § 10-7-503(a)(2)(A)); a Tennessee-resident requester or local partner may be needed if TDOT asks for proof of citizenship. [sent 2026-12-18] Sent by email from the spraymapca mailbox (about 6:20 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 9:53 AM PT): TDOT denied the request because no proof of Tennessee citizenship was provided. Residency decision pending. Status sent -> awaiting_us. [aoi-tn-la-ilr 2026-12-24] Thread reviewed: TDOT's 2026-12-21 denial checked \"No proof of Tennessee citizenship was included with your request. Your request will be reconsidered once adequate identification is presented.\" No response drafted, because proof of Tennessee citizenship is a residency requirement under the skip rule. Status stays awaiting_us."
     },
     {
       "id": "nashville-tn-metro-herbicide",
@@ -6801,7 +6801,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Tennessee public records request drafted, not sent. Official channel: GovQA portal (Metro Clerk centralized public records request). The Nashville.gov Submit a Public Records Request page (https://www.nashville.gov/departments/metro-clerk/public-records-request) says the Metropolitan Clerk's office is the Public Records Request Coordinator for many Metro departments and links \"Make a Public Record Request\" to the GovQA portal at https://nashvilletn.govqa.us/WEBAPP/_rs/supporthome.aspx. Parks, Public Works and Water Services are not listed among departments that handle their own requests. Portal-ready copy prepared, not submitted. Use the Metro Clerk centralized \"Make a Public Record Request\" form (not the Police Department form). Name Parks and Recreation, Public Works (NDOT) and Water Services / stormwater as the departments holding the records. Copy: records-requests/outbox/2026-12-18-nationwide-50state/068-tn-nashville-metro-herbicide-portal.txt. Law cited: Tennessee Public Records Act, T.C.A. § 10-7-503 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Tennessee residency nuance: the TPRA opens records to citizens of Tennessee (T.C.A. § 10-7-503(a)(2)(A)); a Tennessee-resident requester or local partner may be needed if Metro asks for proof of citizenship."
+      "notes": "[nationwide-50state 2026-12-18] New Tennessee public records request drafted, not sent. Official channel: GovQA portal (Metro Clerk centralized public records request). The Nashville.gov Submit a Public Records Request page (https://www.nashville.gov/departments/metro-clerk/public-records-request) says the Metropolitan Clerk's office is the Public Records Request Coordinator for many Metro departments and links \"Make a Public Record Request\" to the GovQA portal at https://nashvilletn.govqa.us/WEBAPP/_rs/supporthome.aspx. Parks, Public Works and Water Services are not listed among departments that handle their own requests. Portal-ready copy prepared, not submitted. Use the Metro Clerk centralized \"Make a Public Record Request\" form (not the Police Department form). Name Parks and Recreation, Public Works (NDOT) and Water Services / stormwater as the departments holding the records. Copy: records-requests/outbox/2026-12-18-nationwide-50state/068-tn-nashville-metro-herbicide-portal.txt. Law cited: Tennessee Public Records Act, T.C.A. § 10-7-503 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Tennessee residency nuance: the TPRA opens records to citizens of Tennessee (T.C.A. § 10-7-503(a)(2)(A)); a Tennessee-resident requester or local partner may be needed if Metro asks for proof of citizenship. [aoi-tn-la-ilr 2026-12-24] A separate Metro Water Services request was not drafted: this Metro request already names Metro Water Services, and Water Services uses the Metro Clerk centralized request process. One letter per city."
     },
     {
       "id": "memphis-tn-city-herbicide",
@@ -18184,6 +18184,174 @@
       "outcome": null,
       "effect": null,
       "notes": "[ca-cities-wave-4 2026-12-24] New CPRA request drafted, not submitted. Official channel: NextRequest portal (https://unioncity.nextrequest.com/). The City of Union City public records portal (https://unioncity.nextrequest.com/) is the City's NextRequest portal for public records requests, linked from the City's records pages. Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-morning/26-city-of-union-city-pca-portal.txt. No earlier request to this City was found in this tracker, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Alameda County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-morning/README.md."
+    },
+    {
+      "id": "tva-aquatic-herbicide-foia",
+      "agency": "Tennessee Valley Authority (TVA), FOIA Officer / FOIA Response Team",
+      "county": "Tennessee River reservoirs (TN, north AL and KY), multi-state",
+      "program": "Aquatic plant management treatment records (actual applications, not schedules) for Chickamauga, Guntersville, Melton Hill, Nickajack, Pickwick and Watts Bar reservoirs, plus TVA rights-of-way and facility herbicide records, 2020-present",
+      "channel": "Email (TVA FOIA Response Team)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r9169966268710510280. Official channel: Email (TVA FOIA Response Team). The TVA FOIA FAQ (https://foia.tva.gov/faq) gives the FOIA Response Team address for FOIA inquiries, and 18 C.F.R. § 1301.3 describes written requests to the TVA FOIA Officer. The TVA FOIA portal (https://foia.tva.gov/) is an alternative; it was not used. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/01-tva-aquatic-herbicide-foia.txt. Law cited: federal Freedom of Information Act (5 U.S.C. § 552). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: Aquatic plant management treatment records (actual applications, not schedules) for Chickamauga, Guntersville, Melton Hill, Nickajack, Pickwick and Watts Bar reservoirs, plus TVA rights-of-way and facility herbicide records, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+    },
+    {
+      "id": "nps-grsm-eab-hwa-pesticide-foia",
+      "agency": "National Park Service, Great Smoky Mountains National Park (via NPS Southeast Region FOIA)",
+      "county": "Great Smoky Mountains National Park (TN and NC)",
+      "program": "Products, amounts, dates, locations and acres for emerald ash borer (ash) and hemlock woolly adelgid treatments, 2018-present, plus treatment logs, PUPS records and contracts",
+      "channel": "Portal (NPS FOIA Public Access Link, FOIAXpress; account required)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Portal-ready copy prepared, not submitted. Official channel: Portal (NPS FOIA Public Access Link, FOIAXpress; account required). The NPS FOIA contacts page (https://www.nps.gov/aboutus/foia/foia-officers.htm) says FOIA requests must be submitted online through the FOIA Public Access Link, by fax or by U.S. mail, and that requests submitted by email will not be processed. The online link requires creating a user account, so this is portal-ready text only. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/02-nps-grsm-eab-hwa-treatments-foia-portal.txt. Law cited: federal Freedom of Information Act (5 U.S.C. § 552). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: Products, amounts, dates, locations and acres for emerald ash borer (ash) and hemlock woolly adelgid treatments, 2018-present, plus treatment logs, PUPS records and contracts. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. The NPS online FOIA link requires a user account; portal accounts are filed separately."
+    },
+    {
+      "id": "ca-metropolitan-water-district-herbicide",
+      "agency": "Metropolitan Water District of Southern California, Public Records (PRA Administration)",
+      "county": "Los Angeles County and Southern California service area, CA",
+      "program": "Reservoir, conveyance, right-of-way, facility and landscaped property pesticide and herbicide application records, aquatic herbicide or algaecide use, vegetation management policy, contracts and maps, 2020-present",
+      "channel": "Email (Metropolitan Water District public records address)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r4888661008939814409. Official channel: Email (Metropolitan Water District public records address). The Metropolitan transparency page (https://www.mwdh2o.com/transparency/) says to request public records from Metropolitan by email at its public records administration address. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/03-ca-metropolitan-water-district-herbicide.txt. Law cited: California Public Records Act (Gov. Code § 7920.000 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: Reservoir, conveyance, right-of-way, facility and landscaped property pesticide and herbicide application records, aquatic herbicide or algaecide use, vegetation management policy, contracts and maps, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+    },
+    {
+      "id": "ar-washington-county-herbicide",
+      "agency": "Washington County (AR), County Judge's Office (FOIA)",
+      "county": "Washington County, AR",
+      "program": "County roadsides, rights-of-way, drainage, parks and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
+      "channel": "Email (Washington County (AR) County Judge's Office)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r-4925825195278707217. Official channel: Email (Washington County (AR) County Judge's Office). The Washington County Elected Officials page (https://www.washingtoncountyar.gov/government/elected-officials) lists the County Judge's office email as the contact for the county executive, which oversees county roads. The address is an individual staff address, so it is written here as [official agency records email]. No generic county records mailbox or county FOIA page was found; the county 'Public Records' page covers Circuit Clerk court and land records. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/04-ar-washington-county-herbicide.txt. Law cited: Arkansas Freedom of Information Act (Ark. Code Ann. § 25-19-101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: County roadsides, rights-of-way, drainage, parks and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Includes the Arkansas residency-discretion courtesy note."
+    },
+    {
+      "id": "ar-benton-county-herbicide",
+      "agency": "Benton County (AR), County Judge's Office (FOIA)",
+      "county": "Benton County, AR",
+      "program": "County roadsides, rights-of-way, drainage, parks and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
+      "channel": "Email (Benton County (AR) County Judge's Office)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r5275797929705581737. Official channel: Email (Benton County (AR) County Judge's Office). The Benton County Judge FOI page (https://bentoncountyar.gov/county-judge/foi/) describes submitting public records requests and lists the County Judge office mailbox as the contact. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/05-ar-benton-county-herbicide.txt. Law cited: Arkansas Freedom of Information Act (Ark. Code Ann. § 25-19-101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: County roadsides, rights-of-way, drainage, parks and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Includes the Arkansas residency-discretion courtesy note."
+    },
+    {
+      "id": "ar-rogers-city-herbicide",
+      "agency": "City of Rogers (AR), City Clerk's Office (FOIA)",
+      "county": "Benton County, AR",
+      "program": "City parks, trails, roadsides, medians, drainage, stormwater and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
+      "channel": "Email (City of Rogers (AR) City Clerk)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r-7009417222582613822. Official channel: Email (City of Rogers (AR) City Clerk). The City of Rogers FAQ (https://www.rogersar.gov/FAQ.aspx?QID=293) says FOIA requests go to the Legal Department or the City Clerk, and the City Clerk page (https://www.rogersar.gov/277/City-Clerk) lists the generic City Clerk mailbox. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/06-ar-rogers-city-herbicide.txt. Law cited: Arkansas Freedom of Information Act (Ark. Code Ann. § 25-19-101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: City parks, trails, roadsides, medians, drainage, stormwater and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Includes the Arkansas residency-discretion courtesy note."
+    },
+    {
+      "id": "ar-siloam-springs-city-herbicide",
+      "agency": "City of Siloam Springs (AR), City Clerk's Office (FOIA)",
+      "county": "Benton County, AR",
+      "program": "City parks, trails, roadsides, medians, drainage, stormwater and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
+      "channel": "Email (City of Siloam Springs (AR) City Clerk)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r2692839822079112728. Official channel: Email (City of Siloam Springs (AR) City Clerk). The City Clerk page (https://www.siloamsprings.com/132/City-Clerk) says the City Clerk is responsible for the city's public records and providing them upon request, and invites contact by email. That email is an individual staff address, so it is written here as [official agency records email]. The Police Department Records Division FOIA route was not used: its page says it completes only FOIA requests for police records, it notes that picture ID is requested, and its FOIA form asks for ID and a signature. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/07-ar-siloam-springs-city-herbicide.txt. Law cited: Arkansas Freedom of Information Act (Ark. Code Ann. § 25-19-101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: City parks, trails, roadsides, medians, drainage, stormwater and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Includes the Arkansas residency-discretion courtesy note."
+    },
+    {
+      "id": "ar-deq-aquatic-pesticide-permits",
+      "agency": "Arkansas Department of Energy and Environment, Division of Environmental Quality (DEQ), FOIA / Public Information",
+      "county": "Statewide, AR (including the Illinois River watershed and Beaver Lake)",
+      "program": "NPDES pesticide general permit (aquatic pesticide / mosquito control) notices of intent, annual reports, treatment records and inspection records, 2020-present",
+      "channel": "Email (Arkansas DEQ FOIA address)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r2995783193478259051. Official channel: Email (Arkansas DEQ FOIA address). The DEQ Public Information page (https://www.adeq.state.ar.us/poa/pi/) says FOIA requests may be submitted by email, fax or mail and lists the DEQ FOIA email address. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/08-ar-deq-aquatic-pesticide-permits.txt. Law cited: Arkansas Freedom of Information Act (Ark. Code Ann. § 25-19-101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: NPDES pesticide general permit (aquatic pesticide / mosquito control) notices of intent, annual reports, treatment records and inspection records, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Includes the Arkansas residency-discretion courtesy note."
+    },
+    {
+      "id": "ok-deq-aquatic-pesticide-permits",
+      "agency": "Oklahoma Department of Environmental Quality (DEQ), Central Records",
+      "county": "Statewide, OK (including the Illinois River watershed in Cherokee, Adair and Delaware Counties)",
+      "program": "OPDES pesticide general permit notices of intent, annual reports, treatment records and inspection records for aquatic and mosquito pesticide applications, 2020-present",
+      "channel": "Online form (ODEQ Central Records Request Form)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Portal-ready copy prepared, not submitted. Official channel: Online form (ODEQ Central Records Request Form). The ODEQ Central Records page (https://oklahoma.gov/deq/about/asd/records.html) links the Central Records Request Form and lists in-person and phone options; no generic records email was found. The form fields are first name, last name, phone, email, subject, request text and attachments, with no captcha or account. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/09-ok-deq-aquatic-pesticide-permits-portal.txt. Law cited: Oklahoma Open Records Act (51 O.S. § 24A.1 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: OPDES pesticide general permit notices of intent, annual reports, treatment records and inspection records for aquatic and mosquito pesticide applications, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+    },
+    {
+      "id": "ok-cherokee-county-herbicide",
+      "agency": "Cherokee County (OK), County Clerk's Office (Open Records)",
+      "county": "Cherokee County, OK",
+      "program": "County roadsides, rights-of-way, weed control, drainage channels and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
+      "channel": "Email (Cherokee County (OK) County Clerk)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r6187375887937862484. Official channel: Email (Cherokee County (OK) County Clerk). The Cherokee County Clerk page (https://cherokee.okcounties.org/offices/county-clerk) lists the County Clerk as custodian of records and gives a contact email, which is an individual staff address, so it is written here as [official agency records email]. The county open records request form PDF did not render any text when checked. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/10-ok-cherokee-county-herbicide.txt. Law cited: Oklahoma Open Records Act (51 O.S. § 24A.1 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: County roadsides, rights-of-way, weed control, drainage channels and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+    },
+    {
+      "id": "ok-adair-county-herbicide",
+      "agency": "Adair County (OK), County Clerk's Office (Open Records)",
+      "county": "Adair County, OK",
+      "program": "County roadsides, rights-of-way, weed control, drainage channels and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
+      "channel": "Email (Adair County (OK) County Clerk)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r-7550130315965154798. Official channel: Email (Adair County (OK) County Clerk). The Adair County Clerk page (https://adaircountycourthouse.com/adair-county-courthouse/clerk/) lists the generic County Clerk mailbox. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/11-ok-adair-county-herbicide.txt. Law cited: Oklahoma Open Records Act (51 O.S. § 24A.1 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: County roadsides, rights-of-way, weed control, drainage channels and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+    },
+    {
+      "id": "ok-delaware-county-herbicide",
+      "agency": "Delaware County (OK), County Clerk's Office (Open Records)",
+      "county": "Delaware County, OK",
+      "program": "County roadsides, rights-of-way, weed control, drainage channels and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
+      "channel": "Email (Delaware County (OK) County Clerk)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r-797551055823523283. Official channel: Email (Delaware County (OK) County Clerk). The Delaware County contact page (https://delaware.okcounties.org/contact) lists a County Clerk email that is an individual staff address, so it is written here as [official agency records email]. No generic records mailbox was found. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/12-ok-delaware-county-herbicide.txt. Law cited: Oklahoma Open Records Act (51 O.S. § 24A.1 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: County roadsides, rights-of-way, weed control, drainage channels and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
     },
     {
       "id": "mi-sanilac-county-herbicide",
