@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-24",
  "about": "County-level summary for the map's county layer. Per county: rows in the site database (2020-2026) split into rows with a map point and rows without one, by source, with amounts in the unit each source reports; records received but not loaded; operator-name coverage; and records requests that name the county. Amounts are never converted between units. Built by build/gen_county_summary.py.",
- "db_rows_total": 24309374,
+ "db_rows_total": 24309410,
  "request_status_legend": {
   "drafted": "letter written, not yet sent",
   "sent": "request delivered to the agency, no substantive reply yet",
@@ -957,7 +957,7 @@
      "id": "fmfcd-herbicide",
      "agency": "Fresno Metropolitan Flood Control District",
      "program": "Herbicide application records for basins, channels, streams and rights-of-way, 2020-present",
-     "status": "acknowledged"
+     "status": "delivered"
     },
     {
      "id": "westlands-canal-herbicide",
@@ -1574,9 +1574,9 @@
    "held_rows": 0
   },
   "Los Angeles": {
-   "rows": 721849,
-   "mapped": 58138,
-   "unmapped": 663711,
+   "rows": 721885,
+   "mapped": 58158,
+   "unmapped": 663727,
    "sources": [
     {
      "id": "pur",
@@ -1602,27 +1602,27 @@
      "id": "facts",
      "label": "USDA Forest Service FACTS chemical treatments",
      "status": "loaded",
-     "rows": 588,
-     "mapped": 587,
-     "unmapped": 1,
+     "rows": 624,
+     "mapped": 607,
+     "unmapped": 17,
      "y0": 2020,
-     "y1": 2022,
+     "y1": 2026,
      "d0": null,
      "d1": null,
      "amounts": [
       {
        "unit": "acres",
-       "amount": 1727.0,
-       "rows": 588
+       "amount": 3530.3,
+       "rows": 624
       }
      ]
     }
    ],
    "held": [],
    "naming": {
-    "apps": 50466,
+    "apps": 58733,
     "named": 2796,
-    "pct": 5.5
+    "pct": 4.8
    },
    "region": "southern-california",
    "requests": [
@@ -2641,7 +2641,7 @@
      "id": "ntpud-source-water",
      "agency": "North Tahoe Public Utility District",
      "program": "Raw and source-water monitoring for herbicides, 2018-present",
-     "status": "acknowledged"
+     "status": "delivered"
     },
     {
      "id": "tcpud-source-water",

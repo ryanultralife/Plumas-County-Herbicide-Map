@@ -1,0 +1,58 @@
+{
+  "agency": "North Tahoe Public Utility District",
+  "tracker_row": "ntpud-source-water",
+  "released": "2026-12-23",
+  "classification": "reference_or_monitoring_only",
+  "record_type": "monitoring results, not applications",
+  "loaded": false,
+  "released_zip_archives": 3,
+  "released_pdfs": 17,
+  "released_pdf_pages": 1024,
+  "sites": 3,
+  "samples": 9,
+  "pesticide_herbicide_rows": 175,
+  "herbicide_rows": 96,
+  "detections": 0,
+  "dioxin_tcdd_rows": 5,
+  "dioxin_tcdd_detections": 0,
+  "sample_date_range": [
+    "2023-10-11",
+    "2026-09-29"
+  ],
+  "rows_by_sample": {
+    "Carnelian Woods Well (raw) | 2023-10-12": 26,
+    "Carnelian Woods Well (raw) | 2023-10-31": 11,
+    "Carnelian Woods Well (raw) | 2023-12-20": 2,
+    "Carnelian Woods Well (raw) | 2026-09-22": 35,
+    "National Ave intake (raw), Tahoe Main Lake Intake | 2023-10-25": 28,
+    "National Ave intake (raw), Tahoe Main Lake Intake | 2026-09-29": 14,
+    "Regional Park Well (raw) | 2023-10-11": 28,
+    "Regional Park Well (raw) | 2023-12-20": 3,
+    "Regional Park Well (raw) | 2026-09-16": 28
+  },
+  "rows_by_class": {
+    "benzoic acid (herbicide-method analyte)": 2,
+    "fungicide / pesticide intermediate": 5,
+    "herbicide": 90,
+    "insecticide": 57,
+    "pesticide byproduct / regulated SOC": 5,
+    "soil fumigant (nematicide)": 10,
+    "wood preservative / herbicide": 6
+  },
+  "methods": {
+    "EPA 504.1": 10,
+    "EPA 505": 50,
+    "EPA 507": 3,
+    "EPA 515.3": 23,
+    "EPA 515.4": 35,
+    "EPA 525.2": 11,
+    "EPA 525.3": 10,
+    "EPA 531.1": 18,
+    "EPA 547": 5,
+    "EPA 548.1": 5,
+    "EPA 549.2": 5
+  },
+  "request_item_3": "no records (per the District)",
+  "confidence": "high",
+  "raw_files_committed": false
+}
