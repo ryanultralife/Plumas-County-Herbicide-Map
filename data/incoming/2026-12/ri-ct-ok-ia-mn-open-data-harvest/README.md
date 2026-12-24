@@ -55,7 +55,7 @@ Note: the brief listed MN as 0, but MN already had 178 rows (`mn_mda_spongy_moth
 - `helicopter` is true for the 15 rows with Aerial sprayer equipment or Aerial Chemical method, false for ground equipment, null for the 1 row with equipment NA.
 - Product is not recorded in FACTS, so chemical is "Herbicide / Chemical (USFS FACTS)", the same label as earlier FACTS additions.
 - Confidence: high that these are completed chemical treatments recorded by the Forest Service; location confidence is limited because 76% of rows have no coordinates.
-- `mn_usfs_facts_chem_addl.csv` sha256 2c79ac8bf95cdfb8d700a82c361e98b51a48521d5fd892af6ccf1129c19bd476.
+- `mn_usfs_facts_chem_addl.csv` sha256 c53b020578778913093360c164d6ae12095603741f669ff5609628b4436528a0.
 
 ### Source 154: DOI NIFC fuels treatments, Minnesota
 - Layer: https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/Integrated_Interagency_Fuels_Treatments_View/FeatureServer/0
@@ -63,7 +63,7 @@ Note: the brief listed MN as 0, but MN already had 178 rows (`mn_mda_spongy_moth
 - TreatmentType kept as given (Herbicide 16, Chemical 3). The point is the polygon centroid; one multipart polygon (objectid 428790) has a centroid that falls in Pierce County, Wisconsin, so a representative point inside the polygon is used instead (Goodhue County).
 - Same pattern as the existing `ia_fws_fuels_chemical`, `ok_doi_fuels_chemical` and `ri_doi_fuels_chemical` sources.
 - Confidence: high (federal treatment records with geometry); product not recorded.
-- `mn_doi_fuels_chemical.csv` sha256 9998195205dbc25f131f93e1a8aed7f30f0b4061908b91ea6ca6678c9f85a70a.
+- `mn_doi_fuels_chemical.csv` sha256 497610c2e95ba49261850cbdaf656694c2369735128ed2059c213efddee24ca8.
 
 ### Checked, not staged
 - MN MDA "Gypsy Moth Treatments, Minnesota" (Minnesota Geospatial Commons): 105 polygons, a subset of the 178 spongy moth treatment blocks already staged (source 21).
