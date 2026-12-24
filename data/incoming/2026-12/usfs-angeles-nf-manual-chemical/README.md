@@ -11,7 +11,7 @@
 
 ## Load (2026-12-24)
 
-`angeles-nf-manual-chemical-applications-rows.csv` holds the 73 rows in the `public.applications` column layout, built the same way as `scraper/sources/facts.py`. SHA256 `52eca1ed475d7bea3f1071fa75532849f263f1ca7a80e8baac615e85bfa6fdba`.
+`angeles-nf-manual-chemical-applications-rows.csv` holds the 73 rows in the `public.applications` column layout, built the same way as `scraper/sources/facts.py`. SHA256 `c42461a515ac9e66c3d55dda9b752591c21f95640b631311d564af68b32f93d3`.
 
 - The 73 objectids were re-read from the FACTS service on 2026-12-24. Year, acres, activity, `facts_id` and coordinates match the saved CSV, except that the service still gives the out-of-state coordinate for `facts:6695470`, which stays null as in the saved CSV.
 - Columns follow the existing FACTS rows: `app_id` = `facts:<objectid>`, `source` = `facts`, `region` = `southern-california`, `county` = `Los Angeles`, `owner` = `USDA Forest Service`, `amount` = acres accomplished, `unit` = `acres`, `status` = `completed`, `date` null, `product` and `active_ingredient` null (FACTS does not record them), `acres` and `loc_quality` null, `url` = `https://www.fs.usda.gov/`, `pulled` = 2026-12-24.
