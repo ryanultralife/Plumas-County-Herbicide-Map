@@ -65,6 +65,14 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Openlands | Illinois | 2026-12-24 | Intro sent |
 | Sonoma Land Trust | Sonoma | 2026-12-24 | Intro sent |
 | Land Trust of Napa County | Napa | 2026-12-24 | Intro sent |
+| Conservation Colorado | Colorado | 2026-12-24 | Intro sent |
+| Deschutes River Conservancy | Oregon | 2026-12-24 | Intro sent |
+| Clackamas River Basin Council | Oregon | 2026-12-24 | Intro sent |
+| Nisqually River Foundation | Washington | 2026-12-24 | Intro sent |
+| Minnesota Land Trust | Minnesota | 2026-12-24 | Intro sent |
+| West Michigan Environmental Action Council (WMEAC) | Michigan | 2026-12-24 | Intro sent |
+| Missouri Coalition for the Environment | Missouri | 2026-12-24 | Intro sent |
+| Friends of the Fox River | Illinois | 2026-12-24 | Intro sent |
 | Feather River Action! | Plumas | - | ON HOLD per Ryan - do not contact |
 
 ## Contact-form only (not emailed)
@@ -87,3 +95,4 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 - 2026-12-20: daily run sent 8 intros (Siskiyou, Lake, Placer, Nevada, San Joaquin, Mariposa, Sutter, San Benito); 0 follow-ups due; 0 contact-form-only logged.
 - 2026-12-23: march run sent 24 new partner intros (Georgia riverkeepers and Georgia River Network; Charleston, Congaree and Winyah Riverkeepers/Alliance; Massachusetts watershed associations; Sound Rivers; NY/NJ Baykeeper, Hackensack Riverkeeper, Musconetcong Watershed Association; Mobile Baykeeper, Cahaba Riverkeeper; Cook Inletkeeper; Root-Pike WIN; Wolf River Conservancy; Yellow Dog Watershed Preserve).
 - 2026-12-24: batch 1 sent 8 new partner intros (San Diego River Park Foundation, Friends of Five Creeks, Northwest Center for Alternatives to Pesticides (NCAP), Tualatin Riverkeepers, Missouri River Relief, Openlands, Sonoma Land Trust, Land Trust of Napa County).
+- 2026-12-24: batch 2 sent 8 new partner intros (Conservation Colorado, Deschutes River Conservancy, Clackamas River Basin Council, Nisqually River Foundation, Minnesota Land Trust, West Michigan Environmental Action Council (WMEAC), Missouri Coalition for the Environment, Friends of the Fox River).
