@@ -17764,6 +17764,48 @@
       "outcome": null,
       "effect": null,
       "notes": "[mi-pa-ia 2026-12-23] Skipped, not prepared: the Centre County Open Records Request page (https://www.centrecountypa.gov/166/Open-Records-Request) says all county Right to Know requests must be submitted through the county NextRequest portal (https://centrecountypa.nextrequest.com/). The portal's new-request form (https://centrecountypa.nextrequest.com/requests/new) has a Terms and Conditions section with a required checkbox affirming that the requester's contact information is true and correct and that the requester is a legal resident of the United States. The drafting rules skip channels that need agreeing to terms or an affirmation. No request text prepared. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Batch notes: records-requests/outbox/2026-12-23-mi-pa-ia/README.md."
+    },
+    {
+      "id": "il-champaign-county-admin-herbicide",
+      "agency": "Champaign County (IL), County Administration FOIA",
+      "county": "Champaign County, IL",
+      "program": "County roads and rights-of-way, parks, water and drainage facilities, and publicly operated golf courses: pesticide and herbicide application records, IPM or vegetation management policy, contracts, and maps, 2020-present",
+      "channel": "Email (Champaign County Administration FOIA)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[referrals 2026-12-23] New IL FOIA request drafted, not sent, as a follow-up to a referral: on 2026-12-23 the Champaign County Clerk FOIA Office said it has no responsive documents because that office does not manage the requested information and referred the request to the County Administration FOIA contact (see il-champaign-county-herbicide). Unsent Gmail draft ID: r-7063980039310129659 (Label_2 / Records Requests). Official channel: email to the generic CountyFOIA mailbox, listed for Administrative Services and the County Board in the Champaign County departments FOIA contacts listing (https://www.co.champaign.il.us/FOIA/CountyDepartmentsFOIAContactsListing.pdf). champaigncountyil.gov has working MX records (checked 2026-12-23 via DNS-over-HTTPS). Copy: records-requests/outbox/2026-12-23-referrals/02-il-champaign-county-admin-herbicide.txt. Law cited: Illinois Freedom of Information Act (5 ILCS 140/1 et seq.). The earlier county request went to the County Clerk FOIA Office; no earlier request to County Administration FOIA was found in this tracker, the spraymapca Sent folder or Drafts. Scope: one county letter covering County roads and rights-of-way, parks, water and drainage facilities, and publicly operated golf courses, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-23-referrals/README.md."
+    },
+    {
+      "id": "il-lasalle-county-highway-parks-herbicide",
+      "agency": "LaSalle County (IL), County Board Office (FOIA contact for County Parks; Highway Department and County Parks)",
+      "county": "LaSalle County, IL",
+      "program": "Highway Department roads, rights-of-way and drainage, and County Parks: pesticide and herbicide application records, IPM or vegetation management policy, contracts, and maps, 2020-present",
+      "channel": "Email (LaSalle County Board Office)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[referrals 2026-12-23] New IL FOIA request drafted, not sent, as a follow-up to a referral: on 2026-12-23 the LaSalle County Clerk's Office denied the request sent that day because the records are not maintained in the County Clerk's office (see il-lasalle-county-herbicide). Unsent Gmail draft ID: r6915541790947573403 (Label_2 / Records Requests). Official channel: email to the generic County Board Office mailbox, listed for County Parks in the LaSalle County FOIA Directory (https://www.lasallecountyil.gov/781). The directory entry for the Highway Department is an individual staff address, which is not used, so one letter to the Board Office covers both the Highway Department and County Parks and asks the Board Office to route any part held elsewhere. No form, residency, signature or account requirement was found. lasallecountyil.gov has working MX records (checked 2026-12-23 via DNS-over-HTTPS). Copy: records-requests/outbox/2026-12-23-referrals/03-il-lasalle-county-highway-parks-herbicide.txt. Law cited: Illinois Freedom of Information Act (5 ILCS 140/1 et seq.). No earlier request to the Board Office, Highway Department or County Parks was found in this tracker, the spraymapca Sent folder or Drafts. Scope: Highway Department roads, rights-of-way and drainage and County Parks, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-23-referrals/README.md."
+    },
+    {
+      "id": "ca-san-jose-water-herbicide",
+      "agency": "San Jose Water (investor-owned utility), Customer Service",
+      "county": "Santa Clara County, CA",
+      "program": "Company facilities, reservoirs, watershed lands, rights-of-way and grounds: pesticide and herbicide application records, water monitoring results for pesticides and herbicides, vegetation management or IPM policy, and contracts, 2020-present",
+      "channel": "Email (San Jose Water customer service)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[referrals 2026-12-23] Voluntary request drafted, not sent, as a follow-up to a referral: on 2026-12-23 the Town of Los Gatos said on NextRequest #26-607 that it does not maintain records related to water and suggested contacting San Jose Water directly (see town-of-los-gatos-pca). San Jose Water is an investor-owned utility, so the California Public Records Act may not apply; the draft is a polite voluntary request and cites no statute. Unsent Gmail draft ID: r-5013955455283353408 (Label_2 / Records Requests). Channel: email to the generic customer service mailbox listed on the San Jose Water Contact Us page (https://www.sjwater.com/our-company/contact-us) and given by the Town. No public records office or records request page was found. sjwater.com has working MX records (checked 2026-12-23 via DNS-over-HTTPS). Copy: records-requests/outbox/2026-12-23-referrals/04-ca-san-jose-water-voluntary-request.txt. No earlier request to San Jose Water was found in this tracker, the spraymapca mailbox or Drafts. Scope: pesticide and herbicide application records on company property, pesticide and herbicide monitoring results for source, raw and treated water, vegetation management or IPM policy, and contracts, January 1, 2020 to present. Electronic CSV, Excel or PDF preferred. Batch notes: records-requests/outbox/2026-12-23-referrals/README.md."
     }
   ]
 }
