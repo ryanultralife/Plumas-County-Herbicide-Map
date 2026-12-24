@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-24",
  "about": "County-level summary for the map's county layer. Per county: rows in the site database (2020-2026) split into rows with a map point and rows without one, by source, with amounts in the unit each source reports; records received but not loaded; operator-name coverage; and records requests that name the county. Amounts are never converted between units. Built by build/gen_county_summary.py.",
- "db_rows_total": 24309410,
+ "db_rows_total": 24309560,
  "request_status_legend": {
   "drafted": "letter written, not yet sent",
   "sent": "request delivered to the agency, no substantive reply yet",
@@ -883,8 +883,8 @@
    "held_rows": 0
   },
   "Fresno": {
-   "rows": 2124130,
-   "mapped": 1988035,
+   "rows": 2124280,
+   "mapped": 1988185,
    "unmapped": 136095,
    "sources": [
     {
@@ -925,9 +925,33 @@
        "rows": 249
       }
      ]
+    },
+    {
+     "id": "cpra-fmfcd",
+     "label": "Fresno Metropolitan Flood Control District Pesticide Use Report forms (records request)",
+     "status": "loaded",
+     "rows": 150,
+     "mapped": 150,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-03-09",
+     "d1": "2026-07-02",
+     "amounts": [],
+     "acres": 1491.2
     }
    ],
-   "held": [],
+   "held": [
+    {
+     "id": "fmfcd-herbicide-unplaced",
+     "label": "Fresno Metropolitan Flood Control District counted records without a confident facility location",
+     "status": "received, not loaded",
+     "rows": 63,
+     "acres": 190.63,
+     "note": "Channel codes (ADC, BDC, PCC, FCC and segment labels), codes not in the District basin layer (HCC, BDD, LDC, BPEB), combined codes (ADB/BX, ADB/BY) and records naming several basins or no facility code. Not placed; a basin location table from the District would allow placing them. 4 more loaded records have no date written and are not on the map.",
+     "files": "data/incoming/2026-12/fmfcd-herbicide/"
+    }
+   ],
    "naming": {
     "apps": 1641336,
     "named": 1631603,
@@ -972,7 +996,7 @@
      "status": "sent"
     }
    ],
-   "held_rows": 0
+   "held_rows": 63
   },
   "Glenn": {
    "rows": 266058,

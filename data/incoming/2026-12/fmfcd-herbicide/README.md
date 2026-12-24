@@ -2,7 +2,7 @@
 
 - Source: Fresno Metropolitan Flood Control District, California Public Records Act request of 2026-12-04 (records tracker id `fmfcd-herbicide`). The District's counsel sent the first production on 2026-12-23 with a one-page cover letter.
 - Raw files are held outside git and are not committed, because the forms carry contractor names, signatures and free-text comments. `fmfcd-herbicide-file-manifest.csv` lists both PDFs with page counts and SHA-256.
-- Status: **normalized, not loaded.** Nothing was written to the database and the map is unchanged.
+- Status: **loaded in part (2026-12-24).** 154 of the 217 counted records are placed at basin centroids and loaded; see Load below.
 
 ## What the production is
 
@@ -97,3 +97,50 @@ The cover letter says this is the District's first production of responsive, non
 ## Privacy
 
 Facility codes and facility names only. Contractor, applicator, staff and signatory names, signatures, and the free-text comments, BMP and weather lines are not included. On pages 220 and 221 (and their copies 232 and 233) the facility line carried a qualifier that could be a personal name; only the facility code FCC is kept.
+
+
+## Load (2026-12-24)
+
+154 of the 217 counted records were placed and loaded into `public.applications`. The other 63 counted records are not loaded because their facility could not be matched to a location with confidence.
+
+### Facility locations
+
+`fmfcd-facility-locations.csv` is the crosswalk from each facility code (or facility as written, where no single code is given) to a location. It lists facility codes, basin acres and coordinates only.
+
+- **Source:** the District's public ArcGIS feature service "FMFCD Layers" (Fresno Metropolitan Flood Control District storm drainage facilities), https://services.arcgis.com/Z7HrzLV55ji5SaOw/ArcGIS/rest/services/FMFCD_Layers/FeatureServer, layer 11 "FMFCD Basins" (181 basin polygons, field `BASIN`), read 2026-12-24.
+- **Match rule:** the facility code equals `BASIN` exactly and the layer has one polygon for that code. The point is the polygon's area-weighted centroid, checked to fall inside the polygon. No match was made from similar names.
+- **Matched:** 18 codes, 154 counted records (71.0% of 217): BDR 22, FCR 19, PCB 18, PEB 18, FCB 17, RCR 17, RCB 16, BY 12, DS 4, ADB 3, and DI, EK, DG, AK, AH2, EG, DN, DH1 with 1 each.
+- **Not matched:** 63 counted records.
+  - HCC 10, BDD 6, LDC 3, BPEB 1: the code is not in the basin layer or the other FMFCD layers checked.
+  - ADC 7, BDC 7, PCC 7, FCC 3: channel codes. They appear only as a storm-drain drainage-area code (`DA`) on the Pipe layer, which describes the drainage area, not the channel, so they were not used. ADC 1-2, PCC 1-2 and PCC 1-3 (1 each) add a segment label and have no exact code.
+  - ADB/BX 8, ADB/BY 1: combined codes for two facilities, not a single basin code.
+  - 7 records name several basins, a drain or weir, or no facility code (pages 26, 39, 65, 66, 84, 85, 170).
+- Other sources checked: the District's 2024 Location Map and 2016 District Services Plan (no basin code locations), ArcGIS Online search for FMFCD layers, Fresno County GIS and City of Fresno GIS (no FMFCD basin layer found).
+
+### Rows loaded
+
+`fmfcd-applications-rows.csv` holds the 154 loaded rows in the `public.applications` column layout.
+
+- One row per form (report page). `app_id` = `fmfcd:<source page>`, `source` = `cpra-fmfcd`, `region` = `san-joaquin-valley`, `county` = `Fresno`, `owner` = `Fresno Metropolitan Flood Control District`, `status` = `completed`, `activity` = `vegetation control`, `pulled` = 2026-12-23 (production received).
+- `date` = start date as written; `year` from it. 4 loaded records have no date written (pages 36, 76, 82, 83) and are stored with no year, so they are not on the map.
+- `lat`, `lon` = basin centroid from the crosswalk. `loc_quality` = `approx-basin-centroid`: the point stands for the basin, not the sprayed spot. Some basins are large (BDR is 3,881 acres).
+- `acres` = `acres_total` as written. `amount` and `unit` are empty: most forms write mix rates, not amounts used, and units differ, so no pounds were derived.
+- `product` = products as written on the form. `active_ingredient` = the herbicide active ingredients listed for that form in the products file, joined with "; " in the order written. The active ingredient comes from each product's label, as recorded in the products file.
+- `method` = method as written (for example "hand & boom", "boom 175"). These fall in the "other" bucket of `map_agg.meth`; blank methods fall in "unknown".
+- `land_type` is empty (not stated on the forms).
+
+**Dedupe:** no `fmfcd:` app_id or `cpra-fmfcd` row was in `public.applications` before the load. No owner named as a flood control or metropolitan district was found in `public.applications` or in `public.operator_names`, so no overlap with reported PUR rows was identified.
+
+**Inserted:** 154 rows, `on conflict (app_id) do nothing`, one statement inside one guarded transaction. 150 are dated 2020-2026 and placed, in 18 map cells, one per basin. None of the 18 cells existed before.
+
+**Map rebuild:** the live `map_agg` reads from `public._map_next_stage`. The 18 cells were computed from `public.applications` with the same expressions as `supabase/map_aggregate.sql` and added to `_map_next_stage` in the same transaction. `map_agg` was then refreshed concurrently once. `juris_agg` and `app_samples` were refreshed once each (not concurrently, because neither has a plain unique index). The District is not among Fresno's top owners in `juris_agg`, and `app_samples` ranks by amount, which is empty for these rows, so neither view shows a visible change.
+
+| | before | after |
+|---|---|---|
+| `map_totals` mapped applications | 20,011,289 | 20,011,439 (+150) |
+| `map_totals` cells | 43,676 | 43,694 (+18) |
+| `map_totals` lb | 951,953,986 | 951,953,986 (0) |
+| Fresno County mapped rows in `map_agg` | 1,888,019 | 1,888,169 (+150) |
+| Fresno County cells in `map_agg` | 2,727 | 2,745 (+18) |
+
+`CELLS_KEY` in `index.html` was bumped from `v24-angeles-nf-facts` to `v25-fmfcd`. County summary, operator coverage and the ingest log were updated.

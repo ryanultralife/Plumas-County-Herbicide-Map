@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-24",
  "statewide": {
-  "apps": 20016583,
-  "named": 15819375,
+  "apps": 20016737,
+  "named": 15819529,
   "pct": 79.0,
   "public_counties": [
    "Colusa",
@@ -89,8 +89,8 @@
    "access": "request"
   },
   "Fresno": {
-   "apps": 1988225,
-   "named": 1705100,
+   "apps": 1988379,
+   "named": 1705254,
    "pct": 85.8,
    "region": "san-joaquin-valley",
    "access": "download"
