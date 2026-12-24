@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "about": "One row per data load that changed what the public site shows, newest first. Feeds the 'new data' bubble on the map (index.html loadIngestLog). Append with build/log_ingest.py after every load; 'date' is the day the data went live on the site. Numbers come from the load itself or the records-request tracker, never estimates. Started 2026-09-23 with that week's loads only; earlier loads are in git history and data/records_requests.json.",
   "kinds": {
     "applications": "New pesticide-use rows on the map",
@@ -8,6 +8,16 @@
     "fix": "A correction or filled-in field on rows already on the map"
   },
   "loads": [
+    {
+      "date": "2026-12-24",
+      "counties": [
+        "Los Angeles"
+      ],
+      "kind": "applications",
+      "source": "USDA Forest Service FACTS, Angeles National Forest Manual Chemical treatments",
+      "summary": "73 completed Angeles National Forest treatments with method Manual Chemical, FY2007 to FY2026, 3,661.3 acres, from the Forest Service FACTS map service. They were not in the earlier FACTS loads, which took only method Chemical. 53 have coordinates. 20 are in the map's 2020-2026 window and have coordinates, and they add 11 new map cells. FACTS records acres, not pounds, and no product or active ingredient, so pounds are unchanged and the chemical class is unknown. Map now shows 20,011,289 applications in 43,676 cells, 951,953,986 lb.",
+      "rows": 73
+    },
     {
       "date": "2026-12-22",
       "counties": [
