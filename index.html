@@ -727,6 +727,36 @@ function approxN(p){var a=+p.n_approx||0,n=+p.n||0;return a>n?n:(a>0?a:0);}
 function approxCell(p){var n=+p.n||0;return n>0&&approxN(p)*2>=n;}
 function approxHtml(p){var a=approxN(p);if(!a)return '';var n=+p.n||0,all=a>=n;
   return '<div style="font-size:11.5px;color:#9a4a00;background:#fff4e5;border-left:3px solid #fd8d3c;padding:3px 6px;margin:4px 0" title="Roadside work is reported by highway postmile range, not by a point. Where the range is long (over 5 miles) or its ends sit on different postmile prefixes, the point is the midpoint of that stretch. The work happened somewhere along the road."><b>Location approximate</b> &mdash; '+(all?'all ':'')+a.toLocaleString()+(all?'':' of '+n.toLocaleString())+' application row'+(a>1?'s':'')+' here are roadside work placed at the midpoint of a stretch of road. It was done somewhere along that road, not necessarily at this dot.</div>';}
+/* PUR (and county PUR) rows are placed at the PLSS section centroid. Source keys that start with "pur" are those reports. */
+function cellHasPur(p){
+  var s=p&&p.src; if(!s) return false;
+  for(var k in s){ if(!Object.prototype.hasOwnProperty.call(s,k)) continue;
+    if(k==='pur'||(typeof k==='string'&&k.indexOf('pur')===0)) return true; }
+  return false;
+}
+/* Popup source label. The layer control still says "Private - CA PUR"; the popup says "CA PUR" so "Private" is not read as the landowner. */
+function srcPopupLabel(k){
+  if(k==='pur') return 'CA PUR';
+  return SRC_META[k]?SRC_META[k].label.replace(/ -.*$/,''):k;
+}
+/* True when every owner value is an unnamed CDPR permit/operator ID (or undisclosed), not a resolved name. */
+function ownersAreUnnamedIds(owners){
+  if(!owners||!owners.length) return false;
+  for(var i=0;i<owners.length;i++){
+    var tier=applicatorInfo(owners[i]&&owners[i][0]).tier;
+    if(tier!=='decoded'&&tier!=='none') return false;
+  }
+  return true;
+}
+/* Section-level location note. PUR cells get the plain section-center wording; other sources keep the existing line. */
+function sectionLocationHtml(p){
+  var ll='📍 '+(+p.lat).toFixed(3)+', '+(+p.lon).toFixed(3);
+  if(!cellHasPur(p)){
+    return '<div style="font-size:11px;color:#777;margin:3px 0 1px" title="California publishes each pesticide use only to its ~1-square-mile Public Land Survey section — never an exact field or address. This dot marks that reported square mile (kept on its land portion when the section touches water). Homes, roads or shoreline under the dot do NOT mean they were sprayed; the application was somewhere within this square mile.">'+ll+' — marks the reported ~1 sq-mi survey section, <u>not</u> an exact address. <span style="color:#a66">Terrain under the dot may not be what was treated.</span></div>';
+  }
+  return '<div style="font-size:11px;color:#777;margin:3px 0 1px">'+ll+'</div>'
+    +'<div style="font-size:11.5px;color:#5c3b00;background:#fff7e6;border-left:3px solid #fd8d3c;padding:3px 6px;margin:4px 0" title="California pesticide-use reports give the Public Land Survey section, about one square mile, not a field, parcel, or address. This dot is plotted at that section\'s center. The property under the dot may not be where the application happened."><b>Location is approximate.</b> DPR reports this only to a ~1 sq-mi survey section, so the dot is plotted at the section center. It does not identify the property or landowner.</div>';
+}
 function cellPopup(p){
   var byc=_byClass(p.c||{}), yr=_years(p.c||{});
   var h='<b>'+(p.county||'?')+' County</b>'+(p.region?' <span style="color:#777">· '+regionLabel(p.region)+'</span>':'');
@@ -741,10 +771,11 @@ function cellPopup(p){
       var t=(a>0&&a>=n)?TA:(a>0?TM:T0);
     h+='<div style="font-size:11.5px;color:#3a7a3a" title="Total acres the applications here reported treating. This is treatment-acres, NOT unique land: a field sprayed more than once is counted each time, and '+t+'The rate is total pounds &divide; these acres — the average active-ingredient pounds per acre treated.">🌾 <b>'+Math.round(+p.acres).toLocaleString()+'</b> acres reported treated <span style="color:#888">(treatment-acres, not unique land)</span>'+(rate>0?' · avg <b>'+rate.toFixed(2)+'</b> lb/acre':'')+'</div>';})();}
   /* Location line. Cells with approximate (postmile-placed) rows do not claim a ~1 sq-mi survey section: all-approximate cells say the point is
-     placed along a highway stretch; mixed cells keep the survey-section line and add the highway-stretch note. Cells with no approximate rows are unchanged. */
+     placed along a highway stretch; mixed cells keep the survey-section line and add the highway-stretch note. PUR cells with no approximate rows
+     say the record is reported only to the survey section and plotted at its center. */
   (function(){var a=approxN(p),n=+p.n||0,ll='📍 '+(+p.lat).toFixed(3)+', '+(+p.lon).toFixed(3);var ds='font-size:11px;color:#777;margin:3px 0 1px';
     if(a>0&&a>=n){h+='<div style="'+ds+'" title="Roadside work is reported by highway postmile range, not by a point. Where the range is long (over 5 miles) or its ends sit on different postmile prefixes, the point is the midpoint of that stretch. The work happened somewhere along the road.">'+ll+' &mdash; roadside work placed along a highway stretch, <u>not</u> at an exact spot. <span style="color:#a66">The road under the dot may not be where it was done.</span></div>';return;}
-    h+='<div style="font-size:11px;color:#777;margin:3px 0 1px" title="California publishes each pesticide use only to its ~1-square-mile Public Land Survey section — never an exact field or address. This dot marks that reported square mile (kept on its land portion when the section touches water). Homes, roads or shoreline under the dot do NOT mean they were sprayed; the application was somewhere within this square mile.">📍 '+(+p.lat).toFixed(3)+', '+(+p.lon).toFixed(3)+' — marks the reported ~1 sq-mi survey section, <u>not</u> an exact address. <span style="color:#a66">Terrain under the dot may not be what was treated.</span></div>';
+    h+=sectionLocationHtml(p);
     if(a>0){h+='<div style="'+ds+'" title="Some rows here are roadside work reported by highway postmile range and placed at the midpoint of that stretch of road.">Some rows here are roadside work placed along a highway stretch, not at an exact spot.</div>';}
   })();
   h+=approxHtml(p);
@@ -754,8 +785,13 @@ function cellPopup(p){
   h+='</ul>';
   if(p.ai&&p.ai.length){h+='<b>Top active ingredients:</b><br><span style="color:#444">'+p.ai.slice(0,5).map(function(a){return _esc(a[0])+' ('+(+a[1]).toLocaleString()+')';}).join('<br>')+'</span><br>';}
   h+=methodHtml(p);
-  if(p.src&&Object.keys(p.src).length){var sm=[];Object.keys(p.src).forEach(function(k){sm.push(_esc(SRC_META[k]?SRC_META[k].label.replace(/ -.*/,''):k)+' '+_num(p.src[k]).toLocaleString());});h+='<b>Source:</b> '+sm.join(' · ')+'<br>';}
-  if(p.owners&&p.owners.length){h+='<b title="California PUR names the permittee &mdash; the grower/landowner who holds the site permit &mdash; not the applicator who physically sprayed. For the forest spine these are the timberland owners.">Landowner / permittee:</b><br><span style="color:#444">'+mergeOwners(p.owners).slice(0,5).map(function(o){return _esc(o.label)+' ('+o.n.toLocaleString()+')'+ownerChip(o.label)+(o.agent?'<br><span style="color:#777;font-size:11px">&nbsp;&nbsp;↳ agent of record: '+_esc(o.agent)+'</span>':'');}).join('<br>')+'</span>';}
+  if(p.src&&Object.keys(p.src).length){var sm=[];Object.keys(p.src).forEach(function(k){sm.push(_esc(srcPopupLabel(k))+' '+_num(p.src[k]).toLocaleString());});h+='<b>Source:</b> '+sm.join(' · ')+'<br>';}
+  if(p.owners&&p.owners.length){var unnamed=ownersAreUnnamedIds(p.owners);
+    var ownHead=unnamed?'Operator / permit:':'Landowner / permittee:';
+    var ownTitle=unnamed
+      ?'The public use report identifies this operator only by a CDPR permit number. That number is not a landowner name, and this dot is not a parcel.'
+      :'California PUR names the permittee &mdash; the grower/landowner who holds the site permit &mdash; not the applicator who physically sprayed. For the forest spine these are the timberland owners. The map dot is the survey-section center, not a parcel.';
+    h+='<b title="'+ownTitle+'">'+ownHead+'</b><br><span style="color:#444">'+mergeOwners(p.owners).slice(0,5).map(function(o){return _esc(o.label)+' ('+o.n.toLocaleString()+')'+ownerChip(o.label)+(o.agent?'<br><span style="color:#777;font-size:11px">&nbsp;&nbsp;↳ agent of record: '+_esc(o.agent)+'</span>':'');}).join('<br>')+'</span>';}
   h+=buildContacts(p.county||'', !!(p.src&&p.src.facts));
   h+='<div style="margin-top:6px;font-size:12px">More: <a href="?tab=data" onclick="show(\'data\');return false;">'+(SCOPE.county?_esc(SCOPE.county)+' totals':'Totals')+' in Data &amp; Trends</a> &middot; <a href="?tab=raw" onclick="show(\'raw\');return false;">Source data &amp; downloads</a></div>';
   return h;
