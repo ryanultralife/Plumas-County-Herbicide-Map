@@ -11,6 +11,17 @@
     {
       "date": "2026-12-24",
       "counties": [
+        "Shasta"
+      ],
+      "kind": "applications",
+      "source": "City of Redding / Redding Electric Utility (PRR-2026-732)",
+      "summary": "246 City of Redding / Redding Electric Utility rows from PRR-2026-732 (received 2026-12-24): 97 REU substation herbicide treatments (2020-2025, visually transcribed from 211 scanned pages, placed at 12 public substation centroids), 76 Parks 2026 MSPUR monthly summary lines (Mar-Nov 2026, 482 applications, outside 2020-2025 PUR), and 73 REU weekly pole-clearing date summaries (2020-2022, 2,096 sprayed poles, City of Redding centroid). No pounds derived so PUR totals are not double-counted. Adds 13 new map cells. Map now shows 20,011,685 applications in 43,707 cells, 951,953,986 lb.",
+      "rows": 246,
+      "request_id": "reu-row-herbicide"
+    },
+    {
+      "date": "2026-12-24",
+      "counties": [
         "Los Angeles"
       ],
       "kind": "applications",
