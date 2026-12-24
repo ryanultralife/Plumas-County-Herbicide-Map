@@ -78,6 +78,8 @@ Not drafted:
 
 ## Thank-yous
 
-No new thank-you was due. Recent releases were checked in the tracker and, where needed, in the request thread: North Tahoe PUD, Los Alamos County NM and Pennsylvania Department of Agriculture were thanked by email on 2026-12-23; Stanislaus County Public Works was thanked on 2026-12-17 (sent 2026-12-18); Amador County Agriculture received a receipt confirmation with thanks on 2026-12-14. Rhode Island Department of Administration is still waiting on retrieval of the released records.
+One thank-you was prepared, not sent. Fresno Metropolitan Flood Control District (fmfcd-herbicide) sent its first rolling production on 2026-12-23, and the tracker marked the row delivered on 2026-12-24. The thank-you text is 38-fmfcd-first-production-thank-you.txt. It is meant as a reply to the December 23 production email, or as a message on the District's online public-records form. No Gmail draft was created, because the production email's message id was not available. The Sent folder could not be searched in this run, so check it before sending.
+
+No other new thank-you was due. Recent releases were checked in the tracker and, where needed, in the request thread: North Tahoe PUD, Los Alamos County NM and Pennsylvania Department of Agriculture were thanked by email on 2026-12-23; Stanislaus County Public Works was thanked on 2026-12-17 (sent 2026-12-18); Amador County Agriculture received a receipt confirmation with thanks on 2026-12-14. Rhode Island Department of Administration is still waiting on retrieval of the released records.
 
 Requester mailing address or phone, if a portal asks, is supplied separately: requester details given. Agencies are named at office level.
