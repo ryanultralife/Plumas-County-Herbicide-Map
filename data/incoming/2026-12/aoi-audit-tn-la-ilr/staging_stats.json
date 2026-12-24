@@ -1,0 +1,152 @@
+{
+ "tn_usfs_facts_chem_addl": {
+  "rows": 1499,
+  "excluded": {},
+  "by_method_period": {
+   "Chemical pre2020": 1420,
+   "Manual Chemical pre2020": 63,
+   "Mechanical Chemical pre2020": 16
+  },
+  "years": [
+   2004,
+   2019
+  ],
+  "geolocated": 991,
+  "acres": 16621.7,
+  "by_forest": {
+   "04": 1319,
+   "60": 180
+  },
+  "activities": {
+   "Invasives - Pesticide Application": 1293,
+   "Tree Release and Weed": 123,
+   "Site Preparation for Natural Regeneration - Chemical": 64,
+   "Site Preparation for Natural Regeneration - Other": 10,
+   "Precommercial Thin": 4,
+   "Control of Understory Vegetation": 4,
+   "Vista clearing": 1
+  },
+  "no_county": 282,
+  "sha256": "791086b536758698cb39f3dad0485b44336aa3bcff1e8e66e2f79971ffdbba78"
+ },
+ "al_usfs_facts_chem_addl": {
+  "rows": 1326,
+  "excluded": {
+   "survey/monitoring/certification activity: Invasives - Treatment Activity Monitoring": 2,
+   "survey/monitoring/certification activity: TSI Certification - Release/weeding": 1
+  },
+  "by_method_period": {
+   "Chemical pre2020": 1151,
+   "Manual Chemical 2020+": 92,
+   "Manual Chemical pre2020": 79,
+   "Mechanical Chemical 2020+": 2,
+   "Mechanical Chemical pre2020": 2
+  },
+  "years": [
+   2006,
+   2026
+  ],
+  "geolocated": 975,
+  "acres": 22678.4,
+  "by_forest": {
+   "01": 1326
+  },
+  "activities": {
+   "Invasives - Pesticide Application": 908,
+   "Site Preparation for Planting - Chemical": 237,
+   "Tree Release and Weed": 112,
+   "Site Preparation for Natural Regeneration - Chemical": 27,
+   "Wildlife Habitat Chemical treatment": 22,
+   "Invasives - Mechanical /Physical": 5,
+   "Wildlife Habitat Improvement": 4,
+   "Sensitive Species Protection": 4,
+   "Precommercial Thin": 2,
+   "Wildlife Habitat Release and weeding": 1,
+   "Range Grazing Non-Structural Improvements Maintenance": 1,
+   "TES and Sensitive Species Activities": 1,
+   "Control of Understory Vegetation": 1,
+   "Site Preparation for Natural Regeneration - Other": 1
+  },
+  "no_county": 76,
+  "sha256": "0677b65dd6fc3455879c3765524d8d77be63ed5fffeb94af23f7e6c6cc957741"
+ },
+ "ar_usfs_facts_chem_addl": {
+  "rows": 1341,
+  "excluded": {
+   "already staged ar_usfs_facts_chem_fy2010_2019": 3802,
+   "survey/monitoring/certification activity: Certification of Natural Regeneration without Site Prep": 1
+  },
+  "by_method_period": {
+   "Manual Chemical 2020+": 333,
+   "Manual Chemical pre2020": 390,
+   "Chemical pre2020": 607,
+   "Mechanical Chemical 2020+": 10,
+   "Mechanical Chemical pre2020": 1
+  },
+  "years": [
+   1999,
+   2027
+  ],
+  "geolocated": 1072,
+  "acres": 41429.1,
+  "by_forest": {
+   "10": 1033,
+   "09": 308
+  },
+  "activities": {
+   "Tree Release and Weed": 523,
+   "Site Preparation for Natural Regeneration - Chemical": 313,
+   "Invasives - Pesticide Application": 209,
+   "Site Preparation for Planting - Chemical": 196,
+   "Wildlife Habitat Create openings": 32,
+   "Control of Understory Vegetation": 30,
+   "Precommercial Thin": 22,
+   "Site Preparation for Natural Regeneration - Other": 8,
+   "Wildlife Habitat Chemical treatment": 5,
+   "Tree Encroachment Control": 1,
+   "Single Tree Selection Method (UA/RH/FH)": 1,
+   "Range Control Vegetation": 1
+  },
+  "no_county": 65,
+  "sha256": "7e0764bcf5473e1a7f9cba88af69f12877f5689c43089a48e703a24dfa3b24f0"
+ },
+ "tn_nps_grsm_ash_eab_treatments": {
+  "rows": 1163,
+  "years": {
+   "2018": 1,
+   "2020": 161,
+   "2021": 222,
+   "2022": 273,
+   "2024": 411,
+   "2025": 95
+  },
+  "counties": {
+   "Sevier": 868,
+   "Cocke": 104,
+   "Blount": 191
+  },
+  "sha256": "6beb1daaabe69ba416a83e6e2c0cae2c3b471d69c936f8f74546f0de32d8e05e"
+ },
+ "angeles": {
+  "rows": 73,
+  "years": {
+   "2007": 1,
+   "2008": 13,
+   "2010": 9,
+   "2011": 13,
+   "2013": 1,
+   "2024": 21,
+   "2025": 13,
+   "2026": 2
+  },
+  "geolocated": 53,
+  "acres": 3661.3,
+  "activities": {
+   "Tree Release and Weed": 34,
+   "Disease Control": 32,
+   "Site Preparation for Planting - Chemical": 2,
+   "Invasives - Pesticide Application": 5
+  },
+  "sha256": "dc7e41ab65989b9aa6d3c28fecf81fc4dfd46b96dc19cee3f073d3d489b52068"
+ }
+}

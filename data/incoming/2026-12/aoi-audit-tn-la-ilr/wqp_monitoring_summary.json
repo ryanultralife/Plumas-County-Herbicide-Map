@@ -1,0 +1,1231 @@
+{
+ "by_area_org": {
+  "Tennessee River basin HUC 0601-0603 (sites in TN and AL)": {
+   "USGS-TN": {
+    "org_name": "USGS Tennessee Water Science Center",
+    "pesticide_results_all_media": 72103,
+    "sites_all_media": 550,
+    "media": {
+     "Water": 70799,
+     "Sediment": 840,
+     "Biological Tissue": 464
+    },
+    "years": [
+     "1975",
+     "2023"
+    ],
+    "water_results": 70799,
+    "herbicide_water_results": 22477,
+    "herbicide_water_sites": 213,
+    "herbicide_water_years": [
+     "1975",
+     "2022"
+    ],
+    "herbicide_analytes": 102,
+    "top_herbicide_analytes": [
+     [
+      "Linuron",
+      886
+     ],
+     [
+      "Atrazine",
+      714
+     ],
+     [
+      "Simazine",
+      696
+     ],
+     [
+      "Metolachlor",
+      695
+     ],
+     [
+      "Prometon",
+      689
+     ],
+     [
+      "Metribuzin",
+      684
+     ],
+     [
+      "Alachlor",
+      681
+     ],
+     [
+      "Cyanazine",
+      677
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 1853,
+    "herbicide_by_year": {
+     "1975": 2,
+     "1976": 16,
+     "1977": 17,
+     "1978": 8,
+     "1979": 3,
+     "1980": 3,
+     "1982": 1,
+     "1990": 11,
+     "1991": 222,
+     "1995": 316,
+     "1996": 4515,
+     "1997": 4076,
+     "1998": 1550,
+     "1999": 1359,
+     "2000": 2296,
+     "2001": 721,
+     "2002": 320,
+     "2003": 300,
+     "2004": 260,
+     "2007": 18,
+     "2008": 414,
+     "2009": 18,
+     "2010": 968,
+     "2011": 18,
+     "2012": 1019,
+     "2013": 1293,
+     "2015": 40,
+     "2016": 171,
+     "2017": 688,
+     "2018": 86,
+     "2019": 1440,
+     "2020": 79,
+     "2022": 229
+    }
+   },
+   "USGS-AL": {
+    "org_name": "USGS Alabama Water Science Center",
+    "pesticide_results_all_media": 40079,
+    "sites_all_media": 48,
+    "media": {
+     "Water": 39613,
+     "Other": 20,
+     "Sediment": 275,
+     "Biological Tissue": 171
+    },
+    "years": [
+     "1973",
+     "2022"
+    ],
+    "water_results": 39613,
+    "herbicide_water_results": 14717,
+    "herbicide_water_sites": 39,
+    "herbicide_water_years": [
+     "1973",
+     "2022"
+    ],
+    "herbicide_analytes": 101,
+    "top_herbicide_analytes": [
+     [
+      "Linuron",
+      446
+     ],
+     [
+      "Terbacil",
+      439
+     ],
+     [
+      "Metolachlor",
+      439
+     ],
+     [
+      "Acetochlor",
+      439
+     ],
+     [
+      "Alachlor",
+      432
+     ],
+     [
+      "Prometon",
+      425
+     ],
+     [
+      "Atrazine",
+      424
+     ],
+     [
+      "Simazine",
+      418
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 2175,
+    "herbicide_by_year": {
+     "1973": 3,
+     "1999": 2592,
+     "2000": 3337,
+     "2001": 1637,
+     "2002": 360,
+     "2003": 420,
+     "2004": 306,
+     "2005": 251,
+     "2006": 198,
+     "2007": 486,
+     "2008": 18,
+     "2009": 642,
+     "2010": 282,
+     "2011": 652,
+     "2012": 1237,
+     "2013": 306,
+     "2014": 340,
+     "2015": 420,
+     "2016": 344,
+     "2018": 344,
+     "2020": 313,
+     "2022": 229
+    }
+   },
+   "TDECDOE": {
+    "org_name": "Tennessee Department of Environment and Conservation",
+    "pesticide_results_all_media": 17091,
+    "sites_all_media": 37,
+    "media": {
+     "Sediment": 17091
+    },
+    "years": [
+     "1994",
+     "2007"
+    ],
+    "water_results": 0,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   },
+   "TDECWR_WQX": {
+    "org_name": "TDEC Division of Water Resources",
+    "pesticide_results_all_media": 16467,
+    "sites_all_media": 131,
+    "media": {
+     "Tissue": 15332,
+     "Water": 1135
+    },
+    "years": [
+     "1987",
+     "2026"
+    ],
+    "water_results": 1135,
+    "herbicide_water_results": 6,
+    "herbicide_water_sites": 1,
+    "herbicide_water_years": [
+     "2013",
+     "2013"
+    ],
+    "herbicide_analytes": 1,
+    "top_herbicide_analytes": [
+     [
+      "2,4-D",
+      6
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {
+     "2013": 6
+    }
+   },
+   "21AWIC": {
+    "org_name": "ALABAMA DEPT. OF ENVIRONMENTAL MANAGEMENT - WATER QUALITY DATA",
+    "pesticide_results_all_media": 13831,
+    "sites_all_media": 116,
+    "media": {
+     "Water": 12577,
+     "Sediment": 1254
+    },
+    "years": [
+     "2002",
+     "2026"
+    ],
+    "water_results": 12577,
+    "herbicide_water_results": 395,
+    "herbicide_water_sites": 116,
+    "herbicide_water_years": [
+     "2002",
+     "2026"
+    ],
+    "herbicide_analytes": 1,
+    "top_herbicide_analytes": [
+     [
+      "Atrazine",
+      395
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 144,
+    "herbicide_by_year": {
+     "2002": 1,
+     "2003": 28,
+     "2004": 11,
+     "2005": 16,
+     "2006": 4,
+     "2009": 116,
+     "2010": 11,
+     "2013": 32,
+     "2015": 10,
+     "2016": 26,
+     "2017": 3,
+     "2018": 17,
+     "2019": 5,
+     "2020": 33,
+     "2021": 18,
+     "2022": 10,
+     "2023": 11,
+     "2024": 27,
+     "2025": 12,
+     "2026": 4
+    }
+   },
+   "11NPSWRD_WQX": {
+    "org_name": "National Park Service Water Resources Division",
+    "pesticide_results_all_media": 313,
+    "sites_all_media": 16,
+    "media": {
+     "Water": 313
+    },
+    "years": [
+     "1980",
+     "2005"
+    ],
+    "water_results": 313,
+    "herbicide_water_results": 104,
+    "herbicide_water_sites": 16,
+    "herbicide_water_years": [
+     "1980",
+     "2005"
+    ],
+    "herbicide_analytes": 5,
+    "top_herbicide_analytes": [
+     [
+      "Atrazine",
+      60
+     ],
+     [
+      "2,4-DB",
+      11
+     ],
+     [
+      "2,4-D",
+      11
+     ],
+     [
+      "Dicamba",
+      11
+     ],
+     [
+      "Picloram",
+      11
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 3,
+    "herbicide_by_year": {
+     "1980": 44,
+     "2003": 15,
+     "2004": 20,
+     "2005": 25
+    }
+   },
+   "OST_SHPD": {
+    "org_name": "USEPA, Office of Water, Office of Science and Technology, Standards and Health Protection Division",
+    "pesticide_results_all_media": 301,
+    "sites_all_media": 12,
+    "media": {
+     "Tissue": 301
+    },
+    "years": [
+     "2000",
+     "2009"
+    ],
+    "water_results": 0,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   },
+   "NARS_WQX": {
+    "org_name": "EPA National Aquatic Resources Survey (NARS)",
+    "pesticide_results_all_media": 87,
+    "sites_all_media": 5,
+    "media": {
+     "Water": 6,
+     "Sediment": 81
+    },
+    "years": [
+     "2012",
+     "2017"
+    ],
+    "water_results": 6,
+    "herbicide_water_results": 6,
+    "herbicide_water_sites": 5,
+    "herbicide_water_years": [
+     "2012",
+     "2017"
+    ],
+    "herbicide_analytes": 1,
+    "top_herbicide_analytes": [
+     [
+      "Atrazine",
+      6
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 4,
+    "herbicide_by_year": {
+     "2012": 2,
+     "2017": 4
+    }
+   },
+   "21NC01WQ": {
+    "org_name": "NCDENR-DWQ",
+    "pesticide_results_all_media": 34,
+    "sites_all_media": 1,
+    "media": {
+     "Sediment": 34
+    },
+    "years": [
+     "1981",
+     "1982"
+    ],
+    "water_results": 0,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   }
+  },
+  "Illinois River HUC 11110103 (sites in AR and OK)": {
+   "USGS-AR": {
+    "org_name": "USGS Arkansas Water Science Center",
+    "pesticide_results_all_media": 9196,
+    "sites_all_media": 98,
+    "media": {
+     "Water": 9131,
+     "Sediment": 38,
+     "Biological Tissue": 27
+    },
+    "years": [
+     "1974",
+     "2017"
+    ],
+    "water_results": 9131,
+    "herbicide_water_results": 3530,
+    "herbicide_water_sites": 95,
+    "herbicide_water_years": [
+     "1979",
+     "2017"
+    ],
+    "herbicide_analytes": 36,
+    "top_herbicide_analytes": [
+     [
+      "Linuron",
+      184
+     ],
+     [
+      "Prometon",
+      143
+     ],
+     [
+      "Metolachlor",
+      143
+     ],
+     [
+      "Bromacil",
+      126
+     ],
+     [
+      "2,4-D",
+      112
+     ],
+     [
+      "Atrazine",
+      108
+     ],
+     [
+      "Butylate",
+      101
+     ],
+     [
+      "Simazine",
+      101
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 74,
+    "herbicide_by_year": {
+     "1979": 4,
+     "1980": 4,
+     "1981": 14,
+     "1982": 8,
+     "1993": 134,
+     "1994": 1981,
+     "1995": 797,
+     "1996": 317,
+     "2000": 20,
+     "2002": 17,
+     "2004": 42,
+     "2006": 46,
+     "2007": 39,
+     "2011": 27,
+     "2012": 20,
+     "2015": 40,
+     "2017": 20
+    }
+   },
+   "USGS-OK": {
+    "org_name": "USGS Oklahoma Water Science Center",
+    "pesticide_results_all_media": 2802,
+    "sites_all_media": 11,
+    "media": {
+     "Water": 2740,
+     "Sediment": 34,
+     "Biological Tissue": 28
+    },
+    "years": [
+     "1980",
+     "2023"
+    ],
+    "water_results": 2740,
+    "herbicide_water_results": 641,
+    "herbicide_water_sites": 11,
+    "herbicide_water_years": [
+     "1989",
+     "2023"
+    ],
+    "herbicide_analytes": 93,
+    "top_herbicide_analytes": [
+     [
+      "2,4-D",
+      61
+     ],
+     [
+      "Atrazine",
+      31
+     ],
+     [
+      "Butylate",
+      25
+     ],
+     [
+      "Simazine",
+      25
+     ],
+     [
+      "Prometon",
+      25
+     ],
+     [
+      "Cyanazine",
+      25
+     ],
+     [
+      "Metolachlor",
+      25
+     ],
+     [
+      "Alachlor",
+      25
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 30,
+    "herbicide_by_year": {
+     "1989": 4,
+     "1990": 13,
+     "1991": 4,
+     "1992": 2,
+     "1993": 99,
+     "1994": 114,
+     "1995": 106,
+     "1997": 95,
+     "1998": 96,
+     "1999": 16,
+     "2016": 86,
+     "2022": 4,
+     "2023": 2
+    }
+   },
+   "ARDEQH2O_WQX": {
+    "org_name": "Arkansas Department of Environmental Quality",
+    "pesticide_results_all_media": 656,
+    "sites_all_media": 10,
+    "media": {
+     "Water": 656
+    },
+    "years": [
+     "1995",
+     "2004"
+    ],
+    "water_results": 656,
+    "herbicide_water_results": 254,
+    "herbicide_water_sites": 10,
+    "herbicide_water_years": [
+     "1995",
+     "2004"
+    ],
+    "herbicide_analytes": 20,
+    "top_herbicide_analytes": [
+     [
+      "2,4-D",
+      16
+     ],
+     [
+      "Dicamba",
+      16
+     ],
+     [
+      "2,4-DB",
+      16
+     ],
+     [
+      "Prometryn",
+      13
+     ],
+     [
+      "Hexazinone",
+      13
+     ],
+     [
+      "Molinate",
+      13
+     ],
+     [
+      "Metolachlor",
+      13
+     ],
+     [
+      "Cyanazine",
+      13
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 13,
+    "herbicide_by_year": {
+     "1995": 70,
+     "1997": 112,
+     "2004": 72
+    }
+   },
+   "OKDEQ": {
+    "org_name": "Oklahoma Dept. of Environmental Quality",
+    "pesticide_results_all_media": 458,
+    "sites_all_media": 5,
+    "media": {
+     "Water": 458
+    },
+    "years": [
+     "2003",
+     "2004"
+    ],
+    "water_results": 458,
+    "herbicide_water_results": 26,
+    "herbicide_water_sites": 4,
+    "herbicide_water_years": [
+     "2003",
+     "2004"
+    ],
+    "herbicide_analytes": 1,
+    "top_herbicide_analytes": [
+     [
+      "2,4-D",
+      26
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 26,
+    "herbicide_by_year": {
+     "2003": 15,
+     "2004": 11
+    }
+   },
+   "OKWRB-STREAMS_WQX": {
+    "org_name": "OWRB Streams Monitoring",
+    "pesticide_results_all_media": 153,
+    "sites_all_media": 13,
+    "media": {
+     "Water": 149,
+     "Habitat": 4
+    },
+    "years": [
+     "2000",
+     "2023"
+    ],
+    "water_results": 149,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   },
+   "OKDAFF_WQX": {
+    "org_name": "Oklahoma Dept. of Agriculture, Food and Forestry",
+    "pesticide_results_all_media": 76,
+    "sites_all_media": 1,
+    "media": {
+     "Water": 76
+    },
+    "years": [
+     "2000",
+     "2009"
+    ],
+    "water_results": 76,
+    "herbicide_water_results": 76,
+    "herbicide_water_sites": 1,
+    "herbicide_water_years": [
+     "2000",
+     "2009"
+    ],
+    "herbicide_analytes": 4,
+    "top_herbicide_analytes": [
+     [
+      "Atrazine",
+      19
+     ],
+     [
+      "Metolachlor",
+      19
+     ],
+     [
+      "Alachlor",
+      19
+     ],
+     [
+      "Simazine",
+      19
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {
+     "2000": 4,
+     "2001": 20,
+     "2002": 8,
+     "2003": 4,
+     "2004": 4,
+     "2005": 8,
+     "2006": 8,
+     "2007": 8,
+     "2008": 8,
+     "2009": 4
+    }
+   },
+   "OST_SHPD": {
+    "org_name": "USEPA, Office of Water, Office of Science and Technology, Standards and Health Protection Division",
+    "pesticide_results_all_media": 56,
+    "sites_all_media": 1,
+    "media": {
+     "Tissue": 56
+    },
+    "years": [
+     "2002",
+     "2002"
+    ],
+    "water_results": 0,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   },
+   "NARS_WQX": {
+    "org_name": "EPA National Aquatic Resources Survey (NARS)",
+    "pesticide_results_all_media": 1,
+    "sites_all_media": 1,
+    "media": {
+     "Water": 1
+    },
+    "years": [
+     "2012",
+     "2012"
+    ],
+    "water_results": 1,
+    "herbicide_water_results": 1,
+    "herbicide_water_sites": 1,
+    "herbicide_water_years": [
+     "2012",
+     "2012"
+    ],
+    "herbicide_analytes": 1,
+    "top_herbicide_analytes": [
+     [
+      "Atrazine",
+      1
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 1,
+    "herbicide_by_year": {
+     "2012": 1
+    }
+   }
+  },
+  "Los Angeles County (county code 037)": {
+   "USGS-CA": {
+    "org_name": "USGS California Water Science Center",
+    "pesticide_results_all_media": 28944,
+    "sites_all_media": 547,
+    "media": {
+     "Water": 28944
+    },
+    "years": [
+     "1974",
+     "2023"
+    ],
+    "water_results": 28944,
+    "herbicide_water_results": 5450,
+    "herbicide_water_sites": 220,
+    "herbicide_water_years": [
+     "1974",
+     "2023"
+    ],
+    "herbicide_analytes": 60,
+    "top_herbicide_analytes": [
+     [
+      "Atrazine",
+      313
+     ],
+     [
+      "Prometon",
+      312
+     ],
+     [
+      "Simazine",
+      293
+     ],
+     [
+      "Prometryn",
+      283
+     ],
+     [
+      "Metolachlor",
+      280
+     ],
+     [
+      "Metribuzin",
+      261
+     ],
+     [
+      "Alachlor",
+      260
+     ],
+     [
+      "Tebuthiuron",
+      256
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 306,
+    "herbicide_by_year": {
+     "1974": 7,
+     "1975": 17,
+     "1976": 4,
+     "1982": 77,
+     "1983": 34,
+     "1984": 56,
+     "1985": 14,
+     "1986": 42,
+     "1987": 10,
+     "1988": 50,
+     "1999": 37,
+     "2000": 212,
+     "2001": 37,
+     "2004": 25,
+     "2005": 1215,
+     "2006": 878,
+     "2007": 214,
+     "2008": 763,
+     "2009": 72,
+     "2010": 108,
+     "2011": 405,
+     "2012": 157,
+     "2015": 152,
+     "2016": 247,
+     "2017": 19,
+     "2018": 171,
+     "2019": 3,
+     "2020": 152,
+     "2021": 228,
+     "2022": 36,
+     "2023": 8
+    }
+   },
+   "NARS_WQX": {
+    "org_name": "EPA National Aquatic Resources Survey (NARS)",
+    "pesticide_results_all_media": 2587,
+    "sites_all_media": 63,
+    "media": {
+     "Sediment": 1386,
+     "Tissue": 1006,
+     "Water": 195
+    },
+    "years": [
+     "1999",
+     "2015"
+    ],
+    "water_results": 195,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   },
+   "CEDEN": {
+    "org_name": "California State Water Resources Control Board  (State)",
+    "pesticide_results_all_media": 2349,
+    "sites_all_media": 122,
+    "media": {
+     "Water": 2111,
+     "Tissue": 238
+    },
+    "years": [
+     "2003",
+     "2020"
+    ],
+    "water_results": 2111,
+    "herbicide_water_results": 221,
+    "herbicide_water_sites": 4,
+    "herbicide_water_years": [
+     "2013",
+     "2018"
+    ],
+    "herbicide_analytes": 21,
+    "top_herbicide_analytes": [
+     [
+      "Pendimethalin",
+      23
+     ],
+     [
+      "Chlorthal-dimethyl",
+      18
+     ],
+     [
+      "Dicamba",
+      17
+     ],
+     [
+      "Acifluorfen",
+      17
+     ],
+     [
+      "Bentazon",
+      17
+     ],
+     [
+      "Picloram",
+      17
+     ],
+     [
+      "MCPA",
+      17
+     ],
+     [
+      "2,4-D",
+      17
+     ]
+    ],
+    "herbicide_detections_numeric_gt0": 12,
+    "herbicide_by_year": {
+     "2013": 30,
+     "2014": 96,
+     "2015": 39,
+     "2016": 53,
+     "2018": 3
+    }
+   },
+   "11NPSWRD_WQX": {
+    "org_name": "National Park Service Water Resources Division",
+    "pesticide_results_all_media": 1171,
+    "sites_all_media": 141,
+    "media": {
+     "Sediment": 807,
+     "Tissue": 364
+    },
+    "years": [
+     "1977",
+     "2003"
+    ],
+    "water_results": 0,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   },
+   "BATTELLE_NOR_WQX": {
+    "org_name": "Battelle",
+    "pesticide_results_all_media": 982,
+    "sites_all_media": 34,
+    "media": {
+     "Soil": 982
+    },
+    "years": [
+     "2018",
+     "2020"
+    ],
+    "water_results": 0,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   },
+   "CALWR_WQX": {
+    "org_name": "California Department Of Water Resources  (State)",
+    "pesticide_results_all_media": 592,
+    "sites_all_media": 12,
+    "media": {
+     "Water": 592
+    },
+    "years": [
+     "1998",
+     "2009"
+    ],
+    "water_results": 592,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   },
+   "EMAP_CS": {
+    "org_name": "Environmental Monitoring and Assessment Program",
+    "pesticide_results_all_media": 222,
+    "sites_all_media": 11,
+    "media": {
+     "Sediment": 222
+    },
+    "years": [
+     "1999",
+     "2003"
+    ],
+    "water_results": 0,
+    "herbicide_water_results": 0,
+    "herbicide_water_sites": 0,
+    "herbicide_water_years": null,
+    "herbicide_analytes": 0,
+    "top_herbicide_analytes": [],
+    "herbicide_detections_numeric_gt0": 0,
+    "herbicide_by_year": {}
+   }
+  }
+ },
+ "surface_split": {
+  "TN river": {
+   "herbicide_water_results": 37705,
+   "surface_water_herbicide_results": 23421,
+   "surface_water_sites": 201,
+   "groundwater_or_spring_herbicide_results": 14284,
+   "location_types": {
+    "Stream": 22954,
+    "Well": 11411,
+    "Spring": 2873,
+    "River/Stream": 445,
+    "Lake": 6,
+    "Cave": 16
+   },
+   "by_org_surface": {
+    "USGS-TN": {
+     "results": 15002,
+     "sites": 54,
+     "years": [
+      "1975",
+      "2019"
+     ],
+     "detections_numeric_gt0": 1590
+    },
+    "11NPSWRD_WQX": {
+     "results": 60,
+     "sites": 13,
+     "years": [
+      "1980",
+      "2005"
+     ],
+     "detections_numeric_gt0": 2
+    },
+    "NARS_WQX": {
+     "results": 6,
+     "sites": 5,
+     "years": [
+      "2012",
+      "2017"
+     ],
+     "detections_numeric_gt0": 4
+    },
+    "TDECWR_WQX": {
+     "results": 6,
+     "sites": 1,
+     "years": [
+      "2013",
+      "2013"
+     ],
+     "detections_numeric_gt0": 0
+    },
+    "USGS-AL": {
+     "results": 7952,
+     "sites": 12,
+     "years": [
+      "1973",
+      "2011"
+     ],
+     "detections_numeric_gt0": 1405
+    },
+    "21AWIC": {
+     "results": 395,
+     "sites": 116,
+     "years": [
+      "2002",
+      "2026"
+     ],
+     "detections_numeric_gt0": 144
+    }
+   }
+  },
+  "Illinois R": {
+   "herbicide_water_results": 4528,
+   "surface_water_herbicide_results": 1228,
+   "surface_water_sites": 44,
+   "groundwater_or_spring_herbicide_results": 3300,
+   "location_types": {
+    "Stream": 947,
+    "Well": 2378,
+    "Spring": 922,
+    "River/Stream": 280,
+    "Lake": 1
+   },
+   "by_org_surface": {
+    "USGS-AR": {
+     "results": 483,
+     "sites": 22,
+     "years": [
+      "1979",
+      "2011"
+     ],
+     "detections_numeric_gt0": 15
+    },
+    "ARDEQH2O_WQX": {
+     "results": 254,
+     "sites": 10,
+     "years": [
+      "1995",
+      "2004"
+     ],
+     "detections_numeric_gt0": 13
+    },
+    "USGS-OK": {
+     "results": 464,
+     "sites": 7,
+     "years": [
+      "1989",
+      "2023"
+     ],
+     "detections_numeric_gt0": 29
+    },
+    "OKDEQ": {
+     "results": 26,
+     "sites": 4,
+     "years": [
+      "2003",
+      "2004"
+     ],
+     "detections_numeric_gt0": 26
+    },
+    "NARS_WQX": {
+     "results": 1,
+     "sites": 1,
+     "years": [
+      "2012",
+      "2012"
+     ],
+     "detections_numeric_gt0": 1
+    }
+   }
+  },
+  "LA county": {
+   "herbicide_water_results": 5671,
+   "surface_water_herbicide_results": 666,
+   "surface_water_sites": 35,
+   "groundwater_or_spring_herbicide_results": 5005,
+   "location_types": {
+    "Stream": 291,
+    "Lake, Reservoir, Impoundment": 17,
+    "Estuary": 39,
+    "Facility: Outfall": 37,
+    "Well": 4831,
+    "Facility: Water-use establishment": 37,
+    "Ocean: Coastal": 24,
+    "Well: Test hole not completed as a well": 20,
+    "Spring": 154,
+    "Other-Surface Water": 91,
+    "BEACH Program Site-Ocean": 3,
+    "River/Stream": 127
+   },
+   "by_org_surface": {
+    "USGS-CA": {
+     "results": 445,
+     "sites": 31,
+     "years": [
+      "1974",
+      "2019"
+     ],
+     "detections_numeric_gt0": 56
+    },
+    "CEDEN": {
+     "results": 221,
+     "sites": 4,
+     "years": [
+      "2013",
+      "2018"
+     ],
+     "detections_numeric_gt0": 12
+    }
+   }
+  },
+  "illinois_river_key_sites": {
+   "USGS-07195500": {
+    "name": "Illinois River near Watts, OK",
+    "orgs": [
+     "USGS-OK"
+    ],
+    "type": "Stream",
+    "herbicide_results": 88,
+    "years": [
+     "1989",
+     "2023"
+    ]
+   },
+   "USGS-07196500": {
+    "name": "Illinois River near Tahlequah, OK",
+    "orgs": [
+     "USGS-OK"
+    ],
+    "type": "Stream",
+    "herbicide_results": 113,
+    "years": [
+     "1989",
+     "1995"
+    ]
+   },
+   "USGS-07196513": {
+    "name": "Illinois R blw Tahlequah Creek nr Tahlequah, OK",
+    "orgs": [
+     "USGS-OK"
+    ],
+    "type": "Stream",
+    "herbicide_results": 79,
+    "years": [
+     "1997",
+     "1999"
+    ]
+   }
+  }
+ }
+}

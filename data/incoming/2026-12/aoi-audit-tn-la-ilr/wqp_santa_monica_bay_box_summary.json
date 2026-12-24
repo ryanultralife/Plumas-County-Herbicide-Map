@@ -1,0 +1,69 @@
+{
+ "11NPSWRD_WQX": {
+  "rows": 1203,
+  "sites": 142,
+  "media": {
+   "Sediment": 807,
+   "Tissue": 396
+  },
+  "herbicide_water_results": 0,
+  "surface_herbicide_results": 0,
+  "surface_sites": 0,
+  "surface_years": null,
+  "surface_detections": 0
+ },
+ "CEDEN": {
+  "rows": 214,
+  "sites": 37,
+  "media": {
+   "Water": 153,
+   "Tissue": 61
+  },
+  "herbicide_water_results": 0,
+  "surface_herbicide_results": 0,
+  "surface_sites": 0,
+  "surface_years": null,
+  "surface_detections": 0
+ },
+ "EMAP_CS": {
+  "rows": 44,
+  "sites": 2,
+  "media": {
+   "Sediment": 44
+  },
+  "herbicide_water_results": 0,
+  "surface_herbicide_results": 0,
+  "surface_sites": 0,
+  "surface_years": null,
+  "surface_detections": 0
+ },
+ "NARS_WQX": {
+  "rows": 425,
+  "sites": 23,
+  "media": {
+   "Sediment": 290,
+   "Tissue": 117,
+   "Water": 18
+  },
+  "herbicide_water_results": 0,
+  "surface_herbicide_results": 0,
+  "surface_sites": 0,
+  "surface_years": null,
+  "surface_detections": 0
+ },
+ "USGS-CA": {
+  "rows": 4024,
+  "sites": 124,
+  "media": {
+   "Water": 4024
+  },
+  "herbicide_water_results": 849,
+  "surface_herbicide_results": 322,
+  "surface_sites": 19,
+  "surface_years": [
+   "1982",
+   "2009"
+  ],
+  "surface_detections": 47
+ }
+}
