@@ -1,0 +1,225 @@
+# Transcription of the City of Fort Collins CO records release PRR-1033-2026.
+# Values are copied as written on the forms (product names, EPA numbers, quantities, units, methods).
+# Contact names, phones, emails, mailing addresses and the street number of the log location are not transcribed.
+# Fields are separated by " | ". Blank fields are empty.
+#
+# FILE | file name | role | pages | sha256
+# LOG | date | location (street number withheld) | trade name | active ingredient | EPA reg no | dilution rate | applied amount | area treated | target | method | applicator
+# PMA | year | area id | area name as printed | program | applicator company | treatment area size as printed | size unit | start as printed | end as printed | target text | source file | page of product table
+# PROD | year | area id | product | EPA reg no | quantity as printed | unit column as printed | method as printed
+# CATALOG | year | item | detail
+
+FILE | COG860039 Signed 2020 Pesticide Application Near Water Annual Report .pdf | CDPS annual report 2020 (permit COG860039): ponds, Natural Areas, mosquito control | 15 | fb4742e6e679b70242259f27621ed2eb74a2381a06f93cb5b4be27be19e259b7
+FILE | 2021 Pesticide Applied Near Water Annual Report SIGNED.pdf | CDPS annual report 2021: Natural Areas, mosquito control, ponds (combined pond product table and treated-ponds map) | 21 | f078810d5c5818bdf40d2c1309d9ca8d97fda06f6a09dd3674f75d18224b5518
+FILE | 2022_Application of Pesticides near water_Annual_Rpt SIGNED.pdf | CDPS annual report 2022: areas 1 and 2 (labels and content swapped, see README), six park ponds | 25 | 93f9c6f7c3b9b87d4bc50b7802633ed6be0d73a8af59b0e3a290b716012d9a48
+FILE | 2023_Pesticide_Discharge_Annual_Report.pdf | CDPS annual report 2023: mosquito control, Natural Areas, nine park ponds, stormwater | 33 | d32215e430f1a5c43acfc71b21d5cec2240ce16fe341e7ff3e407451d1c080fb
+FILE | City of Fort Collins Storm Water Pesticides Annual Report 2023 - 01112024.pdf | CDPS annual report 2023, stormwater area only (same values as area 4 in the 2023 report) | 2 | b71cc1dcffcf251e63363cbe2da9c2a98d344f150782ca5150df371a1a63988d
+FILE | 2024 Pesticides Annual Report Form.pdf | CDPS annual report 2024: mosquito control, Natural Areas, nine park ponds, stormwater (stormwater pages use embedded fonts; read from page images) | 37 | 97803fc69c1b12f250ccf6d7402c970d7d2ec062d231d5cfd726e227e9e7c28c
+FILE | 2024 Storm water  Pesticides Annual Report Form (002).pdf | Stormwater 2024 form pages: area name, size and product names blank; quantity column shows lb 1.375, lb 5.625, lb 9.625 | 2 | d429beb9eb24bfa0598499764ea58c26c1f17203907f944ed87c1c1bb411d6d1
+FILE | 2024 Storm water  Pesticides Annual Report Form (002) (1).pdf | Identical copy of the 2024 stormwater form pages (same SHA-256) | 2 | d429beb9eb24bfa0598499764ea58c26c1f17203907f944ed87c1c1bb411d6d1
+FILE | 2025 Pesticides Annual Report Form .pdf | CDPS annual report 2025: mosquito control area only, plus six 2025 mosquito spray area maps (July 17 to Aug 28) | 12 | c5fd3972354c77bf741c4be15da1fff937bc29d3479d0796bdc3c3d4fe9dfa53
+FILE | 2025 Storm water  Pesticides Annual Report Form.VMR..pdf | Stormwater 2025 form pages: area name, size and product names blank; quantity column shows lb 3, lb 3.1, lb .4 | 2 | 1877920b63e66bbb197236fc0aba5e7937ccf1aa97719d158058b386d2c5b639
+FILE | 2025 Storm water  Pesticides Annual Report Form.VMR. (1).pdf | Identical copy of the 2025 stormwater form pages (same SHA-256) | 2 | 1877920b63e66bbb197236fc0aba5e7937ccf1aa97719d158058b386d2c5b639
+FILE | Pesticide Discharge Management Plan v.3 complete(1).pdf | Pesticide Discharge Management Plan v.3, permit COG860039, revised September 20, 2023 (context only) | 70 | e28d81fc2aef9a5fda8c8bb1438ea03a18be91df660612ad26048e6f049c7203
+FILE | Streets Pesticide Applicaiton Log.xlsx | Streets Department Spray Log: one application row | 1 sheet | 5ca79eb8cdf95948751348b6ec983c6a44fd93b20424490a7cebfdda1fd92c63
+
+LOG | July 2, 2026 | Timberline Recycle Center, Timberline Rd, Fort Collins, CO | Milestone | Triisopropanolammonium Salt of 2-pyrdine carboxylic acid, 4-amino-3,6-dichloro | 62719-519 | 1.5 oz/gal. | 6 oz./4 gallons | Native grass/ no -mow management area | thistle, broadleaf weeds | Directed foliar application by backpack sprayer | City Crew
+
+PMA | 2020 | 1 | City of Fort Collins Ponds | park ponds (aquatic) | Aquatics Associates, Inc. | 4.95 | Acres | April 1, 2020 | Dec 31, 2020 | Algae mats cattails and aquatic weeds (sago pondweed, muskgrass, milfoil). Planktonic algae blooms treated to reduce Cyanobacteria blooms | COG860039 Signed 2020 Pesticide Application Near Water Annual Report .pdf | 7
+PROD | 2020 | 1 | Captain XTR | 67690-9 | 93.0 | Gal | boat and backpack sprayer
+PROD | 2020 | 1 | Aquathol K | 70506-176 | 9.0 | Gal | backpack sprayer
+PROD | 2020 | 1 | Sonar One | 67690-45 | 17 | lb | shore broadcast
+PROD | 2020 | 1 | SeClear Granular | 67690-72 | 100 | lb | shore broadcast
+PROD | 2020 | 1 | Green Clean Pro | 70299-15 | 200 | lb | shore broadcast
+PMA | 2020 | 2 | City of Fort Collins Natural Areas | Natural Areas (near water) | City of Fort Collins Natural Areas Department | 9.04 | Acres | 1/1/2020 | 12/31/2020 | Purple loosestrife and hairy willow-herb were treated in areas near water's edge. All weeds treated were state-listed noxious weeds. | COG860039 Signed 2020 Pesticide Application Near Water Annual Report .pdf | 10
+PROD | 2020 | 2 | Garlon 3a | 62719-37 | 1.44 | Gal | Backpack Sprayer
+PMA | 2020 | 3 | City of Fort Collins Parks, Golf Courses, and Cemetaries | mosquito control | Vector Disease Control International | 18,727 | Acres | 1/1/2020 | 12/31/2020 | Target pests include vectors of West Nile virus including Culex tarsalis, pipiens, and salinarius, and floodwater species including Aedes vexans, melanimom, and dorsalis. | COG860039 Signed 2020 Pesticide Application Near Water Annual Report .pdf | 12
+PROD | 2020 | 3 | Altosid | 2724-375/448 | 14.94 | lb | Hand
+PROD | 2020 | 3 | BVA2 Larviciding Oil | 70589-1 | 9.19 | Gal | Backpack
+PROD | 2020 | 3 | Vectobac G and Gs | 73049-10 | 7,499.5 | lb | Backpack
+
+PMA | 2021 | 1 | City of Fort Collins Natural Areas Department | Natural Areas (near water) | City of Fort Collins Natural Areas Department | 14.06 | Acres | 1/1/2021 | 12/31/2021 | Purple loosestrife and hairy willow-herb were treated in areas near water's edge. All weeds treated were state-listed noxious weeds. | 2021 Pesticide Applied Near Water Annual Report SIGNED.pdf | 7
+PROD | 2021 | 1 | Garlon 3a | 62719-37 | 4.73 | Gal | Backpack Sprayer
+PROD | 2021 | 1 | Rodeo | 62719-324 | 0.125 | Gal | Backpack Sprayer
+PMA | 2021 | 2 | City of Fort Collins | mosquito control | Vector Disease Control International | 18,727 | Acres | 1/1/2021 | 12/31/2021 | Target pests include vectors of West Nile virus including Culex tarsalis, pipiens, and salinarius, and floodwater species including Aedes vexans, melanimom, and dorsalis. | 2021 Pesticide Applied Near Water Annual Report SIGNED.pdf | 10
+PROD | 2021 | 2 | Altosid | 2724-375/448 | 6.7 | lb | Hand
+PROD | 2021 | 2 | BVA2 Larviciding Oil | 70589-1 | 17.4 | Gal | Backpack
+PROD | 2021 | 2 | Vectobac G and Gs | 73049-10 | 4,944.6 | lb | Backpack
+PROD | 2021 | 2 | Aqua Perm-X UL 30-30 | 89459-76 | 157.0 | Gal | Truck Mounted ULV
+PMA | 2021 | 3 | City of Fort Collins Ponds | park ponds (aquatic) | Aquatics Associates, Inc | 6.35 | Acres | April 1 | December 15 | Algae mats, cattails and aquatic weeds (sago, pondweed, muskgrass, milfoil). Planktonic algae blooms were treated to reduce problematic Cyanobacteria blooms | 2021 Pesticide Applied Near Water Annual Report SIGNED.pdf | 15
+PROD | 2021 | 3 | Captain XTR | 67690-9 | 129.75 | gal | Boat and backpack
+PROD | 2021 | 3 | Aquathol K | 70506-176 | 13.5 | gal | Boat and backpack
+PROD | 2021 | 3 | Aquathol Super K Granular | 70506-191 | 15 | lbs | shore broadcast
+PROD | 2021 | 3 | Reward | 100-1091 | 7.25 | gal | boat and backpack
+PROD | 2021 | 3 | SeClear | 67690-55 | 127.5 | gal | backpack sprayer
+PROD | 2021 | 3 | SeClear Granular | 67690-72 | 250 | lb | shore broadcast
+PROD | 2021 | 3 | Sonar One | 67690-45 | 15 | lb | shore broadcast
+PROD | 2021 | 3 | Cutrine Granular | 8959-12 | 300 | lb | shore broadcast
+PROD | 2021 | 3 | Green Clean Pro | 70299-15 | 240 | lb | shore broadcast
+PROD | 2021 | 3 | Clearcast | 241-437-67690 | 0.19 | gal | backpack sprayer
+PROD | 2021 | 3 | Stingray | 279-3279-67690 | 0.008 | gal | backpack sprayer
+PROD | 2021 | 3 | Nautique | 67690-10 | 1.5 | gal | backpack sprayer
+PROD | 2021 | 3 | Harpoon | 8959-54 | 1.75 | gal | backpack
+
+PMA | 2022 | 1 | City of Fort Collins Natural Areas | mosquito control | City of Fort Collins Natural Areas Department | 11.1 | Acres | 1/1/2022 | 12/31/2022 | Target pests include vectors of West Nile virus including Culex tarsalis, pipiens, and salinarius, and floodwater species including Aedes vexans, melanimom, and dorsalis. | 2022_Application of Pesticides near water_Annual_Rpt SIGNED.pdf | 7
+PROD | 2022 | 1 | Altosid | 2724-375/448 | 1.1 | lb | Hand
+PROD | 2022 | 1 | BVA2 Larviciding Oil | 70589-1 | 13.0 | Gal | Backpack
+PROD | 2022 | 1 | Vectobac G and Gs | 73049-10 | 7,142.9 | lb | Backpack
+PROD | 2022 | 1 | Aqua Perm-X UL 30-30 | 89459-76 | 221.5 | Gal | Truck Mounted ULV
+PMA | 2022 | 2 | City of Fort Collins Parks, Golf Courses, and Cemetaries | Natural Areas (near water) | Vector Disease Control International | 18,727 | Acres | 1/1/2022 | 12/31/2022 | Canada thistle, purple loosestrife and hairy willow-herb were treated in areas near water's edge. All weeds treated were state-listed noxious weeds. | 2022_Application of Pesticides near water_Annual_Rpt SIGNED.pdf | 10
+PROD | 2022 | 2 | Garlon 3a | 62719-37 | 4.16 | Gal | Backpack Sprayer
+PMA | 2022 | 3a | Cottonwood Glen Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.0 | Acres | April 1 | December 15 | Algae mats and aquatic weeds (muskgrass, milfoil). | 2022_Application of Pesticides near water_Annual_Rpt SIGNED.pdf | 14
+PROD | 2022 | 3a | Captain XTR | 67690-9 | 7.5 | Gal | backpack sprayer
+PROD | 2022 | 3a | Cutrine Granular | 8959-12 | 150 | lb | shore broadcast
+PROD | 2022 | 3a | Sonar One | 67690-45 | 15 | lb | shore broadcast
+PROD | 2022 | 3a | SeClear Granular | 67690-72 | 50 | lb | shore broadcast
+PMA | 2022 | 3b | English Ranch Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.3 | Acres | April 1 | December 15 | Algae mats, aquatic weeds (sago pondweed) and cattails. | 2022_Application of Pesticides near water_Annual_Rpt SIGNED.pdf | 16
+PROD | 2022 | 3b | Captain XTR | 67690-9 | 4.5 | Gal | backpack sprayer
+PROD | 2022 | 3b | Aquathol K | 70506-176 | 5.25 | Gal | backpack sprayer
+PROD | 2022 | 3b | SeClear Granular | 67690-72 | 50 | lb | shore broadcast
+PROD | 2022 | 3b | Cutrine Granular | 8959-12 | 30 | lb | shore broadcast
+PROD | 2022 | 3b | Clipper | 59639-161 | 0.5 | lb | backpack sprayer
+PMA | 2022 | 3c | Golden Meadows Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.6 | Acres | April 1 | December 15 | Planktonic algae blooms were treated to reduce problematic Cyanobacteria blooms (HAB; harmful algae blooms) | 2022_Application of Pesticides near water_Annual_Rpt SIGNED.pdf | 18
+PROD | 2022 | 3c | Captain XTR | 67690-9 | 40 | Gal | boat sprayer application
+PROD | 2022 | 3c | SeClear | 67690-55 | 65 | Gal | boat sprayer application
+PMA | 2022 | 3d | Overland Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.5 | Acres | April 1 | December 15 | Algae mats. | 2022_Application of Pesticides near water_Annual_Rpt SIGNED.pdf | 20
+PROD | 2022 | 3d | Captain XTR | 67690-9 | 8.5 | Gal | boat and backpack sprayer
+PROD | 2022 | 3d | SeClear Granular | 67690-72 | 75 | lb | shoreline broadcast
+PMA | 2022 | 3e | Rolland Moore Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.0 | Acres | April 1 | December 15 | Algae mats. | 2022_Application of Pesticides near water_Annual_Rpt SIGNED.pdf | 22
+PROD | 2022 | 3e | Captain XTR | 67690-9 | 14 | Gal | boat and backpack sprayer
+PROD | 2022 | 3e | Cutrine Granular | 8959-12 | 30 | lb | shore broadcast
+PMA | 2022 | 3f | Spring Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.3 | Acres | April 1 | December 15 | Algae mats and aquatic weeds (elodea and sago pondweed). | 2022_Application of Pesticides near water_Annual_Rpt SIGNED.pdf | 24
+PROD | 2022 | 3f | Captain XTR | 67690-9 | 4 | Gal | backpack sprayer
+PROD | 2022 | 3f | Aquathol K | 70506-176 | 4.5 | Gal | backpack sprayer
+PROD | 2022 | 3f | Harpoon Granular | 8959-55 | 40 | Gal | broadcast from boat
+PROD | 2022 | 3f | Nautique | 67690-10 | 1.5 | Gal | backpack sprayer
+
+PMA | 2023 | 1 | City of Fort Collins | mosquito control | Vector Disease Control International | 18,727 | Acres | 1/1/2023 | 09/19/2023 | Target pests include vectors of West Nile virus including Culex tarsalis, pipiens, and salinarius, and floodwater species including Aedes vexans, melanimom, and dorsalis. | 2023_Pesticide_Discharge_Annual_Report.pdf | 5
+PROD | 2023 | 1 | Altosid | 2724-375/448 | 0.39 | lb | Hand
+PROD | 2023 | 1 | BVA2 Larviciding Oil | 70589-1 | 22.0 | Gal | Backpack
+PROD | 2023 | 1 | Vectobac G and Gs | 73049-10 | 10,402.8 | lb | Backpack
+PROD | 2023 | 1 | Aqua Perm-X UL 30-30 | 89459-76 | 278.5 | Gal | Truck Mounted ULV
+PMA | 2023 | 2 | City of Fort Collins Natural Areas | Natural Areas (near water) | City of Fort Collins Natural Areas Department | 152 | Acres | 1/1/2023 | 12/31/2023 | Hairy willow-herb, Canada thistle, bull thistle, Russian olive, purple loosestrife, houndstongue, and common mullein were treated in areas near water. Blue green algae was treated | 2023_Pesticide_Discharge_Annual_Report.pdf | 9
+PROD | 2023 | 2 | Cutrine Plus | 67690-93 | 123.5 | Gal | Tank sprayer from boat
+PROD | 2023 | 2 | Garlon 3a | 62719-37 | 2.93 | Gal | Backpack sprayer
+PROD | 2023 | 2 | Habitat | 241-426 | 0.5 | Gal | Backpack Sprayer
+PROD | 2023 | 2 | Milestone | 62719-519 | 0.11 | Gal | Backpack Sprayer (to water's edge only)
+PMA | 2023 | 3a | Cottonwood Glen Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.0 | Acres | April 1 | December 15 | Algae mats and aquatic weeds (muskgrass, milfoil). | 2023_Pesticide_Discharge_Annual_Report.pdf | 12
+PROD | 2023 | 3a | Captain XTR | 67690-9 | 7 | Gal | backpack sprayer
+PROD | 2023 | 3a | Cutrine Granular | 8959-12 | 60 | lb | shore broadcast
+PROD | 2023 | 3a | Sonar One | 67690-45 | 15 | lb | shore broadcast
+PROD | 2023 | 3a | SeClear Granular | 67690-72 | 50 | lb | shore broadcast
+PMA | 2023 | 3b | Fossil Creek Park Lake | park pond (aquatic) | Aquatics Associates, Inc. | 7 | Acres | April 1 | December 15 | Planktonic algae blooms were treated to reduce problematic Cyanobacteria blooms (HAB; harmful algae blooms). Algae mats and sago pondweed were also treated. | 2023_Pesticide_Discharge_Annual_Report.pdf | 14
+PROD | 2023 | 3b | Captain XTR | 67690-9 | 60 | Gal | boat sprayer application
+PROD | 2023 | 3b | Aquathol K | 70506-176 | 9 | Gal | boat sprayer application
+PROD | 2023 | 3b | Reward | 100-1091 | 5 | Gal | boat sprayer application
+PROD | 2023 | 3b | Green Clean Pro | 70299-15 | 50 | lb | broadcast from boat
+PMA | 2023 | 3c | Overland Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.5 | Acres | April 1 | December 15 | Algae mats. | 2023_Pesticide_Discharge_Annual_Report.pdf | 16
+PROD | 2023 | 3c | Captain XTR | 67690-9 | 5.5 | Gal | boat and backpack sprayer
+PROD | 2023 | 3c | SeClear Granular | 67690-72 | 50 | lb | shoreline broadcast
+PMA | 2023 | 3d | Spring Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.3 | Acres | April 1 | December 15 | Algae mats and aquatic weeds (elodea and sago pondweed). | 2023_Pesticide_Discharge_Annual_Report.pdf | 18
+PROD | 2023 | 3d | Captain XTR | 67690-9 | 10 | Gal | backpack sprayer
+PROD | 2023 | 3d | Aquathol K | 70506-176 | 3 | Gal | backpack sprayer
+PROD | 2023 | 3d | Harpoon Granular | 8959-55 | 80 | Gal | broadcast from boat
+PROD | 2023 | 3d | Reward | 100-1091 | 0.5 | Gal | backpack sprayer
+PMA | 2023 | 3e | Warren Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.5 | Acres | April 1 | December 15 | Problematic Cyanobacteria blooms (HAB; harmful algae blooms) were treated | 2023_Pesticide_Discharge_Annual_Report.pdf | 20
+PROD | 2023 | 3e | Captain XTR | 67690-9 | 10 | Gal | backpack sprayer
+PROD | 2023 | 3e | Green Clean Pro | 70299-15 | 150 | lb | shore broadcast
+PMA | 2023 | 3f | Rolland Moore Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.0 | Acres | April 1 | December 15 | Algae mats. | 2023_Pesticide_Discharge_Annual_Report.pdf | 22
+PROD | 2023 | 3f | Captain XTR | 67690-9 | 5 | Gal | boat and backpack sprayer
+PROD | 2023 | 3f | Cutrine Granular | 8959-12 | 90 | lb | shore broadcast
+PROD | 2023 | 3f | SeClear | 67690-55 | 5 | Gal | backpack sprayer
+PROD | 2023 | 3f | SeClear Granular | 67690-72 | 50 | lb | shore broadcast
+PMA | 2023 | 3g | Avery Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.4 | Acres | April 1 | December 15 | Planktonic algae bloom (Cyanobacteria) was treated | 2023_Pesticide_Discharge_Annual_Report.pdf | 24
+PROD | 2023 | 3g | Captain XTR | 67690-9 | 6 | Gal | boat sprayer application
+PMA | 2023 | 3h | Golden Meadows Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.6 | Acres | April 1 | December 15 | Planktonic algae blooms were treated to reduce problematic Cyanobacteria blooms (HAB; harmful algae blooms) | 2023_Pesticide_Discharge_Annual_Report.pdf | 26
+PROD | 2023 | 3h | Captain XTR | 67690-9 | 30 | Gal | boat sprayer application
+PROD | 2023 | 3h | SeClear | 67690-55 | 70 | Gal | boat sprayer application
+PMA | 2023 | 3i | English Ranch Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.3 | Acres | April 1 | December 15 | Algae mats and aquatic weeds (sago pondweed). | 2023_Pesticide_Discharge_Annual_Report.pdf | 28
+PROD | 2023 | 3i | Captain XTR | 67690-9 | 5.5 | Gal | backpack sprayer
+PROD | 2023 | 3i | Aquathol K | 70506-176 | 3 | Gal | backpack sprayer
+PROD | 2023 | 3i | SeClear Granular | 67690-72 | 100 | lb | shore broadcast
+PROD | 2023 | 3i | Cutrine Granular | 8959-12 | 30 | lb | shore broadcast
+PROD | 2023 | 3i | Reward | 100-1091 | 0.25 | Gal | backpack sprayer
+PMA | 2023 | 4 | City of Fort Collins Stormwater, Stormwater managment areas | stormwater areas | Vegetation Managment Resources | 57 | Acres | July 2023 | November 2023 | A & B list weed species included in the Noxious Weeds of Colorado manual. Woody plants that may compromise the integrity of structures or impede the flow of water. Thistle spp., leafy spurge, whitetop, hairy willowherb, Ash, Russian Olive, Elm, Cottonwood, willow spp. | 2023_Pesticide_Discharge_Annual_Report.pdf | 31-32
+PROD | 2023 | 4 | Copperhead | 83220-2 | .46 | lb | Herbicide Lance
+PROD | 2023 | 4 | Tribune | 100-1390 | 3.55 | Gal | Backpack, boom, boomless
+PROD | 2023 | 4 | Hardball | 5905-549 | 3.19 | Gal | Backpack, boom, boomless
+PROD | 2023 | 4 | Dyne Amic |  | 4.53 | Gal | Backpack, boom, boomless
+PROD | 2023 | 4 | Garlon 3a | 62719-37 | 11.75 | Gal | Backpack, boom, boomless
+PROD | 2023 | 4 | Total Weeder64 | 71368-1 | 3.50 | as printed on continuation list (Gallons or Pounds) | Backpack, boom, boomless
+PROD | 2023 | 4 | Total Aquasweep | 228-316 | 2.00 | as printed on continuation list (Gallons or Pounds) | Backpack, boom, boomless
+
+PMA | 2024 | 1 | City of Fort Collins | mosquito control | Vector Disease Control International | 18,727 | Acres | 1/1/24 | 9/24/24 | Target pests include vectors of West Nile virus including Culex tarsalis, pipiens, and salinarius, and floodwater species including Aedes vexans, melanimom, and dorsalis. | 2024 Pesticides Annual Report Form.pdf | 5
+PROD | 2024 | 1 | Altosid | 2724-375/448 | 0.41 | lb | Hand
+PROD | 2024 | 1 | BVA2 Larviciding Oil | 70589-1 | 8.3 | Gal | Backpack
+PROD | 2024 | 1 | Vectobac G and Gs | 73049-10 | 5,992.5 | lb | Backpack
+PMA | 2024 | 2 | City of Fort Collins Natural Areas Department | Natural Areas (near water) | City of Fort Collins Natural Areas Department | 50.4 | Acres | 1/1/2024 | 12/31/2024 | Hairy willow-herb, Canada thistle, Russian olive, purple loosestrife, common reed, ravenna grass, and yellow bluestem were treated in areas near water. | 2024 Pesticides Annual Report Form.pdf | 8
+PROD | 2024 | 2 | Garlon 3A | 62719-37 | 0.4 | Gal | Backpack Sprayer
+PROD | 2024 | 2 | Rodeo | 62719-327 | 0.125 | Gal | Backpack Sprayer
+PROD | 2024 | 2 | Glystar Plus | 42750-61 | 0.004 | Gal | Backpack Sprayer (Not applied to surface water)
+PMA | 2024 | 3a | Cottonwood Glen Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.0 | Acres | April 1 | December 15 | Algae mats and aquatic weeds (muskgrass). Planktonic algae blooms (HAB, Cyanobacteria) treated | 2024 Pesticides Annual Report Form.pdf | 11
+PROD | 2024 | 3a | Captain XTR | 67690-9 | 5 | Gal | backpack sprayer
+PROD | 2024 | 3a | Cutrine Granular | 8959-12 | 120 | lb | shore broadcast
+PROD | 2024 | 3a | SeClear | 67690-55 | 2.5 | Gal | backpack sprayer
+PROD | 2024 | 3a | SeClear Granular | 67690-72 | 150 | lb | shore broadcast
+PROD | 2024 | 3a | Green Clean Pro | 70299-15 | 25 | lb | shoreline broadcast
+PMA | 2024 | 3b | English Ranch Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.3 | Acres | April 1 | December 15 | Algae mats and aquatic weeds (sago pondweed). Encroaching cattails were treated | 2024 Pesticides Annual Report Form.pdf | 13-14
+PROD | 2024 | 3b | Captain XTR | 67690-9 | 4.5 | Gal | backpack sprayer
+PROD | 2024 | 3b | Aquathol K | 70506-176 | 3.5 | Gal | backpack sprayer
+PROD | 2024 | 3b | Green Clean Pro | 70299-15 | 50 | lb | shore broadcast
+PROD | 2024 | 3b | Cutrine Granular | 8959-12 | 90 | lb | shore broadcast
+PROD | 2024 | 3b | Clearcast | 241-437-67690 | 1 | gals | backpack sprayer
+PROD | 2024 | 3b | Stingray | 279-3279-67690 | 0.14 | gals (18oz) | backpack sprayer
+PMA | 2024 | 3c | Fossil Creek Park Lake | park pond (aquatic) | Aquatics Associates, Inc. | 7 | Acres | April 1 | December 15 | Algae mats and sago pondweed were treated. | 2024 Pesticides Annual Report Form.pdf | 16
+PROD | 2024 | 3c | Captain XTR | 67690-9 | 31 | Gal | boat sprayer application
+PROD | 2024 | 3c | Aquathol K | 70506-176 | 18.5 | Gal | boat sprayer application
+PROD | 2024 | 3c | Reward | 100-1091 | 3 | Gal | boat sprayer application
+PMA | 2024 | 3d | Golden Meadows Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.6 | Acres | April 1 | December 15 | Excessive algae mats required regular treatment. Planktonic algae blooms were treated | 2024 Pesticides Annual Report Form.pdf | 18
+PROD | 2024 | 3d | Captain XTR | 67690-9 | 49.5 | Gal | boat sprayer application
+PROD | 2024 | 3d | Aquathol K | 70506-176 | 5 | Gal | boat sprayer application
+PROD | 2024 | 3d | Cutrine Granular | 67690-94 | 270 | lb | boat broadcast application
+PROD | 2024 | 3d | Clearcast | 241-437-67690 | 0.75 | Gal | boat sprayer application
+PROD | 2024 | 3d | Stingray | 279-3279-67690 | 0.06 | Gal | boat sprayer application
+PMA | 2024 | 3e | Overland Trail Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.5 | Acres | April 1 | December 15 | Algae mats. | 2024 Pesticides Annual Report Form.pdf | 20
+PROD | 2024 | 3e | Captain XTR | 67690-9 | 4 | Gal | boat and backpack sprayer
+PROD | 2024 | 3e | SeClear Granular | 67690-72 | 50 | lb | shoreline broadcast
+PROD | 2024 | 3e | Green Clean Pro | 70299-15 | 50 | lb | shoreline broadcast
+PMA | 2024 | 3f | Rolland Moore Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 1.0 | Acres | April 1 | December 15 | Algae mats. | 2024 Pesticides Annual Report Form.pdf | 22
+PROD | 2024 | 3f | Captain XTR | 67690-9 | 11.5 | Gal | boat and backpack sprayer
+PROD | 2024 | 3f | Cutrine Granular | 8959-12 | 90 | lb | shore broadcast
+PMA | 2024 | 3g | Spring Canyon Community Park, Dog Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.25 | Acres | April 1 | December 15 | Planktonic algae blooms were treated to reduce problematic Cyanobacteria blooms (HAB; harmful algae blooms) | 2024 Pesticides Annual Report Form.pdf | 24
+PROD | 2024 | 3g | Green Clean Pro | 70299-15 | 50 | lb | shore broadcast
+PMA | 2024 | 3h | Spring Park Pond | park pond (aquatic) | Aquatics Associates, Inc. | 0.3 | Acres | April 1 | December 15 | Algae mats and aquatic weeds (elodea and sago pondweed). | 2024 Pesticides Annual Report Form.pdf | 26
+PROD | 2024 | 3h | Captain XTR | 67690-9 | 8.75 | Gal | backpack sprayer
+PROD | 2024 | 3h | Aquathol K | 70506-176 | 1 | Gal | backpack sprayer
+PROD | 2024 | 3h | Harpoon Granular | 8959-55 | 120 | lb | broadcast from boat
+PROD | 2024 | 3h | Reward | 100-1091 | 0.5 | Gal | backpack sprayer
+PROD | 2024 | 3h | Harpoon | 67690-99 | 1.5 | Gal | backpack sprayer
+PMA | 2024 | 3i | Troutman Park Ponds | park pond (aquatic) | Aquatics Associates, Inc. | 1.25 | Acres | April 1 | December 15 | Algae mats and sago pondweed were treated. | 2024 Pesticides Annual Report Form.pdf | 28
+PROD | 2024 | 3i | Captain XTR | 67690-9 | 19 | Gal | boat sprayer application
+PROD | 2024 | 3i | Aquathol K | 70506-176 | 7 | Gal | boat sprayer application
+PROD | 2024 | 3i | Reward | 100-1091 | 1.75 | Gal | boat sprayer application
+PROD | 2024 | 3i | Cutrine Granular | 67690-94 | 120 | lb | boat broadcast application
+PMA | 2024 | 4 | City of Fort Collins Storm Water, Storm water managment areas | stormwater areas | Vegetation Managment Resources | 102 | Acres | May 2024 | November 2024 | leafy spurge, whitetop, hairy willowherb, Ash, Russian Olive, Elm, Cottonwood, boxelder, willow spp. | 2024 Pesticides Annual Report Form.pdf | 31-32
+PROD | 2024 | 4 | Aquasweep | EPA#228-316 | 10.69 | Gal | Backpack, boom, boomless
+PROD | 2024 | 4 | Escort | EPA3432-1549 | 1.375 | lb | Backpack, boom, boomless
+PROD | 2024 | 4 | Open Sight | EPA#62719-597 | 5.625 | lb | Backpack, boom, boomless
+PROD | 2024 | 4 | Overdrive | EPA#7969-150 | 9.625 | lb | Backpack, boom, boomless
+PROD | 2024 | 4 | Quinstar 4l | EPA#42750-MO-001 | 3.44 | Gal | Backpack, boom, boomless
+PROD | 2024 | 4 | Vista | EPA#62719-586 | 1.6 | gal | Backpack, boom, boomless
+PROD | 2024 | 4 | Dyne amic |  | 22 | gal | Backpack, boom, boomless
+
+PMA | 2025 | 1 | City of Fort Collins | mosquito control | Vector Disease Control International | 18,727 | Acres | 1/1/25 | 12/31/25 | Target pests include vectors of West Nile virus including Culex tarsalis, pipiens, and salinarius, and floodwater species including Aedes vexans, melanimom, and dorsalis. | 2025 Pesticides Annual Report Form .pdf | 5
+PROD | 2025 | 1 | Altosid | 2724-375/448 | 0.45 | lb | Hand
+PROD | 2025 | 1 | BVA2 Larviciding Oil | 70589-1 | 50.2 | Gal | Backpack
+PROD | 2025 | 1 | Vectobac G and Gs | 73049-10 | 3,789.7 | lb | Backpack
+PROD | 2025 | 1 | Aqua PermX 30-30 | 89459-76 | 302.5 | Gal | Truck ULV
+
+CATALOG | 2023 | stormwater standalone report | City of Fort Collins Storm Water Pesticides Annual Report 2023 - 01112024.pdf repeats the 2023 stormwater area (57 acres, July-November 2023, same five product lines); not staged separately to avoid double counting. The continuation list (Weeder64, Aquasweep) is only in the full 2023 report.
+CATALOG | 2024 | stormwater standalone form pages | Two identical copies. Area name, size and product names are blank; quantity column shows lb 1.375, lb 5.625, lb 9.625, which match Escort, Open Sight and Overdrive on the stormwater pages of the full 2024 report; treated as the same 2024 stormwater submission, not staged separately.
+CATALOG | 2025 | stormwater standalone form pages | Two identical copies. Area name, size, dates and product names are blank; quantity column shows lb 3, lb 3.1, lb .4 with no product names, units not identifiable. Not staged because the products are unknown and the values cannot be tied to a named area.
+CATALOG | 2025 | Natural Areas, park ponds | The 2025 annual report in this release covers only the mosquito control area. No 2025 Natural Areas or park pond totals are in the release.
+CATALOG | 2025 | mosquito spray area maps | Six maps titled with 2025 dates (Thursday July 17 & Sunday July 20; Thursday July 24 & Sunday July 27; Thursday Aug 7; Sunday Aug 17; Thursday Aug 21; Thursday Aug 28) showing spray areas. Maps only, no product or amount per area; not staged.
+CATALOG | 2020-2025 | treatment area maps | The annual reports attach maps of treated areas (Natural Areas near water, treated ponds, stormwater overview, mosquito areas). Maps only; no coordinates derived.
+CATALOG | 2023 | Pesticide Discharge Management Plan v.3 | Context only: plan for permit COG860039, revised September 20, 2023. Sections for Natural Areas pest management and aquatic weed management in city-owned ponds, plus appendices (vegetation management guidelines Sept 2015, Natural Areas herbicide spill plan Jan 2023, contractor mosquito management plan revised Sept 19 2023, general treatment location maps). No application records.

@@ -1,0 +1,43 @@
+{
+  "source_key": "co_fort_collins_pesticide_records_prr_1033_2026",
+  "staged_rows": 40,
+  "streets_log_rows": 1,
+  "annual_report_area_rows": 39,
+  "rows_by_year": {
+    "2020": 3,
+    "2021": 3,
+    "2022": 8,
+    "2023": 12,
+    "2024": 12,
+    "2025": 1,
+    "2026": 1
+  },
+  "rows_by_program": {
+    "Streets log": 1,
+    "park ponds (aquatic)": 2,
+    "Natural Areas (near water)": 5,
+    "mosquito control": 6,
+    "park pond (aquatic)": 24,
+    "stormwater areas": 2
+  },
+  "annual_report_acres_sum_as_written": 112800.4,
+  "product_lines": 146,
+  "geolocated_rows": 0,
+  "checks": {
+    "raw_files_listed": 13,
+    "raw_files_missing": [],
+    "raw_files_sha_mismatch": [],
+    "streets_log_nonempty_rows": 4,
+    "streets_log_matches_transcription": true,
+    "product_lines": 146,
+    "product_lines_found_in_text_layer": 135,
+    "product_lines_checked_from_page_image": 7,
+    "product_lines_not_found": [
+      "2021 3 Aquathol Super K Granular 15",
+      "2021 3 SeClear Granular 250",
+      "2021 3 Cutrine Granular 300",
+      "2021 3 Green Clean Pro 240"
+    ],
+    "stormwater_2023_standalone_same_products": true
+  }
+}
