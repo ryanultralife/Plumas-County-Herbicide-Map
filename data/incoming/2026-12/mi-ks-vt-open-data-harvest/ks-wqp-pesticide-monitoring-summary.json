@@ -1,0 +1,518 @@
+{
+ "21KAN001_WQX": {
+  "results": 689916,
+  "sites": 1104,
+  "years": [
+   1973,
+   2020
+  ],
+  "herb_water_results": 291867,
+  "herb_sites": 1103,
+  "herb_years": [
+   1977,
+   2020
+  ],
+  "herb_with_value": 17785,
+  "top_herb_analytes": [
+   [
+    "Atrazine",
+    21776
+   ],
+   [
+    "Alachlor",
+    21693
+   ],
+   [
+    "Chlorthal-dimethyl",
+    21691
+   ],
+   [
+    "Metribuzin",
+    21688
+   ],
+   [
+    "Propachlor",
+    21688
+   ],
+   [
+    "Metolachlor",
+    21422
+   ]
+  ]
+ },
+ "USGS-KS": {
+  "results": 381384,
+  "sites": 1563,
+  "years": [
+   1969,
+   2023
+  ],
+  "herb_water_results": 146307,
+  "herb_sites": 1339,
+  "herb_years": [
+   1969,
+   2023
+  ],
+  "herb_with_value": 26157,
+  "top_herb_analytes": [
+   [
+    "Atrazine",
+    5850
+   ],
+   [
+    "Metolachlor",
+    5483
+   ],
+   [
+    "Alachlor",
+    5329
+   ],
+   [
+    "Metribuzin",
+    5328
+   ],
+   [
+    "Simazine",
+    5292
+   ],
+   [
+    "Prometon",
+    5206
+   ]
+  ]
+ },
+ "EPA_R7_WQX": {
+  "results": 29637,
+  "sites": 208,
+  "years": [
+   1999,
+   2021
+  ],
+  "herb_water_results": 7628,
+  "herb_sites": 69,
+  "herb_years": [
+   2006,
+   2021
+  ],
+  "herb_with_value": 1990,
+  "top_herb_analytes": [
+   [
+    "Atrazine",
+    634
+   ],
+   [
+    "Alachlor",
+    566
+   ],
+   [
+    "Metolachlor",
+    536
+   ],
+   [
+    "Simazine",
+    485
+   ],
+   [
+    "2,4-D",
+    392
+   ],
+   [
+    "Dicamba",
+    392
+   ]
+  ]
+ },
+ "PRAIRIEBAND": {
+  "results": 8398,
+  "sites": 14,
+  "years": [
+   2012,
+   2025
+  ],
+  "herb_water_results": 4252,
+  "herb_sites": 14,
+  "herb_years": [
+   2012,
+   2025
+  ],
+  "herb_with_value": 1072,
+  "top_herb_analytes": [
+   [
+    "Atrazine",
+    608
+   ],
+   [
+    "Alachlor",
+    596
+   ],
+   [
+    "Metolachlor",
+    434
+   ],
+   [
+    "Acetochlor",
+    432
+   ],
+   [
+    "Prometon",
+    190
+   ],
+   [
+    "Metribuzin",
+    184
+   ]
+  ]
+ },
+ "KICKAPOO07": {
+  "results": 2701,
+  "sites": 42,
+  "years": [
+   1991,
+   2022
+  ],
+  "herb_water_results": 816,
+  "herb_sites": 28,
+  "herb_years": [
+   1992,
+   2022
+  ],
+  "herb_with_value": 69,
+  "top_herb_analytes": [
+   [
+    "Propazine",
+    75
+   ],
+   [
+    "Cyanazine",
+    75
+   ],
+   [
+    "Metolachlor",
+    70
+   ],
+   [
+    "Atrazine",
+    69
+   ],
+   [
+    "Propachlor",
+    69
+   ],
+   [
+    "Alachlor",
+    69
+   ]
+  ]
+ },
+ "USGS-NE": {
+  "results": 1154,
+  "sites": 1,
+  "years": [
+   1973,
+   1990
+  ],
+  "herb_water_results": 297,
+  "herb_sites": 1,
+  "herb_years": [
+   1973,
+   1990
+  ],
+  "herb_with_value": 109,
+  "top_herb_analytes": [
+   [
+    "2,4-D",
+    36
+   ],
+   [
+    "Silvex",
+    36
+   ],
+   [
+    "Propazine",
+    15
+   ],
+   [
+    "Trifluralin",
+    15
+   ],
+   [
+    "Simazine",
+    15
+   ],
+   [
+    "Prometon",
+    15
+   ]
+  ]
+ },
+ "21NEB001_WQX": {
+  "results": 1052,
+  "sites": 5,
+  "years": [
+   2009,
+   2024
+  ],
+  "herb_water_results": 1052,
+  "herb_sites": 5,
+  "herb_years": [
+   2009,
+   2024
+  ],
+  "herb_with_value": 935,
+  "top_herb_analytes": [
+   [
+    "Atrazine",
+    392
+   ],
+   [
+    "Metolachlor",
+    317
+   ],
+   [
+    "Acetochlor",
+    233
+   ],
+   [
+    "Alachlor",
+    110
+   ]
+  ]
+ },
+ "EMAP_GRE": {
+  "results": 924,
+  "sites": 17,
+  "years": [
+   2004,
+   2006
+  ],
+  "herb_water_results": 0,
+  "herb_sites": 0,
+  "herb_years": null,
+  "herb_with_value": 0,
+  "top_herb_analytes": []
+ },
+ "SACFOXMO": {
+  "results": 640,
+  "sites": 4,
+  "years": [
+   2011,
+   2014
+  ],
+  "herb_water_results": 616,
+  "herb_sites": 4,
+  "herb_years": [
+   2011,
+   2014
+  ],
+  "herb_with_value": 63,
+  "top_herb_analytes": [
+   [
+    "Metolachlor",
+    154
+   ],
+   [
+    "Alachlor",
+    154
+   ],
+   [
+    "Acetochlor",
+    154
+   ],
+   [
+    "Atrazine",
+    154
+   ]
+  ]
+ },
+ "NARS_WQX": {
+  "results": 598,
+  "sites": 29,
+  "years": [
+   2012,
+   2017
+  ],
+  "herb_water_results": 58,
+  "herb_sites": 29,
+  "herb_years": [
+   2012,
+   2017
+  ],
+  "herb_with_value": 58,
+  "top_herb_analytes": [
+   [
+    "Atrazine",
+    58
+   ]
+  ]
+ },
+ "OST_SHPD": {
+  "results": 362,
+  "sites": 15,
+  "years": [
+   2000,
+   2009
+  ],
+  "herb_water_results": 0,
+  "herb_sites": 0,
+  "herb_years": null,
+  "herb_with_value": 0,
+  "top_herb_analytes": []
+ },
+ "MDNR": {
+  "results": 200,
+  "sites": 5,
+  "years": [
+   1994,
+   2020
+  ],
+  "herb_water_results": 135,
+  "herb_sites": 1,
+  "herb_years": [
+   1994,
+   2000
+  ],
+  "herb_with_value": 135,
+  "top_herb_analytes": [
+   [
+    "Atrazine",
+    22
+   ],
+   [
+    "Cyanazine",
+    22
+   ],
+   [
+    "Metribuzin",
+    22
+   ],
+   [
+    "Alachlor",
+    22
+   ],
+   [
+    "Simazine",
+    22
+   ],
+   [
+    "Metolachlor",
+    22
+   ]
+  ]
+ },
+ "KAWNATON_WQX": {
+  "results": 130,
+  "sites": 4,
+  "years": [
+   2003,
+   2006
+  ],
+  "herb_water_results": 21,
+  "herb_sites": 3,
+  "herb_years": [
+   2003,
+   2006
+  ],
+  "herb_with_value": 4,
+  "top_herb_analytes": [
+   [
+    "Atrazine",
+    6
+   ],
+   [
+    "Prometryn",
+    3
+   ],
+   [
+    "Simazine",
+    3
+   ],
+   [
+    "Ametryn",
+    3
+   ],
+   [
+    "Propazine",
+    3
+   ],
+   [
+    "Prometon",
+    3
+   ]
+  ]
+ },
+ "USGS-AR": {
+  "results": 95,
+  "sites": 1,
+  "years": [
+   1993,
+   1993
+  ],
+  "herb_water_results": 42,
+  "herb_sites": 1,
+  "herb_years": [
+   1993,
+   1993
+  ],
+  "herb_with_value": 0,
+  "top_herb_analytes": [
+   [
+    "Linuron",
+    2
+   ],
+   [
+    "Propachlor",
+    1
+   ],
+   [
+    "Butylate",
+    1
+   ],
+   [
+    "Bromacil",
+    1
+   ],
+   [
+    "Simazine",
+    1
+   ],
+   [
+    "Prometon",
+    1
+   ]
+  ]
+ },
+ "MDC": {
+  "results": 38,
+  "sites": 2,
+  "years": [
+   1991,
+   2004
+  ],
+  "herb_water_results": 0,
+  "herb_sites": 0,
+  "herb_years": null,
+  "herb_with_value": 0,
+  "top_herb_analytes": []
+ },
+ "1117MBR": {
+  "results": 1,
+  "sites": 1,
+  "years": [
+   2001,
+   2001
+  ],
+  "herb_water_results": 1,
+  "herb_sites": 1,
+  "herb_years": [
+   2001,
+   2001
+  ],
+  "herb_with_value": 1,
+  "top_herb_analytes": [
+   [
+    "Atrazine",
+    1
+   ]
+  ]
+ }
+}
