@@ -128,7 +128,11 @@ names are not written because some name individuals.
 
 ## Load
 
-- `public.applications`: **not loaded**. See the overlap recommendation above. No `map_agg` rebuild or
-  `CELLS_KEY` bump follows from this folder.
+- `public.applications`: loaded on 2026-12-24.
+  - Placed 6,668 existing unmapped 2020-2025 PUR rows at the permit-site section centroid for that permit and year, only where the permit-year lists exactly one section and the row had no coordinates: 4,611 `approx-permit-site-section` and 2,057 `low-permit-reference-section`. Coordinates and `loc_quality` only; no rows or amounts changed. Permit-years with several sections were skipped (393 unmapped PUR rows on these permits).
+  - Inserted 959 deduplicated, placed 2026 monthly lines as source `cpra-san-mateo-ag`, app_id `san-mateo-ag:<permit>:<yyyy-mm>:<n>`, date `YYYY-MM-01`, amount and acres null, owner = permittee (business or agency names only in this set). 677 `approx-permit-site-section`, 282 `low-permit-reference-section`.
+  - Notices of intent, the permit-site export and the restricted material permits were not loaded.
+  - Undo list for the placement: `san-mateo-pur-placement-undo-2026-12.csv` (6,668 app_ids; previous lat, lon and loc_quality were null). The same list is in `public._san_mateo_pur_placement_2026_12`.
+  - `map_agg` rebuilt from `public._map_next_stage`: 43,707 to 43,742 cells, 20,011,685 to 20,019,312 mapped rows. Mapped pounds rose by 78,205 lb because placed PUR rows already in the database are now mapped; no pounds were added. `CELLS_KEY` bumped to `v27-san-mateo-ag`.
 - Operator names: the roster (`../san-mateo-2020-2027.csv`, 173 permits) could be loaded later with
   `build/enrich_operator_names_scoped.py` after review. Not loaded.

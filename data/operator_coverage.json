@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-24",
  "statewide": {
-  "apps": 20016983,
+  "apps": 20024610,
   "named": 15819775,
   "pct": 79.0,
   "public_counties": [
@@ -306,7 +306,7 @@
    "access": "request"
   },
   "San Mateo": {
-   "apps": 25533,
+   "apps": 33160,
    "named": 7,
    "pct": 0.0,
    "region": "bay-area",

@@ -41,6 +41,17 @@
       "request_id": "fmfcd-herbicide"
     },
     {
+      "date": "2026-12-24",
+      "counties": [
+        "San Mateo"
+      ],
+      "kind": "applications",
+      "source": "San Mateo County Agriculture/Weights & Measures monthly summary use reports (CPRA)",
+      "summary": "San Mateo County Agriculture monthly summary use reports: placed 6,668 existing unmapped 2020-2025 PUR rows at permit-site section centroids (4,611 approx-permit-site-section, 2,057 low-permit-reference-section) and loaded 959 deduplicated 2026 monthly lines (January-November 2026) as new rows with no amount or acres, so they can be matched to DPR PUR 2026 later by permit and month. No new pounds were added. 35 new map cells. Map now shows 20,019,312 applications in 43,742 cells, 952,032,191 lb; the 78,205 lb increase is pounds already in the database that are now mapped.",
+      "rows": 7627,
+      "request_id": "san-mateo-ag-sites"
+    },
+    {
       "date": "2026-12-22",
       "counties": [
         "Orange"
