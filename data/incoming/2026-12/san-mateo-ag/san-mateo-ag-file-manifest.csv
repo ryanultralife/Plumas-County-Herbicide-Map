@@ -1,0 +1,5 @@
+file,bytes,type,sha256,role,normalized_to
+Non-Production Ag MSPURs with site 2020-2026.xlsx,425584,xlsx,a4c8bdf28c2c846d875ebdbc7ee6517ef648194b3953df66e73da0dc72015ecb,non-production agriculture monthly summary use reports,san-mateo-mspur-nonprod-2020-2026.csv
+OP Ids & RMP 2020-2026.xlsx,272119,xlsx,ff011bf66992941b94595a685b7000e58b7fbc393878e131677203e78ca63739,"operator IDs and restricted material permits, sites with PLSS",san-mateo-permit-sites-2020-2027.csv
+NoticeOfIntent.xlsx,132842,xlsx,93477c2870d7926ffc0df36df32b4a7ff87e2448bb18a3ffbaeeb84cfa74cb3d,notices of intent,san-mateo-notices-of-intent-2020-2026.csv
+2026 RMPs.zip,52755651,zip,c38013636fabdbf6d2313e04bc7c25d80189d1506b438ad8cea9aed15ffd3967,2026 restricted material permit PDFs (redacted),san-mateo-rmp-2026-manifest.csv
