@@ -25,7 +25,7 @@ When the array is empty, or every entry has `listed: false`, the homepage strip 
 ## Adding a partner
 
 1. Confirm the organization agreed to be named and linked.
-2. Save the logo as `images/partners/<slug>.png` or `.svg` (optional).
+2. If the organization has a clearly identifiable logo on its own official site, save a small copy as `images/partners/<slug>.png` or `.svg`. Do not use logos from third-party sites. If there is no usable logo, leave `logo` empty and the page will show a text tile.
 3. Append an object to `data/partners.json` with `listed: true` and a `consent_note`.
 4. Commit those files. No HTML edit is required.
 

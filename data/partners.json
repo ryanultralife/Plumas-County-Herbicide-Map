@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "slug": "coast-range-association",
+    "name": "Coast Range Association",
+    "url": "https://coastrange.org/",
+    "logo": "images/partners/coast-range-association.png",
+    "area": "Oregon Coast Range",
+    "blurb": "A nonprofit working to protect Western Oregon forests while supporting a vibrant rural economy.",
+    "map_url": "https://www.spraymapca.org/states/oregon/?region=coast-range",
+    "listed": true,
+    "consent_note": "Agreed to be referenced as a partner, 2026-12-23 (email)."
+  },
+  {
+    "slug": "protect-tahoe",
+    "name": "Protect Tahoe",
+    "url": "https://protecttahoe.com/",
+    "logo": "",
+    "area": "Lake Tahoe",
+    "blurb": "A coalition working to stop conventional herbicide spraying in the Lake Tahoe Basin.",
+    "map_url": "https://www.spraymapca.org/?place=lake-tahoe",
+    "listed": true,
+    "consent_note": "Co-founder agreed SprayMap can list them as a partner, 2026-12-22 (email)."
+  }
+]

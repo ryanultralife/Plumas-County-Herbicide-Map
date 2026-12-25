@@ -12,13 +12,24 @@ vm.createContext(context);
 vm.runInContext(fs.readFileSync(new URL('./partners.js', import.meta.url), 'utf8'), context);
 const Partners = context.SprayPartners;
 
-test('committed partners.json is an array with no listed organizations', () => {
+test('committed partners.json lists only consented organizations with required fields', () => {
   const data = JSON.parse(fs.readFileSync(path.join(repo, 'data', 'partners.json'), 'utf8'));
   assert.equal(Array.isArray(data), true);
+  const listed = Partners.listedPartners(data);
+  assert.equal(listed.length, 2);
+  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe');
   for (const entry of data) {
-    assert.equal(entry.listed, false, entry.slug || entry.name || 'entry');
+    assert.equal(typeof entry.listed, 'boolean', entry.slug || entry.name || 'entry');
+    if (entry.listed) {
+      assert.ok(entry.consent_note, entry.slug);
+      assert.ok(entry.url, entry.slug);
+    }
   }
-  assert.equal(Partners.listedPartners(data).length, 0);
+  assert.equal(listed[0].url, 'https://coastrange.org/');
+  assert.equal(listed[0].logo, '/images/partners/coast-range-association.png');
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'coast-range-association.png')), true);
+  assert.equal(listed[1].url, 'https://protecttahoe.com/');
+  assert.equal(listed[1].logo, '');
 });
 
 test('listedPartners keeps only consented http(s) entries', () => {
