@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-24",
  "about": "County-level summary for the map's county layer. Per county: rows in the site database (2020-2026) split into rows with a map point and rows without one, by source, with amounts in the unit each source reports; records received but not loaded; operator-name coverage; and records requests that name the county. Amounts are never converted between units. Built by build/gen_county_summary.py.",
- "db_rows_total": 24309560,
+ "db_rows_total": 24310519,
  "request_status_legend": {
   "drafted": "letter written, not yet sent",
   "sent": "request delivered to the agency, no substantive reply yet",
@@ -3569,17 +3569,17 @@
    "held_rows": 0
   },
   "San Mateo": {
-   "rows": 117737,
-   "mapped": 25533,
-   "unmapped": 92204,
+   "rows": 118696,
+   "mapped": 33160,
+   "unmapped": 85536,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
      "rows": 117737,
-     "mapped": 25533,
-     "unmapped": 92204,
+     "mapped": 32201,
+     "unmapped": 85536,
      "y0": 2020,
      "y1": 2025,
      "d0": "2020-01-01",
@@ -3592,6 +3592,20 @@
       }
      ],
      "acres": 86476.9
+    },
+    {
+     "id": "cpra-san-mateo-ag",
+     "label": "San Mateo County Agriculture/Weights & Measures monthly summary use reports (CPRA)",
+     "status": "loaded",
+     "rows": 959,
+     "mapped": 959,
+     "unmapped": 0,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-11-01",
+     "amounts": [],
+     "acres": 0.0
     }
    ],
    "held": [],
