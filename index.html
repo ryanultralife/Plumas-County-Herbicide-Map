@@ -25,6 +25,7 @@
 <script src="js/visitor-geo.js"></script>
 <script src="js/us-states.js"></script>
 <script src="js/state-switcher.js"></script>
+<script src="js/partners.js"></script>
 <style>html,body{height:100%;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
 #nav{position:fixed;top:0;left:0;right:0;height:46px;background:#2E5E3A;z-index:2000;display:flex;align-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 #nav button{flex:1;height:46px;border:0;background:transparent;color:#cfe3d2;font:bold 10px Arial;padding:0 1px;line-height:1.1}
@@ -171,9 +172,25 @@ html.embed #embedBtn{display:none}
 @media(max-width:820px){.hm-hero{grid-template-columns:1fr}.hm h1{font-size:27px}.hm-lead{font-size:15px}.hm-inset{height:230px}.hm-stats{grid-template-columns:repeat(2,1fr)}.hm-cards{grid-template-columns:1fr}}
 @media(max-width:420px){.hm{padding:16px 12px 120px}.hm h1{font-size:24px}.hm-stat .n{font-size:20px}.hm-btn{flex:1 1 auto;text-align:center}}
 @media(prefers-reduced-motion:reduce){.hm-card,.hm-btn{transition:none}}
+#nav a.navpartners{flex:0 0 auto}
+.hm-partners{margin:20px 0 8px}
+.hm-partners[hidden]{display:none!important}
+.hm-partners-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 8px}
+.hm-partners-head h2{margin:0;font-size:15px;color:#1d3f27}
+.hm-partners-track{display:flex;flex-wrap:wrap;align-items:center;gap:10px;max-width:100%}
+.partner-logo{display:flex;align-items:center;justify-content:center;width:168px;height:64px;background:#fff;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.12);padding:8px 10px;text-decoration:none;color:#1d3f27}
+.partner-logo:hover{box-shadow:0 3px 10px rgba(0,0,0,.18)}
+.partner-logo:focus-visible,.partner-see-all:focus-visible{outline:3px solid #fd8d3c;outline-offset:2px}
+.partner-logo-box{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.partner-logo-img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+.hm-partners .partner-fallback{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font:bold 13px/1.2 Arial,Helvetica,sans-serif;color:#1d3f27;text-align:center}
+.partner-see-all{display:inline-flex;align-items:center;min-height:64px;padding:0 8px;color:#2E5E3A;font:bold 13px Arial,Helvetica,sans-serif;text-decoration:none}
+.partner-see-all:hover{text-decoration:underline}
+@media(max-width:420px){.partner-logo{width:148px;height:58px}.partner-see-all{min-height:58px}}
+@media(prefers-reduced-motion:reduce){.partner-logo{transition:none}}
 </style></head>
 <body>
-<div id="nav"><button id="bhome" onclick="show('home')">Home</button><button id="bmap" class="active" onclick="show('map')">Map</button><button id="bdata" onclick="show('data')">Data &amp; Trends</button><button id="bsci" onclick="show('sci')">Herbicides &amp; Science</button><button id="bwork" onclick="show('work')" style="display:none" title="Hidden for now">Working Forests</button><button id="braw" onclick="show('raw')">Source Data</button><button id="bled" onclick="show('ledger')">Transparency</button><button type="button" id="bstates" data-state-switcher="open" aria-haspopup="dialog">States</button><a class="navx" href="https://x.com/SprayMap" target="_blank" rel="noopener noreferrer" aria-label="@SprayMap on X" title="@SprayMap on X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>@SprayMap</span></a></div>
+<div id="nav"><button id="bhome" onclick="show('home')">Home</button><button id="bmap" class="active" onclick="show('map')">Map</button><button id="bdata" onclick="show('data')">Data &amp; Trends</button><button id="bsci" onclick="show('sci')">Herbicides &amp; Science</button><button id="bwork" onclick="show('work')" style="display:none" title="Hidden for now">Working Forests</button><button id="braw" onclick="show('raw')">Source Data</button><button id="bled" onclick="show('ledger')">Transparency</button><button type="button" id="bstates" data-state-switcher="open" aria-haspopup="dialog">States</button><a class="navx navpartners" href="/partners/">Partners</a><a class="navx" href="https://x.com/SprayMap" target="_blank" rel="noopener noreferrer" aria-label="@SprayMap on X" title="@SprayMap on X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>@SprayMap</span></a></div>
 <div id="homeview" role="region" aria-label="SprayMap California home"><div class="hm">
 <div class="hm-hero">
  <div>
@@ -203,14 +220,19 @@ html.embed #embedBtn{display:none}
 <div class="hm-cards">
  <a class="hm-card" href="?tab=map" onclick="show('map');return false;"><h3>The map</h3>Every reported application by section, sized by pounds and coloured by pesticide type. Tap a dot for the products, the operator and the landowner class.</a>
  <a class="hm-card" href="/states/"><h3>All 50 states</h3>Open California’s live map or switch to any other state’s public-records spray map. Use the States button any time to jump.</a>
+ <a class="hm-card" href="/partners/"><h3>Partners</h3>Organizations that work with SprayMap. See who is listed and how to partner.</a>
  <a class="hm-card" href="?tab=sci" onclick="show('sci');return false;"><h3>Herbicides &amp; science</h3>What the forestry herbicides used here are, what the research says, and whether anyone is testing the water for them.</a>
  <a class="hm-card" href="?tab=data" onclick="show('data');return false;"><h3>Data &amp; trends</h3>Totals by year, county, pesticide class and operator, for the whole state or one county.</a>
  <a class="hm-card" href="?tab=raw" onclick="show('raw');return false;"><h3>Source data &amp; records requests</h3>Where every number comes from, the downloads, and the paper trail of what we have asked agencies for.</a>
  <a class="hm-card" href="?tab=ledger" onclick="show('ledger');return false;"><h3>Transparency</h3>Who runs SprayMap and how every dollar is spent.</a>
  <button type="button" class="hm-card" onclick="homeJoin()"><h3>Join, contact or donate</h3>Get updates, help with work parties, send us records, or support the project.</button>
 </div>
+<section class="hm-partners" data-partners-strip-wrap hidden aria-label="Partner organizations">
+ <div class="hm-partners-head"><h2>Partners</h2></div>
+ <div class="hm-partners-track" data-partners-strip></div>
+</section>
 <p class="hm-foot">Pesticide Use Reports cover reported agricultural and many commercial applications; they do not cover everything (for example most home use, and federal applications on federal land, which we request separately). Numbers on this page are read live from the same database as the map.</p>
-<p class="hm-social"><a class="xfollow" href="https://x.com/SprayMap" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>@SprayMap on X</a></p>
+<p class="hm-social"><a class="xfollow" href="https://x.com/SprayMap" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>@SprayMap on X</a> · <a href="/partners/">Partners</a></p>
 </div></div>
 <script>/* Land on Home only for a bare visit; any deep link (?tab, ?county, ?region, ?ll, ?method, ?donate) goes straight to its view. */
 (function(){try{var q=new URLSearchParams(location.search),h=(location.hash&&location.hash.indexOf('=')>0)?new URLSearchParams(location.hash.slice(1)):new URLSearchParams('');

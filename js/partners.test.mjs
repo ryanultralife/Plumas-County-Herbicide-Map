@@ -1,0 +1,69 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.dirname(fileURLToPath(import.meta.url));
+const repo = path.join(root, '..');
+const context = { URL };
+vm.createContext(context);
+vm.runInContext(fs.readFileSync(new URL('./partners.js', import.meta.url), 'utf8'), context);
+const Partners = context.SprayPartners;
+
+test('committed partners.json lists only consented organizations with required fields', () => {
+  const data = JSON.parse(fs.readFileSync(path.join(repo, 'data', 'partners.json'), 'utf8'));
+  assert.equal(Array.isArray(data), true);
+  const listed = Partners.listedPartners(data);
+  assert.equal(listed.length, 2);
+  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe');
+  for (const entry of data) {
+    assert.equal(typeof entry.listed, 'boolean', entry.slug || entry.name || 'entry');
+    if (entry.listed) {
+      assert.ok(entry.consent_note, entry.slug);
+      assert.ok(entry.url, entry.slug);
+    }
+  }
+  assert.equal(listed[0].url, 'https://coastrange.org/');
+  assert.equal(listed[0].logo, '/images/partners/coast-range-association.png');
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'coast-range-association.png')), true);
+  assert.equal(listed[1].url, 'https://protecttahoe.com/');
+  assert.equal(listed[1].logo, '');
+});
+
+test('listedPartners keeps only consented http(s) entries', () => {
+  const listed = Partners.listedPartners([
+    { slug: 'skip-me', name: 'Hidden Org', url: 'https://example.com/', listed: false },
+    { slug: 'bad-url', name: 'Bad Url', url: 'javascript:alert(1)', listed: true },
+    { slug: 'ok', name: 'Visible Org', url: 'https://example.org/about', logo: 'images/partners/ok.svg', area: 'Demo', blurb: 'A line.', map_url: '/states/oregon/', listed: true },
+    { name: 'No consent flag', url: 'https://example.net/', listed: 'true' },
+  ]);
+  assert.equal(listed.length, 1);
+  assert.equal(listed[0].name, 'Visible Org');
+  assert.equal(listed[0].url, 'https://example.org/about');
+  assert.equal(listed[0].logo, '/images/partners/ok.svg');
+  assert.equal(listed[0].map_url, '/states/oregon/');
+});
+
+test('logo paths stay under images/partners and initials fall back cleanly', () => {
+  assert.equal(Partners.safeLogo('../secret.png', 'x'), '');
+  assert.equal(Partners.safeLogo('images/partners/ok.png', 'ok'), '/images/partners/ok.png');
+  assert.equal(Partners.initials('Example Watershed Group'), 'EG');
+  assert.equal(Partners.initials('Solo'), 'SO');
+});
+
+test('homepage and partners page include the shared data hooks and nav link', () => {
+  const home = fs.readFileSync(path.join(repo, 'index.html'), 'utf8');
+  const page = fs.readFileSync(path.join(repo, 'partners', 'index.html'), 'utf8');
+  assert.match(home, /js\/partners\.js/);
+  assert.match(home, /data-partners-strip/);
+  assert.match(home, /href="\/partners\/"/);
+  assert.match(fs.readFileSync(path.join(repo, 'js', 'partners.js'), 'utf8'), /See all partners/);
+  assert.match(page, /data-partners-page/);
+  assert.match(page, /data-partners-empty/);
+  assert.match(page, /spraymapca@gmail\.com/);
+  assert.match(page, /og:image" content="https:\/\/www\.spraymapca\.org\/og\.png"/);
+  assert.match(page, /rel="canonical" href="https:\/\/www\.spraymapca\.org\/partners\/"/);
+  assert.match(fs.readFileSync(path.join(repo, 'data', 'partners.README.md'), 'utf8'), /listed/);
+});
