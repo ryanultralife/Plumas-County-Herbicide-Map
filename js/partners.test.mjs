@@ -33,10 +33,14 @@ test('committed partners.json lists only consented organizations with required f
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'coast-range-association-on-dark.png')), true);
   assert.equal(listed[1].url, 'https://protecttahoe.com/');
   assert.equal(listed[1].logo, '/images/partners/protect-tahoe.png');
+  assert.equal(listed[1].logo_dark, '/images/partners/protect-tahoe-on-dark.png');
   assert.equal(listed[1].thumbnail, '/images/partners/protect-tahoe-thumb.png');
-  assert.equal(listed[1].plate_dark, true);
+  assert.equal(listed[1].thumbnail_dark, '/images/partners/protect-tahoe-thumb-on-dark.png');
+  assert.equal(listed[1].plate_dark, false);
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'protect-tahoe.png')), true);
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'protect-tahoe-thumb.png')), true);
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'protect-tahoe-on-dark.png')), true);
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'protect-tahoe-thumb-on-dark.png')), true);
 });
 
 test('listedPartners keeps only consented http(s) entries', () => {
