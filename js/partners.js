@@ -54,11 +54,17 @@
       var url = safeHttpUrl(p.url);
       if (!name || !url) continue;
       var slug = String(p.slug || '').trim();
+      var logo = safeLogo(p.logo, slug);
+      var thumbnail = safeLogo(p.thumbnail, slug) || logo;
       out.push({
         slug: slug,
         name: name,
         url: url,
-        logo: safeLogo(p.logo, slug),
+        logo: logo,
+        logo_dark: safeLogo(p.logo_dark, slug),
+        thumbnail: thumbnail,
+        thumbnail_dark: safeLogo(p.thumbnail_dark, slug) || safeLogo(p.logo_dark, slug),
+        plate_dark: p.plate_dark === true,
         area: String(p.area || '').trim(),
         blurb: String(p.blurb || '').trim(),
         map_url: safeMapUrl(p.map_url),
@@ -83,29 +89,61 @@
     return node;
   }
 
-  function fallbackTile(name, className) {
-    return el('span', { className: className || 'partner-fallback', text: initials(name), title: name });
+  function fallbackMark(name) {
+    var wrap = el('span', { className: 'partner-fallback', title: name });
+    wrap.appendChild(el('span', { className: 'partner-fallback-mono', text: initials(name), 'aria-hidden': 'true' }));
+    wrap.appendChild(el('span', { className: 'partner-fallback-name', text: name }));
+    return wrap;
   }
 
-  function logoBox(partner, boxClass, imgClass) {
-    var box = el('span', { className: boxClass });
-    if (!partner.logo) {
-      box.appendChild(fallbackTile(partner.name));
+  function markShape(img) {
+    var w = img.naturalWidth || 0;
+    var h = img.naturalHeight || 1;
+    var ratio = w / h;
+    if (ratio >= 1.7) return 'wide';
+    if (ratio <= 0.85) return 'tall';
+    return 'square';
+  }
+
+  function logoMark(partner, kind, imgClass) {
+    var light = kind === 'thumb' ? partner.thumbnail : partner.logo;
+    var dark = kind === 'thumb' ? partner.thumbnail_dark : partner.logo_dark;
+    var box = el('span', {
+      className: kind === 'thumb' ? 'partner-thumb' : 'partner-logo-box',
+    });
+    if (partner.plate_dark) box.setAttribute('data-plate-dark', 'true');
+    if (!light) {
+      box.appendChild(fallbackMark(partner.name));
       return box;
+    }
+    var picture = el('picture');
+    // Dark logo variants belong on /partners/, which restyles for dark mode.
+    // The homepage stays light, so the strip always uses the light-background mark.
+    if (dark && kind === 'thumb') {
+      picture.appendChild(
+        el('source', {
+          srcset: dark,
+          media: '(prefers-color-scheme: dark)',
+        })
+      );
     }
     var img = el('img', {
       className: imgClass,
-      src: partner.logo,
-      alt: partner.name,
+      src: light,
+      alt: partner.name + ' logo',
       loading: 'lazy',
       decoding: 'async',
-      width: '160',
-      height: '80',
+    });
+    img.addEventListener('load', function () {
+      var host = img.closest ? img.closest('.partner-logo, .partner-card') : null;
+      if (host) host.setAttribute('data-shape', markShape(img));
     });
     img.addEventListener('error', function () {
-      if (img.parentNode) img.parentNode.replaceChild(fallbackTile(partner.name), img);
+      if (box.parentNode) box.replaceChild(fallbackMark(partner.name), picture);
+      else if (picture.parentNode) picture.parentNode.replaceChild(fallbackMark(partner.name), picture);
     });
-    box.appendChild(img);
+    picture.appendChild(img);
+    box.appendChild(picture);
     return box;
   }
 
@@ -123,8 +161,10 @@
         target: '_blank',
         rel: 'noopener',
         title: partner.name,
+        'aria-label': partner.name + ' website',
       });
-      link.appendChild(logoBox(partner, 'partner-logo-box', 'partner-logo-img'));
+      if (partner.plate_dark) link.setAttribute('data-plate-dark', 'true');
+      link.appendChild(logoMark(partner, 'logo', 'partner-logo-img'));
       container.appendChild(link);
     });
     container.appendChild(
@@ -149,8 +189,9 @@
         href: partner.url,
         target: '_blank',
         rel: 'noopener',
+        'aria-label': partner.name + ' website',
       });
-      main.appendChild(logoBox(partner, 'partner-thumb', 'partner-thumb-img'));
+      main.appendChild(logoMark(partner, 'thumb', 'partner-thumb-img'));
       var body = el('span', { className: 'partner-card-body' });
       body.appendChild(el('strong', { className: 'partner-card-name', text: partner.name }));
       if (partner.area) body.appendChild(el('span', { className: 'partner-card-area', text: partner.area }));

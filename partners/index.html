@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
 <title>Partner organizations | SprayMap</title>
 <meta name="description" content="Organizations that partner with SprayMap. Each listing links to the partner's own site. To partner, email spraymapca@gmail.com.">
 <meta property="og:title" content="Partner organizations | SprayMap">
@@ -31,28 +32,50 @@ a{color:#2E5E3A}
 .top nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .top nav a{color:#cfe3d2;text-decoration:none;font:bold 13px Arial,Helvetica,sans-serif}
 .top nav a:hover,.top nav a:focus-visible,.brand:focus-visible{color:#fff}
-.top nav a:focus-visible,.brand:focus-visible,.partner-card-main:focus-visible,.partner-card-map:focus-visible{outline:3px solid #fd8d3c;outline-offset:2px}
-.wrap{max-width:1080px;margin:0 auto;padding:22px 18px 48px}
+.top nav a:focus-visible,.brand:focus-visible,.partner-card-main:focus-visible,.partner-card-map:focus-visible{outline:3px solid #fd8d3c;outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:28px 22px 56px}
 h1{margin:0 0 8px;font-size:28px;line-height:1.2;color:#1d3f27}
-.lead{margin:0 0 18px;font-size:15px;line-height:1.55;color:#333;max-width:62ch}
-.partner-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.partner-card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);overflow:hidden;display:flex;flex-direction:column}
-.partner-card-main{display:flex;flex-direction:column;text-decoration:none;color:inherit;flex:1}
-.partner-card-main:hover{background:#f7faf7}
-.partner-thumb{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:2/1;background:#eef3ee;padding:12px}
-.partner-thumb-img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
-.partner-fallback{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:12px;background:#2E5E3A;color:#fff;font:bold 22px Arial,Helvetica,sans-serif}
-.partner-card-body{display:flex;flex-direction:column;gap:4px;padding:12px 14px 14px}
-.partner-card-name{font-size:16px;color:#1d3f27}
-.partner-card-area{font-size:12px;color:#2E5E3A;font-weight:bold}
-.partner-card-blurb{font-size:13px;line-height:1.45;color:#444}
-.partner-card-map{display:block;margin:0 14px 14px;font-size:13px;font-weight:bold;text-decoration:none}
+.lead{margin:0 0 36px;font-size:15px;line-height:1.55;color:#333;max-width:62ch}
+.partner-grid{display:flex;flex-direction:column;gap:42px}
+.partner-card{background:transparent;display:flex;flex-direction:column;gap:10px}
+.partner-card-main{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;align-items:center;text-decoration:none;color:inherit}
+.partner-card-main:hover .partner-card-name{text-decoration:underline}
+.partner-thumb{display:flex;align-items:center;justify-content:flex-start;min-height:120px}
+.partner-thumb-img{display:block;width:auto;height:auto;max-width:220px;max-height:96px;object-fit:contain}
+.partner-card[data-shape=square] .partner-thumb-img,.partner-card[data-shape=tall] .partner-thumb-img{max-width:148px;max-height:148px}
+.partner-fallback{display:flex;flex-direction:column;align-items:flex-start;gap:6px;color:#1d3f27}
+.partner-fallback-mono{font:700 28px/1 Georgia,Times,serif;letter-spacing:.04em}
+.partner-fallback-name{font:700 16px/1.25 Arial,Helvetica,sans-serif}
+.partner-card-body{display:flex;flex-direction:column;gap:6px;padding:0}
+.partner-card-name{font-size:22px;line-height:1.2;color:#1d3f27}
+.partner-card-area{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#2E5E3A;font-weight:bold}
+.partner-card-blurb{font-size:15px;line-height:1.5;color:#444;max-width:52ch}
+.partner-card-map{display:inline-block;margin:0 0 0 248px;font-size:13px;font-weight:bold;text-decoration:none}
 .partner-card-map:hover{text-decoration:underline}
-.partners-empty{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);padding:16px 18px;font-size:15px;line-height:1.55;color:#333}
-footer{margin-top:28px;font-size:13px;color:#667;line-height:1.5}
+.partners-empty{background:transparent;padding:0;font-size:15px;line-height:1.55;color:#333}
+footer{margin-top:48px;font-size:13px;color:#667;line-height:1.5}
 footer a{font-weight:bold;text-decoration:none}
 footer a:hover{text-decoration:underline}
-@media(max-width:560px){h1{font-size:24px}.wrap{padding:16px 12px 40px}.partner-grid{grid-template-columns:1fr}}
+@media(max-width:640px){
+  h1{font-size:24px}
+  .wrap{padding:20px 16px 44px}
+  .partner-grid{gap:36px}
+  .partner-card-main{grid-template-columns:1fr;gap:14px;align-items:start}
+  .partner-thumb{min-height:0}
+  .partner-thumb-img{max-width:min(240px,78vw);max-height:72px}
+  .partner-card[data-shape=square] .partner-thumb-img,.partner-card[data-shape=tall] .partner-thumb-img{max-width:112px;max-height:112px}
+  .partner-card-map{margin-left:0}
+  .partner-card-name{font-size:20px}
+}
+@media(prefers-color-scheme:dark){
+  html,body{background:#121814;color:#e7efe8}
+  a{color:#b7d7be}
+  h1,.partner-card-name,.partner-fallback{color:#e7efe8}
+  .lead,.partner-card-blurb,.partners-empty{color:#c5d2c7}
+  .partner-card-area{color:#9dcaa8}
+  footer{color:#9aab9d}
+  .partner-thumb[data-plate-dark]{background:#f6f7f4;border-radius:16px;padding:12px 14px;justify-content:center;width:max-content;max-width:100%}
+}
 @media(prefers-reduced-motion:reduce){.partner-card,.partner-card-main{transition:none}}
 </style>
 </head>
@@ -68,7 +91,7 @@ footer a:hover{text-decoration:underline}
 </header>
 <main class="wrap">
   <h1>Partner organizations</h1>
-  <p class="lead">Groups that work with SprayMap and have agreed to be listed here. Each card opens the partner&rsquo;s own website.</p>
+  <p class="lead">Groups that work with SprayMap and have agreed to be listed here. Each listing opens the partner&rsquo;s own website.</p>
   <p class="partners-empty" data-partners-empty>Partner organizations will appear here. To partner with SprayMap, email <a href="mailto:spraymapca@gmail.com">spraymapca@gmail.com</a>.</p>
   <div class="partner-grid" data-partners-page hidden></div>
   <noscript><p class="partners-empty">Partner listings need JavaScript. To partner with SprayMap, email <a href="mailto:spraymapca@gmail.com">spraymapca@gmail.com</a>.</p></noscript>
