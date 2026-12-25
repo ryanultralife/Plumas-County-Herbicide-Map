@@ -4346,12 +4346,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Online public records form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[western-wave-1 2026-12-18] New Idaho public records request drafted, not sent. Official channel: Online public records form https://www.cityofboise.org/departments/city-clerk/public-records/public-records-access/. The City of Boise Public Records page (https://www.cityofboise.org/departments/city-clerk/public-records/) says requests can be made online (https://www.cityofboise.org/departments/city-clerk/public-records/public-records-access/), with letter, fax or in-person delivery of a signed form as alternatives; no email submission is listed. The online form asks whether the requester is an Idaho resident; non-residents may still request records. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/22-id-city-of-boise-portal.txt. Law cited: Idaho Public Records Act, Idaho Code Title 74, Chapter 1. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md."
+      "notes": "[western-wave-1 2026-12-18] New Idaho public records request drafted, not sent. Official channel: Online public records form https://www.cityofboise.org/departments/city-clerk/public-records/public-records-access/. The City of Boise Public Records page (https://www.cityofboise.org/departments/city-clerk/public-records/) says requests can be made online (https://www.cityofboise.org/departments/city-clerk/public-records/public-records-access/), with letter, fax or in-person delivery of a signed form as alternatives; no email submission is listed. The online form asks whether the requester is an Idaho resident; non-residents may still request records. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/22-id-city-of-boise-portal.txt. Law cited: Idaho Public Records Act, Idaho Code Title 74, Chapter 1. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the City of Boise public records form. No reference number was shown. Answered No to Idaho resident. requester details given. Status drafted -> sent."
     },
     {
       "id": "phoenix-city-herbicide",
@@ -4407,7 +4407,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[western-wave-1 2026-12-18] New Montana public records request drafted, not sent. Official channel: Smartsheet web form https://app.smartsheet.com/b/form/f02a394ba3824c4ca42fb3b2e3d2d4dc. The City of Bozeman Records Request page (https://www.bozemanmt.gov/departments/administration/city-clerk/records-request) embeds the City's records request form (https://app.smartsheet.com/b/form/f02a394ba3824c4ca42fb3b2e3d2d4dc). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/26-mt-city-of-bozeman-portal.txt. Law cited: Montana Public Records Act, MCA Title 2, Chapter 6, Part 10 (§ 2-6-1001 et seq.); Art. II, § 9 Mont. Const. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md."
+      "notes": "[western-wave-1 2026-12-18] New Montana public records request drafted, not sent. Official channel: Smartsheet web form https://app.smartsheet.com/b/form/f02a394ba3824c4ca42fb3b2e3d2d4dc. The City of Bozeman Records Request page (https://www.bozemanmt.gov/departments/administration/city-clerk/records-request) embeds the City's records request form (https://app.smartsheet.com/b/form/f02a394ba3824c4ca42fb3b2e3d2d4dc). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/26-mt-city-of-bozeman-portal.txt. Law cited: Montana Public Records Act, MCA Title 2, Chapter 6, Part 10 (§ 2-6-1001 et seq.); Art. II, § 9 Mont. Const. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md. [portal 2026-12-24 evening] Skipped, not submitted: the form requires agreeing to pay the fees associated with the request (fee_deferred). Status stays drafted."
     },
     {
       "id": "denver-city-herbicide",
@@ -4415,13 +4415,13 @@
       "county": "Denver County, CO",
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Online CORA web form",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "Parks submission 420 12/24/2026 19:26 pm; DOTI form response id 76f9a599-e9ec-455d-86c9-87f6831b7d52",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[western-wave-1 2026-12-18] New Colorado public records request drafted, not sent. Official channel: Online CORA web form https://us.openforms.com/Form/9e300492-2ef4-4c3a-a69d-f806102ff2ca and DOTI CORA form https://us.openforms.com/Form/72b32f78-aafd-4753-85fc-01fc913cb9fc. The Denver CORA page (https://www.denvergov.org/Open-Records-CORA) says the City has no central records office and requests go to the agency that holds the records. Denver Parks and Recreation takes CORA requests through its web form (https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Contact/Parks-and-Recreation-CORA-Requests, form https://us.openforms.com/Form/9e300492-2ef4-4c3a-a69d-f806102ff2ca), and the Department of Transportation and Infrastructure (DOTI) through its own form (form https://us.openforms.com/Form/72b32f78-aafd-4753-85fc-01fc913cb9fc, linked from https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/About-DOTI). The same text is prepared for both department forms. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/27-co-city-of-denver-portal.txt. Law cited: Colorado Open Records Act (CORA), C.R.S. § 24-72-201 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md."
+      "notes": "[western-wave-1 2026-12-18] New Colorado public records request drafted, not sent. Official channel: Online CORA web form https://us.openforms.com/Form/9e300492-2ef4-4c3a-a69d-f806102ff2ca and DOTI CORA form https://us.openforms.com/Form/72b32f78-aafd-4753-85fc-01fc913cb9fc. The Denver CORA page (https://www.denvergov.org/Open-Records-CORA) says the City has no central records office and requests go to the agency that holds the records. Denver Parks and Recreation takes CORA requests through its web form (https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Contact/Parks-and-Recreation-CORA-Requests, form https://us.openforms.com/Form/9e300492-2ef4-4c3a-a69d-f806102ff2ca), and the Department of Transportation and Infrastructure (DOTI) through its own form (form https://us.openforms.com/Form/72b32f78-aafd-4753-85fc-01fc913cb9fc, linked from https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/About-DOTI). The same text is prepared for both department forms. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/27-co-city-of-denver-portal.txt. Law cited: Colorado Open Records Act (CORA), C.R.S. § 24-72-201 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md. [portal 2026-12-24 evening] Submitted 2026-12-24 evening on both Denver department CORA forms, Parks and Recreation and DOTI, because the City has no central records office. Counted as one city request. Parks confirmation text included \"420 12/24/2026 19:26 pm\". DOTI confirmation showed no labeled reference number. requester details given. Status drafted -> sent."
     },
     {
       "id": "boulder-city-herbicide",
@@ -4430,12 +4430,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Online open records form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[western-wave-1 2026-12-18] New Colorado public records request drafted, not sent. Official channel: Online open records form https://documents.bouldercolorado.gov/Forms/OpenRecordsRequest. The City of Boulder Open Records Request page (https://bouldercolorado.gov/open-records-request) says to request records held by all other City departments under CORA through the embedded Open Records Request Form (https://documents.bouldercolorado.gov/Forms/OpenRecordsRequest). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/28-co-city-of-boulder-portal.txt. Law cited: Colorado Open Records Act (CORA), C.R.S. § 24-72-201 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md."
+      "notes": "[western-wave-1 2026-12-18] New Colorado public records request drafted, not sent. Official channel: Online open records form https://documents.bouldercolorado.gov/Forms/OpenRecordsRequest. The City of Boulder Open Records Request page (https://bouldercolorado.gov/open-records-request) says to request records held by all other City departments under CORA through the embedded Open Records Request Form (https://documents.bouldercolorado.gov/Forms/OpenRecordsRequest). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/28-co-city-of-boulder-portal.txt. Law cited: Colorado Open Records Act (CORA), C.R.S. § 24-72-201 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the City of Boulder Open Records Request form. The confirmation page showed no reference number and said the form was forwarded to the Office of Central Records. requester details given. Status drafted -> sent."
     },
     {
       "id": "fort-collins-city-herbicide",
@@ -4463,7 +4463,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Utah public records request drafted, not sent. Official channel: JustFOIA portal https://udot.justfoia.com/publicportal. The UDOT Public Records Requests (GRAMA Request Portal) page (https://connect.udot.utah.gov/public/records-requests/) directs requesters to submit a GRAMA request through its portal and states that UDOT uses the JustFOIA platform to manage GRAMA requests; the portal is the Utah Department of Transportation Public Portal at https://udot.justfoia.com/publicportal. UDOT notes that GRAMA asks requesters to provide a name, mailing address and daytime phone number. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/001-ut-udot-roadside-portal.txt. Law cited: Utah Government Records Access and Management Act (GRAMA), Utah Code § 63G-2-101 et seq. Scope: Roadside and right-of-way herbicide/pesticide application logs, IVM/IPM plan, vegetation management contracts and GIS layers on UDOT property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Utah public records request drafted, not sent. Official channel: JustFOIA portal https://udot.justfoia.com/publicportal. The UDOT Public Records Requests (GRAMA Request Portal) page (https://connect.udot.utah.gov/public/records-requests/) directs requesters to submit a GRAMA request through its portal and states that UDOT uses the JustFOIA platform to manage GRAMA requests; the portal is the Utah Department of Transportation Public Portal at https://udot.justfoia.com/publicportal. UDOT notes that GRAMA asks requesters to provide a name, mailing address and daytime phone number. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/001-ut-udot-roadside-portal.txt. Law cited: Utah Government Records Access and Management Act (GRAMA), Utah Code § 63G-2-101 et seq. Scope: Roadside and right-of-way herbicide/pesticide application logs, IVM/IPM plan, vegetation management contracts and GIS layers on UDOT property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Skipped, not submitted: the form requires agreeing to be responsible for administrative costs, and the description field is limited to 1250 characters. Status stays drafted."
     },
     {
       "id": "ut-udaf-pesticide-records",
@@ -4561,7 +4561,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Oregon public records request drafted, not sent. Official channel: JustFOIA portal https://bendoregon.justfoia.com/publicportal. The City of Bend records portal (https://bendoregon.justfoia.com/publicportal) is titled City of Bend Records Requests and welcomes requesters to the City of Bend's Public Records Request Portal; it notes that Bend Park & Recreation District records are not held by the City. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/008-or-city-of-bend-herbicide-portal.txt. Law cited: Oregon Public Records Law, ORS 192.311 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Oregon public records request drafted, not sent. Official channel: JustFOIA portal https://bendoregon.justfoia.com/publicportal. The City of Bend records portal (https://bendoregon.justfoia.com/publicportal) is titled City of Bend Records Requests and welcomes requesters to the City of Bend's Public Records Request Portal; it notes that Bend Park & Recreation District records are not held by the City. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/008-or-city-of-bend-herbicide-portal.txt. Law cited: Oregon Public Records Law, ORS 192.311 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Skipped, not submitted: the form requires agreeing to pay fees and to a deposit before records are prepared (fee_deferred). Status stays drafted."
     },
     {
       "id": "or-lane-county-herbicide",
@@ -4709,13 +4709,13 @@
       "county": "Clark County, NV",
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Online public records form (Contact Henderson)",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "efm 26-904616",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Nevada public records request drafted, not sent. Official channel: Online public records form (Contact Henderson) https://clients.comcate.com/newrequest.php?id=90. The City of Henderson Public Records Requests page (https://www.cityofhenderson.com/government/records-requests) says public records requests may be made via Contact Henderson, selecting \"Records Requests\" and the appropriate category; the Contact Henderson link on that page opens the online request form at https://clients.comcate.com/newrequest.php?id=90. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/019-nv-city-of-henderson-herbicide-portal.txt. Law cited: Nevada Public Records Act, NRS 239. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Nevada public records request drafted, not sent. Official channel: Online public records form (Contact Henderson) https://clients.comcate.com/newrequest.php?id=90. The City of Henderson Public Records Requests page (https://www.cityofhenderson.com/government/records-requests) says public records requests may be made via Contact Henderson, selecting \"Records Requests\" and the appropriate category; the Contact Henderson link on that page opens the online request form at https://clients.comcate.com/newrequest.php?id=90. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/019-nv-city-of-henderson-herbicide-portal.txt. Law cited: Nevada Public Records Act, NRS 239. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the Contact Henderson records form, case number efm 26-904616. The form created an account for the requester email on its own. requester details given. Status drafted -> sent."
     },
     {
       "id": "nv-sparks-city-herbicide",
@@ -4724,12 +4724,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Online public records form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Nevada public records request drafted, not sent. Official channel: Online public records form https://ea.sparksnv.gov/appnetext/UnityForm.aspx?d1=AVNJpChTsCYyNHOEtDe3PKmmBAOB0YqFIlA4E8XYvMVIxzvJ%2b%2fT5378tpew3hdjZiO%2ffyldW6jbPTRmmM3%2fhLNOJfVsas0K5kPdyWVTArkrjtpB%2bLY1dHzC52LyNNhz2s%2fyL%2bEXwY3rdiRGCyyk0Gltt%2flLtzuJRh34wv4YUslaZqRihJHsLNaMyiK6IFXmNqm1im7aGJG70CeBM1iO5UEDPNcGAGrlZVt4TOxpkMVNfWNleYLzjllo%2bNvRJKuf%2fE5R59TwgppwoW3dJvQJv4Yg9uVLS9sDe487GH8v4xd3ed9BhO1JIWo63uUKNb6Ofjg%3d%3d. The City of Sparks Public Records page (https://www.sparksnv.gov/government/city_clerk/public_records.php) directs requests for all other City of Sparks records (general records, contracts and other City documents) to the general request form linked from that page. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/020-nv-city-of-sparks-herbicide-portal.txt. Law cited: Nevada Public Records Act, NRS 239. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Nevada public records request drafted, not sent. Official channel: Online public records form https://ea.sparksnv.gov/appnetext/UnityForm.aspx?d1=AVNJpChTsCYyNHOEtDe3PKmmBAOB0YqFIlA4E8XYvMVIxzvJ%2b%2fT5378tpew3hdjZiO%2ffyldW6jbPTRmmM3%2fhLNOJfVsas0K5kPdyWVTArkrjtpB%2bLY1dHzC52LyNNhz2s%2fyL%2bEXwY3rdiRGCyyk0Gltt%2flLtzuJRh34wv4YUslaZqRihJHsLNaMyiK6IFXmNqm1im7aGJG70CeBM1iO5UEDPNcGAGrlZVt4TOxpkMVNfWNleYLzjllo%2bNvRJKuf%2fE5R59TwgppwoW3dJvQJv4Yg9uVLS9sDe487GH8v4xd3ed9BhO1JIWo63uUKNb6Ofjg%3d%3d. The City of Sparks Public Records page (https://www.sparksnv.gov/government/city_clerk/public_records.php) directs requests for all other City of Sparks records (general records, contracts and other City documents) to the general request form linked from that page. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/020-nv-city-of-sparks-herbicide-portal.txt. Law cited: Nevada Public Records Act, NRS 239. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the City of Sparks online public records form. No reference number was shown. The thank-you page said to allow 5 business days. requester details given. Status drafted -> sent."
     },
     {
       "id": "nv-clark-county-herbicide",
@@ -4765,13 +4765,13 @@
       "county": "Maricopa County, AZ",
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Online public records form",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-022069",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Arizona public records request drafted, not sent. Official channel: Online public records form https://eservices.scottsdaleaz.gov/prr/general. The City of Scottsdale Public Records page (https://www.scottsdaleaz.gov/attorney/public-records) says records may be requested using the online forms, with General Request for unknown categories, and requires the proper commercial or non-commercial form; the General Records Request form (https://eservices.scottsdaleaz.gov/prr/general) asks whether the request is for non-commercial or commercial use. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/023-az-city-of-scottsdale-herbicide-portal.txt. Law cited: Arizona Public Records Law, A.R.S. § 39-121 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Non-commercial purpose declared under A.R.S. § 39-121.03."
+      "notes": "[nationwide-100 2026-12-18] New Arizona public records request drafted, not sent. Official channel: Online public records form https://eservices.scottsdaleaz.gov/prr/general. The City of Scottsdale Public Records page (https://www.scottsdaleaz.gov/attorney/public-records) says records may be requested using the online forms, with General Request for unknown categories, and requires the proper commercial or non-commercial form; the General Records Request form (https://eservices.scottsdaleaz.gov/prr/general) asks whether the request is for non-commercial or commercial use. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/023-az-city-of-scottsdale-herbicide-portal.txt. Law cited: Arizona Public Records Law, A.R.S. § 39-121 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Non-commercial purpose declared under A.R.S. § 39-121.03. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the Scottsdale public records form, reference 26-022069. requester details given. Status drafted -> sent."
     },
     {
       "id": "az-tempe-city-herbicide",
@@ -4779,13 +4779,13 @@
       "county": "Maricopa County, AZ",
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "JustFOIA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "GEN-2026-1159",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Arizona public records request drafted, not sent. Official channel: JustFOIA portal https://tempe.justfoia.com/publicportal. The City of Tempe Public Records Requests page (https://www.tempe.gov/government/city-clerk-s-office/public-records-requests-22868) says the City uses JustFOIA to fulfill public records requests and links the JustFOIA portal (https://tempe.justfoia.com/publicportal) to submit a request. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/024-az-city-of-tempe-herbicide-portal.txt. Law cited: Arizona Public Records Law, A.R.S. § 39-121 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Non-commercial purpose declared under A.R.S. § 39-121.03."
+      "notes": "[nationwide-100 2026-12-18] New Arizona public records request drafted, not sent. Official channel: JustFOIA portal https://tempe.justfoia.com/publicportal. The City of Tempe Public Records Requests page (https://www.tempe.gov/government/city-clerk-s-office/public-records-requests-22868) says the City uses JustFOIA to fulfill public records requests and links the JustFOIA portal (https://tempe.justfoia.com/publicportal) to submit a request. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/024-az-city-of-tempe-herbicide-portal.txt. Law cited: Arizona Public Records Law, A.R.S. § 39-121 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Non-commercial purpose declared under A.R.S. § 39-121.03. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the Tempe JustFOIA portal, reference GEN-2026-1159. requester details given. Status drafted -> sent."
     },
     {
       "id": "mt-billings-city-herbicide",
@@ -4827,7 +4827,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Colorado public records request drafted, not sent. Official channel: Online CORA web form https://user.govoutreach.com/coloradospringsco/faq.php?cmd=shell&classificationId=61726. The City of Colorado Springs CORA page (https://coloradosprings.gov/CORA) lists record request types and, for all other requests not listed, links the \"General City CORA Request\" form (https://user.govoutreach.com/coloradospringsco/faq.php?cmd=shell&classificationId=61726); it notes the City cannot process multi-department requests. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/027-co-city-of-colorado-springs-herbicide-portal.txt. Law cited: Colorado Open Records Act (CORA), C.R.S. § 24-72-201 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Colorado public records request drafted, not sent. Official channel: Online CORA web form https://user.govoutreach.com/coloradospringsco/faq.php?cmd=shell&classificationId=61726. The City of Colorado Springs CORA page (https://coloradosprings.gov/CORA) lists record request types and, for all other requests not listed, links the \"General City CORA Request\" form (https://user.govoutreach.com/coloradospringsco/faq.php?cmd=shell&classificationId=61726); it notes the City cannot process multi-department requests. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/027-co-city-of-colorado-springs-herbicide-portal.txt. Law cited: Colorado Open Records Act (CORA), C.R.S. § 24-72-201 et seq. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Not filed: the form requires an account or sign-in. Status stays drafted."
     },
     {
       "id": "ny-dec-pesticide-records",
@@ -4948,12 +4948,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on public property, 2020-present",
       "channel": "Online public records form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Connecticut public records request drafted, not sent. Official channel: Online public records form. Online public records form https://newhaven.seamlessdocs.com/f/FOINHPRF01, linked from https://www.newhavenct.gov/government/freedom-of-information-act-records-request. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/039-ct-city-of-new-haven-herbicide-portal.txt. Law cited: Connecticut Freedom of Information Act, Conn. Gen. Stat. § 1-200 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Connecticut public records request drafted, not sent. Official channel: Online public records form. Online public records form https://newhaven.seamlessdocs.com/f/FOINHPRF01, linked from https://www.newhavenct.gov/government/freedom-of-information-act-records-request. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/039-ct-city-of-new-haven-herbicide-portal.txt. Law cited: Connecticut Freedom of Information Act, Conn. Gen. Stat. § 1-200 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the New Haven FOI form. No reference number was shown. The description box holds 655 characters, so the submitted text was cut off before the numbered list of records. Follow up with the full request after Dec 25. requester details given. Status drafted -> sent."
     },
     {
       "id": "me-bpc-pesticide-records",
@@ -5116,12 +5116,12 @@
       "program": "Roadside and right-of-way herbicide application records, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "Online public records form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Maryland public records request drafted, not sent. Official channel: Online public records form. MDOT PIA Online Request Form https://forms.mdot.maryland.gov/PIA (select the State Highway Administration), per https://mdot.maryland.gov/tso/pages/Index.aspx?PageId=69. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/051-md-mdot-sha-roadside-portal.txt. Law cited: Maryland Public Information Act (PIA), Md. Code, Gen. Prov. § 4-101 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: roadside and right-of-way herbicide application records, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Maryland public records request drafted, not sent. Official channel: Online public records form. MDOT PIA Online Request Form https://forms.mdot.maryland.gov/PIA (select the State Highway Administration), per https://mdot.maryland.gov/tso/pages/Index.aspx?PageId=69. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/051-md-mdot-sha-roadside-portal.txt. Law cited: Maryland Public Information Act (PIA), Md. Code, Gen. Prov. § 4-101 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: roadside and right-of-way herbicide application records, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the MDOT PIA form for State Highway Administration. No reference number was shown. The page said the request was received. requester details given. Status drafted -> sent."
     },
     {
       "id": "baltimore-md-city-herbicide",
@@ -5597,7 +5597,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Nebraska public records request drafted, not sent. Official channel: Online public records form https://www.bellevue.net/507/Public-Records-Requests (select Public Works Department and electronic copies). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/089-ne-city-of-bellevue-portal.txt. Law cited: Nebraska Public Records Statutes, Neb. Rev. Stat. § 84-712 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Nebraska public records request drafted, not sent. Official channel: Online public records form https://www.bellevue.net/507/Public-Records-Requests (select Public Works Department and electronic copies). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/089-ne-city-of-bellevue-portal.txt. Law cited: Nebraska Public Records Statutes, Neb. Rev. Stat. § 84-712 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Skipped, not submitted: the form requires a signature of the person making the request, and acknowledges a deposit when costs exceed $50. Status stays drafted."
     },
     {
       "id": "mn-mda-pesticide-records",
@@ -5830,12 +5830,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Online public records form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Illinois public records request drafted, not sent. Official channel: Online FOIA form https://cityclerk.springfield.il.us/FOIA/OnlineRequest.aspx linked from https://cityclerk.springfield.il.us/FOIA/FOIADefault.aspx. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/106-il-city-of-springfield-portal.txt. Law cited: Illinois Freedom of Information Act (FOIA), 5 ILCS 140/1 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Illinois public records request drafted, not sent. Official channel: Online FOIA form https://cityclerk.springfield.il.us/FOIA/OnlineRequest.aspx linked from https://cityclerk.springfield.il.us/FOIA/FOIADefault.aspx. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/106-il-city-of-springfield-portal.txt. Law cited: Illinois Freedom of Information Act (FOIA), 5 ILCS 140/1 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the Springfield IL FOIA online request form. No reference number was shown. The page said a confirmation email would come from the City Clerk. requester details given. Status drafted -> sent."
     },
     {
       "id": "forest-preserves-cook-county-herbicide",
@@ -5849,7 +5849,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Illinois public records request drafted, not sent. Official channel: Online FOIA request form on https://fpdcc.com/about/foia/ (Submit a FOIA Request Online). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/107-il-forest-preserves-of-cook-county-portal.txt. Law cited: Illinois Freedom of Information Act (FOIA), 5 ILCS 140/1 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: preserve, trail, restoration and facility pesticide/herbicide application logs, invasive species and vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Illinois public records request drafted, not sent. Official channel: Online FOIA request form on https://fpdcc.com/about/foia/ (Submit a FOIA Request Online). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/107-il-forest-preserves-of-cook-county-portal.txt. Law cited: Illinois Freedom of Information Act (FOIA), 5 ILCS 140/1 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: preserve, trail, restoration and facility pesticide/herbicide application logs, invasive species and vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Not submitted: the description field allows only 999 characters, so the full request would not fit. Status stays drafted."
     },
     {
       "id": "wi-datcp-pesticide-records",
@@ -5997,13 +5997,13 @@
       "county": "Statewide, OH",
       "program": "Roadside and right-of-way herbicide/pesticide application logs, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "ServiceNow online request form",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "ODOTCS0081338",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New OH public records request drafted, not sent. Official channel: ServiceNow online request form https://ohiodotprod.service-now.com/csm?id=odot_sc_cat_item&sys_id=25a6b8651b83a2546f72c885604bcb9d. The ODOT Public Records Requests page (https://www.transportation.ohio.gov/about/agency-overview/policies-procedures/public-records) provides a \"Make a Request Online\" link to the ODOT online public records request form at https://ohiodotprod.service-now.com/csm?id=odot_sc_cat_item&sys_id=25a6b8651b83a2546f72c885604bcb9d; the Office of Chief Legal Counsel is listed as the contact. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/011-oh-odot-roadside-portal.txt. Law cited: Ohio Public Records Act, Ohio Rev. Code § 149.43. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide/pesticide application logs, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New OH public records request drafted, not sent. Official channel: ServiceNow online request form https://ohiodotprod.service-now.com/csm?id=odot_sc_cat_item&sys_id=25a6b8651b83a2546f72c885604bcb9d. The ODOT Public Records Requests page (https://www.transportation.ohio.gov/about/agency-overview/policies-procedures/public-records) provides a \"Make a Request Online\" link to the ODOT online public records request form at https://ohiodotprod.service-now.com/csm?id=odot_sc_cat_item&sys_id=25a6b8651b83a2546f72c885604bcb9d; the Office of Chief Legal Counsel is listed as the contact. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/011-oh-odot-roadside-portal.txt. Law cited: Ohio Public Records Act, Ohio Rev. Code § 149.43. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide/pesticide application logs, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the Ohio DOT ServiceNow request form, case number ODOTCS0081338. requester details given. Status drafted -> sent."
     },
     {
       "id": "cleveland-oh-city-herbicide",
@@ -6339,7 +6339,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New New Jersey public records request drafted, not sent. Official channel: Online public records form (GovPilot). The Newark Office of the City Clerk page lists an \"OPRA Request (Open Public Records Application)\" link; the archived copy of that page (August 2026) links it to the City of Newark Open Records Request form on GovPilot at https://main.govpilot.com/web/public/86f29bdf-a42_Open-Records-Request-City-of-Newark?uid=7352&ust=NJ&pu=1&id=1. Newark moved OPRA requests from email to an online portal in January 2024. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/035-nj-city-of-newark-herbicide-portal.txt. Law cited: New Jersey Open Public Records Act (OPRA), N.J.S.A. 47:1A-1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on public property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. NJ nuance: OPRA requests are normally made on the agency's or GRC OPRA request form; P.L. 2024, c. 16 (effective Sept. 3, 2024) amended OPRA, including limits on requests made for a commercial purpose, so the request states it is non-commercial."
+      "notes": "[nationwide-50state 2026-12-18] New New Jersey public records request drafted, not sent. Official channel: Online public records form (GovPilot). The Newark Office of the City Clerk page lists an \"OPRA Request (Open Public Records Application)\" link; the archived copy of that page (August 2026) links it to the City of Newark Open Records Request form on GovPilot at https://main.govpilot.com/web/public/86f29bdf-a42_Open-Records-Request-City-of-Newark?uid=7352&ust=NJ&pu=1&id=1. Newark moved OPRA requests from email to an online portal in January 2024. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/035-nj-city-of-newark-herbicide-portal.txt. Law cited: New Jersey Open Public Records Act (OPRA), N.J.S.A. 47:1A-1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on public property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. NJ nuance: OPRA requests are normally made on the agency's or GRC OPRA request form; P.L. 2024, c. 16 (effective Sept. 3, 2024) amended OPRA, including limits on requests made for a commercial purpose, so the request states it is non-commercial. [portal 2026-12-24 evening] Skipped, not submitted: the form requires a signature and a certification under penalty of N.J.S.A. 2C:28-3. Status stays drafted."
     },
     {
       "id": "jersey-city-herbicide",
@@ -6445,13 +6445,13 @@
       "county": "Providence County, RI",
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on public property, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-3866",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Rhode Island public records request drafted, not sent. Official channel: NextRequest portal. The City of Providence Public Records Request Procedures page (https://www.providenceri.gov/law-department/public-records-request/) offers submission online via the Open Records Portal at https://providenceri.nextrequest.com/ or by mail or hand delivery, and states that requests submitted outside those procedures, via fax or email, will not be accepted. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/043-ri-city-of-providence-herbicide-portal.txt. Law cited: Rhode Island Access to Public Records Act (APRA), R.I. Gen. Laws § 38-2-1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on public property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New Rhode Island public records request drafted, not sent. Official channel: NextRequest portal. The City of Providence Public Records Request Procedures page (https://www.providenceri.gov/law-department/public-records-request/) offers submission online via the Open Records Portal at https://providenceri.nextrequest.com/ or by mail or hand delivery, and states that requests submitted outside those procedures, via fax or email, will not be accepted. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/043-ri-city-of-providence-herbicide-portal.txt. Law cited: Rhode Island Access to Public Records Act (APRA), R.I. Gen. Laws § 38-2-1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on public property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening as a guest on the Providence NextRequest portal, request #26-3866. requester details given. Status drafted -> sent."
     },
     {
       "id": "warwick-city-herbicide",
@@ -6516,12 +6516,12 @@
       "program": "Roadside and right-of-way herbicide application records, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "Online public records form (WVDOT FOIA request form)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New West Virginia public records request drafted, not sent. Official channel: Online public records form (WVDOT FOIA request form). The WVDOT Freedom of Information Act page (https://transportation.wv.gov/freedom-information-act-foia) says the WVDOT Legal Division is the agency's hub for FOIA requests and directs requesters to submit requests through WVDOT's online FOIA request form at https://webapps.transportation.wv.gov/DOTFOIARequestForm/. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/048-wv-wvdot-roadside-portal.txt. Law cited: West Virginia Freedom of Information Act (FOIA), W. Va. Code § 29B-1-1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application records, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New West Virginia public records request drafted, not sent. Official channel: Online public records form (WVDOT FOIA request form). The WVDOT Freedom of Information Act page (https://transportation.wv.gov/freedom-information-act-foia) says the WVDOT Legal Division is the agency's hub for FOIA requests and directs requesters to submit requests through WVDOT's online FOIA request form at https://webapps.transportation.wv.gov/DOTFOIARequestForm/. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/048-wv-wvdot-roadside-portal.txt. Law cited: West Virginia Freedom of Information Act (FOIA), W. Va. Code § 29B-1-1 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application records, vegetation management plans, contracts and GIS, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the WVDOT FOIA request form. No reference number was shown. The dialog said the response was saved. requester details given. Status drafted -> sent."
     },
     {
       "id": "morgantown-city-herbicide",
@@ -6655,13 +6655,13 @@
       "county": "Statewide, NC",
       "program": "Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present",
       "channel": "NCDOT online public records request form",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "798166232708",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New North Carolina public records request drafted, not sent. Official channel: NCDOT online public records request form (https://www.ncdot.gov/news/public-records/Pages/public-records-request.aspx). The NCDOT Public Records page (https://www.ncdot.gov/news/public-records/Pages/default.aspx) says anyone can submit a public records request online or by mailing a public records request form, and links \"public records request online\" to the NCDOT online public records request form at https://www.ncdot.gov/news/public-records/Pages/public-records-request.aspx. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/058-nc-ncdot-roadside-portal.txt. Law cited: North Carolina Public Records Law, N.C.G.S. Chapter 132. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New North Carolina public records request drafted, not sent. Official channel: NCDOT online public records request form (https://www.ncdot.gov/news/public-records/Pages/public-records-request.aspx). The NCDOT Public Records page (https://www.ncdot.gov/news/public-records/Pages/default.aspx) says anyone can submit a public records request online or by mailing a public records request form, and links \"public records request online\" to the NCDOT online public records request form at https://www.ncdot.gov/news/public-records/Pages/public-records-request.aspx. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/058-nc-ncdot-roadside-portal.txt. Law cited: North Carolina Public Records Law, N.C.G.S. Chapter 132. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Roadside and right-of-way herbicide application logs, vegetation management plans, contracts and GIS, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the NCDOT public records request form, request number 798166232708. requester details given. Status drafted -> sent."
     },
     {
       "id": "charlotte-nc-city-herbicide",
@@ -6977,13 +6977,13 @@
       "county": "Bernalillo County, NM",
       "program": "Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "NextRequest portal (ABQ Records)",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-26583",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New NM public records request drafted, not sent. Official channel: The City of Albuquerque ABQ Records page (https://www.cabq.gov/clerk/public-records) directs records requests to the ABQ Records portal at https://cabq.nextrequest.com/. Portal-ready file prepared; not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/081-nm-city-of-albuquerque-herbicide-portal.txt. Law cited: New Mexico Inspection of Public Records Act, NMSA 1978, §§ 14-2-1 to 14-2-12. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New NM public records request drafted, not sent. Official channel: The City of Albuquerque ABQ Records page (https://www.cabq.gov/clerk/public-records) directs records requests to the ABQ Records portal at https://cabq.nextrequest.com/. Portal-ready file prepared; not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/081-nm-city-of-albuquerque-herbicide-portal.txt. Law cited: New Mexico Inspection of Public Records Act, NMSA 1978, §§ 14-2-1 to 14-2-12. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening as a guest on the Albuquerque NextRequest portal, request #26-26583. requester details given. Status drafted -> sent."
     },
     {
       "id": "wy-wda-pesticide-records",
@@ -7104,12 +7104,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Auditor's Office contact form (Open Records Request)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-24",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New ND public records request drafted, not sent. Official channel: The City of Fargo Open Records Requests page (https://fargond.gov/city-government/open-records-requests) directs City open records requests to the Auditor's Office contact form (https://fargond.gov/city-government/departments/auditors/contact-us), selecting \"Open Records Request\". Portal-ready file prepared; not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/090-nd-city-of-fargo-herbicide-portal.txt. Law cited: North Dakota Open Records Statute, N.D.C.C. § 44-04-18. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-50state 2026-12-18] New ND public records request drafted, not sent. Official channel: The City of Fargo Open Records Requests page (https://fargond.gov/city-government/open-records-requests) directs City open records requests to the Auditor's Office contact form (https://fargond.gov/city-government/departments/auditors/contact-us), selecting \"Open Records Request\". Portal-ready file prepared; not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-50state/090-nd-city-of-fargo-herbicide-portal.txt. Law cited: North Dakota Open Records Statute, N.D.C.C. § 44-04-18. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street and drainage right-of-way pesticide and herbicide application records, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24 evening] Submitted 2026-12-24 evening via the City of Fargo Auditor contact form, recipient Open Records Request. No reference number was shown. requester details given. Status drafted -> sent."
     },
     {
       "id": "sd-danr-pesticide-records",
