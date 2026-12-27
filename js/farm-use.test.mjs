@@ -48,7 +48,8 @@ test('says what it is, stars the preliminary years, and shows the coastal group 
   assert.equal(F.html(d, 'AK', 'Alaska'), '');
 });
 
-test('every page that asks for estimates loads the script and has data', () => {
+test('every page that asks for estimates loads the script and has data, and no covered state is left out', () => {
+  const seen = new Set();
   for (const slug of fs.readdirSync(new URL('../states/', import.meta.url))) {
     const p = new URL('../states/' + slug + '/index.html', import.meta.url);
     if (!fs.existsSync(p)) continue;
@@ -57,5 +58,7 @@ test('every page that asks for estimates loads the script and has data', () => {
     if (!m) continue;
     assert.match(page, /src="\/js\/farm-use\.js"/, slug);
     assert.ok(d.states[m[1]], slug);
+    seen.add(m[1]);
   }
+  assert.deepEqual([...seen].sort(), Object.keys(d.states).sort());
 });
