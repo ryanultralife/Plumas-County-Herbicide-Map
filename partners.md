@@ -83,6 +83,31 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Travis Audubon | Texas | 2026-12-24 | Intro sent |
 | Houston Audubon | Texas | 2026-12-24 | Intro sent |
 | Whatcom Land Trust | Washington | 2026-12-24 | Intro sent |
+| Battle Creek Alliance | California | 2026-12-27 | Intro sent |
+| Association to Preserve Cape Cod | Massachusetts | 2026-12-27 | Intro sent |
+| Dogwood Alliance | North Carolina | 2026-12-27 | Intro sent |
+| North Fork Environmental Council | New York | 2026-12-27 | Intro sent |
+| Sheep Mountain Alliance | Colorado | 2026-12-27 | Intro sent |
+| New Mexico Wilderness Alliance | New Mexico | 2026-12-27 | Intro sent |
+| Idaho Conservation League | Idaho | 2026-12-27 | Intro sent |
+| Wilderness Workshop | Colorado | 2026-12-27 | Intro sent |
+| High Country Conservation Advocates | Colorado | 2026-12-27 | Intro sent |
+| Gallatin Watershed Council | Montana | 2026-12-27 | Intro sent |
+| Hawaii Alliance for Progressive Action | Hawaii | 2026-12-27 | Intro sent |
+| Southeast Alaska Conservation Council | Alaska | 2026-12-27 | Intro sent |
+| Yadkin Riverkeeper | North Carolina | 2026-12-27 | Intro sent |
+| NOFA Vermont | Vermont | 2026-12-27 | Intro sent |
+| Catskill Center | New York | 2026-12-27 | Intro sent |
+| Practical Farmers of Iowa | Iowa | 2026-12-27 | Intro sent |
+| Methow Valley Citizens Council | Washington | 2026-12-27 | Intro sent |
+| Bear Warriors United | Florida | 2026-12-27 | Intro sent |
+| Bark | Oregon | 2026-12-27 | Intro sent |
+| San Juan Citizens Alliance | Colorado | 2026-12-27 | Intro sent |
+| Powder River Basin Resource Council | Wyoming | 2026-12-27 | Intro sent |
+| Our Santa Fe River | Florida | 2026-12-27 | Intro sent |
+| Friends of the San Juans | Washington | 2026-12-27 | Intro sent |
+| Oregon Natural Desert Association | Oregon | 2026-12-27 | Intro sent |
+| Greenaction for Health and Environmental Justice | California | 2026-12-27 | Intro sent |
 | Feather River Action! | Plumas | - | ON HOLD per Ryan - do not contact |
 
 ## Contact-form only (not emailed)
@@ -108,3 +133,5 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 - 2026-12-24: batch 2 sent 8 new partner intros (Conservation Colorado, Deschutes River Conservancy, Clackamas River Basin Council, Nisqually River Foundation, Minnesota Land Trust, West Michigan Environmental Action Council (WMEAC), Missouri Coalition for the Environment, Friends of the Fox River).
 - 2026-12-24: batch 3 sent 9 new partner intros (Brodhead Watershed Association, Wissahickon Trails, Natural Lands, Catawba Riverkeeper, Mohawk Hudson Land Conservancy, Kennebec Estuary Land Trust, Society for the Protection of New Hampshire Forests, Travis Audubon, Whatcom Land Trust).
 - 2026-12-24: intro sent to Houston Audubon (Texas), confirmed in the spraymapca Sent folder (about 11:24 AM PT).
+- 2026-12-25: asked Friends of the River, New Hampshire Audubon, Greater Edwards Aquifer Alliance and Poison Free Malibu whether they may be listed on the partners page. Poison Free Malibu agreed 2026-12-26.
+- 2026-12-27: sent 25 new partner intros (Battle Creek Alliance, Association to Preserve Cape Cod, Dogwood Alliance, North Fork Environmental Council, Sheep Mountain Alliance, New Mexico Wilderness Alliance, Idaho Conservation League, Wilderness Workshop, High Country Conservation Advocates, Gallatin Watershed Council, Hawaii Alliance for Progressive Action, Southeast Alaska Conservation Council, Yadkin Riverkeeper, NOFA Vermont, Catskill Center, Practical Farmers of Iowa, Methow Valley Citizens Council, Bear Warriors United, Bark, San Juan Citizens Alliance, Powder River Basin Resource Council, Our Santa Fe River, Friends of the San Juans, Oregon Natural Desert Association, Greenaction for Health and Environmental Justice). No bounces by early afternoon.
