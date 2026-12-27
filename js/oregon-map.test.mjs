@@ -128,7 +128,7 @@ test('embed snippet reflects the current Oregon view', () => {
 test('Oregon page wires the live map, switcher, and preserved metadata', () => {
   const html = fs.readFileSync(path.join(root, '..', 'states', 'oregon', 'index.html'), 'utf8');
   assert.match(html, /rel="canonical" href="https:\/\/www\.spraymapca\.org\/states\/oregon\/"/);
-  assert.match(html, /og:image" content="https:\/\/www\.spraymapca\.org\/states\/maps\/or\.png"/);
+  assert.match(html, /og:image" content="https:\/\/www\.spraymapca\.org\/states\/maps\/or-v2\.png"/);
   assert.match(html, /src="\/js\/us-states\.js"/);
   assert.match(html, /src="\/js\/state-switcher\.js"/);
   assert.match(html, /data-state-switcher="open"/);
