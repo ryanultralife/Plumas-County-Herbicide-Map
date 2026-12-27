@@ -73,7 +73,7 @@
     return '<style>' +
       '.fubox{margin-top:22px;background:#111a2b;border:1px solid #1f2a3d;border-radius:12px;padding:16px 18px;scroll-margin-top:12px}' +
       '.fubox h2{font-size:18px;margin:0 0 4px}.fubox p{margin:0 0 12px;font-size:14px;color:#9da7b3}' +
-      '.fugrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}' +
+      '.fugrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:14px}' +
       '.fucard{background:#0d1526;border:1px solid #1f2a3d;border-radius:8px;padding:12px 14px}' +
       '.fucard h3{font-size:15px;margin:0}.fucard p{font-size:12px;margin:0 0 6px}' +
       '.fucard table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}' +
