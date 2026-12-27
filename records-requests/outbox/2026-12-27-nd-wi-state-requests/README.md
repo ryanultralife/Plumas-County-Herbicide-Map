@@ -1,11 +1,11 @@
 # North Dakota, Wisconsin and state farm-use requests, 2026-12-27
 
-95 requests sent by email on 2026-12-27, about 2:40 to 2:50 PM PT, after the owner asked for up to 100 more. Addresses and requester details are left out of this copy. Do not send these again.
+97 requests sent by email on 2026-12-27, about 2:40 to 3 PM PT, after the owner asked for up to 100 more. Addresses and requester details are left out of this copy. Do not send these again.
 
 - 48 letters to North Dakota county weed boards (49 counties; one letter covers Emmons and Logan): Adams, Barnes, Benson, Billings, Bottineau, Bowman, Burke, Cavalier, Divide, Dickey, Dunn, Eddy, Emmons and Logan, Foster, Golden Valley, Grand Forks, Grant, Griggs, Hettinger, Kidder, LaMoure, McHenry, McIntosh, McKenzie, McLean, Mountrail, Nelson, Oliver, Pembina, Pierce, Ramsey, Ransom, Renville, Richland, Rolette, Sargent, Sheridan, Sioux, Slope, Stark, Steele, Stutsman, Towner, Traill, Walsh, Ward, Wells, Williams.
 - 3 North Dakota cities: Devils Lake, Dickinson, Grand Forks.
 - 40 Wisconsin county highway departments: Barron, Bayfield, Brown, Buffalo, Burnett, Calumet, Chippewa, Clark, Columbia, Crawford, Dodge, Door, Douglas, Dunn, Eau Claire, Florence, Fond du Lac, Forest, Grant, Green, Green Lake, Iowa, Iron, Jackson, Jefferson, Juneau, Kenosha, Kewaunee, La Crosse, Lafayette, Langlade, Lincoln, Manitowoc, Marathon, Marinette, Marquette, Menominee, Monroe, Oconto, Oneida.
-- 4 state agencies, for farmers' own pesticide use reports to compare with the federal estimates: Arizona (new request); New Jersey, New Hampshire and Kansas (additions to open requests).
+- 6 state agencies, for farmers' own pesticide use reports to compare with the federal estimates: Arizona and Connecticut (new requests); New Jersey, New Hampshire, Kansas and Massachusetts (additions to open requests).
 
 Not delivered: Rolette and Oliver County (ND). Not asked by email: Mercer County (ND), which lists no email. Already asked before: Cass, Burleigh and Morton (ND); Adams, Ashland, Dane, Outagamie and Ozaukee (WI). Still to ask: Milwaukee County highways and the Wisconsin counties after Ozaukee in the alphabet.
 
@@ -65,3 +65,11 @@ For report years 2013 through 2019: any yearly summary, spreadsheet or export ma
 ## Kansas Department of Agriculture, request 19464 (addition)
 
 For 2013 to today: any spreadsheet or summary of the counties' Annual Noxious Weed Eradication Progress Reports, showing herbicides used and sold, amounts and acres by county. If there is no summary, the county reports for the two most recent years.
+
+## Connecticut DEEP FOIA office (new)
+
+Under the Connecticut Freedom of Information Act (Conn. Gen. Stat. § 1-200 et seq.): statewide totals, by year from 2013 to 2019, of the pounds (or gallons, with product name and EPA registration number) that private (farm) applicators reported using, from the private applicator restricted-use reports, for products containing atrazine or paraquat. If no totals exist: the reports or database export for those products with personal details removed, or roughly how many reports there are and in what form they're kept.
+
+## Massachusetts MDAR (addition)
+
+Statewide totals, by year from 2013 to 2019, that licensed users reported in their annual pesticide use reports, for products containing glyphosate, atrazine, paraquat, dicamba or 2,4-D. The totals already published for 2022 to 2025 are not asked for.

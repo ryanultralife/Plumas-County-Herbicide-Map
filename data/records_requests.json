@@ -5037,7 +5037,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Massachusetts public records request drafted, not sent. Official channel: Email (MDAR Records Access Officer). Email to the MDAR Primary Records Access Officer (https://www.mass.gov/forms/agr-public-records-requests; individual staff address redacted). Unsent Gmail draft saved (Gmail draft ID r-4571684143361018920). Copy: records-requests/outbox/2026-12-18-nationwide-100/045-ma-mdar-pesticide-records.txt. Law cited: Massachusetts Public Records Law, M.G.L. c. 66, § 10. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox."
+      "notes": "[nationwide-100 2026-12-18] New Massachusetts public records request drafted, not sent. Official channel: Email (MDAR Records Access Officer). Email to the MDAR Primary Records Access Officer (https://www.mass.gov/forms/agr-public-records-requests; individual staff address redacted). Unsent Gmail draft saved (Gmail draft ID r-4571684143361018920). Copy: records-requests/outbox/2026-12-18-nationwide-100/045-ma-mdar-pesticide-records.txt. Law cited: Massachusetts Public Records Law, M.G.L. c. 66, § 10. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [tracker 2026-12-27] Addition sent in the same thread: yearly statewide totals from licensed users' annual use reports for glyphosate, atrazine, paraquat, dicamba and 2,4-D, 2013 to 2019. Copy: records-requests/outbox/2026-12-27-nd-wi-state-requests/."
     },
     {
       "id": "massdot-roadside",
@@ -22286,6 +22286,20 @@
       "outcome": null,
       "effect": null,
       "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 2:40-2:50 PM PT). Address from the Department's public records form. Law cited: Arizona Public Records Law (A.R.S. § 39-121 et seq.). Asked for no charge over $25 without notice. Copy: records-requests/outbox/2026-12-27-nd-wi-state-requests/. [tracker 2026-12-27] A first copy to the address on a 2026 Department news release was returned as not found; the copy to the address on the public records form had not been returned by 2:50 PM PT."
+    },
+    {
+      "id": "ct-deep-farm-use-2013-2019",
+      "agency": "Connecticut Department of Energy and Environmental Protection (DEEP), FOIA office",
+      "county": "Statewide, CT",
+      "program": "Yearly statewide totals from private (farm) applicators' restricted-use pesticide reports for atrazine and paraquat, 2013 to 2019; no names",
+      "channel": "Email",
+      "ref": null,
+      "sent": "2026-12-27",
+      "status": "sent",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 2:57 PM PT) to the FOIA office mailbox shown on the agency's FOIA page. The agency prefers its web portal, which needs an account and was not used; the letter asks to be told if email will not do. Law cited: Connecticut Freedom of Information Act (Conn. Gen. Stat. § 1-200 et seq.). Asked for no charge over $25 without notice. The wider 2020-present portal request (ct-deep-pesticide-program-records) is still drafted. Copy: records-requests/outbox/2026-12-27-nd-wi-state-requests/."
     }
   ]
 }
