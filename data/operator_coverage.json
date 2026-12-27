@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-27",
  "statewide": {
   "apps": 20024610,
-  "named": 15819775,
-  "pct": 79.0,
+  "named": 15852020,
+  "pct": 79.2,
   "public_counties": [
    "Colusa",
    "Contra Costa",
@@ -174,8 +174,8 @@
   },
   "Mariposa": {
    "apps": 1294,
-   "named": 0,
-   "pct": 0.0,
+   "named": 589,
+   "pct": 45.5,
    "region": "central-sierra",
    "access": "request"
   },
@@ -307,8 +307,8 @@
   },
   "San Mateo": {
    "apps": 33160,
-   "named": 7,
-   "pct": 0.0,
+   "named": 31663,
+   "pct": 95.5,
    "region": "bay-area",
    "access": "request"
   },
