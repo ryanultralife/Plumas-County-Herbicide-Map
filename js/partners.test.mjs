@@ -78,7 +78,7 @@ test('homepage and partners page include the shared data hooks and nav link', ()
   assert.match(page, /data-partners-page/);
   assert.match(page, /data-partners-empty/);
   assert.match(page, /spraymapca@gmail\.com/);
-  assert.match(page, /og:image" content="https:\/\/www\.spraymapca\.org\/og\.png"/);
+  assert.match(page, /og:image" content="https:\/\/www\.spraymapca\.org\/og\.png(\?v=[\w-]+)?"/);
   assert.match(page, /rel="canonical" href="https:\/\/www\.spraymapca\.org\/partners\/"/);
   assert.match(fs.readFileSync(path.join(repo, 'data', 'partners.README.md'), 'utf8'), /listed/);
   assert.match(fs.readFileSync(path.join(repo, 'data', 'partners.README.md'), 'utf8'), /thumbnail/);
