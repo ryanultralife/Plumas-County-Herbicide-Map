@@ -26,6 +26,7 @@
 <script src="js/us-states.js"></script>
 <script src="js/state-switcher.js"></script>
 <script src="js/partners.js"></script>
+<script src="js/fee-pins.js"></script>
 <style>html,body{height:100%;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
 #nav{position:fixed;top:0;left:0;right:0;height:46px;background:#2E5E3A;z-index:2000;display:flex;align-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 #nav button{flex:1;height:46px;border:0;background:transparent;color:#cfe3d2;font:bold 10px Arial;padding:0 1px;line-height:1.1}
@@ -1686,6 +1687,9 @@ function buildMap(){
       });
     });
   }, false);
+  /* Agencies that answered a records request by asking for a fee: a square $ pin at the agency's home town,
+     never a spray location. Data: data/fee_requests.json; drawing and wording: js/fee-pins.js. */
+  if(window.FeePins) reg('<b>$</b> Agencies that asked for a fee', function(g){ FeePins.fill(g,'all'); }, true);
   map.on('overlayremove',function(e){ if(e.layer===COUNTY_GROUP){ if(countyLegend) countyLegend.remove(); closeCountyPanel(); } });
   hydro.addTo(map);   /* streams & waterways always on (under the dots); intentionally NOT a toggle in the layer control */
   OVERLAYS=overlays; loadContacts(); loadOwnership();
@@ -1761,7 +1765,7 @@ function buildMap(){
   var lg=L.control({position:'bottomright'});lg.onAdd=function(){var d=L.DomUtil.create('div','legend');
     var body;
       var rows=CLASS_ORDER.concat(['unknown']).map(function(cl){return '<span class="ring" style="background:'+CLASS_COLORS[cl]+';border:0"></span> '+clsLabel(cl)+(cl==='unknown'?' <span style="color:#888">(record omits the product)</span>':'');}).join('<br>');
-      body='<span style="color:#888">Dots colored by dominant class; ◉ layers isolate one.</span><br>'+rows+'<br><span style="font-size:11px;color:#666"><b>Dot size = pounds applied</b> · ▦ total-intensity &amp; ▣ source layers optional · CA 2020&ndash;2026<br><b>Type</b> (above the map) filters aerial, ground, fumigation, or other. Not reported means the aerial/ground field was blank, including USFS activities. With a type selected, dot size is that type\'s pounds.<br>Dots mark the ~1 sq-mi survey section, not the exact field.</span><br><span class="ring" style="background:transparent;border:2px dashed #555;box-sizing:border-box"></span> <b>Dashed hollow ring = location approximate</b> <span style="font-size:11px;color:#666">(roadside work placed at the midpoint of a stretch of road, not at a spot)</span>';
+      body='<span style="color:#888">Dots colored by dominant class; ◉ layers isolate one.</span><br>'+rows+'<br><span style="font-size:11px;color:#666"><b>Dot size = pounds applied</b> · ▦ total-intensity &amp; ▣ source layers optional · CA 2020&ndash;2026<br><b>Type</b> (above the map) filters aerial, ground, fumigation, or other. Not reported means the aerial/ground field was blank, including USFS activities. With a type selected, dot size is that type\'s pounds.<br>Dots mark the ~1 sq-mi survey section, not the exact field.</span><br><span class="ring" style="background:transparent;border:2px dashed #555;box-sizing:border-box"></span> <b>Dashed hollow ring = location approximate</b> <span style="font-size:11px;color:#666">(roadside work placed at the midpoint of a stretch of road, not at a spot)</span>'+(window.FeePins?'<br>'+FeePins.swatch(16)+' <b>Agency that asked for a fee</b> <span style="font-size:11px;color:#666">(its records aren&rsquo;t on the map; the pin marks its home town, not a spray site)</span>':'');
     /* Rolled up by default: only the title shows; click it to expand/collapse the key so
        it stays out of the way of the map when not in use. */
     d.innerHTML='<div class="lgh"><b>Map key</b> <span class="lgcar">▸</span></div><div class="lgbody" style="display:none;margin-top:6px">'+body+'</div>';
