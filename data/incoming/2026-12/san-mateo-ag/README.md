@@ -134,5 +134,4 @@ names are not written because some name individuals.
   - Notices of intent, the permit-site export and the restricted material permits were not loaded.
   - Undo list for the placement: `san-mateo-pur-placement-undo-2026-12.csv` (6,668 app_ids; previous lat, lon and loc_quality were null). The same list is in `public._san_mateo_pur_placement_2026_12`.
   - `map_agg` rebuilt from `public._map_next_stage`: 43,707 to 43,742 cells, 20,011,685 to 20,019,312 mapped rows. Mapped pounds rose by 78,205 lb because placed PUR rows already in the database are now mapped; no pounds were added. `CELLS_KEY` bumped to `v27-san-mateo-ag`.
-- Operator names: the roster (`../san-mateo-2020-2027.csv`, 173 permits) could be loaded later with
-  `build/enrich_operator_names_scoped.py` after review. Not loaded.
+- Operator names: loaded 2026-12-27 from `../san-mateo-2020-2027.csv` (173 permits; two 6-digit permits, 410007 and 410084, skipped because the owner-id format is ambiguous). 440 operator IDs inserted, none changed. Mapped applications with a named operator: 7 to 31,663 of 33,160.

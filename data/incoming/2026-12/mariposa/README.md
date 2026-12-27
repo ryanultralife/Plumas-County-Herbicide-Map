@@ -2,7 +2,7 @@
 
 Released 2026-12-16 on the county records portal: 25 files (3 CalAgPermits workbook exports, 21 redacted restricted-material permit PDFs, and one 1-page statement on non-production records). The raw files are **not in git**; they are held off-repo and identified by SHA256 in `mariposa-file-manifest.csv`.
 
-Prepared, **not loaded**. Nothing here has been written to the database or changed the map.
+**Operator names loaded 2026-12-27** (47 operator IDs, 589 of 1,294 mapped applications named; existing names unchanged; the 6-digit permit 220492 was skipped). Permit sites, permit conditions and notices of intent are **not loaded**: they are not use records.
 
 ## Counts checked against the delivery
 
