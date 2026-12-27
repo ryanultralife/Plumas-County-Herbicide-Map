@@ -156,8 +156,9 @@
     cell = cell || {};
     var bits = [];
     bits.push('<b>' + esc(srcLabel(cell.src)) + '</b>');
-    bits.push('Records: ' + fmtInt(cell.n));
-    if ((+cell.aerial_n || 0) > 0) bits.push('Aerial / helicopter: ' + fmtInt(cell.aerial_n));
+    // One forestry notification can cover many work areas, and each work area is a row.
+    bits.push((cell.src === SRC_FERNS ? 'Planned work areas (not confirmed spraying): ' : 'Records: ') + fmtInt(cell.n));
+    if ((+cell.aerial_n || 0) > 0) bits.push('Planned by helicopter: ' + fmtInt(cell.aerial_n));
     bits.push('Acres: ' + fmtAcres(cell.acres));
     var years = yearSpan(cell.min_yr, cell.max_yr);
     if (years) bits.push('Years: ' + esc(years));
@@ -184,11 +185,13 @@
     return { records: records, aerial: aerial, acres: acres };
   }
 
-  function formatStats(summary) {
+  function formatStats(summary, layer) {
     summary = summary || { records: 0, aerial: 0, acres: 0 };
-    return fmtInt(summary.records) + ' records · ' +
-      fmtInt(summary.aerial) + ' aerial · ' +
-      fmtAcres(summary.acres) + ' acres';
+    var acres = ' · ' + fmtAcres(summary.acres) + ' acres';
+    // Acres are only known for the whole cell, so the aerial view leaves them out.
+    if (layer === 'aerial') return fmtInt(summary.aerial) + ' planned aerial work areas';
+    if (layer === 'ferns') return fmtInt(summary.records) + ' planned work areas · ' + fmtInt(summary.aerial) + ' aerial' + acres;
+    return fmtInt(summary.records) + ' records · ' + fmtInt(summary.aerial) + ' planned aerial work areas' + acres;
   }
 
   function buildQuery(opts) {
