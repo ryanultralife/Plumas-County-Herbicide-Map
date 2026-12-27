@@ -158,3 +158,8 @@ test('Oregon iframe embedding is not blocked by site headers', () => {
   assert.doesNotMatch(middleware, /X-Frame-Options/i);
   assert.doesNotMatch(middleware, /frame-ancestors/i);
 });
+
+test('embed hides the page panels that would push the map out of view', () => {
+  const page = readFileSync(new URL('../states/oregon/index.html', import.meta.url), 'utf8');
+  assert.match(page, /html\.embed \[data-farm-use\],html\.embed \[data-fee-pins\]\{display:none!important\}/);
+});
