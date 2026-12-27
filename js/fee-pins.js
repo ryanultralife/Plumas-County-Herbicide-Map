@@ -56,7 +56,7 @@
       .then(function (j) { cached = j; return j; });
   }
 
-  function draw(group, list) {
+  function draw(group, list, padTop) {
     var L = root.L;
     group.clearLayers();
     list.forEach(function (a) {
@@ -65,7 +65,7 @@
         alt: a.agency + ': asked for a fee',
         zIndexOffset: 500,
         icon: L.divIcon({ className: 'feepin-wrap', html: swatch(22), iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -10] })
-      }).bindPopup(popupHtml(a), { maxWidth: 300, autoPanPaddingTopLeft: L.point(12, 90) }).addTo(group);
+      }).bindPopup(popupHtml(a), { maxWidth: 300, autoPanPaddingTopLeft: L.point(12, padTop == null ? 90 : padTop) }).addTo(group);
     });
     return group;
   }
@@ -103,19 +103,18 @@
       el.innerHTML = '<style>' +
         '.feebox{margin-top:22px;background:#111a2b;border:1px solid #1f2a3d;border-radius:12px;padding:16px 18px;scroll-margin-top:12px}' +
         '.feebox h2{font-size:18px;margin:0 0 4px}.feebox p{margin:0 0 12px;font-size:14px;color:#9da7b3}' +
-        '.feemap{height:300px;border-radius:8px;overflow:hidden;background:#0d1526;position:relative;z-index:0}' +
+        '.feemap{height:360px;border-radius:8px;overflow:hidden;background:#0d1526;position:relative;z-index:0}' +
         '.feelist{margin:14px 0 0;padding-left:18px;font-size:14px}.feelist li{margin:0 0 8px}' +
         '.feemap .leaflet-popup-content-wrapper,.feemap .leaflet-popup-tip{background:#111a2b;color:#e6edf3}' +
         '</style><div class="feebox"><h2>Records with a fee, not on the map</h2>' +
         '<p>' + swatch(18) + ' These agencies asked for a fee before releasing their spray records. Each pin marks the agency\u2019s home town, not a spray site.</p>' +
         '<div class="feemap" role="application" aria-label="Map of agencies that asked for a fee"></div>' + listHtml(list, code === 'all') + '</div>';
       return ensureLeaflet(doc).then(function (L) {
-        var touch = L.Browser.mobile;
-        var map = L.map(el.querySelector('.feemap'), { scrollWheelZoom: false, dragging: !touch, attributionControl: true });
+        var map = L.map(el.querySelector('.feemap'), { scrollWheelZoom: false, zoomSnap: 0.5, attributionControl: true });
         L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, attribution: 'Tiles &copy; Esri' }).addTo(map);
         L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16 }).addTo(map);
-        map.fitBounds(L.latLngBounds(list.map(function (a) { return [a.lat, a.lon]; })), { maxZoom: code === 'all' ? 5 : 7, padding: [40, 40] });
-        draw(L.layerGroup().addTo(map), list);
+        map.fitBounds(L.latLngBounds(list.map(function (a) { return [a.lat, a.lon]; })), { maxZoom: list.length > 1 ? 9 : 7, padding: code === 'all' ? [16, 16] : [40, 40] });
+        draw(L.layerGroup().addTo(map), list, 8);
       }).catch(function () { var m = el.querySelector('.feemap'); if (m) m.style.display = 'none'; });
     }).catch(function () {});
   }
