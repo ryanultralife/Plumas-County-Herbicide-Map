@@ -198,7 +198,7 @@ function visibleCells(){
 
 function updateStats(){
   if(!CELLS.length){setStatus('Loading Oregon records…'); return;}
-  setStatus(OM.formatStats(OM.summarize(visibleCells(), state.layer)));
+  setStatus(OM.formatStats(OM.summarize(visibleCells(), state.layer), state.layer));
 }
 
 function syncButtons(){

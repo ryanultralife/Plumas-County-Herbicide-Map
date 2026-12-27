@@ -82,7 +82,7 @@ test('popup and stats helpers escape text and skip missing fields', () => {
     top_chemical: null,
   });
   assert.match(html, /ODF FERNS/);
-  assert.match(html, /Aerial \/ helicopter: 4/);
+  assert.match(html, /Planned work areas \(not confirmed spraying\): 10<br>Planned by helicopter: 4/);
   assert.match(html, /Years: 2021–2023/);
   assert.match(html, /A &lt;B&gt; Co/);
   assert.doesNotMatch(html, /County:/);
@@ -102,7 +102,9 @@ test('popup and stats helpers escape text and skip missing fields', () => {
   assert.equal(aerial.records, 4);
   assert.equal(aerial.aerial, 4);
   assert.equal(aerial.acres, 100);
-  assert.equal(Map.formatStats({ records: 12, aerial: 4, acres: 150 }), '12 records · 4 aerial · 150 acres');
+  assert.equal(Map.formatStats({ records: 12, aerial: 4, acres: 150 }), '12 records · 4 planned aerial work areas · 150 acres');
+  assert.equal(Map.formatStats({ records: 12, aerial: 4, acres: 150 }, 'ferns'), '12 planned work areas · 4 aerial · 150 acres');
+  assert.equal(Map.formatStats({ records: 4, aerial: 4, acres: 150 }, 'aerial'), '4 planned aerial work areas');
 });
 
 test('embed snippet reflects the current Oregon view', () => {
