@@ -26,5 +26,19 @@
     "map_url": "https://www.spraymapca.org/?place=lake-tahoe",
     "listed": true,
     "consent_note": "Co-founder agreed SprayMap can list them as a partner, 2026-12-22 (email)."
+  },
+  {
+    "slug": "poison-free-malibu",
+    "name": "Poison Free Malibu",
+    "url": "https://poisonfreemalibu.org/",
+    "logo": "images/partners/poison-free-malibu.png",
+    "logo_dark": "images/partners/poison-free-malibu.png",
+    "thumbnail": "images/partners/poison-free-malibu.png",
+    "thumbnail_dark": "images/partners/poison-free-malibu.png",
+    "area": "Malibu, Los Angeles County",
+    "blurb": "A nonprofit that educates the public about harmful pesticides and advocates for poison free solutions.",
+    "map_url": "https://www.spraymapca.org/?place=los-angeles",
+    "listed": true,
+    "consent_note": "Agreed to be listed as a partner, 2026-12-26 (email)."
   }
 ]

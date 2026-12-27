@@ -39,7 +39,7 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Mono Lake Committee | Mono | 2026-12-18 | Intro sent (daily run) |
 | Save Mount Diablo | Contra Costa | 2026-12-18 | Intro sent (daily run) |
 | Surfrider Foundation — San Mateo County Chapter | San Mateo | 2026-12-18 | Intro sent (daily run) |
-| Poison Free Malibu | Los Angeles | 2026-12-18 | Intro sent (daily run) |
+| Poison Free Malibu | Los Angeles | 2026-12-18 | Partner: agreed by email 2026-12-26 to be listed; added to the partners page 2026-12-27 |
 | Center for Community Action and Environmental Justice (CCAEJ) | Riverside, San Bernardino | 2026-12-18 | Intro sent (daily run) |
 | Smith River Alliance | Del Norte | 2026-12-19 | Intro sent (daily run) |
 | Solano Land Trust | Solano | 2026-12-19 | Intro sent (daily run) |
