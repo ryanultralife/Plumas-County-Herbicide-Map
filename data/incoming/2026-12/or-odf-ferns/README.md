@@ -89,7 +89,9 @@ Updated 2026-12-23 after `public.oregon_map_agg` was refreshed. The refreshed vi
 
 The difference from the 79,098 staged rows (51,609 + 27,489) is 1,675 rows in `or_ferns_2020_2026` that have no coordinates: 1,674 point features and 1 line feature. The view only includes rows with coordinates inside the Oregon bounding box, and no staged row with coordinates falls outside it. All 27,489 pre-2020 rows have coordinates.
 
-`states/oregon/index.html` and `states/maps/or.png` now show 77,423 records (11,593 aerial) and describe FERNS as covering 2014-2026. Both keep the label "planned operations, not confirmed applications" and the note that 4,184 notifications have unknown helicopter status. The earlier note that 2014-2019 notifications were not yet in the map is removed. The state switcher and the `/?state=ca` links are unchanged.
+`states/oregon/index.html` and `states/maps/or.png` now show 77,423 records (11,593 aerial) and describe FERNS as covering 2014-2026. Both keep the label "planned operations, not confirmed applications" and the note that 4,184 notifications have unknown helicopter status. The earlier note that 2014-2019 notifications were not yet in the map is removed.
+
+Corrected 2026-12-27: each staged row is one work area, not one notification. The 77,423 mapped rows come from 32,112 distinct notifications (`raw_props.noap_id`), 1,738 of them with helicopter spraying. All 79,098 rows come from 33,280 notifications. Helicopter status is unknown for 9,218 rows (4,184 from 2020-2026 and 5,034 from before 2020). The page and picture now lead with notifications. The state switcher and the `/?state=ca` links are unchanged.
 
 ## License and terms
 
