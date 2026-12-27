@@ -98,6 +98,7 @@ html.embed #embedCredit{display:block}
 <script src="/js/us-states.js"></script>
 <script src="/js/state-switcher.js"></script>
 <script src="/js/oregon-map.js"></script>
+<script src="/js/fee-pins.js"></script>
 </head><body><div class="wrap">
 <header class="top"><a class="brand" href="/?state=ca">SPRAYMAP</a><nav><button type="button" class="state-switch-btn" data-state-switcher="open">Switch state</button><a href="/states/">All state maps</a><a href="/partners/">Partners</a><a href="/?state=ca">Live map</a><a href="https://x.com/SprayMap">@SprayMap on X</a></nav></header>
 <h1>Oregon</h1><p class="sub">Public herbicide &amp; pesticide spray map, built from public records</p>
@@ -119,7 +120,7 @@ html.embed #embedCredit{display:block}
 <div>
 <figure class="map map-static"><a href="/states/maps/or.png"><img src="/states/maps/or.png" width="1540" height="946" alt="Oregon public herbicide and pesticide spray map by SprayMap"></a></figure>
 <div class="map map-live"><div id="orMap" role="application" aria-label="Interactive Oregon spray map"></div><a id="embedCredit" href="https://www.spraymapca.org/states/oregon/" target="_blank" rel="noopener">SprayMap</a></div>
-<p class="legend" aria-hidden="true"><span><i class="aerial"></i>Aerial / helicopter</span><span><i class="ferns"></i>ODF FERNS</span><span><i class="usfs"></i>USFS FACTS</span><span><i class="blm"></i>BLM</span></p>
+<p class="legend" aria-hidden="true"><span><i class="aerial"></i>Aerial / helicopter</span><span><i class="ferns"></i>ODF FERNS</span><span><i class="usfs"></i>USFS FACTS</span><span><i class="blm"></i>BLM</span><span><i style="background:#37474f;border-radius:3px;border:1px solid #fff"></i>$ Agency that asked for a fee (home town, not a spray site)</span></p>
 </div>
 <aside class="panel">
 <div class="stat"><div class="k" style="color:#e3b341">USGS glyphosate (2013–2019 high est.)</div><div class="v">9.34M lbs</div><div class="n">Across 36 counties</div></div>
@@ -269,7 +270,9 @@ function buildMap(){
   var dark=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Tiles &copy; Esri'});
   var topo=L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenTopoMap (CC-BY-SA), OpenStreetMap'});
   map=L.map('orMap',{center:[Q.view.lat,Q.view.lon],zoom:Q.view.z,preferCanvas:true,layers:[dark]});
-  L.control.layers({'Dark':dark,'Topo':topo},null,{position:'topright'}).addTo(map);
+  var fees=window.FeePins?L.layerGroup().addTo(map):null;   /* square $ pins: agencies that asked for a fee (js/fee-pins.js) */
+  if(fees) FeePins.fill(fees,'OR');
+  L.control.layers({'Dark':dark,'Topo':topo},fees?{'Agencies that asked for a fee':fees}:null,{position:'topright'}).addTo(map);
   try{ if(map.dragging&&map.dragging._draggable) map.dragging._draggable.options.clickTolerance=22; }catch(e){}
   canvas=L.canvas({padding:0.5,tolerance:16});
   layerGroup=L.layerGroup().addTo(map);

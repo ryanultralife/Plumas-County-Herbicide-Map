@@ -28,3 +28,13 @@ Ventura, Riverside, Madera, Imperial — plus Plumas (home county).
 ## Notes
 - The operator ID decodes as: [reporting county 2][permit year 2][home county 2][permit 5] + optional permit-type letter (R = restricted-materials).
 - We only ask for the operator-ID → name correspondence, not confidential site detail.
+
+## Fee pins (`data/fee_requests.json`)
+Agencies that answered one of our requests by asking for a fee get a square `$` pin at their home town on the
+California map, their state page and `/states/`, with a short note on why their records aren't on the map.
+- **Add one** when the agency's own reply (email or the portal we filed in) states a fee, a rate, or that the cost will be over $25 for our request. Not from a website, a fee schedule or a law alone, and not while an estimate is still being worked out.
+- **Remove it** when the records arrive, or the agency waives or drops the fee. If only part of the records carry a fee, say which part.
+- `request_id` is the tracker id in `data/records_requests.json`; keep the tracker status in step. `requested` is the tracker's `sent` date and `quoted` is the date of the reply.
+- `note` is one neutral sentence ending "so they aren't on the map." No staff names, no quotes from mail, no motive.
+- `lat`/`lon` is the agency's home town (GeoNames), never a spray site.
+- Check with `node --test js/fee-pins.test.mjs`.
