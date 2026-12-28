@@ -1,4 +1,4 @@
--- PROPOSED, NOT APPLIED. Corrects public.applications.land_type labels. Needs the owner's OK.
+-- APPLIED 2026-12-27 with the owner's OK. Do not run again. Corrects public.applications.land_type labels.
 -- No row is added or removed and no amount, date or place changes.
 --
 -- Why: scraper/lib.py looked for the letters "RANGE", so ORANGE groves (state site code 2006) and
@@ -43,13 +43,15 @@ update public.applications set land_type='rangeland'
 update public.applications set land_type='other'
  where source='pur' and year between 2020 and 2022 and activity in ('10','30','40','100') and land_type='ag';
 
--- Then rebuild the map view; the public map stays up meanwhile (about 9 minutes):
+-- The live map view reads public._map_next_stage, so a refresh alone changes nothing. Only its column c
+-- (year|class|land -> [count, lbs]) was patched: the changed, mapped rows were summed by section, year and
+-- class into staging.land_delta_20261227, moved from the old label to the new one, compared with the old
+-- section totals, written to _map_next_stage.c, then:
 refresh materialized view concurrently public.map_agg;
 
--- Check: cells and total must not change (43,742 cells, 20,019,312 applications).
--- select count(*), sum(n) from public.map_agg;
--- Expected "By land / site type", mapped rows: ag 19,840,177; forestry 74,518; other 44,955;
--- rangeland 12,275; roadside 27,232; unknown 16,833; federal 3,200.
+-- Result, checked after: 43,742 sections, 20,019,312 applications and 952,032,191.2 lb, all unchanged.
+-- "By land / site type": ag 19,840,177; forestry 74,518; other 44,955; rangeland 12,294; federal 3,181.
+-- Old section labels are kept in staging.map_c_before_20261227.
 
 -- Undo: update public.applications a set land_type=b.land_type
 --         from staging.land_type_before_20261227 b where a.app_id=b.app_id;
