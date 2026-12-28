@@ -102,7 +102,8 @@ def classify(owner="", activity="", project="", site=""):
                  r"TRANSMISSION|POWERLINE|GAS CO|UTILITY", s):             return "utility"
     if re.search(r"CALTRANS|ROADSIDE|RIGHT OF WAY|ROAD MAINT|HIGHWAY", s): return "roadside"
     if re.search(r"FOREST|TIMBER|SILVICULTUR|REFOREST|PLANTATION", s):     return "forestry"
-    if re.search(r"RANGE|PASTURE|GRAZ", s):                                return "rangeland"
+    # whole words only: "RANGE" also matched ORANGE groves and RANGER DISTRICT
+    if re.search(r"\bRANGE(LANDS?)?\b|PASTURE|\bGRAZ(E|ED|ING)\b", s):       return "rangeland"
     if re.search(r"LANDSCAPE|STRUCTURAL|RIGHTS|N-PRODUCTION|REGULATORY", s): return "other"
     return ""  # caller sets a default (federal for FACTS, ag for PUR commodity sites)
 
