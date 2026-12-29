@@ -93,4 +93,6 @@ test('map wires an off-by-default lazy work-order layer and does not pin CELLS_K
   const layerCall = html.match(/reg\(CaltransWorkOrders\.LAYER_LABEL[\s\S]{0,180}/);
   assert.ok(layerCall, 'work-order layer is registered');
   assert.match(layerCall[0], /,\s*false\)/);
+  assert.match(html, /layer==='caltrans'/);
+  assert.match(html, /fitCaltransPreview/);
 });
