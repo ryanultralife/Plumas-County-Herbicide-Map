@@ -4,7 +4,7 @@ PORTAL: CT DEEP GovQA FOIA portal, https://deepct.govqa.us/WEBAPP/_rs/
 CHANNEL: CT DEEP GovQA portal. The December 27, 2026 automatic reply says FOIA requests are submitted through GovQA.
 TRACKER ROW: ct-deep-farm-use-2020-present
 PREPARED: 2026-12-29
-WHY A PORTAL TEXT: the 2013-2019 farm-use request is awaiting a GovQA filing. The drafted 2020-present portal request, ct-deep-pesticide-program-records, asks for statewide pesticide use, sales or reporting records, including annual reports by commercial applicators, government agencies and right-of-way or non-agricultural users. It does not name private (farm) applicator restricted-use reports. This text asks only for those farm totals from 2020 to the present.
+WHY A PORTAL TEXT: the 2013-2019 farm-use request is awaiting a GovQA filing. The drafted 2020-present portal request, ct-deep-pesticide-program-records, asks for statewide pesticide use, sales or reporting records, including annual reports by commercial applicators, government agencies and right-of-way or non-agricultural users. It does not name private (farm) applicator restricted-use reports. This text asks only for private (farm) applicator restricted-use totals from 2020 to the present, and does not ask for supervisory certification holders' annual use summaries, which fall under the drafted 2020-present program request.
 SOURCE: CT DEEP instructions, "Downloading pesticide use summaries and restricted use reports", say private applicator holders are required to report their restricted-use pesticide usage on an annual basis, and supervisory certification holders are required to report their total pesticide usage on an annual basis. The public reports are individual uploaded documents, not county-by-chemical totals.
 
 --- portal text ---
@@ -13,7 +13,7 @@ Hello,
 
 I run spraymapca.org, a free public map of reported herbicide and pesticide spraying.
 
-Under the Connecticut Freedom of Information Act (Conn. Gen. Stat. § 1-200 et seq.), please send yearly totals, from January 1, 2020 to the present, of the pounds (or gallons, with product name and EPA registration number) that private (farm) applicators reported using, from the private applicator restricted-use reports, and any yearly totals from supervisory certification holders' annual use summaries.
+Under the Connecticut Freedom of Information Act (Conn. Gen. Stat. § 1-200 et seq.), please send yearly totals, from January 1, 2020 to the present, of the pounds (or gallons, with product name and EPA registration number) that private (farm) applicators reported using, from the private applicator restricted-use reports only.
 
 Please give the totals by county and chemical if you have them. If county totals are not kept, statewide totals by chemical are fine, or whatever aggregated form exists. I don't need anyone's name or address.
 
