@@ -1,0 +1,32 @@
+{
+  "2022": {
+    "pur_rows_with_permit": 31933,
+    "exact_matches": 23892,
+    "linked": 21956,
+    "skipped": {
+      "far_from_reported_section": 1921,
+      "grower_id_other_year": 15
+    },
+    "linked_fields": 397,
+    "not_exact_matches": {
+      "permit_not_in_field_layer_for_year": 4136,
+      "permit_year_match_only_one_site_in_layer_site_id_differs": 2963,
+      "permit_year_match_site_not_resolved": 942
+    }
+  },
+  "2024": {
+    "pur_rows_with_permit": 36661,
+    "exact_matches": 28378,
+    "linked": 24649,
+    "skipped": {
+      "far_from_reported_section": 3725,
+      "grower_id_other_year": 4
+    },
+    "linked_fields": 412,
+    "not_exact_matches": {
+      "permit_not_in_field_layer_for_year": 5696,
+      "permit_year_match_only_one_site_in_layer_site_id_differs": 2326,
+      "permit_year_match_site_not_resolved": 261
+    }
+  }
+}
