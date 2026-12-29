@@ -28,6 +28,7 @@
 <script src="js/partners.js"></script>
 <script src="js/fee-pins.js"></script>
 <script src="js/planned-use.js"></script>
+<script src="js/caltrans-work-orders.js"></script>
 <style>html,body{height:100%;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
 #nav{position:fixed;top:0;left:0;right:0;height:46px;background:#2E5E3A;z-index:2000;display:flex;align-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 #nav button{flex:1;height:46px;border:0;background:transparent;color:#cfe3d2;font:bold 10px Arial;padding:0 1px;line-height:1.1}
@@ -78,6 +79,7 @@ td:first-child,th:first-child{text-align:left}tr.tot td{font-weight:bold;backgro
 .legend i{width:14px;height:14px;display:inline-block;margin-right:6px;border:1px solid #555;vertical-align:middle}
 .legend .ring{width:12px;height:12px;border-radius:50%;background:#fd8d3c;display:inline-block;vertical-align:middle}
 .plannedpin-wrap{background:transparent;border:0}
+.caltranspin-wrap{background:transparent;border:0}
 .note{font-size:12px;color:#888;margin-top:6px}.datedbanner{background:#fff7e6;border:1px solid #ffd591;border-left:4px solid #fd8d3c;border-radius:8px;padding:10px 12px;margin-bottom:14px;font-size:13px;color:#5c3b00;line-height:1.45}#rawview{position:fixed;top:82px;left:0;right:0;bottom:0;overflow:auto;background:#f4f6f4;display:none;-webkit-overflow-scrolling:touch}.rawctrls{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 8px}.rawctrls input,.rawctrls select,.rawctrls button{font-size:13px;padding:7px 9px;border:1px solid #cfd8cf;border-radius:6px;background:#fff}.rawctrls input{flex:1 1 220px}.rawctrls button{background:#2E5E3A;color:#fff;border-color:#2E5E3A;cursor:pointer;font-weight:bold}.rawtbl{border-collapse:collapse;width:100%;font-size:12px}.rawtbl th,.rawtbl td{border:1px solid #e3e3e3;padding:4px 7px;text-align:left;white-space:nowrap}.rawtbl th{position:sticky;top:0;background:#2E5E3A;color:#fff;cursor:pointer;user-select:none}.rawtbl td{color:#222}.rawtbl tbody tr:nth-child(even){background:#fafbfa}
 #scopebar{position:fixed;top:46px;left:0;right:0;height:auto;min-height:36px;flex-wrap:wrap;background:#eef3ee;border-bottom:1px solid #cdd8cd;z-index:1900;display:flex;align-items:center;gap:8px;padding:4px 10px;font:13px Arial;box-shadow:0 1px 3px rgba(0,0,0,.12)}
 #scopebar .sl{color:#1d3f27;font-weight:bold;flex:0 0 auto}
@@ -1568,6 +1570,17 @@ function buildMap(){
     var plannedG=reg(PlannedUse.LAYER_LABEL, function(g){ PlannedUse.fill(g, map); }, true);
     plannedG._keep=true;
   }
+  /* Caltrans IMMS work orders for Stanislaus SR-99 (District 10) and San Diego and Imperial
+     (District 11), 2020-2026. These are crew activity records, not confirmed applications with
+     measured amounts, and they are never added to map totals. Square DOM markers, never a second
+     canvas, so spray-dot and planned-use clicks keep working. Off by default and loaded only when
+     the layer is turned on. Co-located orders share a marker; low zoom groups nearby orders.
+     The layer is marked _keep so pan/zoom rebuilds of the spray dots leave it alone.
+     Data: data/caltrans/work_orders.geojson. If that file is missing the map still runs. */
+  if(window.CaltransWorkOrders){
+    var caltransG=reg(CaltransWorkOrders.LAYER_LABEL, function(g){ CaltransWorkOrders.fill(g, map); }, false);
+    caltransG._keep=true;
+  }
   /* County layer: every California county shaded by how many of its records have no map point, so use that the
      dot map cannot place still shows. A click on a county (where no dot is hit) opens a panel with the county's
      sources, row counts, date ranges and amounts in the units each source reports. Amounts are never converted
@@ -1803,7 +1816,7 @@ function buildMap(){
   var lg=L.control({position:'bottomright'});lg.onAdd=function(){var d=L.DomUtil.create('div','legend');
     var body;
       var rows=CLASS_ORDER.concat(['unknown']).map(function(cl){return '<span class="ring" style="background:'+CLASS_COLORS[cl]+';border:0"></span> '+clsLabel(cl)+(cl==='unknown'?' <span style="color:#888">(record omits the product)</span>':'');}).join('<br>');
-      body='<span style="color:#888">Dots colored by dominant class; ◉ layers isolate one.</span><br>'+rows+(window.FeePins?'<br>'+FeePins.swatch(16)+' <b>Agency that asked for a fee</b> <span style="font-size:11px;color:#666">(its records aren&rsquo;t on the map; the pin marks its home town, not a spray site)</span>':'')+(window.PlannedUse?'<br>'+PlannedUse.swatch(14)+' <b>Planned use</b> <span style="font-size:11px;color:#666">(timber harvest plans and forest improvement plans; not confirmed applications, and not counted in the map totals)</span>':'')+'<br><span style="font-size:11px;color:#666"><b>Dot size = pounds applied</b> · ▦ total-intensity &amp; ▣ source layers optional · CA 2020&ndash;2026<br><b>Type</b> (above the map) filters aerial, ground, fumigation, or other. Not reported means the aerial/ground field was blank, including USFS activities. With a type selected, dot size is that type\'s pounds.<br>Dots mark the ~1 sq-mi survey section, not the exact field.</span><br><span class="ring" style="background:transparent;border:2px dashed #555;box-sizing:border-box"></span> <b>Dashed hollow ring = location approximate</b> <span style="font-size:11px;color:#666">(roadside work placed at the midpoint of a stretch of road, not at a spot)</span>';
+      body='<span style="color:#888">Dots colored by dominant class; ◉ layers isolate one.</span><br>'+rows+(window.FeePins?'<br>'+FeePins.swatch(16)+' <b>Agency that asked for a fee</b> <span style="font-size:11px;color:#666">(its records aren&rsquo;t on the map; the pin marks its home town, not a spray site)</span>':'')+(window.PlannedUse?'<br>'+PlannedUse.swatch(14)+' <b>Planned use</b> <span style="font-size:11px;color:#666">(timber harvest plans and forest improvement plans; not confirmed applications, and not counted in the map totals)</span>':'')+(window.CaltransWorkOrders?'<br>'+CaltransWorkOrders.swatch(14)+' <b>Caltrans work orders</b> <span style="font-size:11px;color:#666">(crew activity in Stanislaus, San Diego and Imperial, 2020&ndash;2026; not confirmed applications with measured amounts, and not counted in the map totals. Dashed squares are low-confidence placements; gray slashed squares are no-spray comments)</span>':'')+'<br><span style="font-size:11px;color:#666"><b>Dot size = pounds applied</b> · ▦ total-intensity &amp; ▣ source layers optional · CA 2020&ndash;2026<br><b>Type</b> (above the map) filters aerial, ground, fumigation, or other. Not reported means the aerial/ground field was blank, including USFS activities. With a type selected, dot size is that type\'s pounds.<br>Dots mark the ~1 sq-mi survey section, not the exact field.</span><br><span class="ring" style="background:transparent;border:2px dashed #555;box-sizing:border-box"></span> <b>Dashed hollow ring = location approximate</b> <span style="font-size:11px;color:#666">(roadside work placed at the midpoint of a stretch of road, not at a spot)</span>';
     /* Rolled up by default: only the title shows; click it to expand/collapse the key so
        it stays out of the way of the map when not in use. */
     d.innerHTML='<div class="lgh"><b>Map key</b> <span class="lgcar">▸</span></div><div class="lgbody" style="display:none;margin-top:6px">'+body+'</div>';
