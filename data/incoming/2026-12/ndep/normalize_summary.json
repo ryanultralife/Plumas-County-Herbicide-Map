@@ -1,18 +1,25 @@
 {
-  "release": "NDEP 2026-12-17 reply: PGP.xlsx (Tahoe-area Pesticide General Permits)",
-  "source_sha256": "5b2166853d1e1a51296f649a8ce25f32190c178f5a224da4e5b90b8211aef7f4",
-  "report_print_date": "2026-12-16",
-  "rows": 4,
-  "possible_ca_overlap": 1,
-  "nv_only_out_of_scope": 3,
-  "mappable_rows": 0,
-  "chemical_or_application_rows": 0,
-  "onbase_retrieved": false,
-  "onbase_portal": "https://ndep-onbase.nv.gov/",
-  "onbase_document_type": "NDEP - BWPC - Pesticide General Permit",
-  "withheld_fields": [
-    "PERMIT WRITER (staff names)",
-    "workbook author metadata (creator/lastModifiedBy)"
-  ],
-  "loaded": false
+  "tracker_id": "ndep",
+  "files_catalogued": 43,
+  "pages": 310,
+  "annual_product_lines_transcribed": 187,
+  "annual_summaries": 17,
+  "staging_source_id": 176,
+  "staging_source_key": "nv_ndep_pgp_annual_use_summaries",
+  "staged_rows": 1115,
+  "log_rows": 1098,
+  "mapped_log_rows": 1093,
+  "log_rows_by_year": {
+    "2019": 70,
+    "2021": 261,
+    "2022": 159,
+    "2023": 89,
+    "2024": 40,
+    "2025": 479
+  },
+  "nevada_page_changed": true,
+  "nevada_state_local_records": 2690,
+  "monitoring_statements": 1,
+  "missing_undated_pgp93_best_practices_plan": true,
+  "loaded_to_staging": true
 }
