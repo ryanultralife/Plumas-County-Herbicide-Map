@@ -57,6 +57,11 @@ Requester mailing address or phone, if a portal asks, is supplied separately: re
 | 45-us-ferc-ca-hydro-vegetation-herbicide.txt | Federal Energy Regulatory Commission (FERC) | us-ferc-ca-hydro-vegetation-herbicide | Unsent Gmail draft r4116641004135260454 |
 | 46-ca-cpuc-utility-vegetation-herbicide-widening.txt | California Public Utilities Commission (CPUC), Public Records | ca-cpuc-utility-vegetation-herbicide | Unsent Gmail draft r9169820425466833459 (in-thread reply) |
 | 47-ca-oeis-utility-vegetation-herbicide-widening.txt | Office of Energy Infrastructure Safety (OEIS), Public Records | ca-oeis-utility-vegetation-herbicide | Unsent Gmail draft r4502804877473911773 (in-thread reply) |
+| 48-ca-kern-county-public-works-portal.txt | Kern County Public Works, Roads | ca-kern-county-public-works-herbicide | Portal text: https://kerncountyca.nextrequest.com/ |
+| 49-ca-fresno-county-public-works-portal.txt | Fresno County Department of Public Works and Planning | ca-fresno-county-public-works-herbicide | Portal text: https://fresnocountyca.nextrequest.com/ |
+| 50-in-oisc-pesticide-records-portal.txt | Office of Indiana State Chemist | in-oisc-pesticide-records | Portal text: https://purdue.ca1.qualtrics.com/jfe/form/SV_1N5olJnvTFbn662 |
+| 51-in-indot-roadside-portal.txt | Indiana Department of Transportation (INDOT) | in-indot-roadside | Portal text: https://in.accessgov.com/indot-apra |
+| 52-in-bloomington-city-herbicide.txt | City of Bloomington (IN) | in-bloomington-city-herbicide | Portal text: https://bloomingtonin.nextrequest.com/ |
 
 ## Combined offices and coverage
 
@@ -83,3 +88,7 @@ Requester mailing address or phone, if a portal asks, is supplied separately: re
 ## FERC fees
 
 Under 18 CFR 388.109(b)(2)(iii), requesters in the all-other category receive the first two hours of search time and the first 100 pages free of charge. FERC's fee page says that if a request does not state a maximum amount, FERC assumes willingness to pay up to $25, so the letter states a maximum of $0. Under 18 CFR 388.108(a)(5), a request is generally not deemed received while a fee-waiver issue is unresolved unless the requester agrees to pay some fees. The waiver request is retained because 18 CFR 388.109(c)(4) requires it to accompany the initial request.
+
+## Priority items added 2026-12-29
+
+Kern County Public Works and Fresno County Public Works were moved here from the second December 29 area-gap batch. The Office of Indiana State Chemist, INDOT and City of Bloomington portal texts were moved here from earlier outbox folders, and those earlier copies are marked SUPERSEDED. Kern County Agricultural Commissioner and Fresno County Agricultural Commissioner were already in the table above, so no second row was added. These seven are listed here so the sending run picks them up first.
