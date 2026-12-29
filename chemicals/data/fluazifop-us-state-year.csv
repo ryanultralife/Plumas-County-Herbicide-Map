@@ -1,0 +1,169 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Fluazifop,Alabama,2013,60,89,9
+Fluazifop,Alabama,2016,116,192,24
+Fluazifop,Arizona,2013,738,763,1
+Fluazifop,Arizona,2014,96,96,0
+Fluazifop,Arizona,2015,358,358,0
+Fluazifop,Arizona,2016,410,410,0
+Fluazifop,Arizona,2017,298,298,0
+Fluazifop,Arizona,2018,375,375,0
+Fluazifop,California,2013,17171,17171,0
+Fluazifop,California,2014,12463,12463,0
+Fluazifop,California,2015,12196,12196,0
+Fluazifop,California,2016,11955,11955,0
+Fluazifop,California,2017,13616,13616,0
+Fluazifop,California,2018,13391,13391,0
+Fluazifop,Colorado,2013,280,643,1
+Fluazifop,Colorado,2014,135,236,13
+Fluazifop,Colorado,2015,0,1273,26
+Fluazifop,Colorado,2016,0,106,19
+Fluazifop,Colorado,2017,0,65,19
+Fluazifop,Colorado,2018,62,67,0
+Fluazifop,Connecticut,2014,3,3,0
+Fluazifop,Connecticut,2015,0,0,0
+Fluazifop,Delaware,2013,0,2296,3
+Fluazifop,Florida,2013,0,40,12
+Fluazifop,Florida,2014,1864,2548,16
+Fluazifop,Florida,2015,356,480,21
+Fluazifop,Florida,2016,0,82,12
+Fluazifop,Florida,2017,577,799,21
+Fluazifop,Georgia,2013,0,108,23
+Fluazifop,Georgia,2014,590,590,0
+Fluazifop,Georgia,2016,0,306,23
+Fluazifop,Idaho,2013,533,533,0
+Fluazifop,Idaho,2014,6,493,9
+Fluazifop,Idaho,2015,9,520,9
+Fluazifop,Illinois,2013,11437,22851,69
+Fluazifop,Illinois,2014,41972,47069,24
+Fluazifop,Illinois,2015,32483,48058,56
+Fluazifop,Illinois,2016,24769,27615,12
+Fluazifop,Illinois,2017,16512,23395,33
+Fluazifop,Illinois,2018,61371,70919,24
+Fluazifop,Indiana,2013,8598,10591,24
+Fluazifop,Indiana,2014,4663,18577,61
+Fluazifop,Indiana,2015,6499,13603,49
+Fluazifop,Indiana,2016,19736,36898,58
+Fluazifop,Indiana,2017,3104,9950,71
+Fluazifop,Indiana,2018,10550,15309,37
+Fluazifop,Iowa,2013,23395,28375,22
+Fluazifop,Iowa,2014,29172,31676,11
+Fluazifop,Iowa,2015,47757,49557,11
+Fluazifop,Iowa,2016,40789,43528,11
+Fluazifop,Iowa,2017,37878,41715,21
+Fluazifop,Iowa,2018,52028,61851,22
+Fluazifop,Kansas,2013,2462,11059,94
+Fluazifop,Kansas,2014,0,12662,105
+Fluazifop,Kansas,2015,0,22003,105
+Fluazifop,Kansas,2016,0,28365,105
+Fluazifop,Kansas,2017,0,17422,105
+Fluazifop,Kansas,2018,998,14764,93
+Fluazifop,Kentucky,2013,176,2847,69
+Fluazifop,Kentucky,2014,211,3889,83
+Fluazifop,Kentucky,2015,0,3900,26
+Fluazifop,Kentucky,2016,0,1142,62
+Fluazifop,Kentucky,2017,356,5051,84
+Fluazifop,Kentucky,2018,0,7053,26
+Fluazifop,Maryland,2013,3124,6472,11
+Fluazifop,Maryland,2014,0,65,7
+Fluazifop,Massachusetts,2013,14,14,0
+Fluazifop,Massachusetts,2014,19,19,0
+Fluazifop,Massachusetts,2015,2,2,0
+Fluazifop,Michigan,2013,24,3435,54
+Fluazifop,Michigan,2014,5966,14951,20
+Fluazifop,Michigan,2015,7077,12134,50
+Fluazifop,Michigan,2016,1048,13378,68
+Fluazifop,Michigan,2017,3,3893,62
+Fluazifop,Michigan,2018,7608,13124,21
+Fluazifop,Minnesota,2013,17989,18277,18
+Fluazifop,Minnesota,2014,18456,19155,6
+Fluazifop,Minnesota,2015,23905,31927,41
+Fluazifop,Minnesota,2016,41224,41938,18
+Fluazifop,Minnesota,2017,20913,24275,30
+Fluazifop,Minnesota,2018,42640,50760,28
+Fluazifop,Missouri,2013,1769,14611,88
+Fluazifop,Missouri,2014,4677,12475,70
+Fluazifop,Missouri,2015,1466,15984,94
+Fluazifop,Missouri,2016,0,13102,87
+Fluazifop,Missouri,2017,2099,13504,81
+Fluazifop,Missouri,2018,857,18656,90
+Fluazifop,Nebraska,2013,5671,12451,59
+Fluazifop,Nebraska,2014,14311,17450,41
+Fluazifop,Nebraska,2015,19455,32348,34
+Fluazifop,Nebraska,2016,15127,49438,51
+Fluazifop,Nebraska,2017,19583,24200,39
+Fluazifop,Nebraska,2018,10823,33420,67
+Fluazifop,Nevada,2013,165,165,0
+Fluazifop,Nevada,2014,124,124,0
+Fluazifop,Nevada,2015,0,0,0
+Fluazifop,Nevada,2016,0,0,0
+Fluazifop,Nevada,2017,0,0,0
+Fluazifop,Nevada,2018,0,0,0
+Fluazifop,New Jersey,2014,7,7,0
+Fluazifop,New Jersey,2015,1,1,0
+Fluazifop,New Mexico,2013,39,39,0
+Fluazifop,New Mexico,2016,5,5,0
+Fluazifop,New York,2013,306,340,13
+Fluazifop,New York,2014,779,779,0
+Fluazifop,New York,2015,498,504,4
+Fluazifop,North Carolina,2013,117,133,11
+Fluazifop,North Carolina,2018,390,508,13
+Fluazifop,North Dakota,2013,15,8204,40
+Fluazifop,North Dakota,2014,609,4527,33
+Fluazifop,North Dakota,2015,0,25244,47
+Fluazifop,North Dakota,2016,1114,23610,40
+Fluazifop,North Dakota,2017,0,18056,47
+Fluazifop,North Dakota,2018,2963,16557,34
+Fluazifop,Ohio,2013,0,6263,70
+Fluazifop,Ohio,2014,0,19640,70
+Fluazifop,Ohio,2015,0,14336,70
+Fluazifop,Ohio,2016,0,21419,70
+Fluazifop,Ohio,2017,0,12027,70
+Fluazifop,Ohio,2018,6553,29478,67
+Fluazifop,Oklahoma,2013,15,567,40
+Fluazifop,Oklahoma,2014,0,727,44
+Fluazifop,Oklahoma,2015,0,1388,44
+Fluazifop,Oklahoma,2016,0,2099,44
+Fluazifop,Oklahoma,2017,0,1659,44
+Fluazifop,Oklahoma,2018,58,1728,38
+Fluazifop,Oregon,2013,815,1450,21
+Fluazifop,Oregon,2014,758,808,13
+Fluazifop,Oregon,2015,167,795,17
+Fluazifop,Oregon,2016,2239,2239,0
+Fluazifop,Oregon,2017,268,1075,1
+Fluazifop,Pennsylvania,2013,0,1487,7
+Fluazifop,Pennsylvania,2014,4,4,0
+Fluazifop,Pennsylvania,2015,1,1,0
+Fluazifop,South Carolina,2013,27,27,0
+Fluazifop,South Carolina,2014,4428,5940,15
+Fluazifop,South Dakota,2013,1518,3471,32
+Fluazifop,South Dakota,2014,1188,4266,38
+Fluazifop,South Dakota,2015,9231,30266,50
+Fluazifop,South Dakota,2016,3668,12767,33
+Fluazifop,South Dakota,2017,13358,19877,30
+Fluazifop,South Dakota,2018,11733,20153,29
+Fluazifop,Tennessee,2013,121,184,17
+Fluazifop,Tennessee,2014,1,73,17
+Fluazifop,Texas,2013,1738,6414,67
+Fluazifop,Texas,2014,0,299,71
+Fluazifop,Texas,2015,0,513,71
+Fluazifop,Texas,2016,451,1467,107
+Fluazifop,Texas,2017,0,451,71
+Fluazifop,Texas,2018,14,436,42
+Fluazifop,Vermont,2013,8,8,0
+Fluazifop,Virginia,2014,45,204,42
+Fluazifop,Virginia,2018,127,127,0
+Fluazifop,Washington,2013,2218,2312,0
+Fluazifop,Washington,2014,2060,2172,0
+Fluazifop,Washington,2015,3065,3440,0
+Fluazifop,Washington,2016,4915,7082,1
+Fluazifop,Washington,2017,2781,4004,0
+Fluazifop,Washington,2018,2282,2558,0
+Fluazifop,West Virginia,2014,8,8,0
+Fluazifop,Wisconsin,2013,2468,6989,17
+Fluazifop,Wisconsin,2014,425,5048,35
+Fluazifop,Wisconsin,2015,54,7927,62
+Fluazifop,Wisconsin,2016,3175,13967,50
+Fluazifop,Wisconsin,2017,0,4396,70
+Fluazifop,Wisconsin,2018,190,11241,28
+Fluazifop,Wyoming,2014,26,26,0
+Fluazifop,Wyoming,2015,1500,1500,0

@@ -1,0 +1,134 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Pyriproxyfen,Alabama,2014,215,456,14
+Pyriproxyfen,Alabama,2017,0,865,30
+Pyriproxyfen,Arizona,2013,591,636,0
+Pyriproxyfen,Arizona,2014,843,918,0
+Pyriproxyfen,Arizona,2015,553,724,0
+Pyriproxyfen,Arizona,2016,715,733,0
+Pyriproxyfen,Arizona,2017,2143,2143,0
+Pyriproxyfen,Arizona,2018,743,743,0
+Pyriproxyfen,California,2013,18361,18361,0
+Pyriproxyfen,California,2014,18179,18179,0
+Pyriproxyfen,California,2015,21954,21954,0
+Pyriproxyfen,California,2016,17351,17351,0
+Pyriproxyfen,California,2017,15614,15614,0
+Pyriproxyfen,California,2018,21598,21598,0
+Pyriproxyfen,Connecticut,2016,14,14,0
+Pyriproxyfen,Connecticut,2017,0,54,8
+Pyriproxyfen,Connecticut,2018,87,83,0
+Pyriproxyfen,Delaware,2017,0,0,0
+Pyriproxyfen,Florida,2013,1614,2165,22
+Pyriproxyfen,Florida,2014,1475,1646,1
+Pyriproxyfen,Florida,2015,1178,1330,22
+Pyriproxyfen,Florida,2016,1426,1947,25
+Pyriproxyfen,Florida,2017,4209,6323,22
+Pyriproxyfen,Florida,2018,2767,3274,21
+Pyriproxyfen,Georgia,2013,288,2932,10
+Pyriproxyfen,Georgia,2014,644,737,30
+Pyriproxyfen,Georgia,2016,2528,4789,36
+Pyriproxyfen,Georgia,2017,16985,17103,12
+Pyriproxyfen,Georgia,2018,6262,43350,27
+Pyriproxyfen,Idaho,2013,74,74,0
+Pyriproxyfen,Idaho,2014,21,21,0
+Pyriproxyfen,Idaho,2015,14,15,0
+Pyriproxyfen,Idaho,2016,1,2,1
+Pyriproxyfen,Idaho,2017,9,9,0
+Pyriproxyfen,Idaho,2018,3,3,0
+Pyriproxyfen,Illinois,2014,77,165,24
+Pyriproxyfen,Illinois,2015,0,49,89
+Pyriproxyfen,Indiana,2014,93,159,25
+Pyriproxyfen,Indiana,2015,0,35,66
+Pyriproxyfen,Kentucky,2013,2,2,0
+Pyriproxyfen,Kentucky,2014,10,12,0
+Pyriproxyfen,Kentucky,2015,3,5,9
+Pyriproxyfen,Kentucky,2018,4,4,0
+Pyriproxyfen,Maryland,2013,1,1,0
+Pyriproxyfen,Maryland,2014,3,3,0
+Pyriproxyfen,Maryland,2015,2,2,0
+Pyriproxyfen,Maryland,2016,28,28,0
+Pyriproxyfen,Maryland,2017,99,99,0
+Pyriproxyfen,Maryland,2018,77,77,0
+Pyriproxyfen,Massachusetts,2016,25,25,0
+Pyriproxyfen,Massachusetts,2017,0,101,13
+Pyriproxyfen,Massachusetts,2018,163,157,0
+Pyriproxyfen,Missouri,2014,32,59,9
+Pyriproxyfen,Missouri,2015,0,17,47
+Pyriproxyfen,Nevada,2013,6,6,0
+Pyriproxyfen,Nevada,2014,1,1,0
+Pyriproxyfen,Nevada,2015,1,1,0
+Pyriproxyfen,Nevada,2016,0,0,0
+Pyriproxyfen,Nevada,2017,1,1,0
+Pyriproxyfen,Nevada,2018,0,0,0
+Pyriproxyfen,New Hampshire,2016,10,10,0
+Pyriproxyfen,New Hampshire,2017,0,39,10
+Pyriproxyfen,New Hampshire,2018,63,60,0
+Pyriproxyfen,New Jersey,2016,13,13,0
+Pyriproxyfen,New Jersey,2017,185,256,0
+Pyriproxyfen,New Jersey,2018,11,11,0
+Pyriproxyfen,New Mexico,2013,15,15,0
+Pyriproxyfen,New Mexico,2014,26,26,0
+Pyriproxyfen,New Mexico,2015,28,28,0
+Pyriproxyfen,New Mexico,2016,38,38,0
+Pyriproxyfen,New Mexico,2017,88,88,0
+Pyriproxyfen,New Mexico,2018,30,30,0
+Pyriproxyfen,New York,2014,180,194,14
+Pyriproxyfen,New York,2016,280,347,26
+Pyriproxyfen,New York,2017,10,1295,45
+Pyriproxyfen,New York,2018,162,1983,46
+Pyriproxyfen,North Carolina,2013,19,20,19
+Pyriproxyfen,North Carolina,2014,0,181,15
+Pyriproxyfen,North Carolina,2015,0,136,15
+Pyriproxyfen,North Carolina,2016,10,17,8
+Pyriproxyfen,North Carolina,2018,217,235,8
+Pyriproxyfen,North Dakota,2014,0,119,12
+Pyriproxyfen,Ohio,2013,67,99,35
+Pyriproxyfen,Ohio,2014,160,282,29
+Pyriproxyfen,Ohio,2015,42,76,48
+Pyriproxyfen,Ohio,2018,23,23,0
+Pyriproxyfen,Oregon,2013,1671,2214,0
+Pyriproxyfen,Oregon,2014,1800,1954,0
+Pyriproxyfen,Oregon,2015,1706,1841,0
+Pyriproxyfen,Oregon,2016,1609,1617,1
+Pyriproxyfen,Oregon,2017,1706,1706,0
+Pyriproxyfen,Oregon,2018,1382,1495,5
+Pyriproxyfen,Pennsylvania,2013,0,52,19
+Pyriproxyfen,Pennsylvania,2014,0,53,19
+Pyriproxyfen,Pennsylvania,2015,0,32,19
+Pyriproxyfen,Pennsylvania,2016,13,138,39
+Pyriproxyfen,Pennsylvania,2017,261,401,40
+Pyriproxyfen,Pennsylvania,2018,1445,1617,41
+Pyriproxyfen,Rhode Island,2016,1,1,0
+Pyriproxyfen,Rhode Island,2017,0,6,5
+Pyriproxyfen,Rhode Island,2018,9,9,0
+Pyriproxyfen,South Carolina,2013,6,6,0
+Pyriproxyfen,South Carolina,2014,15,15,0
+Pyriproxyfen,South Carolina,2016,4,4,0
+Pyriproxyfen,South Carolina,2017,0,410,14
+Pyriproxyfen,South Carolina,2018,7,2300,8
+Pyriproxyfen,South Dakota,2014,87,225,15
+Pyriproxyfen,Tennessee,2013,0,0,0
+Pyriproxyfen,Tennessee,2014,29,27,0
+Pyriproxyfen,Tennessee,2015,8,8,0
+Pyriproxyfen,Tennessee,2018,10,10,0
+Pyriproxyfen,Texas,2013,227,227,0
+Pyriproxyfen,Vermont,2016,7,7,0
+Pyriproxyfen,Vermont,2017,0,64,14
+Pyriproxyfen,Vermont,2018,103,99,0
+Pyriproxyfen,Virginia,2013,6,6,0
+Pyriproxyfen,Virginia,2014,19,17,0
+Pyriproxyfen,Virginia,2015,11,11,0
+Pyriproxyfen,Virginia,2016,422,422,0
+Pyriproxyfen,Virginia,2017,693,801,21
+Pyriproxyfen,Virginia,2018,599,599,0
+Pyriproxyfen,Washington,2013,4947,5161,1
+Pyriproxyfen,Washington,2014,2159,2862,6
+Pyriproxyfen,Washington,2015,4143,6172,4
+Pyriproxyfen,Washington,2016,2774,3152,4
+Pyriproxyfen,Washington,2017,1707,2179,19
+Pyriproxyfen,Washington,2018,2638,3578,6
+Pyriproxyfen,West Virginia,2013,21,76,14
+Pyriproxyfen,West Virginia,2014,49,193,14
+Pyriproxyfen,West Virginia,2015,39,136,14
+Pyriproxyfen,West Virginia,2016,47,47,0
+Pyriproxyfen,West Virginia,2017,142,142,0
+Pyriproxyfen,West Virginia,2018,168,168,0

@@ -1,0 +1,156 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Dimethenamid-P,Alameda,2020,2,0.2
+Dimethenamid-P,Alameda,2021,3,4.0
+Dimethenamid-P,Alameda,2022,2,5.9
+Dimethenamid-P,Butte,2020,1,0.6
+Dimethenamid-P,Butte,2021,3,73.5
+Dimethenamid-P,Butte,2022,3,27.3
+Dimethenamid-P,Butte,2024,1,0.0
+Dimethenamid-P,Butte,2025,2,6.0
+Dimethenamid-P,Contra Costa,2020,3,0.7
+Dimethenamid-P,Contra Costa,2021,9,90.7
+Dimethenamid-P,Contra Costa,2022,7,10.7
+Dimethenamid-P,Contra Costa,2024,2,66.2
+Dimethenamid-P,Contra Costa,2025,1,6.0
+Dimethenamid-P,El Dorado,2022,1,1.2
+Dimethenamid-P,Fresno,2020,85,5118
+Dimethenamid-P,Fresno,2021,72,3592
+Dimethenamid-P,Fresno,2022,64,3767
+Dimethenamid-P,Fresno,2023,43,3205
+Dimethenamid-P,Fresno,2024,43,3380
+Dimethenamid-P,Fresno,2025,47,3264
+Dimethenamid-P,Glenn,2020,1,14.3
+Dimethenamid-P,Imperial,2020,51,2640
+Dimethenamid-P,Imperial,2021,27,1061
+Dimethenamid-P,Imperial,2022,2,60.0
+Dimethenamid-P,Imperial,2023,4,193
+Dimethenamid-P,Imperial,2024,4,89.8
+Dimethenamid-P,Imperial,2025,2,45.3
+Dimethenamid-P,Kern,2020,67,2403
+Dimethenamid-P,Kern,2021,77,3375
+Dimethenamid-P,Kern,2022,88,3673
+Dimethenamid-P,Kern,2023,45,1654
+Dimethenamid-P,Kern,2024,50,1174
+Dimethenamid-P,Kern,2025,165,8051
+Dimethenamid-P,Kings,2020,11,673
+Dimethenamid-P,Kings,2021,12,1208
+Dimethenamid-P,Kings,2022,14,1023
+Dimethenamid-P,Kings,2023,8,1036
+Dimethenamid-P,Kings,2024,1,82.6
+Dimethenamid-P,Kings,2025,43,2425
+Dimethenamid-P,Lassen,2020,1,54.0
+Dimethenamid-P,Lassen,2022,1,66.0
+Dimethenamid-P,Lassen,2023,3,172
+Dimethenamid-P,Lassen,2024,2,166
+Dimethenamid-P,Lassen,2025,1,22.1
+Dimethenamid-P,Los Angeles,2020,29,73.0
+Dimethenamid-P,Los Angeles,2021,47,666
+Dimethenamid-P,Los Angeles,2022,53,573
+Dimethenamid-P,Los Angeles,2023,6,68.9
+Dimethenamid-P,Los Angeles,2025,17,426
+Dimethenamid-P,Madera,2021,2,11.2
+Dimethenamid-P,Merced,2021,1,21.4
+Dimethenamid-P,Merced,2022,2,69.9
+Dimethenamid-P,Merced,2024,5,169
+Dimethenamid-P,Merced,2025,2,50.5
+Dimethenamid-P,Modoc,2020,14,553
+Dimethenamid-P,Modoc,2021,19,612
+Dimethenamid-P,Modoc,2022,18,788
+Dimethenamid-P,Modoc,2023,34,1275
+Dimethenamid-P,Modoc,2024,19,596
+Dimethenamid-P,Modoc,2025,18,669
+Dimethenamid-P,Monterey,2020,29,297
+Dimethenamid-P,Monterey,2021,37,367
+Dimethenamid-P,Monterey,2022,61,605
+Dimethenamid-P,Monterey,2023,27,302
+Dimethenamid-P,Monterey,2024,45,320
+Dimethenamid-P,Monterey,2025,11,165
+Dimethenamid-P,Orange,2020,30,33.9
+Dimethenamid-P,Orange,2021,34,21.3
+Dimethenamid-P,Orange,2022,17,15.9
+Dimethenamid-P,Orange,2025,2,5.5
+Dimethenamid-P,Placer,2020,2,2.8
+Dimethenamid-P,Placer,2025,5,91.9
+Dimethenamid-P,Riverside,2020,80,587
+Dimethenamid-P,Riverside,2021,93,1270
+Dimethenamid-P,Riverside,2022,86,1267
+Dimethenamid-P,Riverside,2023,55,1092
+Dimethenamid-P,Riverside,2024,38,1578
+Dimethenamid-P,Riverside,2025,56,2079
+Dimethenamid-P,Sacramento,2020,23,320
+Dimethenamid-P,Sacramento,2021,14,218
+Dimethenamid-P,Sacramento,2022,18,311
+Dimethenamid-P,Sacramento,2024,7,121
+Dimethenamid-P,San Bernardino,2020,1,0.4
+Dimethenamid-P,San Bernardino,2021,2,0.6
+Dimethenamid-P,San Diego,2020,230,357
+Dimethenamid-P,San Diego,2021,245,328
+Dimethenamid-P,San Diego,2022,174,242
+Dimethenamid-P,San Diego,2023,7,3.7
+Dimethenamid-P,San Diego,2024,3,3.5
+Dimethenamid-P,San Diego,2025,8,170
+Dimethenamid-P,San Joaquin,2020,25,963
+Dimethenamid-P,San Joaquin,2021,19,447
+Dimethenamid-P,San Joaquin,2022,20,418
+Dimethenamid-P,San Joaquin,2023,12,524
+Dimethenamid-P,San Joaquin,2024,28,1114
+Dimethenamid-P,San Joaquin,2025,23,696
+Dimethenamid-P,San Luis Obispo,2020,4,344
+Dimethenamid-P,San Luis Obispo,2021,5,300
+Dimethenamid-P,San Luis Obispo,2022,15,488
+Dimethenamid-P,San Luis Obispo,2023,2,9.9
+Dimethenamid-P,San Luis Obispo,2024,6,155
+Dimethenamid-P,San Luis Obispo,2025,1,6.6
+Dimethenamid-P,San Mateo,2020,5,4.6
+Dimethenamid-P,San Mateo,2021,1,2.3
+Dimethenamid-P,San Mateo,2022,2,0.7
+Dimethenamid-P,Santa Barbara,2020,15,381
+Dimethenamid-P,Santa Barbara,2021,25,701
+Dimethenamid-P,Santa Barbara,2022,1,0.0
+Dimethenamid-P,Santa Barbara,2024,5,343
+Dimethenamid-P,Santa Barbara,2025,8,342
+Dimethenamid-P,Santa Clara,2020,15,25.9
+Dimethenamid-P,Santa Clara,2021,15,17.8
+Dimethenamid-P,Santa Clara,2022,6,11.1
+Dimethenamid-P,Santa Clara,2024,1,30.0
+Dimethenamid-P,Santa Clara,2025,2,118
+Dimethenamid-P,Santa Cruz,2020,1,0.1
+Dimethenamid-P,Santa Cruz,2021,12,8.0
+Dimethenamid-P,Shasta,2020,2,96.0
+Dimethenamid-P,Shasta,2021,7,293
+Dimethenamid-P,Shasta,2022,3,90.0
+Dimethenamid-P,Shasta,2023,3,129
+Dimethenamid-P,Shasta,2024,4,145
+Dimethenamid-P,Shasta,2025,2,95.3
+Dimethenamid-P,Siskiyou,2020,10,157
+Dimethenamid-P,Siskiyou,2021,11,123
+Dimethenamid-P,Siskiyou,2022,13,441
+Dimethenamid-P,Siskiyou,2023,11,349
+Dimethenamid-P,Siskiyou,2024,11,152
+Dimethenamid-P,Siskiyou,2025,18,875
+Dimethenamid-P,Solano,2020,5,56.1
+Dimethenamid-P,Solano,2021,4,30.3
+Dimethenamid-P,Sonoma,2025,1,5.4
+Dimethenamid-P,Stanislaus,2020,12,44.7
+Dimethenamid-P,Stanislaus,2021,12,12.6
+Dimethenamid-P,Stanislaus,2022,14,78.2
+Dimethenamid-P,Stanislaus,2024,1,42.9
+Dimethenamid-P,Stanislaus,2025,27,251
+Dimethenamid-P,Tulare,2020,91,42.3
+Dimethenamid-P,Tulare,2021,118,76.2
+Dimethenamid-P,Tulare,2022,84,121
+Dimethenamid-P,Tulare,2023,5,63.5
+Dimethenamid-P,Tulare,2024,2,1.8
+Dimethenamid-P,Tulare,2025,28,6403
+Dimethenamid-P,Ventura,2020,23,24.8
+Dimethenamid-P,Ventura,2021,16,27.7
+Dimethenamid-P,Ventura,2022,30,95.9
+Dimethenamid-P,Ventura,2023,10,115
+Dimethenamid-P,Ventura,2024,4,52.1
+Dimethenamid-P,Ventura,2025,1,5.4
+Dimethenamid-P,Yolo,2020,13,32.0
+Dimethenamid-P,Yolo,2021,22,117
+Dimethenamid-P,Yolo,2022,12,7.5
+Dimethenamid-P,Yolo,2023,11,33.7
+Dimethenamid-P,Yolo,2024,1,1.5
+Dimethenamid-P,Yolo,2025,17,146

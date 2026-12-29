@@ -1,0 +1,134 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Naled,Butte,2020,3,7812
+Naled,Butte,2021,4,11719
+Naled,Butte,2022,4,11068
+Naled,Butte,2023,3,10417
+Naled,Butte,2024,2,9488
+Naled,Butte,2025,3,5859
+Naled,Colusa,2022,4,1107
+Naled,Colusa,2023,3,1505
+Naled,Colusa,2024,2,1624
+Naled,Colusa,2025,2,1721
+Naled,Contra Costa,2020,1,4.0
+Naled,Fresno,2020,136,13310
+Naled,Fresno,2021,130,9387
+Naled,Fresno,2022,136,14900
+Naled,Fresno,2023,89,10232
+Naled,Fresno,2024,98,8516
+Naled,Fresno,2025,23,2819
+Naled,Glenn,2021,6,435
+Naled,Glenn,2022,4,257
+Naled,Glenn,2024,4,216
+Naled,Imperial,2020,40,2354
+Naled,Imperial,2021,57,2855
+Naled,Imperial,2022,44,2640
+Naled,Imperial,2023,45,3042
+Naled,Imperial,2024,39,1848
+Naled,Imperial,2025,38,1995
+Naled,Kern,2022,1,30.2
+Naled,Kern,2023,8,1636
+Naled,Kern,2024,27,6677
+Naled,Kings,2020,355,75896
+Naled,Kings,2021,298,80479
+Naled,Kings,2022,280,71333
+Naled,Kings,2023,237,68892
+Naled,Kings,2024,458,121742
+Naled,Kings,2025,357,98708
+Naled,Madera,2022,1,2.9
+Naled,Merced,2020,30,991
+Naled,Merced,2021,63,2705
+Naled,Merced,2022,113,6163
+Naled,Merced,2023,99,11688
+Naled,Merced,2024,23,983
+Naled,Merced,2025,20,10736
+Naled,Monterey,2020,1128,23866
+Naled,Monterey,2021,1188,21442
+Naled,Monterey,2022,1405,24114
+Naled,Monterey,2023,1035,15392
+Naled,Monterey,2024,1353,22456
+Naled,Monterey,2025,1952,34393
+Naled,Orange,2020,12,7.1
+Naled,Orange,2021,12,10.1
+Naled,Orange,2022,11,5.0
+Naled,Orange,2023,12,5.5
+Naled,Orange,2024,12,5.1
+Naled,Orange,2025,10,13.5
+Naled,Placer,2020,3,1874
+Naled,Placer,2022,3,5602
+Naled,Placer,2023,3,6460
+Naled,Placer,2025,4,6554
+Naled,Riverside,2021,11,42.9
+Naled,Riverside,2023,1,1.3
+Naled,Riverside,2024,9,5.5
+Naled,Riverside,2025,13,11.0
+Naled,Sacramento,2020,3,4691
+Naled,Sacramento,2022,9,5729
+Naled,Sacramento,2023,3,1748
+Naled,Sacramento,2025,3,2108
+Naled,San Benito,2020,54,316
+Naled,San Benito,2021,44,298
+Naled,San Benito,2022,4,61.6
+Naled,San Benito,2023,7,23.0
+Naled,San Benito,2024,9,37.3
+Naled,San Diego,2021,1,0.1
+Naled,San Diego,2024,8,4.4
+Naled,San Diego,2025,11,8.3
+Naled,San Joaquin,2020,23,634
+Naled,San Joaquin,2021,15,689
+Naled,San Joaquin,2022,5,10986
+Naled,San Joaquin,2023,6,15249
+Naled,San Joaquin,2024,1,15.1
+Naled,San Joaquin,2025,9,8208
+Naled,San Luis Obispo,2020,187,4706
+Naled,San Luis Obispo,2021,315,5568
+Naled,San Luis Obispo,2022,524,9054
+Naled,San Luis Obispo,2023,161,3425
+Naled,San Luis Obispo,2024,122,2594
+Naled,San Luis Obispo,2025,382,6199
+Naled,San Mateo,2025,5,106
+Naled,Santa Barbara,2020,1419,15747
+Naled,Santa Barbara,2021,1218,18462
+Naled,Santa Barbara,2022,1041,21426
+Naled,Santa Barbara,2023,472,10422
+Naled,Santa Barbara,2024,466,10191
+Naled,Santa Barbara,2025,1219,19766
+Naled,Santa Clara,2020,2,23.2
+Naled,Santa Cruz,2020,39,959
+Naled,Santa Cruz,2021,30,695
+Naled,Santa Cruz,2022,41,823
+Naled,Santa Cruz,2023,41,887
+Naled,Santa Cruz,2024,30,503
+Naled,Santa Cruz,2025,46,1145
+Naled,Stanislaus,2020,84,13910
+Naled,Stanislaus,2021,141,8937
+Naled,Stanislaus,2022,12,1914
+Naled,Stanislaus,2023,7,10246
+Naled,Stanislaus,2024,6,489
+Naled,Stanislaus,2025,13,1095
+Naled,Sutter,2020,6,9751
+Naled,Sutter,2021,11,11065
+Naled,Sutter,2022,5,6650
+Naled,Sutter,2023,6,10766
+Naled,Sutter,2024,4,10300
+Naled,Sutter,2025,4,10567
+Naled,Tulare,2020,13,533
+Naled,Tulare,2021,15,752
+Naled,Tulare,2022,20,1379
+Naled,Tulare,2023,7,12579
+Naled,Tulare,2024,2,404
+Naled,Tulare,2025,4,737
+Naled,Ventura,2020,1463,17130
+Naled,Ventura,2021,510,9942
+Naled,Ventura,2022,394,8997
+Naled,Ventura,2023,183,6506
+Naled,Ventura,2024,463,15990
+Naled,Ventura,2025,520,16575
+Naled,Yolo,2022,4,13006
+Naled,Yolo,2023,4,21084
+Naled,Yolo,2025,2,9185
+Naled,Yuba,2020,2,8392
+Naled,Yuba,2021,3,8667
+Naled,Yuba,2022,3,8686
+Naled,Yuba,2023,5,10683
+Naled,Yuba,2024,2,10350
+Naled,Yuba,2025,2,10420

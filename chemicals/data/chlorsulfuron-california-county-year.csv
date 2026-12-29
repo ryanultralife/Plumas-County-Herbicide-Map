@@ -1,0 +1,339 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Chlorsulfuron,Alameda,2020,25,39.8
+Chlorsulfuron,Alameda,2021,25,27.4
+Chlorsulfuron,Alameda,2022,17,17.0
+Chlorsulfuron,Alameda,2023,7,2.4
+Chlorsulfuron,Alpine,2020,4,0.4
+Chlorsulfuron,Alpine,2021,1,0.0
+Chlorsulfuron,Alpine,2022,3,1.7
+Chlorsulfuron,Alpine,2024,3,1.2
+Chlorsulfuron,Alpine,2025,2,1.9
+Chlorsulfuron,Amador,2020,24,17.0
+Chlorsulfuron,Amador,2021,8,6.9
+Chlorsulfuron,Amador,2022,10,14.1
+Chlorsulfuron,Amador,2023,9,11.6
+Chlorsulfuron,Amador,2024,7,5.4
+Chlorsulfuron,Amador,2025,6,6.0
+Chlorsulfuron,Butte,2020,15,13.7
+Chlorsulfuron,Butte,2021,16,11.8
+Chlorsulfuron,Butte,2022,13,7.3
+Chlorsulfuron,Butte,2023,22,11.6
+Chlorsulfuron,Butte,2024,15,7.0
+Chlorsulfuron,Butte,2025,14,4.0
+Chlorsulfuron,Calaveras,2020,20,17.5
+Chlorsulfuron,Calaveras,2021,21,11.4
+Chlorsulfuron,Calaveras,2022,28,41.7
+Chlorsulfuron,Calaveras,2023,14,23.3
+Chlorsulfuron,Calaveras,2024,19,38.5
+Chlorsulfuron,Calaveras,2025,20,17.5
+Chlorsulfuron,Colusa,2020,5,4.6
+Chlorsulfuron,Colusa,2021,6,44.4
+Chlorsulfuron,Colusa,2022,5,6.6
+Chlorsulfuron,Colusa,2023,4,3.7
+Chlorsulfuron,Colusa,2024,5,4.3
+Chlorsulfuron,Colusa,2025,4,6.1
+Chlorsulfuron,Contra Costa,2020,39,55.7
+Chlorsulfuron,Contra Costa,2021,29,56.9
+Chlorsulfuron,Contra Costa,2022,17,38.3
+Chlorsulfuron,Contra Costa,2023,15,34.5
+Chlorsulfuron,Contra Costa,2024,11,22.8
+Chlorsulfuron,Contra Costa,2025,17,39.4
+Chlorsulfuron,Del Norte,2020,1,5.3
+Chlorsulfuron,Del Norte,2022,1,4.7
+Chlorsulfuron,Del Norte,2023,1,3.8
+Chlorsulfuron,Del Norte,2024,1,2.8
+Chlorsulfuron,Del Norte,2025,1,3.8
+Chlorsulfuron,El Dorado,2020,16,19.1
+Chlorsulfuron,El Dorado,2021,9,7.7
+Chlorsulfuron,El Dorado,2022,20,26.8
+Chlorsulfuron,El Dorado,2023,21,32.8
+Chlorsulfuron,El Dorado,2024,25,32.9
+Chlorsulfuron,El Dorado,2025,21,24.1
+Chlorsulfuron,Fresno,2020,12,122
+Chlorsulfuron,Fresno,2021,17,21.4
+Chlorsulfuron,Fresno,2022,25,31.1
+Chlorsulfuron,Fresno,2023,20,39.7
+Chlorsulfuron,Fresno,2024,27,86.6
+Chlorsulfuron,Fresno,2025,31,51.4
+Chlorsulfuron,Glenn,2020,1,0.2
+Chlorsulfuron,Glenn,2021,2,1.1
+Chlorsulfuron,Glenn,2022,9,2.1
+Chlorsulfuron,Glenn,2023,3,0.5
+Chlorsulfuron,Glenn,2024,3,1.5
+Chlorsulfuron,Glenn,2025,2,0.1
+Chlorsulfuron,Humboldt,2020,5,3.0
+Chlorsulfuron,Humboldt,2021,1,0.3
+Chlorsulfuron,Humboldt,2022,1,3.1
+Chlorsulfuron,Humboldt,2023,2,1.2
+Chlorsulfuron,Humboldt,2024,3,2.6
+Chlorsulfuron,Humboldt,2025,4,2.2
+Chlorsulfuron,Imperial,2021,6,107
+Chlorsulfuron,Imperial,2022,6,82.9
+Chlorsulfuron,Imperial,2023,1,1.9
+Chlorsulfuron,Imperial,2024,5,26.3
+Chlorsulfuron,Imperial,2025,3,65.4
+Chlorsulfuron,Inyo,2020,15,32.5
+Chlorsulfuron,Inyo,2021,13,25.7
+Chlorsulfuron,Inyo,2022,19,22.4
+Chlorsulfuron,Inyo,2023,16,11.1
+Chlorsulfuron,Inyo,2024,12,15.7
+Chlorsulfuron,Inyo,2025,16,33.2
+Chlorsulfuron,Kern,2020,23,170
+Chlorsulfuron,Kern,2021,23,159
+Chlorsulfuron,Kern,2022,25,794
+Chlorsulfuron,Kern,2023,36,437
+Chlorsulfuron,Kern,2024,47,570
+Chlorsulfuron,Kern,2025,30,295
+Chlorsulfuron,Kings,2020,5,17.4
+Chlorsulfuron,Kings,2021,3,3.3
+Chlorsulfuron,Kings,2022,6,20.0
+Chlorsulfuron,Kings,2023,11,57.2
+Chlorsulfuron,Kings,2024,14,142
+Chlorsulfuron,Kings,2025,10,15.7
+Chlorsulfuron,Lake,2020,27,65.4
+Chlorsulfuron,Lake,2021,25,31.0
+Chlorsulfuron,Lake,2022,25,17.4
+Chlorsulfuron,Lake,2023,27,201
+Chlorsulfuron,Lake,2024,17,502
+Chlorsulfuron,Lake,2025,19,651
+Chlorsulfuron,Lassen,2020,15,11.9
+Chlorsulfuron,Lassen,2021,10,15.3
+Chlorsulfuron,Lassen,2022,18,22.0
+Chlorsulfuron,Lassen,2023,16,18.0
+Chlorsulfuron,Lassen,2024,9,36.6
+Chlorsulfuron,Lassen,2025,15,63.4
+Chlorsulfuron,Los Angeles,2020,19,53.3
+Chlorsulfuron,Los Angeles,2021,17,53.9
+Chlorsulfuron,Los Angeles,2022,23,94.8
+Chlorsulfuron,Los Angeles,2023,19,258
+Chlorsulfuron,Los Angeles,2024,13,173
+Chlorsulfuron,Los Angeles,2025,32,451
+Chlorsulfuron,Madera,2020,2,13.0
+Chlorsulfuron,Madera,2021,8,17.9
+Chlorsulfuron,Madera,2022,15,43.9
+Chlorsulfuron,Madera,2023,14,27.7
+Chlorsulfuron,Madera,2024,16,22.6
+Chlorsulfuron,Madera,2025,20,33.3
+Chlorsulfuron,Marin,2020,5,3.5
+Chlorsulfuron,Marin,2021,3,1.7
+Chlorsulfuron,Marin,2022,3,0.2
+Chlorsulfuron,Marin,2023,6,2.7
+Chlorsulfuron,Marin,2024,1,0.1
+Chlorsulfuron,Marin,2025,4,1.7
+Chlorsulfuron,Mariposa,2020,6,71.4
+Chlorsulfuron,Mariposa,2021,7,23.7
+Chlorsulfuron,Mariposa,2022,4,10.1
+Chlorsulfuron,Mariposa,2023,9,10.6
+Chlorsulfuron,Mariposa,2024,10,39.8
+Chlorsulfuron,Mariposa,2025,7,8.4
+Chlorsulfuron,Mendocino,2020,5,2.7
+Chlorsulfuron,Mendocino,2021,3,0.6
+Chlorsulfuron,Mendocino,2022,3,0.6
+Chlorsulfuron,Mendocino,2023,6,2.2
+Chlorsulfuron,Mendocino,2024,4,2.2
+Chlorsulfuron,Mendocino,2025,2,0.5
+Chlorsulfuron,Merced,2020,13,41.0
+Chlorsulfuron,Merced,2021,10,47.7
+Chlorsulfuron,Merced,2022,14,54.3
+Chlorsulfuron,Merced,2023,19,101
+Chlorsulfuron,Merced,2024,19,40.4
+Chlorsulfuron,Merced,2025,18,102
+Chlorsulfuron,Modoc,2020,19,22.9
+Chlorsulfuron,Modoc,2021,26,549
+Chlorsulfuron,Modoc,2022,25,13.5
+Chlorsulfuron,Modoc,2023,22,45.9
+Chlorsulfuron,Modoc,2024,32,112
+Chlorsulfuron,Modoc,2025,33,71.8
+Chlorsulfuron,Mono,2020,1,0.1
+Chlorsulfuron,Mono,2021,2,0.0
+Chlorsulfuron,Mono,2022,7,4.9
+Chlorsulfuron,Mono,2023,3,4.0
+Chlorsulfuron,Mono,2024,1,1.0
+Chlorsulfuron,Mono,2025,5,3.8
+Chlorsulfuron,Monterey,2020,12,29.3
+Chlorsulfuron,Monterey,2021,9,27.1
+Chlorsulfuron,Monterey,2022,11,25.8
+Chlorsulfuron,Monterey,2023,5,11.1
+Chlorsulfuron,Monterey,2024,6,23.2
+Chlorsulfuron,Monterey,2025,8,18.6
+Chlorsulfuron,Napa,2020,6,3.5
+Chlorsulfuron,Napa,2021,7,1.4
+Chlorsulfuron,Napa,2022,4,2.8
+Chlorsulfuron,Napa,2023,6,3.6
+Chlorsulfuron,Napa,2024,1,0.2
+Chlorsulfuron,Napa,2025,4,3.3
+Chlorsulfuron,Nevada,2020,12,3.5
+Chlorsulfuron,Nevada,2021,6,0.9
+Chlorsulfuron,Nevada,2022,5,1.5
+Chlorsulfuron,Nevada,2023,4,1.0
+Chlorsulfuron,Nevada,2024,11,5.7
+Chlorsulfuron,Nevada,2025,8,4.8
+Chlorsulfuron,Orange,2020,29,82.4
+Chlorsulfuron,Orange,2021,20,80.0
+Chlorsulfuron,Orange,2022,30,107
+Chlorsulfuron,Orange,2023,21,91.5
+Chlorsulfuron,Orange,2024,22,107
+Chlorsulfuron,Orange,2025,27,97.8
+Chlorsulfuron,Placer,2020,20,34.7
+Chlorsulfuron,Placer,2021,21,23.3
+Chlorsulfuron,Placer,2022,18,17.4
+Chlorsulfuron,Placer,2023,19,15.3
+Chlorsulfuron,Placer,2024,16,11.3
+Chlorsulfuron,Placer,2025,15,16.9
+Chlorsulfuron,Plumas,2020,9,5.6
+Chlorsulfuron,Plumas,2021,5,0.6
+Chlorsulfuron,Plumas,2022,6,8.2
+Chlorsulfuron,Plumas,2023,5,4.5
+Chlorsulfuron,Plumas,2024,6,2.1
+Chlorsulfuron,Riverside,2020,37,75.9
+Chlorsulfuron,Riverside,2021,12,82.1
+Chlorsulfuron,Riverside,2022,10,51.0
+Chlorsulfuron,Riverside,2023,18,53.4
+Chlorsulfuron,Riverside,2024,15,68.1
+Chlorsulfuron,Riverside,2025,16,28.5
+Chlorsulfuron,Sacramento,2020,41,358
+Chlorsulfuron,Sacramento,2021,29,35.4
+Chlorsulfuron,Sacramento,2022,46,51.6
+Chlorsulfuron,Sacramento,2023,41,42.7
+Chlorsulfuron,Sacramento,2024,30,41.1
+Chlorsulfuron,Sacramento,2025,41,57.7
+Chlorsulfuron,San Benito,2020,10,2.6
+Chlorsulfuron,San Benito,2021,5,2.3
+Chlorsulfuron,San Benito,2022,4,3.9
+Chlorsulfuron,San Benito,2023,6,2.4
+Chlorsulfuron,San Benito,2024,7,4.3
+Chlorsulfuron,San Benito,2025,8,4.6
+Chlorsulfuron,San Bernardino,2020,9,25.6
+Chlorsulfuron,San Bernardino,2021,17,59.1
+Chlorsulfuron,San Bernardino,2022,17,65.6
+Chlorsulfuron,San Bernardino,2023,15,15.1
+Chlorsulfuron,San Bernardino,2024,27,72.5
+Chlorsulfuron,San Bernardino,2025,20,160
+Chlorsulfuron,San Diego,2020,17,7.6
+Chlorsulfuron,San Diego,2021,18,227
+Chlorsulfuron,San Diego,2022,24,63.1
+Chlorsulfuron,San Diego,2023,21,58.0
+Chlorsulfuron,San Diego,2024,24,157
+Chlorsulfuron,San Diego,2025,25,67.2
+Chlorsulfuron,San Francisco,2020,1,0.7
+Chlorsulfuron,San Francisco,2021,1,0.9
+Chlorsulfuron,San Francisco,2022,2,1.4
+Chlorsulfuron,San Francisco,2023,3,0.5
+Chlorsulfuron,San Francisco,2024,3,1.2
+Chlorsulfuron,San Francisco,2025,1,0.0
+Chlorsulfuron,San Joaquin,2020,27,29.8
+Chlorsulfuron,San Joaquin,2021,21,82.8
+Chlorsulfuron,San Joaquin,2022,14,27.1
+Chlorsulfuron,San Joaquin,2023,17,42.2
+Chlorsulfuron,San Joaquin,2024,12,60.5
+Chlorsulfuron,San Joaquin,2025,11,22.6
+Chlorsulfuron,San Luis Obispo,2020,69,103
+Chlorsulfuron,San Luis Obispo,2021,62,37.2
+Chlorsulfuron,San Luis Obispo,2022,27,39.5
+Chlorsulfuron,San Luis Obispo,2023,19,59.6
+Chlorsulfuron,San Luis Obispo,2024,43,78.9
+Chlorsulfuron,San Luis Obispo,2025,27,65.1
+Chlorsulfuron,San Mateo,2020,8,1.9
+Chlorsulfuron,San Mateo,2021,6,7.8
+Chlorsulfuron,San Mateo,2022,5,5.4
+Chlorsulfuron,San Mateo,2023,8,7.9
+Chlorsulfuron,San Mateo,2024,5,3.0
+Chlorsulfuron,San Mateo,2025,4,10.3
+Chlorsulfuron,Santa Barbara,2020,28,22.4
+Chlorsulfuron,Santa Barbara,2021,24,41.9
+Chlorsulfuron,Santa Barbara,2022,21,32.4
+Chlorsulfuron,Santa Barbara,2023,21,16.2
+Chlorsulfuron,Santa Barbara,2024,17,9.9
+Chlorsulfuron,Santa Barbara,2025,14,3.2
+Chlorsulfuron,Santa Clara,2020,17,14.1
+Chlorsulfuron,Santa Clara,2021,10,7.0
+Chlorsulfuron,Santa Clara,2022,10,6.7
+Chlorsulfuron,Santa Clara,2023,11,11.1
+Chlorsulfuron,Santa Clara,2024,11,12.5
+Chlorsulfuron,Santa Clara,2025,12,21.3
+Chlorsulfuron,Santa Cruz,2020,1,0.0
+Chlorsulfuron,Santa Cruz,2021,2,1.0
+Chlorsulfuron,Santa Cruz,2022,2,0.6
+Chlorsulfuron,Santa Cruz,2023,2,0.0
+Chlorsulfuron,Santa Cruz,2024,4,1.8
+Chlorsulfuron,Santa Cruz,2025,2,0.1
+Chlorsulfuron,Shasta,2020,38,51.6
+Chlorsulfuron,Shasta,2021,47,67.4
+Chlorsulfuron,Shasta,2022,33,68.9
+Chlorsulfuron,Shasta,2023,32,58.1
+Chlorsulfuron,Shasta,2024,16,22.4
+Chlorsulfuron,Shasta,2025,21,20.7
+Chlorsulfuron,Sierra,2020,1,0.0
+Chlorsulfuron,Sierra,2022,1,0.0
+Chlorsulfuron,Sierra,2023,5,17.3
+Chlorsulfuron,Sierra,2024,6,6.0
+Chlorsulfuron,Sierra,2025,4,9.8
+Chlorsulfuron,Siskiyou,2020,12,16.5
+Chlorsulfuron,Siskiyou,2021,21,25.6
+Chlorsulfuron,Siskiyou,2022,7,1.6
+Chlorsulfuron,Siskiyou,2023,8,37.1
+Chlorsulfuron,Siskiyou,2024,2,2.7
+Chlorsulfuron,Siskiyou,2025,15,2.2
+Chlorsulfuron,Solano,2020,32,68.0
+Chlorsulfuron,Solano,2021,20,32.2
+Chlorsulfuron,Solano,2022,22,26.3
+Chlorsulfuron,Solano,2023,22,15.1
+Chlorsulfuron,Solano,2024,9,15.5
+Chlorsulfuron,Solano,2025,21,35.9
+Chlorsulfuron,Sonoma,2020,10,9.9
+Chlorsulfuron,Sonoma,2021,5,4.3
+Chlorsulfuron,Sonoma,2022,10,7.7
+Chlorsulfuron,Sonoma,2023,7,9.7
+Chlorsulfuron,Sonoma,2024,5,5.3
+Chlorsulfuron,Sonoma,2025,6,15.4
+Chlorsulfuron,Stanislaus,2020,6,16.3
+Chlorsulfuron,Stanislaus,2021,11,29.1
+Chlorsulfuron,Stanislaus,2022,10,32.7
+Chlorsulfuron,Stanislaus,2023,14,22.7
+Chlorsulfuron,Stanislaus,2024,14,17.5
+Chlorsulfuron,Sutter,2020,11,43.8
+Chlorsulfuron,Sutter,2021,9,83.6
+Chlorsulfuron,Sutter,2022,10,8.4
+Chlorsulfuron,Sutter,2023,9,4.9
+Chlorsulfuron,Sutter,2024,7,4.9
+Chlorsulfuron,Sutter,2025,10,2.5
+Chlorsulfuron,Tehama,2020,12,11.3
+Chlorsulfuron,Tehama,2021,10,27.1
+Chlorsulfuron,Tehama,2022,12,6.9
+Chlorsulfuron,Tehama,2023,16,8.4
+Chlorsulfuron,Tehama,2024,13,10.8
+Chlorsulfuron,Tehama,2025,12,2.1
+Chlorsulfuron,Trinity,2020,1,0.1
+Chlorsulfuron,Trinity,2022,2,1.5
+Chlorsulfuron,Trinity,2023,2,0.4
+Chlorsulfuron,Trinity,2024,1,0.3
+Chlorsulfuron,Tulare,2020,10,23.2
+Chlorsulfuron,Tulare,2021,9,41.3
+Chlorsulfuron,Tulare,2022,16,22.2
+Chlorsulfuron,Tulare,2023,12,19.1
+Chlorsulfuron,Tulare,2024,18,50.1
+Chlorsulfuron,Tulare,2025,16,12.9
+Chlorsulfuron,Tuolumne,2020,25,13.9
+Chlorsulfuron,Tuolumne,2021,15,10.3
+Chlorsulfuron,Tuolumne,2022,12,14.7
+Chlorsulfuron,Tuolumne,2023,13,28.4
+Chlorsulfuron,Tuolumne,2024,16,23.0
+Chlorsulfuron,Tuolumne,2025,10,11.9
+Chlorsulfuron,Ventura,2020,8,4.6
+Chlorsulfuron,Ventura,2021,5,1.2
+Chlorsulfuron,Ventura,2022,3,0.1
+Chlorsulfuron,Ventura,2023,5,0.3
+Chlorsulfuron,Ventura,2024,7,0.9
+Chlorsulfuron,Ventura,2025,4,1.1
+Chlorsulfuron,Yolo,2020,38,278
+Chlorsulfuron,Yolo,2021,40,102
+Chlorsulfuron,Yolo,2022,30,57.5
+Chlorsulfuron,Yolo,2023,34,5478
+Chlorsulfuron,Yolo,2024,34,12150
+Chlorsulfuron,Yolo,2025,25,77.4
+Chlorsulfuron,Yuba,2020,7,3.3
+Chlorsulfuron,Yuba,2021,2,0.2
+Chlorsulfuron,Yuba,2022,6,1.0
+Chlorsulfuron,Yuba,2023,6,1.7
+Chlorsulfuron,Yuba,2024,4,0.9
+Chlorsulfuron,Yuba,2025,3,0.7

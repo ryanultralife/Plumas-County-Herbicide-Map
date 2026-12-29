@@ -1,0 +1,315 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Metam,Alameda,2020,17,1498
+Metam,Alameda,2021,23,2218
+Metam,Alameda,2022,18,2330
+Metam,Alameda,2023,18,1125
+Metam,Alpine,2023,1,0.0
+Metam,Alpine,2024,5,80.1
+Metam,Amador,2020,13,321
+Metam,Amador,2021,12,61.8
+Metam,Amador,2022,17,300
+Metam,Amador,2023,15,32.6
+Metam,Amador,2024,17,399
+Metam,Amador,2025,14,190
+Metam,Butte,2020,17,4828
+Metam,Butte,2021,18,2761
+Metam,Butte,2022,16,272
+Metam,Butte,2023,15,1419
+Metam,Butte,2024,14,1374
+Metam,Butte,2025,16,383
+Metam,Calaveras,2020,16,213
+Metam,Calaveras,2021,15,796
+Metam,Calaveras,2022,12,113
+Metam,Calaveras,2023,17,289
+Metam,Calaveras,2024,18,436
+Metam,Calaveras,2025,18,301
+Metam,Colusa,2020,12,798
+Metam,Colusa,2021,12,2388
+Metam,Colusa,2022,3,28.7
+Metam,Colusa,2023,10,282
+Metam,Colusa,2024,12,67.4
+Metam,Colusa,2025,14,73.1
+Metam,Contra Costa,2020,11,514
+Metam,Contra Costa,2021,17,745
+Metam,Contra Costa,2022,17,5026
+Metam,Contra Costa,2023,16,5303
+Metam,Contra Costa,2024,21,1661
+Metam,Contra Costa,2025,18,846
+Metam,Del Norte,2020,53,72758
+Metam,Del Norte,2021,36,61938
+Metam,Del Norte,2022,25,43440
+Metam,Del Norte,2023,50,70722
+Metam,Del Norte,2024,52,68658
+Metam,Del Norte,2025,26,39210
+Metam,El Dorado,2020,12,3116
+Metam,El Dorado,2021,15,4208
+Metam,El Dorado,2022,20,4582
+Metam,El Dorado,2023,19,551
+Metam,El Dorado,2024,14,1442
+Metam,El Dorado,2025,18,262
+Metam,Fresno,2020,410,3088088
+Metam,Fresno,2021,396,2758400
+Metam,Fresno,2022,411,2818033
+Metam,Fresno,2023,398,3220346
+Metam,Fresno,2024,405,3713956
+Metam,Fresno,2025,364,3145091
+Metam,Glenn,2020,8,1694
+Metam,Glenn,2021,18,1852
+Metam,Glenn,2022,15,38.9
+Metam,Glenn,2023,13,597
+Metam,Glenn,2024,12,85.6
+Metam,Glenn,2025,14,129
+Metam,Humboldt,2020,21,4758
+Metam,Humboldt,2021,23,3552
+Metam,Humboldt,2022,15,210
+Metam,Humboldt,2023,13,572
+Metam,Humboldt,2024,13,911
+Metam,Humboldt,2025,16,294
+Metam,Inyo,2025,3,3467
+Metam,Kern,2020,342,3819221
+Metam,Kern,2021,262,3389208
+Metam,Kern,2022,276,3229438
+Metam,Kern,2023,240,2480503
+Metam,Kern,2024,256,2464918
+Metam,Kern,2025,225,2299911
+Metam,Kings,2020,54,435046
+Metam,Kings,2021,52,346867
+Metam,Kings,2022,70,374587
+Metam,Kings,2023,81,603499
+Metam,Kings,2024,59,292188
+Metam,Kings,2025,81,698160
+Metam,Lake,2020,12,216
+Metam,Lake,2021,18,923
+Metam,Lake,2022,13,160
+Metam,Lake,2023,19,846
+Metam,Lake,2024,15,617
+Metam,Lake,2025,16,296
+Metam,Lassen,2020,5,100
+Metam,Lassen,2021,5,40.7
+Metam,Lassen,2022,4,2.4
+Metam,Lassen,2023,5,32.5
+Metam,Lassen,2024,10,222
+Metam,Lassen,2025,9,15.9
+Metam,Los Angeles,2020,30,732683
+Metam,Los Angeles,2021,28,439528
+Metam,Los Angeles,2022,41,570440
+Metam,Los Angeles,2023,32,480765
+Metam,Los Angeles,2024,28,429066
+Metam,Los Angeles,2025,31,227459
+Metam,Madera,2020,27,6323
+Metam,Madera,2021,22,48961
+Metam,Madera,2022,16,4976
+Metam,Madera,2023,25,91077
+Metam,Madera,2024,45,164393
+Metam,Madera,2025,39,145930
+Metam,Marin,2020,12,1421
+Metam,Marin,2021,13,177
+Metam,Marin,2022,13,231
+Metam,Marin,2023,13,1143
+Metam,Marin,2024,14,2913
+Metam,Marin,2025,16,240
+Metam,Mariposa,2020,15,2910
+Metam,Mariposa,2021,12,13.5
+Metam,Mariposa,2022,11,45.5
+Metam,Mariposa,2023,17,135
+Metam,Mariposa,2024,14,389
+Metam,Mariposa,2025,13,98.7
+Metam,Mendocino,2020,16,1134
+Metam,Mendocino,2021,14,76.3
+Metam,Mendocino,2022,14,159
+Metam,Mendocino,2023,19,1000
+Metam,Mendocino,2024,15,723
+Metam,Mendocino,2025,17,302
+Metam,Merced,2020,181,860948
+Metam,Merced,2021,189,903372
+Metam,Merced,2022,128,641788
+Metam,Merced,2023,81,430617
+Metam,Merced,2024,99,466222
+Metam,Merced,2025,69,267992
+Metam,Modoc,2020,4,22553
+Metam,Modoc,2021,3,17102
+Metam,Modoc,2022,4,34014
+Metam,Modoc,2023,5,48807
+Metam,Mono,2025,2,291
+Metam,Monterey,2020,44,190308
+Metam,Monterey,2021,58,207311
+Metam,Monterey,2022,141,396924
+Metam,Monterey,2023,104,326591
+Metam,Monterey,2024,80,187940
+Metam,Monterey,2025,90,279017
+Metam,Napa,2020,9,160
+Metam,Napa,2021,18,1236
+Metam,Napa,2022,14,272
+Metam,Napa,2023,16,595
+Metam,Napa,2024,14,459
+Metam,Napa,2025,17,143
+Metam,Nevada,2020,7,466
+Metam,Nevada,2021,9,536
+Metam,Nevada,2022,12,273
+Metam,Nevada,2023,14,543
+Metam,Nevada,2024,13,499
+Metam,Nevada,2025,16,366
+Metam,Orange,2023,1,18.3
+Metam,Orange,2024,1,43.9
+Metam,Placer,2020,14,1051
+Metam,Placer,2021,16,804
+Metam,Placer,2022,18,714
+Metam,Placer,2023,15,728
+Metam,Placer,2024,13,481
+Metam,Placer,2025,18,602
+Metam,Plumas,2020,9,113
+Metam,Plumas,2021,18,687
+Metam,Plumas,2022,12,42.0
+Metam,Plumas,2023,13,1238
+Metam,Plumas,2024,11,85.8
+Metam,Riverside,2020,157,773864
+Metam,Riverside,2021,125,580427
+Metam,Riverside,2022,113,559592
+Metam,Riverside,2023,81,415737
+Metam,Riverside,2024,64,353181
+Metam,Riverside,2025,133,621422
+Metam,Sacramento,2020,12,25.6
+Metam,Sacramento,2021,10,5.1
+Metam,Sacramento,2022,12,25.6
+Metam,Sacramento,2023,12,12018
+Metam,Sacramento,2024,9,28.5
+Metam,Sacramento,2025,11,14.2
+Metam,San Benito,2020,57,125249
+Metam,San Benito,2021,70,120080
+Metam,San Benito,2022,66,151617
+Metam,San Benito,2023,67,96489
+Metam,San Benito,2024,82,108515
+Metam,San Benito,2025,90,173738
+Metam,San Bernardino,2020,3,133
+Metam,San Bernardino,2021,4,76.8
+Metam,San Bernardino,2022,2,20.6
+Metam,San Bernardino,2023,1,16.1
+Metam,San Diego,2020,29,31098
+Metam,San Diego,2021,27,26644
+Metam,San Diego,2022,36,25878
+Metam,San Diego,2023,50,70399
+Metam,San Diego,2024,47,78270
+Metam,San Diego,2025,43,62604
+Metam,San Francisco,2020,1,4.4
+Metam,San Francisco,2021,6,77.0
+Metam,San Francisco,2022,12,559
+Metam,San Francisco,2023,11,403
+Metam,San Francisco,2024,14,412
+Metam,San Francisco,2025,15,223
+Metam,San Joaquin,2020,87,416409
+Metam,San Joaquin,2021,95,484301
+Metam,San Joaquin,2022,66,262794
+Metam,San Joaquin,2023,61,136970
+Metam,San Joaquin,2024,57,165408
+Metam,San Joaquin,2025,76,176735
+Metam,San Luis Obispo,2020,63,235531
+Metam,San Luis Obispo,2021,64,198965
+Metam,San Luis Obispo,2022,56,247276
+Metam,San Luis Obispo,2023,57,285989
+Metam,San Luis Obispo,2024,64,401920
+Metam,San Luis Obispo,2025,64,365210
+Metam,San Mateo,2020,39,39884
+Metam,San Mateo,2021,42,33186
+Metam,San Mateo,2022,48,36072
+Metam,San Mateo,2023,49,37217
+Metam,San Mateo,2024,48,41734
+Metam,San Mateo,2025,38,26812
+Metam,Santa Barbara,2020,82,762490
+Metam,Santa Barbara,2021,92,745780
+Metam,Santa Barbara,2022,87,728354
+Metam,Santa Barbara,2023,103,873497
+Metam,Santa Barbara,2024,152,1020805
+Metam,Santa Barbara,2025,220,1262585
+Metam,Santa Clara,2020,44,142877
+Metam,Santa Clara,2021,62,169963
+Metam,Santa Clara,2022,59,97126
+Metam,Santa Clara,2023,60,169160
+Metam,Santa Clara,2024,72,202222
+Metam,Santa Clara,2025,51,94446
+Metam,Santa Cruz,2020,15,27701
+Metam,Santa Cruz,2021,18,5870
+Metam,Santa Cruz,2022,21,35273
+Metam,Santa Cruz,2023,29,43728
+Metam,Santa Cruz,2024,21,7289
+Metam,Santa Cruz,2025,20,7385
+Metam,Shasta,2020,9,599
+Metam,Shasta,2021,20,3562
+Metam,Shasta,2022,16,6439
+Metam,Shasta,2023,15,530
+Metam,Shasta,2024,15,1604
+Metam,Shasta,2025,20,204
+Metam,Sierra,2021,4,9.9
+Metam,Sierra,2022,6,8.3
+Metam,Sierra,2023,12,33.1
+Metam,Sierra,2024,8,24.2
+Metam,Sierra,2025,8,47.5
+Metam,Siskiyou,2020,17,76063
+Metam,Siskiyou,2021,3,12737
+Metam,Siskiyou,2022,10,78279
+Metam,Siskiyou,2023,2,22.9
+Metam,Siskiyou,2024,1,12.1
+Metam,Solano,2020,19,24729
+Metam,Solano,2021,37,21709
+Metam,Solano,2022,33,6387
+Metam,Solano,2023,19,45690
+Metam,Solano,2024,17,16984
+Metam,Solano,2025,18,261
+Metam,Sonoma,2020,14,193
+Metam,Sonoma,2021,18,379
+Metam,Sonoma,2022,15,419
+Metam,Sonoma,2023,11,1787
+Metam,Sonoma,2024,14,1410
+Metam,Sonoma,2025,17,582
+Metam,Stanislaus,2020,2471,660659
+Metam,Stanislaus,2021,1006,443412
+Metam,Stanislaus,2022,27,99584
+Metam,Stanislaus,2023,25,19034
+Metam,Stanislaus,2024,25,30877
+Metam,Stanislaus,2025,24,152230
+Metam,Sutter,2020,15,1736
+Metam,Sutter,2021,13,1231
+Metam,Sutter,2022,17,10800
+Metam,Sutter,2023,18,14466
+Metam,Sutter,2024,12,922
+Metam,Sutter,2025,16,114
+Metam,Tehama,2020,9,418
+Metam,Tehama,2021,14,4370
+Metam,Tehama,2022,14,3372
+Metam,Tehama,2023,14,3253
+Metam,Tehama,2024,14,304
+Metam,Tehama,2025,19,217
+Metam,Trinity,2020,2,4.0
+Metam,Trinity,2021,4,148
+Metam,Trinity,2022,3,1.4
+Metam,Trinity,2024,1,38.2
+Metam,Trinity,2025,2,8.8
+Metam,Tulare,2020,34,90317
+Metam,Tulare,2021,30,79229
+Metam,Tulare,2022,33,75177
+Metam,Tulare,2023,31,81961
+Metam,Tulare,2024,29,76632
+Metam,Tulare,2025,28,65000
+Metam,Tuolumne,2020,16,182
+Metam,Tuolumne,2021,15,845
+Metam,Tuolumne,2022,16,873
+Metam,Tuolumne,2023,16,272
+Metam,Tuolumne,2024,19,921
+Metam,Tuolumne,2025,16,448
+Metam,Ventura,2020,78,632908
+Metam,Ventura,2021,102,860550
+Metam,Ventura,2022,132,1062095
+Metam,Ventura,2023,123,1119472
+Metam,Ventura,2024,119,1007626
+Metam,Ventura,2025,185,1418875
+Metam,Yolo,2020,14,2880
+Metam,Yolo,2021,28,89186
+Metam,Yolo,2022,17,5138
+Metam,Yolo,2023,28,190410
+Metam,Yolo,2024,34,159944
+Metam,Yolo,2025,21,49419
+Metam,Yuba,2020,18,3695
+Metam,Yuba,2021,16,960
+Metam,Yuba,2022,18,2954
+Metam,Yuba,2023,16,357
+Metam,Yuba,2024,13,632
+Metam,Yuba,2025,18,144

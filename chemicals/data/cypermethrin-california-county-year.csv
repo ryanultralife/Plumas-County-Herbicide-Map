@@ -1,0 +1,330 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Cypermethrin,Alameda,2020,46,7.6
+Cypermethrin,Alameda,2021,39,2.3
+Cypermethrin,Alameda,2022,54,4.4
+Cypermethrin,Alameda,2023,46,4.5
+Cypermethrin,Alpine,2022,1,0.2
+Cypermethrin,Alpine,2023,2,0.0
+Cypermethrin,Alpine,2024,3,0.0
+Cypermethrin,Amador,2020,6,0.1
+Cypermethrin,Amador,2021,10,1.2
+Cypermethrin,Amador,2022,6,0.6
+Cypermethrin,Amador,2023,3,0.2
+Cypermethrin,Amador,2024,2,0.0
+Cypermethrin,Amador,2025,3,0.0
+Cypermethrin,Butte,2020,182,316
+Cypermethrin,Butte,2021,148,203
+Cypermethrin,Butte,2022,140,150
+Cypermethrin,Butte,2023,142,1448
+Cypermethrin,Butte,2024,143,420
+Cypermethrin,Butte,2025,116,532
+Cypermethrin,Calaveras,2020,7,3.6
+Cypermethrin,Calaveras,2021,7,4.4
+Cypermethrin,Calaveras,2022,9,2.5
+Cypermethrin,Calaveras,2023,2,0.2
+Cypermethrin,Calaveras,2024,2,0.1
+Cypermethrin,Calaveras,2025,3,0.1
+Cypermethrin,Colusa,2020,24,8.0
+Cypermethrin,Colusa,2021,23,5.5
+Cypermethrin,Colusa,2022,3,0.7
+Cypermethrin,Colusa,2023,16,6.5
+Cypermethrin,Colusa,2024,11,1.5
+Cypermethrin,Colusa,2025,10,1.9
+Cypermethrin,Contra Costa,2020,52,28.2
+Cypermethrin,Contra Costa,2021,37,45.6
+Cypermethrin,Contra Costa,2022,35,2.5
+Cypermethrin,Contra Costa,2023,34,10.6
+Cypermethrin,Contra Costa,2024,42,4.5
+Cypermethrin,Contra Costa,2025,36,4.2
+Cypermethrin,Del Norte,2020,2,0.2
+Cypermethrin,Del Norte,2021,2,0.1
+Cypermethrin,Del Norte,2022,1,0.0
+Cypermethrin,El Dorado,2020,89,249
+Cypermethrin,El Dorado,2021,102,250
+Cypermethrin,El Dorado,2022,88,72.8
+Cypermethrin,El Dorado,2023,52,7.3
+Cypermethrin,El Dorado,2024,67,59.0
+Cypermethrin,El Dorado,2025,47,7.4
+Cypermethrin,Fresno,2020,564,3231
+Cypermethrin,Fresno,2021,470,1552
+Cypermethrin,Fresno,2022,463,1414
+Cypermethrin,Fresno,2023,486,1507
+Cypermethrin,Fresno,2024,447,1655
+Cypermethrin,Fresno,2025,443,1337
+Cypermethrin,Glenn,2020,61,46.9
+Cypermethrin,Glenn,2021,66,55.2
+Cypermethrin,Glenn,2022,64,43.3
+Cypermethrin,Glenn,2023,63,68.9
+Cypermethrin,Glenn,2024,60,192
+Cypermethrin,Glenn,2025,50,40.4
+Cypermethrin,Humboldt,2020,21,7.8
+Cypermethrin,Humboldt,2021,24,7.1
+Cypermethrin,Humboldt,2022,16,8.6
+Cypermethrin,Humboldt,2023,10,4.6
+Cypermethrin,Humboldt,2024,7,5.8
+Cypermethrin,Humboldt,2025,10,7.3
+Cypermethrin,Imperial,2020,98,1488
+Cypermethrin,Imperial,2021,109,1134
+Cypermethrin,Imperial,2022,73,905
+Cypermethrin,Imperial,2023,81,853
+Cypermethrin,Imperial,2024,67,763
+Cypermethrin,Imperial,2025,69,687
+Cypermethrin,Inyo,2020,14,23.5
+Cypermethrin,Inyo,2021,10,46.8
+Cypermethrin,Inyo,2022,6,26.6
+Cypermethrin,Inyo,2023,6,25.9
+Cypermethrin,Inyo,2024,12,48.0
+Cypermethrin,Inyo,2025,8,75.0
+Cypermethrin,Kern,2020,406,8911
+Cypermethrin,Kern,2021,398,1762
+Cypermethrin,Kern,2022,417,2085
+Cypermethrin,Kern,2023,417,2134
+Cypermethrin,Kern,2024,409,1773
+Cypermethrin,Kern,2025,388,2002
+Cypermethrin,Kings,2020,189,694
+Cypermethrin,Kings,2021,183,706
+Cypermethrin,Kings,2022,180,604
+Cypermethrin,Kings,2023,166,585
+Cypermethrin,Kings,2024,159,602
+Cypermethrin,Kings,2025,162,978
+Cypermethrin,Lake,2020,102,869
+Cypermethrin,Lake,2021,101,1043
+Cypermethrin,Lake,2022,86,1085
+Cypermethrin,Lake,2023,77,1002
+Cypermethrin,Lake,2024,75,265
+Cypermethrin,Lake,2025,62,214
+Cypermethrin,Lassen,2020,17,2.0
+Cypermethrin,Lassen,2021,11,1.1
+Cypermethrin,Lassen,2022,11,9.5
+Cypermethrin,Lassen,2023,9,1.8
+Cypermethrin,Lassen,2024,8,2.0
+Cypermethrin,Lassen,2025,7,3.0
+Cypermethrin,Los Angeles,2020,575,1107
+Cypermethrin,Los Angeles,2021,523,1226
+Cypermethrin,Los Angeles,2022,457,910
+Cypermethrin,Los Angeles,2023,440,831
+Cypermethrin,Los Angeles,2024,352,600
+Cypermethrin,Los Angeles,2025,302,578
+Cypermethrin,Madera,2020,175,507
+Cypermethrin,Madera,2021,174,268
+Cypermethrin,Madera,2022,185,267
+Cypermethrin,Madera,2023,177,164
+Cypermethrin,Madera,2024,194,139
+Cypermethrin,Madera,2025,165,152
+Cypermethrin,Marin,2020,17,10.9
+Cypermethrin,Marin,2021,13,3.6
+Cypermethrin,Marin,2022,10,0.8
+Cypermethrin,Marin,2023,9,0.2
+Cypermethrin,Marin,2024,9,0.4
+Cypermethrin,Marin,2025,6,0.6
+Cypermethrin,Mariposa,2020,35,22.4
+Cypermethrin,Mariposa,2021,38,19.9
+Cypermethrin,Mariposa,2022,34,18.0
+Cypermethrin,Mariposa,2023,18,10.2
+Cypermethrin,Mariposa,2024,18,11.0
+Cypermethrin,Mariposa,2025,28,14.9
+Cypermethrin,Mendocino,2020,91,95.0
+Cypermethrin,Mendocino,2021,93,86.2
+Cypermethrin,Mendocino,2022,80,52.6
+Cypermethrin,Mendocino,2023,68,46.7
+Cypermethrin,Mendocino,2024,57,35.2
+Cypermethrin,Mendocino,2025,49,37.5
+Cypermethrin,Merced,2020,154,401
+Cypermethrin,Merced,2021,116,287
+Cypermethrin,Merced,2022,130,418
+Cypermethrin,Merced,2023,113,531
+Cypermethrin,Merced,2024,121,418
+Cypermethrin,Merced,2025,132,415
+Cypermethrin,Modoc,2020,7,0.2
+Cypermethrin,Modoc,2021,1,0.0
+Cypermethrin,Modoc,2022,2,0.1
+Cypermethrin,Modoc,2023,7,0.3
+Cypermethrin,Modoc,2024,8,0.5
+Cypermethrin,Modoc,2025,6,0.8
+Cypermethrin,Mono,2020,12,6.0
+Cypermethrin,Mono,2021,12,25.3
+Cypermethrin,Mono,2022,3,3.1
+Cypermethrin,Mono,2023,5,0.6
+Cypermethrin,Mono,2024,7,0.8
+Cypermethrin,Mono,2025,2,2.4
+Cypermethrin,Monterey,2020,774,724
+Cypermethrin,Monterey,2021,704,662
+Cypermethrin,Monterey,2022,552,686
+Cypermethrin,Monterey,2023,651,826
+Cypermethrin,Monterey,2024,663,854
+Cypermethrin,Monterey,2025,559,543
+Cypermethrin,Napa,2020,40,117
+Cypermethrin,Napa,2021,24,7.2
+Cypermethrin,Napa,2022,21,6.0
+Cypermethrin,Napa,2023,12,1.7
+Cypermethrin,Napa,2024,10,1.5
+Cypermethrin,Napa,2025,3,0.1
+Cypermethrin,Nevada,2020,30,24.8
+Cypermethrin,Nevada,2021,43,31.5
+Cypermethrin,Nevada,2022,53,11.5
+Cypermethrin,Nevada,2023,41,6.4
+Cypermethrin,Nevada,2024,32,6.4
+Cypermethrin,Nevada,2025,32,3.1
+Cypermethrin,Orange,2020,142,403
+Cypermethrin,Orange,2021,132,582
+Cypermethrin,Orange,2022,130,232
+Cypermethrin,Orange,2023,98,57.4
+Cypermethrin,Orange,2024,102,108
+Cypermethrin,Orange,2025,69,51.4
+Cypermethrin,Placer,2020,125,934
+Cypermethrin,Placer,2021,99,1456
+Cypermethrin,Placer,2022,118,1075
+Cypermethrin,Placer,2023,116,216
+Cypermethrin,Placer,2024,101,144
+Cypermethrin,Placer,2025,44,98.8
+Cypermethrin,Plumas,2020,14,20.9
+Cypermethrin,Plumas,2021,11,2.9
+Cypermethrin,Plumas,2022,8,1.9
+Cypermethrin,Plumas,2023,6,3.6
+Cypermethrin,Plumas,2024,6,1.4
+Cypermethrin,Riverside,2020,498,2135
+Cypermethrin,Riverside,2021,444,1856
+Cypermethrin,Riverside,2022,458,1954
+Cypermethrin,Riverside,2023,397,1554
+Cypermethrin,Riverside,2024,303,1510
+Cypermethrin,Riverside,2025,267,1085
+Cypermethrin,Sacramento,2020,166,899
+Cypermethrin,Sacramento,2021,160,1300
+Cypermethrin,Sacramento,2022,133,984
+Cypermethrin,Sacramento,2023,89,590
+Cypermethrin,Sacramento,2024,93,535
+Cypermethrin,Sacramento,2025,69,269
+Cypermethrin,San Benito,2020,20,31.1
+Cypermethrin,San Benito,2021,13,16.2
+Cypermethrin,San Benito,2022,14,0.4
+Cypermethrin,San Benito,2023,9,0.3
+Cypermethrin,San Benito,2024,9,0.3
+Cypermethrin,San Bernardino,2020,246,906
+Cypermethrin,San Bernardino,2021,249,943
+Cypermethrin,San Bernardino,2022,293,567
+Cypermethrin,San Bernardino,2023,293,662
+Cypermethrin,San Bernardino,2024,243,673
+Cypermethrin,San Bernardino,2025,212,432
+Cypermethrin,San Diego,2020,161,303
+Cypermethrin,San Diego,2021,170,266
+Cypermethrin,San Diego,2022,166,402
+Cypermethrin,San Diego,2023,156,400
+Cypermethrin,San Diego,2024,89,156
+Cypermethrin,San Diego,2025,76,127
+Cypermethrin,San Francisco,2020,17,6.1
+Cypermethrin,San Francisco,2021,15,7.7
+Cypermethrin,San Francisco,2022,18,6.0
+Cypermethrin,San Francisco,2023,18,10.1
+Cypermethrin,San Francisco,2024,15,15.1
+Cypermethrin,San Francisco,2025,12,5.0
+Cypermethrin,San Joaquin,2020,123,360
+Cypermethrin,San Joaquin,2021,101,360
+Cypermethrin,San Joaquin,2022,111,367
+Cypermethrin,San Joaquin,2023,76,175
+Cypermethrin,San Joaquin,2024,91,334
+Cypermethrin,San Joaquin,2025,112,182
+Cypermethrin,San Luis Obispo,2020,59,59.6
+Cypermethrin,San Luis Obispo,2021,45,50.0
+Cypermethrin,San Luis Obispo,2022,45,38.5
+Cypermethrin,San Luis Obispo,2023,26,55.0
+Cypermethrin,San Luis Obispo,2024,19,16.7
+Cypermethrin,San Luis Obispo,2025,25,20.8
+Cypermethrin,San Mateo,2020,12,0.4
+Cypermethrin,San Mateo,2021,15,0.5
+Cypermethrin,San Mateo,2022,17,0.2
+Cypermethrin,San Mateo,2023,20,0.3
+Cypermethrin,San Mateo,2024,18,0.4
+Cypermethrin,San Mateo,2025,5,0.1
+Cypermethrin,Santa Barbara,2020,54,12.0
+Cypermethrin,Santa Barbara,2021,37,8.6
+Cypermethrin,Santa Barbara,2022,34,7.1
+Cypermethrin,Santa Barbara,2023,19,6.7
+Cypermethrin,Santa Barbara,2024,17,5.8
+Cypermethrin,Santa Barbara,2025,26,7.6
+Cypermethrin,Santa Clara,2020,41,5.6
+Cypermethrin,Santa Clara,2021,37,6.0
+Cypermethrin,Santa Clara,2022,51,2.2
+Cypermethrin,Santa Clara,2023,32,1.0
+Cypermethrin,Santa Clara,2024,29,1.3
+Cypermethrin,Santa Clara,2025,20,1.1
+Cypermethrin,Santa Cruz,2020,4,0.0
+Cypermethrin,Santa Cruz,2021,1,0.0
+Cypermethrin,Santa Cruz,2022,1,0.0
+Cypermethrin,Santa Cruz,2023,4,0.1
+Cypermethrin,Santa Cruz,2024,3,0.1
+Cypermethrin,Santa Cruz,2025,5,0.2
+Cypermethrin,Shasta,2020,113,85.5
+Cypermethrin,Shasta,2021,91,59.9
+Cypermethrin,Shasta,2022,75,66.3
+Cypermethrin,Shasta,2023,70,50.2
+Cypermethrin,Shasta,2024,63,64.6
+Cypermethrin,Shasta,2025,65,59.1
+Cypermethrin,Sierra,2020,1,0.1
+Cypermethrin,Sierra,2022,1,0.2
+Cypermethrin,Sierra,2023,1,0.1
+Cypermethrin,Siskiyou,2020,7,0.5
+Cypermethrin,Siskiyou,2021,6,0.5
+Cypermethrin,Siskiyou,2022,11,1.8
+Cypermethrin,Siskiyou,2023,13,2.5
+Cypermethrin,Siskiyou,2024,10,2.6
+Cypermethrin,Siskiyou,2025,8,2.0
+Cypermethrin,Solano,2020,43,112
+Cypermethrin,Solano,2021,51,152
+Cypermethrin,Solano,2022,27,118
+Cypermethrin,Solano,2023,13,3.7
+Cypermethrin,Solano,2024,18,1.8
+Cypermethrin,Solano,2025,17,4.8
+Cypermethrin,Sonoma,2020,31,13.6
+Cypermethrin,Sonoma,2021,17,3.5
+Cypermethrin,Sonoma,2022,25,3.7
+Cypermethrin,Sonoma,2023,29,2.6
+Cypermethrin,Sonoma,2024,30,2.9
+Cypermethrin,Sonoma,2025,13,4.2
+Cypermethrin,Stanislaus,2020,170,846
+Cypermethrin,Stanislaus,2021,143,842
+Cypermethrin,Stanislaus,2022,160,913
+Cypermethrin,Stanislaus,2023,129,350
+Cypermethrin,Stanislaus,2024,146,466
+Cypermethrin,Sutter,2020,91,124
+Cypermethrin,Sutter,2021,78,78.1
+Cypermethrin,Sutter,2022,72,75.9
+Cypermethrin,Sutter,2023,69,34.0
+Cypermethrin,Sutter,2024,45,34.4
+Cypermethrin,Sutter,2025,43,32.3
+Cypermethrin,Tehama,2020,73,18.1
+Cypermethrin,Tehama,2021,71,14.6
+Cypermethrin,Tehama,2022,55,10.1
+Cypermethrin,Tehama,2023,64,15.9
+Cypermethrin,Tehama,2024,62,20.3
+Cypermethrin,Tehama,2025,45,22.0
+Cypermethrin,Trinity,2021,1,0.3
+Cypermethrin,Tulare,2020,292,1083
+Cypermethrin,Tulare,2021,249,1064
+Cypermethrin,Tulare,2022,231,1060
+Cypermethrin,Tulare,2023,236,1044
+Cypermethrin,Tulare,2024,275,1319
+Cypermethrin,Tulare,2025,262,1410
+Cypermethrin,Tuolumne,2020,5,0.2
+Cypermethrin,Tuolumne,2021,9,0.6
+Cypermethrin,Tuolumne,2022,6,0.2
+Cypermethrin,Tuolumne,2023,9,0.4
+Cypermethrin,Tuolumne,2024,2,1.0
+Cypermethrin,Tuolumne,2025,5,0.1
+Cypermethrin,Ventura,2020,98,122
+Cypermethrin,Ventura,2021,105,139
+Cypermethrin,Ventura,2022,85,63.9
+Cypermethrin,Ventura,2023,92,32.6
+Cypermethrin,Ventura,2024,75,57.8
+Cypermethrin,Ventura,2025,62,33.6
+Cypermethrin,Yolo,2020,67,201
+Cypermethrin,Yolo,2021,67,181
+Cypermethrin,Yolo,2022,51,44.5
+Cypermethrin,Yolo,2023,48,57.1
+Cypermethrin,Yolo,2024,45,38.6
+Cypermethrin,Yolo,2025,32,21.0
+Cypermethrin,Yuba,2020,83,126
+Cypermethrin,Yuba,2021,82,158
+Cypermethrin,Yuba,2022,68,136
+Cypermethrin,Yuba,2023,46,12.4
+Cypermethrin,Yuba,2024,43,71.5
+Cypermethrin,Yuba,2025,49,11.8

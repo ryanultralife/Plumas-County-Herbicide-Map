@@ -1,0 +1,286 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Bacillus thuringiensis,Alameda,2020,181,1063
+Bacillus thuringiensis,Alameda,2021,252,914
+Bacillus thuringiensis,Alameda,2022,142,716
+Bacillus thuringiensis,Alameda,2023,68,718
+Bacillus thuringiensis,Alpine,2020,3,0.0
+Bacillus thuringiensis,Amador,2021,1,0.0
+Bacillus thuringiensis,Butte,2020,78,4226
+Bacillus thuringiensis,Butte,2021,67,5404
+Bacillus thuringiensis,Butte,2022,73,7649
+Bacillus thuringiensis,Butte,2023,64,8013
+Bacillus thuringiensis,Butte,2024,80,7731
+Bacillus thuringiensis,Butte,2025,90,13959
+Bacillus thuringiensis,Calaveras,2020,4,9.4
+Bacillus thuringiensis,Calaveras,2021,13,7.3
+Bacillus thuringiensis,Calaveras,2022,5,0.4
+Bacillus thuringiensis,Calaveras,2023,5,6.8
+Bacillus thuringiensis,Calaveras,2024,12,28.2
+Bacillus thuringiensis,Calaveras,2025,8,9.1
+Bacillus thuringiensis,Colusa,2020,4,470
+Bacillus thuringiensis,Colusa,2021,1,85.4
+Bacillus thuringiensis,Colusa,2022,8,30.8
+Bacillus thuringiensis,Colusa,2023,14,163
+Bacillus thuringiensis,Colusa,2024,25,365
+Bacillus thuringiensis,Colusa,2025,36,1463
+Bacillus thuringiensis,Contra Costa,2020,85,517
+Bacillus thuringiensis,Contra Costa,2021,83,584
+Bacillus thuringiensis,Contra Costa,2022,106,1427
+Bacillus thuringiensis,Contra Costa,2023,164,2544
+Bacillus thuringiensis,Contra Costa,2024,166,1625
+Bacillus thuringiensis,Contra Costa,2025,83,617
+Bacillus thuringiensis,El Dorado,2020,24,37.6
+Bacillus thuringiensis,El Dorado,2021,18,20.2
+Bacillus thuringiensis,El Dorado,2022,32,22.9
+Bacillus thuringiensis,El Dorado,2023,5,14.7
+Bacillus thuringiensis,El Dorado,2024,33,61.8
+Bacillus thuringiensis,El Dorado,2025,17,24.2
+Bacillus thuringiensis,Fresno,2020,2469,77655
+Bacillus thuringiensis,Fresno,2021,2489,63888
+Bacillus thuringiensis,Fresno,2022,2448,56960
+Bacillus thuringiensis,Fresno,2023,3452,70364
+Bacillus thuringiensis,Fresno,2024,3362,52630
+Bacillus thuringiensis,Fresno,2025,3821,62345
+Bacillus thuringiensis,Glenn,2020,13,530
+Bacillus thuringiensis,Glenn,2021,13,516
+Bacillus thuringiensis,Glenn,2022,16,358
+Bacillus thuringiensis,Glenn,2023,19,752
+Bacillus thuringiensis,Glenn,2024,13,603
+Bacillus thuringiensis,Glenn,2025,54,3455
+Bacillus thuringiensis,Humboldt,2020,105,39.7
+Bacillus thuringiensis,Humboldt,2021,107,194
+Bacillus thuringiensis,Humboldt,2022,16,2.3
+Bacillus thuringiensis,Humboldt,2023,52,9.1
+Bacillus thuringiensis,Humboldt,2024,120,251
+Bacillus thuringiensis,Humboldt,2025,77,255
+Bacillus thuringiensis,Imperial,2020,1210,15171
+Bacillus thuringiensis,Imperial,2021,1388,19898
+Bacillus thuringiensis,Imperial,2022,1308,16739
+Bacillus thuringiensis,Imperial,2023,1440,19207
+Bacillus thuringiensis,Imperial,2024,1186,17593
+Bacillus thuringiensis,Imperial,2025,1211,25077
+Bacillus thuringiensis,Kern,2020,1828,41022
+Bacillus thuringiensis,Kern,2021,1584,35597
+Bacillus thuringiensis,Kern,2022,1517,36853
+Bacillus thuringiensis,Kern,2023,1607,46805
+Bacillus thuringiensis,Kern,2024,1340,28357
+Bacillus thuringiensis,Kern,2025,1784,35392
+Bacillus thuringiensis,Kings,2020,329,8975
+Bacillus thuringiensis,Kings,2021,569,15880
+Bacillus thuringiensis,Kings,2022,509,13126
+Bacillus thuringiensis,Kings,2023,579,15408
+Bacillus thuringiensis,Kings,2024,546,10618
+Bacillus thuringiensis,Kings,2025,648,12508
+Bacillus thuringiensis,Lake,2020,38,211
+Bacillus thuringiensis,Lake,2021,73,516
+Bacillus thuringiensis,Lake,2022,87,331
+Bacillus thuringiensis,Lake,2023,161,700
+Bacillus thuringiensis,Lake,2024,120,841
+Bacillus thuringiensis,Lake,2025,272,516
+Bacillus thuringiensis,Los Angeles,2020,351,2944
+Bacillus thuringiensis,Los Angeles,2021,388,2263
+Bacillus thuringiensis,Los Angeles,2022,416,2549
+Bacillus thuringiensis,Los Angeles,2023,361,3466
+Bacillus thuringiensis,Los Angeles,2024,393,3367
+Bacillus thuringiensis,Los Angeles,2025,423,3256
+Bacillus thuringiensis,Madera,2020,151,6136
+Bacillus thuringiensis,Madera,2021,301,14654
+Bacillus thuringiensis,Madera,2022,544,13970
+Bacillus thuringiensis,Madera,2023,757,20305
+Bacillus thuringiensis,Madera,2024,777,18733
+Bacillus thuringiensis,Madera,2025,675,15404
+Bacillus thuringiensis,Marin,2020,52,827
+Bacillus thuringiensis,Marin,2021,55,408
+Bacillus thuringiensis,Marin,2022,48,967
+Bacillus thuringiensis,Marin,2023,46,1322
+Bacillus thuringiensis,Marin,2024,76,821
+Bacillus thuringiensis,Marin,2025,74,745
+Bacillus thuringiensis,Mariposa,2023,1,2.2
+Bacillus thuringiensis,Mariposa,2025,1,1.1
+Bacillus thuringiensis,Mendocino,2020,5,0.6
+Bacillus thuringiensis,Mendocino,2021,18,9.6
+Bacillus thuringiensis,Mendocino,2022,6,6.4
+Bacillus thuringiensis,Mendocino,2023,2,0.5
+Bacillus thuringiensis,Mendocino,2024,4,0.2
+Bacillus thuringiensis,Mendocino,2025,3,4.5
+Bacillus thuringiensis,Merced,2020,349,10385
+Bacillus thuringiensis,Merced,2021,223,7687
+Bacillus thuringiensis,Merced,2022,328,11703
+Bacillus thuringiensis,Merced,2023,287,10608
+Bacillus thuringiensis,Merced,2024,270,5871
+Bacillus thuringiensis,Merced,2025,223,8263
+Bacillus thuringiensis,Modoc,2020,2,21.7
+Bacillus thuringiensis,Modoc,2023,1,11.1
+Bacillus thuringiensis,Modoc,2024,1,75.6
+Bacillus thuringiensis,Monterey,2020,19286,143926
+Bacillus thuringiensis,Monterey,2021,18631,135991
+Bacillus thuringiensis,Monterey,2022,20717,155290
+Bacillus thuringiensis,Monterey,2023,16701,112410
+Bacillus thuringiensis,Monterey,2024,19115,137534
+Bacillus thuringiensis,Monterey,2025,24513,168183
+Bacillus thuringiensis,Napa,2020,125,348
+Bacillus thuringiensis,Napa,2021,88,149
+Bacillus thuringiensis,Napa,2022,56,48.8
+Bacillus thuringiensis,Napa,2023,51,109
+Bacillus thuringiensis,Napa,2024,83,349
+Bacillus thuringiensis,Napa,2025,72,173
+Bacillus thuringiensis,Nevada,2020,6,0.6
+Bacillus thuringiensis,Nevada,2021,12,1.8
+Bacillus thuringiensis,Nevada,2022,22,17.8
+Bacillus thuringiensis,Nevada,2023,11,2.6
+Bacillus thuringiensis,Nevada,2024,10,6.2
+Bacillus thuringiensis,Nevada,2025,4,0.8
+Bacillus thuringiensis,Orange,2020,115,1933
+Bacillus thuringiensis,Orange,2021,190,2100
+Bacillus thuringiensis,Orange,2022,194,995
+Bacillus thuringiensis,Orange,2023,253,1616
+Bacillus thuringiensis,Orange,2024,365,2158
+Bacillus thuringiensis,Orange,2025,356,1633
+Bacillus thuringiensis,Placer,2020,46,10053
+Bacillus thuringiensis,Placer,2021,53,8582
+Bacillus thuringiensis,Placer,2022,71,7520
+Bacillus thuringiensis,Placer,2023,59,19669
+Bacillus thuringiensis,Placer,2024,69,8716
+Bacillus thuringiensis,Placer,2025,58,8647
+Bacillus thuringiensis,Riverside,2020,1718,10995
+Bacillus thuringiensis,Riverside,2021,3215,12244
+Bacillus thuringiensis,Riverside,2022,2938,11616
+Bacillus thuringiensis,Riverside,2023,1986,10538
+Bacillus thuringiensis,Riverside,2024,2294,11820
+Bacillus thuringiensis,Riverside,2025,2233,14346
+Bacillus thuringiensis,Sacramento,2020,86,1824
+Bacillus thuringiensis,Sacramento,2021,103,2834
+Bacillus thuringiensis,Sacramento,2022,146,2507
+Bacillus thuringiensis,Sacramento,2023,249,1978
+Bacillus thuringiensis,Sacramento,2024,331,2642
+Bacillus thuringiensis,Sacramento,2025,194,12043
+Bacillus thuringiensis,San Benito,2020,1570,9092
+Bacillus thuringiensis,San Benito,2021,1913,8668
+Bacillus thuringiensis,San Benito,2022,1639,9264
+Bacillus thuringiensis,San Benito,2023,1590,7813
+Bacillus thuringiensis,San Benito,2024,1335,4747
+Bacillus thuringiensis,San Benito,2025,1969,8302
+Bacillus thuringiensis,San Bernardino,2020,185,252
+Bacillus thuringiensis,San Bernardino,2021,137,338
+Bacillus thuringiensis,San Bernardino,2022,143,205
+Bacillus thuringiensis,San Bernardino,2023,141,471
+Bacillus thuringiensis,San Bernardino,2024,217,296
+Bacillus thuringiensis,San Bernardino,2025,278,260
+Bacillus thuringiensis,San Diego,2020,1699,6523
+Bacillus thuringiensis,San Diego,2021,1517,4666
+Bacillus thuringiensis,San Diego,2022,1678,3477
+Bacillus thuringiensis,San Diego,2023,1965,8770
+Bacillus thuringiensis,San Diego,2024,1661,6790
+Bacillus thuringiensis,San Diego,2025,1644,6766
+Bacillus thuringiensis,San Francisco,2020,18,1.4
+Bacillus thuringiensis,San Francisco,2021,94,17.4
+Bacillus thuringiensis,San Francisco,2022,26,1.8
+Bacillus thuringiensis,San Francisco,2023,33,5.6
+Bacillus thuringiensis,San Francisco,2024,51,51.0
+Bacillus thuringiensis,San Francisco,2025,60,46.7
+Bacillus thuringiensis,San Joaquin,2020,554,11479
+Bacillus thuringiensis,San Joaquin,2021,495,16525
+Bacillus thuringiensis,San Joaquin,2022,615,11156
+Bacillus thuringiensis,San Joaquin,2023,798,15563
+Bacillus thuringiensis,San Joaquin,2024,1154,14120
+Bacillus thuringiensis,San Joaquin,2025,1372,22086
+Bacillus thuringiensis,San Luis Obispo,2020,987,11016
+Bacillus thuringiensis,San Luis Obispo,2021,1371,11397
+Bacillus thuringiensis,San Luis Obispo,2022,1627,15550
+Bacillus thuringiensis,San Luis Obispo,2023,922,9119
+Bacillus thuringiensis,San Luis Obispo,2024,1180,11709
+Bacillus thuringiensis,San Luis Obispo,2025,1470,14966
+Bacillus thuringiensis,San Mateo,2020,103,295
+Bacillus thuringiensis,San Mateo,2021,211,359
+Bacillus thuringiensis,San Mateo,2022,187,420
+Bacillus thuringiensis,San Mateo,2023,123,229
+Bacillus thuringiensis,San Mateo,2024,92,131
+Bacillus thuringiensis,San Mateo,2025,78,126
+Bacillus thuringiensis,Santa Barbara,2020,4995,34012
+Bacillus thuringiensis,Santa Barbara,2021,5581,41298
+Bacillus thuringiensis,Santa Barbara,2022,5779,46668
+Bacillus thuringiensis,Santa Barbara,2023,3497,29482
+Bacillus thuringiensis,Santa Barbara,2024,3441,33398
+Bacillus thuringiensis,Santa Barbara,2025,5927,57018
+Bacillus thuringiensis,Santa Clara,2020,444,1236
+Bacillus thuringiensis,Santa Clara,2021,409,950
+Bacillus thuringiensis,Santa Clara,2022,604,1123
+Bacillus thuringiensis,Santa Clara,2023,638,1959
+Bacillus thuringiensis,Santa Clara,2024,683,1676
+Bacillus thuringiensis,Santa Clara,2025,754,2076
+Bacillus thuringiensis,Santa Cruz,2020,1800,9385
+Bacillus thuringiensis,Santa Cruz,2021,1477,8141
+Bacillus thuringiensis,Santa Cruz,2022,1473,7325
+Bacillus thuringiensis,Santa Cruz,2023,1651,8246
+Bacillus thuringiensis,Santa Cruz,2024,1905,8860
+Bacillus thuringiensis,Santa Cruz,2025,2154,8851
+Bacillus thuringiensis,Shasta,2020,27,328
+Bacillus thuringiensis,Shasta,2021,25,195
+Bacillus thuringiensis,Shasta,2022,27,220
+Bacillus thuringiensis,Shasta,2023,26,512
+Bacillus thuringiensis,Shasta,2024,34,591
+Bacillus thuringiensis,Shasta,2025,50,585
+Bacillus thuringiensis,Siskiyou,2020,21,469
+Bacillus thuringiensis,Siskiyou,2021,25,726
+Bacillus thuringiensis,Siskiyou,2022,21,3.2
+Bacillus thuringiensis,Siskiyou,2024,2,0.2
+Bacillus thuringiensis,Siskiyou,2025,9,1.9
+Bacillus thuringiensis,Solano,2020,29,2023
+Bacillus thuringiensis,Solano,2021,46,1755
+Bacillus thuringiensis,Solano,2022,27,1671
+Bacillus thuringiensis,Solano,2023,30,1945
+Bacillus thuringiensis,Solano,2024,25,574
+Bacillus thuringiensis,Solano,2025,27,23.3
+Bacillus thuringiensis,Sonoma,2020,298,15379
+Bacillus thuringiensis,Sonoma,2021,350,2039
+Bacillus thuringiensis,Sonoma,2022,346,3633
+Bacillus thuringiensis,Sonoma,2023,208,1806
+Bacillus thuringiensis,Sonoma,2024,277,2790
+Bacillus thuringiensis,Sonoma,2025,257,2160
+Bacillus thuringiensis,Stanislaus,2020,1157,5212
+Bacillus thuringiensis,Stanislaus,2021,710,4670
+Bacillus thuringiensis,Stanislaus,2022,363,3568
+Bacillus thuringiensis,Stanislaus,2023,1127,6135
+Bacillus thuringiensis,Stanislaus,2024,1403,6877
+Bacillus thuringiensis,Stanislaus,2025,1903,6260
+Bacillus thuringiensis,Sutter,2020,96,1508
+Bacillus thuringiensis,Sutter,2021,55,899
+Bacillus thuringiensis,Sutter,2022,25,516
+Bacillus thuringiensis,Sutter,2023,46,581
+Bacillus thuringiensis,Sutter,2024,48,787
+Bacillus thuringiensis,Sutter,2025,79,3171
+Bacillus thuringiensis,Tehama,2020,31,248
+Bacillus thuringiensis,Tehama,2021,22,238
+Bacillus thuringiensis,Tehama,2022,14,48.3
+Bacillus thuringiensis,Tehama,2023,18,198
+Bacillus thuringiensis,Tehama,2024,17,109
+Bacillus thuringiensis,Tehama,2025,25,415
+Bacillus thuringiensis,Tulare,2020,2685,31911
+Bacillus thuringiensis,Tulare,2021,2827,35770
+Bacillus thuringiensis,Tulare,2022,2874,42778
+Bacillus thuringiensis,Tulare,2023,2740,41780
+Bacillus thuringiensis,Tulare,2024,2328,31880
+Bacillus thuringiensis,Tulare,2025,2682,33706
+Bacillus thuringiensis,Tuolumne,2021,5,0.8
+Bacillus thuringiensis,Tuolumne,2022,4,1.4
+Bacillus thuringiensis,Tuolumne,2023,3,0.6
+Bacillus thuringiensis,Tuolumne,2024,5,0.6
+Bacillus thuringiensis,Tuolumne,2025,3,0.5
+Bacillus thuringiensis,Ventura,2020,6508,64313
+Bacillus thuringiensis,Ventura,2021,5714,64140
+Bacillus thuringiensis,Ventura,2022,5191,70545
+Bacillus thuringiensis,Ventura,2023,3865,62946
+Bacillus thuringiensis,Ventura,2024,4040,62630
+Bacillus thuringiensis,Ventura,2025,3726,51863
+Bacillus thuringiensis,Yolo,2020,163,11358
+Bacillus thuringiensis,Yolo,2021,223,17910
+Bacillus thuringiensis,Yolo,2022,141,9305
+Bacillus thuringiensis,Yolo,2023,157,10348
+Bacillus thuringiensis,Yolo,2024,124,11677
+Bacillus thuringiensis,Yolo,2025,124,15525
+Bacillus thuringiensis,Yuba,2020,10,213
+Bacillus thuringiensis,Yuba,2021,123,1910
+Bacillus thuringiensis,Yuba,2022,7,296
+Bacillus thuringiensis,Yuba,2023,4,283
+Bacillus thuringiensis,Yuba,2024,5,338
+Bacillus thuringiensis,Yuba,2025,109,1976

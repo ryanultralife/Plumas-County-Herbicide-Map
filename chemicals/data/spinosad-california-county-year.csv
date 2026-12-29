@@ -1,0 +1,283 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Spinosad,Alameda,2020,50,63.1
+Spinosad,Alameda,2021,37,49.7
+Spinosad,Alameda,2022,31,23.4
+Spinosad,Alameda,2023,28,97.8
+Spinosad,Amador,2020,1,0.0
+Spinosad,Amador,2021,10,0.0
+Spinosad,Amador,2022,11,0.0
+Spinosad,Amador,2024,4,0.0
+Spinosad,Amador,2025,24,0.0
+Spinosad,Butte,2020,69,12189
+Spinosad,Butte,2021,92,73.6
+Spinosad,Butte,2022,67,49.4
+Spinosad,Butte,2023,85,62.5
+Spinosad,Butte,2024,89,118
+Spinosad,Butte,2025,89,57.5
+Spinosad,Calaveras,2020,12,0.1
+Spinosad,Calaveras,2021,7,0.1
+Spinosad,Calaveras,2022,7,0.2
+Spinosad,Calaveras,2024,8,5.0
+Spinosad,Calaveras,2025,1,0.0
+Spinosad,Colusa,2020,47,53.9
+Spinosad,Colusa,2021,35,21.0
+Spinosad,Colusa,2022,8,18.9
+Spinosad,Colusa,2023,6,8.3
+Spinosad,Colusa,2024,2,4.5
+Spinosad,Colusa,2025,14,61.0
+Spinosad,Contra Costa,2020,122,44.9
+Spinosad,Contra Costa,2021,90,32.3
+Spinosad,Contra Costa,2022,102,256
+Spinosad,Contra Costa,2023,235,174
+Spinosad,Contra Costa,2024,607,39.8
+Spinosad,Contra Costa,2025,117,77.7
+Spinosad,El Dorado,2020,35,5.4
+Spinosad,El Dorado,2021,34,2.1
+Spinosad,El Dorado,2022,23,3.5
+Spinosad,El Dorado,2023,20,0.4
+Spinosad,El Dorado,2024,39,1.5
+Spinosad,El Dorado,2025,33,3.1
+Spinosad,Fresno,2020,1299,3600
+Spinosad,Fresno,2021,1326,3126
+Spinosad,Fresno,2022,965,2259
+Spinosad,Fresno,2023,991,2669
+Spinosad,Fresno,2024,930,1367
+Spinosad,Fresno,2025,921,1359
+Spinosad,Glenn,2020,534,5.7
+Spinosad,Glenn,2021,436,2.4
+Spinosad,Glenn,2022,307,2.2
+Spinosad,Glenn,2023,393,29.6
+Spinosad,Glenn,2024,367,33.7
+Spinosad,Glenn,2025,416,46.3
+Spinosad,Humboldt,2020,49,1.4
+Spinosad,Humboldt,2021,15,0.4
+Spinosad,Humboldt,2022,10,0.1
+Spinosad,Humboldt,2023,3,0.1
+Spinosad,Humboldt,2024,9,1.1
+Spinosad,Humboldt,2025,3,0.1
+Spinosad,Imperial,2020,3708,4288
+Spinosad,Imperial,2021,3196,3744
+Spinosad,Imperial,2022,2389,2960
+Spinosad,Imperial,2023,2139,3045
+Spinosad,Imperial,2024,1835,3135
+Spinosad,Imperial,2025,2393,3906
+Spinosad,Kern,2020,1151,3382
+Spinosad,Kern,2021,922,2676
+Spinosad,Kern,2022,844,2966
+Spinosad,Kern,2023,739,2278
+Spinosad,Kern,2024,791,1721
+Spinosad,Kern,2025,814,1622
+Spinosad,Kings,2020,200,843
+Spinosad,Kings,2021,197,648
+Spinosad,Kings,2022,199,886
+Spinosad,Kings,2023,196,873
+Spinosad,Kings,2024,211,908
+Spinosad,Kings,2025,207,829
+Spinosad,Lake,2020,87,70.1
+Spinosad,Lake,2021,51,55.2
+Spinosad,Lake,2022,36,29.4
+Spinosad,Lake,2023,34,43.8
+Spinosad,Lake,2024,25,30.2
+Spinosad,Lake,2025,38,53.4
+Spinosad,Los Angeles,2020,310,170
+Spinosad,Los Angeles,2021,324,62.9
+Spinosad,Los Angeles,2022,320,99.3
+Spinosad,Los Angeles,2023,284,57.1
+Spinosad,Los Angeles,2024,284,45.0
+Spinosad,Los Angeles,2025,337,90.1
+Spinosad,Madera,2020,123,332
+Spinosad,Madera,2021,85,152
+Spinosad,Madera,2022,65,157
+Spinosad,Madera,2023,87,142
+Spinosad,Madera,2024,76,72.1
+Spinosad,Madera,2025,44,31.5
+Spinosad,Marin,2020,64,15.4
+Spinosad,Marin,2021,40,20.4
+Spinosad,Marin,2022,73,40.7
+Spinosad,Marin,2023,37,23.1
+Spinosad,Marin,2024,68,10.9
+Spinosad,Marin,2025,75,32.5
+Spinosad,Mendocino,2020,16,3.7
+Spinosad,Mendocino,2021,13,3.7
+Spinosad,Mendocino,2022,7,0.3
+Spinosad,Mendocino,2023,17,0.9
+Spinosad,Mendocino,2024,9,1.5
+Spinosad,Mendocino,2025,12,2.5
+Spinosad,Merced,2020,242,772
+Spinosad,Merced,2021,169,611
+Spinosad,Merced,2022,155,778
+Spinosad,Merced,2023,130,369
+Spinosad,Merced,2024,92,165
+Spinosad,Merced,2025,83,188
+Spinosad,Modoc,2020,10,28.8
+Spinosad,Modoc,2021,1,4.6
+Spinosad,Modoc,2022,2,7.3
+Spinosad,Modoc,2023,3,21.0
+Spinosad,Modoc,2024,1,6.5
+Spinosad,Monterey,2020,11954,9273
+Spinosad,Monterey,2021,11432,8917
+Spinosad,Monterey,2022,10722,8654
+Spinosad,Monterey,2023,8228,5256
+Spinosad,Monterey,2024,7448,4664
+Spinosad,Monterey,2025,5682,4269
+Spinosad,Napa,2020,326,27.9
+Spinosad,Napa,2021,487,130
+Spinosad,Napa,2022,337,112
+Spinosad,Napa,2023,382,120
+Spinosad,Napa,2024,420,73.5
+Spinosad,Napa,2025,286,106
+Spinosad,Nevada,2020,2,0.0
+Spinosad,Nevada,2021,1,0.2
+Spinosad,Nevada,2024,1,0.0
+Spinosad,Nevada,2025,5,0.2
+Spinosad,Orange,2020,207,288
+Spinosad,Orange,2021,186,200
+Spinosad,Orange,2022,201,188
+Spinosad,Orange,2023,179,82.4
+Spinosad,Orange,2024,155,198
+Spinosad,Orange,2025,223,159
+Spinosad,Placer,2020,119,63.1
+Spinosad,Placer,2021,115,65.7
+Spinosad,Placer,2022,112,56.2
+Spinosad,Placer,2023,121,60.9
+Spinosad,Placer,2024,124,66.3
+Spinosad,Placer,2025,165,69.9
+Spinosad,Riverside,2020,1542,1377
+Spinosad,Riverside,2021,1441,962
+Spinosad,Riverside,2022,1325,1007
+Spinosad,Riverside,2023,1115,1469
+Spinosad,Riverside,2024,1300,596
+Spinosad,Riverside,2025,1053,642
+Spinosad,Sacramento,2020,118,18845
+Spinosad,Sacramento,2021,94,463
+Spinosad,Sacramento,2022,109,416
+Spinosad,Sacramento,2023,130,443
+Spinosad,Sacramento,2024,118,486
+Spinosad,Sacramento,2025,132,283
+Spinosad,San Benito,2020,1664,881
+Spinosad,San Benito,2021,1747,892
+Spinosad,San Benito,2022,2306,1182
+Spinosad,San Benito,2023,1756,922
+Spinosad,San Benito,2024,1460,644
+Spinosad,San Benito,2025,1308,623
+Spinosad,San Bernardino,2020,139,60.3
+Spinosad,San Bernardino,2021,131,69.6
+Spinosad,San Bernardino,2022,129,69.8
+Spinosad,San Bernardino,2023,311,51.4
+Spinosad,San Bernardino,2024,931,25.3
+Spinosad,San Bernardino,2025,154,49.5
+Spinosad,San Diego,2020,1835,601
+Spinosad,San Diego,2021,1853,790
+Spinosad,San Diego,2022,1879,696
+Spinosad,San Diego,2023,1677,595
+Spinosad,San Diego,2024,1782,961
+Spinosad,San Diego,2025,1844,949
+Spinosad,San Francisco,2020,26,3.2
+Spinosad,San Francisco,2021,25,0.1
+Spinosad,San Francisco,2022,11,0.0
+Spinosad,San Francisco,2023,9,0.0
+Spinosad,San Francisco,2024,26,0.1
+Spinosad,San Francisco,2025,19,0.1
+Spinosad,San Joaquin,2020,469,429
+Spinosad,San Joaquin,2021,1014,349
+Spinosad,San Joaquin,2022,437,283
+Spinosad,San Joaquin,2023,403,410
+Spinosad,San Joaquin,2024,336,437
+Spinosad,San Joaquin,2025,460,345
+Spinosad,San Luis Obispo,2020,334,134
+Spinosad,San Luis Obispo,2021,444,285
+Spinosad,San Luis Obispo,2022,285,374
+Spinosad,San Luis Obispo,2023,368,297
+Spinosad,San Luis Obispo,2024,301,339
+Spinosad,San Luis Obispo,2025,357,280
+Spinosad,San Mateo,2020,163,37.6
+Spinosad,San Mateo,2021,168,45.6
+Spinosad,San Mateo,2022,163,65.8
+Spinosad,San Mateo,2023,183,59.1
+Spinosad,San Mateo,2024,127,55.1
+Spinosad,San Mateo,2025,143,34.7
+Spinosad,Santa Barbara,2020,2156,1232
+Spinosad,Santa Barbara,2021,2064,1478
+Spinosad,Santa Barbara,2022,1717,1323
+Spinosad,Santa Barbara,2023,1659,1116
+Spinosad,Santa Barbara,2024,1473,1162
+Spinosad,Santa Barbara,2025,1422,1187
+Spinosad,Santa Clara,2020,598,175
+Spinosad,Santa Clara,2021,438,216
+Spinosad,Santa Clara,2022,448,168
+Spinosad,Santa Clara,2023,567,162
+Spinosad,Santa Clara,2024,526,148
+Spinosad,Santa Clara,2025,478,50.2
+Spinosad,Santa Cruz,2020,759,313
+Spinosad,Santa Cruz,2021,835,329
+Spinosad,Santa Cruz,2022,585,261
+Spinosad,Santa Cruz,2023,595,381
+Spinosad,Santa Cruz,2024,698,336
+Spinosad,Santa Cruz,2025,590,323
+Spinosad,Shasta,2020,29,173
+Spinosad,Shasta,2021,30,188
+Spinosad,Shasta,2022,33,77.7
+Spinosad,Shasta,2023,30,213
+Spinosad,Shasta,2024,33,160
+Spinosad,Shasta,2025,24,49.3
+Spinosad,Sierra,2025,2,0.0
+Spinosad,Siskiyou,2020,36,52.0
+Spinosad,Siskiyou,2021,18,31.3
+Spinosad,Siskiyou,2022,19,42.1
+Spinosad,Siskiyou,2023,9,15.6
+Spinosad,Siskiyou,2024,12,25.8
+Spinosad,Siskiyou,2025,3,5.7
+Spinosad,Solano,2020,150,268
+Spinosad,Solano,2021,172,321
+Spinosad,Solano,2022,154,321
+Spinosad,Solano,2023,108,157
+Spinosad,Solano,2024,107,125
+Spinosad,Solano,2025,179,602
+Spinosad,Sonoma,2020,340,95.7
+Spinosad,Sonoma,2021,425,135
+Spinosad,Sonoma,2022,353,100
+Spinosad,Sonoma,2023,280,143
+Spinosad,Sonoma,2024,436,36.6
+Spinosad,Sonoma,2025,273,79.0
+Spinosad,Stanislaus,2020,252,407
+Spinosad,Stanislaus,2021,473,449
+Spinosad,Stanislaus,2022,280,270
+Spinosad,Stanislaus,2023,213,335
+Spinosad,Stanislaus,2024,213,356
+Spinosad,Stanislaus,2025,172,191
+Spinosad,Sutter,2020,62,119
+Spinosad,Sutter,2021,63,98.6
+Spinosad,Sutter,2022,70,110
+Spinosad,Sutter,2023,93,179
+Spinosad,Sutter,2024,27,16.6
+Spinosad,Sutter,2025,55,61.4
+Spinosad,Tehama,2020,325,8.1
+Spinosad,Tehama,2021,365,11.7
+Spinosad,Tehama,2022,206,6.2
+Spinosad,Tehama,2023,265,15.3
+Spinosad,Tehama,2024,255,2.2
+Spinosad,Tehama,2025,333,7.7
+Spinosad,Tulare,2020,1489,2097
+Spinosad,Tulare,2021,1649,2804
+Spinosad,Tulare,2022,1500,2557
+Spinosad,Tulare,2023,1437,2484
+Spinosad,Tulare,2024,1009,1285
+Spinosad,Tulare,2025,823,1554
+Spinosad,Ventura,2020,1784,1546
+Spinosad,Ventura,2021,1443,1510
+Spinosad,Ventura,2022,983,1133
+Spinosad,Ventura,2023,1069,931
+Spinosad,Ventura,2024,1020,882
+Spinosad,Ventura,2025,734,832
+Spinosad,Yolo,2020,354,639
+Spinosad,Yolo,2021,204,349
+Spinosad,Yolo,2022,228,431
+Spinosad,Yolo,2023,194,353
+Spinosad,Yolo,2024,241,370
+Spinosad,Yolo,2025,220,508
+Spinosad,Yuba,2020,46,54.9
+Spinosad,Yuba,2021,32,29.0
+Spinosad,Yuba,2022,16,20.0
+Spinosad,Yuba,2023,17,32.5
+Spinosad,Yuba,2024,36,30.8
+Spinosad,Yuba,2025,81,68.7

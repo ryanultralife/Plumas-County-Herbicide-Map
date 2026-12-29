@@ -1,0 +1,162 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Tebuthiuron,Alameda,2020,7,18.4
+Tebuthiuron,Alameda,2021,1,0.1
+Tebuthiuron,Alameda,2022,3,2.6
+Tebuthiuron,Alameda,2023,8,87.5
+Tebuthiuron,Amador,2020,1,0.4
+Tebuthiuron,Amador,2022,1,4.5
+Tebuthiuron,Amador,2023,1,6.5
+Tebuthiuron,Amador,2025,1,104
+Tebuthiuron,Butte,2021,2,2.7
+Tebuthiuron,Butte,2022,3,8.3
+Tebuthiuron,Colusa,2020,4,49.4
+Tebuthiuron,Colusa,2021,1,2.9
+Tebuthiuron,Colusa,2022,3,86.3
+Tebuthiuron,Colusa,2023,2,73.2
+Tebuthiuron,Colusa,2024,1,46.8
+Tebuthiuron,Contra Costa,2020,4,49.8
+Tebuthiuron,Contra Costa,2021,3,1.1
+Tebuthiuron,Contra Costa,2022,1,5.0
+Tebuthiuron,Contra Costa,2023,4,13.7
+Tebuthiuron,Contra Costa,2024,4,766
+Tebuthiuron,Contra Costa,2025,6,54.9
+Tebuthiuron,Fresno,2020,5,51.8
+Tebuthiuron,Fresno,2022,1,0.2
+Tebuthiuron,Fresno,2023,1,16.0
+Tebuthiuron,Fresno,2024,3,96.8
+Tebuthiuron,Fresno,2025,6,280
+Tebuthiuron,Glenn,2020,5,148
+Tebuthiuron,Glenn,2021,2,36.2
+Tebuthiuron,Glenn,2022,3,49.2
+Tebuthiuron,Glenn,2023,4,86.5
+Tebuthiuron,Glenn,2024,2,16.4
+Tebuthiuron,Glenn,2025,1,12.0
+Tebuthiuron,Humboldt,2020,1,0.4
+Tebuthiuron,Humboldt,2022,2,1.8
+Tebuthiuron,Imperial,2020,2,3.9
+Tebuthiuron,Imperial,2021,2,4.3
+Tebuthiuron,Imperial,2022,1,4.2
+Tebuthiuron,Kern,2020,7,106
+Tebuthiuron,Kern,2021,14,755
+Tebuthiuron,Kern,2022,18,756
+Tebuthiuron,Kern,2023,9,597
+Tebuthiuron,Kern,2024,12,1188
+Tebuthiuron,Kern,2025,11,1290
+Tebuthiuron,Kings,2020,2,20.6
+Tebuthiuron,Kings,2022,1,0.1
+Tebuthiuron,Kings,2023,2,42.0
+Tebuthiuron,Kings,2024,2,38.8
+Tebuthiuron,Lake,2020,1,0.3
+Tebuthiuron,Los Angeles,2020,24,292
+Tebuthiuron,Los Angeles,2021,18,227
+Tebuthiuron,Los Angeles,2022,16,136
+Tebuthiuron,Los Angeles,2023,7,3.8
+Tebuthiuron,Los Angeles,2024,5,8.7
+Tebuthiuron,Los Angeles,2025,3,5.1
+Tebuthiuron,Madera,2020,2,1.7
+Tebuthiuron,Madera,2021,1,0.1
+Tebuthiuron,Madera,2022,1,0.2
+Tebuthiuron,Marin,2022,1,0.1
+Tebuthiuron,Mendocino,2020,2,0.9
+Tebuthiuron,Merced,2020,2,5.4
+Tebuthiuron,Merced,2021,2,0.7
+Tebuthiuron,Merced,2022,1,0.4
+Tebuthiuron,Monterey,2020,2,361
+Tebuthiuron,Monterey,2022,3,299
+Tebuthiuron,Monterey,2023,1,40.2
+Tebuthiuron,Monterey,2024,1,283
+Tebuthiuron,Monterey,2025,1,36.0
+Tebuthiuron,Napa,2020,1,0.6
+Tebuthiuron,Napa,2022,1,0.3
+Tebuthiuron,Nevada,2025,1,192
+Tebuthiuron,Orange,2020,14,147
+Tebuthiuron,Orange,2021,16,106
+Tebuthiuron,Orange,2022,11,138
+Tebuthiuron,Placer,2020,2,11.5
+Tebuthiuron,Placer,2022,1,3.0
+Tebuthiuron,Riverside,2020,18,174
+Tebuthiuron,Riverside,2021,15,224
+Tebuthiuron,Riverside,2022,11,163
+Tebuthiuron,Riverside,2024,1,3.2
+Tebuthiuron,Sacramento,2020,13,620
+Tebuthiuron,Sacramento,2021,6,66.5
+Tebuthiuron,Sacramento,2022,2,4.1
+Tebuthiuron,Sacramento,2023,4,220
+Tebuthiuron,Sacramento,2024,6,291
+Tebuthiuron,Sacramento,2025,2,4.8
+Tebuthiuron,San Benito,2020,1,0.3
+Tebuthiuron,San Benito,2021,1,0.1
+Tebuthiuron,San Bernardino,2020,14,171
+Tebuthiuron,San Bernardino,2021,17,203
+Tebuthiuron,San Bernardino,2022,10,181
+Tebuthiuron,San Bernardino,2023,3,4702
+Tebuthiuron,San Bernardino,2025,1,7.5
+Tebuthiuron,San Diego,2020,12,24.4
+Tebuthiuron,San Diego,2021,12,43.4
+Tebuthiuron,San Diego,2022,7,59.5
+Tebuthiuron,San Francisco,2020,1,3.8
+Tebuthiuron,San Francisco,2021,3,0.4
+Tebuthiuron,San Francisco,2022,2,0.4
+Tebuthiuron,San Francisco,2024,1,750
+Tebuthiuron,San Francisco,2025,2,4.3
+Tebuthiuron,San Joaquin,2020,2,50.6
+Tebuthiuron,San Joaquin,2021,5,29.2
+Tebuthiuron,San Joaquin,2022,5,167
+Tebuthiuron,San Joaquin,2023,3,122
+Tebuthiuron,San Joaquin,2024,2,128
+Tebuthiuron,San Luis Obispo,2020,10,172
+Tebuthiuron,San Luis Obispo,2021,13,366
+Tebuthiuron,San Luis Obispo,2022,4,20.4
+Tebuthiuron,San Luis Obispo,2024,7,55.2
+Tebuthiuron,San Luis Obispo,2025,1,3.6
+Tebuthiuron,San Mateo,2020,2,2.2
+Tebuthiuron,San Mateo,2021,1,1.3
+Tebuthiuron,San Mateo,2025,3,9.6
+Tebuthiuron,Santa Barbara,2020,1,0.3
+Tebuthiuron,Santa Barbara,2021,2,2.1
+Tebuthiuron,Santa Barbara,2022,2,2.0
+Tebuthiuron,Santa Clara,2020,2,24.1
+Tebuthiuron,Santa Clara,2022,1,0.9
+Tebuthiuron,Santa Clara,2025,3,14.7
+Tebuthiuron,Santa Cruz,2020,1,0.2
+Tebuthiuron,Shasta,2020,3,0.7
+Tebuthiuron,Shasta,2021,2,1.8
+Tebuthiuron,Shasta,2022,4,3.3
+Tebuthiuron,Siskiyou,2020,1,0.1
+Tebuthiuron,Solano,2020,6,18.2
+Tebuthiuron,Solano,2021,1,0.2
+Tebuthiuron,Solano,2022,1,20.0
+Tebuthiuron,Solano,2023,5,119
+Tebuthiuron,Solano,2024,2,78.3
+Tebuthiuron,Solano,2025,1,0.1
+Tebuthiuron,Sonoma,2020,2,1.9
+Tebuthiuron,Sonoma,2021,1,0.1
+Tebuthiuron,Sonoma,2022,1,0.6
+Tebuthiuron,Stanislaus,2022,1,1.0
+Tebuthiuron,Stanislaus,2023,1,11.2
+Tebuthiuron,Sutter,2020,2,12.1
+Tebuthiuron,Sutter,2021,1,0.3
+Tebuthiuron,Sutter,2022,2,4.3
+Tebuthiuron,Sutter,2023,2,4.2
+Tebuthiuron,Sutter,2025,1,1.6
+Tebuthiuron,Tehama,2020,1,0.8
+Tebuthiuron,Tehama,2021,2,2.3
+Tebuthiuron,Tehama,2022,2,2.2
+Tebuthiuron,Tehama,2025,1,5.6
+Tebuthiuron,Tulare,2020,3,5.5
+Tebuthiuron,Tulare,2021,3,11.6
+Tebuthiuron,Tulare,2022,3,1.6
+Tebuthiuron,Tulare,2023,1,2.4
+Tebuthiuron,Tulare,2024,4,37.6
+Tebuthiuron,Tulare,2025,4,9.6
+Tebuthiuron,Tuolumne,2020,2,14.4
+Tebuthiuron,Tuolumne,2021,1,8.0
+Tebuthiuron,Ventura,2020,7,12.1
+Tebuthiuron,Ventura,2021,5,5.6
+Tebuthiuron,Ventura,2022,7,22.2
+Tebuthiuron,Ventura,2023,7,64.0
+Tebuthiuron,Ventura,2024,9,109
+Tebuthiuron,Ventura,2025,6,58.4
+Tebuthiuron,Yolo,2020,1,1.7
+Tebuthiuron,Yolo,2023,1,27.0
+Tebuthiuron,Yuba,2025,1,2.4

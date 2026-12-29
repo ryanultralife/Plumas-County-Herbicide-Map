@@ -1,0 +1,305 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Tebuconazole,Alameda,2020,221,290
+Tebuconazole,Alameda,2021,123,300
+Tebuconazole,Alameda,2022,136,259
+Tebuconazole,Alameda,2023,229,349
+Tebuconazole,Amador,2020,113,129
+Tebuconazole,Amador,2021,77,110
+Tebuconazole,Amador,2022,65,75.3
+Tebuconazole,Amador,2023,190,183
+Tebuconazole,Amador,2024,25,80.3
+Tebuconazole,Amador,2025,76,108
+Tebuconazole,Butte,2020,691,7025
+Tebuconazole,Butte,2021,618,6423
+Tebuconazole,Butte,2022,513,5075
+Tebuconazole,Butte,2023,396,4462
+Tebuconazole,Butte,2024,377,4705
+Tebuconazole,Butte,2025,203,1858
+Tebuconazole,Calaveras,2020,37,46.5
+Tebuconazole,Calaveras,2021,19,25.8
+Tebuconazole,Calaveras,2022,28,43.1
+Tebuconazole,Calaveras,2023,73,86.7
+Tebuconazole,Calaveras,2024,24,14.3
+Tebuconazole,Calaveras,2025,2,9.7
+Tebuconazole,Colusa,2020,232,2411
+Tebuconazole,Colusa,2021,177,2105
+Tebuconazole,Colusa,2022,104,1072
+Tebuconazole,Colusa,2023,142,1620
+Tebuconazole,Colusa,2024,90,649
+Tebuconazole,Colusa,2025,214,3393
+Tebuconazole,Contra Costa,2020,53,220
+Tebuconazole,Contra Costa,2021,36,169
+Tebuconazole,Contra Costa,2022,41,246
+Tebuconazole,Contra Costa,2023,54,362
+Tebuconazole,Contra Costa,2024,39,400
+Tebuconazole,Contra Costa,2025,42,218
+Tebuconazole,Del Norte,2020,14,38.1
+Tebuconazole,Del Norte,2021,13,22.7
+Tebuconazole,Del Norte,2022,15,21.9
+Tebuconazole,Del Norte,2023,3,8.5
+Tebuconazole,El Dorado,2020,46,112
+Tebuconazole,El Dorado,2021,52,115
+Tebuconazole,El Dorado,2022,81,138
+Tebuconazole,El Dorado,2023,46,96.7
+Tebuconazole,El Dorado,2024,31,57.4
+Tebuconazole,El Dorado,2025,22,45.4
+Tebuconazole,Fresno,2020,2153,12517
+Tebuconazole,Fresno,2021,2026,16549
+Tebuconazole,Fresno,2022,1373,8544
+Tebuconazole,Fresno,2023,1219,8706
+Tebuconazole,Fresno,2024,780,6790
+Tebuconazole,Fresno,2025,938,8504
+Tebuconazole,Glenn,2020,448,5095
+Tebuconazole,Glenn,2021,293,2947
+Tebuconazole,Glenn,2022,255,2385
+Tebuconazole,Glenn,2023,258,3063
+Tebuconazole,Glenn,2024,121,1325
+Tebuconazole,Glenn,2025,122,2141
+Tebuconazole,Humboldt,2020,2,0.1
+Tebuconazole,Humboldt,2021,3,0.3
+Tebuconazole,Humboldt,2022,2,0.0
+Tebuconazole,Humboldt,2023,6,0.3
+Tebuconazole,Humboldt,2024,11,0.2
+Tebuconazole,Humboldt,2025,7,0.1
+Tebuconazole,Imperial,2020,114,1520
+Tebuconazole,Imperial,2021,153,2810
+Tebuconazole,Imperial,2022,155,2565
+Tebuconazole,Imperial,2023,185,3118
+Tebuconazole,Imperial,2024,209,3466
+Tebuconazole,Imperial,2025,187,3312
+Tebuconazole,Inyo,2020,4,8.3
+Tebuconazole,Inyo,2021,5,12.6
+Tebuconazole,Inyo,2022,5,9.9
+Tebuconazole,Inyo,2023,2,4.4
+Tebuconazole,Inyo,2024,5,15.1
+Tebuconazole,Inyo,2025,6,20.2
+Tebuconazole,Kern,2020,1206,6848
+Tebuconazole,Kern,2021,731,4273
+Tebuconazole,Kern,2022,863,4725
+Tebuconazole,Kern,2023,716,4284
+Tebuconazole,Kern,2024,609,3646
+Tebuconazole,Kern,2025,807,5340
+Tebuconazole,Kings,2020,215,1894
+Tebuconazole,Kings,2021,267,2448
+Tebuconazole,Kings,2022,210,1992
+Tebuconazole,Kings,2023,117,1943
+Tebuconazole,Kings,2024,109,1706
+Tebuconazole,Kings,2025,175,2078
+Tebuconazole,Lake,2020,11,18.5
+Tebuconazole,Lake,2021,13,40.2
+Tebuconazole,Lake,2022,8,28.5
+Tebuconazole,Lake,2023,6,12.0
+Tebuconazole,Lake,2024,5,16.3
+Tebuconazole,Lake,2025,19,30.7
+Tebuconazole,Los Angeles,2020,217,2221
+Tebuconazole,Los Angeles,2021,205,2147
+Tebuconazole,Los Angeles,2022,192,2353
+Tebuconazole,Los Angeles,2023,232,2577
+Tebuconazole,Los Angeles,2024,221,2323
+Tebuconazole,Los Angeles,2025,242,4108
+Tebuconazole,Madera,2020,722,5110
+Tebuconazole,Madera,2021,594,5000
+Tebuconazole,Madera,2022,483,3946
+Tebuconazole,Madera,2023,445,3634
+Tebuconazole,Madera,2024,284,3136
+Tebuconazole,Madera,2025,307,2410
+Tebuconazole,Marin,2020,9,12.3
+Tebuconazole,Marin,2021,7,27.4
+Tebuconazole,Marin,2022,7,34.1
+Tebuconazole,Marin,2023,13,71.0
+Tebuconazole,Marin,2024,9,112
+Tebuconazole,Marin,2025,9,182
+Tebuconazole,Mendocino,2020,61,2751
+Tebuconazole,Mendocino,2021,67,4328
+Tebuconazole,Mendocino,2022,83,2950
+Tebuconazole,Mendocino,2023,105,283
+Tebuconazole,Mendocino,2024,1,0.0
+Tebuconazole,Mendocino,2025,21,42.8
+Tebuconazole,Merced,2020,557,4726
+Tebuconazole,Merced,2021,378,3630
+Tebuconazole,Merced,2022,302,2916
+Tebuconazole,Merced,2023,198,1843
+Tebuconazole,Merced,2024,333,5004
+Tebuconazole,Merced,2025,369,3305
+Tebuconazole,Modoc,2020,11,318
+Tebuconazole,Modoc,2021,7,212
+Tebuconazole,Modoc,2022,7,194
+Tebuconazole,Modoc,2023,10,213
+Tebuconazole,Modoc,2024,5,125
+Tebuconazole,Modoc,2025,5,131
+Tebuconazole,Monterey,2020,738,2804
+Tebuconazole,Monterey,2021,616,3103
+Tebuconazole,Monterey,2022,618,3258
+Tebuconazole,Monterey,2023,656,3576
+Tebuconazole,Monterey,2024,334,4020
+Tebuconazole,Monterey,2025,503,2461
+Tebuconazole,Napa,2020,637,939
+Tebuconazole,Napa,2021,398,917
+Tebuconazole,Napa,2022,371,689
+Tebuconazole,Napa,2023,322,554
+Tebuconazole,Napa,2024,2,3.5
+Tebuconazole,Napa,2025,221,310
+Tebuconazole,Nevada,2020,5,28.2
+Tebuconazole,Nevada,2021,9,23.5
+Tebuconazole,Nevada,2022,7,12.7
+Tebuconazole,Nevada,2023,4,9.7
+Tebuconazole,Nevada,2024,6,51.5
+Tebuconazole,Nevada,2025,7,19.4
+Tebuconazole,Orange,2020,172,1270
+Tebuconazole,Orange,2021,149,1328
+Tebuconazole,Orange,2022,159,1637
+Tebuconazole,Orange,2023,207,2003
+Tebuconazole,Orange,2024,222,2319
+Tebuconazole,Orange,2025,210,2279
+Tebuconazole,Placer,2020,39,342
+Tebuconazole,Placer,2021,102,777
+Tebuconazole,Placer,2022,87,706
+Tebuconazole,Placer,2023,55,375
+Tebuconazole,Placer,2024,47,367
+Tebuconazole,Placer,2025,48,599
+Tebuconazole,Plumas,2020,1,5.8
+Tebuconazole,Plumas,2021,6,23.0
+Tebuconazole,Plumas,2022,5,118
+Tebuconazole,Plumas,2023,6,174
+Tebuconazole,Plumas,2024,5,68.2
+Tebuconazole,Riverside,2020,157,916
+Tebuconazole,Riverside,2021,111,538
+Tebuconazole,Riverside,2022,103,422
+Tebuconazole,Riverside,2023,132,752
+Tebuconazole,Riverside,2024,155,1011
+Tebuconazole,Riverside,2025,156,1346
+Tebuconazole,Sacramento,2020,255,1420
+Tebuconazole,Sacramento,2021,275,1380
+Tebuconazole,Sacramento,2022,254,1153
+Tebuconazole,Sacramento,2023,208,1208
+Tebuconazole,Sacramento,2024,115,837
+Tebuconazole,Sacramento,2025,210,1225
+Tebuconazole,San Benito,2020,82,267
+Tebuconazole,San Benito,2021,58,174
+Tebuconazole,San Benito,2022,43,223
+Tebuconazole,San Benito,2023,42,211
+Tebuconazole,San Benito,2024,25,72.7
+Tebuconazole,San Benito,2025,73,168
+Tebuconazole,San Bernardino,2020,14,58.0
+Tebuconazole,San Bernardino,2021,22,303
+Tebuconazole,San Bernardino,2022,16,221
+Tebuconazole,San Bernardino,2023,22,282
+Tebuconazole,San Bernardino,2024,22,242
+Tebuconazole,San Bernardino,2025,17,157
+Tebuconazole,San Diego,2020,183,1220
+Tebuconazole,San Diego,2021,132,834
+Tebuconazole,San Diego,2022,152,1280
+Tebuconazole,San Diego,2023,291,1740
+Tebuconazole,San Diego,2024,408,1648
+Tebuconazole,San Diego,2025,371,1947
+Tebuconazole,San Francisco,2020,4,8.1
+Tebuconazole,San Francisco,2021,4,193
+Tebuconazole,San Francisco,2022,8,234
+Tebuconazole,San Francisco,2023,14,302
+Tebuconazole,San Francisco,2024,10,282
+Tebuconazole,San Francisco,2025,10,333
+Tebuconazole,San Joaquin,2020,1622,9592
+Tebuconazole,San Joaquin,2021,1701,9425
+Tebuconazole,San Joaquin,2022,1517,8198
+Tebuconazole,San Joaquin,2023,1414,7264
+Tebuconazole,San Joaquin,2024,1334,7424
+Tebuconazole,San Joaquin,2025,1418,7890
+Tebuconazole,San Luis Obispo,2020,336,1625
+Tebuconazole,San Luis Obispo,2021,266,1296
+Tebuconazole,San Luis Obispo,2022,251,1361
+Tebuconazole,San Luis Obispo,2023,348,1424
+Tebuconazole,San Luis Obispo,2024,141,627
+Tebuconazole,San Luis Obispo,2025,200,859
+Tebuconazole,San Mateo,2020,16,73.6
+Tebuconazole,San Mateo,2021,12,117
+Tebuconazole,San Mateo,2022,16,74.0
+Tebuconazole,San Mateo,2023,20,222
+Tebuconazole,San Mateo,2024,22,171
+Tebuconazole,San Mateo,2025,30,260
+Tebuconazole,Santa Barbara,2020,183,894
+Tebuconazole,Santa Barbara,2021,270,1152
+Tebuconazole,Santa Barbara,2022,208,9165
+Tebuconazole,Santa Barbara,2023,280,11949
+Tebuconazole,Santa Barbara,2024,189,1603
+Tebuconazole,Santa Barbara,2025,189,2080
+Tebuconazole,Santa Clara,2020,72,359
+Tebuconazole,Santa Clara,2021,55,276
+Tebuconazole,Santa Clara,2022,49,214
+Tebuconazole,Santa Clara,2023,66,291
+Tebuconazole,Santa Clara,2024,55,286
+Tebuconazole,Santa Clara,2025,58,282
+Tebuconazole,Santa Cruz,2020,8,7.6
+Tebuconazole,Santa Cruz,2021,13,23.4
+Tebuconazole,Santa Cruz,2022,38,44.8
+Tebuconazole,Santa Cruz,2023,33,10.2
+Tebuconazole,Santa Cruz,2024,32,11.6
+Tebuconazole,Santa Cruz,2025,48,17.9
+Tebuconazole,Shasta,2020,45,351
+Tebuconazole,Shasta,2021,22,95.7
+Tebuconazole,Shasta,2022,26,155
+Tebuconazole,Shasta,2023,59,278
+Tebuconazole,Shasta,2024,12,59.3
+Tebuconazole,Shasta,2025,59,398
+Tebuconazole,Siskiyou,2020,2,35.7
+Tebuconazole,Siskiyou,2021,6,90.2
+Tebuconazole,Siskiyou,2023,1,19.6
+Tebuconazole,Siskiyou,2024,3,44.2
+Tebuconazole,Siskiyou,2025,4,72.1
+Tebuconazole,Solano,2020,181,772
+Tebuconazole,Solano,2021,176,828
+Tebuconazole,Solano,2022,131,662
+Tebuconazole,Solano,2023,137,689
+Tebuconazole,Solano,2024,102,1043
+Tebuconazole,Solano,2025,139,656
+Tebuconazole,Sonoma,2020,915,1431
+Tebuconazole,Sonoma,2021,595,1347
+Tebuconazole,Sonoma,2022,569,1250
+Tebuconazole,Sonoma,2023,484,1098
+Tebuconazole,Sonoma,2024,22,18.9
+Tebuconazole,Sonoma,2025,291,637
+Tebuconazole,Stanislaus,2020,1006,8696
+Tebuconazole,Stanislaus,2021,681,7508
+Tebuconazole,Stanislaus,2022,399,4127
+Tebuconazole,Stanislaus,2023,416,3273
+Tebuconazole,Stanislaus,2024,527,5393
+Tebuconazole,Stanislaus,2025,745,5747
+Tebuconazole,Sutter,2020,556,3669
+Tebuconazole,Sutter,2021,371,2078
+Tebuconazole,Sutter,2022,459,2242
+Tebuconazole,Sutter,2023,450,2107
+Tebuconazole,Sutter,2024,491,2626
+Tebuconazole,Sutter,2025,581,3031
+Tebuconazole,Tehama,2020,420,2586
+Tebuconazole,Tehama,2021,396,3224
+Tebuconazole,Tehama,2022,409,3024
+Tebuconazole,Tehama,2023,380,2516
+Tebuconazole,Tehama,2024,109,1670
+Tebuconazole,Tehama,2025,91,1086
+Tebuconazole,Tulare,2020,1074,5396
+Tebuconazole,Tulare,2021,861,4881
+Tebuconazole,Tulare,2022,671,3631
+Tebuconazole,Tulare,2023,482,2469
+Tebuconazole,Tulare,2024,359,2890
+Tebuconazole,Tulare,2025,499,3207
+Tebuconazole,Tuolumne,2021,2,7.6
+Tebuconazole,Tuolumne,2022,3,6.0
+Tebuconazole,Tuolumne,2024,4,8.6
+Tebuconazole,Tuolumne,2025,2,3.7
+Tebuconazole,Ventura,2020,52,452
+Tebuconazole,Ventura,2021,70,442
+Tebuconazole,Ventura,2022,42,547
+Tebuconazole,Ventura,2023,58,657
+Tebuconazole,Ventura,2024,58,490
+Tebuconazole,Ventura,2025,56,547
+Tebuconazole,Yolo,2020,279,2232
+Tebuconazole,Yolo,2021,399,2758
+Tebuconazole,Yolo,2022,221,1741
+Tebuconazole,Yolo,2023,273,1872
+Tebuconazole,Yolo,2024,153,1479
+Tebuconazole,Yolo,2025,169,1254
+Tebuconazole,Yuba,2020,143,1298
+Tebuconazole,Yuba,2021,110,1301
+Tebuconazole,Yuba,2022,80,920
+Tebuconazole,Yuba,2023,92,854
+Tebuconazole,Yuba,2024,71,871
+Tebuconazole,Yuba,2025,97,628

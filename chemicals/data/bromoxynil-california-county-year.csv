@@ -1,0 +1,200 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Bromoxynil,Alameda,2020,2,10.5
+Bromoxynil,Alameda,2021,14,201
+Bromoxynil,Alameda,2023,1,14.3
+Bromoxynil,Butte,2020,5,63.4
+Bromoxynil,Butte,2021,1,2.1
+Bromoxynil,Butte,2022,4,137
+Bromoxynil,Butte,2024,1,5.4
+Bromoxynil,Colusa,2020,9,178
+Bromoxynil,Colusa,2021,11,283
+Bromoxynil,Colusa,2022,5,160
+Bromoxynil,Colusa,2023,11,317
+Bromoxynil,Colusa,2024,13,409
+Bromoxynil,Colusa,2025,17,453
+Bromoxynil,Contra Costa,2020,8,80.2
+Bromoxynil,Contra Costa,2021,1,7.1
+Bromoxynil,Contra Costa,2022,7,132
+Bromoxynil,Contra Costa,2023,8,215
+Bromoxynil,Contra Costa,2024,3,50.3
+Bromoxynil,Contra Costa,2025,4,49.8
+Bromoxynil,Fresno,2020,213,5820
+Bromoxynil,Fresno,2021,235,4912
+Bromoxynil,Fresno,2022,211,4049
+Bromoxynil,Fresno,2023,188,5188
+Bromoxynil,Fresno,2024,197,5458
+Bromoxynil,Fresno,2025,173,5553
+Bromoxynil,Glenn,2020,9,461
+Bromoxynil,Glenn,2023,7,123
+Bromoxynil,Glenn,2024,1,18.6
+Bromoxynil,Glenn,2025,3,87.8
+Bromoxynil,Imperial,2020,607,19467
+Bromoxynil,Imperial,2021,729,23619
+Bromoxynil,Imperial,2022,688,19993
+Bromoxynil,Imperial,2023,752,20756
+Bromoxynil,Imperial,2024,638,21397
+Bromoxynil,Imperial,2025,532,19062
+Bromoxynil,Inyo,2020,2,84.1
+Bromoxynil,Kern,2020,160,3233
+Bromoxynil,Kern,2021,105,1300
+Bromoxynil,Kern,2022,74,1147
+Bromoxynil,Kern,2023,84,1031
+Bromoxynil,Kern,2024,124,1696
+Bromoxynil,Kern,2025,105,1257
+Bromoxynil,Kings,2020,77,1296
+Bromoxynil,Kings,2021,65,1481
+Bromoxynil,Kings,2022,62,1560
+Bromoxynil,Kings,2023,77,2546
+Bromoxynil,Kings,2024,71,1706
+Bromoxynil,Kings,2025,57,1202
+Bromoxynil,Lake,2020,2,102
+Bromoxynil,Lake,2021,1,1.6
+Bromoxynil,Lake,2022,2,102
+Bromoxynil,Lake,2023,1,26.9
+Bromoxynil,Lake,2024,2,27.7
+Bromoxynil,Lake,2025,3,24.8
+Bromoxynil,Lassen,2020,10,165
+Bromoxynil,Lassen,2021,2,26.6
+Bromoxynil,Lassen,2022,2,56.8
+Bromoxynil,Lassen,2024,2,149
+Bromoxynil,Lassen,2025,3,77.6
+Bromoxynil,Los Angeles,2020,7,74.8
+Bromoxynil,Los Angeles,2021,9,91.4
+Bromoxynil,Los Angeles,2022,13,26.2
+Bromoxynil,Los Angeles,2023,8,115
+Bromoxynil,Los Angeles,2024,18,117
+Bromoxynil,Los Angeles,2025,18,48.6
+Bromoxynil,Madera,2020,12,374
+Bromoxynil,Madera,2021,25,543
+Bromoxynil,Madera,2022,18,361
+Bromoxynil,Madera,2023,17,269
+Bromoxynil,Madera,2024,23,418
+Bromoxynil,Madera,2025,34,1011
+Bromoxynil,Merced,2020,75,1304
+Bromoxynil,Merced,2021,77,1467
+Bromoxynil,Merced,2022,79,2018
+Bromoxynil,Merced,2023,69,975
+Bromoxynil,Merced,2024,85,1343
+Bromoxynil,Merced,2025,93,1427
+Bromoxynil,Modoc,2020,4,36.6
+Bromoxynil,Modoc,2021,40,201
+Bromoxynil,Modoc,2022,31,145
+Bromoxynil,Modoc,2023,21,108
+Bromoxynil,Modoc,2024,12,71.2
+Bromoxynil,Modoc,2025,5,24.8
+Bromoxynil,Mono,2020,1,2.7
+Bromoxynil,Mono,2021,1,1.8
+Bromoxynil,Mono,2022,1,2.7
+Bromoxynil,Monterey,2020,130,619
+Bromoxynil,Monterey,2021,139,818
+Bromoxynil,Monterey,2022,193,1025
+Bromoxynil,Monterey,2023,161,827
+Bromoxynil,Monterey,2024,139,503
+Bromoxynil,Monterey,2025,150,598
+Bromoxynil,Napa,2020,1,67.1
+Bromoxynil,Napa,2021,3,109
+Bromoxynil,Riverside,2020,360,3201
+Bromoxynil,Riverside,2021,363,3074
+Bromoxynil,Riverside,2022,265,1822
+Bromoxynil,Riverside,2023,326,2278
+Bromoxynil,Riverside,2024,315,2723
+Bromoxynil,Riverside,2025,286,1883
+Bromoxynil,Sacramento,2020,51,312
+Bromoxynil,Sacramento,2021,37,365
+Bromoxynil,Sacramento,2022,54,423
+Bromoxynil,Sacramento,2023,39,892
+Bromoxynil,Sacramento,2024,23,234
+Bromoxynil,Sacramento,2025,26,463
+Bromoxynil,San Benito,2020,38,287
+Bromoxynil,San Benito,2021,34,230
+Bromoxynil,San Benito,2022,29,232
+Bromoxynil,San Benito,2023,53,251
+Bromoxynil,San Benito,2024,57,320
+Bromoxynil,San Benito,2025,66,382
+Bromoxynil,San Bernardino,2020,1,14.3
+Bromoxynil,San Bernardino,2022,4,87.0
+Bromoxynil,San Bernardino,2025,1,33.5
+Bromoxynil,San Diego,2020,2,16.0
+Bromoxynil,San Diego,2021,1,3.4
+Bromoxynil,San Diego,2022,2,10.3
+Bromoxynil,San Diego,2023,1,2.9
+Bromoxynil,San Diego,2024,5,38.3
+Bromoxynil,San Diego,2025,2,19.6
+Bromoxynil,San Joaquin,2020,89,1350
+Bromoxynil,San Joaquin,2021,41,745
+Bromoxynil,San Joaquin,2022,37,501
+Bromoxynil,San Joaquin,2023,75,969
+Bromoxynil,San Joaquin,2024,73,1018
+Bromoxynil,San Joaquin,2025,104,1142
+Bromoxynil,San Luis Obispo,2020,74,574
+Bromoxynil,San Luis Obispo,2021,65,452
+Bromoxynil,San Luis Obispo,2022,50,281
+Bromoxynil,San Luis Obispo,2023,39,269
+Bromoxynil,San Luis Obispo,2024,53,691
+Bromoxynil,San Luis Obispo,2025,57,497
+Bromoxynil,Santa Barbara,2020,19,214
+Bromoxynil,Santa Barbara,2021,42,255
+Bromoxynil,Santa Barbara,2022,22,158
+Bromoxynil,Santa Barbara,2023,16,111
+Bromoxynil,Santa Barbara,2024,17,95.7
+Bromoxynil,Santa Barbara,2025,23,98.7
+Bromoxynil,Santa Clara,2020,38,208
+Bromoxynil,Santa Clara,2021,35,168
+Bromoxynil,Santa Clara,2022,39,142
+Bromoxynil,Santa Clara,2023,42,134
+Bromoxynil,Santa Clara,2024,20,171
+Bromoxynil,Santa Clara,2025,21,91.0
+Bromoxynil,Shasta,2020,2,100
+Bromoxynil,Shasta,2021,3,21.3
+Bromoxynil,Shasta,2022,3,74.5
+Bromoxynil,Shasta,2023,1,9.1
+Bromoxynil,Shasta,2024,3,96.9
+Bromoxynil,Siskiyou,2020,9,92.5
+Bromoxynil,Siskiyou,2021,15,245
+Bromoxynil,Siskiyou,2022,3,28.5
+Bromoxynil,Siskiyou,2023,10,114
+Bromoxynil,Siskiyou,2024,8,70.9
+Bromoxynil,Siskiyou,2025,8,71.2
+Bromoxynil,Solano,2020,18,271
+Bromoxynil,Solano,2021,11,400
+Bromoxynil,Solano,2022,9,147
+Bromoxynil,Solano,2023,36,614
+Bromoxynil,Solano,2024,47,799
+Bromoxynil,Solano,2025,24,410
+Bromoxynil,Sonoma,2020,8,620
+Bromoxynil,Sonoma,2021,12,587
+Bromoxynil,Sonoma,2022,6,112
+Bromoxynil,Sonoma,2023,6,249
+Bromoxynil,Sonoma,2024,9,548
+Bromoxynil,Sonoma,2025,10,408
+Bromoxynil,Stanislaus,2020,32,323
+Bromoxynil,Stanislaus,2021,41,357
+Bromoxynil,Stanislaus,2022,46,559
+Bromoxynil,Stanislaus,2023,34,385
+Bromoxynil,Stanislaus,2024,44,511
+Bromoxynil,Stanislaus,2025,69,724
+Bromoxynil,Sutter,2020,2,26.0
+Bromoxynil,Sutter,2021,1,14.2
+Bromoxynil,Sutter,2023,1,8.5
+Bromoxynil,Sutter,2024,8,187
+Bromoxynil,Sutter,2025,1,23.1
+Bromoxynil,Tehama,2020,1,17.1
+Bromoxynil,Tehama,2023,8,542
+Bromoxynil,Tehama,2024,2,166
+Bromoxynil,Tehama,2025,2,22.5
+Bromoxynil,Tulare,2020,15,175
+Bromoxynil,Tulare,2021,23,305
+Bromoxynil,Tulare,2022,25,709
+Bromoxynil,Tulare,2023,24,446
+Bromoxynil,Tulare,2024,24,305
+Bromoxynil,Tulare,2025,44,422
+Bromoxynil,Ventura,2020,1,7.1
+Bromoxynil,Ventura,2025,1,6.8
+Bromoxynil,Yolo,2020,40,776
+Bromoxynil,Yolo,2021,39,828
+Bromoxynil,Yolo,2022,48,816
+Bromoxynil,Yolo,2023,64,1210
+Bromoxynil,Yolo,2024,92,1717
+Bromoxynil,Yolo,2025,61,1600
+Bromoxynil,Yuba,2020,1,19.0
+Bromoxynil,Yuba,2021,1,14.4

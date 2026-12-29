@@ -1,0 +1,312 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Clothianidin,Alameda,2020,97,14.1
+Clothianidin,Alameda,2021,99,4.3
+Clothianidin,Alameda,2022,141,4.8
+Clothianidin,Alameda,2023,163,19.1
+Clothianidin,Alpine,2022,1,0.0
+Clothianidin,Alpine,2025,1,0.0
+Clothianidin,Amador,2020,3,0.2
+Clothianidin,Amador,2021,1,0.0
+Clothianidin,Amador,2022,13,2.0
+Clothianidin,Amador,2023,1,0.0
+Clothianidin,Amador,2024,14,1.9
+Clothianidin,Amador,2025,7,1.9
+Clothianidin,Butte,2020,61,3880
+Clothianidin,Butte,2021,53,36.1
+Clothianidin,Butte,2022,80,92.8
+Clothianidin,Butte,2023,72,29.8
+Clothianidin,Butte,2024,87,43.4
+Clothianidin,Butte,2025,109,89.8
+Clothianidin,Calaveras,2020,1,0.0
+Clothianidin,Calaveras,2021,8,0.0
+Clothianidin,Calaveras,2022,27,0.1
+Clothianidin,Calaveras,2023,22,3.0
+Clothianidin,Calaveras,2024,24,0.1
+Clothianidin,Calaveras,2025,12,6.5
+Clothianidin,Colusa,2020,16,24.5
+Clothianidin,Colusa,2021,13,3.9
+Clothianidin,Colusa,2022,7,5.9
+Clothianidin,Colusa,2023,10,5.3
+Clothianidin,Colusa,2024,27,37.5
+Clothianidin,Colusa,2025,42,48.0
+Clothianidin,Contra Costa,2020,133,653
+Clothianidin,Contra Costa,2021,136,101
+Clothianidin,Contra Costa,2022,142,230
+Clothianidin,Contra Costa,2023,168,198
+Clothianidin,Contra Costa,2024,216,152
+Clothianidin,Contra Costa,2025,203,962
+Clothianidin,Del Norte,2023,1,0.0
+Clothianidin,Del Norte,2025,1,0.0
+Clothianidin,El Dorado,2020,35,14.0
+Clothianidin,El Dorado,2021,45,20.7
+Clothianidin,El Dorado,2022,40,0.5
+Clothianidin,El Dorado,2023,32,0.3
+Clothianidin,El Dorado,2024,38,45.3
+Clothianidin,El Dorado,2025,69,20.6
+Clothianidin,Fresno,2020,665,2842
+Clothianidin,Fresno,2021,556,2175
+Clothianidin,Fresno,2022,580,2413
+Clothianidin,Fresno,2023,543,1948
+Clothianidin,Fresno,2024,597,1950
+Clothianidin,Fresno,2025,410,1377
+Clothianidin,Glenn,2020,5,0.3
+Clothianidin,Glenn,2021,11,11.5
+Clothianidin,Glenn,2022,23,8.9
+Clothianidin,Glenn,2023,21,26.6
+Clothianidin,Glenn,2024,25,24.2
+Clothianidin,Glenn,2025,50,86.5
+Clothianidin,Humboldt,2020,8,0.1
+Clothianidin,Humboldt,2021,12,0.1
+Clothianidin,Humboldt,2022,27,0.7
+Clothianidin,Humboldt,2023,18,0.6
+Clothianidin,Humboldt,2024,14,0.5
+Clothianidin,Humboldt,2025,17,1.6
+Clothianidin,Imperial,2020,37,188
+Clothianidin,Imperial,2021,23,120
+Clothianidin,Imperial,2022,28,136
+Clothianidin,Imperial,2023,37,277
+Clothianidin,Imperial,2024,42,309
+Clothianidin,Imperial,2025,46,173
+Clothianidin,Inyo,2022,3,0.0
+Clothianidin,Inyo,2024,13,0.0
+Clothianidin,Inyo,2025,21,0.0
+Clothianidin,Kern,2020,232,916
+Clothianidin,Kern,2021,199,671
+Clothianidin,Kern,2022,269,896
+Clothianidin,Kern,2023,240,1082
+Clothianidin,Kern,2024,229,222
+Clothianidin,Kern,2025,202,329
+Clothianidin,Kings,2020,158,892
+Clothianidin,Kings,2021,82,443
+Clothianidin,Kings,2022,74,252
+Clothianidin,Kings,2023,82,195
+Clothianidin,Kings,2024,130,491
+Clothianidin,Kings,2025,76,161
+Clothianidin,Lake,2020,3,0.8
+Clothianidin,Lake,2021,3,2.7
+Clothianidin,Lake,2022,16,33.6
+Clothianidin,Lake,2023,41,23.2
+Clothianidin,Lake,2024,9,0.0
+Clothianidin,Lake,2025,6,0.0
+Clothianidin,Lassen,2021,2,1.4
+Clothianidin,Lassen,2022,4,0.0
+Clothianidin,Lassen,2023,15,0.0
+Clothianidin,Lassen,2024,4,1.3
+Clothianidin,Lassen,2025,4,1.4
+Clothianidin,Los Angeles,2020,517,106
+Clothianidin,Los Angeles,2021,532,204
+Clothianidin,Los Angeles,2022,670,145
+Clothianidin,Los Angeles,2023,620,85.1
+Clothianidin,Los Angeles,2024,940,109
+Clothianidin,Los Angeles,2025,765,230
+Clothianidin,Madera,2020,72,363
+Clothianidin,Madera,2021,95,404
+Clothianidin,Madera,2022,63,180
+Clothianidin,Madera,2023,98,451
+Clothianidin,Madera,2024,124,372
+Clothianidin,Madera,2025,86,298
+Clothianidin,Marin,2020,21,5.9
+Clothianidin,Marin,2021,31,5.1
+Clothianidin,Marin,2022,81,0.7
+Clothianidin,Marin,2023,80,0.5
+Clothianidin,Marin,2024,95,2.0
+Clothianidin,Marin,2025,101,17.8
+Clothianidin,Mariposa,2021,5,0.0
+Clothianidin,Mariposa,2022,3,0.0
+Clothianidin,Mariposa,2023,4,0.0
+Clothianidin,Mariposa,2024,6,0.0
+Clothianidin,Mariposa,2025,8,0.0
+Clothianidin,Mendocino,2021,2,0.0
+Clothianidin,Mendocino,2022,4,0.6
+Clothianidin,Mendocino,2023,10,8.7
+Clothianidin,Mendocino,2024,25,0.7
+Clothianidin,Mendocino,2025,31,0.4
+Clothianidin,Merced,2020,302,1042
+Clothianidin,Merced,2021,223,580
+Clothianidin,Merced,2022,282,938
+Clothianidin,Merced,2023,251,893
+Clothianidin,Merced,2024,309,1198
+Clothianidin,Merced,2025,190,508
+Clothianidin,Modoc,2020,2,0.0
+Clothianidin,Modoc,2022,1,0.0
+Clothianidin,Mono,2021,1,0.1
+Clothianidin,Mono,2024,9,0.0
+Clothianidin,Mono,2025,15,0.0
+Clothianidin,Monterey,2020,2229,8580
+Clothianidin,Monterey,2021,1831,4321
+Clothianidin,Monterey,2022,2016,8009
+Clothianidin,Monterey,2023,2938,8310
+Clothianidin,Monterey,2024,3654,8328
+Clothianidin,Monterey,2025,3485,8061
+Clothianidin,Napa,2020,292,281
+Clothianidin,Napa,2021,148,210
+Clothianidin,Napa,2022,253,378
+Clothianidin,Napa,2023,160,768
+Clothianidin,Napa,2024,105,68.4
+Clothianidin,Napa,2025,64,22.0
+Clothianidin,Nevada,2020,12,0.2
+Clothianidin,Nevada,2021,9,0.3
+Clothianidin,Nevada,2022,18,2.5
+Clothianidin,Nevada,2023,16,2.4
+Clothianidin,Nevada,2024,15,0.3
+Clothianidin,Nevada,2025,26,0.2
+Clothianidin,Orange,2020,243,53.5
+Clothianidin,Orange,2021,216,38.3
+Clothianidin,Orange,2022,304,26.3
+Clothianidin,Orange,2023,269,2861
+Clothianidin,Orange,2024,408,733
+Clothianidin,Orange,2025,337,18.4
+Clothianidin,Placer,2020,61,72.2
+Clothianidin,Placer,2021,52,55.1
+Clothianidin,Placer,2022,76,24.8
+Clothianidin,Placer,2023,71,39.5
+Clothianidin,Placer,2024,85,41.1
+Clothianidin,Placer,2025,103,35.8
+Clothianidin,Plumas,2022,1,0.0
+Clothianidin,Plumas,2023,16,0.0
+Clothianidin,Plumas,2024,2,1.3
+Clothianidin,Riverside,2020,171,99.1
+Clothianidin,Riverside,2021,187,19.7
+Clothianidin,Riverside,2022,179,74.8
+Clothianidin,Riverside,2023,189,25.5
+Clothianidin,Riverside,2024,270,37.2
+Clothianidin,Riverside,2025,274,29.1
+Clothianidin,Sacramento,2020,139,83.0
+Clothianidin,Sacramento,2021,147,42.6
+Clothianidin,Sacramento,2022,222,24.5
+Clothianidin,Sacramento,2023,190,34.9
+Clothianidin,Sacramento,2024,312,144
+Clothianidin,Sacramento,2025,212,116
+Clothianidin,San Benito,2020,61,48.1
+Clothianidin,San Benito,2021,107,86.4
+Clothianidin,San Benito,2022,109,137
+Clothianidin,San Benito,2023,126,152
+Clothianidin,San Benito,2024,104,68.5
+Clothianidin,San Benito,2025,94,65.5
+Clothianidin,San Bernardino,2020,145,51.0
+Clothianidin,San Bernardino,2021,125,21.0
+Clothianidin,San Bernardino,2022,184,4.1
+Clothianidin,San Bernardino,2023,120,7.8
+Clothianidin,San Bernardino,2024,212,4.3
+Clothianidin,San Bernardino,2025,163,17.7
+Clothianidin,San Diego,2020,168,84.9
+Clothianidin,San Diego,2021,174,9.7
+Clothianidin,San Diego,2022,223,32.2
+Clothianidin,San Diego,2023,253,23.2
+Clothianidin,San Diego,2024,348,19.7
+Clothianidin,San Diego,2025,312,10.7
+Clothianidin,San Francisco,2020,55,2.4
+Clothianidin,San Francisco,2021,69,0.8
+Clothianidin,San Francisco,2022,108,1.3
+Clothianidin,San Francisco,2023,116,0.4
+Clothianidin,San Francisco,2024,156,1.5
+Clothianidin,San Francisco,2025,113,0.4
+Clothianidin,San Joaquin,2020,130,280
+Clothianidin,San Joaquin,2021,134,145
+Clothianidin,San Joaquin,2022,145,140
+Clothianidin,San Joaquin,2023,166,129
+Clothianidin,San Joaquin,2024,273,227
+Clothianidin,San Joaquin,2025,300,474
+Clothianidin,San Luis Obispo,2020,123,105
+Clothianidin,San Luis Obispo,2021,80,113
+Clothianidin,San Luis Obispo,2022,199,446
+Clothianidin,San Luis Obispo,2023,186,124
+Clothianidin,San Luis Obispo,2024,160,278
+Clothianidin,San Luis Obispo,2025,116,72.6
+Clothianidin,San Mateo,2020,84,13.9
+Clothianidin,San Mateo,2021,102,30.7
+Clothianidin,San Mateo,2022,94,7.6
+Clothianidin,San Mateo,2023,103,5.3
+Clothianidin,San Mateo,2024,174,10.6
+Clothianidin,San Mateo,2025,133,3.8
+Clothianidin,Santa Barbara,2020,713,584
+Clothianidin,Santa Barbara,2021,795,730
+Clothianidin,Santa Barbara,2022,589,708
+Clothianidin,Santa Barbara,2023,421,444
+Clothianidin,Santa Barbara,2024,415,438
+Clothianidin,Santa Barbara,2025,460,450
+Clothianidin,Santa Clara,2020,359,962
+Clothianidin,Santa Clara,2021,320,92.7
+Clothianidin,Santa Clara,2022,328,117
+Clothianidin,Santa Clara,2023,392,397
+Clothianidin,Santa Clara,2024,538,116
+Clothianidin,Santa Clara,2025,556,179
+Clothianidin,Santa Cruz,2020,21,14.1
+Clothianidin,Santa Cruz,2021,26,10.0
+Clothianidin,Santa Cruz,2022,23,2.2
+Clothianidin,Santa Cruz,2023,34,4.8
+Clothianidin,Santa Cruz,2024,26,2.7
+Clothianidin,Santa Cruz,2025,35,0.9
+Clothianidin,Shasta,2020,38,21.2
+Clothianidin,Shasta,2021,45,8.8
+Clothianidin,Shasta,2022,41,3.0
+Clothianidin,Shasta,2023,45,5.6
+Clothianidin,Shasta,2024,51,3.5
+Clothianidin,Shasta,2025,49,19.2
+Clothianidin,Sierra,2020,1,0.0
+Clothianidin,Sierra,2023,2,0.0
+Clothianidin,Siskiyou,2021,2,0.0
+Clothianidin,Siskiyou,2022,5,0.2
+Clothianidin,Siskiyou,2023,2,0.0
+Clothianidin,Siskiyou,2024,1,0.0
+Clothianidin,Siskiyou,2025,1,0.0
+Clothianidin,Solano,2020,53,19.9
+Clothianidin,Solano,2021,83,551
+Clothianidin,Solano,2022,84,24.8
+Clothianidin,Solano,2023,94,13.4
+Clothianidin,Solano,2024,95,14.9
+Clothianidin,Solano,2025,73,3.1
+Clothianidin,Sonoma,2020,150,280
+Clothianidin,Sonoma,2021,139,204
+Clothianidin,Sonoma,2022,139,130
+Clothianidin,Sonoma,2023,133,412
+Clothianidin,Sonoma,2024,127,314
+Clothianidin,Sonoma,2025,121,23.8
+Clothianidin,Stanislaus,2020,934,359
+Clothianidin,Stanislaus,2021,404,356
+Clothianidin,Stanislaus,2022,94,84.4
+Clothianidin,Stanislaus,2023,297,181
+Clothianidin,Stanislaus,2024,486,875
+Clothianidin,Stanislaus,2025,229,621
+Clothianidin,Sutter,2020,140,296
+Clothianidin,Sutter,2021,126,262
+Clothianidin,Sutter,2022,131,228
+Clothianidin,Sutter,2023,87,120
+Clothianidin,Sutter,2024,124,186
+Clothianidin,Sutter,2025,131,202
+Clothianidin,Tehama,2020,9,23.0
+Clothianidin,Tehama,2021,20,42.7
+Clothianidin,Tehama,2022,14,12.1
+Clothianidin,Tehama,2023,12,0.0
+Clothianidin,Tehama,2024,11,0.0
+Clothianidin,Tehama,2025,19,0.1
+Clothianidin,Tulare,2020,206,561
+Clothianidin,Tulare,2021,147,294
+Clothianidin,Tulare,2022,168,396
+Clothianidin,Tulare,2023,108,150
+Clothianidin,Tulare,2024,146,174
+Clothianidin,Tulare,2025,132,104
+Clothianidin,Tuolumne,2020,4,0.0
+Clothianidin,Tuolumne,2021,10,0.1
+Clothianidin,Tuolumne,2022,16,0.0
+Clothianidin,Tuolumne,2023,22,0.0
+Clothianidin,Tuolumne,2024,26,0.1
+Clothianidin,Tuolumne,2025,16,0.0
+Clothianidin,Ventura,2020,242,188
+Clothianidin,Ventura,2021,252,190
+Clothianidin,Ventura,2022,278,198
+Clothianidin,Ventura,2023,317,221
+Clothianidin,Ventura,2024,361,237
+Clothianidin,Ventura,2025,311,232
+Clothianidin,Yolo,2020,48,31.2
+Clothianidin,Yolo,2021,49,21.1
+Clothianidin,Yolo,2022,44,3.0
+Clothianidin,Yolo,2023,43,4.4
+Clothianidin,Yolo,2024,62,11.8
+Clothianidin,Yolo,2025,50,1.2
+Clothianidin,Yuba,2020,30,99.9
+Clothianidin,Yuba,2021,24,41.7
+Clothianidin,Yuba,2022,42,95.8
+Clothianidin,Yuba,2023,33,30.3
+Clothianidin,Yuba,2024,64,31.9
+Clothianidin,Yuba,2025,59,33.9

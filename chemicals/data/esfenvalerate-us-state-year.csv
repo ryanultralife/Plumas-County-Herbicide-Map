@@ -1,0 +1,283 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Esfenvalerate,Alabama,2013,3575,6431,3
+Esfenvalerate,Alabama,2014,252,1521,3
+Esfenvalerate,Alabama,2015,1142,2717,3
+Esfenvalerate,Alabama,2016,182,1086,12
+Esfenvalerate,Alabama,2017,36,131,18
+Esfenvalerate,Alabama,2018,38,846,1
+Esfenvalerate,Arizona,2013,1427,1492,0
+Esfenvalerate,Arizona,2014,1010,1153,0
+Esfenvalerate,Arizona,2015,1168,1182,0
+Esfenvalerate,Arizona,2016,318,444,0
+Esfenvalerate,Arizona,2017,436,430,0
+Esfenvalerate,Arizona,2018,2802,3081,0
+Esfenvalerate,Arkansas,2013,110,152,0
+Esfenvalerate,Arkansas,2014,80,2282,17
+Esfenvalerate,Arkansas,2015,395,849,10
+Esfenvalerate,Arkansas,2016,2,2,0
+Esfenvalerate,Arkansas,2017,136,205,9
+Esfenvalerate,Arkansas,2018,16,743,23
+Esfenvalerate,California,2013,41116,41116,0
+Esfenvalerate,California,2014,32892,32892,0
+Esfenvalerate,California,2015,39006,39006,0
+Esfenvalerate,California,2016,37160,37160,0
+Esfenvalerate,California,2017,32161,32161,0
+Esfenvalerate,California,2018,39807,39807,0
+Esfenvalerate,Colorado,2013,493,1810,29
+Esfenvalerate,Colorado,2014,1002,1863,6
+Esfenvalerate,Colorado,2015,943,1799,3
+Esfenvalerate,Colorado,2016,806,1875,7
+Esfenvalerate,Colorado,2017,475,2278,15
+Esfenvalerate,Colorado,2018,224,594,18
+Esfenvalerate,Connecticut,2013,24,57,0
+Esfenvalerate,Connecticut,2014,33,127,0
+Esfenvalerate,Connecticut,2015,159,226,0
+Esfenvalerate,Connecticut,2016,108,125,0
+Esfenvalerate,Connecticut,2017,9,23,0
+Esfenvalerate,Connecticut,2018,46,46,0
+Esfenvalerate,Delaware,2013,2,1803,2
+Esfenvalerate,Delaware,2014,0,0,0
+Esfenvalerate,Delaware,2015,2,2,0
+Esfenvalerate,Delaware,2016,2,2,0
+Esfenvalerate,Florida,2013,4145,4924,3
+Esfenvalerate,Florida,2014,4392,5271,0
+Esfenvalerate,Florida,2015,2155,2790,1
+Esfenvalerate,Florida,2016,425,978,21
+Esfenvalerate,Florida,2017,3744,4418,1
+Esfenvalerate,Florida,2018,1581,3900,22
+Esfenvalerate,Georgia,2013,1209,4672,37
+Esfenvalerate,Georgia,2014,1764,3041,5
+Esfenvalerate,Georgia,2015,1056,3532,2
+Esfenvalerate,Georgia,2016,1382,3723,41
+Esfenvalerate,Georgia,2017,1449,2051,5
+Esfenvalerate,Georgia,2018,81,3390,57
+Esfenvalerate,Idaho,2013,2767,4137,1
+Esfenvalerate,Idaho,2014,2071,2524,0
+Esfenvalerate,Idaho,2015,1762,2203,0
+Esfenvalerate,Idaho,2016,2867,3797,1
+Esfenvalerate,Idaho,2017,2138,3109,0
+Esfenvalerate,Idaho,2018,1606,1632,2
+Esfenvalerate,Illinois,2013,2616,8167,2
+Esfenvalerate,Illinois,2014,12604,26865,0
+Esfenvalerate,Illinois,2015,4724,11424,19
+Esfenvalerate,Illinois,2016,1165,7182,26
+Esfenvalerate,Illinois,2017,5756,8492,3
+Esfenvalerate,Illinois,2018,3862,17120,34
+Esfenvalerate,Indiana,2013,261,1796,21
+Esfenvalerate,Indiana,2014,280,12278,0
+Esfenvalerate,Indiana,2015,216,5083,58
+Esfenvalerate,Indiana,2016,498,4173,33
+Esfenvalerate,Indiana,2017,583,3055,22
+Esfenvalerate,Indiana,2018,1204,4187,50
+Esfenvalerate,Iowa,2013,2888,6788,3
+Esfenvalerate,Iowa,2014,6284,20882,4
+Esfenvalerate,Iowa,2015,11373,22950,18
+Esfenvalerate,Iowa,2016,9481,17368,3
+Esfenvalerate,Iowa,2017,3981,9778,5
+Esfenvalerate,Iowa,2018,1315,5625,33
+Esfenvalerate,Kansas,2013,229,752,29
+Esfenvalerate,Kansas,2014,246,4969,59
+Esfenvalerate,Kansas,2015,339,20675,74
+Esfenvalerate,Kansas,2016,587,2332,59
+Esfenvalerate,Kansas,2017,13,4155,72
+Esfenvalerate,Kansas,2018,12,261,24
+Esfenvalerate,Kentucky,2013,118,1537,0
+Esfenvalerate,Kentucky,2014,344,4636,0
+Esfenvalerate,Kentucky,2015,45,1693,2
+Esfenvalerate,Kentucky,2016,16,1409,2
+Esfenvalerate,Kentucky,2017,12,947,1
+Esfenvalerate,Kentucky,2018,18,701,2
+Esfenvalerate,Louisiana,2013,359,439,14
+Esfenvalerate,Louisiana,2014,4,370,34
+Esfenvalerate,Louisiana,2017,49,49,0
+Esfenvalerate,Maine,2013,7,146,15
+Esfenvalerate,Maine,2014,325,426,9
+Esfenvalerate,Maine,2015,280,323,0
+Esfenvalerate,Maine,2016,151,154,0
+Esfenvalerate,Maine,2017,89,91,0
+Esfenvalerate,Maine,2018,108,111,0
+Esfenvalerate,Maryland,2013,103,4476,0
+Esfenvalerate,Maryland,2014,54,795,0
+Esfenvalerate,Maryland,2015,100,285,0
+Esfenvalerate,Maryland,2016,79,79,0
+Esfenvalerate,Maryland,2017,25,1158,0
+Esfenvalerate,Maryland,2018,2,2,0
+Esfenvalerate,Massachusetts,2013,108,221,0
+Esfenvalerate,Massachusetts,2014,69,215,0
+Esfenvalerate,Massachusetts,2015,172,268,0
+Esfenvalerate,Massachusetts,2016,189,213,0
+Esfenvalerate,Massachusetts,2017,17,46,1
+Esfenvalerate,Massachusetts,2018,75,75,0
+Esfenvalerate,Michigan,2013,6428,11949,1
+Esfenvalerate,Michigan,2014,4001,15510,1
+Esfenvalerate,Michigan,2015,4966,8199,1
+Esfenvalerate,Michigan,2016,3228,5420,1
+Esfenvalerate,Michigan,2017,2247,3620,0
+Esfenvalerate,Michigan,2018,3376,5122,0
+Esfenvalerate,Minnesota,2013,9555,16190,0
+Esfenvalerate,Minnesota,2014,8247,22072,0
+Esfenvalerate,Minnesota,2015,2727,6605,11
+Esfenvalerate,Minnesota,2016,5322,14017,0
+Esfenvalerate,Minnesota,2017,4191,11094,1
+Esfenvalerate,Minnesota,2018,848,13403,4
+Esfenvalerate,Mississippi,2013,280,3713,9
+Esfenvalerate,Mississippi,2014,100,620,48
+Esfenvalerate,Mississippi,2015,179,182,0
+Esfenvalerate,Mississippi,2016,235,1668,37
+Esfenvalerate,Mississippi,2017,7,7,0
+Esfenvalerate,Mississippi,2018,41,38,0
+Esfenvalerate,Missouri,2013,2381,4425,5
+Esfenvalerate,Missouri,2014,5534,15245,5
+Esfenvalerate,Missouri,2015,37,4463,44
+Esfenvalerate,Missouri,2016,36,3190,21
+Esfenvalerate,Missouri,2017,879,5115,31
+Esfenvalerate,Missouri,2018,1127,5999,52
+Esfenvalerate,Montana,2013,234,1720,21
+Esfenvalerate,Montana,2014,189,4810,25
+Esfenvalerate,Montana,2015,318,9973,30
+Esfenvalerate,Montana,2016,707,1678,21
+Esfenvalerate,Montana,2017,121,156,9
+Esfenvalerate,Montana,2018,41,66,13
+Esfenvalerate,Nebraska,2013,819,6357,57
+Esfenvalerate,Nebraska,2014,5099,17309,32
+Esfenvalerate,Nebraska,2015,1989,10410,34
+Esfenvalerate,Nebraska,2016,2998,10507,58
+Esfenvalerate,Nebraska,2017,904,5016,58
+Esfenvalerate,Nebraska,2018,413,2469,61
+Esfenvalerate,Nevada,2013,166,165,0
+Esfenvalerate,Nevada,2014,139,139,0
+Esfenvalerate,Nevada,2015,109,109,0
+Esfenvalerate,Nevada,2016,107,107,0
+Esfenvalerate,Nevada,2017,99,99,0
+Esfenvalerate,Nevada,2018,61,61,0
+Esfenvalerate,New Hampshire,2013,10,15,0
+Esfenvalerate,New Hampshire,2014,9,49,0
+Esfenvalerate,New Hampshire,2015,95,101,0
+Esfenvalerate,New Hampshire,2016,74,74,0
+Esfenvalerate,New Hampshire,2017,27,27,0
+Esfenvalerate,New Hampshire,2018,29,29,0
+Esfenvalerate,New Jersey,2013,314,412,1
+Esfenvalerate,New Jersey,2014,327,521,1
+Esfenvalerate,New Jersey,2015,188,752,1
+Esfenvalerate,New Jersey,2016,212,257,1
+Esfenvalerate,New Jersey,2017,25,39,1
+Esfenvalerate,New Jersey,2018,14,14,0
+Esfenvalerate,New Mexico,2013,232,416,11
+Esfenvalerate,New Mexico,2014,190,265,1
+Esfenvalerate,New Mexico,2015,293,962,4
+Esfenvalerate,New Mexico,2016,37,52,0
+Esfenvalerate,New Mexico,2017,124,167,0
+Esfenvalerate,New Mexico,2018,16,84,11
+Esfenvalerate,New York,2013,790,1851,3
+Esfenvalerate,New York,2014,176,2205,3
+Esfenvalerate,New York,2015,931,3145,15
+Esfenvalerate,New York,2016,413,1512,1
+Esfenvalerate,New York,2017,504,539,10
+Esfenvalerate,New York,2018,1009,1152,0
+Esfenvalerate,North Carolina,2013,1230,6714,0
+Esfenvalerate,North Carolina,2014,2079,2388,0
+Esfenvalerate,North Carolina,2015,1552,2505,0
+Esfenvalerate,North Carolina,2016,450,640,24
+Esfenvalerate,North Carolina,2017,53,609,32
+Esfenvalerate,North Carolina,2018,107,281,18
+Esfenvalerate,North Dakota,2013,2823,12695,23
+Esfenvalerate,North Dakota,2014,6252,14571,0
+Esfenvalerate,North Dakota,2015,2591,13587,14
+Esfenvalerate,North Dakota,2016,3138,7652,4
+Esfenvalerate,North Dakota,2017,2486,10216,19
+Esfenvalerate,North Dakota,2018,1972,3140,36
+Esfenvalerate,Ohio,2013,1976,3473,17
+Esfenvalerate,Ohio,2014,4396,11036,8
+Esfenvalerate,Ohio,2015,101,4105,49
+Esfenvalerate,Ohio,2016,924,3871,29
+Esfenvalerate,Ohio,2017,137,3383,8
+Esfenvalerate,Ohio,2018,60,3734,29
+Esfenvalerate,Oklahoma,2013,976,988,5
+Esfenvalerate,Oklahoma,2014,450,833,5
+Esfenvalerate,Oklahoma,2015,1922,4645,11
+Esfenvalerate,Oklahoma,2016,63,256,34
+Esfenvalerate,Oklahoma,2017,74,405,31
+Esfenvalerate,Oklahoma,2018,109,151,32
+Esfenvalerate,Oregon,2013,3521,3987,1
+Esfenvalerate,Oregon,2014,4340,4586,1
+Esfenvalerate,Oregon,2015,3507,4079,0
+Esfenvalerate,Oregon,2016,2998,3398,0
+Esfenvalerate,Oregon,2017,4043,4801,0
+Esfenvalerate,Oregon,2018,4167,5775,4
+Esfenvalerate,Pennsylvania,2013,1084,3483,1
+Esfenvalerate,Pennsylvania,2014,362,735,8
+Esfenvalerate,Pennsylvania,2015,931,2893,0
+Esfenvalerate,Pennsylvania,2016,303,1272,8
+Esfenvalerate,Pennsylvania,2017,33,531,22
+Esfenvalerate,Pennsylvania,2018,85,349,22
+Esfenvalerate,Rhode Island,2013,15,27,0
+Esfenvalerate,Rhode Island,2014,8,17,0
+Esfenvalerate,Rhode Island,2015,25,27,0
+Esfenvalerate,Rhode Island,2016,12,12,0
+Esfenvalerate,Rhode Island,2017,4,4,0
+Esfenvalerate,Rhode Island,2018,4,4,0
+Esfenvalerate,South Carolina,2013,147,3548,7
+Esfenvalerate,South Carolina,2014,181,716,0
+Esfenvalerate,South Carolina,2015,88,262,18
+Esfenvalerate,South Carolina,2016,9,216,24
+Esfenvalerate,South Carolina,2017,886,1586,17
+Esfenvalerate,South Carolina,2018,0,297,17
+Esfenvalerate,South Dakota,2013,4866,9208,15
+Esfenvalerate,South Dakota,2014,7107,18719,1
+Esfenvalerate,South Dakota,2015,3810,8281,17
+Esfenvalerate,South Dakota,2016,3637,6729,13
+Esfenvalerate,South Dakota,2017,4464,6187,12
+Esfenvalerate,South Dakota,2018,3887,7280,35
+Esfenvalerate,Tennessee,2013,439,11792,2
+Esfenvalerate,Tennessee,2014,1043,2260,0
+Esfenvalerate,Tennessee,2015,331,1000,6
+Esfenvalerate,Tennessee,2016,2168,3238,12
+Esfenvalerate,Tennessee,2017,302,498,6
+Esfenvalerate,Tennessee,2018,623,623,0
+Esfenvalerate,Texas,2013,691,8121,98
+Esfenvalerate,Texas,2014,993,2020,59
+Esfenvalerate,Texas,2015,394,18565,88
+Esfenvalerate,Texas,2016,79,124,49
+Esfenvalerate,Texas,2017,1018,10883,67
+Esfenvalerate,Texas,2018,17,144,93
+Esfenvalerate,Utah,2013,156,178,1
+Esfenvalerate,Utah,2014,259,259,0
+Esfenvalerate,Utah,2015,10,47,1
+Esfenvalerate,Utah,2016,7,27,1
+Esfenvalerate,Utah,2017,58,110,0
+Esfenvalerate,Utah,2018,2,2,0
+Esfenvalerate,Vermont,2013,18,25,0
+Esfenvalerate,Vermont,2014,4,71,0
+Esfenvalerate,Vermont,2015,82,162,0
+Esfenvalerate,Vermont,2016,118,118,0
+Esfenvalerate,Vermont,2017,45,47,0
+Esfenvalerate,Vermont,2018,41,41,0
+Esfenvalerate,Virginia,2013,1676,7841,6
+Esfenvalerate,Virginia,2014,1227,3837,6
+Esfenvalerate,Virginia,2015,729,1101,6
+Esfenvalerate,Virginia,2016,175,247,21
+Esfenvalerate,Virginia,2017,1048,3777,12
+Esfenvalerate,Virginia,2018,237,237,0
+Esfenvalerate,Washington,2013,110,2955,5
+Esfenvalerate,Washington,2014,6028,8190,0
+Esfenvalerate,Washington,2015,6804,7159,0
+Esfenvalerate,Washington,2016,1614,3315,0
+Esfenvalerate,Washington,2017,1316,3696,2
+Esfenvalerate,Washington,2018,235,1919,2
+Esfenvalerate,West Virginia,2013,254,286,0
+Esfenvalerate,West Virginia,2014,231,306,0
+Esfenvalerate,West Virginia,2015,202,209,0
+Esfenvalerate,West Virginia,2016,29,29,0
+Esfenvalerate,West Virginia,2017,269,269,0
+Esfenvalerate,Wisconsin,2013,1043,3244,0
+Esfenvalerate,Wisconsin,2014,1175,4581,1
+Esfenvalerate,Wisconsin,2015,1180,4198,0
+Esfenvalerate,Wisconsin,2016,594,4129,0
+Esfenvalerate,Wisconsin,2017,207,2166,2
+Esfenvalerate,Wisconsin,2018,946,3707,0
+Esfenvalerate,Wyoming,2013,36,149,3
+Esfenvalerate,Wyoming,2014,95,517,3
+Esfenvalerate,Wyoming,2015,32,435,4
+Esfenvalerate,Wyoming,2016,28,178,3
+Esfenvalerate,Wyoming,2017,38,97,3
+Esfenvalerate,Wyoming,2018,34,53,3

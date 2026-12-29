@@ -1,0 +1,285 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Boscalid,Alameda,2020,15,27.9
+Boscalid,Alameda,2021,88,233
+Boscalid,Alameda,2022,69,123
+Boscalid,Alameda,2023,63,155
+Boscalid,Amador,2020,31,74.1
+Boscalid,Amador,2021,30,137
+Boscalid,Amador,2022,18,57.0
+Boscalid,Amador,2023,57,158
+Boscalid,Amador,2024,46,107
+Boscalid,Amador,2025,32,87.6
+Boscalid,Butte,2020,165,1955
+Boscalid,Butte,2021,83,720
+Boscalid,Butte,2022,60,443
+Boscalid,Butte,2023,136,1232
+Boscalid,Butte,2024,66,331
+Boscalid,Butte,2025,44,169
+Boscalid,Calaveras,2020,19,23.8
+Boscalid,Calaveras,2021,6,15.7
+Boscalid,Calaveras,2022,10,17.9
+Boscalid,Calaveras,2023,13,39.5
+Boscalid,Calaveras,2024,8,15.7
+Boscalid,Calaveras,2025,4,10.7
+Boscalid,Colusa,2020,61,1437
+Boscalid,Colusa,2021,88,3517
+Boscalid,Colusa,2022,11,240
+Boscalid,Colusa,2023,3,18.7
+Boscalid,Colusa,2024,7,64.7
+Boscalid,Colusa,2025,9,191
+Boscalid,Contra Costa,2020,31,93.7
+Boscalid,Contra Costa,2021,28,91.2
+Boscalid,Contra Costa,2022,42,125
+Boscalid,Contra Costa,2023,126,380
+Boscalid,Contra Costa,2024,86,218
+Boscalid,Contra Costa,2025,67,178
+Boscalid,El Dorado,2020,108,250
+Boscalid,El Dorado,2021,108,251
+Boscalid,El Dorado,2022,82,186
+Boscalid,El Dorado,2023,107,223
+Boscalid,El Dorado,2024,42,106
+Boscalid,El Dorado,2025,91,210
+Boscalid,Fresno,2020,737,5996
+Boscalid,Fresno,2021,527,5254
+Boscalid,Fresno,2022,360,3091
+Boscalid,Fresno,2023,889,6032
+Boscalid,Fresno,2024,1257,10970
+Boscalid,Fresno,2025,1143,9814
+Boscalid,Glenn,2020,189,2368
+Boscalid,Glenn,2021,141,2000
+Boscalid,Glenn,2022,24,417
+Boscalid,Glenn,2023,103,1750
+Boscalid,Glenn,2024,106,789
+Boscalid,Glenn,2025,11,227
+Boscalid,Humboldt,2020,22,3.7
+Boscalid,Humboldt,2021,22,12.2
+Boscalid,Humboldt,2022,7,1.6
+Boscalid,Humboldt,2023,17,0.5
+Boscalid,Humboldt,2024,35,16.5
+Boscalid,Humboldt,2025,20,9.3
+Boscalid,Imperial,2020,239,678
+Boscalid,Imperial,2021,254,748
+Boscalid,Imperial,2022,198,606
+Boscalid,Imperial,2023,185,794
+Boscalid,Imperial,2024,196,1274
+Boscalid,Imperial,2025,166,964
+Boscalid,Kern,2020,580,6308
+Boscalid,Kern,2021,500,5349
+Boscalid,Kern,2022,508,6465
+Boscalid,Kern,2023,1104,14143
+Boscalid,Kern,2024,1010,9919
+Boscalid,Kern,2025,996,9282
+Boscalid,Kings,2020,102,884
+Boscalid,Kings,2021,85,648
+Boscalid,Kings,2022,60,373
+Boscalid,Kings,2023,173,1344
+Boscalid,Kings,2024,138,738
+Boscalid,Kings,2025,98,690
+Boscalid,Lake,2020,7,16.8
+Boscalid,Lake,2021,5,94.3
+Boscalid,Lake,2022,8,45.1
+Boscalid,Lake,2023,4,45.4
+Boscalid,Lake,2024,2,5.8
+Boscalid,Lake,2025,6,52.2
+Boscalid,Lassen,2020,2,23.6
+Boscalid,Lassen,2023,1,17.1
+Boscalid,Los Angeles,2020,88,222
+Boscalid,Los Angeles,2021,103,244
+Boscalid,Los Angeles,2022,83,425
+Boscalid,Los Angeles,2023,49,197
+Boscalid,Los Angeles,2024,59,200
+Boscalid,Los Angeles,2025,65,261
+Boscalid,Madera,2020,139,1628
+Boscalid,Madera,2021,163,1886
+Boscalid,Madera,2022,77,839
+Boscalid,Madera,2023,228,2460
+Boscalid,Madera,2024,329,3958
+Boscalid,Madera,2025,206,2243
+Boscalid,Marin,2020,10,63.4
+Boscalid,Marin,2021,9,8.5
+Boscalid,Marin,2022,6,1.4
+Boscalid,Marin,2023,5,19.6
+Boscalid,Marin,2024,5,12.8
+Boscalid,Marin,2025,2,1.7
+Boscalid,Mendocino,2020,15,75.6
+Boscalid,Mendocino,2021,9,54.9
+Boscalid,Mendocino,2022,17,113
+Boscalid,Mendocino,2023,30,211
+Boscalid,Mendocino,2024,29,110
+Boscalid,Mendocino,2025,24,56.5
+Boscalid,Merced,2020,212,2263
+Boscalid,Merced,2021,217,2666
+Boscalid,Merced,2022,123,1093
+Boscalid,Merced,2023,453,4144
+Boscalid,Merced,2024,375,2896
+Boscalid,Merced,2025,552,4310
+Boscalid,Modoc,2020,9,103
+Boscalid,Modoc,2021,7,98.5
+Boscalid,Modoc,2022,20,184
+Boscalid,Modoc,2023,4,62.2
+Boscalid,Modoc,2024,22,342
+Boscalid,Modoc,2025,15,245
+Boscalid,Monterey,2020,5947,26184
+Boscalid,Monterey,2021,5901,25898
+Boscalid,Monterey,2022,6201,25396
+Boscalid,Monterey,2023,6588,29437
+Boscalid,Monterey,2024,5053,20696
+Boscalid,Monterey,2025,4591,17474
+Boscalid,Napa,2020,366,1009
+Boscalid,Napa,2021,182,588
+Boscalid,Napa,2022,210,904
+Boscalid,Napa,2023,506,2134
+Boscalid,Napa,2024,227,789
+Boscalid,Napa,2025,285,1012
+Boscalid,Nevada,2020,5,28.1
+Boscalid,Nevada,2021,8,16.5
+Boscalid,Nevada,2022,6,19.1
+Boscalid,Nevada,2023,2,1.5
+Boscalid,Nevada,2024,2,65.8
+Boscalid,Nevada,2025,6,0.9
+Boscalid,Orange,2020,33,48.8
+Boscalid,Orange,2021,12,5.0
+Boscalid,Orange,2022,21,24.4
+Boscalid,Orange,2023,25,127
+Boscalid,Orange,2024,24,35.3
+Boscalid,Orange,2025,35,76.0
+Boscalid,Placer,2020,14,2.7
+Boscalid,Placer,2021,21,15.8
+Boscalid,Placer,2022,29,18.2
+Boscalid,Placer,2023,37,69.9
+Boscalid,Placer,2024,46,177
+Boscalid,Placer,2025,30,40.6
+Boscalid,Riverside,2020,281,446
+Boscalid,Riverside,2021,327,408
+Boscalid,Riverside,2022,269,466
+Boscalid,Riverside,2023,551,791
+Boscalid,Riverside,2024,767,1290
+Boscalid,Riverside,2025,540,731
+Boscalid,Sacramento,2020,67,545
+Boscalid,Sacramento,2021,71,405
+Boscalid,Sacramento,2022,49,286
+Boscalid,Sacramento,2023,111,598
+Boscalid,Sacramento,2024,102,504
+Boscalid,Sacramento,2025,43,231
+Boscalid,San Benito,2020,191,876
+Boscalid,San Benito,2021,242,822
+Boscalid,San Benito,2022,237,902
+Boscalid,San Benito,2023,339,1362
+Boscalid,San Benito,2024,260,944
+Boscalid,San Benito,2025,168,661
+Boscalid,San Bernardino,2024,2,0.6
+Boscalid,San Diego,2020,521,202
+Boscalid,San Diego,2021,469,224
+Boscalid,San Diego,2022,531,253
+Boscalid,San Diego,2023,534,359
+Boscalid,San Diego,2024,759,300
+Boscalid,San Diego,2025,670,308
+Boscalid,San Francisco,2020,5,15.5
+Boscalid,San Francisco,2021,7,19.6
+Boscalid,San Francisco,2022,1,12.6
+Boscalid,San Francisco,2023,2,17.9
+Boscalid,San Francisco,2024,2,16.1
+Boscalid,San Francisco,2025,2,25.2
+Boscalid,San Joaquin,2020,440,2966
+Boscalid,San Joaquin,2021,589,3050
+Boscalid,San Joaquin,2022,456,1780
+Boscalid,San Joaquin,2023,817,4634
+Boscalid,San Joaquin,2024,777,3170
+Boscalid,San Joaquin,2025,668,3713
+Boscalid,San Luis Obispo,2020,623,1885
+Boscalid,San Luis Obispo,2021,597,1538
+Boscalid,San Luis Obispo,2022,738,2550
+Boscalid,San Luis Obispo,2023,1107,3998
+Boscalid,San Luis Obispo,2024,1258,5229
+Boscalid,San Luis Obispo,2025,1065,5407
+Boscalid,San Mateo,2020,41,7.9
+Boscalid,San Mateo,2021,54,11.2
+Boscalid,San Mateo,2022,38,8.7
+Boscalid,San Mateo,2023,53,11.0
+Boscalid,San Mateo,2024,51,10.9
+Boscalid,San Mateo,2025,61,14.6
+Boscalid,Santa Barbara,2020,1512,5342
+Boscalid,Santa Barbara,2021,1524,6109
+Boscalid,Santa Barbara,2022,1408,6057
+Boscalid,Santa Barbara,2023,1233,7243
+Boscalid,Santa Barbara,2024,1411,7439
+Boscalid,Santa Barbara,2025,1368,6952
+Boscalid,Santa Clara,2020,230,667
+Boscalid,Santa Clara,2021,267,990
+Boscalid,Santa Clara,2022,281,983
+Boscalid,Santa Clara,2023,340,1319
+Boscalid,Santa Clara,2024,254,629
+Boscalid,Santa Clara,2025,192,598
+Boscalid,Santa Cruz,2020,469,1546
+Boscalid,Santa Cruz,2021,482,1652
+Boscalid,Santa Cruz,2022,451,1455
+Boscalid,Santa Cruz,2023,531,2005
+Boscalid,Santa Cruz,2024,513,2361
+Boscalid,Santa Cruz,2025,519,2376
+Boscalid,Shasta,2020,1,9.6
+Boscalid,Shasta,2021,4,4.0
+Boscalid,Shasta,2022,1,0.1
+Boscalid,Shasta,2023,1,1.1
+Boscalid,Shasta,2024,1,1.4
+Boscalid,Siskiyou,2020,7,68.5
+Boscalid,Siskiyou,2021,8,223
+Boscalid,Siskiyou,2022,14,166
+Boscalid,Siskiyou,2023,15,163
+Boscalid,Siskiyou,2024,23,281
+Boscalid,Siskiyou,2025,5,57.4
+Boscalid,Solano,2020,65,132
+Boscalid,Solano,2021,114,199
+Boscalid,Solano,2022,67,157
+Boscalid,Solano,2023,90,397
+Boscalid,Solano,2024,111,429
+Boscalid,Solano,2025,115,391
+Boscalid,Sonoma,2020,195,556
+Boscalid,Sonoma,2021,137,651
+Boscalid,Sonoma,2022,159,870
+Boscalid,Sonoma,2023,326,1749
+Boscalid,Sonoma,2024,172,544
+Boscalid,Sonoma,2025,133,440
+Boscalid,Stanislaus,2020,437,2566
+Boscalid,Stanislaus,2021,373,2522
+Boscalid,Stanislaus,2022,367,1983
+Boscalid,Stanislaus,2023,752,6194
+Boscalid,Stanislaus,2024,856,6083
+Boscalid,Stanislaus,2025,839,5570
+Boscalid,Sutter,2020,56,136
+Boscalid,Sutter,2021,48,149
+Boscalid,Sutter,2022,62,155
+Boscalid,Sutter,2023,215,571
+Boscalid,Sutter,2024,127,184
+Boscalid,Sutter,2025,129,329
+Boscalid,Tehama,2020,144,680
+Boscalid,Tehama,2021,31,291
+Boscalid,Tehama,2022,22,200
+Boscalid,Tehama,2023,31,1226
+Boscalid,Tehama,2024,29,215
+Boscalid,Tehama,2025,16,59.2
+Boscalid,Tulare,2020,394,3178
+Boscalid,Tulare,2021,365,2862
+Boscalid,Tulare,2022,320,2223
+Boscalid,Tulare,2023,748,5241
+Boscalid,Tulare,2024,750,5379
+Boscalid,Tulare,2025,705,3924
+Boscalid,Tuolumne,2023,1,0.1
+Boscalid,Tuolumne,2024,1,0.4
+Boscalid,Ventura,2020,606,4126
+Boscalid,Ventura,2021,716,4490
+Boscalid,Ventura,2022,881,4870
+Boscalid,Ventura,2023,991,6331
+Boscalid,Ventura,2024,1074,6483
+Boscalid,Ventura,2025,1000,5102
+Boscalid,Yolo,2020,91,472
+Boscalid,Yolo,2021,122,791
+Boscalid,Yolo,2022,133,1089
+Boscalid,Yolo,2023,102,986
+Boscalid,Yolo,2024,101,1041
+Boscalid,Yolo,2025,85,320
+Boscalid,Yuba,2020,39,450
+Boscalid,Yuba,2021,14,55.6
+Boscalid,Yuba,2022,20,57.0
+Boscalid,Yuba,2023,51,250
+Boscalid,Yuba,2024,17,45.5
+Boscalid,Yuba,2025,20,82.0

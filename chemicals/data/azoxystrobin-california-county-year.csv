@@ -1,0 +1,308 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Azoxystrobin,Alameda,2020,40,185
+Azoxystrobin,Alameda,2021,40,225
+Azoxystrobin,Alameda,2022,34,291
+Azoxystrobin,Alameda,2023,77,729
+Azoxystrobin,Amador,2020,1,1.5
+Azoxystrobin,Amador,2021,2,2.0
+Azoxystrobin,Amador,2022,25,37.8
+Azoxystrobin,Amador,2023,83,115
+Azoxystrobin,Amador,2024,2,12.4
+Azoxystrobin,Amador,2025,3,12.5
+Azoxystrobin,Butte,2020,1154,17427
+Azoxystrobin,Butte,2021,1258,19111
+Azoxystrobin,Butte,2022,1085,17623
+Azoxystrobin,Butte,2023,1279,20563
+Azoxystrobin,Butte,2024,968,14660
+Azoxystrobin,Butte,2025,1244,18569
+Azoxystrobin,Calaveras,2020,8,34.3
+Azoxystrobin,Calaveras,2021,8,9.7
+Azoxystrobin,Calaveras,2022,8,9.4
+Azoxystrobin,Calaveras,2023,4,6.6
+Azoxystrobin,Calaveras,2024,12,22.0
+Azoxystrobin,Calaveras,2025,19,43.7
+Azoxystrobin,Colusa,2020,1751,23924
+Azoxystrobin,Colusa,2021,1317,17678
+Azoxystrobin,Colusa,2022,703,10655
+Azoxystrobin,Colusa,2023,1912,26370
+Azoxystrobin,Colusa,2024,1937,28330
+Azoxystrobin,Colusa,2025,1826,28618
+Azoxystrobin,Contra Costa,2020,94,181
+Azoxystrobin,Contra Costa,2021,74,163
+Azoxystrobin,Contra Costa,2022,73,119
+Azoxystrobin,Contra Costa,2023,98,309
+Azoxystrobin,Contra Costa,2024,96,831
+Azoxystrobin,Contra Costa,2025,103,616
+Azoxystrobin,Del Norte,2020,71,4.9
+Azoxystrobin,Del Norte,2021,55,4.7
+Azoxystrobin,Del Norte,2022,43,1.8
+Azoxystrobin,Del Norte,2023,41,4.7
+Azoxystrobin,Del Norte,2024,52,2.8
+Azoxystrobin,Del Norte,2025,8,0.4
+Azoxystrobin,El Dorado,2020,11,24.8
+Azoxystrobin,El Dorado,2021,49,125
+Azoxystrobin,El Dorado,2022,37,132
+Azoxystrobin,El Dorado,2023,43,143
+Azoxystrobin,El Dorado,2024,14,140
+Azoxystrobin,El Dorado,2025,21,126
+Azoxystrobin,Fresno,2020,3105,39036
+Azoxystrobin,Fresno,2021,2531,30810
+Azoxystrobin,Fresno,2022,2210,23895
+Azoxystrobin,Fresno,2023,4485,56180
+Azoxystrobin,Fresno,2024,4469,49369
+Azoxystrobin,Fresno,2025,4921,49446
+Azoxystrobin,Glenn,2020,1564,22960
+Azoxystrobin,Glenn,2021,1277,17938
+Azoxystrobin,Glenn,2022,596,9715
+Azoxystrobin,Glenn,2023,1612,23408
+Azoxystrobin,Glenn,2024,1277,18117
+Azoxystrobin,Glenn,2025,1209,17942
+Azoxystrobin,Humboldt,2020,15,4.3
+Azoxystrobin,Humboldt,2021,2,1.3
+Azoxystrobin,Humboldt,2022,2,3.3
+Azoxystrobin,Humboldt,2024,80,5.7
+Azoxystrobin,Humboldt,2025,57,11.1
+Azoxystrobin,Imperial,2020,221,1874
+Azoxystrobin,Imperial,2021,303,2425
+Azoxystrobin,Imperial,2022,416,3470
+Azoxystrobin,Imperial,2023,316,2892
+Azoxystrobin,Imperial,2024,594,5588
+Azoxystrobin,Imperial,2025,300,2518
+Azoxystrobin,Inyo,2023,1,1.5
+Azoxystrobin,Kern,2020,1057,14975
+Azoxystrobin,Kern,2021,846,12799
+Azoxystrobin,Kern,2022,775,10501
+Azoxystrobin,Kern,2023,1570,20417
+Azoxystrobin,Kern,2024,1401,18278
+Azoxystrobin,Kern,2025,1698,22542
+Azoxystrobin,Kings,2020,409,6214
+Azoxystrobin,Kings,2021,311,4250
+Azoxystrobin,Kings,2022,450,7435
+Azoxystrobin,Kings,2023,712,10302
+Azoxystrobin,Kings,2024,824,16182
+Azoxystrobin,Kings,2025,715,11925
+Azoxystrobin,Lake,2020,2,9.3
+Azoxystrobin,Lake,2022,1,0.5
+Azoxystrobin,Lake,2023,1,1.0
+Azoxystrobin,Lake,2024,1,0.5
+Azoxystrobin,Lake,2025,3,19.6
+Azoxystrobin,Lassen,2021,1,12.1
+Azoxystrobin,Lassen,2023,1,1.1
+Azoxystrobin,Lassen,2024,3,20.1
+Azoxystrobin,Lassen,2025,5,22.3
+Azoxystrobin,Los Angeles,2020,375,860
+Azoxystrobin,Los Angeles,2021,346,828
+Azoxystrobin,Los Angeles,2022,359,704
+Azoxystrobin,Los Angeles,2023,382,1071
+Azoxystrobin,Los Angeles,2024,392,963
+Azoxystrobin,Los Angeles,2025,425,1445
+Azoxystrobin,Madera,2020,980,13780
+Azoxystrobin,Madera,2021,1068,13995
+Azoxystrobin,Madera,2022,818,13480
+Azoxystrobin,Madera,2023,1613,18987
+Azoxystrobin,Madera,2024,2053,25332
+Azoxystrobin,Madera,2025,2000,24304
+Azoxystrobin,Marin,2020,28,19.4
+Azoxystrobin,Marin,2021,17,108
+Azoxystrobin,Marin,2022,20,24.1
+Azoxystrobin,Marin,2023,15,10.2
+Azoxystrobin,Marin,2024,20,12.0
+Azoxystrobin,Marin,2025,24,29.7
+Azoxystrobin,Mendocino,2020,28,84.0
+Azoxystrobin,Mendocino,2021,11,41.7
+Azoxystrobin,Mendocino,2022,22,145
+Azoxystrobin,Mendocino,2023,50,268
+Azoxystrobin,Mendocino,2024,11,95.4
+Azoxystrobin,Mendocino,2025,27,180
+Azoxystrobin,Merced,2020,1385,15222
+Azoxystrobin,Merced,2021,1231,12948
+Azoxystrobin,Merced,2022,1013,10084
+Azoxystrobin,Merced,2023,1624,18476
+Azoxystrobin,Merced,2024,1904,20633
+Azoxystrobin,Merced,2025,1848,21274
+Azoxystrobin,Modoc,2020,42,534
+Azoxystrobin,Modoc,2021,34,422
+Azoxystrobin,Modoc,2022,27,415
+Azoxystrobin,Modoc,2023,51,584
+Azoxystrobin,Modoc,2024,46,547
+Azoxystrobin,Modoc,2025,34,365
+Azoxystrobin,Mono,2025,2,4.0
+Azoxystrobin,Monterey,2020,2783,7654
+Azoxystrobin,Monterey,2021,2854,8468
+Azoxystrobin,Monterey,2022,2884,8018
+Azoxystrobin,Monterey,2023,3153,9314
+Azoxystrobin,Monterey,2024,3975,10121
+Azoxystrobin,Monterey,2025,3915,9618
+Azoxystrobin,Napa,2020,73,220
+Azoxystrobin,Napa,2021,115,299
+Azoxystrobin,Napa,2022,252,715
+Azoxystrobin,Napa,2023,230,992
+Azoxystrobin,Napa,2024,282,832
+Azoxystrobin,Napa,2025,172,349
+Azoxystrobin,Nevada,2020,4,3.0
+Azoxystrobin,Nevada,2021,3,2.4
+Azoxystrobin,Nevada,2022,5,4.9
+Azoxystrobin,Nevada,2023,9,9.3
+Azoxystrobin,Nevada,2024,7,7.4
+Azoxystrobin,Nevada,2025,11,13.1
+Azoxystrobin,Orange,2020,136,239
+Azoxystrobin,Orange,2021,106,191
+Azoxystrobin,Orange,2022,150,282
+Azoxystrobin,Orange,2023,203,426
+Azoxystrobin,Orange,2024,205,369
+Azoxystrobin,Orange,2025,228,415
+Azoxystrobin,Placer,2020,107,1071
+Azoxystrobin,Placer,2021,126,866
+Azoxystrobin,Placer,2022,94,994
+Azoxystrobin,Placer,2023,70,743
+Azoxystrobin,Placer,2024,101,923
+Azoxystrobin,Placer,2025,89,896
+Azoxystrobin,Plumas,2020,15,15.9
+Azoxystrobin,Plumas,2021,16,24.0
+Azoxystrobin,Plumas,2022,15,20.6
+Azoxystrobin,Plumas,2023,12,15.6
+Azoxystrobin,Plumas,2024,8,12.9
+Azoxystrobin,Riverside,2020,862,1411
+Azoxystrobin,Riverside,2021,623,1555
+Azoxystrobin,Riverside,2022,589,2160
+Azoxystrobin,Riverside,2023,773,1417
+Azoxystrobin,Riverside,2024,766,2079
+Azoxystrobin,Riverside,2025,823,2321
+Azoxystrobin,Sacramento,2020,266,2555
+Azoxystrobin,Sacramento,2021,247,2211
+Azoxystrobin,Sacramento,2022,165,938
+Azoxystrobin,Sacramento,2023,247,1775
+Azoxystrobin,Sacramento,2024,247,2146
+Azoxystrobin,Sacramento,2025,335,3180
+Azoxystrobin,San Benito,2020,95,228
+Azoxystrobin,San Benito,2021,205,270
+Azoxystrobin,San Benito,2022,138,168
+Azoxystrobin,San Benito,2023,226,272
+Azoxystrobin,San Benito,2024,192,295
+Azoxystrobin,San Benito,2025,109,236
+Azoxystrobin,San Bernardino,2020,428,216
+Azoxystrobin,San Bernardino,2021,225,46.4
+Azoxystrobin,San Bernardino,2022,316,67.6
+Azoxystrobin,San Bernardino,2023,179,187
+Azoxystrobin,San Bernardino,2024,257,89.1
+Azoxystrobin,San Bernardino,2025,300,89.7
+Azoxystrobin,San Diego,2020,1648,622
+Azoxystrobin,San Diego,2021,1546,645
+Azoxystrobin,San Diego,2022,1484,702
+Azoxystrobin,San Diego,2023,2184,1110
+Azoxystrobin,San Diego,2024,2307,1184
+Azoxystrobin,San Diego,2025,2062,1056
+Azoxystrobin,San Francisco,2020,5,7.7
+Azoxystrobin,San Francisco,2021,6,3.0
+Azoxystrobin,San Francisco,2022,6,4.0
+Azoxystrobin,San Francisco,2023,11,15.4
+Azoxystrobin,San Francisco,2024,13,21.2
+Azoxystrobin,San Francisco,2025,7,9.1
+Azoxystrobin,San Joaquin,2020,992,8123
+Azoxystrobin,San Joaquin,2021,1315,9695
+Azoxystrobin,San Joaquin,2022,1090,9567
+Azoxystrobin,San Joaquin,2023,1692,14217
+Azoxystrobin,San Joaquin,2024,1895,16437
+Azoxystrobin,San Joaquin,2025,2165,17017
+Azoxystrobin,San Luis Obispo,2020,472,1449
+Azoxystrobin,San Luis Obispo,2021,615,1764
+Azoxystrobin,San Luis Obispo,2022,419,1260
+Azoxystrobin,San Luis Obispo,2023,496,1463
+Azoxystrobin,San Luis Obispo,2024,867,1814
+Azoxystrobin,San Luis Obispo,2025,769,1765
+Azoxystrobin,San Mateo,2020,74,170
+Azoxystrobin,San Mateo,2021,93,70.3
+Azoxystrobin,San Mateo,2022,92,146
+Azoxystrobin,San Mateo,2023,124,157
+Azoxystrobin,San Mateo,2024,121,195
+Azoxystrobin,San Mateo,2025,103,147
+Azoxystrobin,Santa Barbara,2020,1870,4754
+Azoxystrobin,Santa Barbara,2021,1786,4550
+Azoxystrobin,Santa Barbara,2022,1847,5866
+Azoxystrobin,Santa Barbara,2023,2311,6641
+Azoxystrobin,Santa Barbara,2024,2068,5397
+Azoxystrobin,Santa Barbara,2025,2088,5387
+Azoxystrobin,Santa Clara,2020,297,332
+Azoxystrobin,Santa Clara,2021,236,328
+Azoxystrobin,Santa Clara,2022,259,406
+Azoxystrobin,Santa Clara,2023,325,526
+Azoxystrobin,Santa Clara,2024,349,362
+Azoxystrobin,Santa Clara,2025,252,224
+Azoxystrobin,Santa Cruz,2020,340,206
+Azoxystrobin,Santa Cruz,2021,319,276
+Azoxystrobin,Santa Cruz,2022,431,328
+Azoxystrobin,Santa Cruz,2023,559,274
+Azoxystrobin,Santa Cruz,2024,614,314
+Azoxystrobin,Santa Cruz,2025,557,293
+Azoxystrobin,Shasta,2020,35,180
+Azoxystrobin,Shasta,2021,36,472
+Azoxystrobin,Shasta,2022,31,194
+Azoxystrobin,Shasta,2023,9,70.3
+Azoxystrobin,Shasta,2024,12,83.5
+Azoxystrobin,Shasta,2025,9,93.5
+Azoxystrobin,Siskiyou,2020,48,387
+Azoxystrobin,Siskiyou,2021,62,572
+Azoxystrobin,Siskiyou,2022,34,317
+Azoxystrobin,Siskiyou,2023,58,360
+Azoxystrobin,Siskiyou,2024,68,494
+Azoxystrobin,Siskiyou,2025,79,616
+Azoxystrobin,Solano,2020,360,2648
+Azoxystrobin,Solano,2021,299,1440
+Azoxystrobin,Solano,2022,292,1490
+Azoxystrobin,Solano,2023,622,4518
+Azoxystrobin,Solano,2024,469,4648
+Azoxystrobin,Solano,2025,581,4854
+Azoxystrobin,Sonoma,2020,303,696
+Azoxystrobin,Sonoma,2021,192,556
+Azoxystrobin,Sonoma,2022,187,651
+Azoxystrobin,Sonoma,2023,153,485
+Azoxystrobin,Sonoma,2024,247,915
+Azoxystrobin,Sonoma,2025,210,691
+Azoxystrobin,Stanislaus,2020,2641,21606
+Azoxystrobin,Stanislaus,2021,2113,20131
+Azoxystrobin,Stanislaus,2022,1758,16730
+Azoxystrobin,Stanislaus,2023,2059,22038
+Azoxystrobin,Stanislaus,2024,2426,27874
+Azoxystrobin,Stanislaus,2025,2692,27713
+Azoxystrobin,Sutter,2020,970,11363
+Azoxystrobin,Sutter,2021,829,8408
+Azoxystrobin,Sutter,2022,819,7265
+Azoxystrobin,Sutter,2023,1049,11984
+Azoxystrobin,Sutter,2024,1068,12013
+Azoxystrobin,Sutter,2025,1208,12589
+Azoxystrobin,Tehama,2020,191,1976
+Azoxystrobin,Tehama,2021,197,1982
+Azoxystrobin,Tehama,2022,109,1201
+Azoxystrobin,Tehama,2023,243,2302
+Azoxystrobin,Tehama,2024,182,1469
+Azoxystrobin,Tehama,2025,216,1550
+Azoxystrobin,Tulare,2020,1706,9987
+Azoxystrobin,Tulare,2021,1472,7998
+Azoxystrobin,Tulare,2022,1454,8012
+Azoxystrobin,Tulare,2023,4157,22761
+Azoxystrobin,Tulare,2024,3358,16866
+Azoxystrobin,Tulare,2025,3483,16373
+Azoxystrobin,Tuolumne,2020,3,2.6
+Azoxystrobin,Tuolumne,2021,2,3.0
+Azoxystrobin,Tuolumne,2022,2,3.0
+Azoxystrobin,Tuolumne,2023,1,1.5
+Azoxystrobin,Tuolumne,2024,2,3.0
+Azoxystrobin,Tuolumne,2025,2,3.0
+Azoxystrobin,Ventura,2020,1500,4889
+Azoxystrobin,Ventura,2021,1411,4904
+Azoxystrobin,Ventura,2022,1453,5204
+Azoxystrobin,Ventura,2023,1559,5392
+Azoxystrobin,Ventura,2024,1748,5516
+Azoxystrobin,Ventura,2025,1466,5073
+Azoxystrobin,Yolo,2020,580,5577
+Azoxystrobin,Yolo,2021,432,3650
+Azoxystrobin,Yolo,2022,642,5737
+Azoxystrobin,Yolo,2023,935,9038
+Azoxystrobin,Yolo,2024,792,8053
+Azoxystrobin,Yolo,2025,755,7394
+Azoxystrobin,Yuba,2020,383,4167
+Azoxystrobin,Yuba,2021,438,3720
+Azoxystrobin,Yuba,2022,418,3804
+Azoxystrobin,Yuba,2023,410,3820
+Azoxystrobin,Yuba,2024,501,4756
+Azoxystrobin,Yuba,2025,547,5144

@@ -1,0 +1,209 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Imazamox,Arizona,2013,527,568,6
+Imazamox,Arizona,2014,169,178,6
+Imazamox,Arizona,2015,0,1416,15
+Imazamox,Arizona,2016,901,951,6
+Imazamox,Arizona,2017,0,6972,15
+Imazamox,Arizona,2018,3182,3182,0
+Imazamox,Arkansas,2013,2574,2616,8
+Imazamox,Arkansas,2014,2474,2474,0
+Imazamox,Arkansas,2015,2535,2550,3
+Imazamox,Arkansas,2016,736,838,19
+Imazamox,Arkansas,2017,3319,3496,9
+Imazamox,Arkansas,2018,5170,10635,16
+Imazamox,California,2013,4321,4321,0
+Imazamox,California,2014,4333,4333,0
+Imazamox,California,2015,4624,4624,0
+Imazamox,California,2016,3857,3857,0
+Imazamox,California,2017,4075,4075,0
+Imazamox,California,2018,3913,3913,0
+Imazamox,Colorado,2013,4085,6566,20
+Imazamox,Colorado,2014,4245,6386,22
+Imazamox,Colorado,2015,3917,6291,20
+Imazamox,Colorado,2016,6954,8162,14
+Imazamox,Colorado,2017,4344,7671,16
+Imazamox,Colorado,2018,3327,6631,22
+Imazamox,Delaware,2013,12,16,1
+Imazamox,Delaware,2014,46,46,0
+Imazamox,Delaware,2015,1,20,0
+Imazamox,Delaware,2016,21,64,1
+Imazamox,Delaware,2017,229,229,0
+Imazamox,Idaho,2013,588,3836,11
+Imazamox,Idaho,2014,3640,5758,11
+Imazamox,Idaho,2015,1527,5302,11
+Imazamox,Idaho,2016,3324,4522,4
+Imazamox,Idaho,2017,1569,7677,2
+Imazamox,Idaho,2018,1772,3329,1
+Imazamox,Illinois,2013,4709,10005,9
+Imazamox,Illinois,2014,1661,6157,12
+Imazamox,Illinois,2015,1572,5785,12
+Imazamox,Illinois,2016,2935,10214,11
+Imazamox,Illinois,2017,746,3901,12
+Imazamox,Illinois,2018,1034,3456,26
+Imazamox,Indiana,2013,67,1957,27
+Imazamox,Indiana,2014,286,1089,10
+Imazamox,Indiana,2015,21,4961,10
+Imazamox,Indiana,2016,119,1862,2
+Imazamox,Indiana,2017,34,1844,10
+Imazamox,Indiana,2018,26,2165,16
+Imazamox,Iowa,2013,39,8275,38
+Imazamox,Iowa,2014,340,5098,56
+Imazamox,Iowa,2015,442,6007,43
+Imazamox,Iowa,2016,223,4522,39
+Imazamox,Iowa,2017,14,2935,51
+Imazamox,Iowa,2018,122,3860,55
+Imazamox,Kansas,2013,4234,11110,34
+Imazamox,Kansas,2014,3636,9686,63
+Imazamox,Kansas,2015,3672,8044,23
+Imazamox,Kansas,2016,9447,11475,50
+Imazamox,Kansas,2017,5599,9571,38
+Imazamox,Kansas,2018,1633,4752,58
+Imazamox,Kentucky,2013,0,791,12
+Imazamox,Kentucky,2014,2,547,12
+Imazamox,Kentucky,2015,0,819,24
+Imazamox,Kentucky,2016,28,611,35
+Imazamox,Kentucky,2017,0,299,12
+Imazamox,Kentucky,2018,0,404,15
+Imazamox,Louisiana,2013,31,140,17
+Imazamox,Louisiana,2014,137,279,21
+Imazamox,Louisiana,2015,236,428,13
+Imazamox,Louisiana,2016,66,81,10
+Imazamox,Louisiana,2017,1353,1402,5
+Imazamox,Louisiana,2018,24,35,10
+Imazamox,Maryland,2013,113,113,0
+Imazamox,Maryland,2014,11,646,5
+Imazamox,Maryland,2015,28,294,0
+Imazamox,Maryland,2016,22,22,0
+Imazamox,Maryland,2017,37,37,0
+Imazamox,Michigan,2013,2840,7324,5
+Imazamox,Michigan,2014,2790,5958,20
+Imazamox,Michigan,2015,5209,8978,18
+Imazamox,Michigan,2016,3877,4309,16
+Imazamox,Michigan,2017,4847,6913,27
+Imazamox,Michigan,2018,3928,5842,27
+Imazamox,Minnesota,2013,4447,10197,1
+Imazamox,Minnesota,2014,4367,21379,18
+Imazamox,Minnesota,2015,5355,9097,9
+Imazamox,Minnesota,2016,5248,9950,3
+Imazamox,Minnesota,2017,6031,9206,9
+Imazamox,Minnesota,2018,3551,18730,13
+Imazamox,Mississippi,2013,41,402,11
+Imazamox,Mississippi,2014,0,312,16
+Imazamox,Mississippi,2015,17,557,12
+Imazamox,Mississippi,2017,0,111,16
+Imazamox,Mississippi,2018,17,2285,11
+Imazamox,Missouri,2013,4,4600,89
+Imazamox,Missouri,2014,8,2674,87
+Imazamox,Missouri,2015,9,3225,87
+Imazamox,Missouri,2016,2,2535,91
+Imazamox,Missouri,2017,21,1972,87
+Imazamox,Missouri,2018,2,1789,80
+Imazamox,Montana,2013,8834,15485,9
+Imazamox,Montana,2014,13999,31117,13
+Imazamox,Montana,2015,10815,24924,5
+Imazamox,Montana,2016,11424,20573,5
+Imazamox,Montana,2017,11078,13136,6
+Imazamox,Montana,2018,12146,21757,8
+Imazamox,Nebraska,2013,5538,9090,49
+Imazamox,Nebraska,2014,4665,9713,26
+Imazamox,Nebraska,2015,5855,13847,41
+Imazamox,Nebraska,2016,6747,11474,55
+Imazamox,Nebraska,2017,7837,15931,74
+Imazamox,Nebraska,2018,3533,8035,61
+Imazamox,Nevada,2013,435,435,0
+Imazamox,Nevada,2014,1310,1310,0
+Imazamox,Nevada,2015,116,310,6
+Imazamox,Nevada,2016,885,3002,8
+Imazamox,Nevada,2017,1294,1294,0
+Imazamox,Nevada,2018,1057,1057,0
+Imazamox,New Jersey,2013,62,62,0
+Imazamox,New Jersey,2014,190,194,2
+Imazamox,New Jersey,2015,91,91,0
+Imazamox,New Jersey,2016,2,2,0
+Imazamox,New Mexico,2013,242,762,6
+Imazamox,New Mexico,2014,9,248,17
+Imazamox,New Mexico,2015,428,903,16
+Imazamox,New Mexico,2016,11,745,20
+Imazamox,New Mexico,2017,549,784,0
+Imazamox,New Mexico,2018,364,364,0
+Imazamox,New York,2013,35,374,0
+Imazamox,New York,2014,34,314,4
+Imazamox,New York,2015,56,180,0
+Imazamox,New York,2017,683,737,4
+Imazamox,New York,2018,565,707,13
+Imazamox,North Carolina,2013,32,203,36
+Imazamox,North Carolina,2015,325,984,52
+Imazamox,North Dakota,2013,30096,44290,0
+Imazamox,North Dakota,2014,28385,70063,0
+Imazamox,North Dakota,2015,29370,51614,0
+Imazamox,North Dakota,2016,32491,49801,0
+Imazamox,North Dakota,2017,22805,28267,0
+Imazamox,North Dakota,2018,24518,47074,1
+Imazamox,Ohio,2013,21,3610,58
+Imazamox,Ohio,2014,10,3174,58
+Imazamox,Ohio,2015,173,4736,46
+Imazamox,Ohio,2016,1620,9040,55
+Imazamox,Ohio,2017,58,1974,55
+Imazamox,Ohio,2018,21,2161,60
+Imazamox,Oklahoma,2013,220,2216,38
+Imazamox,Oklahoma,2014,5064,6886,46
+Imazamox,Oklahoma,2015,437,2800,44
+Imazamox,Oklahoma,2016,15096,16278,50
+Imazamox,Oklahoma,2017,67,4183,52
+Imazamox,Oklahoma,2018,1317,1590,45
+Imazamox,Oregon,2013,10671,16533,0
+Imazamox,Oregon,2014,7273,9878,3
+Imazamox,Oregon,2015,7972,9021,0
+Imazamox,Oregon,2016,11607,15053,3
+Imazamox,Oregon,2017,8031,9447,0
+Imazamox,Oregon,2018,4763,5616,0
+Imazamox,Pennsylvania,2013,348,886,21
+Imazamox,Pennsylvania,2014,310,922,21
+Imazamox,Pennsylvania,2015,212,670,21
+Imazamox,Pennsylvania,2016,42,93,21
+Imazamox,Pennsylvania,2017,64,160,14
+Imazamox,South Dakota,2013,5715,15260,9
+Imazamox,South Dakota,2014,7638,32166,11
+Imazamox,South Dakota,2015,7196,16246,14
+Imazamox,South Dakota,2016,3648,12119,18
+Imazamox,South Dakota,2017,7461,16827,13
+Imazamox,South Dakota,2018,4925,15628,16
+Imazamox,Tennessee,2013,2,2,0
+Imazamox,Tennessee,2014,1,1,0
+Imazamox,Tennessee,2015,1,1,0
+Imazamox,Tennessee,2016,14,14,0
+Imazamox,Tennessee,2017,2,2,0
+Imazamox,Tennessee,2018,1,1255,5
+Imazamox,Texas,2013,1159,4356,81
+Imazamox,Texas,2014,525,2519,88
+Imazamox,Texas,2015,680,2526,99
+Imazamox,Texas,2016,273,3060,170
+Imazamox,Texas,2017,395,1611,50
+Imazamox,Texas,2018,289,817,83
+Imazamox,Utah,2013,183,416,11
+Imazamox,Utah,2014,935,1433,11
+Imazamox,Utah,2015,764,1209,9
+Imazamox,Utah,2016,652,939,10
+Imazamox,Utah,2017,612,1006,9
+Imazamox,Utah,2018,107,881,18
+Imazamox,Washington,2013,10792,15444,4
+Imazamox,Washington,2014,9258,12156,1
+Imazamox,Washington,2015,5831,6686,0
+Imazamox,Washington,2016,7152,10518,2
+Imazamox,Washington,2017,10427,15257,0
+Imazamox,Washington,2018,11877,14185,3
+Imazamox,West Virginia,2013,0,0,0
+Imazamox,West Virginia,2014,0,0,0
+Imazamox,West Virginia,2015,7,7,0
+Imazamox,Wisconsin,2013,2806,6008,7
+Imazamox,Wisconsin,2014,1166,4401,15
+Imazamox,Wisconsin,2015,1689,5437,26
+Imazamox,Wisconsin,2016,1199,2076,10
+Imazamox,Wisconsin,2017,2553,7040,11
+Imazamox,Wisconsin,2018,1818,4458,12
+Imazamox,Wyoming,2013,681,1058,3
+Imazamox,Wyoming,2014,1366,2120,5
+Imazamox,Wyoming,2015,1341,2271,5
+Imazamox,Wyoming,2016,2308,2829,5
+Imazamox,Wyoming,2017,3218,3703,5
+Imazamox,Wyoming,2018,3195,7088,6

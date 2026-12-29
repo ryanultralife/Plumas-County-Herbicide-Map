@@ -1,0 +1,276 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Fluopyram,Alameda,2020,90,122
+Fluopyram,Alameda,2021,13,11.1
+Fluopyram,Alameda,2022,27,33.3
+Fluopyram,Alameda,2023,44,54.4
+Fluopyram,Amador,2020,39,34.1
+Fluopyram,Amador,2021,56,54.0
+Fluopyram,Amador,2022,35,26.9
+Fluopyram,Amador,2023,43,32.4
+Fluopyram,Amador,2024,22,28.2
+Fluopyram,Amador,2025,34,34.3
+Fluopyram,Butte,2020,304,1426
+Fluopyram,Butte,2021,124,578
+Fluopyram,Butte,2022,69,252
+Fluopyram,Butte,2023,100,410
+Fluopyram,Butte,2024,75,244
+Fluopyram,Butte,2025,59,199
+Fluopyram,Calaveras,2021,1,0.7
+Fluopyram,Calaveras,2022,1,1.2
+Fluopyram,Calaveras,2023,16,13.7
+Fluopyram,Calaveras,2024,23,21.4
+Fluopyram,Calaveras,2025,2,1.1
+Fluopyram,Colusa,2020,390,4236
+Fluopyram,Colusa,2021,245,1937
+Fluopyram,Colusa,2022,137,1098
+Fluopyram,Colusa,2023,384,3068
+Fluopyram,Colusa,2024,24,111
+Fluopyram,Colusa,2025,182,2136
+Fluopyram,Contra Costa,2020,24,21.2
+Fluopyram,Contra Costa,2021,60,138
+Fluopyram,Contra Costa,2022,13,11.6
+Fluopyram,Contra Costa,2023,13,12.9
+Fluopyram,Contra Costa,2024,18,18.9
+Fluopyram,Contra Costa,2025,13,7.5
+Fluopyram,El Dorado,2020,24,71.0
+Fluopyram,El Dorado,2021,34,60.4
+Fluopyram,El Dorado,2022,22,37.5
+Fluopyram,El Dorado,2023,44,86.3
+Fluopyram,El Dorado,2024,22,38.7
+Fluopyram,El Dorado,2025,8,16.9
+Fluopyram,Fresno,2020,2018,10460
+Fluopyram,Fresno,2021,1408,6154
+Fluopyram,Fresno,2022,1462,5973
+Fluopyram,Fresno,2023,1318,4725
+Fluopyram,Fresno,2024,1065,2760
+Fluopyram,Fresno,2025,1210,4500
+Fluopyram,Glenn,2020,254,3158
+Fluopyram,Glenn,2021,126,1659
+Fluopyram,Glenn,2022,106,823
+Fluopyram,Glenn,2023,116,1506
+Fluopyram,Glenn,2024,59,924
+Fluopyram,Glenn,2025,136,2223
+Fluopyram,Humboldt,2020,11,3.5
+Fluopyram,Humboldt,2021,20,6.3
+Fluopyram,Humboldt,2022,6,3.3
+Fluopyram,Imperial,2020,2,3.2
+Fluopyram,Imperial,2021,6,3.5
+Fluopyram,Imperial,2022,7,12.4
+Fluopyram,Imperial,2023,2,2.7
+Fluopyram,Imperial,2025,2,0.4
+Fluopyram,Kern,2020,987,6987
+Fluopyram,Kern,2021,511,3048
+Fluopyram,Kern,2022,468,2305
+Fluopyram,Kern,2023,370,1925
+Fluopyram,Kern,2024,422,1681
+Fluopyram,Kern,2025,434,2267
+Fluopyram,Kings,2020,302,1424
+Fluopyram,Kings,2021,209,949
+Fluopyram,Kings,2022,163,858
+Fluopyram,Kings,2023,139,606
+Fluopyram,Kings,2024,61,245
+Fluopyram,Kings,2025,159,619
+Fluopyram,Lake,2020,11,26.5
+Fluopyram,Lake,2021,14,29.0
+Fluopyram,Lake,2022,4,9.3
+Fluopyram,Lake,2023,4,15.2
+Fluopyram,Lake,2024,24,42.5
+Fluopyram,Lake,2025,14,15.9
+Fluopyram,Los Angeles,2020,25,19.1
+Fluopyram,Los Angeles,2021,26,38.8
+Fluopyram,Los Angeles,2022,27,21.9
+Fluopyram,Los Angeles,2023,25,20.5
+Fluopyram,Los Angeles,2024,24,30.3
+Fluopyram,Los Angeles,2025,20,20.0
+Fluopyram,Madera,2020,840,4412
+Fluopyram,Madera,2021,484,2410
+Fluopyram,Madera,2022,355,2036
+Fluopyram,Madera,2023,355,1721
+Fluopyram,Madera,2024,212,947
+Fluopyram,Madera,2025,243,1168
+Fluopyram,Marin,2020,3,3.4
+Fluopyram,Marin,2021,2,2.4
+Fluopyram,Marin,2022,1,1.8
+Fluopyram,Marin,2023,2,2.3
+Fluopyram,Marin,2024,2,2.3
+Fluopyram,Marin,2025,2,1.3
+Fluopyram,Mendocino,2020,36,122
+Fluopyram,Mendocino,2021,42,97.4
+Fluopyram,Mendocino,2022,90,216
+Fluopyram,Mendocino,2023,54,165
+Fluopyram,Mendocino,2024,131,323
+Fluopyram,Mendocino,2025,27,46.4
+Fluopyram,Merced,2020,732,4329
+Fluopyram,Merced,2021,501,2435
+Fluopyram,Merced,2022,395,2044
+Fluopyram,Merced,2023,332,1636
+Fluopyram,Merced,2024,368,1216
+Fluopyram,Merced,2025,498,2093
+Fluopyram,Modoc,2024,20,389
+Fluopyram,Modoc,2025,48,804
+Fluopyram,Monterey,2020,1932,3907
+Fluopyram,Monterey,2021,1655,3421
+Fluopyram,Monterey,2022,1858,3804
+Fluopyram,Monterey,2023,1804,3915
+Fluopyram,Monterey,2024,390,1259
+Fluopyram,Monterey,2025,3428,3836
+Fluopyram,Napa,2020,623,656
+Fluopyram,Napa,2021,341,660
+Fluopyram,Napa,2022,334,647
+Fluopyram,Napa,2023,277,432
+Fluopyram,Napa,2024,504,808
+Fluopyram,Napa,2025,227,343
+Fluopyram,Nevada,2020,3,15.8
+Fluopyram,Nevada,2021,7,51.9
+Fluopyram,Nevada,2023,1,31.2
+Fluopyram,Orange,2020,10,13.8
+Fluopyram,Orange,2021,13,17.7
+Fluopyram,Orange,2022,11,12.1
+Fluopyram,Orange,2023,17,27.9
+Fluopyram,Orange,2024,13,17.7
+Fluopyram,Orange,2025,23,32.1
+Fluopyram,Placer,2020,18,72.6
+Fluopyram,Placer,2021,11,50.5
+Fluopyram,Placer,2022,22,29.8
+Fluopyram,Placer,2023,7,3.6
+Fluopyram,Placer,2024,11,31.4
+Fluopyram,Placer,2025,12,76.9
+Fluopyram,Riverside,2020,50,64.5
+Fluopyram,Riverside,2021,34,62.1
+Fluopyram,Riverside,2022,46,64.4
+Fluopyram,Riverside,2023,42,78.5
+Fluopyram,Riverside,2024,57,104
+Fluopyram,Riverside,2025,60,75.7
+Fluopyram,Sacramento,2020,192,830
+Fluopyram,Sacramento,2021,181,757
+Fluopyram,Sacramento,2022,159,577
+Fluopyram,Sacramento,2023,147,731
+Fluopyram,Sacramento,2024,264,1216
+Fluopyram,Sacramento,2025,126,434
+Fluopyram,San Benito,2020,167,339
+Fluopyram,San Benito,2021,205,364
+Fluopyram,San Benito,2022,154,294
+Fluopyram,San Benito,2023,99,139
+Fluopyram,San Benito,2024,20,124
+Fluopyram,San Benito,2025,318,331
+Fluopyram,San Bernardino,2020,17,1.4
+Fluopyram,San Bernardino,2021,2,0.2
+Fluopyram,San Bernardino,2022,7,1.8
+Fluopyram,San Bernardino,2023,5,1.9
+Fluopyram,San Bernardino,2024,31,7.3
+Fluopyram,San Bernardino,2025,44,9.8
+Fluopyram,San Diego,2020,52,30.3
+Fluopyram,San Diego,2021,82,30.3
+Fluopyram,San Diego,2022,92,29.6
+Fluopyram,San Diego,2023,131,65.9
+Fluopyram,San Diego,2024,55,42.3
+Fluopyram,San Diego,2025,239,82.3
+Fluopyram,San Francisco,2020,2,1.4
+Fluopyram,San Francisco,2021,2,2.0
+Fluopyram,San Francisco,2022,5,6.2
+Fluopyram,San Francisco,2023,6,8.0
+Fluopyram,San Francisco,2024,6,7.3
+Fluopyram,San Francisco,2025,8,9.8
+Fluopyram,San Joaquin,2020,1059,3783
+Fluopyram,San Joaquin,2021,1110,3271
+Fluopyram,San Joaquin,2022,790,2394
+Fluopyram,San Joaquin,2023,920,2854
+Fluopyram,San Joaquin,2024,655,1490
+Fluopyram,San Joaquin,2025,597,1719
+Fluopyram,San Luis Obispo,2020,377,1161
+Fluopyram,San Luis Obispo,2021,377,1306
+Fluopyram,San Luis Obispo,2022,323,1116
+Fluopyram,San Luis Obispo,2023,357,1060
+Fluopyram,San Luis Obispo,2024,168,810
+Fluopyram,San Luis Obispo,2025,373,1002
+Fluopyram,San Mateo,2020,21,20.3
+Fluopyram,San Mateo,2021,23,18.7
+Fluopyram,San Mateo,2022,19,13.1
+Fluopyram,San Mateo,2023,18,19.0
+Fluopyram,San Mateo,2024,22,17.9
+Fluopyram,San Mateo,2025,21,23.6
+Fluopyram,Santa Barbara,2020,429,1412
+Fluopyram,Santa Barbara,2021,481,1613
+Fluopyram,Santa Barbara,2022,504,1428
+Fluopyram,Santa Barbara,2023,557,1516
+Fluopyram,Santa Barbara,2024,271,398
+Fluopyram,Santa Barbara,2025,484,1206
+Fluopyram,Santa Clara,2020,87,134
+Fluopyram,Santa Clara,2021,94,272
+Fluopyram,Santa Clara,2022,95,224
+Fluopyram,Santa Clara,2023,112,264
+Fluopyram,Santa Clara,2024,36,21.7
+Fluopyram,Santa Clara,2025,217,364
+Fluopyram,Santa Cruz,2020,181,261
+Fluopyram,Santa Cruz,2021,82,142
+Fluopyram,Santa Cruz,2022,141,198
+Fluopyram,Santa Cruz,2023,129,244
+Fluopyram,Santa Cruz,2024,9,4.8
+Fluopyram,Santa Cruz,2025,129,255
+Fluopyram,Shasta,2020,8,0.5
+Fluopyram,Shasta,2021,18,9.3
+Fluopyram,Shasta,2022,11,3.3
+Fluopyram,Shasta,2023,13,4.0
+Fluopyram,Shasta,2024,11,6.6
+Fluopyram,Shasta,2025,12,6.6
+Fluopyram,Siskiyou,2020,14,75.6
+Fluopyram,Siskiyou,2021,15,87.8
+Fluopyram,Siskiyou,2022,17,94.1
+Fluopyram,Siskiyou,2023,2,4.6
+Fluopyram,Siskiyou,2024,8,94.3
+Fluopyram,Siskiyou,2025,31,287
+Fluopyram,Solano,2020,202,697
+Fluopyram,Solano,2021,174,602
+Fluopyram,Solano,2022,119,292
+Fluopyram,Solano,2023,172,648
+Fluopyram,Solano,2024,106,145
+Fluopyram,Solano,2025,134,277
+Fluopyram,Sonoma,2020,1140,1511
+Fluopyram,Sonoma,2021,631,1296
+Fluopyram,Sonoma,2022,769,1577
+Fluopyram,Sonoma,2023,603,1434
+Fluopyram,Sonoma,2024,456,1171
+Fluopyram,Sonoma,2025,259,430
+Fluopyram,Stanislaus,2020,738,2278
+Fluopyram,Stanislaus,2021,489,1609
+Fluopyram,Stanislaus,2022,354,1158
+Fluopyram,Stanislaus,2023,422,1065
+Fluopyram,Stanislaus,2024,183,320
+Fluopyram,Stanislaus,2025,388,1154
+Fluopyram,Sutter,2020,135,530
+Fluopyram,Sutter,2021,101,372
+Fluopyram,Sutter,2022,37,105
+Fluopyram,Sutter,2023,86,385
+Fluopyram,Sutter,2024,13,16.3
+Fluopyram,Sutter,2025,51,108
+Fluopyram,Tehama,2020,88,385
+Fluopyram,Tehama,2021,41,204
+Fluopyram,Tehama,2022,31,107
+Fluopyram,Tehama,2023,64,200
+Fluopyram,Tehama,2024,42,179
+Fluopyram,Tehama,2025,25,163
+Fluopyram,Tulare,2020,1432,5270
+Fluopyram,Tulare,2021,1115,3081
+Fluopyram,Tulare,2022,1044,2694
+Fluopyram,Tulare,2023,1043,2576
+Fluopyram,Tulare,2024,424,1512
+Fluopyram,Tulare,2025,905,2093
+Fluopyram,Tuolumne,2023,1,0.8
+Fluopyram,Ventura,2020,410,1002
+Fluopyram,Ventura,2021,303,925
+Fluopyram,Ventura,2022,292,1223
+Fluopyram,Ventura,2023,297,1514
+Fluopyram,Ventura,2024,14,10.8
+Fluopyram,Ventura,2025,327,1413
+Fluopyram,Yolo,2020,406,1711
+Fluopyram,Yolo,2021,293,1206
+Fluopyram,Yolo,2022,216,913
+Fluopyram,Yolo,2023,265,1226
+Fluopyram,Yolo,2024,114,256
+Fluopyram,Yolo,2025,225,928
+Fluopyram,Yuba,2020,29,210
+Fluopyram,Yuba,2021,33,76.0
+Fluopyram,Yuba,2022,17,40.7
+Fluopyram,Yuba,2023,31,88.0
+Fluopyram,Yuba,2024,2,0.8
+Fluopyram,Yuba,2025,40,83.4

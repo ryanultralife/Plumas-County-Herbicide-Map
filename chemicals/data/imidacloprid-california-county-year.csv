@@ -1,0 +1,346 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Imidacloprid,Alameda,2020,827,923
+Imidacloprid,Alameda,2021,812,1034
+Imidacloprid,Alameda,2022,814,785
+Imidacloprid,Alameda,2023,1137,535
+Imidacloprid,Alpine,2020,19,1.0
+Imidacloprid,Alpine,2021,16,1.0
+Imidacloprid,Alpine,2022,19,2.0
+Imidacloprid,Alpine,2023,10,23.2
+Imidacloprid,Alpine,2024,12,1.9
+Imidacloprid,Alpine,2025,17,2.6
+Imidacloprid,Amador,2020,255,101
+Imidacloprid,Amador,2021,219,103
+Imidacloprid,Amador,2022,184,285
+Imidacloprid,Amador,2023,160,106
+Imidacloprid,Amador,2024,172,89.9
+Imidacloprid,Amador,2025,128,120
+Imidacloprid,Butte,2020,530,2283
+Imidacloprid,Butte,2021,500,2278
+Imidacloprid,Butte,2022,372,1610
+Imidacloprid,Butte,2023,391,1216
+Imidacloprid,Butte,2024,379,1862
+Imidacloprid,Butte,2025,430,2142
+Imidacloprid,Calaveras,2020,152,503
+Imidacloprid,Calaveras,2021,138,203
+Imidacloprid,Calaveras,2022,114,173
+Imidacloprid,Calaveras,2023,139,108
+Imidacloprid,Calaveras,2024,138,111
+Imidacloprid,Calaveras,2025,111,56.4
+Imidacloprid,Colusa,2020,157,842
+Imidacloprid,Colusa,2021,105,442
+Imidacloprid,Colusa,2022,139,423
+Imidacloprid,Colusa,2023,182,455
+Imidacloprid,Colusa,2024,208,760
+Imidacloprid,Colusa,2025,192,652
+Imidacloprid,Contra Costa,2020,1029,1673
+Imidacloprid,Contra Costa,2021,847,1342
+Imidacloprid,Contra Costa,2022,874,1172
+Imidacloprid,Contra Costa,2023,1145,1447
+Imidacloprid,Contra Costa,2024,1111,1488
+Imidacloprid,Contra Costa,2025,997,5966
+Imidacloprid,Del Norte,2020,211,124
+Imidacloprid,Del Norte,2021,132,145
+Imidacloprid,Del Norte,2022,134,78.6
+Imidacloprid,Del Norte,2023,93,86.2
+Imidacloprid,Del Norte,2024,101,81.6
+Imidacloprid,Del Norte,2025,86,99.8
+Imidacloprid,El Dorado,2020,460,242
+Imidacloprid,El Dorado,2021,409,275
+Imidacloprid,El Dorado,2022,415,315
+Imidacloprid,El Dorado,2023,405,241
+Imidacloprid,El Dorado,2024,416,300
+Imidacloprid,El Dorado,2025,420,825
+Imidacloprid,Fresno,2020,5652,69827
+Imidacloprid,Fresno,2021,4741,53613
+Imidacloprid,Fresno,2022,3872,47805
+Imidacloprid,Fresno,2023,4166,47257
+Imidacloprid,Fresno,2024,2778,32444
+Imidacloprid,Fresno,2025,3046,34538
+Imidacloprid,Glenn,2020,162,1519
+Imidacloprid,Glenn,2021,155,726
+Imidacloprid,Glenn,2022,132,527
+Imidacloprid,Glenn,2023,117,552
+Imidacloprid,Glenn,2024,112,745
+Imidacloprid,Glenn,2025,126,522
+Imidacloprid,Humboldt,2020,47,9.4
+Imidacloprid,Humboldt,2021,122,15.0
+Imidacloprid,Humboldt,2022,79,33.5
+Imidacloprid,Humboldt,2023,98,112
+Imidacloprid,Humboldt,2024,72,95.3
+Imidacloprid,Humboldt,2025,89,7.0
+Imidacloprid,Imperial,2020,1488,21823
+Imidacloprid,Imperial,2021,1180,14986
+Imidacloprid,Imperial,2022,1401,15561
+Imidacloprid,Imperial,2023,1481,17033
+Imidacloprid,Imperial,2024,1479,13484
+Imidacloprid,Imperial,2025,1100,8992
+Imidacloprid,Inyo,2020,30,25.0
+Imidacloprid,Inyo,2021,24,26.9
+Imidacloprid,Inyo,2022,41,114
+Imidacloprid,Inyo,2023,25,14.8
+Imidacloprid,Inyo,2024,28,17.1
+Imidacloprid,Inyo,2025,23,5.9
+Imidacloprid,Kern,2020,2275,55541
+Imidacloprid,Kern,2021,1968,41000
+Imidacloprid,Kern,2022,1891,64626
+Imidacloprid,Kern,2023,2174,40193
+Imidacloprid,Kern,2024,1930,33037
+Imidacloprid,Kern,2025,1961,33741
+Imidacloprid,Kings,2020,1022,15220
+Imidacloprid,Kings,2021,620,9440
+Imidacloprid,Kings,2022,551,12118
+Imidacloprid,Kings,2023,494,8446
+Imidacloprid,Kings,2024,583,26390
+Imidacloprid,Kings,2025,486,24877
+Imidacloprid,Lake,2020,270,980
+Imidacloprid,Lake,2021,261,1075
+Imidacloprid,Lake,2022,249,478
+Imidacloprid,Lake,2023,232,635
+Imidacloprid,Lake,2024,167,434
+Imidacloprid,Lake,2025,192,567
+Imidacloprid,Lassen,2020,46,6.0
+Imidacloprid,Lassen,2021,50,40.1
+Imidacloprid,Lassen,2022,55,91.0
+Imidacloprid,Lassen,2023,53,41.8
+Imidacloprid,Lassen,2024,47,7.1
+Imidacloprid,Lassen,2025,56,6.0
+Imidacloprid,Los Angeles,2020,5234,4992
+Imidacloprid,Los Angeles,2021,5196,15337
+Imidacloprid,Los Angeles,2022,5269,8002
+Imidacloprid,Los Angeles,2023,6576,10528
+Imidacloprid,Los Angeles,2024,6610,11120
+Imidacloprid,Los Angeles,2025,6367,11725
+Imidacloprid,Madera,2020,858,14190
+Imidacloprid,Madera,2021,731,12474
+Imidacloprid,Madera,2022,746,12970
+Imidacloprid,Madera,2023,729,11342
+Imidacloprid,Madera,2024,657,9082
+Imidacloprid,Madera,2025,606,8141
+Imidacloprid,Marin,2020,347,293
+Imidacloprid,Marin,2021,282,237
+Imidacloprid,Marin,2022,362,926
+Imidacloprid,Marin,2023,417,837
+Imidacloprid,Marin,2024,423,352
+Imidacloprid,Marin,2025,425,236
+Imidacloprid,Mariposa,2020,50,10.0
+Imidacloprid,Mariposa,2021,47,9.1
+Imidacloprid,Mariposa,2022,29,3.8
+Imidacloprid,Mariposa,2023,47,7.7
+Imidacloprid,Mariposa,2024,41,20.1
+Imidacloprid,Mariposa,2025,34,6.3
+Imidacloprid,Mendocino,2020,200,563
+Imidacloprid,Mendocino,2021,197,624
+Imidacloprid,Mendocino,2022,220,648
+Imidacloprid,Mendocino,2023,213,588
+Imidacloprid,Mendocino,2024,136,528
+Imidacloprid,Mendocino,2025,158,422
+Imidacloprid,Merced,2020,1037,11483
+Imidacloprid,Merced,2021,893,11904
+Imidacloprid,Merced,2022,747,9849
+Imidacloprid,Merced,2023,1108,11316
+Imidacloprid,Merced,2024,865,8907
+Imidacloprid,Merced,2025,640,7236
+Imidacloprid,Modoc,2020,53,193
+Imidacloprid,Modoc,2021,30,126
+Imidacloprid,Modoc,2022,40,217
+Imidacloprid,Modoc,2023,48,224
+Imidacloprid,Modoc,2024,47,333
+Imidacloprid,Modoc,2025,63,472
+Imidacloprid,Mono,2020,24,6.5
+Imidacloprid,Mono,2021,22,0.7
+Imidacloprid,Mono,2022,23,0.2
+Imidacloprid,Mono,2023,18,0.5
+Imidacloprid,Mono,2024,19,0.2
+Imidacloprid,Mono,2025,19,1.0
+Imidacloprid,Monterey,2020,11398,18625
+Imidacloprid,Monterey,2021,11683,12262
+Imidacloprid,Monterey,2022,10957,17741
+Imidacloprid,Monterey,2023,12135,12029
+Imidacloprid,Monterey,2024,14084,14063
+Imidacloprid,Monterey,2025,13058,9501
+Imidacloprid,Napa,2020,617,1247
+Imidacloprid,Napa,2021,504,1875
+Imidacloprid,Napa,2022,429,1746
+Imidacloprid,Napa,2023,503,1640
+Imidacloprid,Napa,2024,446,1535
+Imidacloprid,Napa,2025,432,1305
+Imidacloprid,Nevada,2020,118,175
+Imidacloprid,Nevada,2021,120,78.3
+Imidacloprid,Nevada,2022,129,75.3
+Imidacloprid,Nevada,2023,111,36.2
+Imidacloprid,Nevada,2024,110,58.1
+Imidacloprid,Nevada,2025,118,97.7
+Imidacloprid,Orange,2020,2493,2679
+Imidacloprid,Orange,2021,2472,4231
+Imidacloprid,Orange,2022,2525,2357
+Imidacloprid,Orange,2023,3267,3042
+Imidacloprid,Orange,2024,3169,4234
+Imidacloprid,Orange,2025,3313,7115
+Imidacloprid,Placer,2020,477,655
+Imidacloprid,Placer,2021,487,751
+Imidacloprid,Placer,2022,691,698
+Imidacloprid,Placer,2023,631,559
+Imidacloprid,Placer,2024,609,630
+Imidacloprid,Placer,2025,474,506
+Imidacloprid,Plumas,2020,43,86.8
+Imidacloprid,Plumas,2021,44,44.0
+Imidacloprid,Plumas,2022,48,47.2
+Imidacloprid,Plumas,2023,43,15.2
+Imidacloprid,Plumas,2024,54,63.9
+Imidacloprid,Riverside,2020,3664,11372
+Imidacloprid,Riverside,2021,3672,11988
+Imidacloprid,Riverside,2022,3878,11338
+Imidacloprid,Riverside,2023,4378,11930
+Imidacloprid,Riverside,2024,4022,9895
+Imidacloprid,Riverside,2025,3973,8913
+Imidacloprid,Sacramento,2020,1234,9155
+Imidacloprid,Sacramento,2021,1153,5109
+Imidacloprid,Sacramento,2022,1206,4327
+Imidacloprid,Sacramento,2023,1313,5215
+Imidacloprid,Sacramento,2024,1215,4933
+Imidacloprid,Sacramento,2025,1158,4248
+Imidacloprid,San Benito,2020,2275,1813
+Imidacloprid,San Benito,2021,2096,1434
+Imidacloprid,San Benito,2022,1611,1208
+Imidacloprid,San Benito,2023,1797,2162
+Imidacloprid,San Benito,2024,1452,719
+Imidacloprid,San Benito,2025,1652,634
+Imidacloprid,San Bernardino,2020,1491,880
+Imidacloprid,San Bernardino,2021,1502,1214
+Imidacloprid,San Bernardino,2022,1552,1052
+Imidacloprid,San Bernardino,2023,1927,2901
+Imidacloprid,San Bernardino,2024,1809,943
+Imidacloprid,San Bernardino,2025,1735,1658
+Imidacloprid,San Diego,2020,3430,4855
+Imidacloprid,San Diego,2021,3410,5689
+Imidacloprid,San Diego,2022,3833,6032
+Imidacloprid,San Diego,2023,4229,6238
+Imidacloprid,San Diego,2024,4417,5330
+Imidacloprid,San Diego,2025,4488,6739
+Imidacloprid,San Francisco,2020,296,98.1
+Imidacloprid,San Francisco,2021,274,63.2
+Imidacloprid,San Francisco,2022,365,76.7
+Imidacloprid,San Francisco,2023,509,95.5
+Imidacloprid,San Francisco,2024,525,112
+Imidacloprid,San Francisco,2025,464,126
+Imidacloprid,San Joaquin,2020,2824,18593
+Imidacloprid,San Joaquin,2021,2699,16683
+Imidacloprid,San Joaquin,2022,2958,19230
+Imidacloprid,San Joaquin,2023,2638,16813
+Imidacloprid,San Joaquin,2024,2237,13335
+Imidacloprid,San Joaquin,2025,2068,13014
+Imidacloprid,San Luis Obispo,2020,3270,14047
+Imidacloprid,San Luis Obispo,2021,2949,12919
+Imidacloprid,San Luis Obispo,2022,2513,11090
+Imidacloprid,San Luis Obispo,2023,2473,11112
+Imidacloprid,San Luis Obispo,2024,2886,10791
+Imidacloprid,San Luis Obispo,2025,3008,11503
+Imidacloprid,San Mateo,2020,634,514
+Imidacloprid,San Mateo,2021,608,329
+Imidacloprid,San Mateo,2022,587,407
+Imidacloprid,San Mateo,2023,809,1756
+Imidacloprid,San Mateo,2024,835,1186
+Imidacloprid,San Mateo,2025,797,1287
+Imidacloprid,Santa Barbara,2020,6435,22559
+Imidacloprid,Santa Barbara,2021,6201,20320
+Imidacloprid,Santa Barbara,2022,5723,18515
+Imidacloprid,Santa Barbara,2023,5124,16775
+Imidacloprid,Santa Barbara,2024,5210,18069
+Imidacloprid,Santa Barbara,2025,5800,16935
+Imidacloprid,Santa Clara,2020,1409,1512
+Imidacloprid,Santa Clara,2021,1469,1405
+Imidacloprid,Santa Clara,2022,1536,1588
+Imidacloprid,Santa Clara,2023,1876,1372
+Imidacloprid,Santa Clara,2024,1836,1377
+Imidacloprid,Santa Clara,2025,1726,1628
+Imidacloprid,Santa Cruz,2020,631,551
+Imidacloprid,Santa Cruz,2021,679,512
+Imidacloprid,Santa Cruz,2022,831,494
+Imidacloprid,Santa Cruz,2023,681,590
+Imidacloprid,Santa Cruz,2024,592,384
+Imidacloprid,Santa Cruz,2025,588,1528
+Imidacloprid,Shasta,2020,206,158
+Imidacloprid,Shasta,2021,210,95.1
+Imidacloprid,Shasta,2022,211,140
+Imidacloprid,Shasta,2023,298,112
+Imidacloprid,Shasta,2024,363,127
+Imidacloprid,Shasta,2025,378,115
+Imidacloprid,Sierra,2020,5,0.0
+Imidacloprid,Sierra,2021,9,1.0
+Imidacloprid,Sierra,2022,6,3.6
+Imidacloprid,Sierra,2023,2,0.1
+Imidacloprid,Sierra,2024,4,0.2
+Imidacloprid,Sierra,2025,8,0.2
+Imidacloprid,Siskiyou,2020,91,632
+Imidacloprid,Siskiyou,2021,86,559
+Imidacloprid,Siskiyou,2022,86,306
+Imidacloprid,Siskiyou,2023,142,993
+Imidacloprid,Siskiyou,2024,111,471
+Imidacloprid,Siskiyou,2025,202,540
+Imidacloprid,Solano,2020,623,1391
+Imidacloprid,Solano,2021,563,10406
+Imidacloprid,Solano,2022,561,1145
+Imidacloprid,Solano,2023,592,987
+Imidacloprid,Solano,2024,490,945
+Imidacloprid,Solano,2025,597,579
+Imidacloprid,Sonoma,2020,929,3656
+Imidacloprid,Sonoma,2021,825,2488
+Imidacloprid,Sonoma,2022,813,5098
+Imidacloprid,Sonoma,2023,886,5209
+Imidacloprid,Sonoma,2024,980,3450
+Imidacloprid,Sonoma,2025,863,2990
+Imidacloprid,Stanislaus,2020,2329,5707
+Imidacloprid,Stanislaus,2021,1674,5876
+Imidacloprid,Stanislaus,2022,1327,4426
+Imidacloprid,Stanislaus,2023,1848,4601
+Imidacloprid,Stanislaus,2024,1724,4061
+Imidacloprid,Stanislaus,2025,1064,2899
+Imidacloprid,Sutter,2020,239,366
+Imidacloprid,Sutter,2021,210,510
+Imidacloprid,Sutter,2022,170,374
+Imidacloprid,Sutter,2023,210,594
+Imidacloprid,Sutter,2024,273,693
+Imidacloprid,Sutter,2025,311,812
+Imidacloprid,Tehama,2020,172,608
+Imidacloprid,Tehama,2021,147,367
+Imidacloprid,Tehama,2022,137,323
+Imidacloprid,Tehama,2023,157,234
+Imidacloprid,Tehama,2024,155,340
+Imidacloprid,Tehama,2025,199,296
+Imidacloprid,Trinity,2020,11,9.8
+Imidacloprid,Trinity,2021,14,9.3
+Imidacloprid,Trinity,2022,19,0.5
+Imidacloprid,Trinity,2023,23,0.5
+Imidacloprid,Trinity,2024,15,0.6
+Imidacloprid,Trinity,2025,26,0.3
+Imidacloprid,Tulare,2020,2856,35597
+Imidacloprid,Tulare,2021,2497,24761
+Imidacloprid,Tulare,2022,1820,16555
+Imidacloprid,Tulare,2023,2048,20470
+Imidacloprid,Tulare,2024,1181,11057
+Imidacloprid,Tulare,2025,1371,11372
+Imidacloprid,Tuolumne,2020,128,237
+Imidacloprid,Tuolumne,2021,95,114
+Imidacloprid,Tuolumne,2022,111,100
+Imidacloprid,Tuolumne,2023,116,101
+Imidacloprid,Tuolumne,2024,112,96.1
+Imidacloprid,Tuolumne,2025,111,60.3
+Imidacloprid,Ventura,2020,1762,5174
+Imidacloprid,Ventura,2021,1822,4076
+Imidacloprid,Ventura,2022,1823,3783
+Imidacloprid,Ventura,2023,1889,5020
+Imidacloprid,Ventura,2024,1449,2636
+Imidacloprid,Ventura,2025,1715,2780
+Imidacloprid,Yolo,2020,725,2491
+Imidacloprid,Yolo,2021,726,2948
+Imidacloprid,Yolo,2022,674,2358
+Imidacloprid,Yolo,2023,824,2950
+Imidacloprid,Yolo,2024,680,2989
+Imidacloprid,Yolo,2025,675,2594
+Imidacloprid,Yuba,2020,238,444
+Imidacloprid,Yuba,2021,153,284
+Imidacloprid,Yuba,2022,170,340
+Imidacloprid,Yuba,2023,126,150
+Imidacloprid,Yuba,2024,132,189
+Imidacloprid,Yuba,2025,151,223

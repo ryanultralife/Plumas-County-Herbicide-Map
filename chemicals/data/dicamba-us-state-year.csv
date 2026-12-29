@@ -1,0 +1,337 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Dicamba,Alabama,2013,58312,110115,20
+Dicamba,Alabama,2014,60433,169740,22
+Dicamba,Alabama,2015,20096,95194,15
+Dicamba,Alabama,2016,21692,120717,29
+Dicamba,Alabama,2017,223229,249899,4
+Dicamba,Alabama,2018,190854,269106,9
+Dicamba,Alabama,2019,353564,502428,2
+Dicamba,Arizona,2013,17891,17900,0
+Dicamba,Arizona,2014,4795,4795,0
+Dicamba,Arizona,2015,4993,14549,1
+Dicamba,Arizona,2016,3823,3894,0
+Dicamba,Arizona,2017,1153,1216,0
+Dicamba,Arizona,2018,25109,25109,0
+Dicamba,Arizona,2019,56925,56925,0
+Dicamba,Arkansas,2013,267498,350554,12
+Dicamba,Arkansas,2014,91065,207861,23
+Dicamba,Arkansas,2015,140708,212168,21
+Dicamba,Arkansas,2016,126212,182090,29
+Dicamba,Arkansas,2017,344264,449111,30
+Dicamba,Arkansas,2018,250850,359006,27
+Dicamba,Arkansas,2019,423014,499798,22
+Dicamba,California,2013,16346,16346,0
+Dicamba,California,2014,11005,11005,0
+Dicamba,California,2015,11215,11215,0
+Dicamba,California,2016,12940,12940,0
+Dicamba,California,2017,9863,9863,0
+Dicamba,California,2018,11023,11023,0
+Dicamba,California,2019,11001,11001,0
+Dicamba,Colorado,2013,414012,421875,0
+Dicamba,Colorado,2014,351591,365539,5
+Dicamba,Colorado,2015,496513,516982,1
+Dicamba,Colorado,2016,707794,716009,2
+Dicamba,Colorado,2017,986358,993742,3
+Dicamba,Colorado,2018,693712,700842,1
+Dicamba,Colorado,2019,939897,994121,16
+Dicamba,Connecticut,2013,956,1515,0
+Dicamba,Connecticut,2014,1418,1418,0
+Dicamba,Connecticut,2015,2296,2296,0
+Dicamba,Connecticut,2016,363,354,0
+Dicamba,Connecticut,2017,1473,1473,0
+Dicamba,Connecticut,2018,588,836,0
+Dicamba,Connecticut,2019,221,221,0
+Dicamba,Delaware,2013,33,7722,2
+Dicamba,Delaware,2014,3584,7271,0
+Dicamba,Delaware,2015,1025,6407,1
+Dicamba,Delaware,2016,2351,5236,0
+Dicamba,Delaware,2017,164,16043,2
+Dicamba,Delaware,2018,1336,16183,2
+Dicamba,Delaware,2019,2837,24703,1
+Dicamba,Florida,2013,56381,64154,16
+Dicamba,Florida,2014,38873,48357,12
+Dicamba,Florida,2015,30586,41233,26
+Dicamba,Florida,2016,18541,43104,38
+Dicamba,Florida,2017,13159,22598,23
+Dicamba,Florida,2018,51460,58870,3
+Dicamba,Florida,2019,42891,81202,20
+Dicamba,Georgia,2013,17685,91877,94
+Dicamba,Georgia,2014,17823,338573,98
+Dicamba,Georgia,2015,5943,119468,134
+Dicamba,Georgia,2016,11245,74349,100
+Dicamba,Georgia,2017,232400,275074,57
+Dicamba,Georgia,2018,440939,488709,37
+Dicamba,Georgia,2019,634576,721976,47
+Dicamba,Idaho,2013,24272,37398,0
+Dicamba,Idaho,2014,21985,40042,10
+Dicamba,Idaho,2015,27895,34340,0
+Dicamba,Idaho,2016,35695,50981,1
+Dicamba,Idaho,2017,59154,73441,0
+Dicamba,Idaho,2018,24417,59661,12
+Dicamba,Idaho,2019,32810,46867,0
+Dicamba,Illinois,2013,100524,149721,0
+Dicamba,Illinois,2014,138032,231057,12
+Dicamba,Illinois,2015,81880,151504,12
+Dicamba,Illinois,2016,164739,241240,12
+Dicamba,Illinois,2017,1276721,1297330,0
+Dicamba,Illinois,2018,2362616,2411873,0
+Dicamba,Illinois,2019,2620365,2665575,0
+Dicamba,Indiana,2013,109706,132399,0
+Dicamba,Indiana,2014,221881,232983,0
+Dicamba,Indiana,2015,115181,146361,0
+Dicamba,Indiana,2016,189191,217526,0
+Dicamba,Indiana,2017,594404,603803,0
+Dicamba,Indiana,2018,1157482,1180355,0
+Dicamba,Indiana,2019,1142079,1159611,0
+Dicamba,Iowa,2013,67632,110001,5
+Dicamba,Iowa,2014,108464,173261,0
+Dicamba,Iowa,2015,151894,213056,0
+Dicamba,Iowa,2016,109770,168946,0
+Dicamba,Iowa,2017,497560,500419,0
+Dicamba,Iowa,2018,1160197,1165018,0
+Dicamba,Iowa,2019,1631149,1654103,0
+Dicamba,Kansas,2013,1721021,1758135,0
+Dicamba,Kansas,2014,1512529,1582343,0
+Dicamba,Kansas,2015,2042552,2065404,0
+Dicamba,Kansas,2016,2370400,2386772,0
+Dicamba,Kansas,2017,3508825,3538994,0
+Dicamba,Kansas,2018,4287970,4396535,0
+Dicamba,Kansas,2019,4871308,4913744,0
+Dicamba,Kentucky,2013,22237,138977,59
+Dicamba,Kentucky,2014,32411,120335,73
+Dicamba,Kentucky,2015,18205,80834,70
+Dicamba,Kentucky,2016,47494,166453,4
+Dicamba,Kentucky,2017,217978,293654,47
+Dicamba,Kentucky,2018,555144,611317,16
+Dicamba,Kentucky,2019,402352,482181,47
+Dicamba,Louisiana,2013,156262,276571,5
+Dicamba,Louisiana,2014,48916,154290,22
+Dicamba,Louisiana,2015,51104,180568,24
+Dicamba,Louisiana,2016,58721,112998,3
+Dicamba,Louisiana,2017,22421,190096,14
+Dicamba,Louisiana,2018,83238,159580,16
+Dicamba,Louisiana,2019,144378,180593,9
+Dicamba,Maine,2013,920,1040,0
+Dicamba,Maine,2014,513,515,0
+Dicamba,Maine,2015,719,837,0
+Dicamba,Maine,2016,429,417,0
+Dicamba,Maine,2017,844,844,0
+Dicamba,Maine,2018,716,1017,0
+Dicamba,Maine,2019,752,724,0
+Dicamba,Maryland,2013,4376,15691,0
+Dicamba,Maryland,2014,8032,16622,5
+Dicamba,Maryland,2015,1297,10151,5
+Dicamba,Maryland,2016,5253,12480,5
+Dicamba,Maryland,2017,20059,46575,0
+Dicamba,Maryland,2018,41342,51345,0
+Dicamba,Maryland,2019,39648,72103,0
+Dicamba,Massachusetts,2013,49,732,4
+Dicamba,Massachusetts,2014,252,252,0
+Dicamba,Massachusetts,2015,1320,1320,0
+Dicamba,Massachusetts,2016,216,209,0
+Dicamba,Massachusetts,2017,899,899,0
+Dicamba,Massachusetts,2018,359,511,0
+Dicamba,Massachusetts,2019,1059,1059,0
+Dicamba,Michigan,2013,18705,43706,43
+Dicamba,Michigan,2014,11506,38226,32
+Dicamba,Michigan,2015,18195,80643,9
+Dicamba,Michigan,2016,19868,46126,32
+Dicamba,Michigan,2017,41233,77390,28
+Dicamba,Michigan,2018,101632,117091,18
+Dicamba,Michigan,2019,192635,242596,10
+Dicamba,Minnesota,2013,111658,178875,0
+Dicamba,Minnesota,2014,77663,116303,2
+Dicamba,Minnesota,2015,136080,211226,3
+Dicamba,Minnesota,2016,202255,317214,0
+Dicamba,Minnesota,2017,822935,840507,0
+Dicamba,Minnesota,2018,750803,767527,0
+Dicamba,Minnesota,2019,925895,959197,6
+Dicamba,Mississippi,2013,20187,135193,9
+Dicamba,Mississippi,2014,66166,158959,0
+Dicamba,Mississippi,2015,25916,121889,8
+Dicamba,Mississippi,2016,37399,135755,1
+Dicamba,Mississippi,2017,352425,412719,0
+Dicamba,Mississippi,2018,710095,805456,2
+Dicamba,Mississippi,2019,1151820,1231742,2
+Dicamba,Missouri,2013,102669,179014,27
+Dicamba,Missouri,2014,137353,244771,37
+Dicamba,Missouri,2015,94784,230070,19
+Dicamba,Missouri,2016,395744,552020,10
+Dicamba,Missouri,2017,1131765,1160363,17
+Dicamba,Missouri,2018,1306769,1388015,16
+Dicamba,Missouri,2019,1809855,1848060,3
+Dicamba,Montana,2013,257302,289398,0
+Dicamba,Montana,2014,191760,199443,5
+Dicamba,Montana,2015,262733,296951,5
+Dicamba,Montana,2016,359672,367653,4
+Dicamba,Montana,2017,455504,473978,0
+Dicamba,Montana,2018,556303,574866,0
+Dicamba,Montana,2019,938054,1007581,0
+Dicamba,Nebraska,2013,463691,507992,0
+Dicamba,Nebraska,2014,422796,505530,1
+Dicamba,Nebraska,2015,354318,408706,0
+Dicamba,Nebraska,2016,580276,652049,0
+Dicamba,Nebraska,2017,1038468,1064746,1
+Dicamba,Nebraska,2018,1585987,1647652,0
+Dicamba,Nebraska,2019,2474709,2551360,0
+Dicamba,Nevada,2013,1721,1931,0
+Dicamba,Nevada,2014,3393,3396,0
+Dicamba,Nevada,2015,3932,3932,0
+Dicamba,Nevada,2016,2249,2423,0
+Dicamba,Nevada,2017,5267,5367,0
+Dicamba,Nevada,2018,7014,7013,0
+Dicamba,Nevada,2019,14442,14699,0
+Dicamba,New Hampshire,2013,361,416,0
+Dicamba,New Hampshire,2014,196,197,0
+Dicamba,New Hampshire,2015,268,312,0
+Dicamba,New Hampshire,2016,156,152,0
+Dicamba,New Hampshire,2017,299,299,0
+Dicamba,New Hampshire,2018,254,361,0
+Dicamba,New Hampshire,2019,267,257,0
+Dicamba,New Jersey,2013,3308,4088,3
+Dicamba,New Jersey,2014,2873,2873,0
+Dicamba,New Jersey,2015,1770,1770,0
+Dicamba,New Jersey,2016,1275,1275,0
+Dicamba,New Jersey,2017,1466,1466,0
+Dicamba,New Jersey,2018,8767,8767,0
+Dicamba,New Jersey,2019,3067,3067,0
+Dicamba,New Mexico,2013,112233,113909,0
+Dicamba,New Mexico,2014,23009,26031,0
+Dicamba,New Mexico,2015,22403,28781,0
+Dicamba,New Mexico,2016,22581,26826,0
+Dicamba,New Mexico,2017,57018,57262,0
+Dicamba,New Mexico,2018,82080,82104,0
+Dicamba,New Mexico,2019,192014,193112,0
+Dicamba,New York,2013,44924,59749,15
+Dicamba,New York,2014,26007,27758,17
+Dicamba,New York,2015,17969,24617,20
+Dicamba,New York,2016,21070,24362,24
+Dicamba,New York,2017,48775,70738,13
+Dicamba,New York,2018,66246,76813,11
+Dicamba,New York,2019,78827,81573,15
+Dicamba,North Carolina,2013,12505,44946,24
+Dicamba,North Carolina,2014,25428,101635,30
+Dicamba,North Carolina,2015,32017,54261,13
+Dicamba,North Carolina,2016,64559,119728,18
+Dicamba,North Carolina,2017,135615,194668,0
+Dicamba,North Carolina,2018,179820,235084,14
+Dicamba,North Carolina,2019,490330,559803,12
+Dicamba,North Dakota,2013,230647,378479,0
+Dicamba,North Dakota,2014,234011,316921,0
+Dicamba,North Dakota,2015,195946,239541,0
+Dicamba,North Dakota,2016,287748,462666,0
+Dicamba,North Dakota,2017,1016859,1050909,0
+Dicamba,North Dakota,2018,1076023,1163647,0
+Dicamba,North Dakota,2019,1341723,1448430,0
+Dicamba,Ohio,2013,101775,151079,11
+Dicamba,Ohio,2014,67451,103953,14
+Dicamba,Ohio,2015,72983,92583,14
+Dicamba,Ohio,2016,106731,137053,7
+Dicamba,Ohio,2017,194851,229493,18
+Dicamba,Ohio,2018,435080,471176,11
+Dicamba,Ohio,2019,793982,871988,12
+Dicamba,Oklahoma,2013,339254,353427,0
+Dicamba,Oklahoma,2014,307481,351959,0
+Dicamba,Oklahoma,2015,288949,307666,3
+Dicamba,Oklahoma,2016,327270,346577,0
+Dicamba,Oklahoma,2017,710222,816331,2
+Dicamba,Oklahoma,2018,750209,807111,0
+Dicamba,Oklahoma,2019,740237,750379,0
+Dicamba,Oregon,2013,14282,35502,2
+Dicamba,Oregon,2014,33879,41442,1
+Dicamba,Oregon,2015,32853,48899,1
+Dicamba,Oregon,2016,33643,40966,0
+Dicamba,Oregon,2017,24505,49128,0
+Dicamba,Oregon,2018,37647,62953,1
+Dicamba,Oregon,2019,34860,56642,6
+Dicamba,Pennsylvania,2013,57223,81208,0
+Dicamba,Pennsylvania,2014,34177,45505,19
+Dicamba,Pennsylvania,2015,27914,44403,10
+Dicamba,Pennsylvania,2016,29821,35621,20
+Dicamba,Pennsylvania,2017,102870,181827,26
+Dicamba,Pennsylvania,2018,160638,183199,9
+Dicamba,Pennsylvania,2019,84693,103953,8
+Dicamba,Rhode Island,2013,43,55,0
+Dicamba,Rhode Island,2014,23,23,0
+Dicamba,Rhode Island,2015,30,35,0
+Dicamba,Rhode Island,2016,17,17,0
+Dicamba,Rhode Island,2017,32,32,0
+Dicamba,Rhode Island,2018,27,39,0
+Dicamba,Rhode Island,2019,29,28,0
+Dicamba,South Carolina,2013,1972,29424,20
+Dicamba,South Carolina,2014,7092,78924,13
+Dicamba,South Carolina,2015,1591,22552,36
+Dicamba,South Carolina,2016,3481,51212,13
+Dicamba,South Carolina,2017,159652,177078,2
+Dicamba,South Carolina,2018,282936,322195,8
+Dicamba,South Carolina,2019,319150,415095,3
+Dicamba,South Dakota,2013,86531,174573,0
+Dicamba,South Dakota,2014,135621,190108,0
+Dicamba,South Dakota,2015,175229,220393,0
+Dicamba,South Dakota,2016,223373,340254,0
+Dicamba,South Dakota,2017,829838,901833,0
+Dicamba,South Dakota,2018,1751602,1790589,0
+Dicamba,South Dakota,2019,1107685,1186834,0
+Dicamba,Tennessee,2013,224462,266898,0
+Dicamba,Tennessee,2014,314620,332376,15
+Dicamba,Tennessee,2015,167125,229023,27
+Dicamba,Tennessee,2016,506617,558259,0
+Dicamba,Tennessee,2017,534106,671193,15
+Dicamba,Tennessee,2018,1239061,1299001,0
+Dicamba,Tennessee,2019,690690,784252,15
+Dicamba,Texas,2013,668546,757810,15
+Dicamba,Texas,2014,308475,396852,26
+Dicamba,Texas,2015,806021,936073,24
+Dicamba,Texas,2016,637412,737810,20
+Dicamba,Texas,2017,2416829,2542568,12
+Dicamba,Texas,2018,2970726,3167740,17
+Dicamba,Texas,2019,3570421,3812526,33
+Dicamba,Utah,2013,13274,18078,0
+Dicamba,Utah,2014,8163,13874,1
+Dicamba,Utah,2015,9588,10368,0
+Dicamba,Utah,2016,4702,5017,1
+Dicamba,Utah,2017,9518,11432,1
+Dicamba,Utah,2018,13633,19382,1
+Dicamba,Utah,2019,17746,36896,1
+Dicamba,Vermont,2013,4443,4450,0
+Dicamba,Vermont,2014,1522,1522,0
+Dicamba,Vermont,2015,2574,2574,0
+Dicamba,Vermont,2016,1216,1183,0
+Dicamba,Vermont,2017,14526,14526,0
+Dicamba,Vermont,2018,4934,4934,0
+Dicamba,Vermont,2019,5843,5843,0
+Dicamba,Virginia,2013,37292,71783,0
+Dicamba,Virginia,2014,37556,74804,5
+Dicamba,Virginia,2015,24384,32310,3
+Dicamba,Virginia,2016,15640,27136,4
+Dicamba,Virginia,2017,20360,103213,41
+Dicamba,Virginia,2018,67236,101741,13
+Dicamba,Virginia,2019,99272,229855,38
+Dicamba,Washington,2013,60080,67913,1
+Dicamba,Washington,2014,23981,47534,0
+Dicamba,Washington,2015,31341,40933,0
+Dicamba,Washington,2016,68047,103547,0
+Dicamba,Washington,2017,30237,71484,1
+Dicamba,Washington,2018,50749,63487,2
+Dicamba,Washington,2019,119719,127106,1
+Dicamba,West Virginia,2013,847,28604,0
+Dicamba,West Virginia,2014,5635,6316,0
+Dicamba,West Virginia,2015,2048,3416,0
+Dicamba,West Virginia,2016,994,2475,0
+Dicamba,West Virginia,2017,3405,18357,0
+Dicamba,West Virginia,2018,3062,15186,2
+Dicamba,West Virginia,2019,11883,40499,2
+Dicamba,Wisconsin,2013,89197,92101,0
+Dicamba,Wisconsin,2014,88114,105113,7
+Dicamba,Wisconsin,2015,79030,113349,0
+Dicamba,Wisconsin,2016,116574,129232,7
+Dicamba,Wisconsin,2017,83742,137257,0
+Dicamba,Wisconsin,2018,129384,137689,0
+Dicamba,Wisconsin,2019,159904,171433,0
+Dicamba,Wyoming,2013,18793,22200,0
+Dicamba,Wyoming,2014,34742,37775,3
+Dicamba,Wyoming,2015,12154,13514,0
+Dicamba,Wyoming,2016,23975,25635,3
+Dicamba,Wyoming,2017,18194,34209,0
+Dicamba,Wyoming,2018,9933,76313,0
+Dicamba,Wyoming,2019,47751,62578,0

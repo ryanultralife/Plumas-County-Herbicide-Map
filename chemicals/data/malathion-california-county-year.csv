@@ -1,0 +1,241 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Malathion,Alameda,2020,1,0.0
+Malathion,Amador,2020,4,40.6
+Malathion,Amador,2021,1,0.1
+Malathion,Amador,2024,1,0.6
+Malathion,Amador,2025,1,0.6
+Malathion,Butte,2020,5,62.1
+Malathion,Butte,2021,4,42.3
+Malathion,Butte,2022,6,673
+Malathion,Butte,2023,1,27.3
+Malathion,Butte,2024,1,12.8
+Malathion,Calaveras,2020,5,120
+Malathion,Calaveras,2021,6,56.7
+Malathion,Calaveras,2022,4,2.5
+Malathion,Calaveras,2024,4,1.7
+Malathion,Colusa,2020,24,3182
+Malathion,Colusa,2021,6,160
+Malathion,Colusa,2022,6,2885
+Malathion,Colusa,2023,10,4063
+Malathion,Colusa,2024,11,5182
+Malathion,Colusa,2025,6,4832
+Malathion,Contra Costa,2020,18,201
+Malathion,Contra Costa,2021,9,183
+Malathion,Contra Costa,2022,13,182
+Malathion,Contra Costa,2023,14,313
+Malathion,Contra Costa,2024,269,1391
+Malathion,Contra Costa,2025,4,97.9
+Malathion,El Dorado,2020,1,0.1
+Malathion,El Dorado,2021,1,0.0
+Malathion,Fresno,2020,276,31008
+Malathion,Fresno,2021,150,17489
+Malathion,Fresno,2022,150,119538
+Malathion,Fresno,2023,180,21629
+Malathion,Fresno,2024,182,17482
+Malathion,Fresno,2025,149,12783
+Malathion,Glenn,2020,53,3667
+Malathion,Glenn,2021,35,1501
+Malathion,Glenn,2022,54,2021
+Malathion,Glenn,2023,42,1992
+Malathion,Glenn,2024,11,448
+Malathion,Glenn,2025,17,849
+Malathion,Humboldt,2022,1,0.6
+Malathion,Imperial,2020,294,22074
+Malathion,Imperial,2021,110,9264
+Malathion,Imperial,2022,93,5996
+Malathion,Imperial,2023,297,21412
+Malathion,Imperial,2024,161,12534
+Malathion,Imperial,2025,160,11779
+Malathion,Kern,2020,155,16560
+Malathion,Kern,2021,156,10313
+Malathion,Kern,2022,49,46786
+Malathion,Kern,2023,151,15006
+Malathion,Kern,2024,119,11346
+Malathion,Kern,2025,58,3385
+Malathion,Kings,2020,207,66827
+Malathion,Kings,2021,111,32011
+Malathion,Kings,2022,142,76627
+Malathion,Kings,2023,120,51195
+Malathion,Kings,2024,212,114543
+Malathion,Kings,2025,85,43744
+Malathion,Lake,2020,14,144
+Malathion,Lake,2021,8,66.1
+Malathion,Lake,2022,5,40.9
+Malathion,Lake,2025,7,79.9
+Malathion,Lassen,2020,1,21.4
+Malathion,Lassen,2022,2,29.1
+Malathion,Lassen,2023,3,108
+Malathion,Los Angeles,2020,103,172
+Malathion,Los Angeles,2021,75,118
+Malathion,Los Angeles,2022,62,91.0
+Malathion,Los Angeles,2023,56,71.7
+Malathion,Los Angeles,2024,157,390
+Malathion,Los Angeles,2025,97,185
+Malathion,Madera,2020,24,2016
+Malathion,Madera,2021,16,1591
+Malathion,Madera,2022,21,868
+Malathion,Madera,2023,27,3124
+Malathion,Madera,2024,33,2116
+Malathion,Madera,2025,52,2311
+Malathion,Marin,2020,1,0.1
+Malathion,Mendocino,2020,1,9.2
+Malathion,Mendocino,2025,1,0.9
+Malathion,Merced,2020,170,9951
+Malathion,Merced,2021,206,10904
+Malathion,Merced,2022,223,9963
+Malathion,Merced,2023,117,6499
+Malathion,Merced,2024,128,6428
+Malathion,Merced,2025,95,4746
+Malathion,Modoc,2020,2,261
+Malathion,Modoc,2022,8,644
+Malathion,Modoc,2025,2,145
+Malathion,Monterey,2020,1789,38072
+Malathion,Monterey,2021,1497,26683
+Malathion,Monterey,2022,1908,47636
+Malathion,Monterey,2023,1668,34568
+Malathion,Monterey,2024,1821,34922
+Malathion,Monterey,2025,1657,27837
+Malathion,Napa,2020,4,123
+Malathion,Napa,2021,8,198
+Malathion,Napa,2022,2,9.6
+Malathion,Napa,2023,4,328
+Malathion,Napa,2024,1,16.7
+Malathion,Napa,2025,3,78.8
+Malathion,Orange,2020,37,612
+Malathion,Orange,2021,33,1018
+Malathion,Orange,2022,30,493
+Malathion,Orange,2023,20,311
+Malathion,Orange,2024,38,764
+Malathion,Orange,2025,24,439
+Malathion,Placer,2020,5,1.7
+Malathion,Placer,2021,5,0.6
+Malathion,Riverside,2020,92,382
+Malathion,Riverside,2021,61,721
+Malathion,Riverside,2022,27,276
+Malathion,Riverside,2023,105,3197
+Malathion,Riverside,2024,174,632
+Malathion,Riverside,2025,96,1376
+Malathion,Sacramento,2020,38,1397
+Malathion,Sacramento,2021,27,1062
+Malathion,Sacramento,2022,20,515
+Malathion,Sacramento,2023,9,263
+Malathion,Sacramento,2024,6,301
+Malathion,Sacramento,2025,8,76.2
+Malathion,San Benito,2020,113,1585
+Malathion,San Benito,2021,142,1373
+Malathion,San Benito,2022,206,2757
+Malathion,San Benito,2023,268,3494
+Malathion,San Benito,2024,154,3135
+Malathion,San Benito,2025,138,2510
+Malathion,San Bernardino,2020,11,6.7
+Malathion,San Bernardino,2021,4,0.6
+Malathion,San Bernardino,2022,4,2.5
+Malathion,San Bernardino,2023,53,36.3
+Malathion,San Bernardino,2024,85,114
+Malathion,San Bernardino,2025,2,0.5
+Malathion,San Diego,2020,161,1121
+Malathion,San Diego,2021,201,1944
+Malathion,San Diego,2022,315,2079
+Malathion,San Diego,2023,276,1391
+Malathion,San Diego,2024,222,1935
+Malathion,San Diego,2025,191,2503
+Malathion,San Joaquin,2020,324,15365
+Malathion,San Joaquin,2021,328,12744
+Malathion,San Joaquin,2022,305,14169
+Malathion,San Joaquin,2023,164,6812
+Malathion,San Joaquin,2024,138,4966
+Malathion,San Joaquin,2025,56,2582
+Malathion,San Luis Obispo,2020,1105,19086
+Malathion,San Luis Obispo,2021,1212,18034
+Malathion,San Luis Obispo,2022,1200,18237
+Malathion,San Luis Obispo,2023,1132,14209
+Malathion,San Luis Obispo,2024,955,11858
+Malathion,San Luis Obispo,2025,1104,15001
+Malathion,San Mateo,2020,11,6.5
+Malathion,San Mateo,2021,12,9.1
+Malathion,San Mateo,2022,12,6.5
+Malathion,San Mateo,2023,12,5.9
+Malathion,San Mateo,2024,9,3.5
+Malathion,Santa Barbara,2020,2812,51504
+Malathion,Santa Barbara,2021,2525,44848
+Malathion,Santa Barbara,2022,2173,45559
+Malathion,Santa Barbara,2023,2026,37061
+Malathion,Santa Barbara,2024,2021,42310
+Malathion,Santa Barbara,2025,1500,36389
+Malathion,Santa Clara,2020,126,549
+Malathion,Santa Clara,2021,169,1236
+Malathion,Santa Clara,2022,188,1529
+Malathion,Santa Clara,2023,169,1875
+Malathion,Santa Clara,2024,167,2298
+Malathion,Santa Clara,2025,193,2236
+Malathion,Santa Cruz,2020,370,8967
+Malathion,Santa Cruz,2021,284,6496
+Malathion,Santa Cruz,2022,462,10059
+Malathion,Santa Cruz,2023,498,9824
+Malathion,Santa Cruz,2024,355,8600
+Malathion,Santa Cruz,2025,382,8408
+Malathion,Shasta,2020,18,495
+Malathion,Shasta,2021,16,367
+Malathion,Shasta,2022,12,250
+Malathion,Shasta,2023,21,1134
+Malathion,Shasta,2024,14,495
+Malathion,Shasta,2025,10,494
+Malathion,Siskiyou,2020,188,6580
+Malathion,Siskiyou,2021,128,4756
+Malathion,Siskiyou,2022,119,5194
+Malathion,Siskiyou,2023,133,5315
+Malathion,Siskiyou,2024,82,4207
+Malathion,Siskiyou,2025,94,4060
+Malathion,Solano,2020,41,124
+Malathion,Solano,2021,87,1100
+Malathion,Solano,2022,79,593
+Malathion,Solano,2023,64,460
+Malathion,Solano,2024,54,376
+Malathion,Solano,2025,79,2020
+Malathion,Sonoma,2020,11,69.3
+Malathion,Sonoma,2021,12,108
+Malathion,Sonoma,2022,17,33.2
+Malathion,Sonoma,2023,5,1.5
+Malathion,Sonoma,2024,5,24.7
+Malathion,Sonoma,2025,7,49.2
+Malathion,Stanislaus,2020,51,2143
+Malathion,Stanislaus,2021,41,1979
+Malathion,Stanislaus,2022,53,2811
+Malathion,Stanislaus,2023,22,959
+Malathion,Stanislaus,2024,28,1091
+Malathion,Stanislaus,2025,22,865
+Malathion,Sutter,2020,37,4689
+Malathion,Sutter,2021,47,3731
+Malathion,Sutter,2022,15,852
+Malathion,Sutter,2023,17,471
+Malathion,Sutter,2024,10,287
+Malathion,Sutter,2025,11,288
+Malathion,Tehama,2020,6,217
+Malathion,Tehama,2021,13,822
+Malathion,Tehama,2022,7,674
+Malathion,Tehama,2023,17,864
+Malathion,Tehama,2024,10,216
+Malathion,Tehama,2025,12,297
+Malathion,Tulare,2020,461,16146
+Malathion,Tulare,2021,354,14316
+Malathion,Tulare,2022,208,7886
+Malathion,Tulare,2023,187,9821
+Malathion,Tulare,2024,106,5893
+Malathion,Tulare,2025,287,11935
+Malathion,Ventura,2020,970,27501
+Malathion,Ventura,2021,633,17866
+Malathion,Ventura,2022,733,21493
+Malathion,Ventura,2023,441,14277
+Malathion,Ventura,2024,529,21974
+Malathion,Ventura,2025,368,14470
+Malathion,Yolo,2020,18,1588
+Malathion,Yolo,2021,20,1660
+Malathion,Yolo,2022,13,533
+Malathion,Yolo,2023,4,192
+Malathion,Yolo,2025,1,13.1
+Malathion,Yuba,2020,8,243
+Malathion,Yuba,2021,5,314
+Malathion,Yuba,2022,3,383
+Malathion,Yuba,2023,4,218
+Malathion,Yuba,2024,2,53.6
+Malathion,Yuba,2025,4,199

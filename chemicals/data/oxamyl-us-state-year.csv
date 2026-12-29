@@ -1,0 +1,231 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Oxamyl,Alabama,2013,2020,4387,40
+Oxamyl,Alabama,2014,0,7996,38
+Oxamyl,Alabama,2015,6420,19552,18
+Oxamyl,Alabama,2016,1496,1948,20
+Oxamyl,Alabama,2018,529,665,9
+Oxamyl,Arizona,2013,271,762,0
+Oxamyl,Arizona,2014,192,1619,4
+Oxamyl,Arizona,2015,3648,3662,1
+Oxamyl,Arizona,2018,68,12769,7
+Oxamyl,Arkansas,2013,38063,41164,12
+Oxamyl,Arkansas,2014,32359,37053,9
+Oxamyl,Arkansas,2015,2335,5192,15
+Oxamyl,Arkansas,2016,0,1883,21
+Oxamyl,Arkansas,2017,4109,10743,12
+Oxamyl,Arkansas,2018,15818,20420,12
+Oxamyl,California,2013,72911,72911,0
+Oxamyl,California,2014,65538,65538,0
+Oxamyl,California,2015,17309,17309,0
+Oxamyl,California,2016,2432,2432,0
+Oxamyl,California,2017,38293,38293,0
+Oxamyl,California,2018,78706,78706,0
+Oxamyl,Colorado,2013,15196,15196,0
+Oxamyl,Colorado,2014,28321,28371,7
+Oxamyl,Colorado,2015,9183,9183,0
+Oxamyl,Colorado,2016,1018,1018,0
+Oxamyl,Colorado,2017,1225,1225,0
+Oxamyl,Colorado,2018,6977,19662,5
+Oxamyl,Connecticut,2013,106,93,0
+Oxamyl,Connecticut,2014,48,55,0
+Oxamyl,Connecticut,2015,6,6,0
+Oxamyl,Connecticut,2018,15,34,0
+Oxamyl,Delaware,2013,2919,2919,0
+Oxamyl,Delaware,2014,423,540,1
+Oxamyl,Delaware,2015,3410,3410,0
+Oxamyl,Florida,2013,163298,169051,0
+Oxamyl,Florida,2014,61174,73898,0
+Oxamyl,Florida,2015,59401,68400,0
+Oxamyl,Florida,2016,3379,3453,10
+Oxamyl,Florida,2017,4267,5058,18
+Oxamyl,Florida,2018,3276,3425,13
+Oxamyl,Georgia,2013,16480,50267,15
+Oxamyl,Georgia,2014,50705,71204,17
+Oxamyl,Georgia,2015,27271,45182,23
+Oxamyl,Georgia,2016,2980,14788,4
+Oxamyl,Georgia,2017,12742,12742,0
+Oxamyl,Georgia,2018,17910,18426,0
+Oxamyl,Idaho,2013,96771,96771,0
+Oxamyl,Idaho,2014,151124,151124,0
+Oxamyl,Idaho,2015,143570,171159,1
+Oxamyl,Idaho,2016,22644,27490,17
+Oxamyl,Idaho,2017,2654,2654,0
+Oxamyl,Idaho,2018,20938,32601,4
+Oxamyl,Illinois,2013,1873,1873,0
+Oxamyl,Illinois,2014,56,56,0
+Oxamyl,Illinois,2015,1023,1023,0
+Oxamyl,Illinois,2018,1372,1372,0
+Oxamyl,Indiana,2013,2952,3035,16
+Oxamyl,Indiana,2014,338,338,0
+Oxamyl,Indiana,2015,870,870,0
+Oxamyl,Indiana,2016,222,3872,20
+Oxamyl,Indiana,2017,201,201,0
+Oxamyl,Indiana,2018,1531,1531,0
+Oxamyl,Iowa,2013,48,48,0
+Oxamyl,Iowa,2015,11,11,0
+Oxamyl,Iowa,2018,9,9,0
+Oxamyl,Kansas,2013,0,7694,24
+Oxamyl,Kansas,2014,0,800,24
+Oxamyl,Kansas,2015,0,287,24
+Oxamyl,Kansas,2016,0,1228,24
+Oxamyl,Kansas,2018,2170,2170,0
+Oxamyl,Kentucky,2013,127,127,0
+Oxamyl,Kentucky,2014,108,108,0
+Oxamyl,Kentucky,2015,2,2,0
+Oxamyl,Kentucky,2016,601,601,0
+Oxamyl,Kentucky,2018,1,1,0
+Oxamyl,Louisiana,2013,3444,5987,10
+Oxamyl,Louisiana,2014,4444,7492,10
+Oxamyl,Louisiana,2015,2966,5165,13
+Oxamyl,Louisiana,2016,12,2114,15
+Oxamyl,Louisiana,2017,0,2453,19
+Oxamyl,Louisiana,2018,16,15732,16
+Oxamyl,Maine,2013,5355,9091,6
+Oxamyl,Maine,2014,19062,22328,6
+Oxamyl,Maine,2015,14352,15065,6
+Oxamyl,Maine,2016,7970,8284,6
+Oxamyl,Maine,2018,7701,8820,15
+Oxamyl,Maryland,2013,199,513,5
+Oxamyl,Maryland,2014,60,260,4
+Oxamyl,Maryland,2015,901,901,0
+Oxamyl,Maryland,2018,52,117,0
+Oxamyl,Massachusetts,2013,3266,2844,0
+Oxamyl,Massachusetts,2014,1472,1725,0
+Oxamyl,Massachusetts,2015,35,35,0
+Oxamyl,Massachusetts,2018,591,1324,0
+Oxamyl,Michigan,2013,28300,35942,37
+Oxamyl,Michigan,2014,4867,8441,49
+Oxamyl,Michigan,2015,12410,22929,40
+Oxamyl,Michigan,2016,1382,3460,50
+Oxamyl,Michigan,2017,592,1684,31
+Oxamyl,Michigan,2018,40941,44681,25
+Oxamyl,Minnesota,2013,2331,18722,53
+Oxamyl,Minnesota,2014,0,456,11
+Oxamyl,Minnesota,2015,4047,6740,39
+Oxamyl,Minnesota,2017,1038,1038,0
+Oxamyl,Minnesota,2018,2443,4291,49
+Oxamyl,Mississippi,2013,920,2304,41
+Oxamyl,Mississippi,2014,0,17755,61
+Oxamyl,Mississippi,2015,851,15484,52
+Oxamyl,Mississippi,2016,3715,6669,40
+Oxamyl,Mississippi,2017,6543,10915,40
+Oxamyl,Mississippi,2018,7538,28918,47
+Oxamyl,Missouri,2013,9315,9315,0
+Oxamyl,Missouri,2014,27939,27939,0
+Oxamyl,Missouri,2015,912,912,0
+Oxamyl,Missouri,2016,650,650,0
+Oxamyl,Missouri,2017,1991,1991,0
+Oxamyl,Missouri,2018,770,8732,2
+Oxamyl,Montana,2013,0,843,10
+Oxamyl,Montana,2014,0,1629,10
+Oxamyl,Montana,2015,0,3107,10
+Oxamyl,Montana,2016,79,395,4
+Oxamyl,Montana,2017,0,64,10
+Oxamyl,Montana,2018,37,218,4
+Oxamyl,Nebraska,2013,1425,1425,0
+Oxamyl,Nebraska,2014,3,3,0
+Oxamyl,Nebraska,2015,391,391,0
+Oxamyl,Nebraska,2018,305,305,0
+Oxamyl,Nevada,2013,10021,10021,0
+Oxamyl,Nevada,2014,2744,2702,0
+Oxamyl,Nevada,2015,9556,9556,0
+Oxamyl,Nevada,2016,119,131,0
+Oxamyl,Nevada,2017,14,14,0
+Oxamyl,Nevada,2018,2,2,0
+Oxamyl,New Hampshire,2013,148,148,0
+Oxamyl,New Hampshire,2014,122,122,0
+Oxamyl,New Hampshire,2018,18,39,0
+Oxamyl,New Jersey,2013,2003,1702,0
+Oxamyl,New Jersey,2014,259,259,0
+Oxamyl,New Jersey,2015,12,12,0
+Oxamyl,New Jersey,2018,321,720,0
+Oxamyl,New Mexico,2013,4283,4528,2
+Oxamyl,New Mexico,2014,8331,11228,2
+Oxamyl,New Mexico,2015,4447,5918,6
+Oxamyl,New Mexico,2016,293,293,0
+Oxamyl,New Mexico,2017,48,48,0
+Oxamyl,New Mexico,2018,390,390,0
+Oxamyl,New York,2013,24359,26609,0
+Oxamyl,New York,2014,13600,15074,0
+Oxamyl,New York,2015,9300,13338,13
+Oxamyl,New York,2018,14688,15828,7
+Oxamyl,North Carolina,2013,12229,28185,31
+Oxamyl,North Carolina,2014,6088,26952,28
+Oxamyl,North Carolina,2015,909,2387,23
+Oxamyl,North Carolina,2018,217,338,12
+Oxamyl,North Dakota,2014,3125,3639,9
+Oxamyl,North Dakota,2015,1725,3103,4
+Oxamyl,North Dakota,2017,1337,5664,13
+Oxamyl,Ohio,2013,1374,1374,0
+Oxamyl,Ohio,2014,182,340,21
+Oxamyl,Ohio,2015,379,494,0
+Oxamyl,Ohio,2017,43,43,0
+Oxamyl,Ohio,2018,429,437,0
+Oxamyl,Oklahoma,2013,6284,7907,9
+Oxamyl,Oklahoma,2014,25950,28871,16
+Oxamyl,Oklahoma,2015,634,1252,18
+Oxamyl,Oklahoma,2016,8347,10887,24
+Oxamyl,Oklahoma,2018,391,4123,24
+Oxamyl,Oregon,2013,158317,159177,0
+Oxamyl,Oregon,2014,85949,87531,0
+Oxamyl,Oregon,2015,92630,94764,13
+Oxamyl,Oregon,2016,3184,4932,29
+Oxamyl,Oregon,2017,8115,24724,20
+Oxamyl,Oregon,2018,28252,36141,4
+Oxamyl,Pennsylvania,2013,3100,6611,13
+Oxamyl,Pennsylvania,2014,1326,3968,8
+Oxamyl,Pennsylvania,2015,82,178,29
+Oxamyl,Pennsylvania,2018,1101,2183,0
+Oxamyl,Rhode Island,2013,464,392,0
+Oxamyl,Rhode Island,2014,218,257,0
+Oxamyl,Rhode Island,2018,102,227,0
+Oxamyl,South Carolina,2013,5782,21113,17
+Oxamyl,South Carolina,2014,3226,14435,17
+Oxamyl,South Carolina,2015,113,4265,31
+Oxamyl,South Carolina,2017,1574,3618,23
+Oxamyl,South Dakota,2013,16,16,0
+Oxamyl,South Dakota,2015,22,22,0
+Oxamyl,South Dakota,2017,15,15,0
+Oxamyl,South Dakota,2018,7,7,0
+Oxamyl,Tennessee,2013,3501,8408,13
+Oxamyl,Tennessee,2014,45,14542,15
+Oxamyl,Tennessee,2015,17,3645,19
+Oxamyl,Tennessee,2016,16,1682,24
+Oxamyl,Tennessee,2017,0,5735,20
+Oxamyl,Tennessee,2018,2226,14884,14
+Oxamyl,Texas,2013,60400,86738,58
+Oxamyl,Texas,2014,26586,28475,82
+Oxamyl,Texas,2015,44166,56528,55
+Oxamyl,Texas,2016,15393,45397,102
+Oxamyl,Texas,2018,2806,4855,114
+Oxamyl,Utah,2013,157,157,0
+Oxamyl,Utah,2014,127,127,0
+Oxamyl,Utah,2015,203,203,0
+Oxamyl,Utah,2016,26,27,0
+Oxamyl,Utah,2017,3,3,0
+Oxamyl,Utah,2018,134,134,0
+Oxamyl,Vermont,2013,230,198,0
+Oxamyl,Vermont,2014,96,113,0
+Oxamyl,Vermont,2018,40,90,0
+Oxamyl,Virginia,2013,535,750,21
+Oxamyl,Virginia,2014,4876,7331,64
+Oxamyl,Virginia,2018,39,39,0
+Oxamyl,Washington,2013,222557,224486,0
+Oxamyl,Washington,2014,198817,205996,0
+Oxamyl,Washington,2015,169616,178942,1
+Oxamyl,Washington,2016,0,10186,37
+Oxamyl,Washington,2017,16113,20342,32
+Oxamyl,Washington,2018,120159,161982,9
+Oxamyl,West Virginia,2013,104,1011,14
+Oxamyl,West Virginia,2014,80,394,15
+Oxamyl,West Virginia,2015,17,17,0
+Oxamyl,Wisconsin,2013,4709,7438,24
+Oxamyl,Wisconsin,2014,2482,2952,9
+Oxamyl,Wisconsin,2015,2023,5133,25
+Oxamyl,Wisconsin,2018,724,872,33
+Oxamyl,Wyoming,2013,2,2,0
+Oxamyl,Wyoming,2014,3,3,0
+Oxamyl,Wyoming,2015,2,2,0
+Oxamyl,Wyoming,2016,0,0,0
+Oxamyl,Wyoming,2017,0,0,0
+Oxamyl,Wyoming,2018,0,0,0

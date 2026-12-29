@@ -1,0 +1,346 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Dinotefuran,Alameda,2020,1014,1146
+Dinotefuran,Alameda,2021,1032,8447
+Dinotefuran,Alameda,2022,1244,1436
+Dinotefuran,Alameda,2023,1398,4296
+Dinotefuran,Alpine,2020,5,0.3
+Dinotefuran,Alpine,2021,5,0.0
+Dinotefuran,Alpine,2022,16,0.9
+Dinotefuran,Alpine,2023,15,0.7
+Dinotefuran,Alpine,2024,36,1.1
+Dinotefuran,Alpine,2025,46,0.8
+Dinotefuran,Amador,2020,99,5.8
+Dinotefuran,Amador,2021,165,131
+Dinotefuran,Amador,2022,184,447
+Dinotefuran,Amador,2023,181,62.5
+Dinotefuran,Amador,2024,243,164
+Dinotefuran,Amador,2025,271,584
+Dinotefuran,Butte,2020,225,17.2
+Dinotefuran,Butte,2021,281,68.2
+Dinotefuran,Butte,2022,364,75.3
+Dinotefuran,Butte,2023,430,124
+Dinotefuran,Butte,2024,487,144
+Dinotefuran,Butte,2025,530,149
+Dinotefuran,Calaveras,2020,94,17.4
+Dinotefuran,Calaveras,2021,101,6.9
+Dinotefuran,Calaveras,2022,134,214
+Dinotefuran,Calaveras,2023,157,33.4
+Dinotefuran,Calaveras,2024,185,63.8
+Dinotefuran,Calaveras,2025,184,22.1
+Dinotefuran,Colusa,2020,64,9.7
+Dinotefuran,Colusa,2021,98,5.0
+Dinotefuran,Colusa,2022,98,4.4
+Dinotefuran,Colusa,2023,154,19.1
+Dinotefuran,Colusa,2024,174,10.6
+Dinotefuran,Colusa,2025,195,6.7
+Dinotefuran,Contra Costa,2020,918,618
+Dinotefuran,Contra Costa,2021,966,584
+Dinotefuran,Contra Costa,2022,1142,1082
+Dinotefuran,Contra Costa,2023,1341,3180
+Dinotefuran,Contra Costa,2024,1475,2871
+Dinotefuran,Contra Costa,2025,1572,1208
+Dinotefuran,Del Norte,2020,37,0.5
+Dinotefuran,Del Norte,2021,36,3.3
+Dinotefuran,Del Norte,2022,60,2.1
+Dinotefuran,Del Norte,2023,78,6.4
+Dinotefuran,Del Norte,2024,56,5.3
+Dinotefuran,Del Norte,2025,65,4.1
+Dinotefuran,El Dorado,2020,419,251
+Dinotefuran,El Dorado,2021,429,440
+Dinotefuran,El Dorado,2022,583,333
+Dinotefuran,El Dorado,2023,612,186
+Dinotefuran,El Dorado,2024,655,132
+Dinotefuran,El Dorado,2025,742,73.5
+Dinotefuran,Fresno,2020,1152,4309
+Dinotefuran,Fresno,2021,1206,2820
+Dinotefuran,Fresno,2022,1367,4248
+Dinotefuran,Fresno,2023,1527,5998
+Dinotefuran,Fresno,2024,1645,5581
+Dinotefuran,Fresno,2025,1851,10850
+Dinotefuran,Glenn,2020,33,0.5
+Dinotefuran,Glenn,2021,64,3.9
+Dinotefuran,Glenn,2022,110,4.2
+Dinotefuran,Glenn,2023,164,13.2
+Dinotefuran,Glenn,2024,149,17.8
+Dinotefuran,Glenn,2025,181,13.4
+Dinotefuran,Humboldt,2020,121,11.9
+Dinotefuran,Humboldt,2021,128,18.3
+Dinotefuran,Humboldt,2022,139,19.8
+Dinotefuran,Humboldt,2023,182,32.9
+Dinotefuran,Humboldt,2024,152,35.7
+Dinotefuran,Humboldt,2025,155,19.1
+Dinotefuran,Imperial,2020,239,991
+Dinotefuran,Imperial,2021,207,997
+Dinotefuran,Imperial,2022,174,823
+Dinotefuran,Imperial,2023,251,1047
+Dinotefuran,Imperial,2024,224,640
+Dinotefuran,Imperial,2025,319,499
+Dinotefuran,Inyo,2020,6,0.7
+Dinotefuran,Inyo,2021,8,0.6
+Dinotefuran,Inyo,2022,20,2.2
+Dinotefuran,Inyo,2023,16,1.1
+Dinotefuran,Inyo,2024,28,14.7
+Dinotefuran,Inyo,2025,40,2.0
+Dinotefuran,Kern,2020,422,690
+Dinotefuran,Kern,2021,455,978
+Dinotefuran,Kern,2022,572,604
+Dinotefuran,Kern,2023,721,1675
+Dinotefuran,Kern,2024,832,2152
+Dinotefuran,Kern,2025,844,630
+Dinotefuran,Kings,2020,368,3748
+Dinotefuran,Kings,2021,358,1672
+Dinotefuran,Kings,2022,366,3005
+Dinotefuran,Kings,2023,404,2023
+Dinotefuran,Kings,2024,451,2094
+Dinotefuran,Kings,2025,452,368
+Dinotefuran,Lake,2020,67,10.6
+Dinotefuran,Lake,2021,84,40.7
+Dinotefuran,Lake,2022,101,23.1
+Dinotefuran,Lake,2023,106,53.4
+Dinotefuran,Lake,2024,146,57.4
+Dinotefuran,Lake,2025,160,28.4
+Dinotefuran,Lassen,2020,9,0.1
+Dinotefuran,Lassen,2021,15,0.5
+Dinotefuran,Lassen,2022,39,3.6
+Dinotefuran,Lassen,2023,47,2.1
+Dinotefuran,Lassen,2024,45,17.6
+Dinotefuran,Lassen,2025,52,2.7
+Dinotefuran,Los Angeles,2020,3905,16670
+Dinotefuran,Los Angeles,2021,4309,6570
+Dinotefuran,Los Angeles,2022,4968,9774
+Dinotefuran,Los Angeles,2023,5707,37462
+Dinotefuran,Los Angeles,2024,6287,52835
+Dinotefuran,Los Angeles,2025,6814,33416
+Dinotefuran,Madera,2020,365,52.6
+Dinotefuran,Madera,2021,448,58.1
+Dinotefuran,Madera,2022,544,778
+Dinotefuran,Madera,2023,561,506
+Dinotefuran,Madera,2024,580,133
+Dinotefuran,Madera,2025,601,131
+Dinotefuran,Marin,2020,350,53.7
+Dinotefuran,Marin,2021,377,149
+Dinotefuran,Marin,2022,405,164
+Dinotefuran,Marin,2023,451,682
+Dinotefuran,Marin,2024,554,582
+Dinotefuran,Marin,2025,613,145
+Dinotefuran,Mariposa,2020,43,2.9
+Dinotefuran,Mariposa,2021,68,3.4
+Dinotefuran,Mariposa,2022,74,6.5
+Dinotefuran,Mariposa,2023,82,5.0
+Dinotefuran,Mariposa,2024,83,4.3
+Dinotefuran,Mariposa,2025,87,3.0
+Dinotefuran,Mendocino,2020,85,6.3
+Dinotefuran,Mendocino,2021,87,7.5
+Dinotefuran,Mendocino,2022,112,18.7
+Dinotefuran,Mendocino,2023,169,71.3
+Dinotefuran,Mendocino,2024,165,124
+Dinotefuran,Mendocino,2025,188,10.2
+Dinotefuran,Merced,2020,400,84.1
+Dinotefuran,Merced,2021,518,172
+Dinotefuran,Merced,2022,631,457
+Dinotefuran,Merced,2023,684,930
+Dinotefuran,Merced,2024,696,1420
+Dinotefuran,Merced,2025,712,339
+Dinotefuran,Modoc,2020,25,0.5
+Dinotefuran,Modoc,2021,6,0.1
+Dinotefuran,Modoc,2022,20,0.2
+Dinotefuran,Modoc,2023,17,0.1
+Dinotefuran,Modoc,2024,21,0.8
+Dinotefuran,Modoc,2025,16,0.2
+Dinotefuran,Mono,2020,2,0.2
+Dinotefuran,Mono,2021,4,0.2
+Dinotefuran,Mono,2022,13,1.0
+Dinotefuran,Mono,2023,12,0.5
+Dinotefuran,Mono,2024,30,0.9
+Dinotefuran,Mono,2025,34,1.3
+Dinotefuran,Monterey,2020,826,1156
+Dinotefuran,Monterey,2021,683,1008
+Dinotefuran,Monterey,2022,1045,1426
+Dinotefuran,Monterey,2023,1234,1916
+Dinotefuran,Monterey,2024,1343,1835
+Dinotefuran,Monterey,2025,1778,2661
+Dinotefuran,Napa,2020,305,234
+Dinotefuran,Napa,2021,351,222
+Dinotefuran,Napa,2022,456,350
+Dinotefuran,Napa,2023,523,581
+Dinotefuran,Napa,2024,565,428
+Dinotefuran,Napa,2025,670,594
+Dinotefuran,Nevada,2020,166,55.1
+Dinotefuran,Nevada,2021,191,54.4
+Dinotefuran,Nevada,2022,208,43.0
+Dinotefuran,Nevada,2023,209,46.2
+Dinotefuran,Nevada,2024,273,91.3
+Dinotefuran,Nevada,2025,298,79.9
+Dinotefuran,Orange,2020,1883,33954
+Dinotefuran,Orange,2021,2074,8645
+Dinotefuran,Orange,2022,2508,5996
+Dinotefuran,Orange,2023,2946,5314
+Dinotefuran,Orange,2024,3211,18202
+Dinotefuran,Orange,2025,3528,9908
+Dinotefuran,Placer,2020,676,456
+Dinotefuran,Placer,2021,647,522
+Dinotefuran,Placer,2022,938,1198
+Dinotefuran,Placer,2023,947,446
+Dinotefuran,Placer,2024,1117,478
+Dinotefuran,Placer,2025,978,41803
+Dinotefuran,Plumas,2020,3,0.1
+Dinotefuran,Plumas,2021,9,0.1
+Dinotefuran,Plumas,2022,30,0.7
+Dinotefuran,Plumas,2023,46,1.1
+Dinotefuran,Plumas,2024,34,1.1
+Dinotefuran,Riverside,2020,1765,2064
+Dinotefuran,Riverside,2021,1924,1990
+Dinotefuran,Riverside,2022,2398,2486
+Dinotefuran,Riverside,2023,2775,3954
+Dinotefuran,Riverside,2024,2761,3548
+Dinotefuran,Riverside,2025,3051,3835
+Dinotefuran,Sacramento,2020,1422,2201
+Dinotefuran,Sacramento,2021,1464,2227
+Dinotefuran,Sacramento,2022,1519,2197
+Dinotefuran,Sacramento,2023,1664,3784
+Dinotefuran,Sacramento,2024,1815,4499
+Dinotefuran,Sacramento,2025,1954,2539
+Dinotefuran,San Benito,2020,133,59.0
+Dinotefuran,San Benito,2021,199,161
+Dinotefuran,San Benito,2022,209,141
+Dinotefuran,San Benito,2023,214,156
+Dinotefuran,San Benito,2024,242,122
+Dinotefuran,San Benito,2025,225,546
+Dinotefuran,San Bernardino,2020,1272,609
+Dinotefuran,San Bernardino,2021,1518,1028
+Dinotefuran,San Bernardino,2022,1905,16058
+Dinotefuran,San Bernardino,2023,2133,1815
+Dinotefuran,San Bernardino,2024,2296,3592
+Dinotefuran,San Bernardino,2025,2492,3567
+Dinotefuran,San Diego,2020,2887,1703
+Dinotefuran,San Diego,2021,3115,2180
+Dinotefuran,San Diego,2022,3620,6090
+Dinotefuran,San Diego,2023,4188,7939
+Dinotefuran,San Diego,2024,4331,8514
+Dinotefuran,San Diego,2025,4558,8245
+Dinotefuran,San Francisco,2020,420,346
+Dinotefuran,San Francisco,2021,569,523
+Dinotefuran,San Francisco,2022,677,668
+Dinotefuran,San Francisco,2023,703,400
+Dinotefuran,San Francisco,2024,863,593
+Dinotefuran,San Francisco,2025,964,1059
+Dinotefuran,San Joaquin,2020,900,1088
+Dinotefuran,San Joaquin,2021,933,629
+Dinotefuran,San Joaquin,2022,1145,789
+Dinotefuran,San Joaquin,2023,1396,1507
+Dinotefuran,San Joaquin,2024,1434,5202
+Dinotefuran,San Joaquin,2025,1503,909
+Dinotefuran,San Luis Obispo,2020,371,220
+Dinotefuran,San Luis Obispo,2021,450,260
+Dinotefuran,San Luis Obispo,2022,415,203
+Dinotefuran,San Luis Obispo,2023,446,170
+Dinotefuran,San Luis Obispo,2024,487,163
+Dinotefuran,San Luis Obispo,2025,493,153
+Dinotefuran,San Mateo,2020,675,1574
+Dinotefuran,San Mateo,2021,767,399
+Dinotefuran,San Mateo,2022,784,939
+Dinotefuran,San Mateo,2023,885,765
+Dinotefuran,San Mateo,2024,1035,474
+Dinotefuran,San Mateo,2025,1147,496
+Dinotefuran,Santa Barbara,2020,536,1110
+Dinotefuran,Santa Barbara,2021,678,601
+Dinotefuran,Santa Barbara,2022,751,458
+Dinotefuran,Santa Barbara,2023,904,489
+Dinotefuran,Santa Barbara,2024,862,550
+Dinotefuran,Santa Barbara,2025,977,307
+Dinotefuran,Santa Clara,2020,1084,929
+Dinotefuran,Santa Clara,2021,1255,17656
+Dinotefuran,Santa Clara,2022,1440,1919
+Dinotefuran,Santa Clara,2023,1523,2508
+Dinotefuran,Santa Clara,2024,1738,4618
+Dinotefuran,Santa Clara,2025,1774,3414
+Dinotefuran,Santa Cruz,2020,292,116
+Dinotefuran,Santa Cruz,2021,302,47.5
+Dinotefuran,Santa Cruz,2022,373,78.8
+Dinotefuran,Santa Cruz,2023,418,109
+Dinotefuran,Santa Cruz,2024,462,83.4
+Dinotefuran,Santa Cruz,2025,519,614
+Dinotefuran,Shasta,2020,246,50.0
+Dinotefuran,Shasta,2021,240,59.1
+Dinotefuran,Shasta,2022,253,121
+Dinotefuran,Shasta,2023,282,113
+Dinotefuran,Shasta,2024,366,210
+Dinotefuran,Shasta,2025,379,317
+Dinotefuran,Sierra,2020,11,0.4
+Dinotefuran,Sierra,2021,10,0.3
+Dinotefuran,Sierra,2022,14,0.3
+Dinotefuran,Sierra,2023,23,0.4
+Dinotefuran,Sierra,2024,12,0.3
+Dinotefuran,Sierra,2025,22,0.5
+Dinotefuran,Siskiyou,2020,58,2.9
+Dinotefuran,Siskiyou,2021,97,13.0
+Dinotefuran,Siskiyou,2022,87,22.8
+Dinotefuran,Siskiyou,2023,89,7.2
+Dinotefuran,Siskiyou,2024,111,8.7
+Dinotefuran,Siskiyou,2025,127,10.3
+Dinotefuran,Solano,2020,605,395
+Dinotefuran,Solano,2021,676,283
+Dinotefuran,Solano,2022,738,952
+Dinotefuran,Solano,2023,891,370
+Dinotefuran,Solano,2024,947,672
+Dinotefuran,Solano,2025,1061,1825
+Dinotefuran,Sonoma,2020,372,291
+Dinotefuran,Sonoma,2021,471,319
+Dinotefuran,Sonoma,2022,587,448
+Dinotefuran,Sonoma,2023,514,776
+Dinotefuran,Sonoma,2024,685,1642
+Dinotefuran,Sonoma,2025,767,462
+Dinotefuran,Stanislaus,2020,687,327
+Dinotefuran,Stanislaus,2021,775,338
+Dinotefuran,Stanislaus,2022,882,638
+Dinotefuran,Stanislaus,2023,1052,841
+Dinotefuran,Stanislaus,2024,1218,1144
+Dinotefuran,Stanislaus,2025,43,42.6
+Dinotefuran,Sutter,2020,260,163
+Dinotefuran,Sutter,2021,305,45.3
+Dinotefuran,Sutter,2022,365,63.5
+Dinotefuran,Sutter,2023,454,48.9
+Dinotefuran,Sutter,2024,520,163
+Dinotefuran,Sutter,2025,608,574
+Dinotefuran,Tehama,2020,145,22.8
+Dinotefuran,Tehama,2021,170,13.6
+Dinotefuran,Tehama,2022,187,22.8
+Dinotefuran,Tehama,2023,186,34.3
+Dinotefuran,Tehama,2024,205,41.1
+Dinotefuran,Tehama,2025,230,46.2
+Dinotefuran,Trinity,2020,4,0.1
+Dinotefuran,Trinity,2021,4,0.1
+Dinotefuran,Trinity,2022,21,0.6
+Dinotefuran,Trinity,2023,18,0.6
+Dinotefuran,Trinity,2024,18,1.2
+Dinotefuran,Trinity,2025,21,0.4
+Dinotefuran,Tulare,2020,391,254
+Dinotefuran,Tulare,2021,475,204
+Dinotefuran,Tulare,2022,483,226
+Dinotefuran,Tulare,2023,560,675
+Dinotefuran,Tulare,2024,665,290
+Dinotefuran,Tulare,2025,728,242
+Dinotefuran,Tuolumne,2020,86,61.3
+Dinotefuran,Tuolumne,2021,87,18.9
+Dinotefuran,Tuolumne,2022,96,26.7
+Dinotefuran,Tuolumne,2023,94,36.6
+Dinotefuran,Tuolumne,2024,138,103
+Dinotefuran,Tuolumne,2025,155,25.3
+Dinotefuran,Ventura,2020,784,389
+Dinotefuran,Ventura,2021,820,384
+Dinotefuran,Ventura,2022,922,431
+Dinotefuran,Ventura,2023,1121,885
+Dinotefuran,Ventura,2024,1219,1777
+Dinotefuran,Ventura,2025,1273,925
+Dinotefuran,Yolo,2020,629,311
+Dinotefuran,Yolo,2021,634,244
+Dinotefuran,Yolo,2022,645,163
+Dinotefuran,Yolo,2023,708,173
+Dinotefuran,Yolo,2024,818,218
+Dinotefuran,Yolo,2025,925,177
+Dinotefuran,Yuba,2020,248,29.0
+Dinotefuran,Yuba,2021,280,22.8
+Dinotefuran,Yuba,2022,343,38.8
+Dinotefuran,Yuba,2023,362,24.7
+Dinotefuran,Yuba,2024,445,43.8
+Dinotefuran,Yuba,2025,526,65.1

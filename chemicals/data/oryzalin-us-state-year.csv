@@ -1,0 +1,109 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Oryzalin,Alabama,2013,202,369,14
+Oryzalin,Alabama,2014,0,2363,20
+Oryzalin,Alabama,2015,0,1066,29
+Oryzalin,Arizona,2013,234,525,0
+Oryzalin,Arizona,2014,618,651,0
+Oryzalin,Arizona,2015,368,397,0
+Oryzalin,Arizona,2016,102,111,0
+Oryzalin,Arizona,2017,472,494,0
+Oryzalin,Arizona,2018,9,20,0
+Oryzalin,Arizona,2019,792,792,0
+Oryzalin,Arkansas,2013,2,2,0
+Oryzalin,Arkansas,2014,2,2,0
+Oryzalin,Arkansas,2015,2,2,0
+Oryzalin,Arkansas,2017,1,1,0
+Oryzalin,California,2013,532816,532816,0
+Oryzalin,California,2014,525378,525378,0
+Oryzalin,California,2015,456004,456004,0
+Oryzalin,California,2016,236678,236678,0
+Oryzalin,California,2017,279088,279088,0
+Oryzalin,California,2018,252407,252407,0
+Oryzalin,California,2019,196507,196507,0
+Oryzalin,Florida,2014,99,99,0
+Oryzalin,Florida,2015,1457,1457,0
+Oryzalin,Florida,2019,4202,14287,17
+Oryzalin,Georgia,2013,1935,9359,52
+Oryzalin,Georgia,2014,13010,28708,67
+Oryzalin,Georgia,2015,9482,26333,46
+Oryzalin,Georgia,2017,13170,35431,69
+Oryzalin,Idaho,2013,635,651,0
+Oryzalin,Idaho,2014,405,409,0
+Oryzalin,Idaho,2015,837,995,0
+Oryzalin,Idaho,2016,0,12,8
+Oryzalin,Idaho,2017,264,264,0
+Oryzalin,Idaho,2018,78,78,0
+Oryzalin,Illinois,2013,221,221,0
+Oryzalin,Indiana,2013,37,37,0
+Oryzalin,Indiana,2014,11,11,0
+Oryzalin,Indiana,2016,5,5,0
+Oryzalin,Indiana,2018,18,18,0
+Oryzalin,Indiana,2019,14,14,0
+Oryzalin,Kansas,2013,69,69,0
+Oryzalin,Kansas,2014,41,41,0
+Oryzalin,Kansas,2015,22,22,0
+Oryzalin,Kansas,2017,8,8,0
+Oryzalin,Kentucky,2013,9,9,0
+Oryzalin,Maryland,2014,118,118,0
+Oryzalin,Maryland,2015,700,700,0
+Oryzalin,Maryland,2019,49,49,0
+Oryzalin,Michigan,2013,4642,5978,1
+Oryzalin,Michigan,2014,282,467,10
+Oryzalin,Michigan,2015,5907,21135,25
+Oryzalin,Michigan,2016,855,1427,15
+Oryzalin,Michigan,2017,4588,4827,7
+Oryzalin,Michigan,2018,1098,1566,24
+Oryzalin,Michigan,2019,836,1162,16
+Oryzalin,Minnesota,2013,98,98,0
+Oryzalin,Minnesota,2014,4,4,0
+Oryzalin,Missouri,2013,65,65,0
+Oryzalin,Missouri,2014,8,8,0
+Oryzalin,Missouri,2015,6,6,0
+Oryzalin,Missouri,2017,5,5,0
+Oryzalin,Nevada,2013,11,11,0
+Oryzalin,Nevada,2014,96,96,0
+Oryzalin,Nevada,2015,42,42,0
+Oryzalin,Nevada,2016,36,36,0
+Oryzalin,Nevada,2017,13,13,0
+Oryzalin,Nevada,2018,1,1,0
+Oryzalin,Nevada,2019,17,17,0
+Oryzalin,New Jersey,2013,796,796,0
+Oryzalin,New Jersey,2014,801,801,0
+Oryzalin,New Jersey,2016,2430,2430,0
+Oryzalin,New York,2013,1214,9422,10
+Oryzalin,New York,2014,625,8336,21
+Oryzalin,New York,2016,2583,23087,10
+Oryzalin,North Carolina,2014,1309,1762,8
+Oryzalin,North Carolina,2015,133,232,32
+Oryzalin,Ohio,2013,0,347,22
+Oryzalin,Ohio,2014,0,13,22
+Oryzalin,Ohio,2016,63,63,0
+Oryzalin,Oklahoma,2013,784,1092,22
+Oryzalin,Oklahoma,2014,381,712,29
+Oryzalin,Oklahoma,2015,258,480,29
+Oryzalin,Oklahoma,2017,169,288,29
+Oryzalin,Oregon,2013,14993,18296,0
+Oryzalin,Oregon,2014,25891,29475,0
+Oryzalin,Oregon,2015,33510,37190,0
+Oryzalin,Oregon,2016,961,2023,8
+Oryzalin,Oregon,2017,48474,49157,0
+Oryzalin,Oregon,2018,1264,1314,5
+Oryzalin,Oregon,2019,12883,13296,0
+Oryzalin,Pennsylvania,2014,7,7,0
+Oryzalin,Pennsylvania,2019,558,664,28
+Oryzalin,South Carolina,2014,0,188,7
+Oryzalin,South Carolina,2015,49,138,1
+Oryzalin,Tennessee,2013,11,11,0
+Oryzalin,Virginia,2014,3052,3181,21
+Oryzalin,Virginia,2015,2952,2952,0
+Oryzalin,Washington,2013,23523,33660,0
+Oryzalin,Washington,2014,26729,44915,0
+Oryzalin,Washington,2015,75733,77761,0
+Oryzalin,Washington,2016,17677,21544,0
+Oryzalin,Washington,2017,27504,30438,5
+Oryzalin,Washington,2018,11927,12621,0
+Oryzalin,Washington,2019,8537,22882,5
+Oryzalin,West Virginia,2014,0,282,14
+Oryzalin,West Virginia,2015,4300,4300,0
+Oryzalin,Wisconsin,2013,171,521,29
+Oryzalin,Wisconsin,2014,6,20,29

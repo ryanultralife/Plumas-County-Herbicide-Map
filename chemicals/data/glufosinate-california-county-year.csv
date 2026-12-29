@@ -1,0 +1,321 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Glufosinate,Alameda,2020,399,2314
+Glufosinate,Alameda,2021,386,2517
+Glufosinate,Alameda,2022,344,1810
+Glufosinate,Alameda,2023,457,4219
+Glufosinate,Alpine,2020,2,0.2
+Glufosinate,Alpine,2024,1,0.1
+Glufosinate,Alpine,2025,2,0.9
+Glufosinate,Amador,2020,162,807
+Glufosinate,Amador,2021,104,695
+Glufosinate,Amador,2022,127,885
+Glufosinate,Amador,2023,213,789
+Glufosinate,Amador,2024,100,428
+Glufosinate,Amador,2025,110,400
+Glufosinate,Butte,2020,1448,41281
+Glufosinate,Butte,2021,1256,28798
+Glufosinate,Butte,2022,994,23970
+Glufosinate,Butte,2023,1079,26194
+Glufosinate,Butte,2024,1278,36501
+Glufosinate,Butte,2025,1812,52493
+Glufosinate,Calaveras,2020,58,431
+Glufosinate,Calaveras,2021,65,661
+Glufosinate,Calaveras,2022,93,827
+Glufosinate,Calaveras,2023,81,775
+Glufosinate,Calaveras,2024,64,860
+Glufosinate,Calaveras,2025,64,882
+Glufosinate,Colusa,2020,735,34520
+Glufosinate,Colusa,2021,717,33941
+Glufosinate,Colusa,2022,521,21823
+Glufosinate,Colusa,2023,560,25593
+Glufosinate,Colusa,2024,945,50947
+Glufosinate,Colusa,2025,1196,65254
+Glufosinate,Contra Costa,2020,291,2998
+Glufosinate,Contra Costa,2021,258,1925
+Glufosinate,Contra Costa,2022,314,1553
+Glufosinate,Contra Costa,2023,324,3399
+Glufosinate,Contra Costa,2024,324,2547
+Glufosinate,Contra Costa,2025,509,4383
+Glufosinate,El Dorado,2020,202,1909
+Glufosinate,El Dorado,2021,192,868
+Glufosinate,El Dorado,2022,173,601
+Glufosinate,El Dorado,2023,167,503
+Glufosinate,El Dorado,2024,179,478
+Glufosinate,El Dorado,2025,172,892
+Glufosinate,Fresno,2020,13188,409374
+Glufosinate,Fresno,2021,11123,314985
+Glufosinate,Fresno,2022,9377,268206
+Glufosinate,Fresno,2023,12197,332723
+Glufosinate,Fresno,2024,13516,397717
+Glufosinate,Fresno,2025,15046,454648
+Glufosinate,Glenn,2020,1274,43621
+Glufosinate,Glenn,2021,1031,31949
+Glufosinate,Glenn,2022,940,26540
+Glufosinate,Glenn,2023,1134,30458
+Glufosinate,Glenn,2024,1796,52845
+Glufosinate,Glenn,2025,2093,71763
+Glufosinate,Humboldt,2020,2,1.2
+Glufosinate,Humboldt,2022,2,0.5
+Glufosinate,Humboldt,2023,1,0.0
+Glufosinate,Humboldt,2024,4,0.9
+Glufosinate,Humboldt,2025,19,20.5
+Glufosinate,Imperial,2020,2,56.8
+Glufosinate,Imperial,2021,4,70.3
+Glufosinate,Imperial,2022,12,305
+Glufosinate,Imperial,2023,60,920
+Glufosinate,Imperial,2024,41,909
+Glufosinate,Imperial,2025,54,901
+Glufosinate,Inyo,2020,7,23.6
+Glufosinate,Inyo,2021,1,1.5
+Glufosinate,Kern,2020,7422,330545
+Glufosinate,Kern,2021,6213,263657
+Glufosinate,Kern,2022,5994,253859
+Glufosinate,Kern,2023,6647,274491
+Glufosinate,Kern,2024,7107,308580
+Glufosinate,Kern,2025,8319,371323
+Glufosinate,Kings,2020,3416,145846
+Glufosinate,Kings,2021,2656,107268
+Glufosinate,Kings,2022,2408,107482
+Glufosinate,Kings,2023,3118,118833
+Glufosinate,Kings,2024,3146,145244
+Glufosinate,Kings,2025,3554,167795
+Glufosinate,Lake,2020,290,4254
+Glufosinate,Lake,2021,238,3965
+Glufosinate,Lake,2022,239,2901
+Glufosinate,Lake,2023,236,4590
+Glufosinate,Lake,2024,224,3566
+Glufosinate,Lake,2025,216,2404
+Glufosinate,Lassen,2020,6,0.8
+Glufosinate,Lassen,2021,2,0.6
+Glufosinate,Lassen,2024,1,7041
+Glufosinate,Lassen,2025,3,0.4
+Glufosinate,Los Angeles,2020,507,4392
+Glufosinate,Los Angeles,2021,474,5101
+Glufosinate,Los Angeles,2022,570,4652
+Glufosinate,Los Angeles,2023,740,11915
+Glufosinate,Los Angeles,2024,612,10954
+Glufosinate,Los Angeles,2025,761,12152
+Glufosinate,Madera,2020,5921,247389
+Glufosinate,Madera,2021,4384,181568
+Glufosinate,Madera,2022,4135,161672
+Glufosinate,Madera,2023,4979,186344
+Glufosinate,Madera,2024,5937,237846
+Glufosinate,Madera,2025,6369,262531
+Glufosinate,Marin,2020,48,212
+Glufosinate,Marin,2021,57,160
+Glufosinate,Marin,2022,31,79.2
+Glufosinate,Marin,2023,66,122
+Glufosinate,Marin,2024,86,201
+Glufosinate,Marin,2025,64,90.9
+Glufosinate,Mariposa,2020,22,173
+Glufosinate,Mariposa,2021,22,105
+Glufosinate,Mariposa,2022,27,86.4
+Glufosinate,Mariposa,2023,30,93.2
+Glufosinate,Mariposa,2024,28,401
+Glufosinate,Mariposa,2025,26,132
+Glufosinate,Mendocino,2020,320,2963
+Glufosinate,Mendocino,2021,232,2640
+Glufosinate,Mendocino,2022,286,2969
+Glufosinate,Mendocino,2023,221,2460
+Glufosinate,Mendocino,2024,196,2059
+Glufosinate,Mendocino,2025,226,2568
+Glufosinate,Merced,2020,4387,173648
+Glufosinate,Merced,2021,3762,136426
+Glufosinate,Merced,2022,3506,119042
+Glufosinate,Merced,2023,3783,149792
+Glufosinate,Merced,2024,4750,188365
+Glufosinate,Merced,2025,5392,228006
+Glufosinate,Modoc,2020,29,682
+Glufosinate,Modoc,2021,19,403
+Glufosinate,Modoc,2022,17,358
+Glufosinate,Modoc,2023,26,672
+Glufosinate,Modoc,2024,30,646
+Glufosinate,Modoc,2025,27,608
+Glufosinate,Mono,2020,1,4.7
+Glufosinate,Monterey,2020,4083,55142
+Glufosinate,Monterey,2021,3997,52727
+Glufosinate,Monterey,2022,3581,72722
+Glufosinate,Monterey,2023,3860,53809
+Glufosinate,Monterey,2024,4405,54488
+Glufosinate,Monterey,2025,4617,54721
+Glufosinate,Napa,2020,3087,9392
+Glufosinate,Napa,2021,1792,10124
+Glufosinate,Napa,2022,1630,9370
+Glufosinate,Napa,2023,1464,9368
+Glufosinate,Napa,2024,1592,8776
+Glufosinate,Napa,2025,1677,9985
+Glufosinate,Nevada,2020,28,194
+Glufosinate,Nevada,2021,17,95.3
+Glufosinate,Nevada,2022,20,192
+Glufosinate,Nevada,2023,18,263
+Glufosinate,Nevada,2024,36,184
+Glufosinate,Nevada,2025,49,972
+Glufosinate,Orange,2020,346,10991
+Glufosinate,Orange,2021,380,10114
+Glufosinate,Orange,2022,353,9614
+Glufosinate,Orange,2023,442,10532
+Glufosinate,Orange,2024,463,8674
+Glufosinate,Orange,2025,583,14540
+Glufosinate,Placer,2020,213,4177
+Glufosinate,Placer,2021,297,7801
+Glufosinate,Placer,2022,316,6399
+Glufosinate,Placer,2023,279,4580
+Glufosinate,Placer,2024,278,7662
+Glufosinate,Placer,2025,292,6231
+Glufosinate,Plumas,2020,7,4.5
+Glufosinate,Plumas,2021,15,10.9
+Glufosinate,Plumas,2022,8,7.1
+Glufosinate,Plumas,2023,5,2.0
+Glufosinate,Plumas,2024,8,1.0
+Glufosinate,Riverside,2020,769,5359
+Glufosinate,Riverside,2021,625,4984
+Glufosinate,Riverside,2022,676,5571
+Glufosinate,Riverside,2023,820,9713
+Glufosinate,Riverside,2024,1005,9590
+Glufosinate,Riverside,2025,1252,14374
+Glufosinate,Sacramento,2020,1591,38521
+Glufosinate,Sacramento,2021,1410,34311
+Glufosinate,Sacramento,2022,1475,35064
+Glufosinate,Sacramento,2023,1660,35404
+Glufosinate,Sacramento,2024,1612,32622
+Glufosinate,Sacramento,2025,1922,34232
+Glufosinate,San Benito,2020,429,4816
+Glufosinate,San Benito,2021,396,4897
+Glufosinate,San Benito,2022,266,3153
+Glufosinate,San Benito,2023,332,4068
+Glufosinate,San Benito,2024,402,3198
+Glufosinate,San Benito,2025,395,3356
+Glufosinate,San Bernardino,2020,186,1238
+Glufosinate,San Bernardino,2021,156,888
+Glufosinate,San Bernardino,2022,168,1683
+Glufosinate,San Bernardino,2023,195,1785
+Glufosinate,San Bernardino,2024,213,2281
+Glufosinate,San Bernardino,2025,211,1996
+Glufosinate,San Diego,2020,409,3764
+Glufosinate,San Diego,2021,498,2775
+Glufosinate,San Diego,2022,594,3087
+Glufosinate,San Diego,2023,804,3235
+Glufosinate,San Diego,2024,1043,4268
+Glufosinate,San Diego,2025,1322,4114
+Glufosinate,San Francisco,2020,40,54.9
+Glufosinate,San Francisco,2021,35,468
+Glufosinate,San Francisco,2022,53,47.0
+Glufosinate,San Francisco,2023,50,33.7
+Glufosinate,San Francisco,2024,59,26.5
+Glufosinate,San Francisco,2025,73,18.6
+Glufosinate,San Joaquin,2020,7219,183364
+Glufosinate,San Joaquin,2021,6856,144658
+Glufosinate,San Joaquin,2022,6206,136911
+Glufosinate,San Joaquin,2023,6675,156218
+Glufosinate,San Joaquin,2024,6834,154862
+Glufosinate,San Joaquin,2025,7395,170563
+Glufosinate,San Luis Obispo,2020,1603,26484
+Glufosinate,San Luis Obispo,2021,1342,26106
+Glufosinate,San Luis Obispo,2022,1315,35200
+Glufosinate,San Luis Obispo,2023,1428,25118
+Glufosinate,San Luis Obispo,2024,1514,26969
+Glufosinate,San Luis Obispo,2025,1567,27612
+Glufosinate,San Mateo,2020,130,198
+Glufosinate,San Mateo,2021,195,401
+Glufosinate,San Mateo,2022,232,496
+Glufosinate,San Mateo,2023,252,820
+Glufosinate,San Mateo,2024,275,643
+Glufosinate,San Mateo,2025,270,690
+Glufosinate,Santa Barbara,2020,850,17678
+Glufosinate,Santa Barbara,2021,743,18847
+Glufosinate,Santa Barbara,2022,846,16436
+Glufosinate,Santa Barbara,2023,737,15932
+Glufosinate,Santa Barbara,2024,932,13073
+Glufosinate,Santa Barbara,2025,1072,15106
+Glufosinate,Santa Clara,2020,219,1373
+Glufosinate,Santa Clara,2021,310,1493
+Glufosinate,Santa Clara,2022,318,1335
+Glufosinate,Santa Clara,2023,350,2820
+Glufosinate,Santa Clara,2024,374,3212
+Glufosinate,Santa Clara,2025,418,3719
+Glufosinate,Santa Cruz,2020,118,427
+Glufosinate,Santa Cruz,2021,183,628
+Glufosinate,Santa Cruz,2022,86,404
+Glufosinate,Santa Cruz,2023,85,256
+Glufosinate,Santa Cruz,2024,124,286
+Glufosinate,Santa Cruz,2025,184,496
+Glufosinate,Shasta,2020,117,1886
+Glufosinate,Shasta,2021,102,1485
+Glufosinate,Shasta,2022,46,437
+Glufosinate,Shasta,2023,38,303
+Glufosinate,Shasta,2024,49,2783
+Glufosinate,Shasta,2025,48,162
+Glufosinate,Sierra,2020,2,0.9
+Glufosinate,Sierra,2021,7,4.1
+Glufosinate,Sierra,2022,8,5.0
+Glufosinate,Sierra,2023,4,1.6
+Glufosinate,Sierra,2024,4,0.4
+Glufosinate,Sierra,2025,2,0.2
+Glufosinate,Siskiyou,2020,40,700
+Glufosinate,Siskiyou,2021,34,499
+Glufosinate,Siskiyou,2022,30,359
+Glufosinate,Siskiyou,2023,33,502
+Glufosinate,Siskiyou,2024,34,548
+Glufosinate,Siskiyou,2025,39,532
+Glufosinate,Solano,2020,953,33994
+Glufosinate,Solano,2021,831,23466
+Glufosinate,Solano,2022,717,19687
+Glufosinate,Solano,2023,775,29494
+Glufosinate,Solano,2024,961,35635
+Glufosinate,Solano,2025,1072,44183
+Glufosinate,Sonoma,2020,2795,19002
+Glufosinate,Sonoma,2021,1970,15042
+Glufosinate,Sonoma,2022,1913,15016
+Glufosinate,Sonoma,2023,1956,16410
+Glufosinate,Sonoma,2024,2386,21681
+Glufosinate,Sonoma,2025,2618,18619
+Glufosinate,Stanislaus,2020,5480,186551
+Glufosinate,Stanislaus,2021,4805,147015
+Glufosinate,Stanislaus,2022,4433,130349
+Glufosinate,Stanislaus,2023,4861,137150
+Glufosinate,Stanislaus,2024,5579,177010
+Glufosinate,Stanislaus,2025,6252,211728
+Glufosinate,Sutter,2020,1023,21539
+Glufosinate,Sutter,2021,1056,21844
+Glufosinate,Sutter,2022,787,17242
+Glufosinate,Sutter,2023,864,18452
+Glufosinate,Sutter,2024,963,25000
+Glufosinate,Sutter,2025,1391,32053
+Glufosinate,Tehama,2020,1402,20450
+Glufosinate,Tehama,2021,1542,23788
+Glufosinate,Tehama,2022,1623,20448
+Glufosinate,Tehama,2023,1759,23622
+Glufosinate,Tehama,2024,2199,29031
+Glufosinate,Tehama,2025,2783,40552
+Glufosinate,Trinity,2024,3,0.1
+Glufosinate,Trinity,2025,2,2.3
+Glufosinate,Tulare,2020,10294,307632
+Glufosinate,Tulare,2021,9374,222888
+Glufosinate,Tulare,2022,9027,182398
+Glufosinate,Tulare,2023,10208,215569
+Glufosinate,Tulare,2024,10924,254968
+Glufosinate,Tulare,2025,12419,260134
+Glufosinate,Tuolumne,2020,27,990
+Glufosinate,Tuolumne,2021,25,454
+Glufosinate,Tuolumne,2022,42,359
+Glufosinate,Tuolumne,2023,42,529
+Glufosinate,Tuolumne,2024,40,575
+Glufosinate,Tuolumne,2025,44,552
+Glufosinate,Ventura,2020,1337,5182
+Glufosinate,Ventura,2021,1086,4993
+Glufosinate,Ventura,2022,1879,14710
+Glufosinate,Ventura,2023,1827,12753
+Glufosinate,Ventura,2024,1743,9928
+Glufosinate,Ventura,2025,3921,23795
+Glufosinate,Yolo,2020,1431,41286
+Glufosinate,Yolo,2021,1495,39988
+Glufosinate,Yolo,2022,1376,34142
+Glufosinate,Yolo,2023,1436,39923
+Glufosinate,Yolo,2024,1500,48646
+Glufosinate,Yolo,2025,2005,69957
+Glufosinate,Yuba,2020,298,7643
+Glufosinate,Yuba,2021,394,11660
+Glufosinate,Yuba,2022,319,9165
+Glufosinate,Yuba,2023,280,7363
+Glufosinate,Yuba,2024,350,11414
+Glufosinate,Yuba,2025,488,14630

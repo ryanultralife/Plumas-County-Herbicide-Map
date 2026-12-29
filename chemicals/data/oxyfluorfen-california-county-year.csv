@@ -1,0 +1,313 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Oxyfluorfen,Alameda,2020,466,1392
+Oxyfluorfen,Alameda,2021,367,830
+Oxyfluorfen,Alameda,2022,155,404
+Oxyfluorfen,Alameda,2023,258,807
+Oxyfluorfen,Alpine,2022,3,30.1
+Oxyfluorfen,Amador,2020,196,750
+Oxyfluorfen,Amador,2021,174,607
+Oxyfluorfen,Amador,2022,216,793
+Oxyfluorfen,Amador,2023,179,850
+Oxyfluorfen,Amador,2024,79,309
+Oxyfluorfen,Amador,2025,77,437
+Oxyfluorfen,Butte,2020,1637,13976
+Oxyfluorfen,Butte,2021,1424,14472
+Oxyfluorfen,Butte,2022,1333,12488
+Oxyfluorfen,Butte,2023,1549,16855
+Oxyfluorfen,Butte,2024,1322,15796
+Oxyfluorfen,Butte,2025,1804,22405
+Oxyfluorfen,Calaveras,2020,42,555
+Oxyfluorfen,Calaveras,2021,43,241
+Oxyfluorfen,Calaveras,2022,32,257
+Oxyfluorfen,Calaveras,2023,69,358
+Oxyfluorfen,Calaveras,2024,47,225
+Oxyfluorfen,Calaveras,2025,74,1166
+Oxyfluorfen,Colusa,2020,1574,28418
+Oxyfluorfen,Colusa,2021,1415,32031
+Oxyfluorfen,Colusa,2022,1133,24255
+Oxyfluorfen,Colusa,2023,1264,25842
+Oxyfluorfen,Colusa,2024,1166,20326
+Oxyfluorfen,Colusa,2025,1593,25069
+Oxyfluorfen,Contra Costa,2020,174,2459
+Oxyfluorfen,Contra Costa,2021,200,3797
+Oxyfluorfen,Contra Costa,2022,202,2193
+Oxyfluorfen,Contra Costa,2023,204,3883
+Oxyfluorfen,Contra Costa,2024,159,3756
+Oxyfluorfen,Contra Costa,2025,159,4175
+Oxyfluorfen,El Dorado,2020,157,2840
+Oxyfluorfen,El Dorado,2021,187,2420
+Oxyfluorfen,El Dorado,2022,93,2467
+Oxyfluorfen,El Dorado,2023,139,4555
+Oxyfluorfen,El Dorado,2024,118,6227
+Oxyfluorfen,El Dorado,2025,126,5544
+Oxyfluorfen,Fresno,2020,8918,153673
+Oxyfluorfen,Fresno,2021,8217,126466
+Oxyfluorfen,Fresno,2022,7166,102195
+Oxyfluorfen,Fresno,2023,8170,121524
+Oxyfluorfen,Fresno,2024,8099,128556
+Oxyfluorfen,Fresno,2025,9007,154024
+Oxyfluorfen,Glenn,2020,1419,19945
+Oxyfluorfen,Glenn,2021,1587,18299
+Oxyfluorfen,Glenn,2022,1359,21161
+Oxyfluorfen,Glenn,2023,1494,15855
+Oxyfluorfen,Glenn,2024,1837,15123
+Oxyfluorfen,Glenn,2025,1965,23275
+Oxyfluorfen,Humboldt,2020,2,38.8
+Oxyfluorfen,Humboldt,2021,1,51.6
+Oxyfluorfen,Humboldt,2023,1,23.6
+Oxyfluorfen,Humboldt,2024,2,66.8
+Oxyfluorfen,Humboldt,2025,3,61.9
+Oxyfluorfen,Imperial,2020,699,9878
+Oxyfluorfen,Imperial,2021,728,7806
+Oxyfluorfen,Imperial,2022,547,5958
+Oxyfluorfen,Imperial,2023,607,6682
+Oxyfluorfen,Imperial,2024,476,6709
+Oxyfluorfen,Imperial,2025,494,4356
+Oxyfluorfen,Inyo,2020,1,13.2
+Oxyfluorfen,Inyo,2021,2,10.4
+Oxyfluorfen,Inyo,2022,2,33.2
+Oxyfluorfen,Kern,2020,4936,116980
+Oxyfluorfen,Kern,2021,4711,106324
+Oxyfluorfen,Kern,2022,5423,127370
+Oxyfluorfen,Kern,2023,5528,145370
+Oxyfluorfen,Kern,2024,5714,194905
+Oxyfluorfen,Kern,2025,5113,97818
+Oxyfluorfen,Kings,2020,2520,32962
+Oxyfluorfen,Kings,2021,1903,33570
+Oxyfluorfen,Kings,2022,1699,27504
+Oxyfluorfen,Kings,2023,1865,27094
+Oxyfluorfen,Kings,2024,1731,33623
+Oxyfluorfen,Kings,2025,2317,43180
+Oxyfluorfen,Lake,2020,151,1258
+Oxyfluorfen,Lake,2021,143,1437
+Oxyfluorfen,Lake,2022,92,845
+Oxyfluorfen,Lake,2023,76,698
+Oxyfluorfen,Lake,2024,138,872
+Oxyfluorfen,Lake,2025,159,1227
+Oxyfluorfen,Lassen,2020,2,0.8
+Oxyfluorfen,Lassen,2021,1,287
+Oxyfluorfen,Lassen,2023,9,2055
+Oxyfluorfen,Lassen,2024,3,532
+Oxyfluorfen,Lassen,2025,71,7287
+Oxyfluorfen,Los Angeles,2020,28,146
+Oxyfluorfen,Los Angeles,2021,37,794
+Oxyfluorfen,Los Angeles,2022,30,79.8
+Oxyfluorfen,Los Angeles,2023,23,110
+Oxyfluorfen,Los Angeles,2024,29,70.1
+Oxyfluorfen,Los Angeles,2025,27,85.3
+Oxyfluorfen,Madera,2020,3414,57652
+Oxyfluorfen,Madera,2021,3259,53454
+Oxyfluorfen,Madera,2022,3458,49698
+Oxyfluorfen,Madera,2023,3548,54200
+Oxyfluorfen,Madera,2024,3244,45969
+Oxyfluorfen,Madera,2025,4271,68125
+Oxyfluorfen,Marin,2020,4,6.0
+Oxyfluorfen,Marin,2021,3,19.4
+Oxyfluorfen,Marin,2024,3,18.0
+Oxyfluorfen,Mariposa,2020,44,605
+Oxyfluorfen,Mariposa,2021,26,496
+Oxyfluorfen,Mariposa,2022,8,56.5
+Oxyfluorfen,Mariposa,2023,8,13.0
+Oxyfluorfen,Mariposa,2024,9,28.7
+Oxyfluorfen,Mariposa,2025,3,23.3
+Oxyfluorfen,Mendocino,2020,120,936
+Oxyfluorfen,Mendocino,2021,177,1384
+Oxyfluorfen,Mendocino,2022,102,1147
+Oxyfluorfen,Mendocino,2023,120,1487
+Oxyfluorfen,Mendocino,2024,115,1142
+Oxyfluorfen,Mendocino,2025,197,1860
+Oxyfluorfen,Merced,2020,4276,55847
+Oxyfluorfen,Merced,2021,3986,44172
+Oxyfluorfen,Merced,2022,3661,44973
+Oxyfluorfen,Merced,2023,3943,53983
+Oxyfluorfen,Merced,2024,4004,50102
+Oxyfluorfen,Merced,2025,4556,72149
+Oxyfluorfen,Modoc,2020,53,1046
+Oxyfluorfen,Modoc,2021,69,636
+Oxyfluorfen,Modoc,2022,47,466
+Oxyfluorfen,Modoc,2023,34,266
+Oxyfluorfen,Modoc,2024,35,316
+Oxyfluorfen,Modoc,2025,28,183
+Oxyfluorfen,Monterey,2020,4628,22654
+Oxyfluorfen,Monterey,2021,3890,19322
+Oxyfluorfen,Monterey,2022,4413,20289
+Oxyfluorfen,Monterey,2023,4763,20830
+Oxyfluorfen,Monterey,2024,5406,21730
+Oxyfluorfen,Monterey,2025,5766,23755
+Oxyfluorfen,Napa,2020,362,2009
+Oxyfluorfen,Napa,2021,269,2138
+Oxyfluorfen,Napa,2022,240,1355
+Oxyfluorfen,Napa,2023,257,1972
+Oxyfluorfen,Napa,2024,306,2481
+Oxyfluorfen,Napa,2025,349,2650
+Oxyfluorfen,Nevada,2020,11,230
+Oxyfluorfen,Nevada,2021,13,149
+Oxyfluorfen,Nevada,2022,10,100
+Oxyfluorfen,Nevada,2023,13,127
+Oxyfluorfen,Nevada,2024,8,142
+Oxyfluorfen,Nevada,2025,18,282
+Oxyfluorfen,Orange,2020,16,306
+Oxyfluorfen,Orange,2021,22,255
+Oxyfluorfen,Orange,2022,16,190
+Oxyfluorfen,Orange,2023,32,376
+Oxyfluorfen,Orange,2024,13,60.3
+Oxyfluorfen,Orange,2025,21,167
+Oxyfluorfen,Placer,2020,101,1830
+Oxyfluorfen,Placer,2021,85,1986
+Oxyfluorfen,Placer,2022,98,1525
+Oxyfluorfen,Placer,2023,105,1970
+Oxyfluorfen,Placer,2024,92,1156
+Oxyfluorfen,Placer,2025,103,1602
+Oxyfluorfen,Plumas,2020,3,294
+Oxyfluorfen,Plumas,2021,15,1030
+Oxyfluorfen,Plumas,2022,10,201
+Oxyfluorfen,Plumas,2023,3,43.1
+Oxyfluorfen,Plumas,2024,7,1220
+Oxyfluorfen,Riverside,2020,326,2955
+Oxyfluorfen,Riverside,2021,243,1515
+Oxyfluorfen,Riverside,2022,352,2501
+Oxyfluorfen,Riverside,2023,493,4626
+Oxyfluorfen,Riverside,2024,422,3822
+Oxyfluorfen,Riverside,2025,400,5107
+Oxyfluorfen,Sacramento,2020,888,14837
+Oxyfluorfen,Sacramento,2021,717,9920
+Oxyfluorfen,Sacramento,2022,710,10396
+Oxyfluorfen,Sacramento,2023,629,11350
+Oxyfluorfen,Sacramento,2024,543,8271
+Oxyfluorfen,Sacramento,2025,1030,14159
+Oxyfluorfen,San Benito,2020,399,2633
+Oxyfluorfen,San Benito,2021,330,2650
+Oxyfluorfen,San Benito,2022,348,2605
+Oxyfluorfen,San Benito,2023,496,2769
+Oxyfluorfen,San Benito,2024,445,2606
+Oxyfluorfen,San Benito,2025,494,2595
+Oxyfluorfen,San Bernardino,2020,14,1661
+Oxyfluorfen,San Bernardino,2021,13,925
+Oxyfluorfen,San Bernardino,2022,17,1222
+Oxyfluorfen,San Bernardino,2023,26,3836
+Oxyfluorfen,San Bernardino,2024,16,5430
+Oxyfluorfen,San Bernardino,2025,16,3501
+Oxyfluorfen,San Diego,2020,112,273
+Oxyfluorfen,San Diego,2021,98,158
+Oxyfluorfen,San Diego,2022,100,225
+Oxyfluorfen,San Diego,2023,113,262
+Oxyfluorfen,San Diego,2024,86,225
+Oxyfluorfen,San Diego,2025,38,87.1
+Oxyfluorfen,San Francisco,2020,1,24.4
+Oxyfluorfen,San Francisco,2021,2,31.4
+Oxyfluorfen,San Francisco,2022,1,2.9
+Oxyfluorfen,San Joaquin,2020,6369,69567
+Oxyfluorfen,San Joaquin,2021,6008,61584
+Oxyfluorfen,San Joaquin,2022,4761,52676
+Oxyfluorfen,San Joaquin,2023,4665,50199
+Oxyfluorfen,San Joaquin,2024,4569,46917
+Oxyfluorfen,San Joaquin,2025,5654,55784
+Oxyfluorfen,San Luis Obispo,2020,1933,12542
+Oxyfluorfen,San Luis Obispo,2021,1912,13110
+Oxyfluorfen,San Luis Obispo,2022,1825,11634
+Oxyfluorfen,San Luis Obispo,2023,1565,9482
+Oxyfluorfen,San Luis Obispo,2024,1819,10230
+Oxyfluorfen,San Luis Obispo,2025,1820,8578
+Oxyfluorfen,San Mateo,2020,20,151
+Oxyfluorfen,San Mateo,2021,13,62.8
+Oxyfluorfen,San Mateo,2022,21,37.1
+Oxyfluorfen,San Mateo,2023,21,13.2
+Oxyfluorfen,San Mateo,2024,14,10.0
+Oxyfluorfen,San Mateo,2025,25,48.9
+Oxyfluorfen,Santa Barbara,2020,3842,15670
+Oxyfluorfen,Santa Barbara,2021,3342,13849
+Oxyfluorfen,Santa Barbara,2022,3304,12763
+Oxyfluorfen,Santa Barbara,2023,2808,11790
+Oxyfluorfen,Santa Barbara,2024,2985,12066
+Oxyfluorfen,Santa Barbara,2025,3319,12706
+Oxyfluorfen,Santa Clara,2020,162,1259
+Oxyfluorfen,Santa Clara,2021,164,1130
+Oxyfluorfen,Santa Clara,2022,204,1402
+Oxyfluorfen,Santa Clara,2023,239,2048
+Oxyfluorfen,Santa Clara,2024,257,1601
+Oxyfluorfen,Santa Clara,2025,290,1859
+Oxyfluorfen,Santa Cruz,2020,76,548
+Oxyfluorfen,Santa Cruz,2021,78,568
+Oxyfluorfen,Santa Cruz,2022,50,207
+Oxyfluorfen,Santa Cruz,2023,64,510
+Oxyfluorfen,Santa Cruz,2024,61,224
+Oxyfluorfen,Santa Cruz,2025,72,320
+Oxyfluorfen,Shasta,2020,82,5528
+Oxyfluorfen,Shasta,2021,119,3223
+Oxyfluorfen,Shasta,2022,65,3380
+Oxyfluorfen,Shasta,2023,172,4331
+Oxyfluorfen,Shasta,2024,108,2610
+Oxyfluorfen,Shasta,2025,189,3859
+Oxyfluorfen,Sierra,2020,2,13.8
+Oxyfluorfen,Siskiyou,2020,26,188
+Oxyfluorfen,Siskiyou,2021,38,737
+Oxyfluorfen,Siskiyou,2022,20,559
+Oxyfluorfen,Siskiyou,2023,82,1610
+Oxyfluorfen,Siskiyou,2024,68,5386
+Oxyfluorfen,Siskiyou,2025,81,5341
+Oxyfluorfen,Solano,2020,993,15532
+Oxyfluorfen,Solano,2021,872,12679
+Oxyfluorfen,Solano,2022,685,12177
+Oxyfluorfen,Solano,2023,528,12729
+Oxyfluorfen,Solano,2024,600,13542
+Oxyfluorfen,Solano,2025,1034,17274
+Oxyfluorfen,Sonoma,2020,556,3291
+Oxyfluorfen,Sonoma,2021,508,4780
+Oxyfluorfen,Sonoma,2022,524,3036
+Oxyfluorfen,Sonoma,2023,549,3407
+Oxyfluorfen,Sonoma,2024,346,2241
+Oxyfluorfen,Sonoma,2025,490,2558
+Oxyfluorfen,Stanislaus,2020,5525,62919
+Oxyfluorfen,Stanislaus,2021,5930,64899
+Oxyfluorfen,Stanislaus,2022,5158,59921
+Oxyfluorfen,Stanislaus,2023,5114,57625
+Oxyfluorfen,Stanislaus,2024,4771,53184
+Oxyfluorfen,Stanislaus,2025,6045,60832
+Oxyfluorfen,Sutter,2020,1532,22224
+Oxyfluorfen,Sutter,2021,1166,14415
+Oxyfluorfen,Sutter,2022,1133,15160
+Oxyfluorfen,Sutter,2023,1218,14771
+Oxyfluorfen,Sutter,2024,975,13912
+Oxyfluorfen,Sutter,2025,1328,17226
+Oxyfluorfen,Tehama,2020,1007,6574
+Oxyfluorfen,Tehama,2021,1112,9712
+Oxyfluorfen,Tehama,2022,1049,7495
+Oxyfluorfen,Tehama,2023,1320,8639
+Oxyfluorfen,Tehama,2024,2504,10893
+Oxyfluorfen,Tehama,2025,2793,22352
+Oxyfluorfen,Trinity,2020,28,5762
+Oxyfluorfen,Trinity,2021,31,4511
+Oxyfluorfen,Trinity,2022,17,1050
+Oxyfluorfen,Trinity,2023,6,388
+Oxyfluorfen,Trinity,2024,13,964
+Oxyfluorfen,Trinity,2025,12,800
+Oxyfluorfen,Tulare,2020,4716,53990
+Oxyfluorfen,Tulare,2021,4549,63198
+Oxyfluorfen,Tulare,2022,4104,55953
+Oxyfluorfen,Tulare,2023,4217,50363
+Oxyfluorfen,Tulare,2024,4549,61892
+Oxyfluorfen,Tulare,2025,4944,69614
+Oxyfluorfen,Tuolumne,2020,18,456
+Oxyfluorfen,Tuolumne,2021,17,242
+Oxyfluorfen,Tuolumne,2022,16,317
+Oxyfluorfen,Tuolumne,2023,9,315
+Oxyfluorfen,Tuolumne,2024,24,853
+Oxyfluorfen,Tuolumne,2025,11,298
+Oxyfluorfen,Ventura,2020,465,3766
+Oxyfluorfen,Ventura,2021,431,3987
+Oxyfluorfen,Ventura,2022,418,4480
+Oxyfluorfen,Ventura,2023,387,3807
+Oxyfluorfen,Ventura,2024,343,3458
+Oxyfluorfen,Ventura,2025,452,5365
+Oxyfluorfen,Yolo,2020,1679,28260
+Oxyfluorfen,Yolo,2021,1310,17804
+Oxyfluorfen,Yolo,2022,1170,24521
+Oxyfluorfen,Yolo,2023,1338,19271
+Oxyfluorfen,Yolo,2024,1250,19890
+Oxyfluorfen,Yolo,2025,1861,26711
+Oxyfluorfen,Yuba,2020,655,8041
+Oxyfluorfen,Yuba,2021,544,5727
+Oxyfluorfen,Yuba,2022,482,5434
+Oxyfluorfen,Yuba,2023,431,5671
+Oxyfluorfen,Yuba,2024,414,4817
+Oxyfluorfen,Yuba,2025,579,7392

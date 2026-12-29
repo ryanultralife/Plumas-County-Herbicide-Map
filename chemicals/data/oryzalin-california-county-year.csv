@@ -1,0 +1,229 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Oryzalin,Alameda,2020,49,726
+Oryzalin,Alameda,2021,29,296
+Oryzalin,Alameda,2022,3,91.0
+Oryzalin,Alameda,2023,3,4.9
+Oryzalin,Amador,2020,15,207
+Oryzalin,Amador,2021,10,53.7
+Oryzalin,Amador,2022,3,0.9
+Oryzalin,Amador,2023,3,8.6
+Oryzalin,Amador,2024,3,8.0
+Oryzalin,Butte,2020,104,6048
+Oryzalin,Butte,2021,51,2905
+Oryzalin,Butte,2022,12,16.8
+Oryzalin,Butte,2023,12,139
+Oryzalin,Butte,2024,7,242
+Oryzalin,Butte,2025,9,34.2
+Oryzalin,Calaveras,2020,14,396
+Oryzalin,Calaveras,2021,10,46.3
+Oryzalin,Calaveras,2022,3,2.3
+Oryzalin,Colusa,2020,1,0.5
+Oryzalin,Colusa,2021,1,33.7
+Oryzalin,Contra Costa,2020,57,462
+Oryzalin,Contra Costa,2021,48,574
+Oryzalin,Contra Costa,2022,21,428
+Oryzalin,Contra Costa,2023,20,252
+Oryzalin,Contra Costa,2024,7,33.1
+Oryzalin,Contra Costa,2025,8,52.1
+Oryzalin,El Dorado,2020,47,443
+Oryzalin,El Dorado,2021,29,215
+Oryzalin,El Dorado,2022,8,35.8
+Oryzalin,El Dorado,2023,4,13.5
+Oryzalin,El Dorado,2024,3,12.6
+Oryzalin,Fresno,2020,275,17352
+Oryzalin,Fresno,2021,65,1838
+Oryzalin,Fresno,2022,7,326
+Oryzalin,Fresno,2023,15,542
+Oryzalin,Fresno,2024,11,298
+Oryzalin,Fresno,2025,9,166
+Oryzalin,Glenn,2020,30,930
+Oryzalin,Glenn,2021,10,825
+Oryzalin,Glenn,2022,2,4.2
+Oryzalin,Glenn,2023,2,25.5
+Oryzalin,Glenn,2025,1,1.6
+Oryzalin,Humboldt,2020,6,4.3
+Oryzalin,Inyo,2025,1,1.0
+Oryzalin,Kern,2020,45,2595
+Oryzalin,Kern,2021,31,2898
+Oryzalin,Kern,2022,23,2700
+Oryzalin,Kern,2023,9,605
+Oryzalin,Kern,2024,1,4.2
+Oryzalin,Kern,2025,1,250
+Oryzalin,Kings,2020,65,2844
+Oryzalin,Kings,2021,19,526
+Oryzalin,Kings,2022,1,6.2
+Oryzalin,Kings,2023,1,170
+Oryzalin,Kings,2024,9,442
+Oryzalin,Kings,2025,6,106
+Oryzalin,Lake,2020,29,716
+Oryzalin,Lake,2021,11,149
+Oryzalin,Lake,2022,7,107
+Oryzalin,Lake,2024,2,106
+Oryzalin,Lake,2025,3,28.0
+Oryzalin,Lassen,2023,2,4.2
+Oryzalin,Lassen,2025,1,0.5
+Oryzalin,Los Angeles,2020,195,1414
+Oryzalin,Los Angeles,2021,123,376
+Oryzalin,Los Angeles,2022,20,72.6
+Oryzalin,Los Angeles,2023,21,184
+Oryzalin,Los Angeles,2024,11,52.5
+Oryzalin,Los Angeles,2025,2,3.2
+Oryzalin,Madera,2020,59,6756
+Oryzalin,Madera,2021,13,1136
+Oryzalin,Madera,2023,2,44.2
+Oryzalin,Marin,2020,3,10.2
+Oryzalin,Marin,2021,2,4.8
+Oryzalin,Marin,2025,1,0.3
+Oryzalin,Mariposa,2020,3,1.3
+Oryzalin,Mariposa,2021,2,0.3
+Oryzalin,Mariposa,2022,2,0.1
+Oryzalin,Mariposa,2023,5,0.5
+Oryzalin,Mariposa,2025,1,0.0
+Oryzalin,Mendocino,2020,1,0.9
+Oryzalin,Mendocino,2021,3,9.4
+Oryzalin,Merced,2020,71,5144
+Oryzalin,Merced,2021,10,160
+Oryzalin,Merced,2022,9,202
+Oryzalin,Merced,2023,3,40.0
+Oryzalin,Merced,2024,8,495
+Oryzalin,Merced,2025,2,10.4
+Oryzalin,Monterey,2020,16,115
+Oryzalin,Monterey,2021,5,140
+Oryzalin,Monterey,2022,7,13.6
+Oryzalin,Monterey,2023,20,30.3
+Oryzalin,Monterey,2024,8,13.8
+Oryzalin,Monterey,2025,9,3.3
+Oryzalin,Napa,2020,121,991
+Oryzalin,Napa,2021,20,499
+Oryzalin,Napa,2022,9,38.4
+Oryzalin,Napa,2023,3,84.5
+Oryzalin,Napa,2024,4,34.6
+Oryzalin,Nevada,2020,12,25.5
+Oryzalin,Nevada,2021,3,2.7
+Oryzalin,Nevada,2022,1,0.9
+Oryzalin,Nevada,2023,3,3.2
+Oryzalin,Orange,2020,88,1366
+Oryzalin,Orange,2021,39,733
+Oryzalin,Orange,2022,15,336
+Oryzalin,Orange,2023,14,402
+Oryzalin,Orange,2025,2,3.1
+Oryzalin,Placer,2020,69,298
+Oryzalin,Placer,2021,13,85.5
+Oryzalin,Placer,2022,2,37.7
+Oryzalin,Placer,2023,2,2.9
+Oryzalin,Placer,2024,1,2.0
+Oryzalin,Riverside,2020,65,2198
+Oryzalin,Riverside,2021,38,214
+Oryzalin,Riverside,2022,19,64.9
+Oryzalin,Riverside,2023,5,5.1
+Oryzalin,Riverside,2024,6,35.4
+Oryzalin,Riverside,2025,1,3.9
+Oryzalin,Sacramento,2020,85,2481
+Oryzalin,Sacramento,2021,43,164
+Oryzalin,Sacramento,2022,20,9.0
+Oryzalin,Sacramento,2023,10,13.5
+Oryzalin,Sacramento,2024,2,0.1
+Oryzalin,Sacramento,2025,2,7.5
+Oryzalin,San Benito,2020,1,8.0
+Oryzalin,San Benito,2021,1,0.8
+Oryzalin,San Bernardino,2020,76,570
+Oryzalin,San Bernardino,2021,22,77.4
+Oryzalin,San Bernardino,2022,13,80.2
+Oryzalin,San Bernardino,2023,4,156
+Oryzalin,San Bernardino,2024,3,39.9
+Oryzalin,San Bernardino,2025,1,7.7
+Oryzalin,San Diego,2020,315,18003
+Oryzalin,San Diego,2021,73,5443
+Oryzalin,San Diego,2022,46,2736
+Oryzalin,San Diego,2023,37,312
+Oryzalin,San Diego,2024,32,151
+Oryzalin,San Diego,2025,17,98.6
+Oryzalin,San Joaquin,2020,358,21460
+Oryzalin,San Joaquin,2021,136,4432
+Oryzalin,San Joaquin,2022,62,1470
+Oryzalin,San Joaquin,2023,45,575
+Oryzalin,San Joaquin,2024,17,142
+Oryzalin,San Joaquin,2025,8,94.5
+Oryzalin,San Luis Obispo,2020,158,4003
+Oryzalin,San Luis Obispo,2021,32,404
+Oryzalin,San Luis Obispo,2022,6,16.5
+Oryzalin,San Luis Obispo,2023,9,127
+Oryzalin,San Luis Obispo,2024,4,27.0
+Oryzalin,San Luis Obispo,2025,2,9.9
+Oryzalin,San Mateo,2020,8,13.9
+Oryzalin,San Mateo,2021,7,7.0
+Oryzalin,San Mateo,2022,1,4.2
+Oryzalin,San Mateo,2023,2,2.1
+Oryzalin,San Mateo,2024,1,1.1
+Oryzalin,San Mateo,2025,5,5.4
+Oryzalin,Santa Barbara,2020,27,769
+Oryzalin,Santa Barbara,2021,16,98.2
+Oryzalin,Santa Barbara,2022,15,124
+Oryzalin,Santa Barbara,2023,10,46.0
+Oryzalin,Santa Barbara,2024,2,0.8
+Oryzalin,Santa Barbara,2025,4,4.6
+Oryzalin,Santa Clara,2020,120,891
+Oryzalin,Santa Clara,2021,52,88.1
+Oryzalin,Santa Clara,2022,14,20.1
+Oryzalin,Santa Clara,2023,18,26.0
+Oryzalin,Santa Clara,2024,8,8.6
+Oryzalin,Santa Clara,2025,7,11.3
+Oryzalin,Santa Cruz,2020,2,2.9
+Oryzalin,Santa Cruz,2022,1,0.3
+Oryzalin,Santa Cruz,2025,1,3.0
+Oryzalin,Shasta,2020,6,29.1
+Oryzalin,Shasta,2021,7,170
+Oryzalin,Shasta,2025,3,3.4
+Oryzalin,Siskiyou,2020,20,15.7
+Oryzalin,Siskiyou,2021,1,2.0
+Oryzalin,Siskiyou,2022,16,43.8
+Oryzalin,Solano,2020,48,264
+Oryzalin,Solano,2021,24,81.9
+Oryzalin,Solano,2022,12,102
+Oryzalin,Solano,2023,6,80.2
+Oryzalin,Solano,2024,1,0.4
+Oryzalin,Solano,2025,2,2.4
+Oryzalin,Sonoma,2020,35,1079
+Oryzalin,Sonoma,2021,6,94.3
+Oryzalin,Sonoma,2022,1,0.5
+Oryzalin,Sonoma,2023,1,0.4
+Oryzalin,Sonoma,2024,1,0.0
+Oryzalin,Sonoma,2025,2,19.9
+Oryzalin,Stanislaus,2020,176,8265
+Oryzalin,Stanislaus,2021,94,2835
+Oryzalin,Stanislaus,2022,69,1926
+Oryzalin,Stanislaus,2023,40,1004
+Oryzalin,Stanislaus,2024,21,325
+Oryzalin,Stanislaus,2025,3,2.0
+Oryzalin,Sutter,2020,58,3028
+Oryzalin,Sutter,2021,23,433
+Oryzalin,Sutter,2022,4,3.9
+Oryzalin,Tehama,2020,73,2507
+Oryzalin,Tehama,2021,17,689
+Oryzalin,Tehama,2022,2,41.9
+Oryzalin,Tehama,2023,4,946
+Oryzalin,Tehama,2025,3,8.9
+Oryzalin,Tulare,2020,239,13188
+Oryzalin,Tulare,2021,109,5049
+Oryzalin,Tulare,2022,41,3918
+Oryzalin,Tulare,2023,39,1888
+Oryzalin,Tulare,2024,14,61.6
+Oryzalin,Tulare,2025,7,246
+Oryzalin,Tuolumne,2020,15,127
+Oryzalin,Tuolumne,2021,6,67.2
+Oryzalin,Tuolumne,2022,3,8.9
+Oryzalin,Tuolumne,2023,3,6.3
+Oryzalin,Ventura,2020,68,442
+Oryzalin,Ventura,2021,57,353
+Oryzalin,Ventura,2022,14,63.3
+Oryzalin,Ventura,2023,13,77.6
+Oryzalin,Ventura,2024,12,85.9
+Oryzalin,Ventura,2025,7,26.5
+Oryzalin,Yolo,2020,39,1457
+Oryzalin,Yolo,2021,24,1684
+Oryzalin,Yolo,2022,2,11.2
+Oryzalin,Yolo,2023,4,17.8
+Oryzalin,Yuba,2020,19,1595
+Oryzalin,Yuba,2021,16,500
+Oryzalin,Yuba,2022,2,119
+Oryzalin,Yuba,2023,4,42.1

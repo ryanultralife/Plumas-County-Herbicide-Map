@@ -1,0 +1,345 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Fipronil,Alameda,2020,1719,643
+Fipronil,Alameda,2021,1837,725
+Fipronil,Alameda,2022,1983,619
+Fipronil,Alameda,2023,1883,916
+Fipronil,Alpine,2020,20,1.1
+Fipronil,Alpine,2021,34,1.0
+Fipronil,Alpine,2022,48,7.6
+Fipronil,Alpine,2023,35,1.7
+Fipronil,Alpine,2024,29,1.4
+Fipronil,Alpine,2025,43,2.5
+Fipronil,Amador,2020,186,13.2
+Fipronil,Amador,2021,190,16.5
+Fipronil,Amador,2022,218,18.8
+Fipronil,Amador,2023,181,20.7
+Fipronil,Amador,2024,223,17.1
+Fipronil,Amador,2025,198,20.5
+Fipronil,Butte,2020,564,123
+Fipronil,Butte,2021,525,2943
+Fipronil,Butte,2022,472,114
+Fipronil,Butte,2023,430,270
+Fipronil,Butte,2024,453,909
+Fipronil,Butte,2025,406,1025
+Fipronil,Calaveras,2020,208,162
+Fipronil,Calaveras,2021,209,39.4
+Fipronil,Calaveras,2022,224,46.8
+Fipronil,Calaveras,2023,180,41.4
+Fipronil,Calaveras,2024,175,27.9
+Fipronil,Calaveras,2025,184,66.7
+Fipronil,Colusa,2020,83,9.2
+Fipronil,Colusa,2021,82,12.7
+Fipronil,Colusa,2022,68,6.9
+Fipronil,Colusa,2023,91,12.6
+Fipronil,Colusa,2024,87,7.6
+Fipronil,Colusa,2025,76,20.4
+Fipronil,Contra Costa,2020,1622,772
+Fipronil,Contra Costa,2021,1636,684
+Fipronil,Contra Costa,2022,1704,564
+Fipronil,Contra Costa,2023,1721,851
+Fipronil,Contra Costa,2024,1816,1114
+Fipronil,Contra Costa,2025,1907,691
+Fipronil,Del Norte,2020,39,4.2
+Fipronil,Del Norte,2021,31,1.8
+Fipronil,Del Norte,2022,34,2.0
+Fipronil,Del Norte,2023,60,7.4
+Fipronil,Del Norte,2024,47,3.7
+Fipronil,Del Norte,2025,44,5.7
+Fipronil,El Dorado,2020,664,188
+Fipronil,El Dorado,2021,521,134
+Fipronil,El Dorado,2022,600,117
+Fipronil,El Dorado,2023,570,145
+Fipronil,El Dorado,2024,588,244
+Fipronil,El Dorado,2025,594,171
+Fipronil,Fresno,2020,1170,1392
+Fipronil,Fresno,2021,1150,444
+Fipronil,Fresno,2022,1226,644
+Fipronil,Fresno,2023,1203,915
+Fipronil,Fresno,2024,1213,782
+Fipronil,Fresno,2025,1229,750
+Fipronil,Glenn,2020,82,3.8
+Fipronil,Glenn,2021,130,7.9
+Fipronil,Glenn,2022,109,8.4
+Fipronil,Glenn,2023,116,15.5
+Fipronil,Glenn,2024,97,10.2
+Fipronil,Glenn,2025,102,101
+Fipronil,Humboldt,2020,106,125
+Fipronil,Humboldt,2021,116,43.4
+Fipronil,Humboldt,2022,128,31.6
+Fipronil,Humboldt,2023,143,154
+Fipronil,Humboldt,2024,119,42.6
+Fipronil,Humboldt,2025,111,43.3
+Fipronil,Imperial,2020,143,150
+Fipronil,Imperial,2021,164,186
+Fipronil,Imperial,2022,177,206
+Fipronil,Imperial,2023,200,220
+Fipronil,Imperial,2024,180,177
+Fipronil,Imperial,2025,208,296
+Fipronil,Inyo,2020,43,10.9
+Fipronil,Inyo,2021,45,17.6
+Fipronil,Inyo,2022,56,16.2
+Fipronil,Inyo,2023,39,17.1
+Fipronil,Inyo,2024,52,27.9
+Fipronil,Inyo,2025,47,3.1
+Fipronil,Kern,2020,681,269
+Fipronil,Kern,2021,694,337
+Fipronil,Kern,2022,870,408
+Fipronil,Kern,2023,865,825
+Fipronil,Kern,2024,795,1296
+Fipronil,Kern,2025,791,238
+Fipronil,Kings,2020,297,32.5
+Fipronil,Kings,2021,326,33.2
+Fipronil,Kings,2022,388,208
+Fipronil,Kings,2023,349,38.9
+Fipronil,Kings,2024,322,47.3
+Fipronil,Kings,2025,333,190
+Fipronil,Lake,2020,169,17.7
+Fipronil,Lake,2021,142,23.9
+Fipronil,Lake,2022,131,22.5
+Fipronil,Lake,2023,146,63.3
+Fipronil,Lake,2024,153,50.5
+Fipronil,Lake,2025,152,28.6
+Fipronil,Lassen,2020,39,2.6
+Fipronil,Lassen,2021,33,9.6
+Fipronil,Lassen,2022,43,3.0
+Fipronil,Lassen,2023,47,14.0
+Fipronil,Lassen,2024,48,12.9
+Fipronil,Lassen,2025,42,6.0
+Fipronil,Los Angeles,2020,8670,3564
+Fipronil,Los Angeles,2021,8390,4795
+Fipronil,Los Angeles,2022,8789,4352
+Fipronil,Los Angeles,2023,8687,11084
+Fipronil,Los Angeles,2024,8353,9091
+Fipronil,Los Angeles,2025,8281,3625
+Fipronil,Madera,2020,398,314
+Fipronil,Madera,2021,329,41.6
+Fipronil,Madera,2022,382,210
+Fipronil,Madera,2023,319,79.9
+Fipronil,Madera,2024,330,81.3
+Fipronil,Madera,2025,378,124
+Fipronil,Marin,2020,664,136
+Fipronil,Marin,2021,606,122
+Fipronil,Marin,2022,697,91.3
+Fipronil,Marin,2023,655,1189
+Fipronil,Marin,2024,785,343
+Fipronil,Marin,2025,808,359
+Fipronil,Mariposa,2020,74,81.5
+Fipronil,Mariposa,2021,80,11.4
+Fipronil,Mariposa,2022,72,5.3
+Fipronil,Mariposa,2023,69,7.2
+Fipronil,Mariposa,2024,74,29.9
+Fipronil,Mariposa,2025,83,18.8
+Fipronil,Mendocino,2020,184,28.1
+Fipronil,Mendocino,2021,163,109
+Fipronil,Mendocino,2022,179,9.6
+Fipronil,Mendocino,2023,183,24.3
+Fipronil,Mendocino,2024,205,12.4
+Fipronil,Mendocino,2025,174,18.8
+Fipronil,Merced,2020,344,32.2
+Fipronil,Merced,2021,389,42.0
+Fipronil,Merced,2022,423,44.3
+Fipronil,Merced,2023,411,53.4
+Fipronil,Merced,2024,442,86.6
+Fipronil,Merced,2025,450,76.9
+Fipronil,Modoc,2020,16,1.4
+Fipronil,Modoc,2021,4,0.1
+Fipronil,Modoc,2022,18,0.4
+Fipronil,Modoc,2023,17,2.0
+Fipronil,Modoc,2024,9,1.0
+Fipronil,Modoc,2025,9,0.7
+Fipronil,Mono,2020,27,4.1
+Fipronil,Mono,2021,27,7.3
+Fipronil,Mono,2022,20,4.2
+Fipronil,Mono,2023,8,0.1
+Fipronil,Mono,2024,15,3.2
+Fipronil,Mono,2025,16,0.9
+Fipronil,Monterey,2020,489,65.8
+Fipronil,Monterey,2021,459,73.2
+Fipronil,Monterey,2022,436,67.5
+Fipronil,Monterey,2023,470,167
+Fipronil,Monterey,2024,507,112
+Fipronil,Monterey,2025,444,91.9
+Fipronil,Napa,2020,497,81.5
+Fipronil,Napa,2021,429,151
+Fipronil,Napa,2022,487,73.0
+Fipronil,Napa,2023,468,376
+Fipronil,Napa,2024,482,218
+Fipronil,Napa,2025,542,174
+Fipronil,Nevada,2020,220,37.5
+Fipronil,Nevada,2021,235,40.8
+Fipronil,Nevada,2022,256,52.3
+Fipronil,Nevada,2023,222,63.5
+Fipronil,Nevada,2024,240,43.1
+Fipronil,Nevada,2025,253,49.7
+Fipronil,Orange,2020,4394,2743
+Fipronil,Orange,2021,4137,1622
+Fipronil,Orange,2022,4210,1734
+Fipronil,Orange,2023,4354,2504
+Fipronil,Orange,2024,4155,1967
+Fipronil,Orange,2025,4257,1992
+Fipronil,Placer,2020,906,260
+Fipronil,Placer,2021,728,229
+Fipronil,Placer,2022,987,275
+Fipronil,Placer,2023,1021,288
+Fipronil,Placer,2024,990,218
+Fipronil,Placer,2025,769,260
+Fipronil,Plumas,2020,47,18.4
+Fipronil,Plumas,2021,38,4.6
+Fipronil,Plumas,2022,58,36.7
+Fipronil,Plumas,2023,52,9.8
+Fipronil,Plumas,2024,48,6.0
+Fipronil,Riverside,2020,3669,1136
+Fipronil,Riverside,2021,3291,1391
+Fipronil,Riverside,2022,3552,951
+Fipronil,Riverside,2023,3387,1520
+Fipronil,Riverside,2024,3411,7456
+Fipronil,Riverside,2025,3518,1215
+Fipronil,Sacramento,2020,1984,1397
+Fipronil,Sacramento,2021,1826,1134
+Fipronil,Sacramento,2022,1782,1416
+Fipronil,Sacramento,2023,1852,1497
+Fipronil,Sacramento,2024,1949,1061
+Fipronil,Sacramento,2025,1821,1384
+Fipronil,San Benito,2020,173,10.2
+Fipronil,San Benito,2021,185,19.3
+Fipronil,San Benito,2022,160,9.6
+Fipronil,San Benito,2023,167,19.4
+Fipronil,San Benito,2024,218,63.7
+Fipronil,San Benito,2025,198,13.8
+Fipronil,San Bernardino,2020,2787,585
+Fipronil,San Bernardino,2021,2810,569
+Fipronil,San Bernardino,2022,3012,539
+Fipronil,San Bernardino,2023,2818,532
+Fipronil,San Bernardino,2024,2767,734
+Fipronil,San Bernardino,2025,2808,467
+Fipronil,San Diego,2020,3410,1420
+Fipronil,San Diego,2021,3298,2178
+Fipronil,San Diego,2022,3678,3122
+Fipronil,San Diego,2023,3717,2517
+Fipronil,San Diego,2024,3669,2842
+Fipronil,San Diego,2025,3736,2938
+Fipronil,San Francisco,2020,514,47.4
+Fipronil,San Francisco,2021,599,66.7
+Fipronil,San Francisco,2022,643,82.4
+Fipronil,San Francisco,2023,634,55.9
+Fipronil,San Francisco,2024,697,75.5
+Fipronil,San Francisco,2025,782,85.7
+Fipronil,San Joaquin,2020,1001,378
+Fipronil,San Joaquin,2021,1047,350
+Fipronil,San Joaquin,2022,1035,736
+Fipronil,San Joaquin,2023,1017,327
+Fipronil,San Joaquin,2024,1134,510
+Fipronil,San Joaquin,2025,1147,815
+Fipronil,San Luis Obispo,2020,499,216
+Fipronil,San Luis Obispo,2021,488,195
+Fipronil,San Luis Obispo,2022,509,158
+Fipronil,San Luis Obispo,2023,470,170
+Fipronil,San Luis Obispo,2024,498,182
+Fipronil,San Luis Obispo,2025,539,128
+Fipronil,San Mateo,2020,1111,306
+Fipronil,San Mateo,2021,1110,258
+Fipronil,San Mateo,2022,1132,227
+Fipronil,San Mateo,2023,1190,253
+Fipronil,San Mateo,2024,1216,358
+Fipronil,San Mateo,2025,1343,392
+Fipronil,Santa Barbara,2020,621,157
+Fipronil,Santa Barbara,2021,739,169
+Fipronil,Santa Barbara,2022,792,157
+Fipronil,Santa Barbara,2023,691,318
+Fipronil,Santa Barbara,2024,699,237
+Fipronil,Santa Barbara,2025,728,198
+Fipronil,Santa Clara,2020,2003,896
+Fipronil,Santa Clara,2021,2107,1195
+Fipronil,Santa Clara,2022,2229,840
+Fipronil,Santa Clara,2023,2240,916
+Fipronil,Santa Clara,2024,2261,784
+Fipronil,Santa Clara,2025,2304,801
+Fipronil,Santa Cruz,2020,403,44.6
+Fipronil,Santa Cruz,2021,411,41.5
+Fipronil,Santa Cruz,2022,450,47.1
+Fipronil,Santa Cruz,2023,494,76.6
+Fipronil,Santa Cruz,2024,506,69.7
+Fipronil,Santa Cruz,2025,441,69.2
+Fipronil,Shasta,2020,319,92.8
+Fipronil,Shasta,2021,328,129
+Fipronil,Shasta,2022,307,94.2
+Fipronil,Shasta,2023,318,84.2
+Fipronil,Shasta,2024,281,63.6
+Fipronil,Shasta,2025,308,66.1
+Fipronil,Sierra,2020,24,2.0
+Fipronil,Sierra,2021,20,1.3
+Fipronil,Sierra,2022,28,1.0
+Fipronil,Sierra,2023,24,1.7
+Fipronil,Sierra,2024,26,0.9
+Fipronil,Sierra,2025,23,1.9
+Fipronil,Siskiyou,2020,109,7.8
+Fipronil,Siskiyou,2021,109,12.2
+Fipronil,Siskiyou,2022,117,10.8
+Fipronil,Siskiyou,2023,111,13.4
+Fipronil,Siskiyou,2024,94,29.6
+Fipronil,Siskiyou,2025,89,9.2
+Fipronil,Solano,2020,844,246
+Fipronil,Solano,2021,784,324
+Fipronil,Solano,2022,802,184
+Fipronil,Solano,2023,766,222
+Fipronil,Solano,2024,893,183
+Fipronil,Solano,2025,896,238
+Fipronil,Sonoma,2020,646,212
+Fipronil,Sonoma,2021,616,134
+Fipronil,Sonoma,2022,765,245
+Fipronil,Sonoma,2023,677,1012
+Fipronil,Sonoma,2024,849,558
+Fipronil,Sonoma,2025,868,829
+Fipronil,Stanislaus,2020,650,201
+Fipronil,Stanislaus,2021,696,587
+Fipronil,Stanislaus,2022,771,701
+Fipronil,Stanislaus,2023,693,982
+Fipronil,Stanislaus,2024,793,349
+Fipronil,Sutter,2020,264,265
+Fipronil,Sutter,2021,292,267
+Fipronil,Sutter,2022,313,128
+Fipronil,Sutter,2023,323,49.9
+Fipronil,Sutter,2024,338,184
+Fipronil,Sutter,2025,334,128
+Fipronil,Tehama,2020,180,42.8
+Fipronil,Tehama,2021,191,59.2
+Fipronil,Tehama,2022,204,71.5
+Fipronil,Tehama,2023,165,44.7
+Fipronil,Tehama,2024,164,72.0
+Fipronil,Tehama,2025,152,76.1
+Fipronil,Trinity,2020,19,1.1
+Fipronil,Trinity,2021,22,1.8
+Fipronil,Trinity,2022,29,0.9
+Fipronil,Trinity,2023,23,1.1
+Fipronil,Trinity,2024,25,0.6
+Fipronil,Trinity,2025,20,0.9
+Fipronil,Tulare,2020,571,133
+Fipronil,Tulare,2021,575,170
+Fipronil,Tulare,2022,602,552
+Fipronil,Tulare,2023,599,107
+Fipronil,Tulare,2024,616,120
+Fipronil,Tulare,2025,567,176
+Fipronil,Tuolumne,2020,195,76.3
+Fipronil,Tuolumne,2021,175,46.4
+Fipronil,Tuolumne,2022,166,33.3
+Fipronil,Tuolumne,2023,168,39.5
+Fipronil,Tuolumne,2024,147,32.0
+Fipronil,Tuolumne,2025,119,56.7
+Fipronil,Ventura,2020,1184,215
+Fipronil,Ventura,2021,1242,314
+Fipronil,Ventura,2022,1228,283
+Fipronil,Ventura,2023,1217,277
+Fipronil,Ventura,2024,1161,357
+Fipronil,Ventura,2025,1249,294
+Fipronil,Yolo,2020,669,126
+Fipronil,Yolo,2021,643,112
+Fipronil,Yolo,2022,701,114
+Fipronil,Yolo,2023,653,150
+Fipronil,Yolo,2024,639,116
+Fipronil,Yolo,2025,654,181
+Fipronil,Yuba,2020,258,204
+Fipronil,Yuba,2021,251,27.9
+Fipronil,Yuba,2022,289,36.3
+Fipronil,Yuba,2023,258,32.8
+Fipronil,Yuba,2024,270,62.6
+Fipronil,Yuba,2025,315,48.4

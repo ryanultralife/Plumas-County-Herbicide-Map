@@ -1,0 +1,335 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Trifloxystrobin,Alabama,2013,5389,8736,3
+Trifloxystrobin,Alabama,2014,7595,17366,0
+Trifloxystrobin,Alabama,2015,1354,5552,0
+Trifloxystrobin,Alabama,2016,2589,4165,0
+Trifloxystrobin,Alabama,2017,5725,9820,0
+Trifloxystrobin,Alabama,2018,2605,6118,34
+Trifloxystrobin,Alabama,2019,2394,5230,5
+Trifloxystrobin,Arizona,2013,242,236,0
+Trifloxystrobin,Arizona,2014,198,199,0
+Trifloxystrobin,Arizona,2015,129,129,0
+Trifloxystrobin,Arizona,2016,80,80,0
+Trifloxystrobin,Arizona,2017,106,106,0
+Trifloxystrobin,Arizona,2018,146,146,0
+Trifloxystrobin,Arizona,2019,174,174,0
+Trifloxystrobin,Arkansas,2013,79008,102888,6
+Trifloxystrobin,Arkansas,2014,38757,50869,6
+Trifloxystrobin,Arkansas,2015,47403,52605,5
+Trifloxystrobin,Arkansas,2016,11660,18765,18
+Trifloxystrobin,Arkansas,2017,37602,43660,11
+Trifloxystrobin,Arkansas,2018,15497,28008,14
+Trifloxystrobin,Arkansas,2019,5676,17800,20
+Trifloxystrobin,California,2013,42090,42090,0
+Trifloxystrobin,California,2014,47447,47447,0
+Trifloxystrobin,California,2015,56346,56346,0
+Trifloxystrobin,California,2016,67265,67265,0
+Trifloxystrobin,California,2017,74146,74146,0
+Trifloxystrobin,California,2018,89209,89209,0
+Trifloxystrobin,California,2019,99045,99045,0
+Trifloxystrobin,Colorado,2013,2627,4555,2
+Trifloxystrobin,Colorado,2014,4,10649,20
+Trifloxystrobin,Colorado,2015,237,2540,24
+Trifloxystrobin,Colorado,2016,1015,4053,15
+Trifloxystrobin,Colorado,2017,3899,19339,9
+Trifloxystrobin,Colorado,2018,1140,15194,12
+Trifloxystrobin,Colorado,2019,3240,7761,3
+Trifloxystrobin,Connecticut,2013,81,82,0
+Trifloxystrobin,Connecticut,2014,63,72,0
+Trifloxystrobin,Connecticut,2015,33,33,0
+Trifloxystrobin,Connecticut,2016,5,36,0
+Trifloxystrobin,Connecticut,2017,18,46,0
+Trifloxystrobin,Connecticut,2018,115,118,0
+Trifloxystrobin,Connecticut,2019,82,82,0
+Trifloxystrobin,Delaware,2013,0,1471,2
+Trifloxystrobin,Delaware,2014,482,1840,0
+Trifloxystrobin,Delaware,2015,897,7445,2
+Trifloxystrobin,Delaware,2016,295,1565,2
+Trifloxystrobin,Delaware,2017,553,4602,2
+Trifloxystrobin,Delaware,2019,0,1632,3
+Trifloxystrobin,Florida,2013,12890,13544,0
+Trifloxystrobin,Florida,2014,12557,14965,0
+Trifloxystrobin,Florida,2015,8076,8463,0
+Trifloxystrobin,Florida,2016,12831,12939,1
+Trifloxystrobin,Florida,2017,6648,6898,0
+Trifloxystrobin,Florida,2018,5314,8983,22
+Trifloxystrobin,Florida,2019,422,869,15
+Trifloxystrobin,Georgia,2013,20271,27316,10
+Trifloxystrobin,Georgia,2014,19054,39222,1
+Trifloxystrobin,Georgia,2015,14488,28939,5
+Trifloxystrobin,Georgia,2016,11738,13520,7
+Trifloxystrobin,Georgia,2017,13968,23731,34
+Trifloxystrobin,Georgia,2018,2237,9127,56
+Trifloxystrobin,Georgia,2019,7451,18958,57
+Trifloxystrobin,Idaho,2013,8816,16889,3
+Trifloxystrobin,Idaho,2014,775,14601,2
+Trifloxystrobin,Idaho,2015,1292,6367,2
+Trifloxystrobin,Idaho,2016,346,6861,4
+Trifloxystrobin,Idaho,2017,68,1493,4
+Trifloxystrobin,Idaho,2018,156,156,0
+Trifloxystrobin,Idaho,2019,371,11114,3
+Trifloxystrobin,Illinois,2013,61593,65705,12
+Trifloxystrobin,Illinois,2014,94444,111540,12
+Trifloxystrobin,Illinois,2015,61062,79118,0
+Trifloxystrobin,Illinois,2016,76631,87022,34
+Trifloxystrobin,Illinois,2017,65385,84238,9
+Trifloxystrobin,Illinois,2018,56763,67360,0
+Trifloxystrobin,Illinois,2019,43713,71876,12
+Trifloxystrobin,Indiana,2013,69819,92893,18
+Trifloxystrobin,Indiana,2014,32157,48255,1
+Trifloxystrobin,Indiana,2015,35578,47808,27
+Trifloxystrobin,Indiana,2016,31945,40567,37
+Trifloxystrobin,Indiana,2017,38465,56648,11
+Trifloxystrobin,Indiana,2018,33542,38798,3
+Trifloxystrobin,Indiana,2019,43703,56780,3
+Trifloxystrobin,Iowa,2013,45377,72615,2
+Trifloxystrobin,Iowa,2014,73411,98551,2
+Trifloxystrobin,Iowa,2015,55976,69950,0
+Trifloxystrobin,Iowa,2016,63005,67340,0
+Trifloxystrobin,Iowa,2017,74629,87190,2
+Trifloxystrobin,Iowa,2018,54738,64180,2
+Trifloxystrobin,Iowa,2019,77432,92032,3
+Trifloxystrobin,Kansas,2013,9659,32809,12
+Trifloxystrobin,Kansas,2014,7550,28255,20
+Trifloxystrobin,Kansas,2015,2025,13579,78
+Trifloxystrobin,Kansas,2016,9090,21943,42
+Trifloxystrobin,Kansas,2017,18164,93989,34
+Trifloxystrobin,Kansas,2018,36943,65820,34
+Trifloxystrobin,Kansas,2019,21098,78937,39
+Trifloxystrobin,Kentucky,2013,8656,12043,2
+Trifloxystrobin,Kentucky,2014,4130,14523,41
+Trifloxystrobin,Kentucky,2015,2780,8524,2
+Trifloxystrobin,Kentucky,2016,17070,20659,66
+Trifloxystrobin,Kentucky,2017,10562,24981,17
+Trifloxystrobin,Kentucky,2018,33149,45987,27
+Trifloxystrobin,Kentucky,2019,19236,38824,66
+Trifloxystrobin,Louisiana,2013,34046,40337,8
+Trifloxystrobin,Louisiana,2014,42056,47255,13
+Trifloxystrobin,Louisiana,2015,34587,42717,22
+Trifloxystrobin,Louisiana,2016,23630,29153,20
+Trifloxystrobin,Louisiana,2017,17884,21975,21
+Trifloxystrobin,Louisiana,2018,38714,47383,20
+Trifloxystrobin,Louisiana,2019,27235,28908,12
+Trifloxystrobin,Maine,2013,99,99,0
+Trifloxystrobin,Maine,2014,136,153,0
+Trifloxystrobin,Maine,2015,93,122,0
+Trifloxystrobin,Maine,2016,25,25,0
+Trifloxystrobin,Maine,2017,195,178,0
+Trifloxystrobin,Maine,2018,136,136,0
+Trifloxystrobin,Maine,2019,130,109,0
+Trifloxystrobin,Maryland,2013,2117,4092,4
+Trifloxystrobin,Maryland,2014,1650,6173,9
+Trifloxystrobin,Maryland,2015,1875,19122,0
+Trifloxystrobin,Maryland,2016,2540,5258,9
+Trifloxystrobin,Maryland,2017,7660,13601,0
+Trifloxystrobin,Maryland,2018,127,993,0
+Trifloxystrobin,Maryland,2019,91,2864,5
+Trifloxystrobin,Massachusetts,2013,99,95,0
+Trifloxystrobin,Massachusetts,2014,107,120,0
+Trifloxystrobin,Massachusetts,2015,71,71,0
+Trifloxystrobin,Massachusetts,2016,10,43,0
+Trifloxystrobin,Massachusetts,2017,104,104,0
+Trifloxystrobin,Massachusetts,2018,100,100,0
+Trifloxystrobin,Massachusetts,2019,155,155,0
+Trifloxystrobin,Michigan,2013,33500,42022,3
+Trifloxystrobin,Michigan,2014,27393,46319,3
+Trifloxystrobin,Michigan,2015,24177,28743,0
+Trifloxystrobin,Michigan,2016,20357,27651,10
+Trifloxystrobin,Michigan,2017,25842,32936,10
+Trifloxystrobin,Michigan,2018,26405,30869,4
+Trifloxystrobin,Michigan,2019,22452,34574,5
+Trifloxystrobin,Minnesota,2013,15490,41942,0
+Trifloxystrobin,Minnesota,2014,16053,35013,3
+Trifloxystrobin,Minnesota,2015,16139,26824,0
+Trifloxystrobin,Minnesota,2016,26467,36963,3
+Trifloxystrobin,Minnesota,2017,20285,37105,4
+Trifloxystrobin,Minnesota,2018,32036,38958,7
+Trifloxystrobin,Minnesota,2019,31406,48615,16
+Trifloxystrobin,Mississippi,2013,6847,44667,8
+Trifloxystrobin,Mississippi,2014,2366,43629,9
+Trifloxystrobin,Mississippi,2015,15080,39916,28
+Trifloxystrobin,Mississippi,2016,33685,36587,22
+Trifloxystrobin,Mississippi,2017,26493,41864,33
+Trifloxystrobin,Mississippi,2018,23311,31274,48
+Trifloxystrobin,Mississippi,2019,4019,10156,42
+Trifloxystrobin,Missouri,2013,3683,17234,49
+Trifloxystrobin,Missouri,2014,26013,41581,15
+Trifloxystrobin,Missouri,2015,18975,36014,61
+Trifloxystrobin,Missouri,2016,11926,22101,50
+Trifloxystrobin,Missouri,2017,8263,37518,70
+Trifloxystrobin,Missouri,2018,6292,32451,44
+Trifloxystrobin,Missouri,2019,8227,28291,29
+Trifloxystrobin,Montana,2013,980,10274,30
+Trifloxystrobin,Montana,2014,4573,7981,11
+Trifloxystrobin,Montana,2015,1431,7669,19
+Trifloxystrobin,Montana,2016,2544,21278,30
+Trifloxystrobin,Montana,2017,184,40006,31
+Trifloxystrobin,Montana,2018,5543,28105,14
+Trifloxystrobin,Montana,2019,10119,26777,20
+Trifloxystrobin,Nebraska,2013,33055,49728,32
+Trifloxystrobin,Nebraska,2014,47276,77124,33
+Trifloxystrobin,Nebraska,2015,36324,63263,30
+Trifloxystrobin,Nebraska,2016,13511,24510,22
+Trifloxystrobin,Nebraska,2017,24031,39176,20
+Trifloxystrobin,Nebraska,2018,29782,52536,43
+Trifloxystrobin,Nebraska,2019,35725,56564,46
+Trifloxystrobin,Nevada,2013,42,28,0
+Trifloxystrobin,Nevada,2014,3,168,2
+Trifloxystrobin,Nevada,2015,30,41,0
+Trifloxystrobin,Nevada,2016,5,59,0
+Trifloxystrobin,Nevada,2017,14,14,0
+Trifloxystrobin,Nevada,2018,6,6,0
+Trifloxystrobin,Nevada,2019,11,11,0
+Trifloxystrobin,New Hampshire,2013,49,49,0
+Trifloxystrobin,New Hampshire,2014,67,83,0
+Trifloxystrobin,New Hampshire,2015,32,32,0
+Trifloxystrobin,New Hampshire,2016,13,13,0
+Trifloxystrobin,New Hampshire,2017,117,108,0
+Trifloxystrobin,New Hampshire,2018,76,76,0
+Trifloxystrobin,New Hampshire,2019,73,61,0
+Trifloxystrobin,New Jersey,2013,2709,2784,0
+Trifloxystrobin,New Jersey,2014,77,92,1
+Trifloxystrobin,New Jersey,2015,1916,2057,0
+Trifloxystrobin,New Jersey,2016,1150,1150,0
+Trifloxystrobin,New Jersey,2017,544,607,0
+Trifloxystrobin,New Jersey,2018,289,289,0
+Trifloxystrobin,New Jersey,2019,132,132,0
+Trifloxystrobin,New Mexico,2013,224,645,10
+Trifloxystrobin,New Mexico,2014,7,1324,11
+Trifloxystrobin,New Mexico,2015,0,1332,29
+Trifloxystrobin,New Mexico,2016,18,368,11
+Trifloxystrobin,New Mexico,2017,2935,3101,4
+Trifloxystrobin,New Mexico,2018,597,695,0
+Trifloxystrobin,New Mexico,2019,835,1369,6
+Trifloxystrobin,New York,2013,2359,2412,6
+Trifloxystrobin,New York,2014,2228,2339,13
+Trifloxystrobin,New York,2015,1132,1183,9
+Trifloxystrobin,New York,2016,588,663,14
+Trifloxystrobin,New York,2017,569,599,15
+Trifloxystrobin,New York,2018,2008,2523,6
+Trifloxystrobin,New York,2019,1204,1220,12
+Trifloxystrobin,North Carolina,2013,2031,14306,28
+Trifloxystrobin,North Carolina,2014,33048,48848,10
+Trifloxystrobin,North Carolina,2015,55047,87759,23
+Trifloxystrobin,North Carolina,2016,34800,43961,44
+Trifloxystrobin,North Carolina,2017,7527,36930,18
+Trifloxystrobin,North Carolina,2018,2441,5966,19
+Trifloxystrobin,North Carolina,2019,6269,20173,57
+Trifloxystrobin,North Dakota,2013,8064,13460,16
+Trifloxystrobin,North Dakota,2014,10351,37791,11
+Trifloxystrobin,North Dakota,2015,10736,39904,21
+Trifloxystrobin,North Dakota,2016,4725,15149,16
+Trifloxystrobin,North Dakota,2017,9747,21977,0
+Trifloxystrobin,North Dakota,2018,5346,32357,15
+Trifloxystrobin,North Dakota,2019,7531,31985,5
+Trifloxystrobin,Ohio,2013,21789,33988,0
+Trifloxystrobin,Ohio,2014,4388,19645,11
+Trifloxystrobin,Ohio,2015,14791,22735,0
+Trifloxystrobin,Ohio,2016,25010,32896,15
+Trifloxystrobin,Ohio,2017,45936,59675,0
+Trifloxystrobin,Ohio,2018,28908,38300,0
+Trifloxystrobin,Ohio,2019,37098,49731,11
+Trifloxystrobin,Oklahoma,2013,4470,8159,17
+Trifloxystrobin,Oklahoma,2014,1015,13471,40
+Trifloxystrobin,Oklahoma,2015,0,4415,77
+Trifloxystrobin,Oklahoma,2016,0,6252,76
+Trifloxystrobin,Oklahoma,2017,21246,36581,42
+Trifloxystrobin,Oklahoma,2018,2076,14108,70
+Trifloxystrobin,Oklahoma,2019,443,29010,64
+Trifloxystrobin,Oregon,2013,5558,6469,0
+Trifloxystrobin,Oregon,2014,5856,8868,0
+Trifloxystrobin,Oregon,2015,6942,8727,0
+Trifloxystrobin,Oregon,2016,7143,17296,0
+Trifloxystrobin,Oregon,2017,6767,7091,0
+Trifloxystrobin,Oregon,2018,6658,6728,3
+Trifloxystrobin,Oregon,2019,7428,7428,0
+Trifloxystrobin,Pennsylvania,2013,281,1564,7
+Trifloxystrobin,Pennsylvania,2014,1014,4598,6
+Trifloxystrobin,Pennsylvania,2015,6254,16721,21
+Trifloxystrobin,Pennsylvania,2016,304,2770,40
+Trifloxystrobin,Pennsylvania,2017,2110,8350,30
+Trifloxystrobin,Pennsylvania,2018,2183,5105,6
+Trifloxystrobin,Pennsylvania,2019,383,1965,12
+Trifloxystrobin,Rhode Island,2013,8,8,0
+Trifloxystrobin,Rhode Island,2014,11,14,0
+Trifloxystrobin,Rhode Island,2015,7,10,0
+Trifloxystrobin,Rhode Island,2016,2,2,0
+Trifloxystrobin,Rhode Island,2017,23,21,0
+Trifloxystrobin,Rhode Island,2018,12,12,0
+Trifloxystrobin,Rhode Island,2019,11,9,0
+Trifloxystrobin,South Carolina,2013,2141,5350,0
+Trifloxystrobin,South Carolina,2014,2252,6238,6
+Trifloxystrobin,South Carolina,2015,3448,15233,7
+Trifloxystrobin,South Carolina,2016,199,9027,8
+Trifloxystrobin,South Carolina,2017,5134,12314,0
+Trifloxystrobin,South Carolina,2018,843,4378,23
+Trifloxystrobin,South Carolina,2019,1819,5887,18
+Trifloxystrobin,South Dakota,2013,62681,69664,7
+Trifloxystrobin,South Dakota,2014,25865,46429,7
+Trifloxystrobin,South Dakota,2015,24007,49420,26
+Trifloxystrobin,South Dakota,2016,24127,32283,2
+Trifloxystrobin,South Dakota,2017,37774,63698,13
+Trifloxystrobin,South Dakota,2018,26258,40688,15
+Trifloxystrobin,South Dakota,2019,39923,70110,15
+Trifloxystrobin,Tennessee,2013,7996,15020,28
+Trifloxystrobin,Tennessee,2014,918,9006,41
+Trifloxystrobin,Tennessee,2015,2826,9400,28
+Trifloxystrobin,Tennessee,2016,5137,8951,60
+Trifloxystrobin,Tennessee,2017,8906,18398,50
+Trifloxystrobin,Tennessee,2018,3082,18276,40
+Trifloxystrobin,Tennessee,2019,1536,13281,78
+Trifloxystrobin,Texas,2013,9618,14520,32
+Trifloxystrobin,Texas,2014,22513,62854,33
+Trifloxystrobin,Texas,2015,15554,25101,46
+Trifloxystrobin,Texas,2016,7578,11019,39
+Trifloxystrobin,Texas,2017,6982,15583,39
+Trifloxystrobin,Texas,2018,2332,18011,94
+Trifloxystrobin,Texas,2019,3965,21606,111
+Trifloxystrobin,Utah,2013,411,419,0
+Trifloxystrobin,Utah,2014,4,968,0
+Trifloxystrobin,Utah,2015,129,129,0
+Trifloxystrobin,Utah,2016,6,649,0
+Trifloxystrobin,Utah,2017,14,14,0
+Trifloxystrobin,Utah,2019,20,20,0
+Trifloxystrobin,Vermont,2013,65,65,0
+Trifloxystrobin,Vermont,2014,95,113,0
+Trifloxystrobin,Vermont,2015,93,93,0
+Trifloxystrobin,Vermont,2016,176,176,0
+Trifloxystrobin,Vermont,2017,187,171,0
+Trifloxystrobin,Vermont,2018,51,51,0
+Trifloxystrobin,Vermont,2019,119,100,0
+Trifloxystrobin,Virginia,2013,1398,4180,10
+Trifloxystrobin,Virginia,2014,3992,17126,35
+Trifloxystrobin,Virginia,2015,1196,22285,4
+Trifloxystrobin,Virginia,2016,2,5253,89
+Trifloxystrobin,Virginia,2017,5749,12855,29
+Trifloxystrobin,Virginia,2018,605,1598,4
+Trifloxystrobin,Virginia,2019,702,4785,84
+Trifloxystrobin,Washington,2013,12317,12726,0
+Trifloxystrobin,Washington,2014,11359,13101,0
+Trifloxystrobin,Washington,2015,10640,26267,0
+Trifloxystrobin,Washington,2016,15286,15506,0
+Trifloxystrobin,Washington,2017,9221,10848,0
+Trifloxystrobin,Washington,2018,17776,17846,0
+Trifloxystrobin,Washington,2019,22201,23392,0
+Trifloxystrobin,West Virginia,2013,144,493,7
+Trifloxystrobin,West Virginia,2014,245,416,0
+Trifloxystrobin,West Virginia,2015,278,398,4
+Trifloxystrobin,West Virginia,2016,39,90,5
+Trifloxystrobin,West Virginia,2017,669,675,0
+Trifloxystrobin,West Virginia,2018,332,393,0
+Trifloxystrobin,West Virginia,2019,54,367,33
+Trifloxystrobin,Wisconsin,2013,6668,15725,8
+Trifloxystrobin,Wisconsin,2014,5115,42814,12
+Trifloxystrobin,Wisconsin,2015,4236,24230,2
+Trifloxystrobin,Wisconsin,2016,3790,16810,2
+Trifloxystrobin,Wisconsin,2017,9645,27925,3
+Trifloxystrobin,Wisconsin,2018,10138,24144,11
+Trifloxystrobin,Wisconsin,2019,3773,15962,19
+Trifloxystrobin,Wyoming,2013,46,394,4
+Trifloxystrobin,Wyoming,2014,640,1029,7
+Trifloxystrobin,Wyoming,2015,192,209,1
+Trifloxystrobin,Wyoming,2016,175,593,6
+Trifloxystrobin,Wyoming,2017,993,1000,0
+Trifloxystrobin,Wyoming,2018,51,652,1
+Trifloxystrobin,Wyoming,2019,1531,1821,1

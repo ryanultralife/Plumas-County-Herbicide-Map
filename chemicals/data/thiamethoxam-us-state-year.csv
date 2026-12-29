@@ -1,0 +1,332 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Thiamethoxam,Alabama,2013,10869,11453,0
+Thiamethoxam,Alabama,2014,10119,10399,0
+Thiamethoxam,Alabama,2015,262,2662,50
+Thiamethoxam,Alabama,2016,589,3417,53
+Thiamethoxam,Alabama,2017,415,3752,56
+Thiamethoxam,Alabama,2018,219,2443,30
+Thiamethoxam,Alabama,2019,4664,9748,30
+Thiamethoxam,Arizona,2013,450,1673,0
+Thiamethoxam,Arizona,2014,3448,3911,0
+Thiamethoxam,Arizona,2015,780,1394,0
+Thiamethoxam,Arizona,2016,1447,1453,0
+Thiamethoxam,Arizona,2017,1412,1413,0
+Thiamethoxam,Arizona,2018,455,458,0
+Thiamethoxam,Arizona,2019,524,547,0
+Thiamethoxam,Arkansas,2013,51066,52584,2
+Thiamethoxam,Arkansas,2014,52509,52626,1
+Thiamethoxam,Arkansas,2015,11512,11915,19
+Thiamethoxam,Arkansas,2016,8218,64884,19
+Thiamethoxam,Arkansas,2017,11426,11864,21
+Thiamethoxam,Arkansas,2018,13140,33362,15
+Thiamethoxam,Arkansas,2019,5990,6825,8
+Thiamethoxam,California,2013,26874,26874,0
+Thiamethoxam,California,2014,33618,33618,0
+Thiamethoxam,California,2015,39486,39486,0
+Thiamethoxam,California,2016,41738,41738,0
+Thiamethoxam,California,2017,45047,45047,0
+Thiamethoxam,California,2018,56204,56204,0
+Thiamethoxam,California,2019,41488,41488,0
+Thiamethoxam,Colorado,2013,13112,15630,0
+Thiamethoxam,Colorado,2014,18300,19541,1
+Thiamethoxam,Colorado,2015,710,660,12
+Thiamethoxam,Colorado,2016,1048,1044,1
+Thiamethoxam,Colorado,2017,764,776,1
+Thiamethoxam,Colorado,2018,411,645,17
+Thiamethoxam,Colorado,2019,1633,1817,17
+Thiamethoxam,Connecticut,2013,388,373,0
+Thiamethoxam,Connecticut,2014,274,278,0
+Thiamethoxam,Connecticut,2015,34,34,0
+Thiamethoxam,Connecticut,2016,79,73,0
+Thiamethoxam,Connecticut,2017,67,78,0
+Thiamethoxam,Connecticut,2018,212,212,0
+Thiamethoxam,Connecticut,2019,94,94,0
+Thiamethoxam,Delaware,2013,222,351,0
+Thiamethoxam,Delaware,2014,103,167,0
+Thiamethoxam,Delaware,2015,0,0,0
+Thiamethoxam,Delaware,2016,0,481,2
+Thiamethoxam,Delaware,2017,2,2,0
+Thiamethoxam,Florida,2013,28944,29508,0
+Thiamethoxam,Florida,2014,28913,29442,0
+Thiamethoxam,Florida,2015,17124,17900,10
+Thiamethoxam,Florida,2016,23868,25897,1
+Thiamethoxam,Florida,2017,11481,13701,0
+Thiamethoxam,Florida,2018,6495,7519,1
+Thiamethoxam,Florida,2019,13914,15685,0
+Thiamethoxam,Georgia,2013,47402,48994,3
+Thiamethoxam,Georgia,2014,34763,35850,10
+Thiamethoxam,Georgia,2015,3572,6166,41
+Thiamethoxam,Georgia,2016,3498,20573,67
+Thiamethoxam,Georgia,2017,4898,9096,21
+Thiamethoxam,Georgia,2018,4271,11722,31
+Thiamethoxam,Georgia,2019,6658,13280,27
+Thiamethoxam,Idaho,2013,16349,17188,1
+Thiamethoxam,Idaho,2014,12211,12824,1
+Thiamethoxam,Idaho,2015,288,399,11
+Thiamethoxam,Idaho,2016,4703,5274,3
+Thiamethoxam,Idaho,2017,1350,1483,3
+Thiamethoxam,Idaho,2018,1965,2219,8
+Thiamethoxam,Idaho,2019,976,1139,3
+Thiamethoxam,Illinois,2013,68585,68642,0
+Thiamethoxam,Illinois,2014,80238,84996,0
+Thiamethoxam,Illinois,2015,7548,34958,58
+Thiamethoxam,Illinois,2016,4533,5990,20
+Thiamethoxam,Illinois,2017,5394,7766,22
+Thiamethoxam,Illinois,2018,18200,29513,34
+Thiamethoxam,Illinois,2019,6547,16482,45
+Thiamethoxam,Indiana,2013,50656,52677,0
+Thiamethoxam,Indiana,2014,40797,41586,0
+Thiamethoxam,Indiana,2015,513,3044,20
+Thiamethoxam,Indiana,2016,181,2157,23
+Thiamethoxam,Indiana,2017,990,4557,14
+Thiamethoxam,Indiana,2018,2556,8883,21
+Thiamethoxam,Indiana,2019,290,8099,34
+Thiamethoxam,Iowa,2013,110127,110128,0
+Thiamethoxam,Iowa,2014,142933,142933,0
+Thiamethoxam,Iowa,2015,4032,13221,24
+Thiamethoxam,Iowa,2016,131,2429,35
+Thiamethoxam,Iowa,2017,5514,14401,13
+Thiamethoxam,Iowa,2018,2255,5630,22
+Thiamethoxam,Iowa,2019,2762,5113,44
+Thiamethoxam,Kansas,2013,63182,64030,0
+Thiamethoxam,Kansas,2014,68553,68996,0
+Thiamethoxam,Kansas,2015,12,5015,90
+Thiamethoxam,Kansas,2016,3754,5385,64
+Thiamethoxam,Kansas,2017,4266,7509,28
+Thiamethoxam,Kansas,2018,246,17215,81
+Thiamethoxam,Kansas,2019,3930,11481,56
+Thiamethoxam,Kentucky,2013,8618,10111,0
+Thiamethoxam,Kentucky,2014,16073,18681,0
+Thiamethoxam,Kentucky,2015,742,1286,12
+Thiamethoxam,Kentucky,2016,239,752,17
+Thiamethoxam,Kentucky,2017,1155,2777,5
+Thiamethoxam,Kentucky,2018,886,4433,42
+Thiamethoxam,Kentucky,2019,2114,6615,37
+Thiamethoxam,Louisiana,2013,34078,36789,1
+Thiamethoxam,Louisiana,2014,53872,54294,1
+Thiamethoxam,Louisiana,2015,4385,9055,32
+Thiamethoxam,Louisiana,2016,8595,11252,17
+Thiamethoxam,Louisiana,2017,4723,7018,33
+Thiamethoxam,Louisiana,2018,806,12625,27
+Thiamethoxam,Louisiana,2019,646,1244,14
+Thiamethoxam,Maine,2013,3702,4187,6
+Thiamethoxam,Maine,2014,3781,3781,0
+Thiamethoxam,Maine,2015,600,660,6
+Thiamethoxam,Maine,2016,1206,1253,6
+Thiamethoxam,Maine,2017,530,605,6
+Thiamethoxam,Maine,2018,429,446,9
+Thiamethoxam,Maine,2019,24,275,1
+Thiamethoxam,Maryland,2013,4625,4909,0
+Thiamethoxam,Maryland,2014,6420,6999,0
+Thiamethoxam,Maryland,2015,52,52,0
+Thiamethoxam,Maryland,2016,67,1199,4
+Thiamethoxam,Maryland,2017,115,119,0
+Thiamethoxam,Maryland,2018,111,111,0
+Thiamethoxam,Maryland,2019,16,16,0
+Thiamethoxam,Massachusetts,2013,590,599,0
+Thiamethoxam,Massachusetts,2014,554,620,1
+Thiamethoxam,Massachusetts,2015,57,83,0
+Thiamethoxam,Massachusetts,2016,119,116,1
+Thiamethoxam,Massachusetts,2017,118,136,0
+Thiamethoxam,Massachusetts,2018,382,382,0
+Thiamethoxam,Massachusetts,2019,136,136,0
+Thiamethoxam,Michigan,2013,31437,32161,0
+Thiamethoxam,Michigan,2014,40097,44250,0
+Thiamethoxam,Michigan,2015,8030,18016,0
+Thiamethoxam,Michigan,2016,5423,6665,1
+Thiamethoxam,Michigan,2017,5429,7940,1
+Thiamethoxam,Michigan,2018,5458,11322,0
+Thiamethoxam,Michigan,2019,6228,10258,11
+Thiamethoxam,Minnesota,2013,68120,68942,0
+Thiamethoxam,Minnesota,2014,88833,90631,0
+Thiamethoxam,Minnesota,2015,16134,20024,20
+Thiamethoxam,Minnesota,2016,8144,8795,6
+Thiamethoxam,Minnesota,2017,10664,11969,7
+Thiamethoxam,Minnesota,2018,12667,16329,8
+Thiamethoxam,Minnesota,2019,12761,18317,8
+Thiamethoxam,Mississippi,2013,30315,34254,4
+Thiamethoxam,Mississippi,2014,47576,50204,1
+Thiamethoxam,Mississippi,2015,3227,7520,16
+Thiamethoxam,Mississippi,2016,15319,44282,17
+Thiamethoxam,Mississippi,2017,2571,7363,34
+Thiamethoxam,Mississippi,2018,5975,19856,19
+Thiamethoxam,Mississippi,2019,6622,13671,25
+Thiamethoxam,Missouri,2013,45595,46526,5
+Thiamethoxam,Missouri,2014,75694,79734,3
+Thiamethoxam,Missouri,2015,3576,8040,75
+Thiamethoxam,Missouri,2016,2220,4184,71
+Thiamethoxam,Missouri,2017,3271,10005,42
+Thiamethoxam,Missouri,2018,1942,6804,82
+Thiamethoxam,Missouri,2019,12282,18494,66
+Thiamethoxam,Montana,2013,11134,12596,3
+Thiamethoxam,Montana,2014,11849,12632,4
+Thiamethoxam,Montana,2015,38,83,19
+Thiamethoxam,Montana,2016,241,313,20
+Thiamethoxam,Montana,2017,64,119,26
+Thiamethoxam,Montana,2018,37,108,21
+Thiamethoxam,Montana,2019,22,62,21
+Thiamethoxam,Nebraska,2013,108641,109796,0
+Thiamethoxam,Nebraska,2014,112284,112668,0
+Thiamethoxam,Nebraska,2015,614,1274,50
+Thiamethoxam,Nebraska,2016,320,3194,55
+Thiamethoxam,Nebraska,2017,2705,10318,56
+Thiamethoxam,Nebraska,2018,2306,5444,56
+Thiamethoxam,Nebraska,2019,410,2396,63
+Thiamethoxam,Nevada,2013,271,270,0
+Thiamethoxam,Nevada,2014,188,190,0
+Thiamethoxam,Nevada,2015,4,4,0
+Thiamethoxam,Nevada,2016,65,64,0
+Thiamethoxam,Nevada,2017,6,6,0
+Thiamethoxam,Nevada,2018,0,0,0
+Thiamethoxam,Nevada,2019,0,0,0
+Thiamethoxam,New Hampshire,2013,158,147,0
+Thiamethoxam,New Hampshire,2014,153,146,0
+Thiamethoxam,New Hampshire,2015,30,30,0
+Thiamethoxam,New Hampshire,2016,33,33,0
+Thiamethoxam,New Hampshire,2017,50,54,0
+Thiamethoxam,New Hampshire,2018,82,73,0
+Thiamethoxam,New Jersey,2013,2377,2601,0
+Thiamethoxam,New Jersey,2014,573,605,1
+Thiamethoxam,New Jersey,2015,55,60,0
+Thiamethoxam,New Jersey,2016,109,151,0
+Thiamethoxam,New Jersey,2017,109,189,1
+Thiamethoxam,New Jersey,2018,494,494,0
+Thiamethoxam,New Jersey,2019,131,131,0
+Thiamethoxam,New Mexico,2013,10258,11453,1
+Thiamethoxam,New Mexico,2014,3504,4107,1
+Thiamethoxam,New Mexico,2015,271,268,0
+Thiamethoxam,New Mexico,2016,128,167,2
+Thiamethoxam,New Mexico,2017,502,534,0
+Thiamethoxam,New Mexico,2018,909,910,0
+Thiamethoxam,New Mexico,2019,206,206,1
+Thiamethoxam,New York,2013,11061,11646,1
+Thiamethoxam,New York,2014,11672,12946,0
+Thiamethoxam,New York,2015,1894,1970,6
+Thiamethoxam,New York,2016,1981,2097,5
+Thiamethoxam,New York,2017,1705,2041,2
+Thiamethoxam,New York,2018,3737,3772,0
+Thiamethoxam,New York,2019,2184,2260,0
+Thiamethoxam,North Carolina,2013,25733,26660,0
+Thiamethoxam,North Carolina,2014,17966,22325,0
+Thiamethoxam,North Carolina,2015,2106,9148,26
+Thiamethoxam,North Carolina,2016,3731,6859,4
+Thiamethoxam,North Carolina,2017,1699,3286,13
+Thiamethoxam,North Carolina,2018,552,5031,36
+Thiamethoxam,North Carolina,2019,4073,6115,32
+Thiamethoxam,North Dakota,2013,40163,48699,0
+Thiamethoxam,North Dakota,2014,83721,91011,0
+Thiamethoxam,North Dakota,2015,3039,7955,17
+Thiamethoxam,North Dakota,2016,3420,4290,17
+Thiamethoxam,North Dakota,2017,6602,12277,16
+Thiamethoxam,North Dakota,2018,4501,12436,16
+Thiamethoxam,North Dakota,2019,3380,7481,24
+Thiamethoxam,Ohio,2013,42193,42664,0
+Thiamethoxam,Ohio,2014,42239,44187,0
+Thiamethoxam,Ohio,2015,148,6640,25
+Thiamethoxam,Ohio,2016,107,1954,25
+Thiamethoxam,Ohio,2017,77,5360,28
+Thiamethoxam,Ohio,2018,537,4287,26
+Thiamethoxam,Ohio,2019,329,2972,30
+Thiamethoxam,Oklahoma,2013,8907,11475,1
+Thiamethoxam,Oklahoma,2014,5528,11465,2
+Thiamethoxam,Oklahoma,2015,283,2408,47
+Thiamethoxam,Oklahoma,2016,61,361,37
+Thiamethoxam,Oklahoma,2017,14379,20946,43
+Thiamethoxam,Oklahoma,2018,5078,7937,47
+Thiamethoxam,Oklahoma,2019,1504,2320,40
+Thiamethoxam,Oregon,2013,7379,9114,1
+Thiamethoxam,Oregon,2014,10167,11892,0
+Thiamethoxam,Oregon,2015,50,507,2
+Thiamethoxam,Oregon,2016,58,223,8
+Thiamethoxam,Oregon,2017,59,930,21
+Thiamethoxam,Oregon,2018,107,1259,20
+Thiamethoxam,Oregon,2019,371,859,5
+Thiamethoxam,Pennsylvania,2013,11076,12944,7
+Thiamethoxam,Pennsylvania,2014,9398,11584,0
+Thiamethoxam,Pennsylvania,2015,279,704,21
+Thiamethoxam,Pennsylvania,2016,815,2306,14
+Thiamethoxam,Pennsylvania,2017,1764,2285,0
+Thiamethoxam,Pennsylvania,2018,1266,1312,0
+Thiamethoxam,Pennsylvania,2019,429,690,6
+Thiamethoxam,Rhode Island,2013,49,47,0
+Thiamethoxam,Rhode Island,2014,49,49,0
+Thiamethoxam,Rhode Island,2015,2,2,0
+Thiamethoxam,Rhode Island,2016,1,1,0
+Thiamethoxam,Rhode Island,2017,7,14,0
+Thiamethoxam,Rhode Island,2018,5,5,0
+Thiamethoxam,Rhode Island,2019,6,6,0
+Thiamethoxam,South Carolina,2013,9162,9231,0
+Thiamethoxam,South Carolina,2014,8035,8249,0
+Thiamethoxam,South Carolina,2015,1875,2735,13
+Thiamethoxam,South Carolina,2016,2064,5319,21
+Thiamethoxam,South Carolina,2017,798,2110,16
+Thiamethoxam,South Carolina,2018,121,1687,20
+Thiamethoxam,South Carolina,2019,56,2585,16
+Thiamethoxam,South Dakota,2013,37919,45553,1
+Thiamethoxam,South Dakota,2014,69245,73962,0
+Thiamethoxam,South Dakota,2015,8755,16965,17
+Thiamethoxam,South Dakota,2016,120,703,25
+Thiamethoxam,South Dakota,2017,1164,6077,25
+Thiamethoxam,South Dakota,2018,2181,8651,33
+Thiamethoxam,South Dakota,2019,123,3408,39
+Thiamethoxam,Tennessee,2013,22684,27783,0
+Thiamethoxam,Tennessee,2014,14360,17493,0
+Thiamethoxam,Tennessee,2015,4764,5462,25
+Thiamethoxam,Tennessee,2016,6483,35854,30
+Thiamethoxam,Tennessee,2017,8311,13359,17
+Thiamethoxam,Tennessee,2018,15189,23208,19
+Thiamethoxam,Tennessee,2019,4173,6944,37
+Thiamethoxam,Texas,2013,81675,83903,11
+Thiamethoxam,Texas,2014,97400,100069,10
+Thiamethoxam,Texas,2015,15839,46190,96
+Thiamethoxam,Texas,2016,13615,15185,72
+Thiamethoxam,Texas,2017,11578,14091,32
+Thiamethoxam,Texas,2018,8519,10057,60
+Thiamethoxam,Texas,2019,24181,66302,106
+Thiamethoxam,Utah,2013,1254,1254,0
+Thiamethoxam,Utah,2014,953,963,0
+Thiamethoxam,Utah,2015,0,0,0
+Thiamethoxam,Utah,2016,11,10,0
+Thiamethoxam,Utah,2017,2,2,0
+Thiamethoxam,Utah,2018,6,6,0
+Thiamethoxam,Utah,2019,3,3,0
+Thiamethoxam,Vermont,2013,565,549,0
+Thiamethoxam,Vermont,2014,435,437,0
+Thiamethoxam,Vermont,2015,49,49,0
+Thiamethoxam,Vermont,2016,52,52,0
+Thiamethoxam,Vermont,2017,52,56,0
+Thiamethoxam,Vermont,2018,185,185,0
+Thiamethoxam,Virginia,2013,6481,9459,0
+Thiamethoxam,Virginia,2014,7778,8685,0
+Thiamethoxam,Virginia,2015,741,982,0
+Thiamethoxam,Virginia,2016,436,2222,4
+Thiamethoxam,Virginia,2017,1425,1759,9
+Thiamethoxam,Virginia,2018,1332,1413,0
+Thiamethoxam,Virginia,2019,697,1006,6
+Thiamethoxam,Washington,2013,31631,32758,0
+Thiamethoxam,Washington,2014,25697,27320,0
+Thiamethoxam,Washington,2015,5544,7285,0
+Thiamethoxam,Washington,2016,10736,10930,0
+Thiamethoxam,Washington,2017,8520,9166,19
+Thiamethoxam,Washington,2018,7374,9789,1
+Thiamethoxam,Washington,2019,6658,7238,1
+Thiamethoxam,West Virginia,2013,346,609,0
+Thiamethoxam,West Virginia,2014,1113,1107,0
+Thiamethoxam,West Virginia,2015,45,92,13
+Thiamethoxam,West Virginia,2016,62,62,0
+Thiamethoxam,West Virginia,2017,320,381,18
+Thiamethoxam,West Virginia,2018,93,96,0
+Thiamethoxam,Wisconsin,2013,35593,36408,1
+Thiamethoxam,Wisconsin,2014,48844,50285,0
+Thiamethoxam,Wisconsin,2015,2523,15930,7
+Thiamethoxam,Wisconsin,2016,1726,3717,2
+Thiamethoxam,Wisconsin,2017,1276,3219,9
+Thiamethoxam,Wisconsin,2018,4462,9647,1
+Thiamethoxam,Wisconsin,2019,2961,6398,7
+Thiamethoxam,Wyoming,2013,1194,1195,0
+Thiamethoxam,Wyoming,2014,1264,1398,0
+Thiamethoxam,Wyoming,2015,22,18,0
+Thiamethoxam,Wyoming,2016,7,6,0
+Thiamethoxam,Wyoming,2017,2,2,0
+Thiamethoxam,Wyoming,2018,0,0,0
+Thiamethoxam,Wyoming,2019,0,0,0

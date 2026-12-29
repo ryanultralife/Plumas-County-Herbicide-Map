@@ -1,0 +1,294 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Simazine,Alabama,2013,3542,39497,2
+Simazine,Alabama,2014,3810,107058,3
+Simazine,Alabama,2015,475,44314,15
+Simazine,Alabama,2016,6,52428,44
+Simazine,Alabama,2017,925,41960,33
+Simazine,Alabama,2018,0,113149,67
+Simazine,Alabama,2019,0,49878,67
+Simazine,Arizona,2013,818,1497,0
+Simazine,Arizona,2014,1405,2725,0
+Simazine,Arizona,2015,256,1452,0
+Simazine,Arizona,2016,237,237,0
+Simazine,Arizona,2017,198,198,0
+Simazine,Arizona,2018,1941,2011,7
+Simazine,Arizona,2019,0,105,11
+Simazine,Arkansas,2013,0,83563,32
+Simazine,Arkansas,2014,1306,87646,47
+Simazine,Arkansas,2015,89,40578,46
+Simazine,Arkansas,2016,0,54455,51
+Simazine,Arkansas,2017,125,23025,46
+Simazine,Arkansas,2018,167,10872,26
+Simazine,California,2013,289436,289436,0
+Simazine,California,2014,236459,236459,0
+Simazine,California,2015,172262,172262,0
+Simazine,California,2016,153006,153006,0
+Simazine,California,2017,119901,119901,0
+Simazine,California,2018,115195,115195,0
+Simazine,California,2019,95508,95508,0
+Simazine,Colorado,2015,0,30620,22
+Simazine,Colorado,2016,0,62903,22
+Simazine,Colorado,2017,0,32093,22
+Simazine,Colorado,2018,0,37205,21
+Simazine,Connecticut,2013,5417,5196,0
+Simazine,Connecticut,2014,4532,5109,0
+Simazine,Connecticut,2015,1998,3012,0
+Simazine,Connecticut,2016,5807,4583,0
+Simazine,Connecticut,2017,2192,2697,0
+Simazine,Connecticut,2018,4296,4301,0
+Simazine,Connecticut,2019,2735,1872,0
+Simazine,Delaware,2013,21102,28923,1
+Simazine,Delaware,2014,121325,141785,1
+Simazine,Delaware,2015,28346,29891,0
+Simazine,Delaware,2016,59378,60722,1
+Simazine,Delaware,2017,886,8216,2
+Simazine,Delaware,2018,121496,121496,0
+Simazine,Delaware,2019,12262,35681,2
+Simazine,Florida,2013,235771,238336,0
+Simazine,Florida,2014,198907,198907,0
+Simazine,Florida,2015,180025,182198,0
+Simazine,Florida,2016,154479,155346,0
+Simazine,Florida,2017,94579,94619,0
+Simazine,Florida,2018,14248,42482,2
+Simazine,Florida,2019,1317,1504,15
+Simazine,Georgia,2013,28539,83753,5
+Simazine,Georgia,2014,70043,183751,12
+Simazine,Georgia,2015,13281,58498,39
+Simazine,Georgia,2016,30327,152725,119
+Simazine,Georgia,2017,55257,175734,30
+Simazine,Georgia,2018,6974,140275,103
+Simazine,Georgia,2019,0,59170,128
+Simazine,Idaho,2013,780,788,0
+Simazine,Idaho,2014,1228,1233,0
+Simazine,Idaho,2015,272,272,0
+Simazine,Idaho,2016,0,3,7
+Simazine,Illinois,2013,1214149,1368837,0
+Simazine,Illinois,2014,960796,1062046,32
+Simazine,Illinois,2015,782762,1201674,27
+Simazine,Illinois,2016,1042558,1323437,32
+Simazine,Illinois,2017,529985,849996,32
+Simazine,Illinois,2018,711822,937934,35
+Simazine,Illinois,2019,669486,799654,18
+Simazine,Indiana,2013,676112,761597,0
+Simazine,Indiana,2014,557124,588430,10
+Simazine,Indiana,2015,530921,614787,0
+Simazine,Indiana,2016,571399,594376,0
+Simazine,Indiana,2017,328094,493020,12
+Simazine,Indiana,2018,425895,437263,9
+Simazine,Indiana,2019,57899,327198,57
+Simazine,Iowa,2013,14231,699363,9
+Simazine,Iowa,2014,0,926774,99
+Simazine,Iowa,2015,0,423141,99
+Simazine,Iowa,2016,0,570594,99
+Simazine,Iowa,2017,13518,311824,89
+Simazine,Iowa,2018,10610,306105,78
+Simazine,Iowa,2019,0,770393,99
+Simazine,Kansas,2013,0,10100,14
+Simazine,Kansas,2014,0,263257,39
+Simazine,Kansas,2015,0,169899,105
+Simazine,Kansas,2016,0,369089,105
+Simazine,Kansas,2017,0,292990,105
+Simazine,Kansas,2018,0,212713,105
+Simazine,Kentucky,2013,23355,63987,0
+Simazine,Kentucky,2014,59439,125283,0
+Simazine,Kentucky,2015,18095,118367,28
+Simazine,Kentucky,2016,155425,200084,13
+Simazine,Kentucky,2017,17140,28484,12
+Simazine,Kentucky,2018,91126,126862,36
+Simazine,Kentucky,2019,52632,118586,65
+Simazine,Louisiana,2013,0,55822,33
+Simazine,Louisiana,2014,0,44121,33
+Simazine,Louisiana,2015,0,41717,33
+Simazine,Louisiana,2016,0,37092,33
+Simazine,Louisiana,2017,0,15117,33
+Simazine,Maine,2013,2679,4818,0
+Simazine,Maine,2014,1844,4379,0
+Simazine,Maine,2015,1354,3118,0
+Simazine,Maine,2016,4578,5170,0
+Simazine,Maine,2017,1977,3040,0
+Simazine,Maine,2018,3276,5137,0
+Simazine,Maine,2019,1454,2150,5
+Simazine,Maryland,2013,128884,142455,0
+Simazine,Maryland,2014,319497,395106,0
+Simazine,Maryland,2015,59778,60293,0
+Simazine,Maryland,2016,113726,144434,4
+Simazine,Maryland,2017,161934,189977,0
+Simazine,Maryland,2018,221773,221773,0
+Simazine,Maryland,2019,130586,286230,16
+Simazine,Massachusetts,2013,3516,4029,0
+Simazine,Massachusetts,2014,2711,3523,0
+Simazine,Massachusetts,2015,1685,3058,0
+Simazine,Massachusetts,2016,5835,5321,0
+Simazine,Massachusetts,2017,2682,3471,0
+Simazine,Massachusetts,2018,4263,4272,0
+Simazine,Massachusetts,2019,1670,1142,0
+Simazine,Michigan,2013,38571,101552,3
+Simazine,Michigan,2014,101828,281997,7
+Simazine,Michigan,2015,12129,149447,22
+Simazine,Michigan,2016,9229,67220,28
+Simazine,Michigan,2017,25246,90114,21
+Simazine,Michigan,2018,36177,91371,5
+Simazine,Michigan,2019,34772,87201,41
+Simazine,Minnesota,2013,2339,473154,15
+Simazine,Minnesota,2014,0,578321,76
+Simazine,Minnesota,2015,1111,300972,41
+Simazine,Minnesota,2016,6,294006,73
+Simazine,Minnesota,2017,0,251855,74
+Simazine,Minnesota,2018,0,486366,76
+Simazine,Minnesota,2019,15,452773,73
+Simazine,Mississippi,2013,223,76442,58
+Simazine,Mississippi,2014,698,67682,58
+Simazine,Mississippi,2015,83,65927,61
+Simazine,Mississippi,2016,0,54711,72
+Simazine,Mississippi,2017,0,18316,72
+Simazine,Mississippi,2018,0,2704,14
+Simazine,Mississippi,2019,0,868,14
+Simazine,Missouri,2013,162610,447198,24
+Simazine,Missouri,2014,325146,671128,56
+Simazine,Missouri,2015,65428,194984,52
+Simazine,Missouri,2016,263450,308525,30
+Simazine,Missouri,2017,123024,290884,40
+Simazine,Missouri,2018,92455,191025,52
+Simazine,Missouri,2019,52311,402557,89
+Simazine,Nebraska,2013,0,342802,29
+Simazine,Nebraska,2014,0,275975,29
+Simazine,Nebraska,2015,0,350164,66
+Simazine,Nebraska,2016,0,481985,66
+Simazine,Nebraska,2017,0,289794,66
+Simazine,Nebraska,2018,0,177485,66
+Simazine,Nebraska,2019,0,310260,29
+Simazine,Nevada,2013,4,4,0
+Simazine,Nevada,2014,10,10,0
+Simazine,Nevada,2015,13,13,0
+Simazine,Nevada,2016,9,9,0
+Simazine,Nevada,2017,2,2,0
+Simazine,Nevada,2018,0,0,0
+Simazine,New Hampshire,2013,2467,2238,0
+Simazine,New Hampshire,2014,1707,1971,0
+Simazine,New Hampshire,2015,995,1528,0
+Simazine,New Hampshire,2016,3082,2476,0
+Simazine,New Hampshire,2017,1254,1506,0
+Simazine,New Hampshire,2018,2231,2234,0
+Simazine,New Hampshire,2019,1181,808,0
+Simazine,New Jersey,2013,859,3953,0
+Simazine,New Jersey,2014,5043,6003,0
+Simazine,New Jersey,2015,9085,10559,0
+Simazine,New Jersey,2016,5661,9928,0
+Simazine,New Jersey,2017,4557,7178,0
+Simazine,New Jersey,2018,5310,5316,0
+Simazine,New Jersey,2019,8320,8320,0
+Simazine,New Mexico,2013,0,59350,17
+Simazine,New Mexico,2015,0,2568,9
+Simazine,New Mexico,2016,0,4260,9
+Simazine,New Mexico,2017,0,2190,9
+Simazine,New Mexico,2018,0,2624,7
+Simazine,New York,2013,40776,180536,18
+Simazine,New York,2014,69490,183116,6
+Simazine,New York,2015,911,74974,45
+Simazine,New York,2016,8357,110864,23
+Simazine,New York,2017,18588,71778,34
+Simazine,New York,2018,11036,146618,32
+Simazine,New York,2019,57,58902,53
+Simazine,North Carolina,2013,10932,106525,7
+Simazine,North Carolina,2014,8901,291233,30
+Simazine,North Carolina,2015,73681,144349,7
+Simazine,North Carolina,2016,25677,73265,54
+Simazine,North Carolina,2017,3684,235690,9
+Simazine,North Carolina,2018,9569,44395,78
+Simazine,North Carolina,2019,3581,68469,72
+Simazine,Ohio,2013,60884,212428,20
+Simazine,Ohio,2014,130654,235645,11
+Simazine,Ohio,2015,157177,264492,31
+Simazine,Ohio,2016,115948,153145,18
+Simazine,Ohio,2017,182018,242504,17
+Simazine,Ohio,2018,260167,454286,47
+Simazine,Ohio,2019,137835,198700,28
+Simazine,Oklahoma,2013,14480,38928,43
+Simazine,Oklahoma,2014,0,17800,23
+Simazine,Oklahoma,2015,0,11346,65
+Simazine,Oklahoma,2016,0,24782,65
+Simazine,Oklahoma,2017,25134,171364,62
+Simazine,Oklahoma,2018,0,13117,54
+Simazine,Oregon,2013,35013,40125,0
+Simazine,Oregon,2014,31061,35008,0
+Simazine,Oregon,2015,30138,31946,0
+Simazine,Oregon,2016,6255,6531,0
+Simazine,Oregon,2017,18180,18627,0
+Simazine,Oregon,2018,19212,19696,2
+Simazine,Oregon,2019,49996,51519,2
+Simazine,Pennsylvania,2013,128145,199439,11
+Simazine,Pennsylvania,2014,60078,249814,6
+Simazine,Pennsylvania,2015,113710,231524,7
+Simazine,Pennsylvania,2016,70223,150563,18
+Simazine,Pennsylvania,2017,44435,92045,8
+Simazine,Pennsylvania,2018,74938,150687,13
+Simazine,Pennsylvania,2019,44462,101660,46
+Simazine,Rhode Island,2013,313,376,0
+Simazine,Rhode Island,2014,207,316,0
+Simazine,Rhode Island,2015,127,268,0
+Simazine,Rhode Island,2016,399,364,0
+Simazine,Rhode Island,2017,164,220,0
+Simazine,Rhode Island,2018,276,276,0
+Simazine,Rhode Island,2019,127,87,0
+Simazine,South Carolina,2013,15350,53467,1
+Simazine,South Carolina,2014,21984,117162,0
+Simazine,South Carolina,2015,28288,60678,2
+Simazine,South Carolina,2016,16706,57827,22
+Simazine,South Carolina,2017,1176,60777,3
+Simazine,South Carolina,2018,27098,126182,22
+Simazine,South Carolina,2019,1136,65078,31
+Simazine,South Dakota,2013,0,198647,19
+Simazine,South Dakota,2014,0,160470,19
+Simazine,South Dakota,2015,0,97395,19
+Simazine,South Dakota,2016,0,84715,19
+Simazine,South Dakota,2017,0,75249,19
+Simazine,South Dakota,2018,0,78737,19
+Simazine,South Dakota,2019,0,129433,19
+Simazine,Tennessee,2013,393,75866,33
+Simazine,Tennessee,2014,3661,116719,18
+Simazine,Tennessee,2015,6532,107852,36
+Simazine,Tennessee,2016,21,71574,51
+Simazine,Tennessee,2017,487,24414,34
+Simazine,Tennessee,2018,0,37994,80
+Simazine,Tennessee,2019,0,129238,95
+Simazine,Texas,2013,32015,189381,160
+Simazine,Texas,2014,2885,2885,0
+Simazine,Texas,2015,3805,44137,49
+Simazine,Texas,2016,0,74277,49
+Simazine,Texas,2017,0,28525,49
+Simazine,Texas,2018,0,31609,44
+Simazine,Vermont,2013,16593,12098,0
+Simazine,Vermont,2014,12193,12393,0
+Simazine,Vermont,2015,5643,6797,0
+Simazine,Vermont,2016,15153,9684,0
+Simazine,Vermont,2017,5087,5427,0
+Simazine,Vermont,2018,17071,17077,0
+Simazine,Vermont,2019,9215,6306,0
+Simazine,Virginia,2013,182973,249878,0
+Simazine,Virginia,2014,218014,225784,0
+Simazine,Virginia,2015,227423,287471,0
+Simazine,Virginia,2016,178549,182536,8
+Simazine,Virginia,2017,265259,330521,8
+Simazine,Virginia,2018,154422,300735,26
+Simazine,Virginia,2019,168743,177900,25
+Simazine,Washington,2013,71197,71351,0
+Simazine,Washington,2014,88732,88811,0
+Simazine,Washington,2015,30657,30713,4
+Simazine,Washington,2016,3928,5228,9
+Simazine,Washington,2017,634,14956,13
+Simazine,Washington,2018,29945,44639,10
+Simazine,Washington,2019,11365,43622,10
+Simazine,West Virginia,2013,13950,13950,0
+Simazine,West Virginia,2014,20329,20329,0
+Simazine,West Virginia,2015,19419,19419,0
+Simazine,West Virginia,2016,8847,10529,0
+Simazine,West Virginia,2017,30317,35541,0
+Simazine,West Virginia,2018,19596,22091,2
+Simazine,West Virginia,2019,19882,19882,0
+Simazine,Wisconsin,2013,22045,54610,2
+Simazine,Wisconsin,2014,14213,167565,29
+Simazine,Wisconsin,2015,42729,101474,2
+Simazine,Wisconsin,2016,71839,125078,23
+Simazine,Wisconsin,2017,1533,118023,32
+Simazine,Wisconsin,2018,3544,98386,20
+Simazine,Wisconsin,2019,13347,59703,65

@@ -1,0 +1,298 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Clethodim,Alameda,2020,4,56.4
+Clethodim,Alameda,2021,11,16.5
+Clethodim,Alameda,2022,16,22.3
+Clethodim,Alameda,2023,15,42.6
+Clethodim,Amador,2020,5,28.9
+Clethodim,Amador,2021,1,1.3
+Clethodim,Amador,2022,11,45.9
+Clethodim,Amador,2023,9,57.2
+Clethodim,Amador,2024,14,46.3
+Clethodim,Amador,2025,10,38.7
+Clethodim,Butte,2020,240,1274
+Clethodim,Butte,2021,689,3157
+Clethodim,Butte,2022,840,3234
+Clethodim,Butte,2023,750,3350
+Clethodim,Butte,2024,965,4116
+Clethodim,Butte,2025,1125,4679
+Clethodim,Calaveras,2020,5,4.4
+Clethodim,Calaveras,2021,10,24.2
+Clethodim,Calaveras,2022,7,12.7
+Clethodim,Calaveras,2023,4,8.1
+Clethodim,Calaveras,2024,6,9.9
+Clethodim,Calaveras,2025,11,168
+Clethodim,Colusa,2020,353,3424
+Clethodim,Colusa,2021,496,3855
+Clethodim,Colusa,2022,579,4113
+Clethodim,Colusa,2023,565,4578
+Clethodim,Colusa,2024,674,6431
+Clethodim,Colusa,2025,719,6604
+Clethodim,Contra Costa,2020,21,158
+Clethodim,Contra Costa,2021,20,55.8
+Clethodim,Contra Costa,2022,97,187
+Clethodim,Contra Costa,2023,62,456
+Clethodim,Contra Costa,2024,108,1082
+Clethodim,Contra Costa,2025,107,515
+Clethodim,El Dorado,2020,3,6.5
+Clethodim,El Dorado,2021,6,7.4
+Clethodim,El Dorado,2022,4,1.6
+Clethodim,El Dorado,2023,2,0.5
+Clethodim,El Dorado,2025,5,4.2
+Clethodim,Fresno,2020,1403,9386
+Clethodim,Fresno,2021,2501,14277
+Clethodim,Fresno,2022,2598,14655
+Clethodim,Fresno,2023,3170,18706
+Clethodim,Fresno,2024,3839,17502
+Clethodim,Fresno,2025,4058,21358
+Clethodim,Glenn,2020,629,4402
+Clethodim,Glenn,2021,895,5885
+Clethodim,Glenn,2022,831,5717
+Clethodim,Glenn,2023,889,6186
+Clethodim,Glenn,2024,1397,7274
+Clethodim,Glenn,2025,1519,8750
+Clethodim,Imperial,2020,2227,29560
+Clethodim,Imperial,2021,2149,28171
+Clethodim,Imperial,2022,2187,27145
+Clethodim,Imperial,2023,2396,28743
+Clethodim,Imperial,2024,2140,30569
+Clethodim,Imperial,2025,2276,30199
+Clethodim,Inyo,2020,2,5.5
+Clethodim,Inyo,2023,4,27.6
+Clethodim,Inyo,2024,2,32.0
+Clethodim,Kern,2020,1586,11906
+Clethodim,Kern,2021,2703,17831
+Clethodim,Kern,2022,3146,21261
+Clethodim,Kern,2023,3560,24742
+Clethodim,Kern,2024,4185,28659
+Clethodim,Kern,2025,5185,35850
+Clethodim,Kings,2020,567,7721
+Clethodim,Kings,2021,1055,9294
+Clethodim,Kings,2022,1185,8481
+Clethodim,Kings,2023,1248,10362
+Clethodim,Kings,2024,1070,9675
+Clethodim,Kings,2025,1186,11201
+Clethodim,Lake,2020,35,26.6
+Clethodim,Lake,2021,28,24.4
+Clethodim,Lake,2022,45,28.0
+Clethodim,Lake,2023,54,35.4
+Clethodim,Lake,2024,53,47.8
+Clethodim,Lake,2025,49,44.6
+Clethodim,Lassen,2020,14,181
+Clethodim,Lassen,2021,21,292
+Clethodim,Lassen,2022,16,216
+Clethodim,Lassen,2023,31,447
+Clethodim,Lassen,2024,49,582
+Clethodim,Lassen,2025,29,310
+Clethodim,Los Angeles,2020,53,27.8
+Clethodim,Los Angeles,2021,71,299
+Clethodim,Los Angeles,2022,65,330
+Clethodim,Los Angeles,2023,67,139
+Clethodim,Los Angeles,2024,69,147
+Clethodim,Los Angeles,2025,75,310
+Clethodim,Madera,2020,698,4746
+Clethodim,Madera,2021,1695,10891
+Clethodim,Madera,2022,2081,12678
+Clethodim,Madera,2023,1904,9285
+Clethodim,Madera,2024,2550,13870
+Clethodim,Madera,2025,2934,15349
+Clethodim,Marin,2021,6,3.1
+Clethodim,Marin,2023,1,0.2
+Clethodim,Marin,2024,1,0.3
+Clethodim,Mendocino,2020,1,7.3
+Clethodim,Mendocino,2021,1,7.3
+Clethodim,Mendocino,2022,3,18.8
+Clethodim,Mendocino,2023,2,12.1
+Clethodim,Mendocino,2024,5,20.8
+Clethodim,Mendocino,2025,2,13.0
+Clethodim,Merced,2020,1554,11329
+Clethodim,Merced,2021,2380,15869
+Clethodim,Merced,2022,2895,18401
+Clethodim,Merced,2023,2742,19251
+Clethodim,Merced,2024,3201,21095
+Clethodim,Merced,2025,3399,24785
+Clethodim,Modoc,2020,28,392
+Clethodim,Modoc,2021,13,240
+Clethodim,Modoc,2022,15,286
+Clethodim,Modoc,2023,28,314
+Clethodim,Modoc,2024,53,830
+Clethodim,Modoc,2025,46,606
+Clethodim,Mono,2020,1,2.5
+Clethodim,Mono,2021,1,9.9
+Clethodim,Mono,2022,1,6.0
+Clethodim,Mono,2023,7,51.8
+Clethodim,Mono,2024,6,30.6
+Clethodim,Monterey,2020,144,170
+Clethodim,Monterey,2021,46,102
+Clethodim,Monterey,2022,29,107
+Clethodim,Monterey,2023,26,127
+Clethodim,Monterey,2024,39,120
+Clethodim,Monterey,2025,33,102
+Clethodim,Napa,2020,5,20.3
+Clethodim,Napa,2021,5,12.6
+Clethodim,Napa,2023,1,6.7
+Clethodim,Napa,2024,2,1.6
+Clethodim,Napa,2025,1,0.3
+Clethodim,Nevada,2020,2,5.9
+Clethodim,Nevada,2021,3,9.5
+Clethodim,Nevada,2022,5,13.4
+Clethodim,Nevada,2023,3,7.9
+Clethodim,Nevada,2024,5,10.5
+Clethodim,Nevada,2025,2,3.1
+Clethodim,Orange,2020,88,337
+Clethodim,Orange,2021,89,253
+Clethodim,Orange,2022,92,182
+Clethodim,Orange,2023,93,162
+Clethodim,Orange,2024,102,202
+Clethodim,Orange,2025,105,383
+Clethodim,Placer,2020,35,218
+Clethodim,Placer,2021,60,296
+Clethodim,Placer,2022,74,342
+Clethodim,Placer,2023,52,194
+Clethodim,Placer,2024,41,480
+Clethodim,Placer,2025,47,439
+Clethodim,Plumas,2020,4,147
+Clethodim,Plumas,2021,6,223
+Clethodim,Plumas,2022,1,33.0
+Clethodim,Plumas,2025,1,31.4
+Clethodim,Riverside,2020,724,4783
+Clethodim,Riverside,2021,854,6148
+Clethodim,Riverside,2022,663,5447
+Clethodim,Riverside,2023,683,5138
+Clethodim,Riverside,2024,1102,8466
+Clethodim,Riverside,2025,908,5739
+Clethodim,Sacramento,2020,259,1297
+Clethodim,Sacramento,2021,354,2488
+Clethodim,Sacramento,2022,566,2871
+Clethodim,Sacramento,2023,576,2718
+Clethodim,Sacramento,2024,563,3624
+Clethodim,Sacramento,2025,711,3916
+Clethodim,San Benito,2020,10,28.2
+Clethodim,San Benito,2021,39,131
+Clethodim,San Benito,2022,12,36.9
+Clethodim,San Benito,2023,26,90.5
+Clethodim,San Benito,2024,23,57.0
+Clethodim,San Benito,2025,33,38.0
+Clethodim,San Bernardino,2020,16,23.4
+Clethodim,San Bernardino,2021,22,163
+Clethodim,San Bernardino,2022,24,91.0
+Clethodim,San Bernardino,2023,30,229
+Clethodim,San Bernardino,2024,38,327
+Clethodim,San Bernardino,2025,29,417
+Clethodim,San Diego,2020,46,43.0
+Clethodim,San Diego,2021,54,17.2
+Clethodim,San Diego,2022,55,14.3
+Clethodim,San Diego,2023,51,24.9
+Clethodim,San Diego,2024,36,13.0
+Clethodim,San Diego,2025,63,32.0
+Clethodim,San Francisco,2020,2,0.4
+Clethodim,San Francisco,2021,2,0.2
+Clethodim,San Francisco,2022,1,0.1
+Clethodim,San Francisco,2024,1,0.1
+Clethodim,San Francisco,2025,3,0.8
+Clethodim,San Joaquin,2020,1916,11795
+Clethodim,San Joaquin,2021,3015,13992
+Clethodim,San Joaquin,2022,3061,14078
+Clethodim,San Joaquin,2023,3536,17538
+Clethodim,San Joaquin,2024,4122,18868
+Clethodim,San Joaquin,2025,4989,22007
+Clethodim,San Luis Obispo,2020,42,352
+Clethodim,San Luis Obispo,2021,48,152
+Clethodim,San Luis Obispo,2022,42,279
+Clethodim,San Luis Obispo,2023,74,207
+Clethodim,San Luis Obispo,2024,41,36.2
+Clethodim,San Luis Obispo,2025,46,375
+Clethodim,San Mateo,2020,2,0.0
+Clethodim,San Mateo,2021,3,0.1
+Clethodim,San Mateo,2022,2,0.1
+Clethodim,San Mateo,2023,2,0.1
+Clethodim,San Mateo,2024,1,0.1
+Clethodim,San Mateo,2025,3,1.8
+Clethodim,Santa Barbara,2020,30,248
+Clethodim,Santa Barbara,2021,55,257
+Clethodim,Santa Barbara,2022,54,236
+Clethodim,Santa Barbara,2023,27,124
+Clethodim,Santa Barbara,2024,57,112
+Clethodim,Santa Barbara,2025,43,77.4
+Clethodim,Santa Clara,2020,7,27.3
+Clethodim,Santa Clara,2021,11,21.8
+Clethodim,Santa Clara,2022,5,11.5
+Clethodim,Santa Clara,2023,20,53.3
+Clethodim,Santa Clara,2024,9,9.8
+Clethodim,Santa Clara,2025,15,54.4
+Clethodim,Santa Cruz,2020,59,135
+Clethodim,Santa Cruz,2021,42,81.3
+Clethodim,Santa Cruz,2022,51,86.3
+Clethodim,Santa Cruz,2023,53,53.6
+Clethodim,Santa Cruz,2024,74,66.9
+Clethodim,Santa Cruz,2025,74,101
+Clethodim,Shasta,2020,24,265
+Clethodim,Shasta,2021,16,85.8
+Clethodim,Shasta,2022,9,81.4
+Clethodim,Shasta,2023,26,199
+Clethodim,Shasta,2024,81,354
+Clethodim,Shasta,2025,64,372
+Clethodim,Sierra,2020,4,61.3
+Clethodim,Sierra,2021,1,11.9
+Clethodim,Sierra,2022,9,142
+Clethodim,Sierra,2024,1,5.9
+Clethodim,Siskiyou,2020,31,419
+Clethodim,Siskiyou,2021,27,274
+Clethodim,Siskiyou,2022,33,319
+Clethodim,Siskiyou,2023,43,338
+Clethodim,Siskiyou,2024,58,723
+Clethodim,Siskiyou,2025,59,624
+Clethodim,Solano,2020,401,3442
+Clethodim,Solano,2021,490,3420
+Clethodim,Solano,2022,500,3809
+Clethodim,Solano,2023,502,4926
+Clethodim,Solano,2024,667,7297
+Clethodim,Solano,2025,645,6010
+Clethodim,Sonoma,2020,16,24.2
+Clethodim,Sonoma,2021,6,6.3
+Clethodim,Sonoma,2022,15,18.1
+Clethodim,Sonoma,2023,7,5.1
+Clethodim,Sonoma,2024,2,2.4
+Clethodim,Sonoma,2025,4,1.2
+Clethodim,Stanislaus,2020,1110,5772
+Clethodim,Stanislaus,2021,2681,13162
+Clethodim,Stanislaus,2022,2859,13149
+Clethodim,Stanislaus,2023,2820,12902
+Clethodim,Stanislaus,2024,3524,17056
+Clethodim,Stanislaus,2025,4399,20878
+Clethodim,Sutter,2020,325,2397
+Clethodim,Sutter,2021,518,2805
+Clethodim,Sutter,2022,718,3718
+Clethodim,Sutter,2023,683,3418
+Clethodim,Sutter,2024,768,5247
+Clethodim,Sutter,2025,822,5394
+Clethodim,Tehama,2020,187,1128
+Clethodim,Tehama,2021,391,1876
+Clethodim,Tehama,2022,618,2055
+Clethodim,Tehama,2023,636,2115
+Clethodim,Tehama,2024,1499,2530
+Clethodim,Tehama,2025,1731,3484
+Clethodim,Tulare,2020,1498,9362
+Clethodim,Tulare,2021,2105,11844
+Clethodim,Tulare,2022,2197,11900
+Clethodim,Tulare,2023,2244,12672
+Clethodim,Tulare,2024,2387,13154
+Clethodim,Tulare,2025,2405,11939
+Clethodim,Tuolumne,2021,5,61.3
+Clethodim,Ventura,2020,51,51.4
+Clethodim,Ventura,2021,52,56.6
+Clethodim,Ventura,2022,62,90.3
+Clethodim,Ventura,2023,56,87.1
+Clethodim,Ventura,2024,79,90.8
+Clethodim,Ventura,2025,107,155
+Clethodim,Yolo,2020,553,5924
+Clethodim,Yolo,2021,644,5437
+Clethodim,Yolo,2022,688,5935
+Clethodim,Yolo,2023,758,7401
+Clethodim,Yolo,2024,926,9128
+Clethodim,Yolo,2025,1183,10579
+Clethodim,Yuba,2020,130,509
+Clethodim,Yuba,2021,125,443
+Clethodim,Yuba,2022,239,971
+Clethodim,Yuba,2023,223,801
+Clethodim,Yuba,2024,258,1257
+Clethodim,Yuba,2025,345,1628

@@ -1,0 +1,285 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Clethodim,Alabama,2013,15271,16020,14
+Clethodim,Alabama,2014,3550,4852,21
+Clethodim,Alabama,2015,8450,17366,11
+Clethodim,Alabama,2016,16428,26112,15
+Clethodim,Alabama,2017,13076,16138,34
+Clethodim,Alabama,2018,840,9008,36
+Clethodim,Arizona,2013,1627,1894,0
+Clethodim,Arizona,2014,1038,6259,0
+Clethodim,Arizona,2015,1205,37436,0
+Clethodim,Arizona,2016,688,10948,0
+Clethodim,Arizona,2017,7000,7337,0
+Clethodim,Arizona,2018,2080,4596,0
+Clethodim,Arkansas,2013,43591,55038,7
+Clethodim,Arkansas,2014,46690,56695,21
+Clethodim,Arkansas,2015,24829,32623,19
+Clethodim,Arkansas,2016,73956,91838,3
+Clethodim,Arkansas,2017,46080,60594,21
+Clethodim,Arkansas,2018,65310,93215,14
+Clethodim,California,2013,53914,53914,0
+Clethodim,California,2014,63090,63090,0
+Clethodim,California,2015,65125,65125,0
+Clethodim,California,2016,69363,69363,0
+Clethodim,California,2017,80538,80538,0
+Clethodim,California,2018,80303,80303,0
+Clethodim,Colorado,2013,5396,15243,5
+Clethodim,Colorado,2014,7693,18500,5
+Clethodim,Colorado,2015,11340,37061,9
+Clethodim,Colorado,2016,4744,26427,11
+Clethodim,Colorado,2017,7621,31809,13
+Clethodim,Colorado,2018,6344,17527,16
+Clethodim,Connecticut,2013,169,169,0
+Clethodim,Connecticut,2014,67,89,0
+Clethodim,Connecticut,2015,23,34,0
+Clethodim,Connecticut,2016,21,53,0
+Clethodim,Connecticut,2017,46,66,0
+Clethodim,Connecticut,2018,0,11,8
+Clethodim,Delaware,2013,25,450,0
+Clethodim,Delaware,2014,154,2000,1
+Clethodim,Delaware,2015,4,937,2
+Clethodim,Delaware,2016,1942,4164,1
+Clethodim,Delaware,2017,728,1132,0
+Clethodim,Delaware,2018,263,1901,2
+Clethodim,Florida,2013,4649,5377,1
+Clethodim,Florida,2014,6357,8105,0
+Clethodim,Florida,2015,8616,9115,10
+Clethodim,Florida,2016,6191,8819,2
+Clethodim,Florida,2017,1646,5732,8
+Clethodim,Florida,2018,3472,13927,23
+Clethodim,Georgia,2013,16420,20684,7
+Clethodim,Georgia,2014,24073,28164,6
+Clethodim,Georgia,2015,23773,29961,2
+Clethodim,Georgia,2016,5566,15384,29
+Clethodim,Georgia,2017,6430,15033,66
+Clethodim,Georgia,2018,29173,32058,12
+Clethodim,Idaho,2013,9333,15713,4
+Clethodim,Idaho,2014,8952,22655,5
+Clethodim,Idaho,2015,6157,10566,3
+Clethodim,Idaho,2016,13267,15891,5
+Clethodim,Idaho,2017,15901,23457,0
+Clethodim,Idaho,2018,21520,28405,4
+Clethodim,Illinois,2013,51604,91981,0
+Clethodim,Illinois,2014,94516,100583,0
+Clethodim,Illinois,2015,60153,77479,0
+Clethodim,Illinois,2016,81900,89403,0
+Clethodim,Illinois,2017,81315,109345,0
+Clethodim,Illinois,2018,217863,223018,0
+Clethodim,Indiana,2013,18191,28890,1
+Clethodim,Indiana,2014,79050,80711,0
+Clethodim,Indiana,2015,72030,79414,0
+Clethodim,Indiana,2016,30918,37547,1
+Clethodim,Indiana,2017,31712,35799,0
+Clethodim,Indiana,2018,117911,119752,0
+Clethodim,Iowa,2013,119007,131721,0
+Clethodim,Iowa,2014,124213,128736,0
+Clethodim,Iowa,2015,115948,119368,0
+Clethodim,Iowa,2016,123960,136446,11
+Clethodim,Iowa,2017,126678,161695,11
+Clethodim,Iowa,2018,169229,171146,0
+Clethodim,Kansas,2013,31112,59040,0
+Clethodim,Kansas,2014,30105,50427,3
+Clethodim,Kansas,2015,57484,95460,14
+Clethodim,Kansas,2016,36636,99673,11
+Clethodim,Kansas,2017,88268,105374,0
+Clethodim,Kansas,2018,82796,86313,0
+Clethodim,Kentucky,2013,3911,13011,0
+Clethodim,Kentucky,2014,4385,15128,2
+Clethodim,Kentucky,2015,2331,13142,3
+Clethodim,Kentucky,2016,26562,28075,2
+Clethodim,Kentucky,2017,10605,14808,66
+Clethodim,Kentucky,2018,26501,29618,19
+Clethodim,Louisiana,2013,5972,8238,16
+Clethodim,Louisiana,2014,2600,33464,12
+Clethodim,Louisiana,2015,24988,47296,22
+Clethodim,Louisiana,2016,19447,21567,17
+Clethodim,Louisiana,2017,16105,20509,17
+Clethodim,Louisiana,2018,48749,52480,15
+Clethodim,Maine,2015,0,323,15
+Clethodim,Maine,2016,25,65,6
+Clethodim,Maryland,2013,702,1532,0
+Clethodim,Maryland,2014,4266,8777,10
+Clethodim,Maryland,2015,77,2217,9
+Clethodim,Maryland,2016,18,2884,9
+Clethodim,Maryland,2017,307,1268,7
+Clethodim,Maryland,2018,6120,6120,0
+Clethodim,Massachusetts,2013,292,292,0
+Clethodim,Massachusetts,2014,2,143,1
+Clethodim,Massachusetts,2015,40,211,0
+Clethodim,Massachusetts,2016,23,71,0
+Clethodim,Massachusetts,2017,73,103,0
+Clethodim,Massachusetts,2018,4,21,9
+Clethodim,Michigan,2013,16889,29667,1
+Clethodim,Michigan,2014,10182,18868,1
+Clethodim,Michigan,2015,4858,22266,1
+Clethodim,Michigan,2016,7217,15035,2
+Clethodim,Michigan,2017,14511,19204,2
+Clethodim,Michigan,2018,21312,35392,2
+Clethodim,Minnesota,2013,83238,112346,0
+Clethodim,Minnesota,2014,77794,87205,0
+Clethodim,Minnesota,2015,72574,75635,0
+Clethodim,Minnesota,2016,114706,128946,0
+Clethodim,Minnesota,2017,108140,123442,0
+Clethodim,Minnesota,2018,123496,131003,0
+Clethodim,Mississippi,2013,4375,17973,29
+Clethodim,Mississippi,2014,53910,86481,45
+Clethodim,Mississippi,2015,36138,41896,23
+Clethodim,Mississippi,2016,25573,35724,18
+Clethodim,Mississippi,2017,6213,36418,54
+Clethodim,Mississippi,2018,4027,65937,34
+Clethodim,Missouri,2013,13960,30417,7
+Clethodim,Missouri,2014,24289,32938,35
+Clethodim,Missouri,2015,11851,21088,22
+Clethodim,Missouri,2016,68494,83011,25
+Clethodim,Missouri,2017,75472,81713,9
+Clethodim,Missouri,2018,93660,97415,1
+Clethodim,Montana,2013,5355,36553,12
+Clethodim,Montana,2014,13300,34422,6
+Clethodim,Montana,2015,21833,27629,13
+Clethodim,Montana,2016,27573,34169,6
+Clethodim,Montana,2017,40388,70786,6
+Clethodim,Montana,2018,43325,60772,6
+Clethodim,Nebraska,2013,40835,62485,4
+Clethodim,Nebraska,2014,106654,114767,0
+Clethodim,Nebraska,2015,78591,92911,3
+Clethodim,Nebraska,2016,78957,88746,3
+Clethodim,Nebraska,2017,93919,126837,15
+Clethodim,Nebraska,2018,141286,174043,13
+Clethodim,Nevada,2013,2613,2977,2
+Clethodim,Nevada,2014,4330,4330,0
+Clethodim,Nevada,2015,2394,2533,3
+Clethodim,Nevada,2016,1497,5870,7
+Clethodim,Nevada,2017,5455,5455,0
+Clethodim,Nevada,2018,4593,4593,0
+Clethodim,New Hampshire,2013,37,37,0
+Clethodim,New Hampshire,2014,0,0,0
+Clethodim,New Hampshire,2015,7,7,0
+Clethodim,New Hampshire,2016,8,18,0
+Clethodim,New Hampshire,2017,9,18,0
+Clethodim,New Hampshire,2018,5,5,0
+Clethodim,New Jersey,2013,525,620,0
+Clethodim,New Jersey,2014,95,132,1
+Clethodim,New Jersey,2015,157,166,0
+Clethodim,New Jersey,2016,1883,1942,1
+Clethodim,New Jersey,2017,47,86,1
+Clethodim,New Jersey,2018,1434,1353,1
+Clethodim,New Mexico,2013,3609,4726,1
+Clethodim,New Mexico,2014,5387,8197,2
+Clethodim,New Mexico,2015,1496,2928,3
+Clethodim,New Mexico,2016,3912,5541,2
+Clethodim,New Mexico,2017,4500,4334,0
+Clethodim,New Mexico,2018,4101,4109,0
+Clethodim,New York,2013,3818,4443,0
+Clethodim,New York,2014,13584,16125,0
+Clethodim,New York,2015,1286,3099,0
+Clethodim,New York,2016,4743,5949,0
+Clethodim,New York,2017,145,442,4
+Clethodim,New York,2018,10546,12769,3
+Clethodim,North Carolina,2013,5118,10248,0
+Clethodim,North Carolina,2014,9718,11612,0
+Clethodim,North Carolina,2015,32380,42727,19
+Clethodim,North Carolina,2016,14830,24571,10
+Clethodim,North Carolina,2017,11281,13893,2
+Clethodim,North Carolina,2018,14114,28235,30
+Clethodim,North Dakota,2013,157558,169711,0
+Clethodim,North Dakota,2014,175046,188114,0
+Clethodim,North Dakota,2015,190222,196193,0
+Clethodim,North Dakota,2016,320515,329448,0
+Clethodim,North Dakota,2017,279131,329579,0
+Clethodim,North Dakota,2018,333309,378550,0
+Clethodim,Ohio,2013,41083,56430,1
+Clethodim,Ohio,2014,37954,40215,11
+Clethodim,Ohio,2015,38232,40603,0
+Clethodim,Ohio,2016,41524,50751,1
+Clethodim,Ohio,2017,31784,42236,26
+Clethodim,Ohio,2018,113173,116047,11
+Clethodim,Oklahoma,2013,6022,11504,13
+Clethodim,Oklahoma,2014,1912,5385,25
+Clethodim,Oklahoma,2015,7262,20923,28
+Clethodim,Oklahoma,2016,10476,23336,5
+Clethodim,Oklahoma,2017,16858,50862,19
+Clethodim,Oklahoma,2018,9014,18521,31
+Clethodim,Oregon,2013,14820,35391,0
+Clethodim,Oregon,2014,7045,12889,0
+Clethodim,Oregon,2015,2814,6710,0
+Clethodim,Oregon,2016,11089,15782,1
+Clethodim,Oregon,2017,9698,12664,0
+Clethodim,Oregon,2018,9607,12316,0
+Clethodim,Pennsylvania,2013,5097,12934,7
+Clethodim,Pennsylvania,2014,390,820,8
+Clethodim,Pennsylvania,2015,1071,4010,0
+Clethodim,Pennsylvania,2016,4114,10785,17
+Clethodim,Pennsylvania,2017,3588,13443,17
+Clethodim,Pennsylvania,2018,1458,7311,8
+Clethodim,Rhode Island,2013,20,20,0
+Clethodim,Rhode Island,2014,12,12,0
+Clethodim,Rhode Island,2015,2,2,0
+Clethodim,Rhode Island,2016,4,6,0
+Clethodim,Rhode Island,2017,9,11,0
+Clethodim,Rhode Island,2018,1,1,0
+Clethodim,South Carolina,2013,7522,11302,1
+Clethodim,South Carolina,2014,5134,7537,0
+Clethodim,South Carolina,2015,3906,8305,7
+Clethodim,South Carolina,2016,2768,8199,14
+Clethodim,South Carolina,2017,348,4637,14
+Clethodim,South Carolina,2018,3473,5501,16
+Clethodim,South Dakota,2013,46932,68940,2
+Clethodim,South Dakota,2014,66251,74384,1
+Clethodim,South Dakota,2015,85152,89211,1
+Clethodim,South Dakota,2016,75760,87979,1
+Clethodim,South Dakota,2017,53520,85214,1
+Clethodim,South Dakota,2018,109033,114386,0
+Clethodim,Tennessee,2013,2103,6279,28
+Clethodim,Tennessee,2014,366,5875,47
+Clethodim,Tennessee,2015,4340,15156,6
+Clethodim,Tennessee,2016,26260,43424,6
+Clethodim,Tennessee,2017,15858,31893,46
+Clethodim,Tennessee,2018,13314,29257,45
+Clethodim,Texas,2013,13601,23622,29
+Clethodim,Texas,2014,18847,30110,41
+Clethodim,Texas,2015,10222,23614,54
+Clethodim,Texas,2016,14504,23441,26
+Clethodim,Texas,2017,7699,74957,56
+Clethodim,Texas,2018,15225,40008,50
+Clethodim,Utah,2013,8315,8954,0
+Clethodim,Utah,2014,12981,20416,1
+Clethodim,Utah,2015,735,899,5
+Clethodim,Utah,2016,8695,9115,5
+Clethodim,Utah,2017,4425,7200,1
+Clethodim,Utah,2018,17945,19191,5
+Clethodim,Vermont,2013,44,44,0
+Clethodim,Vermont,2014,0,18,0
+Clethodim,Vermont,2015,2,11,0
+Clethodim,Vermont,2016,7,16,0
+Clethodim,Vermont,2017,8,15,0
+Clethodim,Vermont,2018,70,70,0
+Clethodim,Virginia,2013,1888,5217,9
+Clethodim,Virginia,2014,4719,8681,37
+Clethodim,Virginia,2015,40299,47653,32
+Clethodim,Virginia,2016,1768,5253,43
+Clethodim,Virginia,2017,92,1462,63
+Clethodim,Virginia,2018,6514,7263,20
+Clethodim,Washington,2013,11812,22907,0
+Clethodim,Washington,2014,12442,21567,2
+Clethodim,Washington,2015,14627,16553,0
+Clethodim,Washington,2016,9261,10546,0
+Clethodim,Washington,2017,26530,32612,0
+Clethodim,Washington,2018,32667,35183,0
+Clethodim,West Virginia,2013,86,86,0
+Clethodim,West Virginia,2014,146,145,0
+Clethodim,West Virginia,2015,179,179,0
+Clethodim,West Virginia,2016,105,317,5
+Clethodim,West Virginia,2017,332,365,0
+Clethodim,West Virginia,2018,370,370,0
+Clethodim,Wisconsin,2013,16703,20326,0
+Clethodim,Wisconsin,2014,16675,20896,0
+Clethodim,Wisconsin,2015,14014,18577,0
+Clethodim,Wisconsin,2016,30187,45783,1
+Clethodim,Wisconsin,2017,24879,26459,1
+Clethodim,Wisconsin,2018,29029,43049,2
+Clethodim,Wyoming,2013,956,4334,6
+Clethodim,Wyoming,2014,157,5170,8
+Clethodim,Wyoming,2015,768,2299,9
+Clethodim,Wyoming,2016,2297,3956,7
+Clethodim,Wyoming,2017,10264,20896,4
+Clethodim,Wyoming,2018,10460,24851,8

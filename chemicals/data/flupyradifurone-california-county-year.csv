@@ -1,0 +1,264 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Flupyradifurone,Alameda,2020,4,0.8
+Flupyradifurone,Alameda,2021,12,1.5
+Flupyradifurone,Alameda,2022,11,0.2
+Flupyradifurone,Alameda,2023,17,1.1
+Flupyradifurone,Alpine,2020,1,12.8
+Flupyradifurone,Butte,2020,21,23.2
+Flupyradifurone,Butte,2021,9,10.4
+Flupyradifurone,Butte,2022,7,22.8
+Flupyradifurone,Butte,2023,16,45.9
+Flupyradifurone,Butte,2024,8,3.8
+Flupyradifurone,Butte,2025,23,25.4
+Flupyradifurone,Colusa,2020,238,992
+Flupyradifurone,Colusa,2021,188,854
+Flupyradifurone,Colusa,2022,57,499
+Flupyradifurone,Colusa,2023,105,742
+Flupyradifurone,Colusa,2024,141,675
+Flupyradifurone,Colusa,2025,134,653
+Flupyradifurone,Contra Costa,2020,227,905
+Flupyradifurone,Contra Costa,2021,196,852
+Flupyradifurone,Contra Costa,2022,162,590
+Flupyradifurone,Contra Costa,2023,132,531
+Flupyradifurone,Contra Costa,2024,138,507
+Flupyradifurone,Contra Costa,2025,120,427
+Flupyradifurone,El Dorado,2020,3,0.0
+Flupyradifurone,El Dorado,2021,1,0.1
+Flupyradifurone,El Dorado,2024,3,0.4
+Flupyradifurone,El Dorado,2025,6,3.1
+Flupyradifurone,Fresno,2020,1034,7074
+Flupyradifurone,Fresno,2021,815,6815
+Flupyradifurone,Fresno,2022,915,8148
+Flupyradifurone,Fresno,2023,1123,8582
+Flupyradifurone,Fresno,2024,1143,7090
+Flupyradifurone,Fresno,2025,1224,7064
+Flupyradifurone,Glenn,2020,36,221
+Flupyradifurone,Glenn,2021,14,103
+Flupyradifurone,Glenn,2022,11,67.5
+Flupyradifurone,Glenn,2023,42,251
+Flupyradifurone,Glenn,2024,21,109
+Flupyradifurone,Glenn,2025,19,84.3
+Flupyradifurone,Humboldt,2020,146,19.3
+Flupyradifurone,Humboldt,2021,163,26.2
+Flupyradifurone,Humboldt,2022,84,17.8
+Flupyradifurone,Humboldt,2023,82,18.7
+Flupyradifurone,Humboldt,2024,20,8.1
+Flupyradifurone,Imperial,2020,2095,13866
+Flupyradifurone,Imperial,2021,1431,8914
+Flupyradifurone,Imperial,2022,1662,9920
+Flupyradifurone,Imperial,2023,2051,13319
+Flupyradifurone,Imperial,2024,1686,10401
+Flupyradifurone,Imperial,2025,903,5043
+Flupyradifurone,Inyo,2020,1,20.0
+Flupyradifurone,Kern,2020,454,2848
+Flupyradifurone,Kern,2021,353,2636
+Flupyradifurone,Kern,2022,453,3096
+Flupyradifurone,Kern,2023,618,5156
+Flupyradifurone,Kern,2024,792,6017
+Flupyradifurone,Kern,2025,668,4394
+Flupyradifurone,Kings,2020,246,3988
+Flupyradifurone,Kings,2021,259,6731
+Flupyradifurone,Kings,2022,363,8035
+Flupyradifurone,Kings,2023,255,4815
+Flupyradifurone,Kings,2024,490,15051
+Flupyradifurone,Kings,2025,290,7603
+Flupyradifurone,Lake,2022,1,4.5
+Flupyradifurone,Lake,2024,2,8.6
+Flupyradifurone,Lake,2025,1,2.2
+Flupyradifurone,Lassen,2020,20,117
+Flupyradifurone,Lassen,2021,1,2.2
+Flupyradifurone,Lassen,2023,1,3.6
+Flupyradifurone,Lassen,2024,1,8.3
+Flupyradifurone,Los Angeles,2020,51,8.8
+Flupyradifurone,Los Angeles,2021,52,10.3
+Flupyradifurone,Los Angeles,2022,57,10.6
+Flupyradifurone,Los Angeles,2023,62,15.4
+Flupyradifurone,Los Angeles,2024,93,46.0
+Flupyradifurone,Los Angeles,2025,119,61.6
+Flupyradifurone,Madera,2020,83,530
+Flupyradifurone,Madera,2021,45,260
+Flupyradifurone,Madera,2022,44,254
+Flupyradifurone,Madera,2023,111,731
+Flupyradifurone,Madera,2024,143,924
+Flupyradifurone,Madera,2025,99,758
+Flupyradifurone,Marin,2020,8,1.0
+Flupyradifurone,Marin,2021,11,4.1
+Flupyradifurone,Marin,2022,10,2.4
+Flupyradifurone,Marin,2023,10,4.6
+Flupyradifurone,Marin,2024,11,12.9
+Flupyradifurone,Marin,2025,16,16.9
+Flupyradifurone,Mendocino,2023,7,17.7
+Flupyradifurone,Mendocino,2024,3,12.0
+Flupyradifurone,Mendocino,2025,5,5.0
+Flupyradifurone,Merced,2020,450,2368
+Flupyradifurone,Merced,2021,409,2285
+Flupyradifurone,Merced,2022,385,2236
+Flupyradifurone,Merced,2023,317,1893
+Flupyradifurone,Merced,2024,298,1964
+Flupyradifurone,Merced,2025,160,1061
+Flupyradifurone,Modoc,2020,137,968
+Flupyradifurone,Modoc,2021,50,525
+Flupyradifurone,Modoc,2022,72,430
+Flupyradifurone,Modoc,2023,17,144
+Flupyradifurone,Modoc,2024,16,139
+Flupyradifurone,Modoc,2025,1,4.6
+Flupyradifurone,Mono,2020,4,39.5
+Flupyradifurone,Mono,2023,4,20.2
+Flupyradifurone,Monterey,2020,8428,13905
+Flupyradifurone,Monterey,2021,7781,12328
+Flupyradifurone,Monterey,2022,6880,11561
+Flupyradifurone,Monterey,2023,8676,14254
+Flupyradifurone,Monterey,2024,9547,16067
+Flupyradifurone,Monterey,2025,8679,14260
+Flupyradifurone,Napa,2020,20,47.2
+Flupyradifurone,Napa,2021,15,48.9
+Flupyradifurone,Napa,2022,95,327
+Flupyradifurone,Napa,2023,183,661
+Flupyradifurone,Napa,2024,258,933
+Flupyradifurone,Napa,2025,275,639
+Flupyradifurone,Orange,2020,35,36.3
+Flupyradifurone,Orange,2021,34,27.1
+Flupyradifurone,Orange,2022,32,32.1
+Flupyradifurone,Orange,2023,37,34.1
+Flupyradifurone,Orange,2024,56,44.1
+Flupyradifurone,Orange,2025,67,51.4
+Flupyradifurone,Placer,2021,8,1.3
+Flupyradifurone,Placer,2022,3,0.1
+Flupyradifurone,Placer,2023,8,0.4
+Flupyradifurone,Placer,2024,33,15.0
+Flupyradifurone,Placer,2025,29,10.1
+Flupyradifurone,Riverside,2020,892,3844
+Flupyradifurone,Riverside,2021,1073,4034
+Flupyradifurone,Riverside,2022,1504,6368
+Flupyradifurone,Riverside,2023,1482,6429
+Flupyradifurone,Riverside,2024,1064,5305
+Flupyradifurone,Riverside,2025,746,3709
+Flupyradifurone,Sacramento,2020,55,168
+Flupyradifurone,Sacramento,2021,49,151
+Flupyradifurone,Sacramento,2022,33,82.9
+Flupyradifurone,Sacramento,2023,39,74.0
+Flupyradifurone,Sacramento,2024,42,74.3
+Flupyradifurone,Sacramento,2025,53,106
+Flupyradifurone,San Benito,2020,322,439
+Flupyradifurone,San Benito,2021,491,548
+Flupyradifurone,San Benito,2022,342,402
+Flupyradifurone,San Benito,2023,260,276
+Flupyradifurone,San Benito,2024,370,454
+Flupyradifurone,San Benito,2025,328,348
+Flupyradifurone,San Bernardino,2020,16,82.4
+Flupyradifurone,San Bernardino,2021,16,76.9
+Flupyradifurone,San Bernardino,2022,23,129
+Flupyradifurone,San Bernardino,2023,32,239
+Flupyradifurone,San Bernardino,2024,33,61.1
+Flupyradifurone,San Bernardino,2025,1,0.4
+Flupyradifurone,San Diego,2020,582,409
+Flupyradifurone,San Diego,2021,657,293
+Flupyradifurone,San Diego,2022,710,386
+Flupyradifurone,San Diego,2023,655,259
+Flupyradifurone,San Diego,2024,833,438
+Flupyradifurone,San Diego,2025,1063,677
+Flupyradifurone,San Francisco,2020,12,0.3
+Flupyradifurone,San Francisco,2021,17,0.9
+Flupyradifurone,San Francisco,2022,7,0.6
+Flupyradifurone,San Francisco,2023,12,0.9
+Flupyradifurone,San Francisco,2024,14,0.7
+Flupyradifurone,San Francisco,2025,14,0.9
+Flupyradifurone,San Joaquin,2020,125,508
+Flupyradifurone,San Joaquin,2021,220,1010
+Flupyradifurone,San Joaquin,2022,214,713
+Flupyradifurone,San Joaquin,2023,185,860
+Flupyradifurone,San Joaquin,2024,237,1048
+Flupyradifurone,San Joaquin,2025,219,740
+Flupyradifurone,San Luis Obispo,2020,578,1388
+Flupyradifurone,San Luis Obispo,2021,444,1112
+Flupyradifurone,San Luis Obispo,2022,532,1290
+Flupyradifurone,San Luis Obispo,2023,582,1039
+Flupyradifurone,San Luis Obispo,2024,612,1327
+Flupyradifurone,San Luis Obispo,2025,585,1342
+Flupyradifurone,San Mateo,2020,32,37.5
+Flupyradifurone,San Mateo,2021,55,47.2
+Flupyradifurone,San Mateo,2022,27,31.2
+Flupyradifurone,San Mateo,2023,38,28.1
+Flupyradifurone,San Mateo,2024,57,38.5
+Flupyradifurone,San Mateo,2025,67,44.2
+Flupyradifurone,Santa Barbara,2020,1313,3160
+Flupyradifurone,Santa Barbara,2021,1417,3530
+Flupyradifurone,Santa Barbara,2022,1126,3578
+Flupyradifurone,Santa Barbara,2023,843,2561
+Flupyradifurone,Santa Barbara,2024,1197,3277
+Flupyradifurone,Santa Barbara,2025,1108,3084
+Flupyradifurone,Santa Clara,2020,149,237
+Flupyradifurone,Santa Clara,2021,192,323
+Flupyradifurone,Santa Clara,2022,242,290
+Flupyradifurone,Santa Clara,2023,187,151
+Flupyradifurone,Santa Clara,2024,359,312
+Flupyradifurone,Santa Clara,2025,330,320
+Flupyradifurone,Santa Cruz,2020,276,440
+Flupyradifurone,Santa Cruz,2021,283,510
+Flupyradifurone,Santa Cruz,2022,409,593
+Flupyradifurone,Santa Cruz,2023,317,450
+Flupyradifurone,Santa Cruz,2024,509,706
+Flupyradifurone,Santa Cruz,2025,471,747
+Flupyradifurone,Shasta,2021,3,5.2
+Flupyradifurone,Shasta,2022,3,9.7
+Flupyradifurone,Shasta,2023,1,11.8
+Flupyradifurone,Shasta,2024,7,19.0
+Flupyradifurone,Shasta,2025,3,24.1
+Flupyradifurone,Siskiyou,2020,33,189
+Flupyradifurone,Siskiyou,2021,9,33.3
+Flupyradifurone,Siskiyou,2022,25,156
+Flupyradifurone,Siskiyou,2023,3,507
+Flupyradifurone,Siskiyou,2024,8,1.3
+Flupyradifurone,Siskiyou,2025,3,0.3
+Flupyradifurone,Solano,2020,59,142
+Flupyradifurone,Solano,2021,88,184
+Flupyradifurone,Solano,2022,116,183
+Flupyradifurone,Solano,2023,88,50.1
+Flupyradifurone,Solano,2024,148,245
+Flupyradifurone,Solano,2025,125,229
+Flupyradifurone,Sonoma,2020,54,148
+Flupyradifurone,Sonoma,2021,104,232
+Flupyradifurone,Sonoma,2022,266,831
+Flupyradifurone,Sonoma,2023,381,980
+Flupyradifurone,Sonoma,2024,432,912
+Flupyradifurone,Sonoma,2025,502,815
+Flupyradifurone,Stanislaus,2020,65,331
+Flupyradifurone,Stanislaus,2021,91,438
+Flupyradifurone,Stanislaus,2022,44,229
+Flupyradifurone,Stanislaus,2023,45,136
+Flupyradifurone,Stanislaus,2024,48,144
+Flupyradifurone,Stanislaus,2025,28,75.8
+Flupyradifurone,Sutter,2020,12,17.4
+Flupyradifurone,Sutter,2021,19,42.4
+Flupyradifurone,Sutter,2022,20,26.4
+Flupyradifurone,Sutter,2023,22,41.9
+Flupyradifurone,Sutter,2024,19,87.7
+Flupyradifurone,Sutter,2025,50,260
+Flupyradifurone,Tehama,2020,9,19.9
+Flupyradifurone,Tehama,2021,5,9.2
+Flupyradifurone,Tehama,2022,4,5.2
+Flupyradifurone,Tehama,2023,6,12.0
+Flupyradifurone,Tehama,2024,4,12.4
+Flupyradifurone,Tehama,2025,9,24.3
+Flupyradifurone,Tulare,2020,971,3070
+Flupyradifurone,Tulare,2021,926,3509
+Flupyradifurone,Tulare,2022,1099,3687
+Flupyradifurone,Tulare,2023,1546,5144
+Flupyradifurone,Tulare,2024,2341,7501
+Flupyradifurone,Tulare,2025,2404,7394
+Flupyradifurone,Ventura,2020,775,1758
+Flupyradifurone,Ventura,2021,955,2286
+Flupyradifurone,Ventura,2022,957,2762
+Flupyradifurone,Ventura,2023,721,2143
+Flupyradifurone,Ventura,2024,844,2330
+Flupyradifurone,Ventura,2025,887,2631
+Flupyradifurone,Yolo,2020,45,189
+Flupyradifurone,Yolo,2021,53,142
+Flupyradifurone,Yolo,2022,77,219
+Flupyradifurone,Yolo,2023,58,244
+Flupyradifurone,Yolo,2024,90,302
+Flupyradifurone,Yolo,2025,95,337
+Flupyradifurone,Yuba,2020,6,15.1
+Flupyradifurone,Yuba,2022,3,29.0
+Flupyradifurone,Yuba,2023,1,24.1
+Flupyradifurone,Yuba,2024,1,24.1

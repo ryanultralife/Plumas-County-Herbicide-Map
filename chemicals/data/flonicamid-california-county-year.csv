@@ -1,0 +1,203 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Flonicamid,Alameda,2020,20,1.0
+Flonicamid,Alameda,2021,17,0.2
+Flonicamid,Alameda,2022,22,0.3
+Flonicamid,Alameda,2023,18,0.1
+Flonicamid,Butte,2020,1,0.9
+Flonicamid,Butte,2021,5,4.8
+Flonicamid,Butte,2022,7,15.1
+Flonicamid,Butte,2023,1,0.2
+Flonicamid,Butte,2024,3,2.6
+Flonicamid,Butte,2025,6,11.7
+Flonicamid,Colusa,2020,16,38.4
+Flonicamid,Colusa,2021,16,29.7
+Flonicamid,Colusa,2022,2,16.7
+Flonicamid,Colusa,2023,6,28.9
+Flonicamid,Colusa,2024,5,18.9
+Flonicamid,Colusa,2025,14,44.0
+Flonicamid,Contra Costa,2020,3,3.0
+Flonicamid,Contra Costa,2021,16,6.3
+Flonicamid,Contra Costa,2022,30,28.0
+Flonicamid,Contra Costa,2023,10,6.0
+Flonicamid,Contra Costa,2024,7,5.2
+Flonicamid,Contra Costa,2025,10,6.7
+Flonicamid,El Dorado,2023,7,6.2
+Flonicamid,El Dorado,2024,11,6.8
+Flonicamid,El Dorado,2025,7,5.0
+Flonicamid,Fresno,2020,763,4319
+Flonicamid,Fresno,2021,436,2384
+Flonicamid,Fresno,2022,549,3387
+Flonicamid,Fresno,2023,1045,6072
+Flonicamid,Fresno,2024,1168,6826
+Flonicamid,Fresno,2025,1095,5262
+Flonicamid,Glenn,2020,21,56.5
+Flonicamid,Glenn,2021,8,8.9
+Flonicamid,Glenn,2022,5,17.5
+Flonicamid,Glenn,2023,7,13.1
+Flonicamid,Glenn,2024,12,20.8
+Flonicamid,Glenn,2025,2,9.2
+Flonicamid,Imperial,2020,1112,3881
+Flonicamid,Imperial,2021,1130,4541
+Flonicamid,Imperial,2022,769,3223
+Flonicamid,Imperial,2023,1038,4571
+Flonicamid,Imperial,2024,816,3767
+Flonicamid,Imperial,2025,739,3074
+Flonicamid,Kern,2020,195,1409
+Flonicamid,Kern,2021,40,235
+Flonicamid,Kern,2022,162,707
+Flonicamid,Kern,2023,501,2818
+Flonicamid,Kern,2024,639,4094
+Flonicamid,Kern,2025,657,2810
+Flonicamid,Kings,2020,973,15246
+Flonicamid,Kings,2021,588,9819
+Flonicamid,Kings,2022,657,10558
+Flonicamid,Kings,2023,546,8457
+Flonicamid,Kings,2024,1072,18777
+Flonicamid,Kings,2025,738,13547
+Flonicamid,Lassen,2020,2,5.3
+Flonicamid,Los Angeles,2020,2,0.0
+Flonicamid,Los Angeles,2021,3,0.6
+Flonicamid,Los Angeles,2022,1,0.1
+Flonicamid,Los Angeles,2023,2,0.1
+Flonicamid,Los Angeles,2024,3,0.2
+Flonicamid,Los Angeles,2025,27,25.8
+Flonicamid,Madera,2020,5,21.4
+Flonicamid,Madera,2021,2,2.2
+Flonicamid,Madera,2022,9,16.1
+Flonicamid,Madera,2023,12,78.6
+Flonicamid,Madera,2024,14,35.2
+Flonicamid,Madera,2025,64,332
+Flonicamid,Merced,2020,735,2864
+Flonicamid,Merced,2021,599,2140
+Flonicamid,Merced,2022,624,2326
+Flonicamid,Merced,2023,579,2137
+Flonicamid,Merced,2024,448,1953
+Flonicamid,Merced,2025,543,1940
+Flonicamid,Monterey,2020,3501,3317
+Flonicamid,Monterey,2021,3995,3387
+Flonicamid,Monterey,2022,4366,4054
+Flonicamid,Monterey,2023,6463,5353
+Flonicamid,Monterey,2024,8693,7096
+Flonicamid,Monterey,2025,11908,8663
+Flonicamid,Napa,2023,1,0.0
+Flonicamid,Napa,2025,1,0.0
+Flonicamid,Orange,2020,6,15.5
+Flonicamid,Orange,2022,12,9.1
+Flonicamid,Orange,2023,15,13.3
+Flonicamid,Orange,2024,1,0.8
+Flonicamid,Orange,2025,5,2.3
+Flonicamid,Placer,2021,1,0.0
+Flonicamid,Riverside,2020,145,245
+Flonicamid,Riverside,2021,337,1016
+Flonicamid,Riverside,2022,244,442
+Flonicamid,Riverside,2023,211,314
+Flonicamid,Riverside,2024,354,914
+Flonicamid,Riverside,2025,560,1402
+Flonicamid,Sacramento,2020,36,47.4
+Flonicamid,Sacramento,2021,8,14.5
+Flonicamid,Sacramento,2022,3,1.8
+Flonicamid,Sacramento,2023,4,0.0
+Flonicamid,Sacramento,2024,11,7.4
+Flonicamid,Sacramento,2025,7,2.2
+Flonicamid,San Benito,2020,555,294
+Flonicamid,San Benito,2021,543,240
+Flonicamid,San Benito,2022,361,173
+Flonicamid,San Benito,2023,316,186
+Flonicamid,San Benito,2024,445,265
+Flonicamid,San Benito,2025,441,264
+Flonicamid,San Bernardino,2020,12,0.8
+Flonicamid,San Bernardino,2021,6,0.7
+Flonicamid,San Bernardino,2022,10,0.5
+Flonicamid,San Bernardino,2023,1,0.1
+Flonicamid,San Bernardino,2024,14,2.3
+Flonicamid,San Bernardino,2025,10,1.8
+Flonicamid,San Diego,2020,745,266
+Flonicamid,San Diego,2021,618,270
+Flonicamid,San Diego,2022,775,265
+Flonicamid,San Diego,2023,822,304
+Flonicamid,San Diego,2024,855,278
+Flonicamid,San Diego,2025,696,315
+Flonicamid,San Joaquin,2020,81,307
+Flonicamid,San Joaquin,2021,78,322
+Flonicamid,San Joaquin,2022,222,254
+Flonicamid,San Joaquin,2023,121,189
+Flonicamid,San Joaquin,2024,171,266
+Flonicamid,San Joaquin,2025,158,200
+Flonicamid,San Luis Obispo,2020,582,1050
+Flonicamid,San Luis Obispo,2021,464,836
+Flonicamid,San Luis Obispo,2022,350,724
+Flonicamid,San Luis Obispo,2023,365,701
+Flonicamid,San Luis Obispo,2024,401,649
+Flonicamid,San Luis Obispo,2025,510,796
+Flonicamid,San Mateo,2020,61,22.4
+Flonicamid,San Mateo,2021,33,6.4
+Flonicamid,San Mateo,2022,15,8.5
+Flonicamid,San Mateo,2023,8,1.3
+Flonicamid,San Mateo,2024,20,7.0
+Flonicamid,San Mateo,2025,41,12.4
+Flonicamid,Santa Barbara,2020,945,1900
+Flonicamid,Santa Barbara,2021,856,1705
+Flonicamid,Santa Barbara,2022,1041,2039
+Flonicamid,Santa Barbara,2023,905,1660
+Flonicamid,Santa Barbara,2024,988,1778
+Flonicamid,Santa Barbara,2025,930,1546
+Flonicamid,Santa Clara,2020,156,115
+Flonicamid,Santa Clara,2021,141,200
+Flonicamid,Santa Clara,2022,145,194
+Flonicamid,Santa Clara,2023,323,371
+Flonicamid,Santa Clara,2024,291,310
+Flonicamid,Santa Clara,2025,363,406
+Flonicamid,Santa Cruz,2020,211,203
+Flonicamid,Santa Cruz,2021,166,189
+Flonicamid,Santa Cruz,2022,198,246
+Flonicamid,Santa Cruz,2023,229,287
+Flonicamid,Santa Cruz,2024,220,278
+Flonicamid,Santa Cruz,2025,206,317
+Flonicamid,Shasta,2020,1,0.0
+Flonicamid,Shasta,2025,1,1.4
+Flonicamid,Siskiyou,2021,1,0.1
+Flonicamid,Solano,2020,22,18.6
+Flonicamid,Solano,2021,22,11.8
+Flonicamid,Solano,2022,21,29.9
+Flonicamid,Solano,2023,15,9.6
+Flonicamid,Solano,2024,7,21.1
+Flonicamid,Solano,2025,18,48.7
+Flonicamid,Sonoma,2020,1,0.1
+Flonicamid,Sonoma,2025,1,0.7
+Flonicamid,Stanislaus,2020,507,239
+Flonicamid,Stanislaus,2021,295,152
+Flonicamid,Stanislaus,2022,537,151
+Flonicamid,Stanislaus,2023,365,118
+Flonicamid,Stanislaus,2024,330,168
+Flonicamid,Stanislaus,2025,392,146
+Flonicamid,Sutter,2020,40,70.0
+Flonicamid,Sutter,2021,43,58.3
+Flonicamid,Sutter,2022,37,64.6
+Flonicamid,Sutter,2023,25,75.5
+Flonicamid,Sutter,2024,21,43.9
+Flonicamid,Sutter,2025,23,60.0
+Flonicamid,Tehama,2020,11,31.1
+Flonicamid,Tehama,2021,10,35.3
+Flonicamid,Tehama,2022,4,18.9
+Flonicamid,Tehama,2023,5,9.3
+Flonicamid,Tehama,2024,3,6.4
+Flonicamid,Tehama,2025,1,0.5
+Flonicamid,Tulare,2020,152,626
+Flonicamid,Tulare,2021,156,529
+Flonicamid,Tulare,2022,229,541
+Flonicamid,Tulare,2023,1466,4193
+Flonicamid,Tulare,2024,1526,4124
+Flonicamid,Tulare,2025,2595,7232
+Flonicamid,Ventura,2020,1625,2391
+Flonicamid,Ventura,2021,1452,2376
+Flonicamid,Ventura,2022,1185,2211
+Flonicamid,Ventura,2023,1124,2084
+Flonicamid,Ventura,2024,1104,2008
+Flonicamid,Ventura,2025,1013,2070
+Flonicamid,Yolo,2020,171,89.1
+Flonicamid,Yolo,2021,126,93.2
+Flonicamid,Yolo,2022,174,134
+Flonicamid,Yolo,2023,160,114
+Flonicamid,Yolo,2024,94,39.8
+Flonicamid,Yolo,2025,95,60.2
+Flonicamid,Yuba,2023,1,5.3

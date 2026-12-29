@@ -1,0 +1,141 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Iprodione,Alabama,2014,0,273,24
+Iprodione,Arizona,2013,12609,12609,0
+Iprodione,Arizona,2014,6246,6246,0
+Iprodione,Arizona,2015,25668,25668,0
+Iprodione,Arizona,2016,4287,4290,0
+Iprodione,Arizona,2017,1691,1691,0
+Iprodione,Arizona,2018,7340,7351,0
+Iprodione,California,2013,241430,241430,0
+Iprodione,California,2014,224541,224541,0
+Iprodione,California,2015,207850,207850,0
+Iprodione,California,2016,283198,283198,0
+Iprodione,California,2017,248129,248129,0
+Iprodione,California,2018,99486,99486,0
+Iprodione,Connecticut,2013,57,308,0
+Iprodione,Connecticut,2014,121,101,0
+Iprodione,Connecticut,2015,183,183,0
+Iprodione,Connecticut,2016,80,80,0
+Iprodione,Delaware,2014,2,2,0
+Iprodione,Delaware,2015,1,1,0
+Iprodione,Delaware,2016,0,0,0
+Iprodione,Florida,2013,18,18,0
+Iprodione,Florida,2014,12,12,0
+Iprodione,Florida,2015,11,11,0
+Iprodione,Florida,2017,974,974,0
+Iprodione,Florida,2018,2395,9485,16
+Iprodione,Georgia,2013,7542,8051,9
+Iprodione,Georgia,2014,5641,6068,19
+Iprodione,Georgia,2015,7938,7938,0
+Iprodione,Georgia,2017,15638,15638,0
+Iprodione,Idaho,2013,30,36,8
+Iprodione,Idaho,2014,6090,6500,3
+Iprodione,Idaho,2015,4322,5637,7
+Iprodione,Idaho,2016,2908,3567,17
+Iprodione,Idaho,2017,0,14813,33
+Iprodione,Indiana,2013,88,88,0
+Iprodione,Indiana,2014,79,79,0
+Iprodione,Indiana,2015,90,90,0
+Iprodione,Indiana,2016,42,42,0
+Iprodione,Indiana,2017,1048,1048,0
+Iprodione,Indiana,2018,21,21,0
+Iprodione,Iowa,2016,9,9,0
+Iprodione,Kentucky,2014,0,30,48
+Iprodione,Maryland,2013,664,664,0
+Iprodione,Maryland,2014,2185,2185,0
+Iprodione,Maryland,2015,276,276,0
+Iprodione,Maryland,2016,160,160,0
+Iprodione,Maryland,2017,12,12,0
+Iprodione,Maryland,2018,15,15,0
+Iprodione,Massachusetts,2013,506,748,0
+Iprodione,Massachusetts,2014,415,395,0
+Iprodione,Massachusetts,2015,353,353,0
+Iprodione,Massachusetts,2016,88,88,0
+Iprodione,Michigan,2013,11534,11607,1
+Iprodione,Michigan,2014,10725,10818,0
+Iprodione,Michigan,2015,9079,9117,0
+Iprodione,Michigan,2016,7486,7490,0
+Iprodione,Michigan,2017,14418,40420,0
+Iprodione,Michigan,2018,13599,13599,0
+Iprodione,Minnesota,2016,460,1473,23
+Iprodione,Montana,2013,0,47,9
+Iprodione,Montana,2014,0,317,21
+Iprodione,Montana,2015,54,54,0
+Iprodione,Nevada,2013,2411,2411,0
+Iprodione,Nevada,2014,1078,1078,0
+Iprodione,Nevada,2015,1038,1038,0
+Iprodione,Nevada,2016,1,1,0
+Iprodione,Nevada,2017,1405,1405,0
+Iprodione,Nevada,2018,15,15,0
+Iprodione,New Hampshire,2013,0,66,9
+Iprodione,New Hampshire,2014,0,13,9
+Iprodione,New Hampshire,2015,0,36,9
+Iprodione,New Hampshire,2016,0,19,9
+Iprodione,New Jersey,2013,502,3031,0
+Iprodione,New Jersey,2014,2624,2755,0
+Iprodione,New Jersey,2015,3305,3305,0
+Iprodione,New Jersey,2016,856,1360,13
+Iprodione,New Mexico,2013,0,0,0
+Iprodione,New Mexico,2014,0,0,0
+Iprodione,New Mexico,2015,3,3,0
+Iprodione,New Mexico,2016,0,0,0
+Iprodione,New Mexico,2018,0,0,0
+Iprodione,New York,2013,21592,22464,0
+Iprodione,New York,2014,19997,21330,0
+Iprodione,New York,2015,8964,13325,10
+Iprodione,New York,2016,7893,7893,0
+Iprodione,New York,2017,873,873,0
+Iprodione,New York,2018,15066,19152,9
+Iprodione,North Carolina,2014,0,37,13
+Iprodione,North Carolina,2017,2807,2807,0
+Iprodione,Ohio,2013,134,299,8
+Iprodione,Ohio,2014,177,387,15
+Iprodione,Ohio,2015,136,259,8
+Iprodione,Ohio,2016,52,88,8
+Iprodione,Ohio,2017,206,302,8
+Iprodione,Ohio,2018,97,148,8
+Iprodione,Oregon,2013,22099,37125,2
+Iprodione,Oregon,2014,9765,12406,2
+Iprodione,Oregon,2015,16017,34352,2
+Iprodione,Oregon,2016,18092,25332,1
+Iprodione,Oregon,2017,6670,17687,3
+Iprodione,Oregon,2018,5941,8676,2
+Iprodione,Pennsylvania,2013,2593,4447,20
+Iprodione,Pennsylvania,2014,3619,8186,7
+Iprodione,Pennsylvania,2015,1279,1525,14
+Iprodione,Pennsylvania,2016,948,1123,27
+Iprodione,Pennsylvania,2017,109,139,22
+Iprodione,Pennsylvania,2018,91,132,21
+Iprodione,Rhode Island,2013,0,21,4
+Iprodione,Rhode Island,2014,6,5,0
+Iprodione,Rhode Island,2015,14,14,0
+Iprodione,Rhode Island,2016,8,8,0
+Iprodione,South Carolina,2013,8,8,0
+Iprodione,South Carolina,2014,6,6,0
+Iprodione,South Carolina,2015,6,6,0
+Iprodione,Tennessee,2014,0,58,59
+Iprodione,Texas,2013,2560,2560,0
+Iprodione,Texas,2014,5831,6294,8
+Iprodione,Utah,2014,11,11,0
+Iprodione,Utah,2015,6,6,0
+Iprodione,Utah,2016,2,2,0
+Iprodione,Vermont,2013,0,15,10
+Iprodione,Vermont,2014,0,3,10
+Iprodione,Vermont,2015,0,7,10
+Iprodione,Vermont,2016,0,4,10
+Iprodione,Virginia,2014,0,45,22
+Iprodione,Virginia,2017,24,24,0
+Iprodione,Washington,2013,12937,14302,2
+Iprodione,Washington,2014,25452,35775,2
+Iprodione,Washington,2015,28102,40388,4
+Iprodione,Washington,2016,32714,44321,0
+Iprodione,Washington,2017,40014,122814,2
+Iprodione,Washington,2018,5629,7499,0
+Iprodione,West Virginia,2014,0,201,50
+Iprodione,Wisconsin,2013,364,364,0
+Iprodione,Wisconsin,2014,452,635,0
+Iprodione,Wisconsin,2015,129,129,0
+Iprodione,Wisconsin,2016,50,50,0
+Iprodione,Wisconsin,2017,301,301,0
+Iprodione,Wisconsin,2018,551,551,0
+Iprodione,Wyoming,2014,0,0,0

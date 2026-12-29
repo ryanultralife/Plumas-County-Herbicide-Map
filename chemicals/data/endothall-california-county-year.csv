@@ -1,0 +1,190 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Endothall,Alameda,2021,2,9.8
+Endothall,Alameda,2022,3,6.6
+Endothall,Alameda,2023,5,7.6
+Endothall,Butte,2020,3,21.2
+Endothall,Butte,2022,1,10.6
+Endothall,Colusa,2020,3,1158
+Endothall,Colusa,2021,5,1448
+Endothall,Colusa,2022,1,27.5
+Endothall,Colusa,2023,3,1553
+Endothall,Colusa,2024,6,5658
+Endothall,Colusa,2025,3,1247
+Endothall,Contra Costa,2020,29,30236
+Endothall,Contra Costa,2021,30,29449
+Endothall,Contra Costa,2022,18,5499
+Endothall,Contra Costa,2023,19,17883
+Endothall,Contra Costa,2024,22,30499
+Endothall,Contra Costa,2025,34,31483
+Endothall,El Dorado,2020,8,159
+Endothall,El Dorado,2021,10,202
+Endothall,El Dorado,2022,11,171
+Endothall,El Dorado,2023,12,125
+Endothall,El Dorado,2024,10,99.8
+Endothall,El Dorado,2025,6,24.4
+Endothall,Fresno,2020,31,27334
+Endothall,Fresno,2021,42,28709
+Endothall,Fresno,2022,31,18688
+Endothall,Fresno,2023,20,9385
+Endothall,Fresno,2024,34,15158
+Endothall,Fresno,2025,45,20118
+Endothall,Glenn,2020,6,18870
+Endothall,Glenn,2021,4,14869
+Endothall,Glenn,2022,1,1771
+Endothall,Glenn,2023,4,22254
+Endothall,Glenn,2024,6,6963
+Endothall,Glenn,2025,6,25062
+Endothall,Kern,2020,46,31289
+Endothall,Kern,2021,50,38192
+Endothall,Kern,2022,52,51593
+Endothall,Kern,2023,38,34277
+Endothall,Kern,2024,35,28512
+Endothall,Kern,2025,33,21078
+Endothall,Lake,2020,13,9198
+Endothall,Lake,2021,7,4564
+Endothall,Lake,2022,6,10226
+Endothall,Lake,2023,6,5754
+Endothall,Lake,2024,14,7928
+Endothall,Lake,2025,15,7156
+Endothall,Los Angeles,2020,8,555
+Endothall,Los Angeles,2021,4,154
+Endothall,Los Angeles,2022,10,1169
+Endothall,Los Angeles,2023,10,1512
+Endothall,Los Angeles,2024,6,631
+Endothall,Los Angeles,2025,11,3209
+Endothall,Madera,2020,2,454
+Endothall,Madera,2021,1,106
+Endothall,Madera,2022,1,635
+Endothall,Madera,2023,5,5676
+Endothall,Madera,2024,11,3981
+Endothall,Madera,2025,16,2888
+Endothall,Marin,2020,1,0.3
+Endothall,Marin,2021,1,2.2
+Endothall,Marin,2022,1,4.2
+Endothall,Marin,2024,1,2.1
+Endothall,Mendocino,2020,1,159
+Endothall,Merced,2020,18,16058
+Endothall,Merced,2021,28,18471
+Endothall,Merced,2022,15,14436
+Endothall,Merced,2023,10,14858
+Endothall,Merced,2024,17,18895
+Endothall,Merced,2025,25,24217
+Endothall,Napa,2021,2,7.9
+Endothall,Napa,2022,2,5.3
+Endothall,Napa,2023,1,1.1
+Endothall,Napa,2024,2,74.0
+Endothall,Nevada,2020,8,2905
+Endothall,Nevada,2021,7,2953
+Endothall,Nevada,2022,11,1342
+Endothall,Nevada,2023,24,743
+Endothall,Nevada,2024,6,844
+Endothall,Nevada,2025,12,1658
+Endothall,Orange,2020,4,96.2
+Endothall,Orange,2021,4,38.0
+Endothall,Orange,2022,1,8.5
+Endothall,Orange,2023,3,16.1
+Endothall,Orange,2025,1,4.2
+Endothall,Placer,2020,4,1077
+Endothall,Placer,2021,5,615
+Endothall,Placer,2022,8,1257
+Endothall,Placer,2023,20,1243
+Endothall,Placer,2024,4,10.0
+Endothall,Placer,2025,16,1662
+Endothall,Plumas,2021,1,31.7
+Endothall,Plumas,2022,1,31.7
+Endothall,Riverside,2020,9,792
+Endothall,Riverside,2021,5,762
+Endothall,Riverside,2022,5,222
+Endothall,Riverside,2023,7,236
+Endothall,Riverside,2024,4,402
+Endothall,Riverside,2025,3,139
+Endothall,Sacramento,2020,9,3086
+Endothall,Sacramento,2021,12,477
+Endothall,Sacramento,2022,14,2990
+Endothall,Sacramento,2023,17,4997
+Endothall,Sacramento,2024,16,3719
+Endothall,Sacramento,2025,37,3886
+Endothall,San Bernardino,2020,3,150
+Endothall,San Bernardino,2021,5,106
+Endothall,San Bernardino,2022,3,80.4
+Endothall,San Bernardino,2023,8,163
+Endothall,San Bernardino,2024,13,402
+Endothall,San Bernardino,2025,8,212
+Endothall,San Diego,2020,7,76.9
+Endothall,San Diego,2021,6,367
+Endothall,San Diego,2022,15,95.4
+Endothall,San Diego,2023,8,56.2
+Endothall,San Diego,2024,7,70.6
+Endothall,San Diego,2025,8,227
+Endothall,San Joaquin,2020,7,6585
+Endothall,San Joaquin,2021,15,11035
+Endothall,San Joaquin,2022,14,12627
+Endothall,San Joaquin,2023,11,2690
+Endothall,San Joaquin,2024,13,4244
+Endothall,San Joaquin,2025,18,6931
+Endothall,San Luis Obispo,2023,1,5.3
+Endothall,San Mateo,2020,1,6.8
+Endothall,San Mateo,2022,4,20.5
+Endothall,San Mateo,2024,5,76.7
+Endothall,San Mateo,2025,6,19.7
+Endothall,Santa Clara,2020,5,58.0
+Endothall,Santa Clara,2021,1,1.5
+Endothall,Santa Clara,2022,2,11.3
+Endothall,Santa Clara,2023,7,185
+Endothall,Santa Clara,2024,10,421
+Endothall,Santa Clara,2025,15,509
+Endothall,Santa Cruz,2020,1,3.0
+Endothall,Santa Cruz,2021,3,9.1
+Endothall,Santa Cruz,2022,1,8.3
+Endothall,Santa Cruz,2023,1,2.2
+Endothall,Santa Cruz,2025,1,73.1
+Endothall,Shasta,2020,1,0.8
+Endothall,Siskiyou,2020,1,34.1
+Endothall,Solano,2020,7,1287
+Endothall,Solano,2021,12,3118
+Endothall,Solano,2022,16,4310
+Endothall,Solano,2023,17,4300
+Endothall,Solano,2024,17,19255
+Endothall,Solano,2025,15,5459
+Endothall,Sonoma,2020,6,133
+Endothall,Sonoma,2021,6,97.6
+Endothall,Sonoma,2022,6,100
+Endothall,Sonoma,2023,5,91.0
+Endothall,Sonoma,2024,6,187
+Endothall,Sonoma,2025,10,106
+Endothall,Stanislaus,2020,18,14907
+Endothall,Stanislaus,2021,25,25620
+Endothall,Stanislaus,2022,26,27652
+Endothall,Stanislaus,2023,25,26843
+Endothall,Stanislaus,2024,39,34044
+Endothall,Sutter,2020,2,994
+Endothall,Sutter,2022,1,1066
+Endothall,Sutter,2023,2,1023
+Endothall,Sutter,2024,1,888
+Endothall,Sutter,2025,3,1146
+Endothall,Tehama,2020,3,508
+Endothall,Tehama,2021,1,317
+Endothall,Tehama,2022,2,286
+Endothall,Tehama,2023,2,275
+Endothall,Tehama,2024,5,2256
+Endothall,Tehama,2025,6,2842
+Endothall,Tulare,2020,1,12.6
+Endothall,Tulare,2021,2,38.1
+Endothall,Tulare,2023,5,2276
+Endothall,Tulare,2024,2,63.5
+Endothall,Tulare,2025,2,63.5
+Endothall,Tuolumne,2023,1,0.2
+Endothall,Tuolumne,2025,2,25.2
+Endothall,Ventura,2020,6,346
+Endothall,Ventura,2021,2,74.9
+Endothall,Ventura,2022,3,272
+Endothall,Ventura,2023,6,814
+Endothall,Ventura,2024,4,346
+Endothall,Ventura,2025,13,2391
+Endothall,Yolo,2020,9,1565
+Endothall,Yolo,2021,4,183
+Endothall,Yolo,2022,6,167
+Endothall,Yolo,2023,11,3787
+Endothall,Yolo,2024,12,13812
+Endothall,Yolo,2025,11,6751
+Endothall,Yuba,2025,3,29.3

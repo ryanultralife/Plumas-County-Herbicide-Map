@@ -1,0 +1,258 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Dicamba,Alameda,2020,81,27.0
+Dicamba,Alameda,2021,71,15.4
+Dicamba,Alameda,2022,94,11.8
+Dicamba,Alameda,2023,6,12.2
+Dicamba,Amador,2020,6,5.5
+Dicamba,Amador,2021,6,0.1
+Dicamba,Amador,2022,6,0.1
+Dicamba,Amador,2024,10,85.0
+Dicamba,Amador,2025,5,494
+Dicamba,Butte,2020,27,95.5
+Dicamba,Butte,2021,30,158
+Dicamba,Butte,2022,28,58.6
+Dicamba,Butte,2023,7,96.5
+Dicamba,Butte,2024,8,96.3
+Dicamba,Butte,2025,3,178
+Dicamba,Calaveras,2020,15,0.6
+Dicamba,Calaveras,2021,15,0.5
+Dicamba,Calaveras,2022,9,0.6
+Dicamba,Colusa,2020,74,1300
+Dicamba,Colusa,2021,31,679
+Dicamba,Colusa,2022,37,660
+Dicamba,Colusa,2023,76,3168
+Dicamba,Colusa,2024,65,3716
+Dicamba,Colusa,2025,49,1079
+Dicamba,Contra Costa,2020,87,116
+Dicamba,Contra Costa,2021,60,816
+Dicamba,Contra Costa,2022,69,60.4
+Dicamba,Contra Costa,2023,4,15.1
+Dicamba,Contra Costa,2024,9,33.3
+Dicamba,Contra Costa,2025,2,15.1
+Dicamba,El Dorado,2024,1,0.4
+Dicamba,Fresno,2020,189,3139
+Dicamba,Fresno,2021,185,2335
+Dicamba,Fresno,2022,259,8271
+Dicamba,Fresno,2023,264,7154
+Dicamba,Fresno,2024,213,7446
+Dicamba,Fresno,2025,173,3840
+Dicamba,Glenn,2020,22,290
+Dicamba,Glenn,2021,21,187
+Dicamba,Glenn,2022,30,393
+Dicamba,Glenn,2023,2,4.2
+Dicamba,Glenn,2024,1,121
+Dicamba,Glenn,2025,17,90.7
+Dicamba,Humboldt,2020,5,18.1
+Dicamba,Humboldt,2021,5,9.2
+Dicamba,Humboldt,2022,8,13.6
+Dicamba,Humboldt,2023,1,15.2
+Dicamba,Humboldt,2024,2,19.5
+Dicamba,Humboldt,2025,2,24.3
+Dicamba,Imperial,2020,240,9730
+Dicamba,Imperial,2021,166,9143
+Dicamba,Imperial,2022,187,7028
+Dicamba,Imperial,2023,254,9844
+Dicamba,Imperial,2024,123,6567
+Dicamba,Imperial,2025,163,8390
+Dicamba,Inyo,2022,1,3.0
+Dicamba,Kern,2020,75,1454
+Dicamba,Kern,2021,91,1647
+Dicamba,Kern,2022,107,2149
+Dicamba,Kern,2023,72,2156
+Dicamba,Kern,2024,124,3136
+Dicamba,Kern,2025,287,4571
+Dicamba,Kings,2020,125,7578
+Dicamba,Kings,2021,102,2199
+Dicamba,Kings,2022,206,2995
+Dicamba,Kings,2023,205,4179
+Dicamba,Kings,2024,175,3421
+Dicamba,Kings,2025,193,4869
+Dicamba,Lake,2020,6,1.7
+Dicamba,Lake,2021,3,8.3
+Dicamba,Lake,2022,2,4.2
+Dicamba,Lake,2023,11,17.4
+Dicamba,Lake,2024,4,15.8
+Dicamba,Lake,2025,4,25.5
+Dicamba,Lassen,2020,18,184
+Dicamba,Lassen,2021,50,375
+Dicamba,Lassen,2022,49,428
+Dicamba,Lassen,2023,25,497
+Dicamba,Lassen,2024,31,394
+Dicamba,Lassen,2025,40,330
+Dicamba,Los Angeles,2020,208,258
+Dicamba,Los Angeles,2021,189,181
+Dicamba,Los Angeles,2022,190,178
+Dicamba,Los Angeles,2023,18,78.8
+Dicamba,Los Angeles,2024,21,158
+Dicamba,Los Angeles,2025,13,113
+Dicamba,Madera,2020,35,256
+Dicamba,Madera,2021,72,643
+Dicamba,Madera,2022,46,413
+Dicamba,Madera,2023,37,251
+Dicamba,Madera,2024,60,702
+Dicamba,Madera,2025,49,614
+Dicamba,Marin,2020,11,0.6
+Dicamba,Marin,2021,13,0.4
+Dicamba,Marin,2022,10,0.9
+Dicamba,Mendocino,2020,2,0.1
+Dicamba,Mendocino,2021,2,0.1
+Dicamba,Mendocino,2022,2,0.0
+Dicamba,Merced,2020,532,5507
+Dicamba,Merced,2021,449,4415
+Dicamba,Merced,2022,427,5404
+Dicamba,Merced,2023,423,4722
+Dicamba,Merced,2024,298,3302
+Dicamba,Merced,2025,441,5335
+Dicamba,Modoc,2020,91,960
+Dicamba,Modoc,2021,69,1460
+Dicamba,Modoc,2022,125,1835
+Dicamba,Modoc,2023,105,1488
+Dicamba,Modoc,2024,156,2309
+Dicamba,Modoc,2025,165,2132
+Dicamba,Monterey,2020,41,86.2
+Dicamba,Monterey,2021,38,28.6
+Dicamba,Monterey,2022,72,13.1
+Dicamba,Monterey,2023,3,20.1
+Dicamba,Monterey,2024,5,39.0
+Dicamba,Monterey,2025,2,32.3
+Dicamba,Napa,2020,18,5.3
+Dicamba,Napa,2021,26,3.4
+Dicamba,Napa,2022,15,1.1
+Dicamba,Orange,2020,192,205
+Dicamba,Orange,2021,167,496
+Dicamba,Orange,2022,173,281
+Dicamba,Orange,2023,23,166
+Dicamba,Orange,2024,31,507
+Dicamba,Orange,2025,23,53.6
+Dicamba,Placer,2020,29,4.5
+Dicamba,Placer,2021,33,12.7
+Dicamba,Placer,2022,3,1.0
+Dicamba,Placer,2023,1,0.6
+Dicamba,Placer,2024,2,1.5
+Dicamba,Placer,2025,6,74.3
+Dicamba,Plumas,2024,5,77.6
+Dicamba,Riverside,2020,220,1433
+Dicamba,Riverside,2021,191,1375
+Dicamba,Riverside,2022,203,1230
+Dicamba,Riverside,2023,111,3031
+Dicamba,Riverside,2024,111,3307
+Dicamba,Riverside,2025,103,2172
+Dicamba,Sacramento,2020,108,121
+Dicamba,Sacramento,2021,84,126
+Dicamba,Sacramento,2022,76,9.3
+Dicamba,Sacramento,2025,4,41.8
+Dicamba,San Benito,2020,12,84.2
+Dicamba,San Benito,2021,20,82.8
+Dicamba,San Benito,2022,22,79.6
+Dicamba,San Benito,2023,18,79.6
+Dicamba,San Benito,2024,20,97.1
+Dicamba,San Benito,2025,13,44.0
+Dicamba,San Bernardino,2020,140,394
+Dicamba,San Bernardino,2021,120,937
+Dicamba,San Bernardino,2022,138,276
+Dicamba,San Bernardino,2023,22,76.1
+Dicamba,San Bernardino,2024,23,102
+Dicamba,San Bernardino,2025,10,41.0
+Dicamba,San Diego,2020,170,23.4
+Dicamba,San Diego,2021,185,50.2
+Dicamba,San Diego,2022,164,23.6
+Dicamba,San Diego,2023,4,2.0
+Dicamba,San Diego,2024,4,0.6
+Dicamba,San Diego,2025,6,1.2
+Dicamba,San Francisco,2020,12,3.8
+Dicamba,San Francisco,2021,12,3.1
+Dicamba,San Francisco,2022,15,1.1
+Dicamba,San Joaquin,2020,180,1241
+Dicamba,San Joaquin,2021,177,1625
+Dicamba,San Joaquin,2022,116,1083
+Dicamba,San Joaquin,2023,68,743
+Dicamba,San Joaquin,2024,89,699
+Dicamba,San Joaquin,2025,85,777
+Dicamba,San Luis Obispo,2020,100,503
+Dicamba,San Luis Obispo,2021,71,310
+Dicamba,San Luis Obispo,2022,53,169
+Dicamba,San Luis Obispo,2023,15,79.5
+Dicamba,San Luis Obispo,2024,31,140
+Dicamba,San Luis Obispo,2025,45,204
+Dicamba,San Mateo,2020,68,69.2
+Dicamba,San Mateo,2021,43,43.6
+Dicamba,San Mateo,2022,40,36.3
+Dicamba,San Mateo,2023,1,8.1
+Dicamba,San Mateo,2024,2,15.7
+Dicamba,Santa Barbara,2020,29,37.2
+Dicamba,Santa Barbara,2021,33,81.5
+Dicamba,Santa Barbara,2022,31,142
+Dicamba,Santa Barbara,2023,4,106
+Dicamba,Santa Barbara,2024,5,15.2
+Dicamba,Santa Clara,2020,98,64.1
+Dicamba,Santa Clara,2021,119,114
+Dicamba,Santa Clara,2022,121,111
+Dicamba,Santa Clara,2023,40,87.4
+Dicamba,Santa Clara,2024,11,27.2
+Dicamba,Santa Clara,2025,4,7.6
+Dicamba,Santa Cruz,2020,4,0.1
+Dicamba,Santa Cruz,2021,16,3.2
+Dicamba,Santa Cruz,2022,6,2.3
+Dicamba,Shasta,2020,84,674
+Dicamba,Shasta,2021,30,110
+Dicamba,Shasta,2022,46,264
+Dicamba,Shasta,2023,35,387
+Dicamba,Shasta,2024,65,622
+Dicamba,Shasta,2025,51,398
+Dicamba,Sierra,2022,3,20.9
+Dicamba,Siskiyou,2020,137,1734
+Dicamba,Siskiyou,2021,100,1595
+Dicamba,Siskiyou,2022,108,1861
+Dicamba,Siskiyou,2023,126,2287
+Dicamba,Siskiyou,2024,128,1911
+Dicamba,Siskiyou,2025,152,2336
+Dicamba,Solano,2020,46,290
+Dicamba,Solano,2021,77,546
+Dicamba,Solano,2022,70,377
+Dicamba,Solano,2023,18,203
+Dicamba,Solano,2024,34,501
+Dicamba,Solano,2025,47,519
+Dicamba,Sonoma,2020,39,3.7
+Dicamba,Sonoma,2021,36,3.5
+Dicamba,Sonoma,2022,29,1.1
+Dicamba,Stanislaus,2020,506,5020
+Dicamba,Stanislaus,2021,409,4176
+Dicamba,Stanislaus,2022,425,5309
+Dicamba,Stanislaus,2023,436,5834
+Dicamba,Stanislaus,2024,398,5884
+Dicamba,Stanislaus,2025,539,7751
+Dicamba,Sutter,2020,40,1457
+Dicamba,Sutter,2021,31,499
+Dicamba,Sutter,2022,20,931
+Dicamba,Sutter,2023,60,2442
+Dicamba,Sutter,2024,53,2450
+Dicamba,Sutter,2025,29,762
+Dicamba,Tehama,2020,23,172
+Dicamba,Tehama,2021,19,82.3
+Dicamba,Tehama,2022,22,101
+Dicamba,Tehama,2023,11,213
+Dicamba,Tehama,2024,3,229
+Dicamba,Tehama,2025,25,196
+Dicamba,Tulare,2020,253,4050
+Dicamba,Tulare,2021,318,2909
+Dicamba,Tulare,2022,422,4624
+Dicamba,Tulare,2023,655,7119
+Dicamba,Tulare,2024,601,6931
+Dicamba,Tulare,2025,691,6316
+Dicamba,Ventura,2020,87,122
+Dicamba,Ventura,2021,82,81.4
+Dicamba,Ventura,2022,63,125
+Dicamba,Ventura,2023,11,74.5
+Dicamba,Ventura,2024,9,47.2
+Dicamba,Ventura,2025,8,24.4
+Dicamba,Yolo,2020,57,452
+Dicamba,Yolo,2021,69,450
+Dicamba,Yolo,2022,34,230
+Dicamba,Yolo,2023,31,440
+Dicamba,Yolo,2024,30,392
+Dicamba,Yolo,2025,34,565
+Dicamba,Yuba,2020,9,54.2
+Dicamba,Yuba,2021,1,0.9
+Dicamba,Yuba,2022,4,19.7
+Dicamba,Yuba,2024,6,111
+Dicamba,Yuba,2025,17,150

@@ -1,0 +1,206 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Simazine,Amador,2020,2,34.7
+Simazine,Amador,2021,3,77.1
+Simazine,Amador,2022,5,174
+Simazine,Butte,2020,21,1204
+Simazine,Butte,2021,12,408
+Simazine,Butte,2022,20,580
+Simazine,Butte,2023,12,277
+Simazine,Butte,2024,4,32.7
+Simazine,Butte,2025,1,5.3
+Simazine,Calaveras,2021,1,4.6
+Simazine,Calaveras,2023,1,16.0
+Simazine,Calaveras,2024,1,15.0
+Simazine,Calaveras,2025,2,3.2
+Simazine,Colusa,2020,3,252
+Simazine,Colusa,2021,6,251
+Simazine,Colusa,2023,9,358
+Simazine,Colusa,2024,7,625
+Simazine,Colusa,2025,1,10.2
+Simazine,Contra Costa,2020,18,498
+Simazine,Contra Costa,2021,7,194
+Simazine,Contra Costa,2022,6,71.9
+Simazine,Contra Costa,2023,3,50.8
+Simazine,Contra Costa,2024,5,64.4
+Simazine,Contra Costa,2025,9,121
+Simazine,El Dorado,2020,1,9.0
+Simazine,El Dorado,2021,4,195
+Simazine,El Dorado,2022,4,107
+Simazine,El Dorado,2023,16,174
+Simazine,El Dorado,2024,9,112
+Simazine,Fresno,2020,408,10906
+Simazine,Fresno,2021,263,8471
+Simazine,Fresno,2022,149,4652
+Simazine,Fresno,2023,120,3901
+Simazine,Fresno,2024,108,4135
+Simazine,Fresno,2025,72,2095
+Simazine,Glenn,2020,30,2376
+Simazine,Glenn,2021,75,3721
+Simazine,Glenn,2022,54,5527
+Simazine,Glenn,2023,14,1191
+Simazine,Glenn,2024,15,1021
+Simazine,Glenn,2025,16,557
+Simazine,Inyo,2021,1,239
+Simazine,Inyo,2022,1,79.6
+Simazine,Inyo,2024,1,199
+Simazine,Inyo,2025,2,199
+Simazine,Kern,2020,44,4686
+Simazine,Kern,2021,49,4704
+Simazine,Kern,2022,48,4618
+Simazine,Kern,2023,93,8028
+Simazine,Kern,2024,61,2513
+Simazine,Kern,2025,76,5488
+Simazine,Kings,2021,3,153
+Simazine,Kings,2022,1,35.6
+Simazine,Kings,2023,13,267
+Simazine,Kings,2024,5,55.7
+Simazine,Kings,2025,5,167
+Simazine,Lake,2020,28,1038
+Simazine,Lake,2021,23,925
+Simazine,Lake,2022,7,150
+Simazine,Lake,2023,4,78.7
+Simazine,Lake,2024,4,61.5
+Simazine,Lake,2025,6,105
+Simazine,Los Angeles,2020,3,78.2
+Simazine,Los Angeles,2021,2,72.8
+Simazine,Los Angeles,2022,4,185
+Simazine,Los Angeles,2023,14,400
+Simazine,Los Angeles,2024,18,365
+Simazine,Los Angeles,2025,13,241
+Simazine,Madera,2020,65,2531
+Simazine,Madera,2021,88,2554
+Simazine,Madera,2022,88,3529
+Simazine,Madera,2023,90,3543
+Simazine,Madera,2024,95,2791
+Simazine,Madera,2025,46,1731
+Simazine,Mendocino,2020,5,346
+Simazine,Mendocino,2021,4,1075
+Simazine,Merced,2020,56,4489
+Simazine,Merced,2021,62,3141
+Simazine,Merced,2022,93,10601
+Simazine,Merced,2023,29,1251
+Simazine,Merced,2024,22,2976
+Simazine,Merced,2025,26,1360
+Simazine,Monterey,2020,4,254
+Simazine,Monterey,2021,15,406
+Simazine,Monterey,2023,22,266
+Simazine,Monterey,2024,4,11.4
+Simazine,Monterey,2025,2,28.7
+Simazine,Napa,2020,2,29.8
+Simazine,Napa,2021,4,182
+Simazine,Napa,2022,2,216
+Simazine,Nevada,2021,2,31.2
+Simazine,Nevada,2024,2,16.2
+Simazine,Nevada,2025,4,48.6
+Simazine,Orange,2020,19,1173
+Simazine,Orange,2021,19,418
+Simazine,Orange,2022,18,341
+Simazine,Orange,2023,23,502
+Simazine,Orange,2024,24,392
+Simazine,Orange,2025,16,552
+Simazine,Placer,2021,1,46.8
+Simazine,Placer,2022,6,230
+Simazine,Placer,2023,4,161
+Simazine,Placer,2024,4,140
+Simazine,Placer,2025,1,41.4
+Simazine,Riverside,2020,41,330
+Simazine,Riverside,2021,106,1792
+Simazine,Riverside,2022,128,1334
+Simazine,Riverside,2023,269,2992
+Simazine,Riverside,2024,209,2069
+Simazine,Riverside,2025,162,1579
+Simazine,Sacramento,2020,24,3048
+Simazine,Sacramento,2021,22,853
+Simazine,Sacramento,2022,32,2900
+Simazine,Sacramento,2023,7,661
+Simazine,Sacramento,2024,8,156
+Simazine,Sacramento,2025,16,721
+Simazine,San Benito,2020,1,28.0
+Simazine,San Benito,2021,1,54.0
+Simazine,San Benito,2022,1,63.0
+Simazine,San Benito,2023,1,45.0
+Simazine,San Benito,2024,10,440
+Simazine,San Benito,2025,10,389
+Simazine,San Bernardino,2020,41,939
+Simazine,San Bernardino,2021,23,487
+Simazine,San Bernardino,2022,48,396
+Simazine,San Bernardino,2023,36,266
+Simazine,San Bernardino,2024,23,493
+Simazine,San Bernardino,2025,32,1613
+Simazine,San Diego,2020,291,5332
+Simazine,San Diego,2021,314,4934
+Simazine,San Diego,2022,236,3165
+Simazine,San Diego,2023,154,3006
+Simazine,San Diego,2024,239,3212
+Simazine,San Diego,2025,164,2219
+Simazine,San Joaquin,2020,146,7520
+Simazine,San Joaquin,2021,101,4424
+Simazine,San Joaquin,2022,165,5880
+Simazine,San Joaquin,2023,69,2226
+Simazine,San Joaquin,2024,75,3225
+Simazine,San Joaquin,2025,69,2395
+Simazine,San Luis Obispo,2020,32,2112
+Simazine,San Luis Obispo,2021,51,1807
+Simazine,San Luis Obispo,2022,23,429
+Simazine,San Luis Obispo,2023,21,618
+Simazine,San Luis Obispo,2024,11,314
+Simazine,San Luis Obispo,2025,11,343
+Simazine,San Mateo,2020,1,8.0
+Simazine,San Mateo,2024,11,63.8
+Simazine,San Mateo,2025,9,53.9
+Simazine,Santa Barbara,2020,24,226
+Simazine,Santa Barbara,2021,23,338
+Simazine,Santa Barbara,2022,22,434
+Simazine,Santa Barbara,2023,37,855
+Simazine,Santa Barbara,2024,55,422
+Simazine,Santa Barbara,2025,41,409
+Simazine,Solano,2020,5,255
+Simazine,Solano,2022,4,156
+Simazine,Solano,2024,1,4.0
+Simazine,Solano,2025,3,59.7
+Simazine,Sonoma,2020,12,309
+Simazine,Sonoma,2021,9,176
+Simazine,Sonoma,2022,23,282
+Simazine,Sonoma,2023,14,258
+Simazine,Sonoma,2024,37,904
+Simazine,Sonoma,2025,1,22.1
+Simazine,Stanislaus,2020,224,8000
+Simazine,Stanislaus,2021,181,6217
+Simazine,Stanislaus,2022,130,6048
+Simazine,Stanislaus,2023,132,4084
+Simazine,Stanislaus,2024,75,2762
+Simazine,Stanislaus,2025,68,6461
+Simazine,Sutter,2020,14,942
+Simazine,Sutter,2021,2,24.0
+Simazine,Sutter,2022,16,600
+Simazine,Sutter,2023,9,514
+Simazine,Sutter,2024,6,178
+Simazine,Sutter,2025,3,16.2
+Simazine,Tehama,2020,15,998
+Simazine,Tehama,2021,61,3182
+Simazine,Tehama,2022,30,1997
+Simazine,Tehama,2023,4,80.4
+Simazine,Tehama,2024,1,9.0
+Simazine,Tehama,2025,6,138
+Simazine,Tulare,2020,224,7776
+Simazine,Tulare,2021,76,2730
+Simazine,Tulare,2022,64,2924
+Simazine,Tulare,2023,53,2547
+Simazine,Tulare,2024,18,414
+Simazine,Tulare,2025,91,4809
+Simazine,Ventura,2020,269,2750
+Simazine,Ventura,2021,189,2236
+Simazine,Ventura,2022,92,1172
+Simazine,Ventura,2023,122,973
+Simazine,Ventura,2024,84,1178
+Simazine,Ventura,2025,161,1636
+Simazine,Yolo,2020,15,772
+Simazine,Yolo,2021,37,1444
+Simazine,Yolo,2022,25,1716
+Simazine,Yolo,2023,2,46.7
+Simazine,Yolo,2024,18,1078
+Simazine,Yolo,2025,4,326
+Simazine,Yuba,2020,7,241
+Simazine,Yuba,2022,3,80.9
+Simazine,Yuba,2023,4,225
+Simazine,Yuba,2025,2,70.5

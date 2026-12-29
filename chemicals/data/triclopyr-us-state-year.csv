@@ -1,0 +1,290 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Triclopyr,Alabama,2013,24256,32801,31
+Triclopyr,Alabama,2014,62017,94656,35
+Triclopyr,Alabama,2015,36548,60383,21
+Triclopyr,Alabama,2016,7246,45715,35
+Triclopyr,Alabama,2017,31466,57086,37
+Triclopyr,Alabama,2018,3254,139715,57
+Triclopyr,Alabama,2019,32745,46607,20
+Triclopyr,Arizona,2015,0,24364,15
+Triclopyr,Arkansas,2013,63871,72843,8
+Triclopyr,Arkansas,2014,129299,137275,0
+Triclopyr,Arkansas,2015,30730,41631,25
+Triclopyr,Arkansas,2016,31781,53865,38
+Triclopyr,Arkansas,2017,146012,223712,21
+Triclopyr,Arkansas,2018,70489,85118,6
+Triclopyr,Arkansas,2019,267902,333405,51
+Triclopyr,California,2013,72833,72833,0
+Triclopyr,California,2014,62587,62587,0
+Triclopyr,California,2015,53696,53696,0
+Triclopyr,California,2016,74480,74480,0
+Triclopyr,California,2017,54783,54783,0
+Triclopyr,California,2018,71381,71381,0
+Triclopyr,California,2019,67216,67216,0
+Triclopyr,Colorado,2013,2720,7767,21
+Triclopyr,Colorado,2014,0,26575,31
+Triclopyr,Colorado,2015,0,22209,52
+Triclopyr,Colorado,2016,0,36706,24
+Triclopyr,Colorado,2017,0,39274,45
+Triclopyr,Colorado,2018,71,285,38
+Triclopyr,Colorado,2019,149,1404,38
+Triclopyr,Connecticut,2015,0,268,8
+Triclopyr,Connecticut,2016,0,52,8
+Triclopyr,Connecticut,2018,0,99,8
+Triclopyr,Delaware,2013,51,21,0
+Triclopyr,Delaware,2014,75,74,0
+Triclopyr,Delaware,2015,3,3,0
+Triclopyr,Delaware,2016,26,36,0
+Triclopyr,Delaware,2017,40,32,0
+Triclopyr,Delaware,2018,3,3,0
+Triclopyr,Delaware,2019,80,63,0
+Triclopyr,Florida,2013,79642,80249,0
+Triclopyr,Florida,2014,82352,82352,0
+Triclopyr,Florida,2015,94273,94273,0
+Triclopyr,Florida,2016,47879,104446,45
+Triclopyr,Florida,2017,163359,180971,1
+Triclopyr,Florida,2018,35696,72023,28
+Triclopyr,Florida,2019,316590,316590,0
+Triclopyr,Georgia,2013,115215,208443,92
+Triclopyr,Georgia,2014,70352,172328,59
+Triclopyr,Georgia,2015,58221,149498,105
+Triclopyr,Georgia,2016,94830,116358,79
+Triclopyr,Georgia,2017,33281,65711,90
+Triclopyr,Georgia,2018,56190,78770,61
+Triclopyr,Georgia,2019,54214,88322,61
+Triclopyr,Idaho,2013,0,38886,44
+Triclopyr,Idaho,2014,0,5715,34
+Triclopyr,Idaho,2015,101,138,16
+Triclopyr,Idaho,2016,224,666,34
+Triclopyr,Idaho,2017,0,6830,44
+Triclopyr,Idaho,2018,27,80,34
+Triclopyr,Idaho,2019,0,17216,44
+Triclopyr,Illinois,2013,1084,1803,45
+Triclopyr,Illinois,2014,6657,16782,54
+Triclopyr,Illinois,2015,1249,2194,66
+Triclopyr,Illinois,2016,674,4239,67
+Triclopyr,Illinois,2017,2147,6980,78
+Triclopyr,Illinois,2018,5909,15029,67
+Triclopyr,Illinois,2019,0,17151,102
+Triclopyr,Indiana,2013,916,1279,26
+Triclopyr,Indiana,2014,239,1717,83
+Triclopyr,Indiana,2015,2183,11630,83
+Triclopyr,Indiana,2016,269,1390,73
+Triclopyr,Indiana,2017,0,4221,92
+Triclopyr,Indiana,2018,0,2703,92
+Triclopyr,Indiana,2019,1273,3520,83
+Triclopyr,Iowa,2013,901,2855,56
+Triclopyr,Iowa,2014,20830,61385,47
+Triclopyr,Iowa,2015,127,1991,79
+Triclopyr,Iowa,2016,2569,8602,76
+Triclopyr,Iowa,2017,6752,13767,77
+Triclopyr,Iowa,2018,821,5139,79
+Triclopyr,Iowa,2019,1207,11201,88
+Triclopyr,Kansas,2013,82678,199729,77
+Triclopyr,Kansas,2014,85189,124487,55
+Triclopyr,Kansas,2015,6896,7331,44
+Triclopyr,Kansas,2016,59837,218471,58
+Triclopyr,Kansas,2017,51570,69285,64
+Triclopyr,Kansas,2018,94865,160747,55
+Triclopyr,Kansas,2019,5925,13462,66
+Triclopyr,Kentucky,2013,6647,8951,46
+Triclopyr,Kentucky,2014,3573,4087,11
+Triclopyr,Kentucky,2015,9370,9921,11
+Triclopyr,Kentucky,2016,10708,15294,35
+Triclopyr,Kentucky,2017,5572,8171,58
+Triclopyr,Kentucky,2018,4242,11699,81
+Triclopyr,Kentucky,2019,3418,10353,58
+Triclopyr,Louisiana,2013,40842,70472,30
+Triclopyr,Louisiana,2014,64136,65861,9
+Triclopyr,Louisiana,2015,38951,88687,25
+Triclopyr,Louisiana,2016,22257,35667,25
+Triclopyr,Louisiana,2017,148586,266791,11
+Triclopyr,Louisiana,2018,2873,53363,42
+Triclopyr,Louisiana,2019,52603,93970,28
+Triclopyr,Maryland,2013,887,733,11
+Triclopyr,Maryland,2014,938,1620,16
+Triclopyr,Maryland,2015,21,433,18
+Triclopyr,Maryland,2016,0,1322,23
+Triclopyr,Maryland,2017,1761,1713,4
+Triclopyr,Maryland,2018,872,991,4
+Triclopyr,Maryland,2019,4901,4785,4
+Triclopyr,Massachusetts,2015,0,347,14
+Triclopyr,Massachusetts,2016,0,71,14
+Triclopyr,Massachusetts,2018,0,145,13
+Triclopyr,Michigan,2013,513,821,32
+Triclopyr,Michigan,2014,0,411,58
+Triclopyr,Michigan,2015,0,4246,58
+Triclopyr,Michigan,2016,0,680,58
+Triclopyr,Michigan,2017,0,2072,58
+Triclopyr,Michigan,2018,0,699,58
+Triclopyr,Minnesota,2013,1484,6041,67
+Triclopyr,Minnesota,2014,0,25378,76
+Triclopyr,Minnesota,2015,7735,17613,55
+Triclopyr,Minnesota,2016,39191,46861,58
+Triclopyr,Minnesota,2017,938,3592,52
+Triclopyr,Minnesota,2018,390,4216,75
+Triclopyr,Minnesota,2019,0,2927,52
+Triclopyr,Mississippi,2013,28259,41938,36
+Triclopyr,Mississippi,2014,1746,42647,73
+Triclopyr,Mississippi,2015,411,26052,63
+Triclopyr,Mississippi,2016,69122,108848,41
+Triclopyr,Mississippi,2017,26554,75594,43
+Triclopyr,Mississippi,2018,15168,62530,64
+Triclopyr,Mississippi,2019,24979,79577,57
+Triclopyr,Missouri,2013,49262,53107,18
+Triclopyr,Missouri,2014,132221,143642,25
+Triclopyr,Missouri,2015,180810,202292,30
+Triclopyr,Missouri,2016,109713,116461,30
+Triclopyr,Missouri,2017,111656,120386,20
+Triclopyr,Missouri,2018,91203,98615,45
+Triclopyr,Missouri,2019,111563,114677,10
+Triclopyr,Montana,2013,0,357,37
+Triclopyr,Montana,2015,0,127716,37
+Triclopyr,Montana,2017,0,948,22
+Triclopyr,Montana,2018,0,8395,37
+Triclopyr,Montana,2019,0,18113,37
+Triclopyr,Nebraska,2013,0,11928,93
+Triclopyr,Nebraska,2014,2206,21737,70
+Triclopyr,Nebraska,2015,1397,67681,80
+Triclopyr,Nebraska,2016,1250,21396,46
+Triclopyr,Nebraska,2017,681,17111,62
+Triclopyr,Nebraska,2018,1226,12379,81
+Triclopyr,Nebraska,2019,1334,12089,70
+Triclopyr,Nevada,2013,3768,3768,0
+Triclopyr,Nevada,2014,936,936,0
+Triclopyr,Nevada,2015,89,89,0
+Triclopyr,Nevada,2016,578,578,0
+Triclopyr,Nevada,2017,0,1236,17
+Triclopyr,Nevada,2018,70,136,5
+Triclopyr,Nevada,2019,3005,7341,9
+Triclopyr,New Hampshire,2015,0,200,10
+Triclopyr,New Hampshire,2016,0,42,10
+Triclopyr,New Hampshire,2018,0,89,10
+Triclopyr,New Jersey,2015,84,84,0
+Triclopyr,New Jersey,2016,0,91,20
+Triclopyr,New Jersey,2018,91,91,0
+Triclopyr,New Mexico,2013,211,434,10
+Triclopyr,New Mexico,2014,63406,50535,0
+Triclopyr,New Mexico,2015,1365,1535,10
+Triclopyr,New Mexico,2016,2253,5065,0
+Triclopyr,New Mexico,2017,21521,75947,16
+Triclopyr,New Mexico,2018,3941,5776,16
+Triclopyr,New Mexico,2019,11645,35501,16
+Triclopyr,New York,2013,485,485,0
+Triclopyr,New York,2014,0,1088,9
+Triclopyr,New York,2015,0,4204,58
+Triclopyr,New York,2016,0,864,58
+Triclopyr,New York,2018,0,1808,56
+Triclopyr,North Carolina,2013,3711,14797,64
+Triclopyr,North Carolina,2014,3136,32178,61
+Triclopyr,North Carolina,2015,18150,23163,46
+Triclopyr,North Carolina,2016,31063,89438,89
+Triclopyr,North Carolina,2017,2506,11085,90
+Triclopyr,North Carolina,2018,23859,40725,82
+Triclopyr,North Carolina,2019,14812,27039,64
+Triclopyr,North Dakota,2013,0,210,53
+Triclopyr,North Dakota,2015,0,85115,53
+Triclopyr,North Dakota,2016,0,903,12
+Triclopyr,North Dakota,2018,0,3342,53
+Triclopyr,North Dakota,2019,6393,32278,46
+Triclopyr,Ohio,2013,2418,3881,19
+Triclopyr,Ohio,2014,79,4022,77
+Triclopyr,Ohio,2015,1356,10502,72
+Triclopyr,Ohio,2016,0,17621,88
+Triclopyr,Ohio,2017,1251,9459,79
+Triclopyr,Ohio,2018,0,3580,88
+Triclopyr,Ohio,2019,2191,8418,67
+Triclopyr,Oklahoma,2013,133734,159256,14
+Triclopyr,Oklahoma,2014,161260,345504,31
+Triclopyr,Oklahoma,2015,136292,158092,26
+Triclopyr,Oklahoma,2016,49796,104534,21
+Triclopyr,Oklahoma,2017,227087,335269,36
+Triclopyr,Oklahoma,2018,160786,278775,36
+Triclopyr,Oklahoma,2019,280480,292585,13
+Triclopyr,Oregon,2013,11474,207055,6
+Triclopyr,Oregon,2014,8534,34263,15
+Triclopyr,Oregon,2015,5088,21395,4
+Triclopyr,Oregon,2016,6820,43016,20
+Triclopyr,Oregon,2017,1015,9947,31
+Triclopyr,Oregon,2018,996,18095,22
+Triclopyr,Oregon,2019,2002,74356,18
+Triclopyr,Pennsylvania,2013,948,1782,27
+Triclopyr,Pennsylvania,2014,799,6327,58
+Triclopyr,Pennsylvania,2015,1577,4059,43
+Triclopyr,Pennsylvania,2016,648,1310,37
+Triclopyr,Pennsylvania,2017,0,2934,19
+Triclopyr,Pennsylvania,2018,646,2132,45
+Triclopyr,Pennsylvania,2019,0,3357,13
+Triclopyr,Rhode Island,2015,0,42,5
+Triclopyr,Rhode Island,2016,0,9,5
+Triclopyr,Rhode Island,2018,0,18,5
+Triclopyr,South Carolina,2013,59247,87128,21
+Triclopyr,South Carolina,2014,12103,25062,31
+Triclopyr,South Carolina,2015,21332,29897,26
+Triclopyr,South Carolina,2016,9708,20222,24
+Triclopyr,South Carolina,2017,4870,9339,31
+Triclopyr,South Carolina,2018,8907,20311,29
+Triclopyr,South Carolina,2019,23851,37451,31
+Triclopyr,South Dakota,2013,0,3627,66
+Triclopyr,South Dakota,2014,0,8296,23
+Triclopyr,South Dakota,2015,0,184034,66
+Triclopyr,South Dakota,2016,0,3374,19
+Triclopyr,South Dakota,2017,3959,20787,38
+Triclopyr,South Dakota,2018,13057,78808,56
+Triclopyr,South Dakota,2019,0,31914,66
+Triclopyr,Tennessee,2013,25395,34050,30
+Triclopyr,Tennessee,2014,70185,94875,30
+Triclopyr,Tennessee,2015,20349,32492,34
+Triclopyr,Tennessee,2016,51678,52609,4
+Triclopyr,Tennessee,2017,38443,54405,34
+Triclopyr,Tennessee,2018,25149,44681,53
+Triclopyr,Tennessee,2019,34718,41525,6
+Triclopyr,Texas,2013,84171,87632,59
+Triclopyr,Texas,2014,120801,131930,69
+Triclopyr,Texas,2015,98171,116095,60
+Triclopyr,Texas,2016,45044,172466,89
+Triclopyr,Texas,2017,427618,463709,100
+Triclopyr,Texas,2018,409225,554593,83
+Triclopyr,Texas,2019,86601,153105,108
+Triclopyr,Utah,2013,0,179,29
+Triclopyr,Utah,2015,0,91,29
+Triclopyr,Utah,2017,0,2199,29
+Triclopyr,Utah,2018,0,1055,29
+Triclopyr,Utah,2019,0,13060,29
+Triclopyr,Vermont,2015,0,813,14
+Triclopyr,Vermont,2016,0,168,14
+Triclopyr,Vermont,2018,0,351,14
+Triclopyr,Virginia,2013,23609,29489,43
+Triclopyr,Virginia,2014,63795,66787,29
+Triclopyr,Virginia,2015,88477,89029,29
+Triclopyr,Virginia,2016,103943,105728,31
+Triclopyr,Virginia,2017,84237,84798,29
+Triclopyr,Virginia,2018,27409,28597,29
+Triclopyr,Virginia,2019,18673,31360,51
+Triclopyr,Washington,2013,221810,274617,11
+Triclopyr,Washington,2014,11453,30807,20
+Triclopyr,Washington,2015,2220,9356,14
+Triclopyr,Washington,2016,244,39730,20
+Triclopyr,Washington,2017,50,3845,20
+Triclopyr,Washington,2018,2259,35758,20
+Triclopyr,Washington,2019,9385,133778,20
+Triclopyr,West Virginia,2013,29354,29354,0
+Triclopyr,West Virginia,2014,21924,22869,18
+Triclopyr,West Virginia,2015,12519,12519,0
+Triclopyr,West Virginia,2016,48892,48892,0
+Triclopyr,West Virginia,2017,7742,7742,0
+Triclopyr,West Virginia,2018,25730,25730,0
+Triclopyr,West Virginia,2019,95693,95693,0
+Triclopyr,Wisconsin,2013,715,2433,62
+Triclopyr,Wisconsin,2014,0,322,72
+Triclopyr,Wisconsin,2015,17,2174,65
+Triclopyr,Wisconsin,2016,185,1011,65
+Triclopyr,Wisconsin,2017,2364,8583,62
+Triclopyr,Wisconsin,2018,0,1656,72
+Triclopyr,Wisconsin,2019,1211,2260,24
+Triclopyr,Wyoming,2013,149,394,14
+Triclopyr,Wyoming,2014,0,6,5
+Triclopyr,Wyoming,2015,14,126383,19
+Triclopyr,Wyoming,2017,179,1248,13
+Triclopyr,Wyoming,2018,921,8703,18
+Triclopyr,Wyoming,2019,0,18544,23

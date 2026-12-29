@@ -1,0 +1,267 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Trifloxystrobin,Alameda,2020,98,70.3
+Trifloxystrobin,Alameda,2021,93,101
+Trifloxystrobin,Alameda,2022,113,106
+Trifloxystrobin,Alameda,2023,22,6.6
+Trifloxystrobin,Amador,2020,74,57.9
+Trifloxystrobin,Amador,2021,22,35.6
+Trifloxystrobin,Amador,2022,34,52.0
+Trifloxystrobin,Amador,2023,44,66.1
+Trifloxystrobin,Amador,2024,38,58.1
+Trifloxystrobin,Amador,2025,22,34.8
+Trifloxystrobin,Butte,2020,191,960
+Trifloxystrobin,Butte,2021,126,512
+Trifloxystrobin,Butte,2022,81,293
+Trifloxystrobin,Butte,2023,74,270
+Trifloxystrobin,Butte,2024,64,278
+Trifloxystrobin,Butte,2025,43,218
+Trifloxystrobin,Calaveras,2020,19,16.4
+Trifloxystrobin,Calaveras,2021,34,32.3
+Trifloxystrobin,Calaveras,2022,24,22.3
+Trifloxystrobin,Calaveras,2023,38,34.6
+Trifloxystrobin,Calaveras,2024,3,4.0
+Trifloxystrobin,Calaveras,2025,2,4.0
+Trifloxystrobin,Colusa,2020,345,3174
+Trifloxystrobin,Colusa,2021,303,2325
+Trifloxystrobin,Colusa,2022,154,1023
+Trifloxystrobin,Colusa,2023,331,2519
+Trifloxystrobin,Colusa,2024,412,3488
+Trifloxystrobin,Colusa,2025,202,3061
+Trifloxystrobin,Contra Costa,2020,62,72.0
+Trifloxystrobin,Contra Costa,2021,101,155
+Trifloxystrobin,Contra Costa,2022,96,96.8
+Trifloxystrobin,Contra Costa,2023,30,11.5
+Trifloxystrobin,Contra Costa,2024,57,67.8
+Trifloxystrobin,Contra Costa,2025,17,4.7
+Trifloxystrobin,El Dorado,2020,131,122
+Trifloxystrobin,El Dorado,2021,71,73.7
+Trifloxystrobin,El Dorado,2022,79,58.3
+Trifloxystrobin,El Dorado,2023,91,121
+Trifloxystrobin,El Dorado,2024,98,115
+Trifloxystrobin,El Dorado,2025,27,32.9
+Trifloxystrobin,Fresno,2020,2007,10464
+Trifloxystrobin,Fresno,2021,1358,5608
+Trifloxystrobin,Fresno,2022,1140,4245
+Trifloxystrobin,Fresno,2023,1053,3735
+Trifloxystrobin,Fresno,2024,1719,6498
+Trifloxystrobin,Fresno,2025,1116,4933
+Trifloxystrobin,Glenn,2020,192,2714
+Trifloxystrobin,Glenn,2021,136,1889
+Trifloxystrobin,Glenn,2022,59,540
+Trifloxystrobin,Glenn,2023,130,1697
+Trifloxystrobin,Glenn,2024,191,2074
+Trifloxystrobin,Glenn,2025,109,1745
+Trifloxystrobin,Humboldt,2020,78,10.3
+Trifloxystrobin,Humboldt,2021,58,9.1
+Trifloxystrobin,Humboldt,2022,34,7.8
+Trifloxystrobin,Humboldt,2023,25,9.0
+Trifloxystrobin,Humboldt,2024,12,4.4
+Trifloxystrobin,Humboldt,2025,7,2.3
+Trifloxystrobin,Imperial,2020,2,4.5
+Trifloxystrobin,Imperial,2022,9,18.0
+Trifloxystrobin,Imperial,2023,2,1.6
+Trifloxystrobin,Imperial,2024,10,39.9
+Trifloxystrobin,Imperial,2025,1,1.4
+Trifloxystrobin,Kern,2020,1249,7447
+Trifloxystrobin,Kern,2021,691,3771
+Trifloxystrobin,Kern,2022,787,3244
+Trifloxystrobin,Kern,2023,683,3243
+Trifloxystrobin,Kern,2024,753,3889
+Trifloxystrobin,Kern,2025,696,4208
+Trifloxystrobin,Kings,2020,246,850
+Trifloxystrobin,Kings,2021,182,597
+Trifloxystrobin,Kings,2022,141,947
+Trifloxystrobin,Kings,2023,117,370
+Trifloxystrobin,Kings,2024,191,758
+Trifloxystrobin,Kings,2025,123,534
+Trifloxystrobin,Lake,2020,20,84.8
+Trifloxystrobin,Lake,2021,12,11.0
+Trifloxystrobin,Lake,2022,11,15.5
+Trifloxystrobin,Lake,2024,2,7.4
+Trifloxystrobin,Lake,2025,1,2.5
+Trifloxystrobin,Los Angeles,2020,59,33.2
+Trifloxystrobin,Los Angeles,2021,63,30.5
+Trifloxystrobin,Los Angeles,2022,46,15.9
+Trifloxystrobin,Los Angeles,2023,46,20.4
+Trifloxystrobin,Los Angeles,2024,70,9.6
+Trifloxystrobin,Los Angeles,2025,22,14.2
+Trifloxystrobin,Madera,2020,613,3984
+Trifloxystrobin,Madera,2021,359,2379
+Trifloxystrobin,Madera,2022,293,1782
+Trifloxystrobin,Madera,2023,280,1683
+Trifloxystrobin,Madera,2024,424,2340
+Trifloxystrobin,Madera,2025,282,1698
+Trifloxystrobin,Marin,2020,7,7.6
+Trifloxystrobin,Marin,2021,1,0.3
+Trifloxystrobin,Marin,2022,4,3.5
+Trifloxystrobin,Mariposa,2020,2,0.3
+Trifloxystrobin,Mariposa,2023,1,0.3
+Trifloxystrobin,Mariposa,2025,1,0.1
+Trifloxystrobin,Mendocino,2020,13,31.8
+Trifloxystrobin,Mendocino,2021,12,24.0
+Trifloxystrobin,Mendocino,2022,10,32.5
+Trifloxystrobin,Mendocino,2023,6,26.7
+Trifloxystrobin,Mendocino,2024,38,29.3
+Trifloxystrobin,Mendocino,2025,4,3.4
+Trifloxystrobin,Merced,2020,388,2750
+Trifloxystrobin,Merced,2021,312,1818
+Trifloxystrobin,Merced,2022,224,1595
+Trifloxystrobin,Merced,2023,243,1551
+Trifloxystrobin,Merced,2024,236,1823
+Trifloxystrobin,Merced,2025,278,1627
+Trifloxystrobin,Monterey,2020,1843,3050
+Trifloxystrobin,Monterey,2021,1817,3495
+Trifloxystrobin,Monterey,2022,2229,4611
+Trifloxystrobin,Monterey,2023,2201,4119
+Trifloxystrobin,Monterey,2024,4195,7200
+Trifloxystrobin,Monterey,2025,3211,4548
+Trifloxystrobin,Napa,2020,397,507
+Trifloxystrobin,Napa,2021,265,368
+Trifloxystrobin,Napa,2022,424,780
+Trifloxystrobin,Napa,2023,227,392
+Trifloxystrobin,Napa,2024,340,636
+Trifloxystrobin,Napa,2025,188,234
+Trifloxystrobin,Nevada,2020,3,18.1
+Trifloxystrobin,Nevada,2021,6,27.0
+Trifloxystrobin,Nevada,2022,1,0.8
+Trifloxystrobin,Nevada,2024,1,0.8
+Trifloxystrobin,Nevada,2025,1,0.4
+Trifloxystrobin,Orange,2020,21,22.9
+Trifloxystrobin,Orange,2021,13,17.2
+Trifloxystrobin,Orange,2022,27,27.7
+Trifloxystrobin,Orange,2023,12,17.1
+Trifloxystrobin,Orange,2024,12,26.9
+Trifloxystrobin,Orange,2025,17,22.8
+Trifloxystrobin,Placer,2020,24,166
+Trifloxystrobin,Placer,2021,5,39.4
+Trifloxystrobin,Placer,2022,15,55.1
+Trifloxystrobin,Placer,2023,13,42.5
+Trifloxystrobin,Placer,2024,12,18.0
+Trifloxystrobin,Placer,2025,14,6.0
+Trifloxystrobin,Riverside,2020,110,247
+Trifloxystrobin,Riverside,2021,95,235
+Trifloxystrobin,Riverside,2022,85,164
+Trifloxystrobin,Riverside,2023,53,114
+Trifloxystrobin,Riverside,2024,74,184
+Trifloxystrobin,Riverside,2025,53,93.7
+Trifloxystrobin,Sacramento,2020,36,162
+Trifloxystrobin,Sacramento,2021,35,189
+Trifloxystrobin,Sacramento,2022,73,373
+Trifloxystrobin,Sacramento,2023,60,228
+Trifloxystrobin,Sacramento,2024,88,330
+Trifloxystrobin,Sacramento,2025,20,53.4
+Trifloxystrobin,San Benito,2020,254,256
+Trifloxystrobin,San Benito,2021,195,246
+Trifloxystrobin,San Benito,2022,196,222
+Trifloxystrobin,San Benito,2023,127,194
+Trifloxystrobin,San Benito,2024,326,408
+Trifloxystrobin,San Benito,2025,273,378
+Trifloxystrobin,San Bernardino,2022,2,1.7
+Trifloxystrobin,San Bernardino,2023,1,0.9
+Trifloxystrobin,San Bernardino,2025,4,2.4
+Trifloxystrobin,San Diego,2020,224,49.3
+Trifloxystrobin,San Diego,2021,211,47.6
+Trifloxystrobin,San Diego,2022,203,43.8
+Trifloxystrobin,San Diego,2023,181,43.1
+Trifloxystrobin,San Diego,2024,438,76.1
+Trifloxystrobin,San Diego,2025,259,55.1
+Trifloxystrobin,San Francisco,2020,2,2.2
+Trifloxystrobin,San Francisco,2021,11,9.8
+Trifloxystrobin,San Francisco,2022,7,5.4
+Trifloxystrobin,San Joaquin,2020,888,2888
+Trifloxystrobin,San Joaquin,2021,733,1785
+Trifloxystrobin,San Joaquin,2022,548,1708
+Trifloxystrobin,San Joaquin,2023,549,1752
+Trifloxystrobin,San Joaquin,2024,622,1952
+Trifloxystrobin,San Joaquin,2025,499,1766
+Trifloxystrobin,San Luis Obispo,2020,537,1630
+Trifloxystrobin,San Luis Obispo,2021,474,1602
+Trifloxystrobin,San Luis Obispo,2022,519,1705
+Trifloxystrobin,San Luis Obispo,2023,511,1735
+Trifloxystrobin,San Luis Obispo,2024,645,1749
+Trifloxystrobin,San Luis Obispo,2025,324,930
+Trifloxystrobin,San Mateo,2020,6,5.9
+Trifloxystrobin,San Mateo,2021,29,12.2
+Trifloxystrobin,San Mateo,2022,21,7.5
+Trifloxystrobin,San Mateo,2023,7,0.5
+Trifloxystrobin,San Mateo,2024,26,7.1
+Trifloxystrobin,San Mateo,2025,11,3.3
+Trifloxystrobin,Santa Barbara,2020,747,2316
+Trifloxystrobin,Santa Barbara,2021,717,2682
+Trifloxystrobin,Santa Barbara,2022,712,2606
+Trifloxystrobin,Santa Barbara,2023,594,1827
+Trifloxystrobin,Santa Barbara,2024,1011,3328
+Trifloxystrobin,Santa Barbara,2025,624,1684
+Trifloxystrobin,Santa Clara,2020,79,125
+Trifloxystrobin,Santa Clara,2021,132,280
+Trifloxystrobin,Santa Clara,2022,133,308
+Trifloxystrobin,Santa Clara,2023,149,333
+Trifloxystrobin,Santa Clara,2024,255,478
+Trifloxystrobin,Santa Clara,2025,163,304
+Trifloxystrobin,Santa Cruz,2020,235,387
+Trifloxystrobin,Santa Cruz,2021,150,297
+Trifloxystrobin,Santa Cruz,2022,219,344
+Trifloxystrobin,Santa Cruz,2023,195,369
+Trifloxystrobin,Santa Cruz,2024,277,512
+Trifloxystrobin,Santa Cruz,2025,128,243
+Trifloxystrobin,Shasta,2020,1,0.5
+Trifloxystrobin,Shasta,2021,1,0.3
+Trifloxystrobin,Shasta,2024,2,0.1
+Trifloxystrobin,Shasta,2025,1,0.5
+Trifloxystrobin,Siskiyou,2024,21,80.8
+Trifloxystrobin,Siskiyou,2025,1,2.5
+Trifloxystrobin,Solano,2020,180,751
+Trifloxystrobin,Solano,2021,117,498
+Trifloxystrobin,Solano,2022,69,190
+Trifloxystrobin,Solano,2023,121,454
+Trifloxystrobin,Solano,2024,120,551
+Trifloxystrobin,Solano,2025,120,194
+Trifloxystrobin,Sonoma,2020,683,1005
+Trifloxystrobin,Sonoma,2021,390,912
+Trifloxystrobin,Sonoma,2022,439,1152
+Trifloxystrobin,Sonoma,2023,403,903
+Trifloxystrobin,Sonoma,2024,335,991
+Trifloxystrobin,Sonoma,2025,203,580
+Trifloxystrobin,Stanislaus,2020,550,2289
+Trifloxystrobin,Stanislaus,2021,436,1291
+Trifloxystrobin,Stanislaus,2022,286,1112
+Trifloxystrobin,Stanislaus,2023,384,1352
+Trifloxystrobin,Stanislaus,2024,499,1145
+Trifloxystrobin,Stanislaus,2025,250,1069
+Trifloxystrobin,Sutter,2020,122,527
+Trifloxystrobin,Sutter,2021,91,354
+Trifloxystrobin,Sutter,2022,46,173
+Trifloxystrobin,Sutter,2023,64,318
+Trifloxystrobin,Sutter,2024,83,396
+Trifloxystrobin,Sutter,2025,49,324
+Trifloxystrobin,Tehama,2020,78,402
+Trifloxystrobin,Tehama,2021,47,214
+Trifloxystrobin,Tehama,2022,27,103
+Trifloxystrobin,Tehama,2023,47,236
+Trifloxystrobin,Tehama,2024,34,207
+Trifloxystrobin,Tehama,2025,39,239
+Trifloxystrobin,Tulare,2020,1661,5992
+Trifloxystrobin,Tulare,2021,1542,5045
+Trifloxystrobin,Tulare,2022,1342,4369
+Trifloxystrobin,Tulare,2023,1205,3944
+Trifloxystrobin,Tulare,2024,1435,4123
+Trifloxystrobin,Tulare,2025,1011,2864
+Trifloxystrobin,Tuolumne,2025,6,3.2
+Trifloxystrobin,Ventura,2020,454,1285
+Trifloxystrobin,Ventura,2021,440,1409
+Trifloxystrobin,Ventura,2022,361,1066
+Trifloxystrobin,Ventura,2023,545,1746
+Trifloxystrobin,Ventura,2024,753,3011
+Trifloxystrobin,Ventura,2025,384,1634
+Trifloxystrobin,Yolo,2020,240,1337
+Trifloxystrobin,Yolo,2021,225,1085
+Trifloxystrobin,Yolo,2022,90,325
+Trifloxystrobin,Yolo,2023,183,812
+Trifloxystrobin,Yolo,2024,284,1555
+Trifloxystrobin,Yolo,2025,123,504
+Trifloxystrobin,Yuba,2020,19,104
+Trifloxystrobin,Yuba,2021,38,101
+Trifloxystrobin,Yuba,2022,17,96.9
+Trifloxystrobin,Yuba,2023,39,90.3
+Trifloxystrobin,Yuba,2024,20,113
+Trifloxystrobin,Yuba,2025,38,178

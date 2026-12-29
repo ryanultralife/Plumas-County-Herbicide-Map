@@ -19,6 +19,8 @@ jobs:
         run: node --test js/oregon-map.test.mjs scripts/check_application_counts.test.mjs
       - name: Water test extract and map layer
         run: python3 data/water-monitoring/test_public_extract.py && node --test js/water-tests.test.mjs js/visitor-geo.test.mjs js/home-inset.test.mjs js/planned-use.test.mjs js/caltrans-work-orders.test.mjs js/chemical-map.test.mjs middleware.test.mjs
+      - name: Chemical pages and search files
+        run: node --test js/chemical-pages.test.mjs
       - name: Watershed, timberland, and drinking-water source checks
         run: python3 -m pip install shapely && python3 scripts/test_watershed_build.py && node --test js/watersheds.test.mjs
       - name: PLSS centroid and PUR collapse tests

@@ -1,0 +1,243 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Fluopyram,Alabama,2013,32,32,0
+Fluopyram,Alabama,2015,8371,13236,17
+Fluopyram,Alabama,2016,2517,5924,37
+Fluopyram,Alabama,2017,18278,25364,24
+Fluopyram,Alabama,2018,1462,4197,24
+Fluopyram,Arizona,2013,0,1,13
+Fluopyram,Arizona,2014,162,162,0
+Fluopyram,Arizona,2015,84,83,0
+Fluopyram,Arizona,2016,47,60,1
+Fluopyram,Arizona,2017,66,78,1
+Fluopyram,Arizona,2018,136,136,0
+Fluopyram,Arkansas,2017,3398,6503,9
+Fluopyram,Arkansas,2018,0,8602,7
+Fluopyram,California,2013,17788,17788,0
+Fluopyram,California,2014,37426,37426,0
+Fluopyram,California,2015,50858,50858,0
+Fluopyram,California,2016,65980,65980,0
+Fluopyram,California,2017,89795,89795,0
+Fluopyram,California,2018,112686,112686,0
+Fluopyram,Colorado,2013,1469,1469,0
+Fluopyram,Colorado,2014,4392,6497,5
+Fluopyram,Colorado,2015,2125,2125,0
+Fluopyram,Colorado,2016,541,541,0
+Fluopyram,Colorado,2017,660,2159,11
+Fluopyram,Colorado,2018,3971,6384,5
+Fluopyram,Connecticut,2013,69,67,0
+Fluopyram,Connecticut,2014,144,144,0
+Fluopyram,Connecticut,2015,134,130,0
+Fluopyram,Connecticut,2016,89,89,0
+Fluopyram,Connecticut,2017,33,60,0
+Fluopyram,Connecticut,2018,172,174,0
+Fluopyram,Florida,2013,82,1505,46
+Fluopyram,Florida,2014,30,95,40
+Fluopyram,Florida,2015,1305,3335,19
+Fluopyram,Florida,2016,9291,11951,15
+Fluopyram,Florida,2017,15694,22222,0
+Fluopyram,Florida,2018,9243,13914,5
+Fluopyram,Georgia,2013,1843,2030,17
+Fluopyram,Georgia,2014,207,245,55
+Fluopyram,Georgia,2015,11043,15643,45
+Fluopyram,Georgia,2016,20144,25465,20
+Fluopyram,Georgia,2017,16991,20863,26
+Fluopyram,Georgia,2018,18869,23825,21
+Fluopyram,Idaho,2013,2118,6853,16
+Fluopyram,Idaho,2014,12872,12872,0
+Fluopyram,Idaho,2015,13619,13628,1
+Fluopyram,Idaho,2016,17527,17527,0
+Fluopyram,Idaho,2017,19921,19921,0
+Fluopyram,Idaho,2018,27563,27855,0
+Fluopyram,Illinois,2013,74,74,0
+Fluopyram,Illinois,2014,55,55,0
+Fluopyram,Illinois,2015,48,48,0
+Fluopyram,Illinois,2016,176,176,0
+Fluopyram,Illinois,2017,1066,1066,0
+Fluopyram,Illinois,2018,383,383,0
+Fluopyram,Indiana,2013,94,94,0
+Fluopyram,Indiana,2014,984,984,0
+Fluopyram,Indiana,2015,943,964,8
+Fluopyram,Indiana,2016,607,615,8
+Fluopyram,Indiana,2017,249,252,8
+Fluopyram,Indiana,2018,658,658,0
+Fluopyram,Iowa,2013,3,3,0
+Fluopyram,Iowa,2016,4,4,0
+Fluopyram,Iowa,2017,39,39,0
+Fluopyram,Iowa,2018,5,5,0
+Fluopyram,Kansas,2013,99,99,0
+Fluopyram,Kansas,2014,126,126,0
+Fluopyram,Kansas,2015,83,83,0
+Fluopyram,Kansas,2016,18,18,0
+Fluopyram,Kansas,2018,40,40,0
+Fluopyram,Kentucky,2014,78,78,0
+Fluopyram,Kentucky,2015,69,69,0
+Fluopyram,Kentucky,2016,27,27,0
+Fluopyram,Kentucky,2017,8,8,0
+Fluopyram,Louisiana,2017,0,4437,9
+Fluopyram,Louisiana,2018,9180,14752,7
+Fluopyram,Maine,2014,5,6,6
+Fluopyram,Maine,2015,511,562,6
+Fluopyram,Maine,2016,1118,1206,6
+Fluopyram,Maine,2017,355,410,6
+Fluopyram,Maine,2018,398,418,6
+Fluopyram,Maryland,2013,116,116,0
+Fluopyram,Maryland,2014,185,185,0
+Fluopyram,Maryland,2015,213,213,0
+Fluopyram,Maryland,2016,19,19,0
+Fluopyram,Maryland,2017,156,156,0
+Fluopyram,Maryland,2018,129,129,0
+Fluopyram,Massachusetts,2013,114,111,0
+Fluopyram,Massachusetts,2014,246,246,0
+Fluopyram,Massachusetts,2015,206,206,0
+Fluopyram,Massachusetts,2016,162,162,0
+Fluopyram,Massachusetts,2017,164,164,0
+Fluopyram,Massachusetts,2018,375,375,0
+Fluopyram,Michigan,2013,4034,5574,25
+Fluopyram,Michigan,2014,10919,12648,25
+Fluopyram,Michigan,2015,13359,15965,10
+Fluopyram,Michigan,2016,6651,8385,20
+Fluopyram,Michigan,2017,7992,9432,26
+Fluopyram,Michigan,2018,12775,16526,19
+Fluopyram,Minnesota,2013,131,521,50
+Fluopyram,Minnesota,2014,808,1796,40
+Fluopyram,Minnesota,2015,620,1570,23
+Fluopyram,Minnesota,2016,309,1534,16
+Fluopyram,Minnesota,2017,2397,3172,24
+Fluopyram,Minnesota,2018,1112,2114,17
+Fluopyram,Mississippi,2015,336,2601,15
+Fluopyram,Mississippi,2016,75,75,0
+Fluopyram,Mississippi,2017,4369,15233,41
+Fluopyram,Mississippi,2018,151,2979,13
+Fluopyram,Missouri,2017,18,18,0
+Fluopyram,Montana,2013,0,190,10
+Fluopyram,Montana,2014,0,233,10
+Fluopyram,Montana,2015,0,286,10
+Fluopyram,Montana,2016,59,298,4
+Fluopyram,Montana,2017,0,476,10
+Fluopyram,Montana,2018,85,508,4
+Fluopyram,Nebraska,2013,1479,1896,8
+Fluopyram,Nebraska,2014,2651,2745,11
+Fluopyram,Nebraska,2015,1784,1935,5
+Fluopyram,Nebraska,2016,212,212,0
+Fluopyram,Nebraska,2017,138,408,11
+Fluopyram,Nebraska,2018,392,383,0
+Fluopyram,Nevada,2013,150,152,0
+Fluopyram,Nevada,2014,172,172,0
+Fluopyram,Nevada,2015,131,131,0
+Fluopyram,Nevada,2016,143,143,0
+Fluopyram,Nevada,2017,53,53,0
+Fluopyram,Nevada,2018,9,9,0
+Fluopyram,New Hampshire,2017,13,13,0
+Fluopyram,New Hampshire,2018,1,1,0
+Fluopyram,New Jersey,2013,61,60,0
+Fluopyram,New Jersey,2014,229,229,0
+Fluopyram,New Jersey,2015,130,130,0
+Fluopyram,New Jersey,2016,89,89,0
+Fluopyram,New Jersey,2017,76,80,0
+Fluopyram,New Jersey,2018,274,274,0
+Fluopyram,New Mexico,2013,44,44,0
+Fluopyram,New Mexico,2014,567,567,0
+Fluopyram,New Mexico,2015,41,41,0
+Fluopyram,New Mexico,2016,22,22,0
+Fluopyram,New Mexico,2017,71,71,0
+Fluopyram,New Mexico,2018,322,322,0
+Fluopyram,New York,2013,264,1574,29
+Fluopyram,New York,2014,2621,3561,35
+Fluopyram,New York,2015,2359,3207,34
+Fluopyram,New York,2016,2512,3127,30
+Fluopyram,New York,2017,2456,2541,12
+Fluopyram,New York,2018,7731,8101,0
+Fluopyram,North Carolina,2013,1374,1756,29
+Fluopyram,North Carolina,2014,20,431,34
+Fluopyram,North Carolina,2015,270,3415,59
+Fluopyram,North Carolina,2016,2417,3201,12
+Fluopyram,North Carolina,2017,3625,5970,28
+Fluopyram,North Carolina,2018,397,4803,35
+Fluopyram,North Dakota,2013,393,579,16
+Fluopyram,North Dakota,2014,63,177,19
+Fluopyram,North Dakota,2015,571,8091,25
+Fluopyram,North Dakota,2017,260,3779,23
+Fluopyram,North Dakota,2018,479,560,8
+Fluopyram,Ohio,2013,22,22,0
+Fluopyram,Ohio,2014,0,69,12
+Fluopyram,Ohio,2015,66,153,12
+Fluopyram,Ohio,2016,154,154,0
+Fluopyram,Ohio,2017,59,59,0
+Fluopyram,Ohio,2018,160,160,0
+Fluopyram,Oklahoma,2018,7,7,0
+Fluopyram,Oregon,2013,795,1766,5
+Fluopyram,Oregon,2014,1542,2314,2
+Fluopyram,Oregon,2015,980,1564,1
+Fluopyram,Oregon,2016,1644,1967,0
+Fluopyram,Oregon,2017,3304,3837,0
+Fluopyram,Oregon,2018,5210,10257,1
+Fluopyram,Pennsylvania,2013,661,803,47
+Fluopyram,Pennsylvania,2014,2276,2444,29
+Fluopyram,Pennsylvania,2015,3736,3923,15
+Fluopyram,Pennsylvania,2016,618,723,34
+Fluopyram,Pennsylvania,2017,2313,2573,37
+Fluopyram,Pennsylvania,2018,1612,1666,3
+Fluopyram,Rhode Island,2017,7,7,0
+Fluopyram,Rhode Island,2018,1,1,0
+Fluopyram,South Carolina,2013,116,443,17
+Fluopyram,South Carolina,2014,28,56,10
+Fluopyram,South Carolina,2015,11,1255,30
+Fluopyram,South Carolina,2016,6,1256,30
+Fluopyram,South Carolina,2017,21,2881,30
+Fluopyram,South Carolina,2018,802,2204,20
+Fluopyram,South Dakota,2014,0,1,14
+Fluopyram,South Dakota,2015,29,29,0
+Fluopyram,South Dakota,2017,3,3,2
+Fluopyram,South Dakota,2018,0,0,0
+Fluopyram,Tennessee,2013,7,7,0
+Fluopyram,Tennessee,2014,23,23,0
+Fluopyram,Tennessee,2015,677,5352,13
+Fluopyram,Tennessee,2016,0,70,6
+Fluopyram,Tennessee,2017,0,7410,42
+Fluopyram,Tennessee,2018,0,10,27
+Fluopyram,Texas,2013,152,192,11
+Fluopyram,Texas,2015,1573,2966,74
+Fluopyram,Texas,2016,383,391,5
+Fluopyram,Texas,2017,2714,4422,49
+Fluopyram,Texas,2018,2822,4839,62
+Fluopyram,Utah,2013,15,16,0
+Fluopyram,Utah,2014,34,34,0
+Fluopyram,Utah,2015,26,26,0
+Fluopyram,Utah,2016,24,24,0
+Fluopyram,Utah,2017,21,21,0
+Fluopyram,Utah,2018,35,35,0
+Fluopyram,Vermont,2013,70,69,0
+Fluopyram,Vermont,2014,152,152,0
+Fluopyram,Vermont,2015,129,129,0
+Fluopyram,Vermont,2016,103,103,0
+Fluopyram,Vermont,2017,87,87,0
+Fluopyram,Vermont,2018,259,259,0
+Fluopyram,Virginia,2013,2239,2344,25
+Fluopyram,Virginia,2014,1303,1356,17
+Fluopyram,Virginia,2015,540,793,17
+Fluopyram,Virginia,2016,765,765,0
+Fluopyram,Virginia,2017,1668,1995,25
+Fluopyram,Virginia,2018,13,959,22
+Fluopyram,Washington,2013,2700,7399,7
+Fluopyram,Washington,2014,11017,12843,0
+Fluopyram,Washington,2015,6397,7163,0
+Fluopyram,Washington,2016,21184,21798,0
+Fluopyram,Washington,2017,17529,21223,0
+Fluopyram,Washington,2018,20349,22121,1
+Fluopyram,West Virginia,2013,321,321,0
+Fluopyram,West Virginia,2014,367,367,0
+Fluopyram,West Virginia,2015,98,380,14
+Fluopyram,West Virginia,2017,41,337,35
+Fluopyram,West Virginia,2018,22,157,34
+Fluopyram,Wisconsin,2013,1343,1791,36
+Fluopyram,Wisconsin,2014,1742,2287,27
+Fluopyram,Wisconsin,2015,1218,1668,27
+Fluopyram,Wisconsin,2016,2362,3151,29
+Fluopyram,Wisconsin,2017,2301,2969,0
+Fluopyram,Wisconsin,2018,2505,3035,2
+Fluopyram,Wyoming,2013,0,0,0
+Fluopyram,Wyoming,2014,0,8,5
+Fluopyram,Wyoming,2015,28,28,0
+Fluopyram,Wyoming,2016,0,0,0
+Fluopyram,Wyoming,2017,0,2,2
+Fluopyram,Wyoming,2018,0,0,0

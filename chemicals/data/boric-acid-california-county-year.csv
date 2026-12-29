@@ -1,0 +1,340 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Boric acid,Alameda,2020,303,6118
+Boric acid,Alameda,2021,439,7964
+Boric acid,Alameda,2022,404,6228
+Boric acid,Alameda,2023,523,4416
+Boric acid,Alpine,2020,3,0.4
+Boric acid,Alpine,2021,3,0.1
+Boric acid,Alpine,2022,6,0.3
+Boric acid,Alpine,2023,5,0.1
+Boric acid,Alpine,2025,5,0.4
+Boric acid,Amador,2020,53,2.4
+Boric acid,Amador,2021,64,11.3
+Boric acid,Amador,2022,64,342
+Boric acid,Amador,2023,63,249
+Boric acid,Amador,2024,75,3119
+Boric acid,Amador,2025,108,328
+Boric acid,Butte,2020,95,468
+Boric acid,Butte,2021,136,1365
+Boric acid,Butte,2022,139,259
+Boric acid,Butte,2023,143,361
+Boric acid,Butte,2024,150,1101
+Boric acid,Butte,2025,175,426
+Boric acid,Calaveras,2020,70,5974
+Boric acid,Calaveras,2021,77,34.2
+Boric acid,Calaveras,2022,81,29.0
+Boric acid,Calaveras,2023,79,2199
+Boric acid,Calaveras,2024,63,5930
+Boric acid,Calaveras,2025,71,11.6
+Boric acid,Colusa,2020,42,18.2
+Boric acid,Colusa,2021,39,27.1
+Boric acid,Colusa,2022,35,245
+Boric acid,Colusa,2023,47,381
+Boric acid,Colusa,2024,39,16.5
+Boric acid,Colusa,2025,45,15.1
+Boric acid,Contra Costa,2020,338,8984
+Boric acid,Contra Costa,2021,415,14938
+Boric acid,Contra Costa,2022,440,5295
+Boric acid,Contra Costa,2023,520,6312
+Boric acid,Contra Costa,2024,569,7094
+Boric acid,Contra Costa,2025,652,10885
+Boric acid,Del Norte,2020,15,23.3
+Boric acid,Del Norte,2021,13,10.2
+Boric acid,Del Norte,2022,17,16.9
+Boric acid,Del Norte,2023,18,17.4
+Boric acid,Del Norte,2024,27,13.8
+Boric acid,Del Norte,2025,26,8.3
+Boric acid,El Dorado,2020,158,466
+Boric acid,El Dorado,2021,157,913
+Boric acid,El Dorado,2022,197,836
+Boric acid,El Dorado,2023,251,996
+Boric acid,El Dorado,2024,261,708
+Boric acid,El Dorado,2025,293,2157
+Boric acid,Fresno,2020,251,39795
+Boric acid,Fresno,2021,254,28006
+Boric acid,Fresno,2022,250,27813
+Boric acid,Fresno,2023,243,39272
+Boric acid,Fresno,2024,249,15204
+Boric acid,Fresno,2025,323,247394
+Boric acid,Glenn,2020,35,504
+Boric acid,Glenn,2021,38,161
+Boric acid,Glenn,2022,41,11.5
+Boric acid,Glenn,2023,51,23.1
+Boric acid,Glenn,2024,54,15.0
+Boric acid,Glenn,2025,56,188
+Boric acid,Humboldt,2020,29,189
+Boric acid,Humboldt,2021,48,145
+Boric acid,Humboldt,2022,34,151
+Boric acid,Humboldt,2023,48,133
+Boric acid,Humboldt,2024,53,91.1
+Boric acid,Humboldt,2025,41,103
+Boric acid,Imperial,2020,84,174
+Boric acid,Imperial,2021,72,146
+Boric acid,Imperial,2022,76,122
+Boric acid,Imperial,2023,102,158
+Boric acid,Imperial,2024,91,217
+Boric acid,Imperial,2025,132,8497
+Boric acid,Inyo,2020,21,7.0
+Boric acid,Inyo,2021,14,7.7
+Boric acid,Inyo,2022,8,193
+Boric acid,Inyo,2023,6,0.5
+Boric acid,Inyo,2024,5,0.4
+Boric acid,Inyo,2025,8,2.7
+Boric acid,Kern,2020,175,10360
+Boric acid,Kern,2021,194,18192
+Boric acid,Kern,2022,184,10486
+Boric acid,Kern,2023,186,7365
+Boric acid,Kern,2024,285,19885
+Boric acid,Kern,2025,315,19106
+Boric acid,Kings,2020,76,666
+Boric acid,Kings,2021,73,453
+Boric acid,Kings,2022,93,1073
+Boric acid,Kings,2023,90,586
+Boric acid,Kings,2024,79,767
+Boric acid,Kings,2025,104,3161
+Boric acid,Lake,2020,42,10.2
+Boric acid,Lake,2021,38,30.5
+Boric acid,Lake,2022,24,35.1
+Boric acid,Lake,2023,21,26.8
+Boric acid,Lake,2024,19,19.2
+Boric acid,Lake,2025,34,31.5
+Boric acid,Lassen,2020,10,2.4
+Boric acid,Lassen,2021,7,17.6
+Boric acid,Lassen,2022,6,3.5
+Boric acid,Lassen,2023,12,3.0
+Boric acid,Lassen,2024,10,9.1
+Boric acid,Lassen,2025,7,3.9
+Boric acid,Los Angeles,2020,1821,123433
+Boric acid,Los Angeles,2021,1950,165721
+Boric acid,Los Angeles,2022,2140,260632
+Boric acid,Los Angeles,2023,2259,119546
+Boric acid,Los Angeles,2024,2317,139070
+Boric acid,Los Angeles,2025,2437,145754
+Boric acid,Madera,2020,96,83.7
+Boric acid,Madera,2021,104,166
+Boric acid,Madera,2022,95,1653
+Boric acid,Madera,2023,104,1856
+Boric acid,Madera,2024,113,43434
+Boric acid,Madera,2025,128,851
+Boric acid,Marin,2020,172,519
+Boric acid,Marin,2021,172,985
+Boric acid,Marin,2022,201,1268
+Boric acid,Marin,2023,182,1347
+Boric acid,Marin,2024,191,1372
+Boric acid,Marin,2025,231,1040
+Boric acid,Mariposa,2020,46,13.8
+Boric acid,Mariposa,2021,27,6.5
+Boric acid,Mariposa,2022,32,346
+Boric acid,Mariposa,2023,26,13.1
+Boric acid,Mariposa,2024,34,13.5
+Boric acid,Mariposa,2025,35,22.2
+Boric acid,Mendocino,2020,30,8.8
+Boric acid,Mendocino,2021,39,19.1
+Boric acid,Mendocino,2022,51,20.3
+Boric acid,Mendocino,2023,57,14.1
+Boric acid,Mendocino,2024,62,27.4
+Boric acid,Mendocino,2025,54,35.9
+Boric acid,Merced,2020,179,177880
+Boric acid,Merced,2021,189,122996
+Boric acid,Merced,2022,177,202848
+Boric acid,Merced,2023,176,206856
+Boric acid,Merced,2024,186,376338
+Boric acid,Merced,2025,231,262500
+Boric acid,Modoc,2020,19,5.0
+Boric acid,Modoc,2022,3,0.1
+Boric acid,Modoc,2023,7,0.4
+Boric acid,Modoc,2024,2,0.1
+Boric acid,Mono,2020,18,5.0
+Boric acid,Mono,2021,7,24.6
+Boric acid,Mono,2022,2,0.6
+Boric acid,Mono,2024,4,0.7
+Boric acid,Mono,2025,9,3.2
+Boric acid,Monterey,2020,131,1909
+Boric acid,Monterey,2021,149,4050
+Boric acid,Monterey,2022,137,7755
+Boric acid,Monterey,2023,140,6773
+Boric acid,Monterey,2024,161,932
+Boric acid,Monterey,2025,187,4614
+Boric acid,Napa,2020,78,146
+Boric acid,Napa,2021,81,616
+Boric acid,Napa,2022,92,612
+Boric acid,Napa,2023,103,1093
+Boric acid,Napa,2024,122,558
+Boric acid,Napa,2025,170,208
+Boric acid,Nevada,2020,45,700
+Boric acid,Nevada,2021,46,45.3
+Boric acid,Nevada,2022,59,70.4
+Boric acid,Nevada,2023,70,110
+Boric acid,Nevada,2024,74,240
+Boric acid,Nevada,2025,104,683
+Boric acid,Orange,2020,1026,49579
+Boric acid,Orange,2021,968,34540
+Boric acid,Orange,2022,1034,30840
+Boric acid,Orange,2023,1192,20492
+Boric acid,Orange,2024,1114,23646
+Boric acid,Orange,2025,1279,43867
+Boric acid,Placer,2020,264,4117
+Boric acid,Placer,2021,297,8660
+Boric acid,Placer,2022,374,9917
+Boric acid,Placer,2023,401,2953
+Boric acid,Placer,2024,449,5416
+Boric acid,Placer,2025,443,9965
+Boric acid,Plumas,2020,14,8.2
+Boric acid,Plumas,2021,8,2.5
+Boric acid,Plumas,2022,11,21.4
+Boric acid,Plumas,2023,10,6.9
+Boric acid,Plumas,2024,14,12.4
+Boric acid,Riverside,2020,748,15491
+Boric acid,Riverside,2021,728,21326
+Boric acid,Riverside,2022,820,25535
+Boric acid,Riverside,2023,1001,19222
+Boric acid,Riverside,2024,1071,25878
+Boric acid,Riverside,2025,1137,28380
+Boric acid,Sacramento,2020,562,16528
+Boric acid,Sacramento,2021,651,33482
+Boric acid,Sacramento,2022,659,25616
+Boric acid,Sacramento,2023,726,16174
+Boric acid,Sacramento,2024,766,25396
+Boric acid,Sacramento,2025,755,34146
+Boric acid,San Benito,2020,53,31.5
+Boric acid,San Benito,2021,61,297
+Boric acid,San Benito,2022,54,1569
+Boric acid,San Benito,2023,48,540
+Boric acid,San Benito,2024,81,2050
+Boric acid,San Benito,2025,93,591
+Boric acid,San Bernardino,2020,544,35250
+Boric acid,San Bernardino,2021,553,24856
+Boric acid,San Bernardino,2022,622,32058
+Boric acid,San Bernardino,2023,710,24237
+Boric acid,San Bernardino,2024,751,22477
+Boric acid,San Bernardino,2025,798,25303
+Boric acid,San Diego,2020,820,30119
+Boric acid,San Diego,2021,878,31258
+Boric acid,San Diego,2022,1012,25668
+Boric acid,San Diego,2023,1038,45182
+Boric acid,San Diego,2024,1211,33061
+Boric acid,San Diego,2025,1336,37145
+Boric acid,San Francisco,2020,171,1272
+Boric acid,San Francisco,2021,205,798
+Boric acid,San Francisco,2022,213,1248
+Boric acid,San Francisco,2023,218,689
+Boric acid,San Francisco,2024,264,389
+Boric acid,San Francisco,2025,289,501
+Boric acid,San Joaquin,2020,359,4886
+Boric acid,San Joaquin,2021,396,6741
+Boric acid,San Joaquin,2022,408,3851
+Boric acid,San Joaquin,2023,456,6819
+Boric acid,San Joaquin,2024,475,5878
+Boric acid,San Joaquin,2025,524,11589
+Boric acid,San Luis Obispo,2020,76,326
+Boric acid,San Luis Obispo,2021,70,992
+Boric acid,San Luis Obispo,2022,78,1370
+Boric acid,San Luis Obispo,2023,73,156
+Boric acid,San Luis Obispo,2024,82,2056
+Boric acid,San Luis Obispo,2025,98,2727
+Boric acid,San Mateo,2020,236,2616
+Boric acid,San Mateo,2021,320,10814
+Boric acid,San Mateo,2022,338,10774
+Boric acid,San Mateo,2023,350,7519
+Boric acid,San Mateo,2024,384,5571
+Boric acid,San Mateo,2025,438,4432
+Boric acid,Santa Barbara,2020,131,2767
+Boric acid,Santa Barbara,2021,124,1995
+Boric acid,Santa Barbara,2022,143,3706
+Boric acid,Santa Barbara,2023,145,1369
+Boric acid,Santa Barbara,2024,125,4033
+Boric acid,Santa Barbara,2025,194,3437
+Boric acid,Santa Clara,2020,435,28744
+Boric acid,Santa Clara,2021,526,40141
+Boric acid,Santa Clara,2022,571,35797
+Boric acid,Santa Clara,2023,574,30316
+Boric acid,Santa Clara,2024,673,23369
+Boric acid,Santa Clara,2025,656,28728
+Boric acid,Santa Cruz,2020,84,397
+Boric acid,Santa Cruz,2021,107,1270
+Boric acid,Santa Cruz,2022,110,2373
+Boric acid,Santa Cruz,2023,119,1761
+Boric acid,Santa Cruz,2024,155,135
+Boric acid,Santa Cruz,2025,164,122
+Boric acid,Shasta,2020,82,892
+Boric acid,Shasta,2021,83,99.4
+Boric acid,Shasta,2022,85,63.5
+Boric acid,Shasta,2023,81,334
+Boric acid,Shasta,2024,86,292
+Boric acid,Shasta,2025,77,358
+Boric acid,Sierra,2020,1,0.2
+Boric acid,Sierra,2022,5,1.7
+Boric acid,Sierra,2023,5,2.6
+Boric acid,Sierra,2024,8,1.5
+Boric acid,Sierra,2025,6,2.0
+Boric acid,Siskiyou,2020,25,109
+Boric acid,Siskiyou,2021,38,8.2
+Boric acid,Siskiyou,2022,15,1.7
+Boric acid,Siskiyou,2023,24,14.4
+Boric acid,Siskiyou,2024,28,3.5
+Boric acid,Siskiyou,2025,33,7.2
+Boric acid,Solano,2020,220,2724
+Boric acid,Solano,2021,235,7079
+Boric acid,Solano,2022,261,3191
+Boric acid,Solano,2023,262,1948
+Boric acid,Solano,2024,295,1569
+Boric acid,Solano,2025,331,3182
+Boric acid,Sonoma,2020,158,1421
+Boric acid,Sonoma,2021,155,1749
+Boric acid,Sonoma,2022,176,1816
+Boric acid,Sonoma,2023,163,1524
+Boric acid,Sonoma,2024,205,1254
+Boric acid,Sonoma,2025,257,892
+Boric acid,Stanislaus,2020,303,148563
+Boric acid,Stanislaus,2021,306,123930
+Boric acid,Stanislaus,2022,329,131213
+Boric acid,Stanislaus,2023,321,155792
+Boric acid,Stanislaus,2024,386,286217
+Boric acid,Sutter,2020,79,561
+Boric acid,Sutter,2021,118,347
+Boric acid,Sutter,2022,154,974
+Boric acid,Sutter,2023,153,200
+Boric acid,Sutter,2024,175,154
+Boric acid,Sutter,2025,192,270
+Boric acid,Tehama,2020,66,144
+Boric acid,Tehama,2021,68,36.6
+Boric acid,Tehama,2022,60,17.9
+Boric acid,Tehama,2023,63,33.2
+Boric acid,Tehama,2024,53,36.2
+Boric acid,Tehama,2025,72,89.5
+Boric acid,Trinity,2020,3,0.1
+Boric acid,Trinity,2021,14,0.5
+Boric acid,Trinity,2022,7,2.6
+Boric acid,Trinity,2023,4,4.0
+Boric acid,Trinity,2024,3,0.5
+Boric acid,Trinity,2025,4,2.9
+Boric acid,Tulare,2020,151,655
+Boric acid,Tulare,2021,136,1159
+Boric acid,Tulare,2022,133,784
+Boric acid,Tulare,2023,108,999
+Boric acid,Tulare,2024,107,1008
+Boric acid,Tulare,2025,126,12769
+Boric acid,Tuolumne,2020,95,4154
+Boric acid,Tuolumne,2021,62,250
+Boric acid,Tuolumne,2022,53,16.7
+Boric acid,Tuolumne,2023,56,6.8
+Boric acid,Tuolumne,2024,44,8.2
+Boric acid,Tuolumne,2025,50,9.1
+Boric acid,Ventura,2020,260,6290
+Boric acid,Ventura,2021,261,3219
+Boric acid,Ventura,2022,323,6087
+Boric acid,Ventura,2023,318,3961
+Boric acid,Ventura,2024,354,6293
+Boric acid,Ventura,2025,363,15359
+Boric acid,Yolo,2020,232,569
+Boric acid,Yolo,2021,273,3403
+Boric acid,Yolo,2022,272,1364
+Boric acid,Yolo,2023,305,1794
+Boric acid,Yolo,2024,309,1065
+Boric acid,Yolo,2025,341,3420
+Boric acid,Yuba,2020,86,57.9
+Boric acid,Yuba,2021,95,60.9
+Boric acid,Yuba,2022,113,64.2
+Boric acid,Yuba,2023,143,399
+Boric acid,Yuba,2024,154,2095
+Boric acid,Yuba,2025,183,244

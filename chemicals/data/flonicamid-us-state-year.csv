@@ -1,0 +1,140 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Flonicamid,Alabama,2014,0,13,10
+Flonicamid,Alabama,2015,28,28,0
+Flonicamid,Alabama,2016,77,77,0
+Flonicamid,Arizona,2013,3210,3486,0
+Flonicamid,Arizona,2014,3740,4237,0
+Flonicamid,Arizona,2015,1303,1614,0
+Flonicamid,Arizona,2016,11707,11841,0
+Flonicamid,Arizona,2017,7476,7476,0
+Flonicamid,Arizona,2018,1732,1732,0
+Flonicamid,Arkansas,2015,418,1447,15
+Flonicamid,California,2013,39115,39115,0
+Flonicamid,California,2014,37661,37661,0
+Flonicamid,California,2015,41875,41875,0
+Flonicamid,California,2016,45667,45667,0
+Flonicamid,California,2017,61260,61260,0
+Flonicamid,California,2018,48891,48891,0
+Flonicamid,Colorado,2013,112,93,0
+Flonicamid,Colorado,2014,37,43,0
+Flonicamid,Colorado,2015,3510,3510,0
+Flonicamid,Colorado,2016,409,245,0
+Flonicamid,Colorado,2017,76,88,0
+Flonicamid,Colorado,2018,48,48,0
+Flonicamid,Delaware,2017,6,6,0
+Flonicamid,Florida,2013,4,8,25
+Flonicamid,Florida,2014,13,13,0
+Flonicamid,Florida,2015,153,273,15
+Flonicamid,Florida,2016,84,84,0
+Flonicamid,Florida,2017,85,85,0
+Flonicamid,Florida,2018,901,1111,7
+Flonicamid,Georgia,2014,192,320,39
+Flonicamid,Georgia,2015,936,1422,73
+Flonicamid,Georgia,2016,1514,2492,39
+Flonicamid,Georgia,2018,3389,11186,58
+Flonicamid,Idaho,2013,2323,2752,10
+Flonicamid,Idaho,2014,652,652,0
+Flonicamid,Idaho,2015,1796,3006,1
+Flonicamid,Idaho,2016,3094,4070,10
+Flonicamid,Idaho,2017,2252,5726,2
+Flonicamid,Idaho,2018,743,968,8
+Flonicamid,Indiana,2013,10,89,0
+Flonicamid,Indiana,2014,0,0,0
+Flonicamid,Indiana,2016,5,25,0
+Flonicamid,Indiana,2017,5,23,0
+Flonicamid,Indiana,2018,37,37,0
+Flonicamid,Iowa,2016,1,1,0
+Flonicamid,Iowa,2017,773,10215,87
+Flonicamid,Iowa,2018,0,843,24
+Flonicamid,Kansas,2014,6,6,0
+Flonicamid,Kansas,2015,57,57,0
+Flonicamid,Louisiana,2015,84,122,10
+Flonicamid,Maine,2014,93,106,6
+Flonicamid,Maine,2015,222,244,6
+Flonicamid,Maine,2016,41,44,6
+Flonicamid,Maine,2017,168,176,6
+Flonicamid,Maine,2018,575,604,6
+Flonicamid,Maryland,2017,26,26,0
+Flonicamid,Maryland,2018,6,6,0
+Flonicamid,Massachusetts,2018,153,153,0
+Flonicamid,Michigan,2013,288,770,3
+Flonicamid,Michigan,2014,12,12,0
+Flonicamid,Michigan,2016,44,164,0
+Flonicamid,Michigan,2017,120,555,22
+Flonicamid,Michigan,2018,67,269,27
+Flonicamid,Minnesota,2016,403,2151,34
+Flonicamid,Mississippi,2013,321,1465,38
+Flonicamid,Mississippi,2015,0,1871,52
+Flonicamid,Montana,2013,211,284,14
+Flonicamid,Montana,2014,158,209,14
+Flonicamid,Montana,2015,2,1137,23
+Flonicamid,Montana,2016,1026,1275,8
+Flonicamid,Montana,2017,63,89,14
+Flonicamid,Montana,2018,4,29,10
+Flonicamid,Nebraska,2014,170,170,0
+Flonicamid,Nebraska,2015,1131,1845,8
+Flonicamid,Nebraska,2018,0,2460,29
+Flonicamid,Nevada,2013,84,80,0
+Flonicamid,Nevada,2014,23,24,0
+Flonicamid,Nevada,2015,77,894,4
+Flonicamid,Nevada,2016,119,220,4
+Flonicamid,Nevada,2017,742,743,0
+Flonicamid,Nevada,2018,0,0,0
+Flonicamid,New Jersey,2017,14,76,14
+Flonicamid,New Jersey,2018,7,7,0
+Flonicamid,New Mexico,2013,75,75,0
+Flonicamid,New Mexico,2014,243,252,11
+Flonicamid,New Mexico,2015,399,423,10
+Flonicamid,New Mexico,2016,297,297,0
+Flonicamid,New Mexico,2017,3809,4071,8
+Flonicamid,New Mexico,2018,1841,1970,6
+Flonicamid,New York,2014,1551,1675,9
+Flonicamid,New York,2015,1591,1704,14
+Flonicamid,New York,2016,3704,3746,5
+Flonicamid,New York,2017,1496,1583,14
+Flonicamid,New York,2018,2924,3380,24
+Flonicamid,Ohio,2013,330,645,10
+Flonicamid,Ohio,2016,151,222,10
+Flonicamid,Ohio,2017,168,241,13
+Flonicamid,Ohio,2018,170,256,13
+Flonicamid,Oregon,2013,553,954,5
+Flonicamid,Oregon,2014,416,503,21
+Flonicamid,Oregon,2015,2713,3994,18
+Flonicamid,Oregon,2016,1744,2327,18
+Flonicamid,Oregon,2017,2058,4078,1
+Flonicamid,Oregon,2018,1476,4135,19
+Flonicamid,Pennsylvania,2017,65,185,26
+Flonicamid,Pennsylvania,2018,21,86,27
+Flonicamid,South Carolina,2015,7,7,0
+Flonicamid,South Dakota,2015,0,0,0
+Flonicamid,South Dakota,2018,1085,5632,25
+Flonicamid,Tennessee,2015,0,750,19
+Flonicamid,Texas,2013,646,1328,37
+Flonicamid,Texas,2014,436,810,49
+Flonicamid,Texas,2015,0,159,27
+Flonicamid,Texas,2017,0,1400,27
+Flonicamid,Texas,2018,0,399,22
+Flonicamid,Utah,2013,11,11,0
+Flonicamid,Utah,2014,2,2,0
+Flonicamid,Utah,2015,5,5,0
+Flonicamid,Utah,2016,14,11,0
+Flonicamid,Utah,2017,2,2,0
+Flonicamid,Utah,2018,2,2,0
+Flonicamid,Vermont,2018,96,96,0
+Flonicamid,Virginia,2016,30,174,46
+Flonicamid,Virginia,2017,263,371,32
+Flonicamid,Washington,2013,3575,3904,21
+Flonicamid,Washington,2014,5015,6337,32
+Flonicamid,Washington,2015,1607,2369,26
+Flonicamid,Washington,2016,4912,5438,26
+Flonicamid,Washington,2017,1242,3998,10
+Flonicamid,Washington,2018,229,374,31
+Flonicamid,West Virginia,2016,5,5,0
+Flonicamid,West Virginia,2017,11,11,0
+Flonicamid,Wisconsin,2014,219,250,16
+Flonicamid,Wyoming,2013,2,2,0
+Flonicamid,Wyoming,2014,1,1,0
+Flonicamid,Wyoming,2015,444,1312,10
+Flonicamid,Wyoming,2016,3,3,0
+Flonicamid,Wyoming,2017,0,0,0
+Flonicamid,Wyoming,2018,0,0,0

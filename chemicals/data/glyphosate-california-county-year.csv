@@ -1,0 +1,347 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Glyphosate,Alameda,2020,1534,30214
+Glyphosate,Alameda,2021,1575,26313
+Glyphosate,Alameda,2022,1447,21638
+Glyphosate,Alameda,2023,1571,36237
+Glyphosate,Alpine,2020,4,33.0
+Glyphosate,Alpine,2021,6,73.7
+Glyphosate,Alpine,2022,8,50.0
+Glyphosate,Alpine,2023,3,101
+Glyphosate,Alpine,2024,6,96.2
+Glyphosate,Alpine,2025,7,257
+Glyphosate,Amador,2020,502,9204
+Glyphosate,Amador,2021,524,12535
+Glyphosate,Amador,2022,562,9689
+Glyphosate,Amador,2023,498,10738
+Glyphosate,Amador,2024,470,11981
+Glyphosate,Amador,2025,410,9355
+Glyphosate,Butte,2020,4192,237739
+Glyphosate,Butte,2021,3656,229691
+Glyphosate,Butte,2022,3357,208911
+Glyphosate,Butte,2023,3416,215488
+Glyphosate,Butte,2024,3431,222931
+Glyphosate,Butte,2025,3861,250146
+Glyphosate,Calaveras,2020,581,21268
+Glyphosate,Calaveras,2021,602,17648
+Glyphosate,Calaveras,2022,581,22946
+Glyphosate,Calaveras,2023,464,12673
+Glyphosate,Calaveras,2024,469,16292
+Glyphosate,Calaveras,2025,461,16627
+Glyphosate,Colusa,2020,2343,269114
+Glyphosate,Colusa,2021,2073,255185
+Glyphosate,Colusa,2022,1738,202787
+Glyphosate,Colusa,2023,2121,275101
+Glyphosate,Colusa,2024,2096,287034
+Glyphosate,Colusa,2025,2297,299461
+Glyphosate,Contra Costa,2020,1653,50992
+Glyphosate,Contra Costa,2021,1584,47727
+Glyphosate,Contra Costa,2022,1534,41058
+Glyphosate,Contra Costa,2023,1640,59257
+Glyphosate,Contra Costa,2024,1691,63259
+Glyphosate,Contra Costa,2025,1738,67430
+Glyphosate,Del Norte,2020,87,624
+Glyphosate,Del Norte,2021,67,1086
+Glyphosate,Del Norte,2022,72,568
+Glyphosate,Del Norte,2023,68,790
+Glyphosate,Del Norte,2024,120,1245
+Glyphosate,Del Norte,2025,71,969
+Glyphosate,El Dorado,2020,1468,63684
+Glyphosate,El Dorado,2021,1262,61029
+Glyphosate,El Dorado,2022,1251,64380
+Glyphosate,El Dorado,2023,1388,69936
+Glyphosate,El Dorado,2024,1288,60737
+Glyphosate,El Dorado,2025,1323,83487
+Glyphosate,Fresno,2020,22487,2071108
+Glyphosate,Fresno,2021,19659,1684621
+Glyphosate,Fresno,2022,17952,1442716
+Glyphosate,Fresno,2023,19633,1581484
+Glyphosate,Fresno,2024,20329,1720054
+Glyphosate,Fresno,2025,21458,1683179
+Glyphosate,Glenn,2020,2735,254351
+Glyphosate,Glenn,2021,2668,220739
+Glyphosate,Glenn,2022,2251,172177
+Glyphosate,Glenn,2023,2637,215588
+Glyphosate,Glenn,2024,2559,225802
+Glyphosate,Glenn,2025,3067,266270
+Glyphosate,Humboldt,2020,161,2185
+Glyphosate,Humboldt,2021,192,3064
+Glyphosate,Humboldt,2022,121,947
+Glyphosate,Humboldt,2023,161,2052
+Glyphosate,Humboldt,2024,170,3289
+Glyphosate,Humboldt,2025,223,3238
+Glyphosate,Imperial,2020,2467,569212
+Glyphosate,Imperial,2021,2186,411620
+Glyphosate,Imperial,2022,1859,353662
+Glyphosate,Imperial,2023,2156,350327
+Glyphosate,Imperial,2024,2177,336778
+Glyphosate,Imperial,2025,1497,300453
+Glyphosate,Inyo,2020,47,2161
+Glyphosate,Inyo,2021,44,2383
+Glyphosate,Inyo,2022,33,1276
+Glyphosate,Inyo,2023,27,1690
+Glyphosate,Inyo,2024,31,1884
+Glyphosate,Inyo,2025,33,1606
+Glyphosate,Kern,2020,13443,1369983
+Glyphosate,Kern,2021,11760,1076859
+Glyphosate,Kern,2022,12441,1158993
+Glyphosate,Kern,2023,14278,1328357
+Glyphosate,Kern,2024,12875,1328030
+Glyphosate,Kern,2025,13392,1351226
+Glyphosate,Kings,2020,6361,713040
+Glyphosate,Kings,2021,4970,504652
+Glyphosate,Kings,2022,4726,501188
+Glyphosate,Kings,2023,5073,527828
+Glyphosate,Kings,2024,5233,670979
+Glyphosate,Kings,2025,5534,701408
+Glyphosate,Lake,2020,621,14833
+Glyphosate,Lake,2021,527,21174
+Glyphosate,Lake,2022,517,13372
+Glyphosate,Lake,2023,470,12937
+Glyphosate,Lake,2024,444,28909
+Glyphosate,Lake,2025,500,11275
+Glyphosate,Lassen,2020,201,10243
+Glyphosate,Lassen,2021,212,15051
+Glyphosate,Lassen,2022,231,18553
+Glyphosate,Lassen,2023,211,17931
+Glyphosate,Lassen,2024,297,41155
+Glyphosate,Lassen,2025,610,79461
+Glyphosate,Los Angeles,2020,3475,102258
+Glyphosate,Los Angeles,2021,3375,113154
+Glyphosate,Los Angeles,2022,3548,93100
+Glyphosate,Los Angeles,2023,3636,141781
+Glyphosate,Los Angeles,2024,3110,82909
+Glyphosate,Los Angeles,2025,3014,107175
+Glyphosate,Madera,2020,9086,744421
+Glyphosate,Madera,2021,8057,628392
+Glyphosate,Madera,2022,7575,579773
+Glyphosate,Madera,2023,7547,584089
+Glyphosate,Madera,2024,7461,630059
+Glyphosate,Madera,2025,8959,792566
+Glyphosate,Marin,2020,276,2386
+Glyphosate,Marin,2021,260,1474
+Glyphosate,Marin,2022,270,1560
+Glyphosate,Marin,2023,235,1269
+Glyphosate,Marin,2024,237,968
+Glyphosate,Marin,2025,226,1404
+Glyphosate,Mariposa,2020,233,4413
+Glyphosate,Mariposa,2021,128,2545
+Glyphosate,Mariposa,2022,143,2172
+Glyphosate,Mariposa,2023,129,1571
+Glyphosate,Mariposa,2024,109,2685
+Glyphosate,Mariposa,2025,109,2273
+Glyphosate,Mendocino,2020,643,14345
+Glyphosate,Mendocino,2021,541,14153
+Glyphosate,Mendocino,2022,435,10813
+Glyphosate,Mendocino,2023,574,14155
+Glyphosate,Mendocino,2024,550,10569
+Glyphosate,Mendocino,2025,557,12545
+Glyphosate,Merced,2020,10127,799366
+Glyphosate,Merced,2021,9376,730606
+Glyphosate,Merced,2022,8975,670693
+Glyphosate,Merced,2023,8579,680924
+Glyphosate,Merced,2024,9326,760979
+Glyphosate,Merced,2025,9576,803454
+Glyphosate,Modoc,2020,231,20067
+Glyphosate,Modoc,2021,110,16466
+Glyphosate,Modoc,2022,150,13709
+Glyphosate,Modoc,2023,176,16339
+Glyphosate,Modoc,2024,165,17148
+Glyphosate,Modoc,2025,197,28568
+Glyphosate,Mono,2020,21,1391
+Glyphosate,Mono,2021,16,289
+Glyphosate,Mono,2022,12,532
+Glyphosate,Mono,2023,8,512
+Glyphosate,Mono,2024,16,1923
+Glyphosate,Mono,2025,15,1226
+Glyphosate,Monterey,2020,6967,260173
+Glyphosate,Monterey,2021,5743,191192
+Glyphosate,Monterey,2022,5017,165916
+Glyphosate,Monterey,2023,6098,226939
+Glyphosate,Monterey,2024,7408,284272
+Glyphosate,Monterey,2025,6787,249940
+Glyphosate,Napa,2020,3135,32826
+Glyphosate,Napa,2021,2047,27962
+Glyphosate,Napa,2022,1703,25412
+Glyphosate,Napa,2023,1579,20940
+Glyphosate,Napa,2024,1561,21927
+Glyphosate,Napa,2025,1831,28524
+Glyphosate,Nevada,2020,214,7206
+Glyphosate,Nevada,2021,236,8874
+Glyphosate,Nevada,2022,235,4854
+Glyphosate,Nevada,2023,164,4973
+Glyphosate,Nevada,2024,246,6768
+Glyphosate,Nevada,2025,220,5176
+Glyphosate,Orange,2020,2375,73704
+Glyphosate,Orange,2021,2238,49908
+Glyphosate,Orange,2022,2187,49357
+Glyphosate,Orange,2023,2379,55523
+Glyphosate,Orange,2024,2297,58894
+Glyphosate,Orange,2025,2390,95043
+Glyphosate,Placer,2020,1185,49803
+Glyphosate,Placer,2021,1097,46891
+Glyphosate,Placer,2022,1392,59970
+Glyphosate,Placer,2023,1419,45424
+Glyphosate,Placer,2024,1354,50213
+Glyphosate,Placer,2025,1280,41173
+Glyphosate,Plumas,2020,133,7224
+Glyphosate,Plumas,2021,186,24749
+Glyphosate,Plumas,2022,178,20672
+Glyphosate,Plumas,2023,284,53179
+Glyphosate,Plumas,2024,336,77293
+Glyphosate,Plumas,2025,289,72615
+Glyphosate,Riverside,2020,8183,288990
+Glyphosate,Riverside,2021,7932,315709
+Glyphosate,Riverside,2022,7680,244573
+Glyphosate,Riverside,2023,7840,301258
+Glyphosate,Riverside,2024,7212,331077
+Glyphosate,Riverside,2025,7651,314512
+Glyphosate,Sacramento,2020,3457,179541
+Glyphosate,Sacramento,2021,3052,142770
+Glyphosate,Sacramento,2022,3301,155397
+Glyphosate,Sacramento,2023,3246,151443
+Glyphosate,Sacramento,2024,3215,141991
+Glyphosate,Sacramento,2025,3504,157598
+Glyphosate,San Benito,2020,864,32572
+Glyphosate,San Benito,2021,858,30686
+Glyphosate,San Benito,2022,660,25428
+Glyphosate,San Benito,2023,615,23064
+Glyphosate,San Benito,2024,957,30858
+Glyphosate,San Benito,2025,986,27642
+Glyphosate,San Bernardino,2020,2221,126296
+Glyphosate,San Bernardino,2021,1963,88056
+Glyphosate,San Bernardino,2022,2046,88571
+Glyphosate,San Bernardino,2023,2224,85602
+Glyphosate,San Bernardino,2024,2124,107674
+Glyphosate,San Bernardino,2025,2152,137996
+Glyphosate,San Diego,2020,10215,154367
+Glyphosate,San Diego,2021,9140,143066
+Glyphosate,San Diego,2022,8641,111592
+Glyphosate,San Diego,2023,8588,107430
+Glyphosate,San Diego,2024,7546,95777
+Glyphosate,San Diego,2025,8010,119246
+Glyphosate,San Francisco,2020,148,505
+Glyphosate,San Francisco,2021,145,524
+Glyphosate,San Francisco,2022,145,732
+Glyphosate,San Francisco,2023,177,567
+Glyphosate,San Francisco,2024,119,478
+Glyphosate,San Francisco,2025,142,426
+Glyphosate,San Joaquin,2020,12504,667651
+Glyphosate,San Joaquin,2021,12080,641036
+Glyphosate,San Joaquin,2022,10780,565167
+Glyphosate,San Joaquin,2023,10497,649851
+Glyphosate,San Joaquin,2024,10654,606529
+Glyphosate,San Joaquin,2025,11283,635687
+Glyphosate,San Luis Obispo,2020,2088,64344
+Glyphosate,San Luis Obispo,2021,1976,59935
+Glyphosate,San Luis Obispo,2022,1851,55385
+Glyphosate,San Luis Obispo,2023,1905,63331
+Glyphosate,San Luis Obispo,2024,2007,58372
+Glyphosate,San Luis Obispo,2025,2317,68488
+Glyphosate,San Mateo,2020,659,5595
+Glyphosate,San Mateo,2021,719,5330
+Glyphosate,San Mateo,2022,663,4421
+Glyphosate,San Mateo,2023,745,5976
+Glyphosate,San Mateo,2024,700,5648
+Glyphosate,San Mateo,2025,794,6533
+Glyphosate,Santa Barbara,2020,3273,71431
+Glyphosate,Santa Barbara,2021,2921,62608
+Glyphosate,Santa Barbara,2022,2834,56878
+Glyphosate,Santa Barbara,2023,2610,59798
+Glyphosate,Santa Barbara,2024,2485,62886
+Glyphosate,Santa Barbara,2025,2583,57973
+Glyphosate,Santa Clara,2020,1563,35861
+Glyphosate,Santa Clara,2021,1538,27794
+Glyphosate,Santa Clara,2022,1365,25520
+Glyphosate,Santa Clara,2023,1585,30584
+Glyphosate,Santa Clara,2024,1769,35433
+Glyphosate,Santa Clara,2025,1676,36635
+Glyphosate,Santa Cruz,2020,587,7734
+Glyphosate,Santa Cruz,2021,637,7554
+Glyphosate,Santa Cruz,2022,544,6404
+Glyphosate,Santa Cruz,2023,527,6231
+Glyphosate,Santa Cruz,2024,585,8309
+Glyphosate,Santa Cruz,2025,492,5632
+Glyphosate,Shasta,2020,1160,53811
+Glyphosate,Shasta,2021,1066,43529
+Glyphosate,Shasta,2022,1166,54524
+Glyphosate,Shasta,2023,1346,59275
+Glyphosate,Shasta,2024,1415,73553
+Glyphosate,Shasta,2025,1208,59942
+Glyphosate,Sierra,2020,51,1990
+Glyphosate,Sierra,2021,20,680
+Glyphosate,Sierra,2022,34,1231
+Glyphosate,Sierra,2023,20,2105
+Glyphosate,Sierra,2024,122,5121
+Glyphosate,Sierra,2025,17,449
+Glyphosate,Siskiyou,2020,409,24699
+Glyphosate,Siskiyou,2021,327,33242
+Glyphosate,Siskiyou,2022,425,28669
+Glyphosate,Siskiyou,2023,408,25844
+Glyphosate,Siskiyou,2024,620,54538
+Glyphosate,Siskiyou,2025,697,43658
+Glyphosate,Solano,2020,2644,181030
+Glyphosate,Solano,2021,2543,150558
+Glyphosate,Solano,2022,2115,148110
+Glyphosate,Solano,2023,2255,160159
+Glyphosate,Solano,2024,2584,188671
+Glyphosate,Solano,2025,3180,232947
+Glyphosate,Sonoma,2020,3502,53412
+Glyphosate,Sonoma,2021,2619,47710
+Glyphosate,Sonoma,2022,2897,61752
+Glyphosate,Sonoma,2023,2695,45076
+Glyphosate,Sonoma,2024,2232,39884
+Glyphosate,Sonoma,2025,2275,52553
+Glyphosate,Stanislaus,2020,10900,670647
+Glyphosate,Stanislaus,2021,10323,610969
+Glyphosate,Stanislaus,2022,9151,569084
+Glyphosate,Stanislaus,2023,9673,613280
+Glyphosate,Stanislaus,2024,9989,657620
+Glyphosate,Stanislaus,2025,10129,608596
+Glyphosate,Sutter,2020,3246,201526
+Glyphosate,Sutter,2021,2780,158984
+Glyphosate,Sutter,2022,2715,159375
+Glyphosate,Sutter,2023,2931,173890
+Glyphosate,Sutter,2024,2478,178937
+Glyphosate,Sutter,2025,2892,174070
+Glyphosate,Tehama,2020,2785,131160
+Glyphosate,Tehama,2021,2552,121796
+Glyphosate,Tehama,2022,2107,118697
+Glyphosate,Tehama,2023,2742,130885
+Glyphosate,Tehama,2024,2430,108864
+Glyphosate,Tehama,2025,3554,185374
+Glyphosate,Trinity,2020,202,15371
+Glyphosate,Trinity,2021,142,10060
+Glyphosate,Trinity,2022,140,10977
+Glyphosate,Trinity,2023,130,9034
+Glyphosate,Trinity,2024,319,13595
+Glyphosate,Trinity,2025,289,19516
+Glyphosate,Tulare,2020,20015,889571
+Glyphosate,Tulare,2021,17168,764690
+Glyphosate,Tulare,2022,16737,777320
+Glyphosate,Tulare,2023,16706,796623
+Glyphosate,Tulare,2024,17073,785611
+Glyphosate,Tulare,2025,18683,933204
+Glyphosate,Tuolumne,2020,548,31770
+Glyphosate,Tuolumne,2021,415,34567
+Glyphosate,Tuolumne,2022,429,21550
+Glyphosate,Tuolumne,2023,394,20701
+Glyphosate,Tuolumne,2024,517,31379
+Glyphosate,Tuolumne,2025,450,30778
+Glyphosate,Ventura,2020,10226,215514
+Glyphosate,Ventura,2021,8514,173554
+Glyphosate,Ventura,2022,7726,142254
+Glyphosate,Ventura,2023,7856,162494
+Glyphosate,Ventura,2024,6150,142327
+Glyphosate,Ventura,2025,7350,140376
+Glyphosate,Yolo,2020,3987,296446
+Glyphosate,Yolo,2021,3595,241425
+Glyphosate,Yolo,2022,3369,236917
+Glyphosate,Yolo,2023,3422,249226
+Glyphosate,Yolo,2024,3651,287814
+Glyphosate,Yolo,2025,4153,354117
+Glyphosate,Yuba,2020,1789,72985
+Glyphosate,Yuba,2021,1541,73633
+Glyphosate,Yuba,2022,1529,64243
+Glyphosate,Yuba,2023,1329,65792
+Glyphosate,Yuba,2024,1406,65536
+Glyphosate,Yuba,2025,1549,81631

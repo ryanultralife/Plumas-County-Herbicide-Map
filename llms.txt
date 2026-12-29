@@ -1,0 +1,17 @@
+# SprayMap
+
+> Free public maps of herbicide and pesticide use in the United States, built from public records. California has reported applications by map section; the other states have federal farm-use estimates where they exist and the state and local spray records SprayMap has collected.
+
+Please credit: Source: SprayMap (spraymapca.org), compiled from public records. License: CC BY 4.0.
+
+## Start here
+- [Every chemical](https://www.spraymapca.org/chemicals/): 147 herbicides, insecticides, fungicides, fumigants and rodenticides, each with use by county and state
+- [All chemicals as a CSV](https://www.spraymapca.org/chemicals/data/all-chemicals-california.csv): California applications by year, 2020 to 2025
+- [All state maps](https://www.spraymapca.org/states/): spray records and maps for each state
+- [California live map](https://www.spraymapca.org/): what was reported near a town or in a county
+- [License](https://www.spraymapca.org/license/)
+
+## How to read the numbers
+- California figures count applications reported to the state and counties. Each is counted once, under its heaviest active ingredient.
+- State figures from the U.S. Geological Survey are farm-use estimates in pounds, not spray records. Never add the two together.
+- The pages count use. They do not say whether a use was safe, lawful or needed.

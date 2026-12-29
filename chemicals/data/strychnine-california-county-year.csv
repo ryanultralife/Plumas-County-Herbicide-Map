@@ -1,0 +1,266 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Strychnine,Alameda,2020,60,0.6
+Strychnine,Alameda,2021,69,1.1
+Strychnine,Alameda,2022,59,2.6
+Strychnine,Alameda,2023,63,1.9
+Strychnine,Alpine,2020,5,0.0
+Strychnine,Alpine,2021,6,0.0
+Strychnine,Alpine,2022,10,0.6
+Strychnine,Alpine,2023,6,0.0
+Strychnine,Alpine,2024,6,0.0
+Strychnine,Amador,2020,1,0.0
+Strychnine,Amador,2021,3,0.1
+Strychnine,Amador,2022,1,0.0
+Strychnine,Amador,2025,2,0.0
+Strychnine,Butte,2020,31,7.5
+Strychnine,Butte,2021,34,10.0
+Strychnine,Butte,2022,40,23.7
+Strychnine,Butte,2023,56,23.2
+Strychnine,Butte,2024,73,19.4
+Strychnine,Butte,2025,58,17.4
+Strychnine,Calaveras,2020,4,3.6
+Strychnine,Calaveras,2021,13,0.6
+Strychnine,Calaveras,2022,18,0.6
+Strychnine,Calaveras,2023,25,1.6
+Strychnine,Calaveras,2024,9,0.0
+Strychnine,Colusa,2020,5,2.2
+Strychnine,Colusa,2021,82,6.8
+Strychnine,Colusa,2022,56,16.1
+Strychnine,Colusa,2023,12,2.0
+Strychnine,Colusa,2024,16,6.7
+Strychnine,Colusa,2025,6,0.8
+Strychnine,Contra Costa,2020,72,1.7
+Strychnine,Contra Costa,2021,76,2.5
+Strychnine,Contra Costa,2022,78,4.4
+Strychnine,Contra Costa,2023,81,4.0
+Strychnine,Contra Costa,2024,50,3.4
+Strychnine,Contra Costa,2025,44,2.5
+Strychnine,El Dorado,2020,23,0.1
+Strychnine,El Dorado,2021,26,0.8
+Strychnine,El Dorado,2022,24,0.6
+Strychnine,El Dorado,2023,26,0.7
+Strychnine,El Dorado,2024,21,0.3
+Strychnine,El Dorado,2025,16,0.1
+Strychnine,Fresno,2020,411,136
+Strychnine,Fresno,2021,374,141
+Strychnine,Fresno,2022,334,92.3
+Strychnine,Fresno,2023,270,85.9
+Strychnine,Fresno,2024,257,99.0
+Strychnine,Fresno,2025,326,109
+Strychnine,Glenn,2020,2,0.1
+Strychnine,Glenn,2022,4,0.2
+Strychnine,Glenn,2025,8,0.8
+Strychnine,Imperial,2022,2,0.1
+Strychnine,Imperial,2023,1,0.0
+Strychnine,Imperial,2024,3,0.0
+Strychnine,Imperial,2025,5,0.0
+Strychnine,Kern,2020,84,16.2
+Strychnine,Kern,2021,95,27.3
+Strychnine,Kern,2022,95,46.5
+Strychnine,Kern,2023,151,6.7
+Strychnine,Kern,2024,61,33.5
+Strychnine,Kern,2025,44,26.2
+Strychnine,Kings,2020,26,4.7
+Strychnine,Kings,2021,156,27.8
+Strychnine,Kings,2022,17,0.3
+Strychnine,Kings,2023,13,1.4
+Strychnine,Kings,2024,7,3.1
+Strychnine,Kings,2025,19,4.5
+Strychnine,Lake,2020,4,0.0
+Strychnine,Lake,2021,5,0.0
+Strychnine,Lake,2022,9,0.1
+Strychnine,Lake,2023,3,0.0
+Strychnine,Lake,2024,1,0.0
+Strychnine,Los Angeles,2020,840,48.0
+Strychnine,Los Angeles,2021,756,44.7
+Strychnine,Los Angeles,2022,712,64.1
+Strychnine,Los Angeles,2023,668,34.1
+Strychnine,Los Angeles,2024,584,238
+Strychnine,Los Angeles,2025,695,45.2
+Strychnine,Madera,2020,35,20.2
+Strychnine,Madera,2021,43,12.2
+Strychnine,Madera,2022,44,29.6
+Strychnine,Madera,2023,66,36.2
+Strychnine,Madera,2024,63,19.0
+Strychnine,Madera,2025,76,61.5
+Strychnine,Marin,2021,1,0.0
+Strychnine,Marin,2022,1,0.0
+Strychnine,Mariposa,2020,1,0.0
+Strychnine,Mariposa,2021,3,0.0
+Strychnine,Mendocino,2020,52,4.0
+Strychnine,Mendocino,2021,5,1.2
+Strychnine,Merced,2020,68,11.1
+Strychnine,Merced,2021,76,17.1
+Strychnine,Merced,2022,78,20.0
+Strychnine,Merced,2023,67,26.8
+Strychnine,Merced,2024,52,14.7
+Strychnine,Merced,2025,82,31.2
+Strychnine,Modoc,2020,5,0.9
+Strychnine,Modoc,2021,2,0.4
+Strychnine,Modoc,2023,13,3.1
+Strychnine,Modoc,2024,1,0.2
+Strychnine,Mono,2020,1,0.0
+Strychnine,Monterey,2020,34,2.2
+Strychnine,Monterey,2021,55,6.0
+Strychnine,Monterey,2022,40,4.2
+Strychnine,Monterey,2023,32,0.2
+Strychnine,Monterey,2024,27,0.7
+Strychnine,Monterey,2025,29,0.3
+Strychnine,Napa,2020,1,0.0
+Strychnine,Napa,2021,1,0.0
+Strychnine,Napa,2022,3,0.0
+Strychnine,Napa,2023,1,0.0
+Strychnine,Napa,2024,11,0.0
+Strychnine,Napa,2025,14,0.2
+Strychnine,Nevada,2020,1,0.0
+Strychnine,Nevada,2021,1,0.6
+Strychnine,Nevada,2022,1,0.1
+Strychnine,Nevada,2023,2,0.0
+Strychnine,Nevada,2024,1,0.0
+Strychnine,Orange,2020,425,34.9
+Strychnine,Orange,2021,424,30.4
+Strychnine,Orange,2022,394,30.9
+Strychnine,Orange,2023,353,32.4
+Strychnine,Orange,2024,294,34.4
+Strychnine,Orange,2025,365,47.4
+Strychnine,Placer,2021,7,0.0
+Strychnine,Placer,2022,2,0.0
+Strychnine,Placer,2023,4,0.0
+Strychnine,Placer,2024,4,0.0
+Strychnine,Placer,2025,1,0.0
+Strychnine,Riverside,2020,906,40.9
+Strychnine,Riverside,2021,681,28.9
+Strychnine,Riverside,2022,615,28.4
+Strychnine,Riverside,2023,507,32.4
+Strychnine,Riverside,2024,427,24.4
+Strychnine,Riverside,2025,475,23.7
+Strychnine,Sacramento,2020,3,0.0
+Strychnine,Sacramento,2021,14,0.1
+Strychnine,Sacramento,2022,2,1.1
+Strychnine,Sacramento,2023,4,2.4
+Strychnine,Sacramento,2025,12,3.3
+Strychnine,San Benito,2020,4,0.0
+Strychnine,San Benito,2021,1,0.0
+Strychnine,San Benito,2022,3,2.8
+Strychnine,San Benito,2023,6,0.0
+Strychnine,San Benito,2024,1,0.0
+Strychnine,San Benito,2025,13,0.0
+Strychnine,San Bernardino,2020,765,27.5
+Strychnine,San Bernardino,2021,649,24.3
+Strychnine,San Bernardino,2022,668,21.8
+Strychnine,San Bernardino,2023,742,33.0
+Strychnine,San Bernardino,2024,587,27.1
+Strychnine,San Bernardino,2025,729,27.3
+Strychnine,San Diego,2020,904,55.3
+Strychnine,San Diego,2021,905,55.3
+Strychnine,San Diego,2022,852,308
+Strychnine,San Diego,2023,723,130
+Strychnine,San Diego,2024,606,45.0
+Strychnine,San Diego,2025,651,50.4
+Strychnine,San Francisco,2021,3,0.0
+Strychnine,San Francisco,2022,6,0.0
+Strychnine,San Francisco,2023,7,0.0
+Strychnine,San Francisco,2024,5,0.0
+Strychnine,San Francisco,2025,1,0.0
+Strychnine,San Joaquin,2020,143,10.0
+Strychnine,San Joaquin,2021,52,7.5
+Strychnine,San Joaquin,2022,53,5.6
+Strychnine,San Joaquin,2023,54,5.2
+Strychnine,San Joaquin,2024,35,13.3
+Strychnine,San Joaquin,2025,45,2.6
+Strychnine,San Luis Obispo,2020,240,20.3
+Strychnine,San Luis Obispo,2021,227,9.8
+Strychnine,San Luis Obispo,2022,228,9.8
+Strychnine,San Luis Obispo,2023,151,7.1
+Strychnine,San Luis Obispo,2024,174,16.1
+Strychnine,San Luis Obispo,2025,171,16.1
+Strychnine,San Mateo,2020,8,0.0
+Strychnine,San Mateo,2021,19,0.1
+Strychnine,San Mateo,2022,17,0.3
+Strychnine,San Mateo,2023,17,0.3
+Strychnine,San Mateo,2024,17,0.3
+Strychnine,San Mateo,2025,16,0.3
+Strychnine,Santa Barbara,2020,208,19.4
+Strychnine,Santa Barbara,2021,186,11.8
+Strychnine,Santa Barbara,2022,227,19.1
+Strychnine,Santa Barbara,2023,198,19.6
+Strychnine,Santa Barbara,2024,180,15.1
+Strychnine,Santa Barbara,2025,185,8.3
+Strychnine,Santa Clara,2020,36,0.6
+Strychnine,Santa Clara,2021,54,0.9
+Strychnine,Santa Clara,2022,53,1.2
+Strychnine,Santa Clara,2023,54,2.0
+Strychnine,Santa Clara,2024,27,1.4
+Strychnine,Santa Clara,2025,25,0.9
+Strychnine,Santa Cruz,2020,12,0.1
+Strychnine,Santa Cruz,2021,22,0.2
+Strychnine,Santa Cruz,2022,11,0.0
+Strychnine,Santa Cruz,2023,11,0.1
+Strychnine,Santa Cruz,2024,19,0.1
+Strychnine,Santa Cruz,2025,16,0.2
+Strychnine,Shasta,2020,1,0.0
+Strychnine,Shasta,2022,2,0.0
+Strychnine,Shasta,2023,5,0.0
+Strychnine,Siskiyou,2020,3,0.6
+Strychnine,Siskiyou,2021,1,0.1
+Strychnine,Siskiyou,2023,9,0.7
+Strychnine,Siskiyou,2024,5,0.5
+Strychnine,Solano,2020,21,0.1
+Strychnine,Solano,2021,17,0.1
+Strychnine,Solano,2022,16,0.3
+Strychnine,Solano,2023,17,0.1
+Strychnine,Solano,2024,22,0.3
+Strychnine,Solano,2025,21,0.5
+Strychnine,Sonoma,2020,58,5.7
+Strychnine,Sonoma,2021,46,4.3
+Strychnine,Sonoma,2022,29,3.9
+Strychnine,Sonoma,2023,41,4.3
+Strychnine,Sonoma,2024,73,5.8
+Strychnine,Sonoma,2025,44,4.9
+Strychnine,Stanislaus,2020,78,11.3
+Strychnine,Stanislaus,2021,48,10.5
+Strychnine,Stanislaus,2022,48,20.4
+Strychnine,Stanislaus,2023,49,2.4
+Strychnine,Stanislaus,2024,70,10.0
+Strychnine,Stanislaus,2025,52,18.1
+Strychnine,Sutter,2020,38,8.0
+Strychnine,Sutter,2021,21,7.4
+Strychnine,Sutter,2022,33,5.2
+Strychnine,Sutter,2023,36,10.3
+Strychnine,Sutter,2024,4,2.5
+Strychnine,Sutter,2025,10,1.1
+Strychnine,Tehama,2020,1,1.2
+Strychnine,Tehama,2021,3,0.4
+Strychnine,Tehama,2022,6,2.1
+Strychnine,Tehama,2023,3,1.4
+Strychnine,Tehama,2024,9,3.3
+Strychnine,Tehama,2025,12,1.8
+Strychnine,Tulare,2020,58,3.9
+Strychnine,Tulare,2021,60,15.6
+Strychnine,Tulare,2022,48,4.0
+Strychnine,Tulare,2023,74,8.9
+Strychnine,Tulare,2024,63,25.7
+Strychnine,Tulare,2025,61,3.9
+Strychnine,Tuolumne,2020,7,0.1
+Strychnine,Tuolumne,2021,10,0.1
+Strychnine,Tuolumne,2022,27,1.4
+Strychnine,Tuolumne,2023,18,2.5
+Strychnine,Tuolumne,2024,7,0.0
+Strychnine,Ventura,2020,562,13.7
+Strychnine,Ventura,2021,283,11.4
+Strychnine,Ventura,2022,243,10.9
+Strychnine,Ventura,2023,191,46.5
+Strychnine,Ventura,2024,202,15.3
+Strychnine,Ventura,2025,251,21.5
+Strychnine,Yolo,2020,35,5.7
+Strychnine,Yolo,2021,37,1.1
+Strychnine,Yolo,2022,22,3.1
+Strychnine,Yolo,2023,11,0.1
+Strychnine,Yolo,2024,6,0.8
+Strychnine,Yolo,2025,28,1.1
+Strychnine,Yuba,2020,5,0.7
+Strychnine,Yuba,2021,1,0.2
+Strychnine,Yuba,2022,13,2.0
+Strychnine,Yuba,2023,30,6.3
+Strychnine,Yuba,2024,32,6.4
+Strychnine,Yuba,2025,5,0.4

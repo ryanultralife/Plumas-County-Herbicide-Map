@@ -1,0 +1,233 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Cyantraniliprole,Alameda,2020,2,0.1
+Cyantraniliprole,Alameda,2021,1,0.1
+Cyantraniliprole,Alameda,2022,1,0.0
+Cyantraniliprole,Alameda,2023,1,0.0
+Cyantraniliprole,Butte,2020,23,112
+Cyantraniliprole,Butte,2021,4,7.0
+Cyantraniliprole,Butte,2022,4,0.5
+Cyantraniliprole,Butte,2023,12,1.6
+Cyantraniliprole,Butte,2024,7,1.7
+Cyantraniliprole,Butte,2025,10,62.6
+Cyantraniliprole,Calaveras,2020,6,0.2
+Cyantraniliprole,Calaveras,2021,5,0.2
+Cyantraniliprole,Calaveras,2022,4,0.1
+Cyantraniliprole,Calaveras,2023,1,0.0
+Cyantraniliprole,Calaveras,2024,3,0.1
+Cyantraniliprole,Colusa,2020,233,1908
+Cyantraniliprole,Colusa,2021,225,1828
+Cyantraniliprole,Colusa,2022,89,756
+Cyantraniliprole,Colusa,2023,147,430
+Cyantraniliprole,Colusa,2024,92,276
+Cyantraniliprole,Colusa,2025,83,261
+Cyantraniliprole,Contra Costa,2020,1,0.2
+Cyantraniliprole,Contra Costa,2021,2,0.6
+Cyantraniliprole,Contra Costa,2022,4,0.6
+Cyantraniliprole,Contra Costa,2023,5,1.1
+Cyantraniliprole,Contra Costa,2024,5,0.9
+Cyantraniliprole,Contra Costa,2025,8,1.5
+Cyantraniliprole,El Dorado,2021,3,1.4
+Cyantraniliprole,El Dorado,2025,3,0.0
+Cyantraniliprole,Fresno,2020,844,3696
+Cyantraniliprole,Fresno,2021,571,2448
+Cyantraniliprole,Fresno,2022,854,2843
+Cyantraniliprole,Fresno,2023,1517,4954
+Cyantraniliprole,Fresno,2024,1795,9223
+Cyantraniliprole,Fresno,2025,2063,7233
+Cyantraniliprole,Glenn,2020,31,235
+Cyantraniliprole,Glenn,2021,18,134
+Cyantraniliprole,Glenn,2023,19,56.1
+Cyantraniliprole,Glenn,2024,7,22.9
+Cyantraniliprole,Glenn,2025,9,24.6
+Cyantraniliprole,Humboldt,2021,5,1.6
+Cyantraniliprole,Humboldt,2022,10,2.6
+Cyantraniliprole,Humboldt,2023,18,3.9
+Cyantraniliprole,Humboldt,2024,8,2.6
+Cyantraniliprole,Humboldt,2025,2,1.5
+Cyantraniliprole,Imperial,2020,204,1098
+Cyantraniliprole,Imperial,2021,312,1069
+Cyantraniliprole,Imperial,2022,379,1558
+Cyantraniliprole,Imperial,2023,632,2311
+Cyantraniliprole,Imperial,2024,608,2340
+Cyantraniliprole,Imperial,2025,576,2147
+Cyantraniliprole,Kern,2020,410,1212
+Cyantraniliprole,Kern,2021,452,1539
+Cyantraniliprole,Kern,2022,655,2023
+Cyantraniliprole,Kern,2023,1275,4888
+Cyantraniliprole,Kern,2024,1022,3177
+Cyantraniliprole,Kern,2025,1254,3781
+Cyantraniliprole,Kings,2020,32,292
+Cyantraniliprole,Kings,2021,25,158
+Cyantraniliprole,Kings,2022,46,287
+Cyantraniliprole,Kings,2023,67,511
+Cyantraniliprole,Kings,2024,121,2118
+Cyantraniliprole,Kings,2025,156,2157
+Cyantraniliprole,Lake,2021,2,2.2
+Cyantraniliprole,Lake,2022,3,6.7
+Cyantraniliprole,Lake,2023,6,5.5
+Cyantraniliprole,Lake,2024,24,22.1
+Cyantraniliprole,Lake,2025,23,22.4
+Cyantraniliprole,Los Angeles,2020,19,5.2
+Cyantraniliprole,Los Angeles,2021,18,18.4
+Cyantraniliprole,Los Angeles,2022,23,13.8
+Cyantraniliprole,Los Angeles,2023,33,40.6
+Cyantraniliprole,Los Angeles,2024,19,28.9
+Cyantraniliprole,Los Angeles,2025,36,62.5
+Cyantraniliprole,Madera,2020,134,749
+Cyantraniliprole,Madera,2021,113,747
+Cyantraniliprole,Madera,2022,131,776
+Cyantraniliprole,Madera,2023,210,890
+Cyantraniliprole,Madera,2024,206,1287
+Cyantraniliprole,Madera,2025,93,349
+Cyantraniliprole,Marin,2020,3,0.1
+Cyantraniliprole,Marin,2021,3,0.0
+Cyantraniliprole,Marin,2022,2,0.1
+Cyantraniliprole,Marin,2025,2,0.0
+Cyantraniliprole,Mendocino,2021,2,13.5
+Cyantraniliprole,Mendocino,2022,11,49.5
+Cyantraniliprole,Mendocino,2023,5,32.1
+Cyantraniliprole,Mendocino,2024,7,39.4
+Cyantraniliprole,Mendocino,2025,3,13.4
+Cyantraniliprole,Merced,2020,264,1078
+Cyantraniliprole,Merced,2021,172,957
+Cyantraniliprole,Merced,2022,205,1201
+Cyantraniliprole,Merced,2023,213,1281
+Cyantraniliprole,Merced,2024,145,710
+Cyantraniliprole,Merced,2025,121,772
+Cyantraniliprole,Modoc,2020,1,6.4
+Cyantraniliprole,Monterey,2020,6978,13740
+Cyantraniliprole,Monterey,2021,8222,13067
+Cyantraniliprole,Monterey,2022,8972,15582
+Cyantraniliprole,Monterey,2023,6409,10932
+Cyantraniliprole,Monterey,2024,7442,13560
+Cyantraniliprole,Monterey,2025,8148,11958
+Cyantraniliprole,Napa,2024,1,0.0
+Cyantraniliprole,Napa,2025,3,0.2
+Cyantraniliprole,Orange,2020,10,2.1
+Cyantraniliprole,Orange,2021,13,5.9
+Cyantraniliprole,Orange,2022,2,0.4
+Cyantraniliprole,Orange,2023,7,12.3
+Cyantraniliprole,Orange,2024,8,4.4
+Cyantraniliprole,Orange,2025,3,1.7
+Cyantraniliprole,Placer,2021,1,0.2
+Cyantraniliprole,Placer,2022,2,0.2
+Cyantraniliprole,Placer,2025,1,0.0
+Cyantraniliprole,Riverside,2020,484,597
+Cyantraniliprole,Riverside,2021,583,446
+Cyantraniliprole,Riverside,2022,624,634
+Cyantraniliprole,Riverside,2023,1123,1071
+Cyantraniliprole,Riverside,2024,970,1153
+Cyantraniliprole,Riverside,2025,898,1223
+Cyantraniliprole,Sacramento,2020,10,18.2
+Cyantraniliprole,Sacramento,2021,12,30.9
+Cyantraniliprole,Sacramento,2022,12,29.9
+Cyantraniliprole,Sacramento,2023,25,93.0
+Cyantraniliprole,Sacramento,2024,54,251
+Cyantraniliprole,Sacramento,2025,73,190
+Cyantraniliprole,San Benito,2020,226,471
+Cyantraniliprole,San Benito,2021,221,240
+Cyantraniliprole,San Benito,2022,240,193
+Cyantraniliprole,San Benito,2023,277,234
+Cyantraniliprole,San Benito,2024,319,226
+Cyantraniliprole,San Benito,2025,284,234
+Cyantraniliprole,San Bernardino,2020,5,8.3
+Cyantraniliprole,San Bernardino,2022,15,7.0
+Cyantraniliprole,San Bernardino,2023,7,0.6
+Cyantraniliprole,San Diego,2020,936,415
+Cyantraniliprole,San Diego,2021,1168,479
+Cyantraniliprole,San Diego,2022,1128,544
+Cyantraniliprole,San Diego,2023,1208,543
+Cyantraniliprole,San Diego,2024,1130,436
+Cyantraniliprole,San Diego,2025,1162,650
+Cyantraniliprole,San Francisco,2020,1,0.0
+Cyantraniliprole,San Joaquin,2020,167,359
+Cyantraniliprole,San Joaquin,2021,100,128
+Cyantraniliprole,San Joaquin,2022,387,294
+Cyantraniliprole,San Joaquin,2023,463,902
+Cyantraniliprole,San Joaquin,2024,337,2329
+Cyantraniliprole,San Joaquin,2025,433,380
+Cyantraniliprole,San Luis Obispo,2020,1735,2095
+Cyantraniliprole,San Luis Obispo,2021,1793,2255
+Cyantraniliprole,San Luis Obispo,2022,1341,2315
+Cyantraniliprole,San Luis Obispo,2023,992,2061
+Cyantraniliprole,San Luis Obispo,2024,967,2004
+Cyantraniliprole,San Luis Obispo,2025,1194,3178
+Cyantraniliprole,San Mateo,2020,25,11.5
+Cyantraniliprole,San Mateo,2021,57,14.6
+Cyantraniliprole,San Mateo,2022,52,7.6
+Cyantraniliprole,San Mateo,2023,40,5.3
+Cyantraniliprole,San Mateo,2024,70,12.3
+Cyantraniliprole,San Mateo,2025,65,14.1
+Cyantraniliprole,Santa Barbara,2020,1696,5285
+Cyantraniliprole,Santa Barbara,2021,1811,4957
+Cyantraniliprole,Santa Barbara,2022,1675,4504
+Cyantraniliprole,Santa Barbara,2023,1396,4378
+Cyantraniliprole,Santa Barbara,2024,1415,3310
+Cyantraniliprole,Santa Barbara,2025,1897,3644
+Cyantraniliprole,Santa Clara,2020,414,837
+Cyantraniliprole,Santa Clara,2021,307,1804
+Cyantraniliprole,Santa Clara,2022,430,1298
+Cyantraniliprole,Santa Clara,2023,569,1057
+Cyantraniliprole,Santa Clara,2024,378,669
+Cyantraniliprole,Santa Clara,2025,338,664
+Cyantraniliprole,Santa Cruz,2020,325,377
+Cyantraniliprole,Santa Cruz,2021,365,373
+Cyantraniliprole,Santa Cruz,2022,220,240
+Cyantraniliprole,Santa Cruz,2023,287,407
+Cyantraniliprole,Santa Cruz,2024,348,560
+Cyantraniliprole,Santa Cruz,2025,343,655
+Cyantraniliprole,Siskiyou,2020,8,0.1
+Cyantraniliprole,Siskiyou,2021,8,10.2
+Cyantraniliprole,Solano,2020,46,44.5
+Cyantraniliprole,Solano,2021,43,75.4
+Cyantraniliprole,Solano,2022,17,73.4
+Cyantraniliprole,Solano,2023,16,98.8
+Cyantraniliprole,Solano,2024,5,4.9
+Cyantraniliprole,Solano,2025,7,17.5
+Cyantraniliprole,Sonoma,2020,18,5.5
+Cyantraniliprole,Sonoma,2021,7,4.0
+Cyantraniliprole,Sonoma,2022,19,3.7
+Cyantraniliprole,Sonoma,2023,22,6.4
+Cyantraniliprole,Sonoma,2024,24,9.6
+Cyantraniliprole,Sonoma,2025,25,7.6
+Cyantraniliprole,Stanislaus,2020,788,2807
+Cyantraniliprole,Stanislaus,2021,533,352
+Cyantraniliprole,Stanislaus,2022,764,4352
+Cyantraniliprole,Stanislaus,2023,931,3610
+Cyantraniliprole,Stanislaus,2024,669,2860
+Cyantraniliprole,Stanislaus,2025,548,403
+Cyantraniliprole,Sutter,2020,20,33.3
+Cyantraniliprole,Sutter,2021,9,11.6
+Cyantraniliprole,Sutter,2022,24,33.4
+Cyantraniliprole,Sutter,2023,32,30.9
+Cyantraniliprole,Sutter,2024,47,31.0
+Cyantraniliprole,Sutter,2025,65,68.6
+Cyantraniliprole,Tehama,2024,2,27.4
+Cyantraniliprole,Tehama,2025,1,3.2
+Cyantraniliprole,Tulare,2020,1882,3619
+Cyantraniliprole,Tulare,2021,2308,4352
+Cyantraniliprole,Tulare,2022,2853,6359
+Cyantraniliprole,Tulare,2023,5684,10395
+Cyantraniliprole,Tulare,2024,5584,9066
+Cyantraniliprole,Tulare,2025,6833,11441
+Cyantraniliprole,Tuolumne,2022,1,0.0
+Cyantraniliprole,Tuolumne,2023,1,0.0
+Cyantraniliprole,Tuolumne,2024,1,0.0
+Cyantraniliprole,Ventura,2020,1520,1342
+Cyantraniliprole,Ventura,2021,1458,1260
+Cyantraniliprole,Ventura,2022,1077,836
+Cyantraniliprole,Ventura,2023,1375,1354
+Cyantraniliprole,Ventura,2024,1673,1682
+Cyantraniliprole,Ventura,2025,1432,1565
+Cyantraniliprole,Yolo,2020,27,124
+Cyantraniliprole,Yolo,2021,23,60.9
+Cyantraniliprole,Yolo,2022,37,144
+Cyantraniliprole,Yolo,2023,48,74.8
+Cyantraniliprole,Yolo,2024,56,45.9
+Cyantraniliprole,Yolo,2025,119,159
+Cyantraniliprole,Yuba,2020,5,19.5
+Cyantraniliprole,Yuba,2021,10,23.7
+Cyantraniliprole,Yuba,2022,4,7.4
+Cyantraniliprole,Yuba,2023,6,10.6
+Cyantraniliprole,Yuba,2024,6,21.7
+Cyantraniliprole,Yuba,2025,7,16.0

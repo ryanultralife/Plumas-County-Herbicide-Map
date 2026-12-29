@@ -1,0 +1,337 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Glyphosate,Alabama,2013,2558966,2573622,0
+Glyphosate,Alabama,2014,2683871,2699720,0
+Glyphosate,Alabama,2015,2235993,2258816,0
+Glyphosate,Alabama,2016,1970425,2037355,0
+Glyphosate,Alabama,2017,1840653,1860546,0
+Glyphosate,Alabama,2018,2054460,2171237,0
+Glyphosate,Alabama,2019,2671555,2702811,0
+Glyphosate,Arizona,2013,487348,489834,0
+Glyphosate,Arizona,2014,656371,661822,0
+Glyphosate,Arizona,2015,526157,571317,0
+Glyphosate,Arizona,2016,509669,551504,0
+Glyphosate,Arizona,2017,510432,523371,0
+Glyphosate,Arizona,2018,556790,596101,0
+Glyphosate,Arizona,2019,642122,716874,0
+Glyphosate,Arkansas,2013,8108075,8161035,0
+Glyphosate,Arkansas,2014,6029418,6123880,0
+Glyphosate,Arkansas,2015,7050742,7089676,0
+Glyphosate,Arkansas,2016,7057453,7107853,0
+Glyphosate,Arkansas,2017,7507318,7596560,0
+Glyphosate,Arkansas,2018,6039587,6059525,0
+Glyphosate,Arkansas,2019,6175404,6257674,7
+Glyphosate,California,2013,7814570,7814570,0
+Glyphosate,California,2014,7963105,7963105,0
+Glyphosate,California,2015,8261405,8261405,0
+Glyphosate,California,2016,8297519,8297519,0
+Glyphosate,California,2017,8533011,8533011,0
+Glyphosate,California,2018,8750197,8750197,0
+Glyphosate,California,2019,8815650,8815650,0
+Glyphosate,Colorado,2013,4325710,4401594,2
+Glyphosate,Colorado,2014,4404734,4724585,0
+Glyphosate,Colorado,2015,5250269,5347690,5
+Glyphosate,Colorado,2016,5372974,5451318,0
+Glyphosate,Colorado,2017,5773283,5877176,0
+Glyphosate,Colorado,2018,4621441,4719858,2
+Glyphosate,Colorado,2019,5703224,5832488,7
+Glyphosate,Connecticut,2013,32962,33195,0
+Glyphosate,Connecticut,2014,19342,20686,0
+Glyphosate,Connecticut,2015,26679,26700,0
+Glyphosate,Connecticut,2016,17407,17806,0
+Glyphosate,Connecticut,2017,31815,31931,0
+Glyphosate,Connecticut,2018,77629,77771,0
+Glyphosate,Connecticut,2019,24374,24374,0
+Glyphosate,Delaware,2013,256656,258873,0
+Glyphosate,Delaware,2014,633546,640649,0
+Glyphosate,Delaware,2015,372687,380443,0
+Glyphosate,Delaware,2016,345109,350866,0
+Glyphosate,Delaware,2017,445303,460453,0
+Glyphosate,Delaware,2018,283031,291970,0
+Glyphosate,Delaware,2019,506121,629526,0
+Glyphosate,Florida,2013,3792190,3830058,0
+Glyphosate,Florida,2014,2971285,3000573,1
+Glyphosate,Florida,2015,3430830,3458853,1
+Glyphosate,Florida,2016,3492220,3524593,1
+Glyphosate,Florida,2017,2327899,2350799,1
+Glyphosate,Florida,2018,1951504,2017406,1
+Glyphosate,Florida,2019,1493267,1580914,1
+Glyphosate,Georgia,2013,3194751,3267023,0
+Glyphosate,Georgia,2014,3616823,3695164,0
+Glyphosate,Georgia,2015,2948325,3195837,0
+Glyphosate,Georgia,2016,2998515,3062436,0
+Glyphosate,Georgia,2017,3163090,3434396,0
+Glyphosate,Georgia,2018,3445440,3525110,2
+Glyphosate,Georgia,2019,3055158,3126905,1
+Glyphosate,Idaho,2013,1059563,1081663,0
+Glyphosate,Idaho,2014,1282574,1322952,0
+Glyphosate,Idaho,2015,1522239,1541307,0
+Glyphosate,Idaho,2016,1678706,1695499,0
+Glyphosate,Idaho,2017,1364141,1411070,0
+Glyphosate,Idaho,2018,1754349,1959331,0
+Glyphosate,Idaho,2019,1420868,1732028,0
+Glyphosate,Illinois,2013,24264777,24360699,0
+Glyphosate,Illinois,2014,22233577,22324055,0
+Glyphosate,Illinois,2015,23108625,23189840,0
+Glyphosate,Illinois,2016,24621815,24671617,0
+Glyphosate,Illinois,2017,22471695,22516148,0
+Glyphosate,Illinois,2018,20728209,20803544,0
+Glyphosate,Illinois,2019,20492460,20543542,0
+Glyphosate,Indiana,2013,13214510,13248895,0
+Glyphosate,Indiana,2014,13688350,13726429,0
+Glyphosate,Indiana,2015,13436147,13471851,0
+Glyphosate,Indiana,2016,13167290,13212938,0
+Glyphosate,Indiana,2017,12431623,12491947,0
+Glyphosate,Indiana,2018,11634225,11686461,0
+Glyphosate,Indiana,2019,12535370,12618807,0
+Glyphosate,Iowa,2013,26622665,26704931,0
+Glyphosate,Iowa,2014,25571153,25667834,0
+Glyphosate,Iowa,2015,24881956,24965696,0
+Glyphosate,Iowa,2016,24036151,24064500,0
+Glyphosate,Iowa,2017,23675282,23735282,0
+Glyphosate,Iowa,2018,21950973,21993853,0
+Glyphosate,Iowa,2019,21586659,21675016,0
+Glyphosate,Kansas,2013,18050383,18079612,0
+Glyphosate,Kansas,2014,18922087,18982614,0
+Glyphosate,Kansas,2015,20786288,20798316,0
+Glyphosate,Kansas,2016,19533458,19565627,0
+Glyphosate,Kansas,2017,20581776,20609177,0
+Glyphosate,Kansas,2018,20661587,20789911,0
+Glyphosate,Kansas,2019,20714562,20808024,0
+Glyphosate,Kentucky,2013,4513445,4530410,0
+Glyphosate,Kentucky,2014,5091868,5108972,0
+Glyphosate,Kentucky,2015,4125383,4173349,0
+Glyphosate,Kentucky,2016,5325362,5334275,0
+Glyphosate,Kentucky,2017,4645599,4663515,0
+Glyphosate,Kentucky,2018,5228639,5325872,2
+Glyphosate,Kentucky,2019,5918638,5936651,2
+Glyphosate,Louisiana,2013,4907277,4914071,1
+Glyphosate,Louisiana,2014,5765344,5827837,0
+Glyphosate,Louisiana,2015,5231449,5262321,1
+Glyphosate,Louisiana,2016,4987019,4998244,0
+Glyphosate,Louisiana,2017,5302568,5307026,1
+Glyphosate,Louisiana,2018,4501021,4536352,2
+Glyphosate,Louisiana,2019,4587729,4885942,5
+Glyphosate,Maine,2013,33829,35519,0
+Glyphosate,Maine,2014,25215,26106,0
+Glyphosate,Maine,2015,30422,30327,0
+Glyphosate,Maine,2016,14566,15761,0
+Glyphosate,Maine,2017,28067,28463,0
+Glyphosate,Maine,2018,31295,31871,0
+Glyphosate,Maine,2019,29335,35036,0
+Glyphosate,Maryland,2013,1428952,1425618,0
+Glyphosate,Maryland,2014,1337090,1346619,0
+Glyphosate,Maryland,2015,1496926,1506505,0
+Glyphosate,Maryland,2016,1668318,1674296,0
+Glyphosate,Maryland,2017,1266811,1267905,0
+Glyphosate,Maryland,2018,1719420,1717738,0
+Glyphosate,Maryland,2019,1542245,1542471,0
+Glyphosate,Massachusetts,2013,25030,24961,0
+Glyphosate,Massachusetts,2014,13084,15155,0
+Glyphosate,Massachusetts,2015,16495,16518,0
+Glyphosate,Massachusetts,2016,15457,15425,0
+Glyphosate,Massachusetts,2017,15707,16249,1
+Glyphosate,Massachusetts,2018,31978,32329,0
+Glyphosate,Massachusetts,2019,13464,13464,0
+Glyphosate,Michigan,2013,5115823,5208628,0
+Glyphosate,Michigan,2014,5000135,5100853,0
+Glyphosate,Michigan,2015,4655444,4749846,0
+Glyphosate,Michigan,2016,5385588,5426281,1
+Glyphosate,Michigan,2017,5799643,5897793,0
+Glyphosate,Michigan,2018,5180280,5337226,0
+Glyphosate,Michigan,2019,4798395,4945379,0
+Glyphosate,Minnesota,2013,17840770,17939126,0
+Glyphosate,Minnesota,2014,16895844,16986607,0
+Glyphosate,Minnesota,2015,17439159,17620497,0
+Glyphosate,Minnesota,2016,17459081,17530015,0
+Glyphosate,Minnesota,2017,16131514,16189110,0
+Glyphosate,Minnesota,2018,14140444,14227094,0
+Glyphosate,Minnesota,2019,13745400,13838365,0
+Glyphosate,Mississippi,2013,6690762,6694911,0
+Glyphosate,Mississippi,2014,6520468,6538296,0
+Glyphosate,Mississippi,2015,5067181,5093807,0
+Glyphosate,Mississippi,2016,4280204,4315689,0
+Glyphosate,Mississippi,2017,4222658,4253859,0
+Glyphosate,Mississippi,2018,5061402,5109428,0
+Glyphosate,Mississippi,2019,5953241,6047020,0
+Glyphosate,Missouri,2013,10805021,10844680,0
+Glyphosate,Missouri,2014,11419572,11674620,0
+Glyphosate,Missouri,2015,10593531,10724551,0
+Glyphosate,Missouri,2016,11143170,11222802,0
+Glyphosate,Missouri,2017,10475321,10525495,0
+Glyphosate,Missouri,2018,9271740,9419730,0
+Glyphosate,Missouri,2019,9334192,9469436,0
+Glyphosate,Montana,2013,6267504,6332222,0
+Glyphosate,Montana,2014,8158290,8264999,0
+Glyphosate,Montana,2015,8907502,8985715,0
+Glyphosate,Montana,2016,9373292,9430413,0
+Glyphosate,Montana,2017,7714697,7784121,0
+Glyphosate,Montana,2018,8898118,9009192,0
+Glyphosate,Montana,2019,10654526,10768957,0
+Glyphosate,Nebraska,2013,20925891,20980631,0
+Glyphosate,Nebraska,2014,20041063,20245572,0
+Glyphosate,Nebraska,2015,20079014,20159211,0
+Glyphosate,Nebraska,2016,21787452,21867753,0
+Glyphosate,Nebraska,2017,21132975,21205759,1
+Glyphosate,Nebraska,2018,18193777,18275411,0
+Glyphosate,Nebraska,2019,19949963,20044618,0
+Glyphosate,Nevada,2013,25127,25228,0
+Glyphosate,Nevada,2014,40069,46522,0
+Glyphosate,Nevada,2015,43912,47073,0
+Glyphosate,Nevada,2016,49806,52221,0
+Glyphosate,Nevada,2017,114202,114202,0
+Glyphosate,Nevada,2018,97887,98178,0
+Glyphosate,Nevada,2019,80561,80562,0
+Glyphosate,New Hampshire,2013,14542,14405,0
+Glyphosate,New Hampshire,2014,8227,9089,0
+Glyphosate,New Hampshire,2015,10252,10259,0
+Glyphosate,New Hampshire,2016,7619,7747,0
+Glyphosate,New Hampshire,2017,6881,7071,0
+Glyphosate,New Hampshire,2018,12689,12626,0
+Glyphosate,New Hampshire,2019,10511,10529,0
+Glyphosate,New Jersey,2013,188116,197009,0
+Glyphosate,New Jersey,2014,222732,228269,0
+Glyphosate,New Jersey,2015,190652,193126,0
+Glyphosate,New Jersey,2016,88582,89979,0
+Glyphosate,New Jersey,2017,229945,233158,0
+Glyphosate,New Jersey,2018,183330,185062,0
+Glyphosate,New Jersey,2019,229586,229907,0
+Glyphosate,New Mexico,2013,422179,449672,0
+Glyphosate,New Mexico,2014,873869,914214,0
+Glyphosate,New Mexico,2015,672811,691169,0
+Glyphosate,New Mexico,2016,408385,433633,0
+Glyphosate,New Mexico,2017,572527,573222,0
+Glyphosate,New Mexico,2018,386508,389657,0
+Glyphosate,New Mexico,2019,442487,447225,0
+Glyphosate,New York,2013,1220138,1238491,0
+Glyphosate,New York,2014,1335475,1401175,1
+Glyphosate,New York,2015,1145588,1190199,2
+Glyphosate,New York,2016,1348960,1389179,1
+Glyphosate,New York,2017,1129013,1141558,0
+Glyphosate,New York,2018,1277204,1311106,1
+Glyphosate,New York,2019,1058834,1090990,0
+Glyphosate,North Carolina,2013,4653257,4695075,0
+Glyphosate,North Carolina,2014,4453788,4491385,0
+Glyphosate,North Carolina,2015,4434728,4501410,0
+Glyphosate,North Carolina,2016,5023822,5037219,0
+Glyphosate,North Carolina,2017,4439613,4538050,0
+Glyphosate,North Carolina,2018,4061609,4191679,1
+Glyphosate,North Carolina,2019,5362715,5416841,0
+Glyphosate,North Dakota,2013,17393998,17563933,0
+Glyphosate,North Dakota,2014,16727661,16814318,0
+Glyphosate,North Dakota,2015,17931109,18025836,0
+Glyphosate,North Dakota,2016,19071925,19143136,0
+Glyphosate,North Dakota,2017,19573580,19644074,0
+Glyphosate,North Dakota,2018,18744337,18874835,0
+Glyphosate,North Dakota,2019,16655782,16797312,0
+Glyphosate,Ohio,2013,9462597,9503468,0
+Glyphosate,Ohio,2014,9557754,9638999,0
+Glyphosate,Ohio,2015,8207540,8238880,0
+Glyphosate,Ohio,2016,9516437,9571943,0
+Glyphosate,Ohio,2017,8678353,8745425,0
+Glyphosate,Ohio,2018,8782394,8902190,0
+Glyphosate,Ohio,2019,6525365,6645274,0
+Glyphosate,Oklahoma,2013,3260938,3291581,0
+Glyphosate,Oklahoma,2014,3887014,4165803,0
+Glyphosate,Oklahoma,2015,4076710,4135236,0
+Glyphosate,Oklahoma,2016,3868076,4018880,0
+Glyphosate,Oklahoma,2017,5107759,5207868,0
+Glyphosate,Oklahoma,2018,4048836,4221526,0
+Glyphosate,Oklahoma,2019,3784022,3851022,0
+Glyphosate,Oregon,2013,906933,965998,0
+Glyphosate,Oregon,2014,1075655,1144569,0
+Glyphosate,Oregon,2015,1231875,1297225,0
+Glyphosate,Oregon,2016,872686,932009,0
+Glyphosate,Oregon,2017,1488913,1595156,0
+Glyphosate,Oregon,2018,1099870,1152012,0
+Glyphosate,Oregon,2019,1835105,2253370,0
+Glyphosate,Pennsylvania,2013,2583814,2596582,0
+Glyphosate,Pennsylvania,2014,2493482,2514172,0
+Glyphosate,Pennsylvania,2015,2441430,2464463,0
+Glyphosate,Pennsylvania,2016,2293149,2413473,0
+Glyphosate,Pennsylvania,2017,2173429,2197803,0
+Glyphosate,Pennsylvania,2018,2237371,2280640,0
+Glyphosate,Pennsylvania,2019,2751950,2857207,0
+Glyphosate,Rhode Island,2013,1873,2114,0
+Glyphosate,Rhode Island,2014,1458,1814,0
+Glyphosate,Rhode Island,2015,1556,1795,0
+Glyphosate,Rhode Island,2016,1301,1495,0
+Glyphosate,Rhode Island,2017,1021,1319,0
+Glyphosate,Rhode Island,2018,1599,1764,0
+Glyphosate,Rhode Island,2019,1194,1197,0
+Glyphosate,South Carolina,2013,1410944,1456919,0
+Glyphosate,South Carolina,2014,1786538,1819094,0
+Glyphosate,South Carolina,2015,1416489,1455963,0
+Glyphosate,South Carolina,2016,1684114,1798690,0
+Glyphosate,South Carolina,2017,1280246,1351386,0
+Glyphosate,South Carolina,2018,1412135,1437346,0
+Glyphosate,South Carolina,2019,1422744,1441948,0
+Glyphosate,South Dakota,2013,16622168,16763671,0
+Glyphosate,South Dakota,2014,15546979,15919481,0
+Glyphosate,South Dakota,2015,18342003,18515756,0
+Glyphosate,South Dakota,2016,16926098,17010871,0
+Glyphosate,South Dakota,2017,15606726,15711016,0
+Glyphosate,South Dakota,2018,16356801,16598499,0
+Glyphosate,South Dakota,2019,11955976,12143332,0
+Glyphosate,Tennessee,2013,3803560,3816317,0
+Glyphosate,Tennessee,2014,5007248,5057627,0
+Glyphosate,Tennessee,2015,5790211,5858451,0
+Glyphosate,Tennessee,2016,5087768,5184344,0
+Glyphosate,Tennessee,2017,4246266,4292430,0
+Glyphosate,Tennessee,2018,4734299,4789905,0
+Glyphosate,Tennessee,2019,4234512,4247114,0
+Glyphosate,Texas,2013,17184984,17330464,2
+Glyphosate,Texas,2014,19711011,19946339,3
+Glyphosate,Texas,2015,15845836,16018674,2
+Glyphosate,Texas,2016,15576039,16423287,2
+Glyphosate,Texas,2017,16741077,16977337,3
+Glyphosate,Texas,2018,17485651,17693564,4
+Glyphosate,Texas,2019,20748540,21023311,4
+Glyphosate,Utah,2013,228259,237340,0
+Glyphosate,Utah,2014,196638,208967,0
+Glyphosate,Utah,2015,215199,215995,0
+Glyphosate,Utah,2016,214163,215325,0
+Glyphosate,Utah,2017,298180,302541,0
+Glyphosate,Utah,2018,207021,261687,0
+Glyphosate,Utah,2019,193636,208190,0
+Glyphosate,Vermont,2013,121842,121429,0
+Glyphosate,Vermont,2014,66219,69664,0
+Glyphosate,Vermont,2015,63097,62459,0
+Glyphosate,Vermont,2016,36769,37543,0
+Glyphosate,Vermont,2017,37459,37594,0
+Glyphosate,Vermont,2018,55016,55804,0
+Glyphosate,Vermont,2019,57557,57586,0
+Glyphosate,Virginia,2013,1616203,1626104,0
+Glyphosate,Virginia,2014,2006793,2039362,0
+Glyphosate,Virginia,2015,1857175,1928059,0
+Glyphosate,Virginia,2016,2059613,2090789,0
+Glyphosate,Virginia,2017,1750427,1778918,0
+Glyphosate,Virginia,2018,1884607,1927968,1
+Glyphosate,Virginia,2019,2012228,2058954,1
+Glyphosate,Washington,2013,1992759,2020655,0
+Glyphosate,Washington,2014,2164824,2197641,0
+Glyphosate,Washington,2015,2286264,2379099,0
+Glyphosate,Washington,2016,2625132,2693896,0
+Glyphosate,Washington,2017,2383765,2541944,0
+Glyphosate,Washington,2018,2192883,2389057,0
+Glyphosate,Washington,2019,3116144,3216721,0
+Glyphosate,West Virginia,2013,89711,91291,0
+Glyphosate,West Virginia,2014,94124,111553,0
+Glyphosate,West Virginia,2015,86263,90908,0
+Glyphosate,West Virginia,2016,38563,42136,0
+Glyphosate,West Virginia,2017,106974,119014,0
+Glyphosate,West Virginia,2018,90636,101669,0
+Glyphosate,West Virginia,2019,159587,198825,0
+Glyphosate,Wisconsin,2013,6167884,6198099,0
+Glyphosate,Wisconsin,2014,5454234,5496563,0
+Glyphosate,Wisconsin,2015,5765453,5802645,0
+Glyphosate,Wisconsin,2016,6181195,6206127,0
+Glyphosate,Wisconsin,2017,5653879,5688675,0
+Glyphosate,Wisconsin,2018,6423939,6460554,0
+Glyphosate,Wisconsin,2019,5801289,5847167,0
+Glyphosate,Wyoming,2013,314077,339659,0
+Glyphosate,Wyoming,2014,505684,588135,0
+Glyphosate,Wyoming,2015,353186,392464,0
+Glyphosate,Wyoming,2016,364558,378791,0
+Glyphosate,Wyoming,2017,365582,498308,0
+Glyphosate,Wyoming,2018,401580,530934,0
+Glyphosate,Wyoming,2019,414972,481492,0

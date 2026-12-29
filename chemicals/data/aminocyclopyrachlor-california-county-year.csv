@@ -1,0 +1,307 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Aminocyclopyrachlor,Alameda,2020,12,55.1
+Aminocyclopyrachlor,Alameda,2021,7,61.4
+Aminocyclopyrachlor,Alameda,2022,6,39.2
+Aminocyclopyrachlor,Alameda,2023,4,5.0
+Aminocyclopyrachlor,Alpine,2020,1,3.7
+Aminocyclopyrachlor,Amador,2020,7,48.2
+Aminocyclopyrachlor,Amador,2021,1,0.9
+Aminocyclopyrachlor,Amador,2022,1,0.6
+Aminocyclopyrachlor,Amador,2023,3,60.5
+Aminocyclopyrachlor,Amador,2024,3,1.2
+Aminocyclopyrachlor,Butte,2020,6,16.5
+Aminocyclopyrachlor,Butte,2021,8,28.1
+Aminocyclopyrachlor,Butte,2022,3,12.6
+Aminocyclopyrachlor,Butte,2023,12,18.5
+Aminocyclopyrachlor,Butte,2024,13,21.9
+Aminocyclopyrachlor,Butte,2025,6,3.2
+Aminocyclopyrachlor,Calaveras,2020,2,84.8
+Aminocyclopyrachlor,Calaveras,2021,2,2.9
+Aminocyclopyrachlor,Calaveras,2022,1,0.4
+Aminocyclopyrachlor,Calaveras,2023,2,70.1
+Aminocyclopyrachlor,Calaveras,2024,4,5.0
+Aminocyclopyrachlor,Colusa,2020,3,8.4
+Aminocyclopyrachlor,Colusa,2021,3,5.6
+Aminocyclopyrachlor,Colusa,2022,3,9.8
+Aminocyclopyrachlor,Colusa,2023,3,2.8
+Aminocyclopyrachlor,Colusa,2024,8,19.6
+Aminocyclopyrachlor,Colusa,2025,4,18.2
+Aminocyclopyrachlor,Contra Costa,2020,17,381
+Aminocyclopyrachlor,Contra Costa,2021,17,371
+Aminocyclopyrachlor,Contra Costa,2022,16,289
+Aminocyclopyrachlor,Contra Costa,2023,20,551
+Aminocyclopyrachlor,Contra Costa,2024,18,286
+Aminocyclopyrachlor,Contra Costa,2025,15,1256
+Aminocyclopyrachlor,Del Norte,2024,1,0.1
+Aminocyclopyrachlor,El Dorado,2020,2,1.1
+Aminocyclopyrachlor,El Dorado,2022,3,2.7
+Aminocyclopyrachlor,El Dorado,2023,3,6.1
+Aminocyclopyrachlor,El Dorado,2024,3,19.4
+Aminocyclopyrachlor,Fresno,2020,13,1285
+Aminocyclopyrachlor,Fresno,2021,13,435
+Aminocyclopyrachlor,Fresno,2022,14,180
+Aminocyclopyrachlor,Fresno,2023,17,319
+Aminocyclopyrachlor,Fresno,2024,19,447
+Aminocyclopyrachlor,Fresno,2025,20,192
+Aminocyclopyrachlor,Glenn,2020,1,0.3
+Aminocyclopyrachlor,Glenn,2021,2,2.5
+Aminocyclopyrachlor,Glenn,2022,3,4.1
+Aminocyclopyrachlor,Glenn,2023,3,1.4
+Aminocyclopyrachlor,Glenn,2024,4,5.0
+Aminocyclopyrachlor,Glenn,2025,2,1.6
+Aminocyclopyrachlor,Humboldt,2020,2,2.9
+Aminocyclopyrachlor,Humboldt,2022,1,3.3
+Aminocyclopyrachlor,Humboldt,2023,2,3.2
+Aminocyclopyrachlor,Humboldt,2024,4,5.7
+Aminocyclopyrachlor,Humboldt,2025,2,0.2
+Aminocyclopyrachlor,Imperial,2020,2,65.5
+Aminocyclopyrachlor,Imperial,2021,4,366
+Aminocyclopyrachlor,Imperial,2022,3,47.5
+Aminocyclopyrachlor,Imperial,2023,9,973
+Aminocyclopyrachlor,Imperial,2024,6,185
+Aminocyclopyrachlor,Imperial,2025,13,1114
+Aminocyclopyrachlor,Inyo,2020,1,4.4
+Aminocyclopyrachlor,Inyo,2022,1,0.6
+Aminocyclopyrachlor,Inyo,2024,4,13.3
+Aminocyclopyrachlor,Inyo,2025,1,2.8
+Aminocyclopyrachlor,Kern,2020,28,940
+Aminocyclopyrachlor,Kern,2021,26,899
+Aminocyclopyrachlor,Kern,2022,25,1012
+Aminocyclopyrachlor,Kern,2023,47,2425
+Aminocyclopyrachlor,Kern,2024,65,2031
+Aminocyclopyrachlor,Kern,2025,72,2740
+Aminocyclopyrachlor,Kings,2020,4,306
+Aminocyclopyrachlor,Kings,2021,2,9.5
+Aminocyclopyrachlor,Kings,2022,5,54.0
+Aminocyclopyrachlor,Kings,2023,15,274
+Aminocyclopyrachlor,Kings,2024,17,661
+Aminocyclopyrachlor,Kings,2025,9,305
+Aminocyclopyrachlor,Lake,2020,5,4.6
+Aminocyclopyrachlor,Lake,2021,3,2.9
+Aminocyclopyrachlor,Lake,2022,2,0.7
+Aminocyclopyrachlor,Lake,2023,9,16.8
+Aminocyclopyrachlor,Lake,2024,6,15.7
+Aminocyclopyrachlor,Lake,2025,3,8.1
+Aminocyclopyrachlor,Lassen,2020,3,0.2
+Aminocyclopyrachlor,Lassen,2021,4,1.5
+Aminocyclopyrachlor,Lassen,2022,8,11.8
+Aminocyclopyrachlor,Lassen,2023,2,1.0
+Aminocyclopyrachlor,Lassen,2024,4,1.1
+Aminocyclopyrachlor,Lassen,2025,6,115
+Aminocyclopyrachlor,Los Angeles,2020,16,115
+Aminocyclopyrachlor,Los Angeles,2021,17,153
+Aminocyclopyrachlor,Los Angeles,2022,11,215
+Aminocyclopyrachlor,Los Angeles,2023,21,1009
+Aminocyclopyrachlor,Los Angeles,2024,21,483
+Aminocyclopyrachlor,Los Angeles,2025,48,1152
+Aminocyclopyrachlor,Madera,2020,1,4.9
+Aminocyclopyrachlor,Madera,2021,2,5.4
+Aminocyclopyrachlor,Madera,2022,4,7.4
+Aminocyclopyrachlor,Madera,2023,5,4.2
+Aminocyclopyrachlor,Madera,2024,8,27.6
+Aminocyclopyrachlor,Madera,2025,8,8.2
+Aminocyclopyrachlor,Marin,2020,3,6.2
+Aminocyclopyrachlor,Marin,2023,3,6.3
+Aminocyclopyrachlor,Marin,2024,2,0.3
+Aminocyclopyrachlor,Marin,2025,3,4.6
+Aminocyclopyrachlor,Mariposa,2020,2,33.5
+Aminocyclopyrachlor,Mariposa,2021,1,7.3
+Aminocyclopyrachlor,Mariposa,2022,2,17.4
+Aminocyclopyrachlor,Mariposa,2023,5,21.1
+Aminocyclopyrachlor,Mariposa,2024,3,44.1
+Aminocyclopyrachlor,Mariposa,2025,3,2.9
+Aminocyclopyrachlor,Mendocino,2020,5,3.9
+Aminocyclopyrachlor,Mendocino,2022,1,0.2
+Aminocyclopyrachlor,Mendocino,2023,3,3.9
+Aminocyclopyrachlor,Mendocino,2024,5,4.8
+Aminocyclopyrachlor,Merced,2020,7,133
+Aminocyclopyrachlor,Merced,2021,5,45.1
+Aminocyclopyrachlor,Merced,2022,9,55.7
+Aminocyclopyrachlor,Merced,2023,12,60.9
+Aminocyclopyrachlor,Merced,2024,14,176
+Aminocyclopyrachlor,Merced,2025,17,105
+Aminocyclopyrachlor,Modoc,2020,8,28.9
+Aminocyclopyrachlor,Modoc,2021,4,138
+Aminocyclopyrachlor,Modoc,2022,1,0.0
+Aminocyclopyrachlor,Modoc,2023,1,0.2
+Aminocyclopyrachlor,Modoc,2024,1,0.2
+Aminocyclopyrachlor,Modoc,2025,2,19.5
+Aminocyclopyrachlor,Mono,2024,2,1.4
+Aminocyclopyrachlor,Mono,2025,3,1.4
+Aminocyclopyrachlor,Monterey,2020,5,16.9
+Aminocyclopyrachlor,Monterey,2021,3,4.4
+Aminocyclopyrachlor,Monterey,2022,2,8.4
+Aminocyclopyrachlor,Monterey,2023,1,7.8
+Aminocyclopyrachlor,Monterey,2024,5,15.3
+Aminocyclopyrachlor,Monterey,2025,5,18.8
+Aminocyclopyrachlor,Napa,2020,1,21.1
+Aminocyclopyrachlor,Napa,2022,2,7.1
+Aminocyclopyrachlor,Napa,2023,2,7.5
+Aminocyclopyrachlor,Napa,2024,3,0.9
+Aminocyclopyrachlor,Napa,2025,3,12.5
+Aminocyclopyrachlor,Nevada,2020,4,3.2
+Aminocyclopyrachlor,Nevada,2021,3,19.7
+Aminocyclopyrachlor,Nevada,2022,1,1.0
+Aminocyclopyrachlor,Nevada,2023,1,0.8
+Aminocyclopyrachlor,Nevada,2024,3,1.4
+Aminocyclopyrachlor,Orange,2020,4,76.7
+Aminocyclopyrachlor,Orange,2021,1,1.2
+Aminocyclopyrachlor,Orange,2022,6,57.4
+Aminocyclopyrachlor,Orange,2023,6,45.7
+Aminocyclopyrachlor,Orange,2024,4,119
+Aminocyclopyrachlor,Orange,2025,6,58.6
+Aminocyclopyrachlor,Placer,2020,8,28.0
+Aminocyclopyrachlor,Placer,2021,5,6.0
+Aminocyclopyrachlor,Placer,2022,4,17.0
+Aminocyclopyrachlor,Placer,2023,7,19.4
+Aminocyclopyrachlor,Placer,2024,9,21.2
+Aminocyclopyrachlor,Placer,2025,3,24.1
+Aminocyclopyrachlor,Plumas,2020,4,5.7
+Aminocyclopyrachlor,Plumas,2021,1,8.3
+Aminocyclopyrachlor,Plumas,2023,1,0.5
+Aminocyclopyrachlor,Plumas,2024,3,2.5
+Aminocyclopyrachlor,Riverside,2020,6,55.0
+Aminocyclopyrachlor,Riverside,2021,5,9.5
+Aminocyclopyrachlor,Riverside,2022,6,33.5
+Aminocyclopyrachlor,Riverside,2023,11,80.4
+Aminocyclopyrachlor,Riverside,2024,10,230
+Aminocyclopyrachlor,Riverside,2025,22,84.9
+Aminocyclopyrachlor,Sacramento,2020,15,172
+Aminocyclopyrachlor,Sacramento,2021,10,32.3
+Aminocyclopyrachlor,Sacramento,2022,7,20.0
+Aminocyclopyrachlor,Sacramento,2023,14,41.3
+Aminocyclopyrachlor,Sacramento,2024,13,57.8
+Aminocyclopyrachlor,Sacramento,2025,15,35.0
+Aminocyclopyrachlor,San Benito,2020,3,1.0
+Aminocyclopyrachlor,San Benito,2021,2,3.0
+Aminocyclopyrachlor,San Benito,2023,1,2.9
+Aminocyclopyrachlor,San Benito,2024,6,7.8
+Aminocyclopyrachlor,San Benito,2025,1,0.0
+Aminocyclopyrachlor,San Bernardino,2020,8,116
+Aminocyclopyrachlor,San Bernardino,2021,14,328
+Aminocyclopyrachlor,San Bernardino,2022,8,189
+Aminocyclopyrachlor,San Bernardino,2023,8,116
+Aminocyclopyrachlor,San Bernardino,2024,16,187
+Aminocyclopyrachlor,San Bernardino,2025,24,2047
+Aminocyclopyrachlor,San Diego,2020,6,17.9
+Aminocyclopyrachlor,San Diego,2021,7,56.9
+Aminocyclopyrachlor,San Diego,2022,2,26.8
+Aminocyclopyrachlor,San Diego,2023,7,69.0
+Aminocyclopyrachlor,San Diego,2024,4,53.0
+Aminocyclopyrachlor,San Diego,2025,6,28.0
+Aminocyclopyrachlor,San Francisco,2020,1,1.6
+Aminocyclopyrachlor,San Francisco,2021,1,1.9
+Aminocyclopyrachlor,San Francisco,2022,3,15.3
+Aminocyclopyrachlor,San Francisco,2023,3,1.5
+Aminocyclopyrachlor,San Francisco,2024,2,2.9
+Aminocyclopyrachlor,San Francisco,2025,1,0.0
+Aminocyclopyrachlor,San Joaquin,2020,10,133
+Aminocyclopyrachlor,San Joaquin,2021,14,286
+Aminocyclopyrachlor,San Joaquin,2022,6,44.5
+Aminocyclopyrachlor,San Joaquin,2023,11,44.0
+Aminocyclopyrachlor,San Joaquin,2024,16,121
+Aminocyclopyrachlor,San Joaquin,2025,14,90.6
+Aminocyclopyrachlor,San Luis Obispo,2020,4,14.8
+Aminocyclopyrachlor,San Luis Obispo,2021,3,12.6
+Aminocyclopyrachlor,San Luis Obispo,2023,4,6.6
+Aminocyclopyrachlor,San Luis Obispo,2024,3,10.9
+Aminocyclopyrachlor,San Luis Obispo,2025,6,26.3
+Aminocyclopyrachlor,San Mateo,2020,3,2.3
+Aminocyclopyrachlor,San Mateo,2021,2,14.0
+Aminocyclopyrachlor,San Mateo,2022,4,62.6
+Aminocyclopyrachlor,San Mateo,2023,7,19.7
+Aminocyclopyrachlor,San Mateo,2024,4,5.5
+Aminocyclopyrachlor,San Mateo,2025,4,24.9
+Aminocyclopyrachlor,Santa Barbara,2020,1,15.2
+Aminocyclopyrachlor,Santa Barbara,2022,1,7.7
+Aminocyclopyrachlor,Santa Barbara,2023,5,9.5
+Aminocyclopyrachlor,Santa Barbara,2024,3,37.9
+Aminocyclopyrachlor,Santa Barbara,2025,6,156
+Aminocyclopyrachlor,Santa Clara,2020,12,42.7
+Aminocyclopyrachlor,Santa Clara,2021,5,13.1
+Aminocyclopyrachlor,Santa Clara,2022,6,107
+Aminocyclopyrachlor,Santa Clara,2023,8,63.8
+Aminocyclopyrachlor,Santa Clara,2024,6,27.4
+Aminocyclopyrachlor,Santa Clara,2025,5,110
+Aminocyclopyrachlor,Santa Cruz,2020,1,0.1
+Aminocyclopyrachlor,Santa Cruz,2021,2,14.0
+Aminocyclopyrachlor,Santa Cruz,2022,1,2.8
+Aminocyclopyrachlor,Santa Cruz,2024,5,5.3
+Aminocyclopyrachlor,Santa Cruz,2025,2,2.1
+Aminocyclopyrachlor,Shasta,2020,17,65.3
+Aminocyclopyrachlor,Shasta,2021,9,36.4
+Aminocyclopyrachlor,Shasta,2022,5,17.8
+Aminocyclopyrachlor,Shasta,2023,9,36.8
+Aminocyclopyrachlor,Shasta,2024,7,9.7
+Aminocyclopyrachlor,Shasta,2025,8,11.6
+Aminocyclopyrachlor,Sierra,2022,1,0.1
+Aminocyclopyrachlor,Sierra,2023,3,4.7
+Aminocyclopyrachlor,Sierra,2024,4,1.4
+Aminocyclopyrachlor,Sierra,2025,2,0.3
+Aminocyclopyrachlor,Siskiyou,2020,4,1.4
+Aminocyclopyrachlor,Siskiyou,2021,2,5.3
+Aminocyclopyrachlor,Siskiyou,2022,2,29.0
+Aminocyclopyrachlor,Siskiyou,2023,4,28.0
+Aminocyclopyrachlor,Siskiyou,2024,3,8.6
+Aminocyclopyrachlor,Solano,2020,9,19.7
+Aminocyclopyrachlor,Solano,2021,7,87.2
+Aminocyclopyrachlor,Solano,2022,5,3.7
+Aminocyclopyrachlor,Solano,2023,4,10.6
+Aminocyclopyrachlor,Solano,2024,9,34.3
+Aminocyclopyrachlor,Solano,2025,21,79.2
+Aminocyclopyrachlor,Sonoma,2020,8,15.6
+Aminocyclopyrachlor,Sonoma,2021,2,3.6
+Aminocyclopyrachlor,Sonoma,2022,5,10.8
+Aminocyclopyrachlor,Sonoma,2023,8,35.9
+Aminocyclopyrachlor,Sonoma,2024,6,21.3
+Aminocyclopyrachlor,Sonoma,2025,5,31.8
+Aminocyclopyrachlor,Stanislaus,2020,12,340
+Aminocyclopyrachlor,Stanislaus,2021,8,56.5
+Aminocyclopyrachlor,Stanislaus,2022,7,33.7
+Aminocyclopyrachlor,Stanislaus,2023,10,33.6
+Aminocyclopyrachlor,Stanislaus,2024,15,51.0
+Aminocyclopyrachlor,Sutter,2020,6,42.0
+Aminocyclopyrachlor,Sutter,2021,3,39.9
+Aminocyclopyrachlor,Sutter,2022,4,27.6
+Aminocyclopyrachlor,Sutter,2023,5,2.9
+Aminocyclopyrachlor,Sutter,2024,6,6.0
+Aminocyclopyrachlor,Sutter,2025,3,5.9
+Aminocyclopyrachlor,Tehama,2020,5,3.7
+Aminocyclopyrachlor,Tehama,2022,1,0.2
+Aminocyclopyrachlor,Tehama,2023,3,5.4
+Aminocyclopyrachlor,Tehama,2024,4,4.3
+Aminocyclopyrachlor,Tehama,2025,3,0.2
+Aminocyclopyrachlor,Trinity,2020,1,0.2
+Aminocyclopyrachlor,Trinity,2022,1,0.4
+Aminocyclopyrachlor,Trinity,2023,1,0.3
+Aminocyclopyrachlor,Trinity,2024,1,0.3
+Aminocyclopyrachlor,Tulare,2020,3,120
+Aminocyclopyrachlor,Tulare,2021,4,88.0
+Aminocyclopyrachlor,Tulare,2022,4,205
+Aminocyclopyrachlor,Tulare,2023,3,4.5
+Aminocyclopyrachlor,Tulare,2024,7,160
+Aminocyclopyrachlor,Tulare,2025,4,9.7
+Aminocyclopyrachlor,Tuolumne,2020,2,48.4
+Aminocyclopyrachlor,Tuolumne,2021,5,28.9
+Aminocyclopyrachlor,Tuolumne,2022,3,4.1
+Aminocyclopyrachlor,Tuolumne,2023,2,79.4
+Aminocyclopyrachlor,Tuolumne,2024,3,3.1
+Aminocyclopyrachlor,Tuolumne,2025,2,0.8
+Aminocyclopyrachlor,Ventura,2020,2,6.4
+Aminocyclopyrachlor,Ventura,2021,2,0.4
+Aminocyclopyrachlor,Ventura,2022,2,6.1
+Aminocyclopyrachlor,Ventura,2023,3,16.1
+Aminocyclopyrachlor,Ventura,2024,4,28.7
+Aminocyclopyrachlor,Ventura,2025,3,42.7
+Aminocyclopyrachlor,Yolo,2020,9,92.4
+Aminocyclopyrachlor,Yolo,2021,9,43.9
+Aminocyclopyrachlor,Yolo,2022,11,319
+Aminocyclopyrachlor,Yolo,2023,12,49.1
+Aminocyclopyrachlor,Yolo,2024,10,58.1
+Aminocyclopyrachlor,Yolo,2025,7,15.6
+Aminocyclopyrachlor,Yuba,2020,5,9.5
+Aminocyclopyrachlor,Yuba,2021,4,1.8
+Aminocyclopyrachlor,Yuba,2022,3,1.6
+Aminocyclopyrachlor,Yuba,2023,5,4.9
+Aminocyclopyrachlor,Yuba,2024,5,2.8
+Aminocyclopyrachlor,Yuba,2025,3,0.5

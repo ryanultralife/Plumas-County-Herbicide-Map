@@ -1,0 +1,285 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Methomyl,Alabama,2013,921,2016,0
+Methomyl,Alabama,2014,2361,8749,9
+Methomyl,Alabama,2015,1440,2803,9
+Methomyl,Alabama,2016,255,1567,36
+Methomyl,Alabama,2017,383,463,9
+Methomyl,Alabama,2018,735,863,9
+Methomyl,Alabama,2019,118,118,0
+Methomyl,Arizona,2013,29641,35176,0
+Methomyl,Arizona,2014,25079,28487,0
+Methomyl,Arizona,2015,3062,4711,0
+Methomyl,Arizona,2016,7293,7117,0
+Methomyl,Arizona,2017,8972,8972,0
+Methomyl,Arizona,2018,30607,30906,0
+Methomyl,Arizona,2019,28515,29868,0
+Methomyl,Arkansas,2015,4955,10604,23
+Methomyl,Arkansas,2016,810,3785,10
+Methomyl,California,2013,260322,260322,0
+Methomyl,California,2014,278594,278594,0
+Methomyl,California,2015,282103,282103,0
+Methomyl,California,2016,260470,260470,0
+Methomyl,California,2017,233393,233393,0
+Methomyl,California,2018,224330,224330,0
+Methomyl,California,2019,203141,203141,0
+Methomyl,Colorado,2013,8496,18062,15
+Methomyl,Colorado,2014,2026,2051,7
+Methomyl,Colorado,2015,6612,6679,7
+Methomyl,Colorado,2016,912,991,8
+Methomyl,Colorado,2017,919,1786,9
+Methomyl,Colorado,2018,1158,1072,0
+Methomyl,Colorado,2019,5637,15925,19
+Methomyl,Connecticut,2013,1061,2691,0
+Methomyl,Connecticut,2014,1649,2975,0
+Methomyl,Connecticut,2015,12208,13500,0
+Methomyl,Connecticut,2016,5707,5907,0
+Methomyl,Connecticut,2017,8613,9190,0
+Methomyl,Connecticut,2018,8496,8496,0
+Methomyl,Connecticut,2019,13,13,0
+Methomyl,Delaware,2013,6067,6067,0
+Methomyl,Delaware,2014,4715,8349,0
+Methomyl,Delaware,2015,665,665,0
+Methomyl,Delaware,2017,5956,6833,0
+Methomyl,Delaware,2018,14235,14235,0
+Methomyl,Florida,2013,112010,119587,0
+Methomyl,Florida,2014,157654,168582,0
+Methomyl,Florida,2015,123250,130433,0
+Methomyl,Florida,2016,127020,134278,1
+Methomyl,Florida,2017,59458,69134,22
+Methomyl,Florida,2018,89660,99805,23
+Methomyl,Florida,2019,108262,114244,1
+Methomyl,Georgia,2013,13340,22332,44
+Methomyl,Georgia,2014,26609,40162,41
+Methomyl,Georgia,2015,3586,20516,30
+Methomyl,Georgia,2016,335,1435,39
+Methomyl,Georgia,2017,19642,20205,18
+Methomyl,Georgia,2018,29080,33945,19
+Methomyl,Georgia,2019,5842,5842,0
+Methomyl,Idaho,2013,20556,22077,3
+Methomyl,Idaho,2014,18906,34013,9
+Methomyl,Idaho,2015,18222,70629,10
+Methomyl,Idaho,2016,14622,62591,10
+Methomyl,Idaho,2017,9892,96118,10
+Methomyl,Idaho,2018,21892,98687,11
+Methomyl,Idaho,2019,16935,16935,0
+Methomyl,Illinois,2014,59,554,70
+Methomyl,Illinois,2015,2441,9275,64
+Methomyl,Illinois,2016,1446,5720,50
+Methomyl,Illinois,2017,275,2513,0
+Methomyl,Illinois,2018,36,1360,0
+Methomyl,Illinois,2019,0,483,9
+Methomyl,Indiana,2013,60,60,0
+Methomyl,Indiana,2014,37,409,60
+Methomyl,Indiana,2015,86,86,0
+Methomyl,Indiana,2016,7,7,0
+Methomyl,Indiana,2017,93,93,0
+Methomyl,Indiana,2018,41,41,0
+Methomyl,Indiana,2019,46,46,0
+Methomyl,Iowa,2014,0,75,31
+Methomyl,Kansas,2013,6034,21438,48
+Methomyl,Kansas,2014,1,1,0
+Methomyl,Kansas,2015,4,4,0
+Methomyl,Kansas,2016,0,565,27
+Methomyl,Kansas,2017,3096,9431,22
+Methomyl,Kansas,2019,0,234561,27
+Methomyl,Kentucky,2013,488,748,0
+Methomyl,Kentucky,2014,895,1534,25
+Methomyl,Kentucky,2015,706,967,14
+Methomyl,Kentucky,2016,114,485,47
+Methomyl,Kentucky,2017,56,143,71
+Methomyl,Louisiana,2015,2,2,0
+Methomyl,Louisiana,2016,21,21,0
+Methomyl,Louisiana,2017,104,949,3
+Methomyl,Louisiana,2018,5,5,0
+Methomyl,Louisiana,2019,280,1856,10
+Methomyl,Maine,2013,303,2690,0
+Methomyl,Maine,2014,458,1426,0
+Methomyl,Maine,2015,1733,2461,0
+Methomyl,Maine,2016,1812,1812,0
+Methomyl,Maine,2017,3362,3362,0
+Methomyl,Maine,2018,2526,2526,0
+Methomyl,Maryland,2013,2993,3266,0
+Methomyl,Maryland,2014,10295,15850,0
+Methomyl,Maryland,2015,1861,2432,0
+Methomyl,Maryland,2016,2314,2423,0
+Methomyl,Maryland,2017,8190,8720,0
+Methomyl,Maryland,2018,12614,12614,0
+Methomyl,Maryland,2019,440,440,0
+Methomyl,Massachusetts,2013,1490,3447,1
+Methomyl,Massachusetts,2014,3086,3991,1
+Methomyl,Massachusetts,2015,15335,17258,1
+Methomyl,Massachusetts,2016,19232,19532,0
+Methomyl,Massachusetts,2017,11823,13069,1
+Methomyl,Massachusetts,2018,10254,10254,0
+Methomyl,Massachusetts,2019,55,55,0
+Methomyl,Michigan,2013,6122,10580,12
+Methomyl,Michigan,2014,5873,12575,7
+Methomyl,Michigan,2015,6853,7660,10
+Methomyl,Michigan,2016,340,778,10
+Methomyl,Michigan,2017,2252,5974,0
+Methomyl,Michigan,2018,2231,6579,23
+Methomyl,Michigan,2019,1311,5482,5
+Methomyl,Minnesota,2014,0,2328,9
+Methomyl,Minnesota,2015,410,1092,0
+Methomyl,Minnesota,2018,0,26,31
+Methomyl,Mississippi,2013,92,92,0
+Methomyl,Mississippi,2014,26,26,0
+Methomyl,Mississippi,2015,143,3145,10
+Methomyl,Mississippi,2017,84,96,0
+Methomyl,Mississippi,2018,199,199,0
+Methomyl,Mississippi,2019,5,5,0
+Methomyl,Missouri,2014,0,62,27
+Methomyl,Missouri,2015,0,1177,23
+Methomyl,Missouri,2016,0,1515,31
+Methomyl,Montana,2013,25,25,0
+Methomyl,Montana,2014,5,5,0
+Methomyl,Montana,2015,13,13,0
+Methomyl,Montana,2016,11,11,0
+Methomyl,Montana,2017,9,9,0
+Methomyl,Montana,2018,12,11,0
+Methomyl,Montana,2019,9,9,0
+Methomyl,Nebraska,2013,4,4,0
+Methomyl,Nebraska,2014,2,2,0
+Methomyl,Nebraska,2015,1,1,0
+Methomyl,Nevada,2013,9341,14240,7
+Methomyl,Nevada,2014,5944,5944,0
+Methomyl,Nevada,2015,6257,6846,2
+Methomyl,Nevada,2016,5362,5592,2
+Methomyl,Nevada,2017,6032,6032,0
+Methomyl,Nevada,2018,2,2,0
+Methomyl,Nevada,2019,7,7,0
+Methomyl,New Hampshire,2013,400,1195,0
+Methomyl,New Hampshire,2014,532,1024,0
+Methomyl,New Hampshire,2015,1398,1467,0
+Methomyl,New Hampshire,2016,1699,1699,0
+Methomyl,New Hampshire,2017,3185,3185,0
+Methomyl,New Hampshire,2018,2392,2392,0
+Methomyl,New Jersey,2013,3898,10265,1
+Methomyl,New Jersey,2014,6428,8267,0
+Methomyl,New Jersey,2015,9256,13993,1
+Methomyl,New Jersey,2016,9005,9172,0
+Methomyl,New Jersey,2017,15522,15806,1
+Methomyl,New Jersey,2018,12423,12423,0
+Methomyl,New Jersey,2019,652,652,0
+Methomyl,New Mexico,2013,7188,8630,1
+Methomyl,New Mexico,2014,1162,3574,6
+Methomyl,New Mexico,2015,4163,7583,5
+Methomyl,New Mexico,2016,4143,4176,6
+Methomyl,New Mexico,2017,4459,4288,0
+Methomyl,New Mexico,2018,7114,6703,0
+Methomyl,New Mexico,2019,6913,6913,0
+Methomyl,New York,2013,37259,64113,2
+Methomyl,New York,2014,33089,48799,0
+Methomyl,New York,2015,47503,114850,10
+Methomyl,New York,2016,65787,105820,1
+Methomyl,New York,2017,33683,50462,4
+Methomyl,New York,2018,38501,44327,8
+Methomyl,New York,2019,10649,11212,4
+Methomyl,North Carolina,2013,3961,9710,3
+Methomyl,North Carolina,2014,8568,12805,2
+Methomyl,North Carolina,2015,2649,7046,12
+Methomyl,North Carolina,2016,2707,4035,1
+Methomyl,North Carolina,2017,6002,12091,1
+Methomyl,North Carolina,2018,5770,7824,2
+Methomyl,North Carolina,2019,8274,15425,5
+Methomyl,North Dakota,2016,0,5833,12
+Methomyl,Ohio,2013,425,2172,41
+Methomyl,Ohio,2014,630,2620,37
+Methomyl,Ohio,2015,531,2135,2
+Methomyl,Ohio,2016,312,351,10
+Methomyl,Ohio,2017,52,52,0
+Methomyl,Ohio,2018,0,39,22
+Methomyl,Ohio,2019,41,41,0
+Methomyl,Oklahoma,2013,0,3947,13
+Methomyl,Oklahoma,2014,6,6,0
+Methomyl,Oklahoma,2015,229,1363,31
+Methomyl,Oklahoma,2016,1733,11187,39
+Methomyl,Oklahoma,2017,0,790,5
+Methomyl,Oklahoma,2019,20882,112324,34
+Methomyl,Oregon,2013,73033,80423,2
+Methomyl,Oregon,2014,50489,52339,0
+Methomyl,Oregon,2015,47046,68765,1
+Methomyl,Oregon,2016,67020,68005,0
+Methomyl,Oregon,2017,44821,61141,4
+Methomyl,Oregon,2018,45049,59776,4
+Methomyl,Oregon,2019,50466,54052,13
+Methomyl,Pennsylvania,2013,12852,25326,0
+Methomyl,Pennsylvania,2014,16006,44052,0
+Methomyl,Pennsylvania,2015,8788,20307,8
+Methomyl,Pennsylvania,2016,10727,13323,0
+Methomyl,Pennsylvania,2017,23641,24164,0
+Methomyl,Pennsylvania,2018,16505,16505,0
+Methomyl,Pennsylvania,2019,2526,15698,25
+Methomyl,Rhode Island,2013,233,420,0
+Methomyl,Rhode Island,2014,320,397,0
+Methomyl,Rhode Island,2015,297,415,0
+Methomyl,Rhode Island,2016,892,913,0
+Methomyl,Rhode Island,2017,1653,1653,0
+Methomyl,Rhode Island,2018,1232,1232,0
+Methomyl,South Carolina,2013,369,1710,14
+Methomyl,South Carolina,2014,450,1482,4
+Methomyl,South Carolina,2015,388,1376,14
+Methomyl,South Carolina,2016,60,60,0
+Methomyl,South Carolina,2017,727,2333,4
+Methomyl,South Carolina,2018,1397,2306,8
+Methomyl,South Dakota,2016,3155,7533,23
+Methomyl,Tennessee,2013,1432,1624,0
+Methomyl,Tennessee,2014,736,1309,0
+Methomyl,Tennessee,2015,437,2130,0
+Methomyl,Tennessee,2016,168,217,16
+Methomyl,Tennessee,2017,0,18,17
+Methomyl,Texas,2013,17126,17235,5
+Methomyl,Texas,2014,2333,2995,21
+Methomyl,Texas,2015,4045,8316,62
+Methomyl,Texas,2016,1697,5397,69
+Methomyl,Texas,2017,9249,12458,44
+Methomyl,Texas,2018,12232,19717,61
+Methomyl,Texas,2019,5564,56626,84
+Methomyl,Utah,2013,38,6570,9
+Methomyl,Utah,2014,7,7,0
+Methomyl,Utah,2015,18,18,0
+Methomyl,Utah,2016,28,28,0
+Methomyl,Utah,2017,30,29,0
+Methomyl,Utah,2018,32,29,0
+Methomyl,Utah,2019,23,23,0
+Methomyl,Vermont,2013,185,1210,0
+Methomyl,Vermont,2014,1080,1079,0
+Methomyl,Vermont,2015,5154,5545,0
+Methomyl,Vermont,2016,8484,8565,0
+Methomyl,Vermont,2017,1766,1766,0
+Methomyl,Vermont,2018,1326,1326,0
+Methomyl,Virginia,2013,7048,8551,24
+Methomyl,Virginia,2014,11203,12825,0
+Methomyl,Virginia,2015,22492,22629,0
+Methomyl,Virginia,2016,5710,5844,0
+Methomyl,Virginia,2017,12118,13576,0
+Methomyl,Virginia,2018,18396,20225,6
+Methomyl,Virginia,2019,3795,6478,19
+Methomyl,Washington,2013,54202,54202,0
+Methomyl,Washington,2014,52144,62659,2
+Methomyl,Washington,2015,63688,75816,1
+Methomyl,Washington,2016,124265,127441,3
+Methomyl,Washington,2017,92261,99370,1
+Methomyl,Washington,2018,54877,72941,3
+Methomyl,Washington,2019,20802,20904,0
+Methomyl,West Virginia,2013,6286,6325,1
+Methomyl,West Virginia,2014,2413,3037,0
+Methomyl,West Virginia,2015,4941,4941,0
+Methomyl,West Virginia,2016,1169,1169,0
+Methomyl,West Virginia,2017,2266,2266,0
+Methomyl,West Virginia,2018,3211,3211,0
+Methomyl,West Virginia,2019,853,853,0
+Methomyl,Wisconsin,2013,0,6311,59
+Methomyl,Wisconsin,2014,2205,3669,26
+Methomyl,Wisconsin,2015,2135,9699,22
+Methomyl,Wisconsin,2016,862,6577,52
+Methomyl,Wisconsin,2017,1491,6977,19
+Methomyl,Wisconsin,2018,1265,5399,55
+Methomyl,Wisconsin,2019,251,1361,15
+Methomyl,Wyoming,2013,2,2,0
+Methomyl,Wyoming,2014,1,1,0
+Methomyl,Wyoming,2015,1,1,0
+Methomyl,Wyoming,2016,1,1,0
+Methomyl,Wyoming,2017,1,1,0
+Methomyl,Wyoming,2018,1,1,0
+Methomyl,Wyoming,2019,1,1,0

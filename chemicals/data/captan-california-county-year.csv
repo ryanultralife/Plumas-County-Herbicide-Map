@@ -1,0 +1,176 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Captan,Butte,2020,43,4702
+Captan,Butte,2021,34,4319
+Captan,Butte,2022,20,1746
+Captan,Butte,2023,25,2498
+Captan,Butte,2024,33,3448
+Captan,Butte,2025,24,2225
+Captan,Calaveras,2025,3,2.9
+Captan,Colusa,2020,1,125
+Captan,Colusa,2024,1,166
+Captan,Colusa,2025,1,120
+Captan,Del Norte,2020,7,97.3
+Captan,El Dorado,2020,8,163
+Captan,El Dorado,2023,8,260
+Captan,Fresno,2020,58,2426
+Captan,Fresno,2021,25,1568
+Captan,Fresno,2022,38,1475
+Captan,Fresno,2023,37,2573
+Captan,Fresno,2024,28,2047
+Captan,Fresno,2025,25,1280
+Captan,Glenn,2020,39,4198
+Captan,Glenn,2021,5,470
+Captan,Glenn,2022,3,306
+Captan,Glenn,2023,13,1907
+Captan,Glenn,2024,7,660
+Captan,Glenn,2025,5,389
+Captan,Humboldt,2020,90,148
+Captan,Humboldt,2021,197,446
+Captan,Humboldt,2022,98,115
+Captan,Humboldt,2023,155,363
+Captan,Humboldt,2024,83,318
+Captan,Humboldt,2025,15,133
+Captan,Kern,2020,20,9.9
+Captan,Kern,2021,27,20.8
+Captan,Kern,2022,2,2.5
+Captan,Kern,2023,9,47.3
+Captan,Kings,2020,6,232
+Captan,Kings,2022,1,99.7
+Captan,Kings,2023,2,147
+Captan,Kings,2024,3,157
+Captan,Kings,2025,2,22.2
+Captan,Lake,2021,2,80.0
+Captan,Lassen,2020,14,537
+Captan,Lassen,2021,7,611
+Captan,Lassen,2022,10,514
+Captan,Lassen,2023,19,1457
+Captan,Lassen,2024,11,940
+Captan,Lassen,2025,20,792
+Captan,Madera,2020,4,899
+Captan,Madera,2022,2,168
+Captan,Madera,2023,3,756
+Captan,Madera,2025,1,262
+Captan,Marin,2023,7,3.9
+Captan,Marin,2024,5,4.1
+Captan,Marin,2025,3,2.0
+Captan,Merced,2020,175,9059
+Captan,Merced,2021,111,4780
+Captan,Merced,2022,80,2351
+Captan,Merced,2023,74,3117
+Captan,Merced,2024,90,4386
+Captan,Merced,2025,133,7539
+Captan,Monterey,2020,670,32537
+Captan,Monterey,2021,639,22222
+Captan,Monterey,2022,634,28610
+Captan,Monterey,2023,589,27165
+Captan,Monterey,2024,488,19904
+Captan,Monterey,2025,462,19254
+Captan,Napa,2020,2,0.1
+Captan,Napa,2021,1,2.9
+Captan,Napa,2023,2,47.3
+Captan,Nevada,2021,1,0.1
+Captan,Orange,2020,13,689
+Captan,Orange,2021,19,552
+Captan,Orange,2022,5,8.0
+Captan,Orange,2023,6,17.2
+Captan,Orange,2024,44,2896
+Captan,Orange,2025,44,1403
+Captan,Placer,2020,2,0.0
+Captan,Riverside,2020,4,5.9
+Captan,Riverside,2021,1,4.0
+Captan,Riverside,2024,2,41.6
+Captan,San Benito,2020,1,6.8
+Captan,San Benito,2021,2,23.1
+Captan,San Benito,2022,1,12.0
+Captan,San Benito,2023,7,143
+Captan,San Benito,2025,4,62.7
+Captan,San Bernardino,2020,8,58.8
+Captan,San Bernardino,2021,4,33.6
+Captan,San Bernardino,2022,5,26.2
+Captan,San Bernardino,2023,6,42.0
+Captan,San Bernardino,2024,9,55.4
+Captan,San Bernardino,2025,6,45.6
+Captan,San Diego,2020,45,169
+Captan,San Diego,2021,31,224
+Captan,San Diego,2022,25,164
+Captan,San Diego,2023,52,346
+Captan,San Diego,2024,40,256
+Captan,San Diego,2025,43,375
+Captan,San Joaquin,2020,82,3992
+Captan,San Joaquin,2021,68,3406
+Captan,San Joaquin,2022,87,3920
+Captan,San Joaquin,2023,77,4959
+Captan,San Joaquin,2024,57,3882
+Captan,San Joaquin,2025,108,6500
+Captan,San Luis Obispo,2020,756,39165
+Captan,San Luis Obispo,2021,669,36763
+Captan,San Luis Obispo,2022,576,29005
+Captan,San Luis Obispo,2023,584,33254
+Captan,San Luis Obispo,2024,538,31994
+Captan,San Luis Obispo,2025,587,37277
+Captan,Santa Barbara,2020,1860,68362
+Captan,Santa Barbara,2021,1629,75381
+Captan,Santa Barbara,2022,1664,87154
+Captan,Santa Barbara,2023,1794,113916
+Captan,Santa Barbara,2024,1981,124364
+Captan,Santa Barbara,2025,1498,98685
+Captan,Santa Clara,2022,2,5.5
+Captan,Santa Clara,2024,2,5.4
+Captan,Santa Cruz,2020,426,11266
+Captan,Santa Cruz,2021,268,6789
+Captan,Santa Cruz,2022,320,11683
+Captan,Santa Cruz,2023,295,7337
+Captan,Santa Cruz,2024,361,7965
+Captan,Santa Cruz,2025,315,7906
+Captan,Shasta,2020,20,207
+Captan,Shasta,2021,24,362
+Captan,Shasta,2022,18,471
+Captan,Shasta,2023,13,587
+Captan,Shasta,2024,18,808
+Captan,Shasta,2025,37,2081
+Captan,Siskiyou,2020,106,5328
+Captan,Siskiyou,2021,151,6862
+Captan,Siskiyou,2022,75,4023
+Captan,Siskiyou,2023,130,12532
+Captan,Siskiyou,2024,85,6207
+Captan,Siskiyou,2025,106,7136
+Captan,Solano,2020,1,162
+Captan,Solano,2022,1,397
+Captan,Sonoma,2025,1,17.1
+Captan,Stanislaus,2020,22,402
+Captan,Stanislaus,2021,39,560
+Captan,Stanislaus,2022,38,1548
+Captan,Stanislaus,2023,24,854
+Captan,Stanislaus,2024,25,855
+Captan,Stanislaus,2025,16,491
+Captan,Sutter,2020,33,3072
+Captan,Sutter,2021,26,1070
+Captan,Sutter,2022,11,528
+Captan,Sutter,2023,6,276
+Captan,Sutter,2024,8,82.8
+Captan,Sutter,2025,5,78.4
+Captan,Tehama,2020,37,990
+Captan,Tehama,2021,31,645
+Captan,Tehama,2022,34,915
+Captan,Tehama,2023,33,1377
+Captan,Tehama,2024,25,885
+Captan,Tehama,2025,40,469
+Captan,Tulare,2020,40,2584
+Captan,Tulare,2021,12,685
+Captan,Tulare,2022,11,528
+Captan,Tulare,2023,12,1634
+Captan,Tulare,2024,20,1862
+Captan,Tulare,2025,25,3308
+Captan,Ventura,2020,1817,87409
+Captan,Ventura,2021,1805,84416
+Captan,Ventura,2022,1750,81199
+Captan,Ventura,2023,1930,148583
+Captan,Ventura,2024,2000,152329
+Captan,Ventura,2025,1813,141074
+Captan,Yolo,2022,1,596
+Captan,Yuba,2020,28,3863
+Captan,Yuba,2021,21,3126
+Captan,Yuba,2022,21,2491
+Captan,Yuba,2023,19,2493
+Captan,Yuba,2024,10,1810
+Captan,Yuba,2025,12,1644

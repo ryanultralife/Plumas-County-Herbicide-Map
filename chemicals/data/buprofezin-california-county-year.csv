@@ -1,0 +1,205 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Buprofezin,Alameda,2020,3,0.1
+Buprofezin,Alameda,2021,5,0.2
+Buprofezin,Butte,2020,21,2555
+Buprofezin,Butte,2021,21,2435
+Buprofezin,Butte,2022,34,3523
+Buprofezin,Butte,2023,28,4113
+Buprofezin,Butte,2024,10,1816
+Buprofezin,Butte,2025,43,5609
+Buprofezin,Calaveras,2020,1,7.9
+Buprofezin,Colusa,2020,32,3886
+Buprofezin,Colusa,2021,6,825
+Buprofezin,Colusa,2022,6,911
+Buprofezin,Colusa,2023,5,476
+Buprofezin,Colusa,2024,5,935
+Buprofezin,Colusa,2025,25,4955
+Buprofezin,Contra Costa,2020,2,81.5
+Buprofezin,Contra Costa,2021,4,1.9
+Buprofezin,Contra Costa,2022,6,3.3
+Buprofezin,Contra Costa,2023,1,0.8
+Buprofezin,Contra Costa,2024,14,5.4
+Buprofezin,Contra Costa,2025,5,8.6
+Buprofezin,Del Norte,2021,1,0.7
+Buprofezin,El Dorado,2020,2,3.2
+Buprofezin,El Dorado,2021,4,10.0
+Buprofezin,El Dorado,2023,3,32.2
+Buprofezin,Fresno,2020,906,37293
+Buprofezin,Fresno,2021,962,44099
+Buprofezin,Fresno,2022,1159,55109
+Buprofezin,Fresno,2023,894,46035
+Buprofezin,Fresno,2024,1176,91795
+Buprofezin,Fresno,2025,1393,107503
+Buprofezin,Glenn,2020,28,1941
+Buprofezin,Glenn,2021,28,1690
+Buprofezin,Glenn,2022,12,1062
+Buprofezin,Glenn,2023,34,1466
+Buprofezin,Glenn,2024,4,272
+Buprofezin,Glenn,2025,14,1408
+Buprofezin,Imperial,2020,16,172
+Buprofezin,Imperial,2021,29,547
+Buprofezin,Imperial,2022,32,584
+Buprofezin,Imperial,2023,42,1548
+Buprofezin,Imperial,2024,38,1406
+Buprofezin,Imperial,2025,27,586
+Buprofezin,Kern,2020,1282,87159
+Buprofezin,Kern,2021,915,39397
+Buprofezin,Kern,2022,1267,83658
+Buprofezin,Kern,2023,1269,117446
+Buprofezin,Kern,2024,1355,139796
+Buprofezin,Kern,2025,1438,158652
+Buprofezin,Kings,2020,476,40106
+Buprofezin,Kings,2021,487,28230
+Buprofezin,Kings,2022,581,44456
+Buprofezin,Kings,2023,242,26501
+Buprofezin,Kings,2024,371,42562
+Buprofezin,Kings,2025,394,41227
+Buprofezin,Lake,2020,9,83.0
+Buprofezin,Lake,2021,10,111
+Buprofezin,Lake,2022,2,45.8
+Buprofezin,Lake,2023,8,278
+Buprofezin,Lake,2024,46,1171
+Buprofezin,Los Angeles,2020,1,0.4
+Buprofezin,Los Angeles,2021,6,9.8
+Buprofezin,Los Angeles,2022,10,5.3
+Buprofezin,Los Angeles,2023,2,1.0
+Buprofezin,Los Angeles,2025,1,1.0
+Buprofezin,Madera,2020,69,4190
+Buprofezin,Madera,2021,67,4963
+Buprofezin,Madera,2022,51,2952
+Buprofezin,Madera,2023,34,2908
+Buprofezin,Madera,2024,40,5749
+Buprofezin,Madera,2025,38,3837
+Buprofezin,Mendocino,2020,1,0.5
+Buprofezin,Mendocino,2023,3,274
+Buprofezin,Mendocino,2024,11,706
+Buprofezin,Mendocino,2025,6,289
+Buprofezin,Merced,2020,110,6511
+Buprofezin,Merced,2021,155,4666
+Buprofezin,Merced,2022,80,3771
+Buprofezin,Merced,2023,36,1846
+Buprofezin,Merced,2024,19,1094
+Buprofezin,Merced,2025,37,5456
+Buprofezin,Monterey,2020,48,433
+Buprofezin,Monterey,2021,46,1013
+Buprofezin,Monterey,2022,60,1174
+Buprofezin,Monterey,2023,115,2451
+Buprofezin,Monterey,2024,259,3320
+Buprofezin,Monterey,2025,174,2725
+Buprofezin,Napa,2020,11,139
+Buprofezin,Napa,2021,22,170
+Buprofezin,Napa,2022,3,48.7
+Buprofezin,Napa,2023,1,11.0
+Buprofezin,Napa,2024,6,262
+Buprofezin,Napa,2025,11,468
+Buprofezin,Riverside,2020,188,1746
+Buprofezin,Riverside,2021,103,1122
+Buprofezin,Riverside,2022,132,1421
+Buprofezin,Riverside,2023,98,604
+Buprofezin,Riverside,2024,129,913
+Buprofezin,Riverside,2025,90,743
+Buprofezin,Sacramento,2020,4,807
+Buprofezin,Sacramento,2022,5,115
+Buprofezin,Sacramento,2023,1,411
+Buprofezin,Sacramento,2024,3,73.2
+Buprofezin,Sacramento,2025,2,448
+Buprofezin,San Benito,2020,1,18.7
+Buprofezin,San Benito,2021,9,446
+Buprofezin,San Benito,2022,8,60.0
+Buprofezin,San Benito,2023,4,22.7
+Buprofezin,San Benito,2024,18,124
+Buprofezin,San Benito,2025,35,218
+Buprofezin,San Bernardino,2022,1,0.6
+Buprofezin,San Diego,2020,83,34.6
+Buprofezin,San Diego,2021,228,153
+Buprofezin,San Diego,2022,210,186
+Buprofezin,San Diego,2023,281,198
+Buprofezin,San Diego,2024,288,443
+Buprofezin,San Diego,2025,310,430
+Buprofezin,San Joaquin,2020,74,10334
+Buprofezin,San Joaquin,2021,29,2823
+Buprofezin,San Joaquin,2022,80,5598
+Buprofezin,San Joaquin,2023,6,231
+Buprofezin,San Joaquin,2024,24,1367
+Buprofezin,San Joaquin,2025,115,6102
+Buprofezin,San Luis Obispo,2020,39,862
+Buprofezin,San Luis Obispo,2021,48,799
+Buprofezin,San Luis Obispo,2022,70,1359
+Buprofezin,San Luis Obispo,2023,66,1379
+Buprofezin,San Luis Obispo,2024,61,1036
+Buprofezin,San Luis Obispo,2025,46,882
+Buprofezin,San Mateo,2022,5,2.0
+Buprofezin,San Mateo,2024,9,3.0
+Buprofezin,San Mateo,2025,3,1.2
+Buprofezin,Santa Barbara,2020,65,1860
+Buprofezin,Santa Barbara,2021,83,1652
+Buprofezin,Santa Barbara,2022,123,2002
+Buprofezin,Santa Barbara,2023,81,957
+Buprofezin,Santa Barbara,2024,103,1316
+Buprofezin,Santa Barbara,2025,110,2566
+Buprofezin,Santa Clara,2020,7,70.4
+Buprofezin,Santa Clara,2021,5,207
+Buprofezin,Santa Clara,2022,1,1.1
+Buprofezin,Santa Clara,2023,1,12.3
+Buprofezin,Santa Clara,2024,1,1.1
+Buprofezin,Santa Clara,2025,1,2.6
+Buprofezin,Santa Cruz,2020,12,10.5
+Buprofezin,Santa Cruz,2021,20,16.8
+Buprofezin,Santa Cruz,2022,36,17.0
+Buprofezin,Santa Cruz,2023,20,9.0
+Buprofezin,Santa Cruz,2024,25,16.9
+Buprofezin,Santa Cruz,2025,9,3.5
+Buprofezin,Siskiyou,2020,11,0.0
+Buprofezin,Siskiyou,2021,2,0.0
+Buprofezin,Siskiyou,2022,3,0.1
+Buprofezin,Solano,2020,55,288
+Buprofezin,Solano,2021,35,40.5
+Buprofezin,Solano,2022,64,2703
+Buprofezin,Solano,2023,37,5904
+Buprofezin,Solano,2024,6,84.6
+Buprofezin,Solano,2025,31,2254
+Buprofezin,Sonoma,2020,7,46.6
+Buprofezin,Sonoma,2021,13,163
+Buprofezin,Sonoma,2022,3,67.1
+Buprofezin,Sonoma,2023,2,4.0
+Buprofezin,Sonoma,2024,4,17.2
+Buprofezin,Sonoma,2025,12,485
+Buprofezin,Stanislaus,2020,44,4171
+Buprofezin,Stanislaus,2021,37,1849
+Buprofezin,Stanislaus,2022,37,4621
+Buprofezin,Stanislaus,2023,38,846
+Buprofezin,Stanislaus,2024,30,1465
+Buprofezin,Stanislaus,2025,34,2376
+Buprofezin,Sutter,2020,9,862
+Buprofezin,Sutter,2021,1,21.0
+Buprofezin,Sutter,2022,2,51.2
+Buprofezin,Sutter,2023,6,289
+Buprofezin,Sutter,2024,1,0.5
+Buprofezin,Tehama,2020,30,2583
+Buprofezin,Tehama,2021,10,644
+Buprofezin,Tehama,2022,13,1474
+Buprofezin,Tehama,2023,10,433
+Buprofezin,Tehama,2024,2,209
+Buprofezin,Tehama,2025,7,659
+Buprofezin,Tulare,2020,1866,76304
+Buprofezin,Tulare,2021,1587,53988
+Buprofezin,Tulare,2022,1546,59270
+Buprofezin,Tulare,2023,1256,46008
+Buprofezin,Tulare,2024,1742,66638
+Buprofezin,Tulare,2025,1694,71331
+Buprofezin,Ventura,2020,121,1764
+Buprofezin,Ventura,2021,68,926
+Buprofezin,Ventura,2022,64,1135
+Buprofezin,Ventura,2023,54,1211
+Buprofezin,Ventura,2024,63,1328
+Buprofezin,Ventura,2025,24,1065
+Buprofezin,Yolo,2020,34,656
+Buprofezin,Yolo,2021,35,898
+Buprofezin,Yolo,2022,15,355
+Buprofezin,Yolo,2023,18,15.2
+Buprofezin,Yolo,2024,16,144
+Buprofezin,Yolo,2025,32,221
+Buprofezin,Yuba,2020,5,243
+Buprofezin,Yuba,2021,4,170
+Buprofezin,Yuba,2022,2,19.8
+Buprofezin,Yuba,2023,11,800

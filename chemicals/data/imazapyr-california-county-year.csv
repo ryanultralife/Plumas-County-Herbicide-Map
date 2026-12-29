@@ -1,0 +1,344 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Imazapyr,Alameda,2020,20,225
+Imazapyr,Alameda,2021,22,80.8
+Imazapyr,Alameda,2022,13,33.5
+Imazapyr,Alameda,2023,21,286
+Imazapyr,Alpine,2020,2,2.5
+Imazapyr,Alpine,2021,2,4.4
+Imazapyr,Alpine,2022,1,9.8
+Imazapyr,Alpine,2024,4,13.0
+Imazapyr,Alpine,2025,6,46.3
+Imazapyr,Amador,2020,8,210
+Imazapyr,Amador,2021,23,135
+Imazapyr,Amador,2022,26,228
+Imazapyr,Amador,2023,14,44.6
+Imazapyr,Amador,2024,47,417
+Imazapyr,Amador,2025,21,141
+Imazapyr,Butte,2020,139,1504
+Imazapyr,Butte,2021,189,5133
+Imazapyr,Butte,2022,194,4833
+Imazapyr,Butte,2023,161,3723
+Imazapyr,Butte,2024,152,2454
+Imazapyr,Butte,2025,123,2259
+Imazapyr,Calaveras,2020,32,445
+Imazapyr,Calaveras,2021,10,182
+Imazapyr,Calaveras,2022,61,452
+Imazapyr,Calaveras,2023,26,311
+Imazapyr,Calaveras,2024,113,1652
+Imazapyr,Calaveras,2025,35,415
+Imazapyr,Colusa,2020,4,32.2
+Imazapyr,Colusa,2021,4,416
+Imazapyr,Colusa,2022,6,95.7
+Imazapyr,Colusa,2023,4,20.2
+Imazapyr,Colusa,2024,1,25.9
+Imazapyr,Colusa,2025,1,21.5
+Imazapyr,Contra Costa,2020,5,22.0
+Imazapyr,Contra Costa,2021,18,116
+Imazapyr,Contra Costa,2022,17,26.9
+Imazapyr,Contra Costa,2023,12,30.7
+Imazapyr,Contra Costa,2024,16,172
+Imazapyr,Contra Costa,2025,25,832
+Imazapyr,Del Norte,2020,16,59.7
+Imazapyr,Del Norte,2021,52,708
+Imazapyr,Del Norte,2022,85,1487
+Imazapyr,Del Norte,2023,98,944
+Imazapyr,Del Norte,2024,102,977
+Imazapyr,Del Norte,2025,62,571
+Imazapyr,El Dorado,2020,77,1516
+Imazapyr,El Dorado,2021,286,2369
+Imazapyr,El Dorado,2022,245,2064
+Imazapyr,El Dorado,2023,373,4718
+Imazapyr,El Dorado,2024,242,2163
+Imazapyr,El Dorado,2025,277,2203
+Imazapyr,Fresno,2020,16,1499
+Imazapyr,Fresno,2021,5,258
+Imazapyr,Fresno,2022,7,33.2
+Imazapyr,Fresno,2023,7,56.2
+Imazapyr,Fresno,2024,8,56.0
+Imazapyr,Fresno,2025,16,246
+Imazapyr,Glenn,2020,5,110
+Imazapyr,Glenn,2021,3,90.6
+Imazapyr,Glenn,2022,8,238
+Imazapyr,Glenn,2023,12,177
+Imazapyr,Glenn,2024,5,104
+Imazapyr,Glenn,2025,6,145
+Imazapyr,Humboldt,2020,222,3068
+Imazapyr,Humboldt,2021,361,4203
+Imazapyr,Humboldt,2022,470,11046
+Imazapyr,Humboldt,2023,339,3547
+Imazapyr,Humboldt,2024,442,6375
+Imazapyr,Humboldt,2025,425,5525
+Imazapyr,Imperial,2020,16,436
+Imazapyr,Imperial,2021,14,459
+Imazapyr,Imperial,2022,16,207
+Imazapyr,Imperial,2023,10,799
+Imazapyr,Imperial,2024,15,190
+Imazapyr,Imperial,2025,8,122
+Imazapyr,Inyo,2020,6,71.4
+Imazapyr,Inyo,2021,4,29.3
+Imazapyr,Inyo,2022,5,348
+Imazapyr,Inyo,2023,6,12.7
+Imazapyr,Inyo,2024,7,63.1
+Imazapyr,Inyo,2025,2,25.3
+Imazapyr,Kern,2020,19,453
+Imazapyr,Kern,2021,24,382
+Imazapyr,Kern,2022,23,862
+Imazapyr,Kern,2023,20,284
+Imazapyr,Kern,2024,31,1461
+Imazapyr,Kern,2025,35,1857
+Imazapyr,Kings,2020,5,155
+Imazapyr,Kings,2021,8,1091
+Imazapyr,Kings,2022,11,301
+Imazapyr,Kings,2023,1,0.2
+Imazapyr,Kings,2024,3,6.6
+Imazapyr,Kings,2025,8,1513
+Imazapyr,Lake,2020,3,2.0
+Imazapyr,Lake,2021,7,17.6
+Imazapyr,Lake,2022,6,27.2
+Imazapyr,Lake,2023,2,10.1
+Imazapyr,Lake,2024,4,23.3
+Imazapyr,Lake,2025,12,162
+Imazapyr,Lassen,2020,28,219
+Imazapyr,Lassen,2021,81,1594
+Imazapyr,Lassen,2022,10,410
+Imazapyr,Lassen,2023,37,532
+Imazapyr,Lassen,2024,67,3608
+Imazapyr,Lassen,2025,217,3588
+Imazapyr,Los Angeles,2020,83,4344
+Imazapyr,Los Angeles,2021,71,577
+Imazapyr,Los Angeles,2022,58,438
+Imazapyr,Los Angeles,2023,69,2176
+Imazapyr,Los Angeles,2024,88,2654
+Imazapyr,Los Angeles,2025,84,2681
+Imazapyr,Madera,2020,9,55.8
+Imazapyr,Madera,2021,8,126
+Imazapyr,Madera,2022,3,5.4
+Imazapyr,Madera,2023,9,20.1
+Imazapyr,Madera,2024,5,82.8
+Imazapyr,Madera,2025,7,44.1
+Imazapyr,Marin,2020,14,3.7
+Imazapyr,Marin,2021,11,5.8
+Imazapyr,Marin,2022,7,3.9
+Imazapyr,Marin,2023,13,14.4
+Imazapyr,Marin,2024,14,2.4
+Imazapyr,Marin,2025,12,39.9
+Imazapyr,Mariposa,2020,16,262
+Imazapyr,Mariposa,2021,8,247
+Imazapyr,Mariposa,2022,14,36.2
+Imazapyr,Mariposa,2023,9,46.4
+Imazapyr,Mariposa,2024,13,123
+Imazapyr,Mariposa,2025,20,83.7
+Imazapyr,Mendocino,2020,203,3073
+Imazapyr,Mendocino,2021,126,1757
+Imazapyr,Mendocino,2022,232,9902
+Imazapyr,Mendocino,2023,158,2889
+Imazapyr,Mendocino,2024,213,4638
+Imazapyr,Mendocino,2025,171,3605
+Imazapyr,Merced,2020,1,1.2
+Imazapyr,Merced,2021,8,251
+Imazapyr,Merced,2022,4,111
+Imazapyr,Merced,2023,13,73.5
+Imazapyr,Merced,2024,8,82.2
+Imazapyr,Merced,2025,6,25.7
+Imazapyr,Modoc,2020,89,1622
+Imazapyr,Modoc,2021,5,229
+Imazapyr,Modoc,2022,20,456
+Imazapyr,Modoc,2023,3,214
+Imazapyr,Modoc,2024,6,392
+Imazapyr,Modoc,2025,28,978
+Imazapyr,Mono,2020,1,11.8
+Imazapyr,Mono,2021,1,2.8
+Imazapyr,Mono,2022,5,14.6
+Imazapyr,Mono,2023,1,0.5
+Imazapyr,Mono,2024,2,6.3
+Imazapyr,Monterey,2020,7,127
+Imazapyr,Monterey,2021,10,18.7
+Imazapyr,Monterey,2022,17,95.8
+Imazapyr,Monterey,2023,12,139
+Imazapyr,Monterey,2024,13,136
+Imazapyr,Monterey,2025,25,310
+Imazapyr,Napa,2020,10,60.1
+Imazapyr,Napa,2021,10,56.1
+Imazapyr,Napa,2022,5,39.2
+Imazapyr,Napa,2023,6,57.6
+Imazapyr,Napa,2024,15,43.2
+Imazapyr,Napa,2025,11,93.4
+Imazapyr,Nevada,2020,38,498
+Imazapyr,Nevada,2021,33,461
+Imazapyr,Nevada,2022,29,106
+Imazapyr,Nevada,2023,6,58.7
+Imazapyr,Nevada,2024,71,648
+Imazapyr,Nevada,2025,36,165
+Imazapyr,Orange,2020,38,99.7
+Imazapyr,Orange,2021,58,622
+Imazapyr,Orange,2022,42,335
+Imazapyr,Orange,2023,39,160
+Imazapyr,Orange,2024,29,261
+Imazapyr,Orange,2025,43,273
+Imazapyr,Placer,2020,42,981
+Imazapyr,Placer,2021,50,659
+Imazapyr,Placer,2022,40,371
+Imazapyr,Placer,2023,164,1251
+Imazapyr,Placer,2024,116,1755
+Imazapyr,Placer,2025,13,46.6
+Imazapyr,Plumas,2020,50,549
+Imazapyr,Plumas,2021,120,5071
+Imazapyr,Plumas,2022,109,3330
+Imazapyr,Plumas,2023,177,7486
+Imazapyr,Plumas,2024,138,4784
+Imazapyr,Riverside,2020,51,12150
+Imazapyr,Riverside,2021,27,11308
+Imazapyr,Riverside,2022,32,813
+Imazapyr,Riverside,2023,35,605
+Imazapyr,Riverside,2024,38,723
+Imazapyr,Riverside,2025,31,1106
+Imazapyr,Sacramento,2020,12,13.0
+Imazapyr,Sacramento,2021,9,37.3
+Imazapyr,Sacramento,2022,9,44.7
+Imazapyr,Sacramento,2023,3,1.3
+Imazapyr,Sacramento,2024,9,10.0
+Imazapyr,Sacramento,2025,12,68.4
+Imazapyr,San Benito,2020,3,0.6
+Imazapyr,San Benito,2021,2,0.2
+Imazapyr,San Benito,2022,2,1.6
+Imazapyr,San Benito,2023,8,36.2
+Imazapyr,San Benito,2024,7,30.9
+Imazapyr,San Benito,2025,6,19.7
+Imazapyr,San Bernardino,2020,28,2167
+Imazapyr,San Bernardino,2021,35,2506
+Imazapyr,San Bernardino,2022,58,4442
+Imazapyr,San Bernardino,2023,74,6637
+Imazapyr,San Bernardino,2024,74,2978
+Imazapyr,San Bernardino,2025,57,2473
+Imazapyr,San Diego,2020,80,183
+Imazapyr,San Diego,2021,87,375
+Imazapyr,San Diego,2022,80,367
+Imazapyr,San Diego,2023,75,249
+Imazapyr,San Diego,2024,59,127
+Imazapyr,San Diego,2025,88,261
+Imazapyr,San Francisco,2020,22,20.2
+Imazapyr,San Francisco,2021,17,32.7
+Imazapyr,San Francisco,2022,17,20.1
+Imazapyr,San Francisco,2023,15,14.2
+Imazapyr,San Francisco,2024,14,11.0
+Imazapyr,San Francisco,2025,16,33.9
+Imazapyr,San Joaquin,2020,3,28.2
+Imazapyr,San Joaquin,2021,2,37.2
+Imazapyr,San Joaquin,2022,7,42.7
+Imazapyr,San Joaquin,2023,11,84.9
+Imazapyr,San Joaquin,2024,6,6.9
+Imazapyr,San Joaquin,2025,5,106
+Imazapyr,San Luis Obispo,2020,26,232
+Imazapyr,San Luis Obispo,2021,33,331
+Imazapyr,San Luis Obispo,2022,33,254
+Imazapyr,San Luis Obispo,2023,26,106
+Imazapyr,San Luis Obispo,2024,35,244
+Imazapyr,San Luis Obispo,2025,20,56.9
+Imazapyr,San Mateo,2020,30,271
+Imazapyr,San Mateo,2021,40,120
+Imazapyr,San Mateo,2022,29,229
+Imazapyr,San Mateo,2023,20,64.2
+Imazapyr,San Mateo,2024,34,318
+Imazapyr,San Mateo,2025,49,601
+Imazapyr,Santa Barbara,2020,32,164
+Imazapyr,Santa Barbara,2021,34,108
+Imazapyr,Santa Barbara,2022,36,52.0
+Imazapyr,Santa Barbara,2023,38,103
+Imazapyr,Santa Barbara,2024,30,350
+Imazapyr,Santa Barbara,2025,40,347
+Imazapyr,Santa Clara,2020,10,36.6
+Imazapyr,Santa Clara,2021,14,17.5
+Imazapyr,Santa Clara,2022,20,68.6
+Imazapyr,Santa Clara,2023,27,84.4
+Imazapyr,Santa Clara,2024,44,146
+Imazapyr,Santa Clara,2025,31,182
+Imazapyr,Santa Cruz,2020,9,35.6
+Imazapyr,Santa Cruz,2021,6,1.6
+Imazapyr,Santa Cruz,2022,4,454
+Imazapyr,Santa Cruz,2023,1,0.1
+Imazapyr,Santa Cruz,2024,6,3.6
+Imazapyr,Santa Cruz,2025,7,12.7
+Imazapyr,Shasta,2020,411,8815
+Imazapyr,Shasta,2021,149,3289
+Imazapyr,Shasta,2022,244,4092
+Imazapyr,Shasta,2023,272,2972
+Imazapyr,Shasta,2024,435,4953
+Imazapyr,Shasta,2025,316,4637
+Imazapyr,Sierra,2020,40,500
+Imazapyr,Sierra,2021,7,120
+Imazapyr,Sierra,2022,4,15.6
+Imazapyr,Sierra,2023,2,3.1
+Imazapyr,Sierra,2024,13,14.6
+Imazapyr,Sierra,2025,1,0.6
+Imazapyr,Siskiyou,2020,78,1063
+Imazapyr,Siskiyou,2021,119,1730
+Imazapyr,Siskiyou,2022,74,1766
+Imazapyr,Siskiyou,2023,87,1042
+Imazapyr,Siskiyou,2024,112,3396
+Imazapyr,Siskiyou,2025,118,1780
+Imazapyr,Solano,2020,18,83.7
+Imazapyr,Solano,2021,28,155
+Imazapyr,Solano,2022,19,53.7
+Imazapyr,Solano,2023,17,109
+Imazapyr,Solano,2024,38,74.3
+Imazapyr,Solano,2025,35,288
+Imazapyr,Sonoma,2020,22,418
+Imazapyr,Sonoma,2021,18,302
+Imazapyr,Sonoma,2022,15,130
+Imazapyr,Sonoma,2023,23,291
+Imazapyr,Sonoma,2024,15,180
+Imazapyr,Sonoma,2025,15,128
+Imazapyr,Stanislaus,2020,4,27.7
+Imazapyr,Stanislaus,2021,14,283
+Imazapyr,Stanislaus,2022,8,25.6
+Imazapyr,Stanislaus,2023,5,3.0
+Imazapyr,Stanislaus,2024,9,7.1
+Imazapyr,Stanislaus,2025,17,31.1
+Imazapyr,Sutter,2020,1,43.2
+Imazapyr,Sutter,2021,8,98.9
+Imazapyr,Sutter,2022,13,160
+Imazapyr,Sutter,2023,7,43.6
+Imazapyr,Sutter,2024,9,263
+Imazapyr,Sutter,2025,15,301
+Imazapyr,Tehama,2020,140,1291
+Imazapyr,Tehama,2021,12,247
+Imazapyr,Tehama,2022,22,758
+Imazapyr,Tehama,2023,115,1191
+Imazapyr,Tehama,2024,87,360
+Imazapyr,Tehama,2025,386,6810
+Imazapyr,Trinity,2020,153,3232
+Imazapyr,Trinity,2021,48,1205
+Imazapyr,Trinity,2022,61,1170
+Imazapyr,Trinity,2023,58,1788
+Imazapyr,Trinity,2024,203,2686
+Imazapyr,Trinity,2025,180,3689
+Imazapyr,Tulare,2020,1,5.6
+Imazapyr,Tulare,2021,1,148
+Imazapyr,Tulare,2022,1,80.6
+Imazapyr,Tulare,2023,1,10.5
+Imazapyr,Tulare,2024,4,138
+Imazapyr,Tulare,2025,5,826
+Imazapyr,Tuolumne,2020,80,691
+Imazapyr,Tuolumne,2021,30,138
+Imazapyr,Tuolumne,2022,29,228
+Imazapyr,Tuolumne,2023,64,552
+Imazapyr,Tuolumne,2024,52,520
+Imazapyr,Tuolumne,2025,90,505
+Imazapyr,Ventura,2020,69,1013
+Imazapyr,Ventura,2021,70,466
+Imazapyr,Ventura,2022,51,328
+Imazapyr,Ventura,2023,44,841
+Imazapyr,Ventura,2024,41,133
+Imazapyr,Ventura,2025,46,190
+Imazapyr,Yolo,2020,20,151
+Imazapyr,Yolo,2021,16,354
+Imazapyr,Yolo,2022,13,87.6
+Imazapyr,Yolo,2023,7,13.2
+Imazapyr,Yolo,2024,7,6.3
+Imazapyr,Yolo,2025,9,50.4
+Imazapyr,Yuba,2020,34,348
+Imazapyr,Yuba,2021,22,179
+Imazapyr,Yuba,2022,21,210
+Imazapyr,Yuba,2023,2,38.4
+Imazapyr,Yuba,2024,88,1115
+Imazapyr,Yuba,2025,9,162

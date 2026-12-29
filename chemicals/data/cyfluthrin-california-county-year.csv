@@ -1,0 +1,321 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Cyfluthrin,Alameda,2020,275,62.3
+Cyfluthrin,Alameda,2021,261,24.0
+Cyfluthrin,Alameda,2022,243,18.2
+Cyfluthrin,Alameda,2023,209,23.7
+Cyfluthrin,Alpine,2020,12,0.4
+Cyfluthrin,Alpine,2021,3,0.0
+Cyfluthrin,Alpine,2022,1,0.0
+Cyfluthrin,Alpine,2024,2,0.0
+Cyfluthrin,Amador,2020,45,4.7
+Cyfluthrin,Amador,2021,23,7.6
+Cyfluthrin,Amador,2022,19,7.4
+Cyfluthrin,Amador,2023,17,2.8
+Cyfluthrin,Amador,2024,7,0.0
+Cyfluthrin,Amador,2025,12,0.1
+Cyfluthrin,Butte,2020,50,7.4
+Cyfluthrin,Butte,2021,48,1.6
+Cyfluthrin,Butte,2022,26,1.0
+Cyfluthrin,Butte,2023,14,0.2
+Cyfluthrin,Butte,2024,15,0.4
+Cyfluthrin,Butte,2025,8,0.2
+Cyfluthrin,Calaveras,2020,76,47.2
+Cyfluthrin,Calaveras,2021,70,13.1
+Cyfluthrin,Calaveras,2022,56,12.2
+Cyfluthrin,Calaveras,2023,35,4.2
+Cyfluthrin,Calaveras,2024,31,0.8
+Cyfluthrin,Calaveras,2025,21,0.2
+Cyfluthrin,Colusa,2020,13,1.0
+Cyfluthrin,Colusa,2021,10,0.8
+Cyfluthrin,Colusa,2022,5,1.2
+Cyfluthrin,Colusa,2023,1,0.0
+Cyfluthrin,Colusa,2024,3,0.5
+Cyfluthrin,Colusa,2025,2,0.0
+Cyfluthrin,Contra Costa,2020,201,58.6
+Cyfluthrin,Contra Costa,2021,171,27.7
+Cyfluthrin,Contra Costa,2022,148,21.5
+Cyfluthrin,Contra Costa,2023,158,21.5
+Cyfluthrin,Contra Costa,2024,122,33.8
+Cyfluthrin,Contra Costa,2025,77,24.7
+Cyfluthrin,Del Norte,2020,24,0.2
+Cyfluthrin,Del Norte,2021,17,0.1
+Cyfluthrin,Del Norte,2022,18,0.2
+Cyfluthrin,Del Norte,2023,14,0.3
+Cyfluthrin,Del Norte,2024,21,0.8
+Cyfluthrin,Del Norte,2025,12,0.2
+Cyfluthrin,El Dorado,2020,89,12.8
+Cyfluthrin,El Dorado,2021,59,2.4
+Cyfluthrin,El Dorado,2022,68,2.3
+Cyfluthrin,El Dorado,2023,60,5.0
+Cyfluthrin,El Dorado,2024,62,2.5
+Cyfluthrin,El Dorado,2025,49,0.7
+Cyfluthrin,Fresno,2020,1083,2326
+Cyfluthrin,Fresno,2021,1124,2620
+Cyfluthrin,Fresno,2022,1173,2811
+Cyfluthrin,Fresno,2023,1002,2920
+Cyfluthrin,Fresno,2024,1291,3852
+Cyfluthrin,Fresno,2025,1386,3976
+Cyfluthrin,Glenn,2020,9,0.2
+Cyfluthrin,Glenn,2021,7,0.1
+Cyfluthrin,Glenn,2022,4,0.1
+Cyfluthrin,Glenn,2024,1,0.0
+Cyfluthrin,Humboldt,2020,31,0.9
+Cyfluthrin,Humboldt,2021,37,6.5
+Cyfluthrin,Humboldt,2022,34,20.6
+Cyfluthrin,Humboldt,2023,45,27.6
+Cyfluthrin,Humboldt,2024,37,2.3
+Cyfluthrin,Humboldt,2025,31,1.4
+Cyfluthrin,Imperial,2020,276,637
+Cyfluthrin,Imperial,2021,256,712
+Cyfluthrin,Imperial,2022,381,899
+Cyfluthrin,Imperial,2023,299,726
+Cyfluthrin,Imperial,2024,198,407
+Cyfluthrin,Imperial,2025,254,702
+Cyfluthrin,Inyo,2020,8,2.6
+Cyfluthrin,Inyo,2021,9,1.3
+Cyfluthrin,Inyo,2022,8,0.3
+Cyfluthrin,Inyo,2023,6,0.0
+Cyfluthrin,Inyo,2024,8,0.0
+Cyfluthrin,Inyo,2025,13,0.0
+Cyfluthrin,Kern,2020,467,932
+Cyfluthrin,Kern,2021,419,606
+Cyfluthrin,Kern,2022,604,964
+Cyfluthrin,Kern,2023,458,587
+Cyfluthrin,Kern,2024,309,382
+Cyfluthrin,Kern,2025,651,996
+Cyfluthrin,Kings,2020,217,1180
+Cyfluthrin,Kings,2021,269,1682
+Cyfluthrin,Kings,2022,259,1950
+Cyfluthrin,Kings,2023,187,1259
+Cyfluthrin,Kings,2024,351,3111
+Cyfluthrin,Kings,2025,243,1796
+Cyfluthrin,Lake,2020,25,0.0
+Cyfluthrin,Lake,2021,21,0.0
+Cyfluthrin,Lake,2022,16,0.0
+Cyfluthrin,Lake,2023,19,0.0
+Cyfluthrin,Lake,2024,11,0.0
+Cyfluthrin,Lake,2025,3,0.0
+Cyfluthrin,Lassen,2020,12,0.1
+Cyfluthrin,Lassen,2021,12,0.2
+Cyfluthrin,Lassen,2022,13,11.1
+Cyfluthrin,Lassen,2023,8,0.2
+Cyfluthrin,Lassen,2024,4,0.1
+Cyfluthrin,Los Angeles,2020,2563,802
+Cyfluthrin,Los Angeles,2021,2358,455
+Cyfluthrin,Los Angeles,2022,2165,321
+Cyfluthrin,Los Angeles,2023,2047,375
+Cyfluthrin,Los Angeles,2024,1411,285
+Cyfluthrin,Los Angeles,2025,1009,187
+Cyfluthrin,Madera,2020,174,169
+Cyfluthrin,Madera,2021,183,211
+Cyfluthrin,Madera,2022,405,644
+Cyfluthrin,Madera,2023,171,231
+Cyfluthrin,Madera,2024,193,356
+Cyfluthrin,Madera,2025,190,541
+Cyfluthrin,Marin,2020,83,2.2
+Cyfluthrin,Marin,2021,61,2.9
+Cyfluthrin,Marin,2022,74,3.8
+Cyfluthrin,Marin,2023,45,3.7
+Cyfluthrin,Marin,2024,54,4.8
+Cyfluthrin,Marin,2025,47,4.9
+Cyfluthrin,Mariposa,2020,5,0.6
+Cyfluthrin,Mendocino,2020,13,0.0
+Cyfluthrin,Mendocino,2021,17,0.0
+Cyfluthrin,Mendocino,2022,13,0.0
+Cyfluthrin,Mendocino,2023,11,0.0
+Cyfluthrin,Mendocino,2024,7,0.3
+Cyfluthrin,Merced,2020,109,1762
+Cyfluthrin,Merced,2021,164,284
+Cyfluthrin,Merced,2022,185,314
+Cyfluthrin,Merced,2023,160,276
+Cyfluthrin,Merced,2024,218,344
+Cyfluthrin,Merced,2025,113,78.2
+Cyfluthrin,Modoc,2022,1,0.0
+Cyfluthrin,Mono,2020,5,0.3
+Cyfluthrin,Mono,2021,6,0.3
+Cyfluthrin,Mono,2022,9,0.5
+Cyfluthrin,Mono,2023,9,0.5
+Cyfluthrin,Mono,2024,11,1.1
+Cyfluthrin,Mono,2025,11,1.3
+Cyfluthrin,Monterey,2020,260,72.1
+Cyfluthrin,Monterey,2021,408,222
+Cyfluthrin,Monterey,2022,447,335
+Cyfluthrin,Monterey,2023,692,504
+Cyfluthrin,Monterey,2024,445,328
+Cyfluthrin,Monterey,2025,93,40.3
+Cyfluthrin,Napa,2020,43,0.4
+Cyfluthrin,Napa,2021,32,0.4
+Cyfluthrin,Napa,2022,32,0.3
+Cyfluthrin,Napa,2023,26,0.2
+Cyfluthrin,Napa,2024,25,0.8
+Cyfluthrin,Napa,2025,16,0.1
+Cyfluthrin,Nevada,2020,66,74.0
+Cyfluthrin,Nevada,2021,56,85.3
+Cyfluthrin,Nevada,2022,53,76.0
+Cyfluthrin,Nevada,2023,55,78.2
+Cyfluthrin,Nevada,2024,56,80.1
+Cyfluthrin,Nevada,2025,36,6.3
+Cyfluthrin,Orange,2020,1109,240
+Cyfluthrin,Orange,2021,928,75.2
+Cyfluthrin,Orange,2022,833,79.7
+Cyfluthrin,Orange,2023,789,87.0
+Cyfluthrin,Orange,2024,507,67.0
+Cyfluthrin,Orange,2025,335,77.8
+Cyfluthrin,Placer,2020,191,72.6
+Cyfluthrin,Placer,2021,142,33.2
+Cyfluthrin,Placer,2022,141,42.4
+Cyfluthrin,Placer,2023,148,36.2
+Cyfluthrin,Placer,2024,115,35.5
+Cyfluthrin,Placer,2025,82,5.5
+Cyfluthrin,Plumas,2020,7,2.1
+Cyfluthrin,Plumas,2021,7,0.3
+Cyfluthrin,Plumas,2022,7,88.7
+Cyfluthrin,Plumas,2023,1,0.0
+Cyfluthrin,Plumas,2024,3,7.3
+Cyfluthrin,Riverside,2020,1242,451
+Cyfluthrin,Riverside,2021,988,296
+Cyfluthrin,Riverside,2022,1204,576
+Cyfluthrin,Riverside,2023,909,319
+Cyfluthrin,Riverside,2024,675,415
+Cyfluthrin,Riverside,2025,530,357
+Cyfluthrin,Sacramento,2020,263,123
+Cyfluthrin,Sacramento,2021,223,65.3
+Cyfluthrin,Sacramento,2022,205,48.2
+Cyfluthrin,Sacramento,2023,188,41.3
+Cyfluthrin,Sacramento,2024,167,53.3
+Cyfluthrin,Sacramento,2025,136,35.5
+Cyfluthrin,San Benito,2020,48,21.3
+Cyfluthrin,San Benito,2021,141,45.8
+Cyfluthrin,San Benito,2022,70,13.7
+Cyfluthrin,San Benito,2023,142,39.0
+Cyfluthrin,San Benito,2024,207,41.9
+Cyfluthrin,San Benito,2025,75,18.8
+Cyfluthrin,San Bernardino,2020,915,193
+Cyfluthrin,San Bernardino,2021,784,121
+Cyfluthrin,San Bernardino,2022,719,90.6
+Cyfluthrin,San Bernardino,2023,579,63.8
+Cyfluthrin,San Bernardino,2024,450,64.6
+Cyfluthrin,San Bernardino,2025,288,51.7
+Cyfluthrin,San Diego,2020,1390,433
+Cyfluthrin,San Diego,2021,1375,247
+Cyfluthrin,San Diego,2022,1201,196
+Cyfluthrin,San Diego,2023,1003,266
+Cyfluthrin,San Diego,2024,666,139
+Cyfluthrin,San Diego,2025,388,162
+Cyfluthrin,San Francisco,2020,114,77.0
+Cyfluthrin,San Francisco,2021,175,112
+Cyfluthrin,San Francisco,2022,154,48.1
+Cyfluthrin,San Francisco,2023,111,22.4
+Cyfluthrin,San Francisco,2024,63,31.5
+Cyfluthrin,San Francisco,2025,60,52.0
+Cyfluthrin,San Joaquin,2020,222,248
+Cyfluthrin,San Joaquin,2021,167,224
+Cyfluthrin,San Joaquin,2022,191,99.0
+Cyfluthrin,San Joaquin,2023,147,71.9
+Cyfluthrin,San Joaquin,2024,115,68.5
+Cyfluthrin,San Joaquin,2025,90,46.2
+Cyfluthrin,San Luis Obispo,2020,141,29.0
+Cyfluthrin,San Luis Obispo,2021,66,45.0
+Cyfluthrin,San Luis Obispo,2022,88,63.4
+Cyfluthrin,San Luis Obispo,2023,80,58.7
+Cyfluthrin,San Luis Obispo,2024,61,7.8
+Cyfluthrin,San Luis Obispo,2025,59,13.7
+Cyfluthrin,San Mateo,2020,187,32.6
+Cyfluthrin,San Mateo,2021,197,71.2
+Cyfluthrin,San Mateo,2022,174,57.1
+Cyfluthrin,San Mateo,2023,136,28.9
+Cyfluthrin,San Mateo,2024,82,43.3
+Cyfluthrin,San Mateo,2025,81,34.1
+Cyfluthrin,Santa Barbara,2020,140,60.2
+Cyfluthrin,Santa Barbara,2021,112,32.8
+Cyfluthrin,Santa Barbara,2022,310,78.2
+Cyfluthrin,Santa Barbara,2023,493,212
+Cyfluthrin,Santa Barbara,2024,99,14.3
+Cyfluthrin,Santa Barbara,2025,228,71.1
+Cyfluthrin,Santa Clara,2020,534,140
+Cyfluthrin,Santa Clara,2021,575,151
+Cyfluthrin,Santa Clara,2022,568,158
+Cyfluthrin,Santa Clara,2023,444,130
+Cyfluthrin,Santa Clara,2024,360,123
+Cyfluthrin,Santa Clara,2025,220,131
+Cyfluthrin,Santa Cruz,2020,280,99.6
+Cyfluthrin,Santa Cruz,2021,364,138
+Cyfluthrin,Santa Cruz,2022,249,68.5
+Cyfluthrin,Santa Cruz,2023,178,51.1
+Cyfluthrin,Santa Cruz,2024,181,48.4
+Cyfluthrin,Santa Cruz,2025,136,48.5
+Cyfluthrin,Shasta,2020,51,5.0
+Cyfluthrin,Shasta,2021,59,4.7
+Cyfluthrin,Shasta,2022,39,4.9
+Cyfluthrin,Shasta,2023,36,4.4
+Cyfluthrin,Shasta,2024,16,2.4
+Cyfluthrin,Shasta,2025,3,0.4
+Cyfluthrin,Sierra,2020,12,1.9
+Cyfluthrin,Sierra,2021,1,0.1
+Cyfluthrin,Sierra,2022,10,27.0
+Cyfluthrin,Sierra,2024,2,0.0
+Cyfluthrin,Siskiyou,2020,1,0.0
+Cyfluthrin,Siskiyou,2022,1,2.1
+Cyfluthrin,Siskiyou,2025,5,0.1
+Cyfluthrin,Solano,2020,191,97.5
+Cyfluthrin,Solano,2021,159,34.8
+Cyfluthrin,Solano,2022,113,21.3
+Cyfluthrin,Solano,2023,114,13.2
+Cyfluthrin,Solano,2024,89,14.6
+Cyfluthrin,Solano,2025,57,5.1
+Cyfluthrin,Sonoma,2020,123,13.7
+Cyfluthrin,Sonoma,2021,118,4.9
+Cyfluthrin,Sonoma,2022,116,8.7
+Cyfluthrin,Sonoma,2023,96,5.4
+Cyfluthrin,Sonoma,2024,102,4.5
+Cyfluthrin,Sonoma,2025,56,3.8
+Cyfluthrin,Stanislaus,2020,426,164
+Cyfluthrin,Stanislaus,2021,256,73.4
+Cyfluthrin,Stanislaus,2022,186,104
+Cyfluthrin,Stanislaus,2023,130,65.5
+Cyfluthrin,Stanislaus,2024,116,51.7
+Cyfluthrin,Stanislaus,2025,70,187
+Cyfluthrin,Sutter,2020,57,10.8
+Cyfluthrin,Sutter,2021,70,4.4
+Cyfluthrin,Sutter,2022,70,5.1
+Cyfluthrin,Sutter,2023,54,2.1
+Cyfluthrin,Sutter,2024,49,3.0
+Cyfluthrin,Sutter,2025,25,4.7
+Cyfluthrin,Tehama,2020,19,0.1
+Cyfluthrin,Tehama,2021,14,0.1
+Cyfluthrin,Tehama,2022,17,0.3
+Cyfluthrin,Tehama,2023,14,0.1
+Cyfluthrin,Tehama,2024,4,0.1
+Cyfluthrin,Tehama,2025,1,0.0
+Cyfluthrin,Trinity,2021,2,0.0
+Cyfluthrin,Trinity,2022,2,0.1
+Cyfluthrin,Tulare,2020,1601,2170
+Cyfluthrin,Tulare,2021,1703,2404
+Cyfluthrin,Tulare,2022,1853,2700
+Cyfluthrin,Tulare,2023,1774,2758
+Cyfluthrin,Tulare,2024,1910,2899
+Cyfluthrin,Tulare,2025,2401,3490
+Cyfluthrin,Tuolumne,2020,39,41.8
+Cyfluthrin,Tuolumne,2021,30,40.9
+Cyfluthrin,Tuolumne,2022,25,53.6
+Cyfluthrin,Tuolumne,2023,23,14.8
+Cyfluthrin,Tuolumne,2024,15,0.3
+Cyfluthrin,Tuolumne,2025,7,0.1
+Cyfluthrin,Ventura,2020,331,174
+Cyfluthrin,Ventura,2021,309,110
+Cyfluthrin,Ventura,2022,247,50.5
+Cyfluthrin,Ventura,2023,231,32.0
+Cyfluthrin,Ventura,2024,168,30.8
+Cyfluthrin,Ventura,2025,153,20.8
+Cyfluthrin,Yolo,2020,109,46.9
+Cyfluthrin,Yolo,2021,82,9.3
+Cyfluthrin,Yolo,2022,76,3.5
+Cyfluthrin,Yolo,2023,79,6.6
+Cyfluthrin,Yolo,2024,59,5.6
+Cyfluthrin,Yolo,2025,42,1.4
+Cyfluthrin,Yuba,2020,28,6.7
+Cyfluthrin,Yuba,2021,29,1.4
+Cyfluthrin,Yuba,2022,30,0.7
+Cyfluthrin,Yuba,2023,24,0.2
+Cyfluthrin,Yuba,2024,16,0.2
+Cyfluthrin,Yuba,2025,14,0.3

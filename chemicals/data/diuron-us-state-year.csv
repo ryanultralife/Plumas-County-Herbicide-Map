@@ -1,0 +1,293 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Diuron,Alabama,2013,21748,28976,3
+Diuron,Alabama,2014,11318,17428,13
+Diuron,Alabama,2015,32595,43407,13
+Diuron,Alabama,2016,20651,20674,1
+Diuron,Alabama,2017,41783,49704,10
+Diuron,Alabama,2018,58687,73286,21
+Diuron,Alabama,2019,65048,80639,9
+Diuron,Arizona,2013,9041,37582,0
+Diuron,Arizona,2014,8472,62757,3
+Diuron,Arizona,2015,6058,27592,5
+Diuron,Arizona,2016,8528,61494,3
+Diuron,Arizona,2017,23378,38264,3
+Diuron,Arizona,2018,11947,25548,6
+Diuron,Arizona,2019,22841,45677,1
+Diuron,Arkansas,2013,97091,97091,0
+Diuron,Arkansas,2014,57841,57841,0
+Diuron,Arkansas,2015,44989,46714,4
+Diuron,Arkansas,2016,51352,57961,17
+Diuron,Arkansas,2017,49747,49849,3
+Diuron,Arkansas,2018,43005,43025,1
+Diuron,Arkansas,2019,47547,47760,8
+Diuron,California,2013,246555,246555,0
+Diuron,California,2014,184739,184739,0
+Diuron,California,2015,163692,163692,0
+Diuron,California,2016,137288,137288,0
+Diuron,California,2017,97427,97427,0
+Diuron,California,2018,101311,101311,0
+Diuron,California,2019,89946,89946,0
+Diuron,Colorado,2013,0,111195,53
+Diuron,Colorado,2014,30550,223248,32
+Diuron,Colorado,2015,1491,39878,49
+Diuron,Colorado,2016,0,49825,53
+Diuron,Colorado,2017,0,402220,61
+Diuron,Colorado,2018,0,18574,52
+Diuron,Colorado,2019,0,67449,59
+Diuron,Connecticut,2013,862,1228,0
+Diuron,Connecticut,2014,709,775,0
+Diuron,Connecticut,2015,794,509,0
+Diuron,Connecticut,2016,165,165,0
+Diuron,Connecticut,2017,299,299,0
+Diuron,Delaware,2013,94,94,0
+Diuron,Delaware,2014,0,0,0
+Diuron,Florida,2013,789409,800520,0
+Diuron,Florida,2014,393624,393624,0
+Diuron,Florida,2015,435890,435890,0
+Diuron,Florida,2016,629166,641930,1
+Diuron,Florida,2017,171030,171653,0
+Diuron,Florida,2018,268667,362137,18
+Diuron,Florida,2019,191587,252382,19
+Diuron,Georgia,2013,630130,642465,1
+Diuron,Georgia,2014,560133,573874,10
+Diuron,Georgia,2015,610460,617510,8
+Diuron,Georgia,2016,594651,601265,5
+Diuron,Georgia,2017,336906,423716,1
+Diuron,Georgia,2018,315230,324600,14
+Diuron,Georgia,2019,394437,414369,26
+Diuron,Idaho,2013,7060,141456,5
+Diuron,Idaho,2014,1653,29883,21
+Diuron,Idaho,2015,36019,61349,18
+Diuron,Idaho,2016,32227,92085,34
+Diuron,Idaho,2017,7538,88028,18
+Diuron,Idaho,2018,10598,37224,24
+Diuron,Idaho,2019,0,50380,44
+Diuron,Illinois,2013,1606,1914,52
+Diuron,Illinois,2014,0,9631,12
+Diuron,Illinois,2015,505,8645,1
+Diuron,Illinois,2016,0,6455,35
+Diuron,Illinois,2018,0,4437,23
+Diuron,Indiana,2013,440,595,61
+Diuron,Indiana,2014,192,192,0
+Diuron,Indiana,2015,409,508,0
+Diuron,Indiana,2016,73,1632,9
+Diuron,Indiana,2017,109,109,0
+Diuron,Indiana,2018,113,113,0
+Diuron,Indiana,2019,122,122,0
+Diuron,Iowa,2013,0,70,42
+Diuron,Iowa,2014,6998,28870,34
+Diuron,Iowa,2015,106,149,0
+Diuron,Iowa,2016,0,10260,99
+Diuron,Kansas,2013,134208,174454,65
+Diuron,Kansas,2014,48182,284566,65
+Diuron,Kansas,2015,47613,119404,48
+Diuron,Kansas,2016,53166,78700,67
+Diuron,Kansas,2017,98630,566157,45
+Diuron,Kansas,2018,33919,51504,57
+Diuron,Kansas,2019,76155,85245,57
+Diuron,Kentucky,2013,198,298,15
+Diuron,Kentucky,2014,174,195,0
+Diuron,Kentucky,2015,447,4857,2
+Diuron,Kentucky,2016,0,3084,11
+Diuron,Louisiana,2013,49306,121883,11
+Diuron,Louisiana,2014,26343,64402,16
+Diuron,Louisiana,2015,70736,71392,0
+Diuron,Louisiana,2016,60839,77064,11
+Diuron,Louisiana,2017,15999,16356,4
+Diuron,Louisiana,2018,11163,12422,9
+Diuron,Louisiana,2019,10641,55481,31
+Diuron,Maine,2013,407,1073,9
+Diuron,Maine,2014,184,657,9
+Diuron,Maine,2015,405,737,9
+Diuron,Maine,2016,76,227,9
+Diuron,Maine,2017,123,390,9
+Diuron,Maryland,2013,863,1142,0
+Diuron,Maryland,2014,890,890,0
+Diuron,Maryland,2015,1195,1195,0
+Diuron,Maryland,2016,821,821,0
+Diuron,Maryland,2017,208,208,0
+Diuron,Maryland,2019,146,146,0
+Diuron,Massachusetts,2013,1118,1456,0
+Diuron,Massachusetts,2014,625,1008,0
+Diuron,Massachusetts,2015,1402,898,0
+Diuron,Massachusetts,2016,300,300,0
+Diuron,Massachusetts,2017,563,563,0
+Diuron,Michigan,2013,28494,31034,0
+Diuron,Michigan,2014,23075,23572,0
+Diuron,Michigan,2015,22209,24787,0
+Diuron,Michigan,2016,21435,30915,1
+Diuron,Michigan,2017,39709,49172,4
+Diuron,Michigan,2018,28192,28388,0
+Diuron,Michigan,2019,25458,26886,10
+Diuron,Minnesota,2013,639,816,18
+Diuron,Minnesota,2014,342,862,21
+Diuron,Minnesota,2015,478,541,9
+Diuron,Minnesota,2016,6630,11181,21
+Diuron,Minnesota,2017,0,491,35
+Diuron,Minnesota,2018,130,130,0
+Diuron,Mississippi,2013,59162,63079,9
+Diuron,Mississippi,2014,118982,124873,7
+Diuron,Mississippi,2015,62283,67838,24
+Diuron,Mississippi,2016,93128,115053,20
+Diuron,Mississippi,2017,66092,82644,10
+Diuron,Mississippi,2018,36420,95219,36
+Diuron,Mississippi,2019,13667,54491,31
+Diuron,Missouri,2013,25020,28859,40
+Diuron,Missouri,2014,26890,28840,10
+Diuron,Missouri,2015,32543,40471,31
+Diuron,Missouri,2016,9956,14640,81
+Diuron,Missouri,2017,0,26176,26
+Diuron,Missouri,2018,8254,12253,10
+Diuron,Missouri,2019,0,22016,32
+Diuron,Montana,2013,0,115490,32
+Diuron,Montana,2014,0,50980,32
+Diuron,Montana,2015,0,35049,32
+Diuron,Montana,2016,0,74246,32
+Diuron,Montana,2017,0,31801,32
+Diuron,Montana,2018,0,23602,32
+Diuron,Montana,2019,0,40247,32
+Diuron,Nebraska,2013,18903,58533,20
+Diuron,Nebraska,2014,1155,9852,74
+Diuron,Nebraska,2015,0,31507,37
+Diuron,Nebraska,2016,0,30888,66
+Diuron,Nebraska,2017,0,36705,37
+Diuron,Nebraska,2018,0,15462,37
+Diuron,Nebraska,2019,1903,20385,45
+Diuron,Nevada,2013,97038,97038,0
+Diuron,Nevada,2014,25177,25177,0
+Diuron,Nevada,2015,506,11117,12
+Diuron,Nevada,2016,15340,17064,5
+Diuron,Nevada,2017,11773,11773,0
+Diuron,Nevada,2018,5889,5889,0
+Diuron,Nevada,2019,8218,8218,0
+Diuron,New Hampshire,2013,511,511,0
+Diuron,New Hampshire,2014,248,323,0
+Diuron,New Hampshire,2015,588,377,0
+Diuron,New Hampshire,2016,121,121,0
+Diuron,New Hampshire,2017,216,216,0
+Diuron,New Jersey,2013,953,2032,0
+Diuron,New Jersey,2014,2137,2482,0
+Diuron,New Jersey,2015,1399,1399,0
+Diuron,New Jersey,2016,3568,4465,0
+Diuron,New Jersey,2017,312,312,0
+Diuron,New Mexico,2013,474,28852,23
+Diuron,New Mexico,2014,7905,24545,15
+Diuron,New Mexico,2015,3114,14900,13
+Diuron,New Mexico,2016,1781,17890,23
+Diuron,New Mexico,2017,38028,38738,3
+Diuron,New Mexico,2018,20777,32859,3
+Diuron,New Mexico,2019,17189,16003,3
+Diuron,New York,2013,77320,83626,2
+Diuron,New York,2014,14849,17425,1
+Diuron,New York,2015,5976,10610,29
+Diuron,New York,2016,7422,8292,26
+Diuron,New York,2017,6938,8832,35
+Diuron,New York,2018,936,989,14
+Diuron,North Carolina,2013,110927,111612,9
+Diuron,North Carolina,2014,112546,112593,17
+Diuron,North Carolina,2015,78703,90676,21
+Diuron,North Carolina,2016,45786,45786,0
+Diuron,North Carolina,2017,24020,26597,19
+Diuron,North Carolina,2018,54119,54316,2
+Diuron,North Carolina,2019,91073,91295,2
+Diuron,North Dakota,2016,0,14650,12
+Diuron,Ohio,2013,892,1138,36
+Diuron,Ohio,2014,1555,2563,49
+Diuron,Ohio,2015,1477,2745,59
+Diuron,Ohio,2016,324,771,0
+Diuron,Ohio,2017,121,864,11
+Diuron,Ohio,2018,275,314,0
+Diuron,Ohio,2019,87,126,8
+Diuron,Oklahoma,2013,48052,73587,11
+Diuron,Oklahoma,2014,22602,55063,26
+Diuron,Oklahoma,2015,66791,112801,19
+Diuron,Oklahoma,2016,21627,31441,30
+Diuron,Oklahoma,2017,10923,159625,54
+Diuron,Oklahoma,2018,20660,79395,51
+Diuron,Oklahoma,2019,44056,58342,11
+Diuron,Oregon,2013,50244,71260,0
+Diuron,Oregon,2014,57771,231522,0
+Diuron,Oregon,2015,89146,167201,0
+Diuron,Oregon,2016,21316,171070,1
+Diuron,Oregon,2017,101176,233033,0
+Diuron,Oregon,2018,35045,74915,2
+Diuron,Oregon,2019,61971,84729,4
+Diuron,Pennsylvania,2013,17032,19624,21
+Diuron,Pennsylvania,2014,3913,8385,14
+Diuron,Pennsylvania,2015,1186,12144,49
+Diuron,Pennsylvania,2016,157,2437,39
+Diuron,Pennsylvania,2017,3378,4240,44
+Diuron,Rhode Island,2013,84,100,0
+Diuron,Rhode Island,2014,40,71,0
+Diuron,Rhode Island,2015,92,59,0
+Diuron,Rhode Island,2016,18,18,0
+Diuron,Rhode Island,2017,32,32,0
+Diuron,South Carolina,2013,14349,22576,1
+Diuron,South Carolina,2014,27169,63300,7
+Diuron,South Carolina,2015,48794,51400,1
+Diuron,South Carolina,2016,13748,26776,2
+Diuron,South Carolina,2017,50539,72336,10
+Diuron,South Carolina,2018,31672,47498,7
+Diuron,South Carolina,2019,82325,143389,7
+Diuron,South Dakota,2014,0,0,0
+Diuron,South Dakota,2016,0,2193,9
+Diuron,South Dakota,2018,4881,60204,53
+Diuron,Tennessee,2013,25259,25311,0
+Diuron,Tennessee,2014,11789,11803,1
+Diuron,Tennessee,2015,1407,4046,0
+Diuron,Tennessee,2016,1532,4952,11
+Diuron,Tennessee,2017,6141,15371,7
+Diuron,Tennessee,2018,42698,42716,1
+Diuron,Tennessee,2019,1368,6379,6
+Diuron,Texas,2013,284077,290820,8
+Diuron,Texas,2014,634984,647809,40
+Diuron,Texas,2015,732697,781408,8
+Diuron,Texas,2016,757445,797686,42
+Diuron,Texas,2017,1042931,1106938,26
+Diuron,Texas,2018,1146957,1267039,36
+Diuron,Texas,2019,509779,542599,40
+Diuron,Utah,2013,6323,63795,21
+Diuron,Utah,2014,2803,7139,24
+Diuron,Utah,2015,0,17653,29
+Diuron,Utah,2016,56559,90988,16
+Diuron,Utah,2017,13101,14888,7
+Diuron,Utah,2018,0,15104,29
+Diuron,Utah,2019,9897,18229,15
+Diuron,Vermont,2013,687,687,0
+Diuron,Vermont,2014,350,458,0
+Diuron,Vermont,2015,874,874,0
+Diuron,Vermont,2016,196,196,0
+Diuron,Vermont,2017,356,356,0
+Diuron,Virginia,2013,13333,14026,24
+Diuron,Virginia,2014,13031,13191,17
+Diuron,Virginia,2015,16218,22901,0
+Diuron,Virginia,2016,7838,7838,0
+Diuron,Virginia,2017,3710,3853,21
+Diuron,Virginia,2018,1325,1325,0
+Diuron,Virginia,2019,6879,7053,16
+Diuron,Washington,2013,41109,84738,0
+Diuron,Washington,2014,32636,61059,0
+Diuron,Washington,2015,35763,84281,0
+Diuron,Washington,2016,8488,75305,9
+Diuron,Washington,2017,18158,164797,4
+Diuron,Washington,2018,35205,42200,1
+Diuron,Washington,2019,32060,70082,9
+Diuron,West Virginia,2013,289,2256,15
+Diuron,West Virginia,2014,1215,1215,0
+Diuron,West Virginia,2015,3436,3436,0
+Diuron,West Virginia,2016,1332,1332,0
+Diuron,West Virginia,2017,188,188,0
+Diuron,West Virginia,2019,282,282,0
+Diuron,Wisconsin,2013,1028,1822,28
+Diuron,Wisconsin,2014,455,870,28
+Diuron,Wisconsin,2015,446,461,28
+Diuron,Wisconsin,2016,7616,16862,15
+Diuron,Wisconsin,2017,0,1265,69
+Diuron,Wisconsin,2018,9337,40738,22
+Diuron,Wyoming,2013,1992,21969,9
+Diuron,Wyoming,2014,0,11487,13
+Diuron,Wyoming,2015,0,8055,13
+Diuron,Wyoming,2016,0,16279,13
+Diuron,Wyoming,2017,0,4284,13
+Diuron,Wyoming,2018,0,5995,13
+Diuron,Wyoming,2019,835,7055,9

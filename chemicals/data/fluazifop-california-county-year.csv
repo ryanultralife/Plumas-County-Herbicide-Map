@@ -1,0 +1,286 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Fluazifop,Alameda,2020,51,17.9
+Fluazifop,Alameda,2021,43,11.5
+Fluazifop,Alameda,2022,51,15.3
+Fluazifop,Alameda,2023,47,8.8
+Fluazifop,Amador,2020,2,6.3
+Fluazifop,Amador,2021,14,39.8
+Fluazifop,Amador,2022,5,13.7
+Fluazifop,Amador,2023,4,4.9
+Fluazifop,Amador,2024,6,6.9
+Fluazifop,Amador,2025,4,7.1
+Fluazifop,Butte,2020,10,94.0
+Fluazifop,Butte,2021,15,94.4
+Fluazifop,Butte,2022,9,106
+Fluazifop,Butte,2023,4,44.7
+Fluazifop,Butte,2024,2,19.1
+Fluazifop,Butte,2025,7,3.0
+Fluazifop,Calaveras,2020,2,1.4
+Fluazifop,Calaveras,2021,1,0.0
+Fluazifop,Calaveras,2022,6,9.3
+Fluazifop,Calaveras,2023,1,5.0
+Fluazifop,Calaveras,2024,3,9.2
+Fluazifop,Colusa,2020,4,4.5
+Fluazifop,Colusa,2021,3,9.4
+Fluazifop,Colusa,2022,2,8.4
+Fluazifop,Colusa,2023,3,50.6
+Fluazifop,Colusa,2024,3,34.6
+Fluazifop,Colusa,2025,7,71.7
+Fluazifop,Contra Costa,2020,45,39.6
+Fluazifop,Contra Costa,2021,80,80.1
+Fluazifop,Contra Costa,2022,52,76.3
+Fluazifop,Contra Costa,2023,29,21.0
+Fluazifop,Contra Costa,2024,55,39.2
+Fluazifop,Contra Costa,2025,50,16.4
+Fluazifop,Del Norte,2023,3,1.8
+Fluazifop,Del Norte,2024,2,3.0
+Fluazifop,El Dorado,2020,21,22.1
+Fluazifop,El Dorado,2021,29,27.8
+Fluazifop,El Dorado,2022,59,57.1
+Fluazifop,El Dorado,2023,38,20.7
+Fluazifop,El Dorado,2024,7,1.4
+Fluazifop,El Dorado,2025,9,7.0
+Fluazifop,Fresno,2020,195,971
+Fluazifop,Fresno,2021,170,1671
+Fluazifop,Fresno,2022,214,1779
+Fluazifop,Fresno,2023,196,1805
+Fluazifop,Fresno,2024,202,1786
+Fluazifop,Fresno,2025,250,2783
+Fluazifop,Glenn,2020,15,199
+Fluazifop,Glenn,2021,2,3.1
+Fluazifop,Glenn,2022,4,24.1
+Fluazifop,Glenn,2023,2,21.1
+Fluazifop,Humboldt,2022,1,0.0
+Fluazifop,Humboldt,2023,1,0.0
+Fluazifop,Imperial,2020,139,2685
+Fluazifop,Imperial,2021,184,3414
+Fluazifop,Imperial,2022,115,2661
+Fluazifop,Imperial,2023,169,3306
+Fluazifop,Imperial,2024,83,1661
+Fluazifop,Imperial,2025,49,1070
+Fluazifop,Kern,2020,394,4799
+Fluazifop,Kern,2021,348,4127
+Fluazifop,Kern,2022,402,4793
+Fluazifop,Kern,2023,324,3905
+Fluazifop,Kern,2024,294,3415
+Fluazifop,Kern,2025,279,3173
+Fluazifop,Kings,2020,52,369
+Fluazifop,Kings,2021,30,318
+Fluazifop,Kings,2022,37,395
+Fluazifop,Kings,2023,55,808
+Fluazifop,Kings,2024,34,918
+Fluazifop,Kings,2025,71,1238
+Fluazifop,Lake,2020,27,130
+Fluazifop,Lake,2021,9,26.0
+Fluazifop,Lake,2022,31,69.7
+Fluazifop,Lake,2023,23,101
+Fluazifop,Lake,2024,20,240
+Fluazifop,Lake,2025,8,16.8
+Fluazifop,Lassen,2022,1,18.1
+Fluazifop,Lassen,2024,4,111
+Fluazifop,Lassen,2025,2,15.4
+Fluazifop,Los Angeles,2020,357,1379
+Fluazifop,Los Angeles,2021,310,1169
+Fluazifop,Los Angeles,2022,285,980
+Fluazifop,Los Angeles,2023,337,2098
+Fluazifop,Los Angeles,2024,386,819
+Fluazifop,Los Angeles,2025,382,1878
+Fluazifop,Madera,2020,19,159
+Fluazifop,Madera,2021,19,145
+Fluazifop,Madera,2022,101,819
+Fluazifop,Madera,2023,164,1572
+Fluazifop,Madera,2024,134,597
+Fluazifop,Madera,2025,142,1092
+Fluazifop,Marin,2020,9,2.2
+Fluazifop,Marin,2021,6,0.9
+Fluazifop,Marin,2022,10,2.4
+Fluazifop,Marin,2023,6,1.2
+Fluazifop,Marin,2024,5,0.6
+Fluazifop,Marin,2025,2,0.0
+Fluazifop,Mendocino,2020,12,30.5
+Fluazifop,Mendocino,2021,22,70.8
+Fluazifop,Mendocino,2022,21,80.9
+Fluazifop,Mendocino,2023,21,70.3
+Fluazifop,Mendocino,2024,62,133
+Fluazifop,Mendocino,2025,23,70.4
+Fluazifop,Merced,2020,64,682
+Fluazifop,Merced,2021,141,1178
+Fluazifop,Merced,2022,131,1715
+Fluazifop,Merced,2023,48,648
+Fluazifop,Merced,2024,60,547
+Fluazifop,Merced,2025,103,1157
+Fluazifop,Modoc,2020,11,176
+Fluazifop,Modoc,2021,17,258
+Fluazifop,Modoc,2022,3,90.4
+Fluazifop,Modoc,2023,9,181
+Fluazifop,Modoc,2024,3,49.6
+Fluazifop,Modoc,2025,2,42.2
+Fluazifop,Monterey,2020,124,548
+Fluazifop,Monterey,2021,283,967
+Fluazifop,Monterey,2022,232,945
+Fluazifop,Monterey,2023,252,1108
+Fluazifop,Monterey,2024,187,777
+Fluazifop,Monterey,2025,102,519
+Fluazifop,Napa,2020,78,52.5
+Fluazifop,Napa,2021,92,150
+Fluazifop,Napa,2022,93,93.0
+Fluazifop,Napa,2023,73,104
+Fluazifop,Napa,2024,135,152
+Fluazifop,Napa,2025,177,312
+Fluazifop,Nevada,2020,5,9.8
+Fluazifop,Nevada,2021,4,7.6
+Fluazifop,Nevada,2023,2,60.6
+Fluazifop,Nevada,2024,1,2.6
+Fluazifop,Nevada,2025,2,9.0
+Fluazifop,Orange,2020,293,632
+Fluazifop,Orange,2021,275,433
+Fluazifop,Orange,2022,282,384
+Fluazifop,Orange,2023,284,366
+Fluazifop,Orange,2024,282,322
+Fluazifop,Orange,2025,296,303
+Fluazifop,Placer,2020,11,6.2
+Fluazifop,Placer,2021,19,31.5
+Fluazifop,Placer,2022,16,60.4
+Fluazifop,Placer,2023,12,17.5
+Fluazifop,Placer,2024,15,17.0
+Fluazifop,Placer,2025,15,8.6
+Fluazifop,Riverside,2020,231,338
+Fluazifop,Riverside,2021,208,260
+Fluazifop,Riverside,2022,213,490
+Fluazifop,Riverside,2023,247,558
+Fluazifop,Riverside,2024,254,318
+Fluazifop,Riverside,2025,248,510
+Fluazifop,Sacramento,2020,200,992
+Fluazifop,Sacramento,2021,210,1205
+Fluazifop,Sacramento,2022,330,2654
+Fluazifop,Sacramento,2023,244,2195
+Fluazifop,Sacramento,2024,271,1717
+Fluazifop,Sacramento,2025,262,1583
+Fluazifop,San Benito,2020,9,23.3
+Fluazifop,San Benito,2021,39,40.2
+Fluazifop,San Benito,2022,4,20.9
+Fluazifop,San Benito,2023,5,12.3
+Fluazifop,San Benito,2024,9,19.3
+Fluazifop,San Benito,2025,1,2.5
+Fluazifop,San Bernardino,2020,127,204
+Fluazifop,San Bernardino,2021,105,207
+Fluazifop,San Bernardino,2022,95,172
+Fluazifop,San Bernardino,2023,89,150
+Fluazifop,San Bernardino,2024,109,110
+Fluazifop,San Bernardino,2025,114,94.1
+Fluazifop,San Diego,2020,401,226
+Fluazifop,San Diego,2021,315,220
+Fluazifop,San Diego,2022,315,287
+Fluazifop,San Diego,2023,321,240
+Fluazifop,San Diego,2024,303,286
+Fluazifop,San Diego,2025,267,223
+Fluazifop,San Francisco,2020,5,13.5
+Fluazifop,San Francisco,2021,1,0.1
+Fluazifop,San Francisco,2022,1,7.8
+Fluazifop,San Francisco,2023,2,2.3
+Fluazifop,San Francisco,2024,2,2.6
+Fluazifop,San Joaquin,2020,430,1817
+Fluazifop,San Joaquin,2021,578,3347
+Fluazifop,San Joaquin,2022,510,2882
+Fluazifop,San Joaquin,2023,388,2060
+Fluazifop,San Joaquin,2024,512,2614
+Fluazifop,San Joaquin,2025,709,3508
+Fluazifop,San Luis Obispo,2020,55,288
+Fluazifop,San Luis Obispo,2021,66,484
+Fluazifop,San Luis Obispo,2022,49,373
+Fluazifop,San Luis Obispo,2023,106,497
+Fluazifop,San Luis Obispo,2024,117,803
+Fluazifop,San Luis Obispo,2025,96,684
+Fluazifop,San Mateo,2020,34,5.4
+Fluazifop,San Mateo,2021,41,11.8
+Fluazifop,San Mateo,2022,44,19.8
+Fluazifop,San Mateo,2023,39,45.5
+Fluazifop,San Mateo,2024,34,18.9
+Fluazifop,San Mateo,2025,42,19.5
+Fluazifop,Santa Barbara,2020,88,759
+Fluazifop,Santa Barbara,2021,143,2082
+Fluazifop,Santa Barbara,2022,113,1522
+Fluazifop,Santa Barbara,2023,99,1043
+Fluazifop,Santa Barbara,2024,112,945
+Fluazifop,Santa Barbara,2025,85,873
+Fluazifop,Santa Clara,2020,59,24.1
+Fluazifop,Santa Clara,2021,41,16.0
+Fluazifop,Santa Clara,2022,48,17.5
+Fluazifop,Santa Clara,2023,54,71.4
+Fluazifop,Santa Clara,2024,59,30.5
+Fluazifop,Santa Clara,2025,56,19.4
+Fluazifop,Santa Cruz,2020,3,2.1
+Fluazifop,Santa Cruz,2021,12,3.3
+Fluazifop,Santa Cruz,2022,15,3.6
+Fluazifop,Santa Cruz,2023,14,5.0
+Fluazifop,Santa Cruz,2024,28,7.2
+Fluazifop,Santa Cruz,2025,9,0.4
+Fluazifop,Shasta,2020,9,0.7
+Fluazifop,Shasta,2021,8,80.7
+Fluazifop,Shasta,2022,9,128
+Fluazifop,Shasta,2023,1,0.0
+Fluazifop,Shasta,2024,3,32.0
+Fluazifop,Shasta,2025,2,0.4
+Fluazifop,Siskiyou,2020,21,178
+Fluazifop,Siskiyou,2021,10,77.2
+Fluazifop,Siskiyou,2022,7,68.8
+Fluazifop,Siskiyou,2023,5,55.4
+Fluazifop,Siskiyou,2024,3,46.0
+Fluazifop,Siskiyou,2025,1,9.0
+Fluazifop,Solano,2020,15,47.0
+Fluazifop,Solano,2021,10,49.1
+Fluazifop,Solano,2022,17,113
+Fluazifop,Solano,2023,31,118
+Fluazifop,Solano,2024,24,112
+Fluazifop,Solano,2025,13,106
+Fluazifop,Sonoma,2020,143,326
+Fluazifop,Sonoma,2021,106,170
+Fluazifop,Sonoma,2022,189,397
+Fluazifop,Sonoma,2023,224,408
+Fluazifop,Sonoma,2024,227,555
+Fluazifop,Sonoma,2025,247,391
+Fluazifop,Stanislaus,2020,85,442
+Fluazifop,Stanislaus,2021,93,496
+Fluazifop,Stanislaus,2022,67,351
+Fluazifop,Stanislaus,2023,59,334
+Fluazifop,Stanislaus,2024,96,480
+Fluazifop,Stanislaus,2025,46,383
+Fluazifop,Sutter,2020,17,86.8
+Fluazifop,Sutter,2021,14,92.2
+Fluazifop,Sutter,2022,16,90.1
+Fluazifop,Sutter,2023,19,91.7
+Fluazifop,Sutter,2024,10,60.5
+Fluazifop,Sutter,2025,2,7.5
+Fluazifop,Tehama,2020,3,8.4
+Fluazifop,Tehama,2021,10,15.5
+Fluazifop,Tehama,2022,7,21.8
+Fluazifop,Tehama,2023,4,14.1
+Fluazifop,Tehama,2024,4,13.4
+Fluazifop,Tehama,2025,3,9.6
+Fluazifop,Tulare,2020,198,616
+Fluazifop,Tulare,2021,85,566
+Fluazifop,Tulare,2022,106,873
+Fluazifop,Tulare,2023,86,580
+Fluazifop,Tulare,2024,46,291
+Fluazifop,Tulare,2025,77,563
+Fluazifop,Tuolumne,2020,2,0.1
+Fluazifop,Tuolumne,2021,1,0.0
+Fluazifop,Tuolumne,2022,1,0.0
+Fluazifop,Ventura,2020,69,226
+Fluazifop,Ventura,2021,71,250
+Fluazifop,Ventura,2022,85,131
+Fluazifop,Ventura,2023,69,252
+Fluazifop,Ventura,2024,90,243
+Fluazifop,Ventura,2025,81,329
+Fluazifop,Yolo,2020,132,678
+Fluazifop,Yolo,2021,111,538
+Fluazifop,Yolo,2022,248,1001
+Fluazifop,Yolo,2023,119,473
+Fluazifop,Yolo,2024,111,471
+Fluazifop,Yolo,2025,73,282
+Fluazifop,Yuba,2020,56,171
+Fluazifop,Yuba,2021,23,68.1
+Fluazifop,Yuba,2022,39,82.3
+Fluazifop,Yuba,2023,18,75.5
+Fluazifop,Yuba,2024,46,151
+Fluazifop,Yuba,2025,22,60.7

@@ -1,0 +1,338 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Abamectin,Alameda,2020,325,17.7
+Abamectin,Alameda,2021,327,32.8
+Abamectin,Alameda,2022,325,55.2
+Abamectin,Alameda,2023,257,77.8
+Abamectin,Alpine,2020,12,0.0
+Abamectin,Alpine,2021,9,0.0
+Abamectin,Alpine,2022,7,0.0
+Abamectin,Alpine,2023,4,0.0
+Abamectin,Alpine,2024,5,0.0
+Abamectin,Alpine,2025,5,0.0
+Abamectin,Amador,2020,155,28.7
+Abamectin,Amador,2021,136,29.5
+Abamectin,Amador,2022,61,14.0
+Abamectin,Amador,2023,33,6.5
+Abamectin,Amador,2024,40,5.8
+Abamectin,Amador,2025,84,11.4
+Abamectin,Butte,2020,943,796
+Abamectin,Butte,2021,934,615
+Abamectin,Butte,2022,769,536
+Abamectin,Butte,2023,729,458
+Abamectin,Butte,2024,705,550
+Abamectin,Butte,2025,765,573
+Abamectin,Calaveras,2020,60,10.2
+Abamectin,Calaveras,2021,42,11.6
+Abamectin,Calaveras,2022,37,9.8
+Abamectin,Calaveras,2023,24,12.7
+Abamectin,Calaveras,2024,24,5.8
+Abamectin,Calaveras,2025,8,0.9
+Abamectin,Colusa,2020,746,902
+Abamectin,Colusa,2021,775,552
+Abamectin,Colusa,2022,570,673
+Abamectin,Colusa,2023,764,452
+Abamectin,Colusa,2024,780,825
+Abamectin,Colusa,2025,810,575
+Abamectin,Contra Costa,2020,560,117
+Abamectin,Contra Costa,2021,568,125
+Abamectin,Contra Costa,2022,608,128
+Abamectin,Contra Costa,2023,541,117
+Abamectin,Contra Costa,2024,569,174
+Abamectin,Contra Costa,2025,547,179
+Abamectin,Del Norte,2020,27,0.2
+Abamectin,Del Norte,2021,46,0.3
+Abamectin,Del Norte,2022,37,0.3
+Abamectin,Del Norte,2023,24,0.2
+Abamectin,Del Norte,2024,23,0.1
+Abamectin,Del Norte,2025,14,0.1
+Abamectin,El Dorado,2020,183,46.8
+Abamectin,El Dorado,2021,153,12.1
+Abamectin,El Dorado,2022,108,4.0
+Abamectin,El Dorado,2023,80,2.9
+Abamectin,El Dorado,2024,88,2.3
+Abamectin,El Dorado,2025,100,1.9
+Abamectin,Fresno,2020,10241,9957
+Abamectin,Fresno,2021,8996,9804
+Abamectin,Fresno,2022,8182,8410
+Abamectin,Fresno,2023,7439,6563
+Abamectin,Fresno,2024,7469,6784
+Abamectin,Fresno,2025,8258,6981
+Abamectin,Glenn,2020,746,886
+Abamectin,Glenn,2021,591,599
+Abamectin,Glenn,2022,395,412
+Abamectin,Glenn,2023,555,559
+Abamectin,Glenn,2024,568,610
+Abamectin,Glenn,2025,549,424
+Abamectin,Humboldt,2020,33,0.0
+Abamectin,Humboldt,2021,32,0.7
+Abamectin,Humboldt,2022,24,0.0
+Abamectin,Humboldt,2023,18,0.0
+Abamectin,Humboldt,2024,24,0.3
+Abamectin,Humboldt,2025,23,0.5
+Abamectin,Imperial,2020,238,153
+Abamectin,Imperial,2021,372,230
+Abamectin,Imperial,2022,282,140
+Abamectin,Imperial,2023,235,116
+Abamectin,Imperial,2024,256,111
+Abamectin,Imperial,2025,234,111
+Abamectin,Inyo,2020,2,0.3
+Abamectin,Inyo,2021,5,0.0
+Abamectin,Inyo,2022,10,0.0
+Abamectin,Inyo,2023,7,0.0
+Abamectin,Inyo,2024,3,0.0
+Abamectin,Inyo,2025,1,0.0
+Abamectin,Kern,2020,3694,3944
+Abamectin,Kern,2021,3456,2958
+Abamectin,Kern,2022,3480,3166
+Abamectin,Kern,2023,2578,2140
+Abamectin,Kern,2024,3186,3062
+Abamectin,Kern,2025,3397,3684
+Abamectin,Kings,2020,1566,2239
+Abamectin,Kings,2021,1240,1427
+Abamectin,Kings,2022,1128,1516
+Abamectin,Kings,2023,855,1075
+Abamectin,Kings,2024,1094,2015
+Abamectin,Kings,2025,1024,1539
+Abamectin,Lake,2020,133,53.6
+Abamectin,Lake,2021,145,62.4
+Abamectin,Lake,2022,118,45.4
+Abamectin,Lake,2023,126,57.9
+Abamectin,Lake,2024,120,46.3
+Abamectin,Lake,2025,111,50.5
+Abamectin,Lassen,2020,2,0.0
+Abamectin,Lassen,2021,2,0.0
+Abamectin,Lassen,2022,2,0.0
+Abamectin,Lassen,2024,8,0.0
+Abamectin,Lassen,2025,10,0.0
+Abamectin,Los Angeles,2020,1846,49.2
+Abamectin,Los Angeles,2021,1890,40.5
+Abamectin,Los Angeles,2022,1817,37.1
+Abamectin,Los Angeles,2023,1370,21.0
+Abamectin,Los Angeles,2024,1389,14.7
+Abamectin,Los Angeles,2025,1342,18.0
+Abamectin,Madera,2020,3133,3349
+Abamectin,Madera,2021,3165,3386
+Abamectin,Madera,2022,2755,2798
+Abamectin,Madera,2023,2132,1764
+Abamectin,Madera,2024,2352,2192
+Abamectin,Madera,2025,2294,2161
+Abamectin,Marin,2020,114,0.0
+Abamectin,Marin,2021,129,0.1
+Abamectin,Marin,2022,147,0.0
+Abamectin,Marin,2023,97,0.0
+Abamectin,Marin,2024,127,0.2
+Abamectin,Marin,2025,128,0.6
+Abamectin,Mariposa,2020,8,0.0
+Abamectin,Mariposa,2021,7,0.0
+Abamectin,Mariposa,2022,6,0.0
+Abamectin,Mariposa,2023,1,0.0
+Abamectin,Mariposa,2024,5,0.0
+Abamectin,Mariposa,2025,5,0.0
+Abamectin,Mendocino,2020,93,34.2
+Abamectin,Mendocino,2021,142,52.2
+Abamectin,Mendocino,2022,80,35.9
+Abamectin,Mendocino,2023,83,24.6
+Abamectin,Mendocino,2024,66,17.0
+Abamectin,Mendocino,2025,79,22.3
+Abamectin,Merced,2020,3852,3395
+Abamectin,Merced,2021,3499,3917
+Abamectin,Merced,2022,3416,3023
+Abamectin,Merced,2023,2859,2612
+Abamectin,Merced,2024,3342,3012
+Abamectin,Merced,2025,3163,3002
+Abamectin,Modoc,2020,8,0.4
+Abamectin,Modoc,2021,2,0.0
+Abamectin,Modoc,2022,2,0.0
+Abamectin,Modoc,2023,8,5.9
+Abamectin,Modoc,2024,14,11.6
+Abamectin,Modoc,2025,8,3.8
+Abamectin,Mono,2021,1,0.0
+Abamectin,Mono,2022,2,0.0
+Abamectin,Mono,2023,1,0.0
+Abamectin,Mono,2024,1,0.0
+Abamectin,Mono,2025,2,0.0
+Abamectin,Monterey,2020,7977,1199
+Abamectin,Monterey,2021,5072,792
+Abamectin,Monterey,2022,7478,1122
+Abamectin,Monterey,2023,8694,1215
+Abamectin,Monterey,2024,8020,1031
+Abamectin,Monterey,2025,9918,1238
+Abamectin,Napa,2020,57,1.7
+Abamectin,Napa,2021,68,8.5
+Abamectin,Napa,2022,50,1.4
+Abamectin,Napa,2023,52,2.0
+Abamectin,Napa,2024,49,0.8
+Abamectin,Napa,2025,60,1.8
+Abamectin,Nevada,2020,40,3.6
+Abamectin,Nevada,2021,36,8.3
+Abamectin,Nevada,2022,32,0.9
+Abamectin,Nevada,2023,38,3.0
+Abamectin,Nevada,2024,28,3.6
+Abamectin,Nevada,2025,56,7.3
+Abamectin,Orange,2020,747,27.4
+Abamectin,Orange,2021,695,27.8
+Abamectin,Orange,2022,727,20.8
+Abamectin,Orange,2023,586,20.3
+Abamectin,Orange,2024,624,20.4
+Abamectin,Orange,2025,677,21.3
+Abamectin,Placer,2020,232,72.6
+Abamectin,Placer,2021,193,44.9
+Abamectin,Placer,2022,227,35.1
+Abamectin,Placer,2023,191,23.2
+Abamectin,Placer,2024,211,32.5
+Abamectin,Placer,2025,200,16.5
+Abamectin,Plumas,2021,1,0.0
+Abamectin,Plumas,2023,7,0.0
+Abamectin,Plumas,2024,10,0.0
+Abamectin,Riverside,2020,1771,410
+Abamectin,Riverside,2021,1869,421
+Abamectin,Riverside,2022,1921,380
+Abamectin,Riverside,2023,1324,274
+Abamectin,Riverside,2024,1768,393
+Abamectin,Riverside,2025,1536,339
+Abamectin,Sacramento,2020,1045,666
+Abamectin,Sacramento,2021,1174,685
+Abamectin,Sacramento,2022,1108,600
+Abamectin,Sacramento,2023,946,645
+Abamectin,Sacramento,2024,844,528
+Abamectin,Sacramento,2025,834,529
+Abamectin,San Benito,2020,462,74.4
+Abamectin,San Benito,2021,306,46.0
+Abamectin,San Benito,2022,352,47.6
+Abamectin,San Benito,2023,301,29.7
+Abamectin,San Benito,2024,201,19.6
+Abamectin,San Benito,2025,528,51.3
+Abamectin,San Bernardino,2020,631,41.1
+Abamectin,San Bernardino,2021,551,14.2
+Abamectin,San Bernardino,2022,560,36.2
+Abamectin,San Bernardino,2023,500,28.4
+Abamectin,San Bernardino,2024,533,24.2
+Abamectin,San Bernardino,2025,549,24.7
+Abamectin,San Diego,2020,2894,151
+Abamectin,San Diego,2021,3137,184
+Abamectin,San Diego,2022,3155,196
+Abamectin,San Diego,2023,2884,205
+Abamectin,San Diego,2024,2931,174
+Abamectin,San Diego,2025,2760,155
+Abamectin,San Francisco,2020,95,0.0
+Abamectin,San Francisco,2021,140,0.2
+Abamectin,San Francisco,2022,190,0.1
+Abamectin,San Francisco,2023,171,0.1
+Abamectin,San Francisco,2024,163,1.8
+Abamectin,San Francisco,2025,165,0.8
+Abamectin,San Joaquin,2020,5956,4220
+Abamectin,San Joaquin,2021,6677,4815
+Abamectin,San Joaquin,2022,5827,4302
+Abamectin,San Joaquin,2023,5397,4107
+Abamectin,San Joaquin,2024,5359,3933
+Abamectin,San Joaquin,2025,4862,3644
+Abamectin,San Luis Obispo,2020,831,131
+Abamectin,San Luis Obispo,2021,896,146
+Abamectin,San Luis Obispo,2022,865,161
+Abamectin,San Luis Obispo,2023,721,165
+Abamectin,San Luis Obispo,2024,772,143
+Abamectin,San Luis Obispo,2025,764,192
+Abamectin,San Mateo,2020,257,9.6
+Abamectin,San Mateo,2021,296,12.9
+Abamectin,San Mateo,2022,316,14.9
+Abamectin,San Mateo,2023,292,11.4
+Abamectin,San Mateo,2024,294,12.8
+Abamectin,San Mateo,2025,318,14.1
+Abamectin,Santa Barbara,2020,1959,380
+Abamectin,Santa Barbara,2021,1842,376
+Abamectin,Santa Barbara,2022,1569,342
+Abamectin,Santa Barbara,2023,1261,258
+Abamectin,Santa Barbara,2024,1217,275
+Abamectin,Santa Barbara,2025,1202,296
+Abamectin,Santa Clara,2020,795,48.4
+Abamectin,Santa Clara,2021,905,128
+Abamectin,Santa Clara,2022,932,99.2
+Abamectin,Santa Clara,2023,768,52.2
+Abamectin,Santa Clara,2024,770,39.2
+Abamectin,Santa Clara,2025,682,39.4
+Abamectin,Santa Cruz,2020,681,58.6
+Abamectin,Santa Cruz,2021,499,44.9
+Abamectin,Santa Cruz,2022,597,47.4
+Abamectin,Santa Cruz,2023,397,35.0
+Abamectin,Santa Cruz,2024,420,39.2
+Abamectin,Santa Cruz,2025,498,46.0
+Abamectin,Shasta,2020,128,19.3
+Abamectin,Shasta,2021,95,7.6
+Abamectin,Shasta,2022,99,13.7
+Abamectin,Shasta,2023,84,13.4
+Abamectin,Shasta,2024,79,7.1
+Abamectin,Shasta,2025,100,13.5
+Abamectin,Sierra,2023,2,0.0
+Abamectin,Sierra,2024,1,0.0
+Abamectin,Sierra,2025,4,0.0
+Abamectin,Siskiyou,2020,41,9.6
+Abamectin,Siskiyou,2021,37,12.7
+Abamectin,Siskiyou,2022,25,0.8
+Abamectin,Siskiyou,2023,23,1.6
+Abamectin,Siskiyou,2024,31,10.8
+Abamectin,Siskiyou,2025,33,5.8
+Abamectin,Solano,2020,644,546
+Abamectin,Solano,2021,780,579
+Abamectin,Solano,2022,672,460
+Abamectin,Solano,2023,633,566
+Abamectin,Solano,2024,619,582
+Abamectin,Solano,2025,692,460
+Abamectin,Sonoma,2020,132,5.5
+Abamectin,Sonoma,2021,174,14.5
+Abamectin,Sonoma,2022,168,7.6
+Abamectin,Sonoma,2023,156,12.7
+Abamectin,Sonoma,2024,180,6.8
+Abamectin,Sonoma,2025,212,13.2
+Abamectin,Stanislaus,2020,4267,4094
+Abamectin,Stanislaus,2021,4259,4038
+Abamectin,Stanislaus,2022,3683,3768
+Abamectin,Stanislaus,2023,3294,3196
+Abamectin,Stanislaus,2024,3471,3638
+Abamectin,Stanislaus,2025,3431,3778
+Abamectin,Sutter,2020,972,714
+Abamectin,Sutter,2021,960,1034
+Abamectin,Sutter,2022,919,669
+Abamectin,Sutter,2023,833,589
+Abamectin,Sutter,2024,858,669
+Abamectin,Sutter,2025,933,673
+Abamectin,Tehama,2020,357,445
+Abamectin,Tehama,2021,305,203
+Abamectin,Tehama,2022,198,162
+Abamectin,Tehama,2023,226,348
+Abamectin,Tehama,2024,296,1049
+Abamectin,Tehama,2025,386,278
+Abamectin,Trinity,2020,3,0.0
+Abamectin,Trinity,2022,2,0.0
+Abamectin,Trinity,2023,2,0.0
+Abamectin,Trinity,2024,3,0.0
+Abamectin,Trinity,2025,4,0.0
+Abamectin,Tulare,2020,6561,3617
+Abamectin,Tulare,2021,6307,3553
+Abamectin,Tulare,2022,5964,3410
+Abamectin,Tulare,2023,4364,2226
+Abamectin,Tulare,2024,4691,2740
+Abamectin,Tulare,2025,4901,2703
+Abamectin,Tuolumne,2020,20,0.0
+Abamectin,Tuolumne,2021,15,0.0
+Abamectin,Tuolumne,2022,8,0.0
+Abamectin,Tuolumne,2023,2,0.0
+Abamectin,Tuolumne,2024,9,0.0
+Abamectin,Tuolumne,2025,7,0.0
+Abamectin,Ventura,2020,3637,1052
+Abamectin,Ventura,2021,3233,980
+Abamectin,Ventura,2022,2899,922
+Abamectin,Ventura,2023,2299,762
+Abamectin,Ventura,2024,2545,914
+Abamectin,Ventura,2025,2744,925
+Abamectin,Yolo,2020,1340,1084
+Abamectin,Yolo,2021,1346,1040
+Abamectin,Yolo,2022,1112,1020
+Abamectin,Yolo,2023,1097,948
+Abamectin,Yolo,2024,1176,1046
+Abamectin,Yolo,2025,1264,1025
+Abamectin,Yuba,2020,258,235
+Abamectin,Yuba,2021,287,228
+Abamectin,Yuba,2022,258,203
+Abamectin,Yuba,2023,236,173
+Abamectin,Yuba,2024,239,146
+Abamectin,Yuba,2025,261,166

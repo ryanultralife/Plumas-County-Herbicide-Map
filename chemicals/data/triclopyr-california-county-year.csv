@@ -1,0 +1,346 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Triclopyr,Alameda,2020,433,6930
+Triclopyr,Alameda,2021,408,3072
+Triclopyr,Alameda,2022,421,3436
+Triclopyr,Alameda,2023,398,4302
+Triclopyr,Alpine,2020,2,0.2
+Triclopyr,Alpine,2021,3,17.4
+Triclopyr,Alpine,2022,3,0.2
+Triclopyr,Alpine,2023,1,0.0
+Triclopyr,Alpine,2024,4,368
+Triclopyr,Amador,2020,81,520
+Triclopyr,Amador,2021,61,1045
+Triclopyr,Amador,2022,79,1308
+Triclopyr,Amador,2023,67,579
+Triclopyr,Amador,2024,93,1719
+Triclopyr,Amador,2025,106,1074
+Triclopyr,Butte,2020,1169,18186
+Triclopyr,Butte,2021,1032,17580
+Triclopyr,Butte,2022,1115,24765
+Triclopyr,Butte,2023,1144,26845
+Triclopyr,Butte,2024,928,17729
+Triclopyr,Butte,2025,1336,25040
+Triclopyr,Calaveras,2020,88,924
+Triclopyr,Calaveras,2021,67,1001
+Triclopyr,Calaveras,2022,82,1926
+Triclopyr,Calaveras,2023,107,770
+Triclopyr,Calaveras,2024,87,767
+Triclopyr,Calaveras,2025,120,1765
+Triclopyr,Colusa,2020,1341,21728
+Triclopyr,Colusa,2021,1079,17310
+Triclopyr,Colusa,2022,298,8817
+Triclopyr,Colusa,2023,1341,22689
+Triclopyr,Colusa,2024,1358,24607
+Triclopyr,Colusa,2025,1352,23078
+Triclopyr,Contra Costa,2020,381,3710
+Triclopyr,Contra Costa,2021,369,6844
+Triclopyr,Contra Costa,2022,333,2807
+Triclopyr,Contra Costa,2023,377,4804
+Triclopyr,Contra Costa,2024,401,5753
+Triclopyr,Contra Costa,2025,479,5889
+Triclopyr,Del Norte,2020,20,497
+Triclopyr,Del Norte,2021,32,1397
+Triclopyr,Del Norte,2022,37,2352
+Triclopyr,Del Norte,2023,43,1118
+Triclopyr,Del Norte,2024,114,3404
+Triclopyr,Del Norte,2025,91,3161
+Triclopyr,El Dorado,2020,210,2171
+Triclopyr,El Dorado,2021,187,1898
+Triclopyr,El Dorado,2022,177,2070
+Triclopyr,El Dorado,2023,151,2172
+Triclopyr,El Dorado,2024,221,2784
+Triclopyr,El Dorado,2025,226,3963
+Triclopyr,Fresno,2020,129,3764
+Triclopyr,Fresno,2021,96,2288
+Triclopyr,Fresno,2022,113,5153
+Triclopyr,Fresno,2023,125,4818
+Triclopyr,Fresno,2024,137,4919
+Triclopyr,Fresno,2025,145,3519
+Triclopyr,Glenn,2020,870,12842
+Triclopyr,Glenn,2021,874,11322
+Triclopyr,Glenn,2022,296,5691
+Triclopyr,Glenn,2023,1130,15682
+Triclopyr,Glenn,2024,1038,14350
+Triclopyr,Glenn,2025,1041,16005
+Triclopyr,Humboldt,2020,105,3420
+Triclopyr,Humboldt,2021,116,3722
+Triclopyr,Humboldt,2022,170,6020
+Triclopyr,Humboldt,2023,173,3577
+Triclopyr,Humboldt,2024,219,5753
+Triclopyr,Humboldt,2025,315,8947
+Triclopyr,Imperial,2020,37,125809
+Triclopyr,Imperial,2021,46,80830
+Triclopyr,Imperial,2022,65,22212
+Triclopyr,Imperial,2023,98,17964
+Triclopyr,Imperial,2024,96,31789
+Triclopyr,Imperial,2025,78,38424
+Triclopyr,Inyo,2020,18,5774
+Triclopyr,Inyo,2021,11,2220
+Triclopyr,Inyo,2022,12,2294
+Triclopyr,Inyo,2023,10,578
+Triclopyr,Inyo,2024,12,1735
+Triclopyr,Inyo,2025,12,1090
+Triclopyr,Kern,2020,47,4156
+Triclopyr,Kern,2021,35,664
+Triclopyr,Kern,2022,34,1234
+Triclopyr,Kern,2023,68,3028
+Triclopyr,Kern,2024,79,3674
+Triclopyr,Kern,2025,81,5102
+Triclopyr,Kings,2020,26,64.7
+Triclopyr,Kings,2021,24,60.9
+Triclopyr,Kings,2022,38,309
+Triclopyr,Kings,2023,23,324
+Triclopyr,Kings,2024,39,1281
+Triclopyr,Kings,2025,35,510
+Triclopyr,Lake,2020,48,271
+Triclopyr,Lake,2021,31,851
+Triclopyr,Lake,2022,47,816
+Triclopyr,Lake,2023,31,249
+Triclopyr,Lake,2024,35,167
+Triclopyr,Lake,2025,58,229
+Triclopyr,Lassen,2020,12,50.6
+Triclopyr,Lassen,2021,8,840
+Triclopyr,Lassen,2022,5,10.8
+Triclopyr,Lassen,2023,27,2264
+Triclopyr,Lassen,2024,36,2642
+Triclopyr,Lassen,2025,23,2358
+Triclopyr,Los Angeles,2020,559,3251
+Triclopyr,Los Angeles,2021,518,3817
+Triclopyr,Los Angeles,2022,463,2298
+Triclopyr,Los Angeles,2023,555,12878
+Triclopyr,Los Angeles,2024,619,13656
+Triclopyr,Los Angeles,2025,588,16111
+Triclopyr,Madera,2020,30,420
+Triclopyr,Madera,2021,26,247
+Triclopyr,Madera,2022,34,734
+Triclopyr,Madera,2023,36,340
+Triclopyr,Madera,2024,44,1313
+Triclopyr,Madera,2025,55,823
+Triclopyr,Marin,2020,90,372
+Triclopyr,Marin,2021,83,301
+Triclopyr,Marin,2022,91,438
+Triclopyr,Marin,2023,85,495
+Triclopyr,Marin,2024,90,789
+Triclopyr,Marin,2025,68,397
+Triclopyr,Mariposa,2020,78,1197
+Triclopyr,Mariposa,2021,43,666
+Triclopyr,Mariposa,2022,65,627
+Triclopyr,Mariposa,2023,50,355
+Triclopyr,Mariposa,2024,38,292
+Triclopyr,Mariposa,2025,32,704
+Triclopyr,Mendocino,2020,54,1092
+Triclopyr,Mendocino,2021,51,953
+Triclopyr,Mendocino,2022,52,2059
+Triclopyr,Mendocino,2023,84,2651
+Triclopyr,Mendocino,2024,66,1994
+Triclopyr,Mendocino,2025,60,1072
+Triclopyr,Merced,2020,91,1364
+Triclopyr,Merced,2021,85,815
+Triclopyr,Merced,2022,99,2149
+Triclopyr,Merced,2023,120,4058
+Triclopyr,Merced,2024,109,2999
+Triclopyr,Merced,2025,124,3715
+Triclopyr,Modoc,2020,44,1371
+Triclopyr,Modoc,2021,7,608
+Triclopyr,Modoc,2022,2,4.4
+Triclopyr,Modoc,2023,1,0.1
+Triclopyr,Modoc,2024,3,1.1
+Triclopyr,Modoc,2025,3,36.1
+Triclopyr,Mono,2020,8,25.1
+Triclopyr,Mono,2021,2,0.2
+Triclopyr,Mono,2022,4,17.2
+Triclopyr,Mono,2023,4,14.9
+Triclopyr,Mono,2024,3,21.4
+Triclopyr,Mono,2025,4,14.4
+Triclopyr,Monterey,2020,139,1155
+Triclopyr,Monterey,2021,128,1439
+Triclopyr,Monterey,2022,127,1568
+Triclopyr,Monterey,2023,122,1854
+Triclopyr,Monterey,2024,134,4986
+Triclopyr,Monterey,2025,178,9141
+Triclopyr,Napa,2020,99,8448
+Triclopyr,Napa,2021,72,284
+Triclopyr,Napa,2022,62,377
+Triclopyr,Napa,2023,42,478
+Triclopyr,Napa,2024,43,381
+Triclopyr,Napa,2025,61,453
+Triclopyr,Nevada,2020,88,657
+Triclopyr,Nevada,2021,87,1391
+Triclopyr,Nevada,2022,84,1842
+Triclopyr,Nevada,2023,62,1035
+Triclopyr,Nevada,2024,65,675
+Triclopyr,Nevada,2025,72,990
+Triclopyr,Orange,2020,387,4687
+Triclopyr,Orange,2021,356,3019
+Triclopyr,Orange,2022,385,3386
+Triclopyr,Orange,2023,442,3168
+Triclopyr,Orange,2024,425,3308
+Triclopyr,Orange,2025,458,4729
+Triclopyr,Placer,2020,334,3319
+Triclopyr,Placer,2021,332,4240
+Triclopyr,Placer,2022,336,3526
+Triclopyr,Placer,2023,341,6833
+Triclopyr,Placer,2024,313,4078
+Triclopyr,Placer,2025,306,2796
+Triclopyr,Plumas,2020,41,1008
+Triclopyr,Plumas,2021,17,118
+Triclopyr,Plumas,2022,29,632
+Triclopyr,Plumas,2023,33,382
+Triclopyr,Plumas,2024,29,341
+Triclopyr,Plumas,2025,5,2576
+Triclopyr,Riverside,2020,312,7928
+Triclopyr,Riverside,2021,296,6260
+Triclopyr,Riverside,2022,348,7175
+Triclopyr,Riverside,2023,396,6921
+Triclopyr,Riverside,2024,410,7493
+Triclopyr,Riverside,2025,459,9723
+Triclopyr,Sacramento,2020,436,5239
+Triclopyr,Sacramento,2021,389,4752
+Triclopyr,Sacramento,2022,420,13178
+Triclopyr,Sacramento,2023,470,6560
+Triclopyr,Sacramento,2024,514,7836
+Triclopyr,Sacramento,2025,503,8233
+Triclopyr,San Benito,2020,17,76.2
+Triclopyr,San Benito,2021,13,200
+Triclopyr,San Benito,2022,16,68.9
+Triclopyr,San Benito,2023,31,294
+Triclopyr,San Benito,2024,38,577
+Triclopyr,San Benito,2025,39,719
+Triclopyr,San Bernardino,2020,273,4193
+Triclopyr,San Bernardino,2021,272,2617
+Triclopyr,San Bernardino,2022,302,3102
+Triclopyr,San Bernardino,2023,354,4756
+Triclopyr,San Bernardino,2024,325,5022
+Triclopyr,San Bernardino,2025,346,9151
+Triclopyr,San Diego,2020,387,1673
+Triclopyr,San Diego,2021,395,2098
+Triclopyr,San Diego,2022,397,1810
+Triclopyr,San Diego,2023,350,2124
+Triclopyr,San Diego,2024,367,1668
+Triclopyr,San Diego,2025,336,3767
+Triclopyr,San Francisco,2020,62,599
+Triclopyr,San Francisco,2021,50,2841
+Triclopyr,San Francisco,2022,55,344
+Triclopyr,San Francisco,2023,47,212
+Triclopyr,San Francisco,2024,77,456
+Triclopyr,San Francisco,2025,71,268
+Triclopyr,San Joaquin,2020,285,6502
+Triclopyr,San Joaquin,2021,236,5070
+Triclopyr,San Joaquin,2022,248,4414
+Triclopyr,San Joaquin,2023,371,22727
+Triclopyr,San Joaquin,2024,346,8881
+Triclopyr,San Joaquin,2025,344,7979
+Triclopyr,San Luis Obispo,2020,202,2326
+Triclopyr,San Luis Obispo,2021,167,893
+Triclopyr,San Luis Obispo,2022,148,2084
+Triclopyr,San Luis Obispo,2023,127,1878
+Triclopyr,San Luis Obispo,2024,187,3058
+Triclopyr,San Luis Obispo,2025,175,1332
+Triclopyr,San Mateo,2020,272,1437
+Triclopyr,San Mateo,2021,257,2218
+Triclopyr,San Mateo,2022,226,970
+Triclopyr,San Mateo,2023,184,1058
+Triclopyr,San Mateo,2024,266,1164
+Triclopyr,San Mateo,2025,296,1038
+Triclopyr,Santa Barbara,2020,153,1266
+Triclopyr,Santa Barbara,2021,160,1582
+Triclopyr,Santa Barbara,2022,158,996
+Triclopyr,Santa Barbara,2023,155,837
+Triclopyr,Santa Barbara,2024,171,1095
+Triclopyr,Santa Barbara,2025,164,960
+Triclopyr,Santa Clara,2020,422,1727
+Triclopyr,Santa Clara,2021,444,1734
+Triclopyr,Santa Clara,2022,395,1893
+Triclopyr,Santa Clara,2023,388,1896
+Triclopyr,Santa Clara,2024,453,2065
+Triclopyr,Santa Clara,2025,476,1580
+Triclopyr,Santa Cruz,2020,55,293
+Triclopyr,Santa Cruz,2021,55,349
+Triclopyr,Santa Cruz,2022,41,167
+Triclopyr,Santa Cruz,2023,39,139
+Triclopyr,Santa Cruz,2024,42,732
+Triclopyr,Santa Cruz,2025,50,615
+Triclopyr,Shasta,2020,262,4381
+Triclopyr,Shasta,2021,314,6226
+Triclopyr,Shasta,2022,203,2326
+Triclopyr,Shasta,2023,225,2017
+Triclopyr,Shasta,2024,215,6417
+Triclopyr,Shasta,2025,221,2818
+Triclopyr,Sierra,2020,12,174
+Triclopyr,Sierra,2021,7,59.5
+Triclopyr,Sierra,2022,4,788
+Triclopyr,Sierra,2023,4,13.8
+Triclopyr,Sierra,2024,17,434
+Triclopyr,Sierra,2025,5,277
+Triclopyr,Siskiyou,2020,65,3097
+Triclopyr,Siskiyou,2021,55,1595
+Triclopyr,Siskiyou,2022,87,2156
+Triclopyr,Siskiyou,2023,43,1249
+Triclopyr,Siskiyou,2024,121,5792
+Triclopyr,Siskiyou,2025,48,1509
+Triclopyr,Solano,2020,232,7423
+Triclopyr,Solano,2021,223,6060
+Triclopyr,Solano,2022,177,6944
+Triclopyr,Solano,2023,192,6141
+Triclopyr,Solano,2024,199,7140
+Triclopyr,Solano,2025,253,7783
+Triclopyr,Sonoma,2020,203,1125
+Triclopyr,Sonoma,2021,196,1880
+Triclopyr,Sonoma,2022,217,6266
+Triclopyr,Sonoma,2023,174,2752
+Triclopyr,Sonoma,2024,187,2547
+Triclopyr,Sonoma,2025,234,3011
+Triclopyr,Stanislaus,2020,165,3312
+Triclopyr,Stanislaus,2021,178,2494
+Triclopyr,Stanislaus,2022,181,2274
+Triclopyr,Stanislaus,2023,208,3368
+Triclopyr,Stanislaus,2024,209,4031
+Triclopyr,Stanislaus,2025,18,197
+Triclopyr,Sutter,2020,982,21848
+Triclopyr,Sutter,2021,788,16243
+Triclopyr,Sutter,2022,634,16190
+Triclopyr,Sutter,2023,786,21032
+Triclopyr,Sutter,2024,669,18812
+Triclopyr,Sutter,2025,768,19669
+Triclopyr,Tehama,2020,67,977
+Triclopyr,Tehama,2021,50,405
+Triclopyr,Tehama,2022,69,466
+Triclopyr,Tehama,2023,67,401
+Triclopyr,Tehama,2024,47,188
+Triclopyr,Tehama,2025,91,3841
+Triclopyr,Trinity,2020,12,807
+Triclopyr,Trinity,2021,4,15.6
+Triclopyr,Trinity,2022,11,744
+Triclopyr,Trinity,2023,2,0.0
+Triclopyr,Trinity,2024,18,476
+Triclopyr,Trinity,2025,2,8.9
+Triclopyr,Tulare,2020,56,450
+Triclopyr,Tulare,2021,40,190
+Triclopyr,Tulare,2022,45,245
+Triclopyr,Tulare,2023,41,725
+Triclopyr,Tulare,2024,45,3029
+Triclopyr,Tulare,2025,49,620
+Triclopyr,Tuolumne,2020,138,1730
+Triclopyr,Tuolumne,2021,103,1710
+Triclopyr,Tuolumne,2022,137,1531
+Triclopyr,Tuolumne,2023,99,1066
+Triclopyr,Tuolumne,2024,113,958
+Triclopyr,Tuolumne,2025,113,850
+Triclopyr,Ventura,2020,167,1752
+Triclopyr,Ventura,2021,154,1003
+Triclopyr,Ventura,2022,151,1137
+Triclopyr,Ventura,2023,263,3894
+Triclopyr,Ventura,2024,255,3346
+Triclopyr,Ventura,2025,193,4565
+Triclopyr,Yolo,2020,386,9516
+Triclopyr,Yolo,2021,247,6196
+Triclopyr,Yolo,2022,174,5513
+Triclopyr,Yolo,2023,319,9725
+Triclopyr,Yolo,2024,317,9128
+Triclopyr,Yolo,2025,326,8497
+Triclopyr,Yuba,2020,363,5799
+Triclopyr,Yuba,2021,376,6633
+Triclopyr,Yuba,2022,415,8858
+Triclopyr,Yuba,2023,372,8234
+Triclopyr,Yuba,2024,346,5204
+Triclopyr,Yuba,2025,401,5848

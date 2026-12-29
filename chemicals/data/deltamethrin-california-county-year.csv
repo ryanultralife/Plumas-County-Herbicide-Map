@@ -1,0 +1,346 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Deltamethrin,Alameda,2020,803,139
+Deltamethrin,Alameda,2021,882,187
+Deltamethrin,Alameda,2022,886,130
+Deltamethrin,Alameda,2023,857,314
+Deltamethrin,Alpine,2020,26,0.8
+Deltamethrin,Alpine,2021,20,1.0
+Deltamethrin,Alpine,2022,17,0.3
+Deltamethrin,Alpine,2023,15,3.2
+Deltamethrin,Alpine,2024,23,2.1
+Deltamethrin,Alpine,2025,28,0.6
+Deltamethrin,Amador,2020,138,38.7
+Deltamethrin,Amador,2021,142,23.5
+Deltamethrin,Amador,2022,109,6.2
+Deltamethrin,Amador,2023,119,19.4
+Deltamethrin,Amador,2024,142,16.9
+Deltamethrin,Amador,2025,170,18.1
+Deltamethrin,Butte,2020,353,56.1
+Deltamethrin,Butte,2021,359,364
+Deltamethrin,Butte,2022,405,69.2
+Deltamethrin,Butte,2023,414,82.0
+Deltamethrin,Butte,2024,436,160
+Deltamethrin,Butte,2025,422,76.8
+Deltamethrin,Calaveras,2020,92,45.6
+Deltamethrin,Calaveras,2021,88,36.3
+Deltamethrin,Calaveras,2022,100,15.3
+Deltamethrin,Calaveras,2023,99,12.1
+Deltamethrin,Calaveras,2024,129,18.5
+Deltamethrin,Calaveras,2025,121,20.6
+Deltamethrin,Colusa,2020,79,10.6
+Deltamethrin,Colusa,2021,111,14.0
+Deltamethrin,Colusa,2022,78,33.3
+Deltamethrin,Colusa,2023,111,44.2
+Deltamethrin,Colusa,2024,113,44.7
+Deltamethrin,Colusa,2025,119,49.5
+Deltamethrin,Contra Costa,2020,820,266
+Deltamethrin,Contra Costa,2021,842,292
+Deltamethrin,Contra Costa,2022,806,158
+Deltamethrin,Contra Costa,2023,815,305
+Deltamethrin,Contra Costa,2024,868,466
+Deltamethrin,Contra Costa,2025,951,1703
+Deltamethrin,Del Norte,2020,27,1.2
+Deltamethrin,Del Norte,2021,19,0.2
+Deltamethrin,Del Norte,2022,13,0.0
+Deltamethrin,Del Norte,2023,19,0.8
+Deltamethrin,Del Norte,2024,26,1.0
+Deltamethrin,Del Norte,2025,30,0.6
+Deltamethrin,El Dorado,2020,315,85.5
+Deltamethrin,El Dorado,2021,301,49.1
+Deltamethrin,El Dorado,2022,347,43.9
+Deltamethrin,El Dorado,2023,359,130
+Deltamethrin,El Dorado,2024,360,157
+Deltamethrin,El Dorado,2025,413,56.8
+Deltamethrin,Fresno,2020,814,265
+Deltamethrin,Fresno,2021,771,1106
+Deltamethrin,Fresno,2022,868,231
+Deltamethrin,Fresno,2023,887,454
+Deltamethrin,Fresno,2024,877,555
+Deltamethrin,Fresno,2025,953,200
+Deltamethrin,Glenn,2020,101,4.7
+Deltamethrin,Glenn,2021,160,13.4
+Deltamethrin,Glenn,2022,170,4.5
+Deltamethrin,Glenn,2023,171,8.8
+Deltamethrin,Glenn,2024,172,5.7
+Deltamethrin,Glenn,2025,187,5.8
+Deltamethrin,Humboldt,2020,37,0.8
+Deltamethrin,Humboldt,2021,46,0.5
+Deltamethrin,Humboldt,2022,45,0.3
+Deltamethrin,Humboldt,2023,58,1.3
+Deltamethrin,Humboldt,2024,56,1.0
+Deltamethrin,Humboldt,2025,70,1.2
+Deltamethrin,Imperial,2020,160,8.0
+Deltamethrin,Imperial,2021,145,97.8
+Deltamethrin,Imperial,2022,129,23.9
+Deltamethrin,Imperial,2023,152,34.4
+Deltamethrin,Imperial,2024,165,69.4
+Deltamethrin,Imperial,2025,143,20.9
+Deltamethrin,Inyo,2020,59,6.0
+Deltamethrin,Inyo,2021,72,9.4
+Deltamethrin,Inyo,2022,50,4.5
+Deltamethrin,Inyo,2023,37,64.2
+Deltamethrin,Inyo,2024,55,54.2
+Deltamethrin,Inyo,2025,70,4.2
+Deltamethrin,Kern,2020,761,220
+Deltamethrin,Kern,2021,787,282
+Deltamethrin,Kern,2022,884,204
+Deltamethrin,Kern,2023,886,1324
+Deltamethrin,Kern,2024,812,1232
+Deltamethrin,Kern,2025,882,248
+Deltamethrin,Kings,2020,263,24.5
+Deltamethrin,Kings,2021,303,34.6
+Deltamethrin,Kings,2022,321,106
+Deltamethrin,Kings,2023,360,72.8
+Deltamethrin,Kings,2024,317,34.4
+Deltamethrin,Kings,2025,341,18.7
+Deltamethrin,Lake,2020,109,5.2
+Deltamethrin,Lake,2021,94,2.8
+Deltamethrin,Lake,2022,101,5.8
+Deltamethrin,Lake,2023,121,25.6
+Deltamethrin,Lake,2024,118,9.2
+Deltamethrin,Lake,2025,106,7.7
+Deltamethrin,Lassen,2020,46,1811
+Deltamethrin,Lassen,2021,37,2.8
+Deltamethrin,Lassen,2022,40,1.4
+Deltamethrin,Lassen,2023,40,5.0
+Deltamethrin,Lassen,2024,47,12.0
+Deltamethrin,Lassen,2025,43,0.7
+Deltamethrin,Los Angeles,2020,5330,3596
+Deltamethrin,Los Angeles,2021,5622,5142
+Deltamethrin,Los Angeles,2022,5861,3047
+Deltamethrin,Los Angeles,2023,5782,25586
+Deltamethrin,Los Angeles,2024,5618,16399
+Deltamethrin,Los Angeles,2025,5686,5669
+Deltamethrin,Madera,2020,287,28.4
+Deltamethrin,Madera,2021,322,22.6
+Deltamethrin,Madera,2022,345,16.3
+Deltamethrin,Madera,2023,320,26.5
+Deltamethrin,Madera,2024,355,37.5
+Deltamethrin,Madera,2025,402,22.0
+Deltamethrin,Marin,2020,283,35.9
+Deltamethrin,Marin,2021,259,15.3
+Deltamethrin,Marin,2022,321,53.8
+Deltamethrin,Marin,2023,264,195
+Deltamethrin,Marin,2024,338,331
+Deltamethrin,Marin,2025,372,62.5
+Deltamethrin,Mariposa,2020,64,3.5
+Deltamethrin,Mariposa,2021,65,2.7
+Deltamethrin,Mariposa,2022,65,1.0
+Deltamethrin,Mariposa,2023,76,1.3
+Deltamethrin,Mariposa,2024,98,4.2
+Deltamethrin,Mariposa,2025,78,18.5
+Deltamethrin,Mendocino,2020,148,33.5
+Deltamethrin,Mendocino,2021,130,31.3
+Deltamethrin,Mendocino,2022,135,19.8
+Deltamethrin,Mendocino,2023,124,11.9
+Deltamethrin,Mendocino,2024,131,27.1
+Deltamethrin,Mendocino,2025,127,31.8
+Deltamethrin,Merced,2020,212,189
+Deltamethrin,Merced,2021,285,120
+Deltamethrin,Merced,2022,305,76.8
+Deltamethrin,Merced,2023,326,145
+Deltamethrin,Merced,2024,348,86.9
+Deltamethrin,Merced,2025,376,45.3
+Deltamethrin,Modoc,2020,17,0.3
+Deltamethrin,Modoc,2021,7,0.2
+Deltamethrin,Modoc,2022,18,0.5
+Deltamethrin,Modoc,2023,12,0.5
+Deltamethrin,Modoc,2024,18,1.1
+Deltamethrin,Modoc,2025,15,0.5
+Deltamethrin,Mono,2020,44,3.5
+Deltamethrin,Mono,2021,42,5.7
+Deltamethrin,Mono,2022,34,2.5
+Deltamethrin,Mono,2023,30,7.0
+Deltamethrin,Mono,2024,31,11.1
+Deltamethrin,Mono,2025,49,2.1
+Deltamethrin,Monterey,2020,212,99.8
+Deltamethrin,Monterey,2021,254,81.3
+Deltamethrin,Monterey,2022,236,70.5
+Deltamethrin,Monterey,2023,217,197
+Deltamethrin,Monterey,2024,251,367
+Deltamethrin,Monterey,2025,299,87.3
+Deltamethrin,Napa,2020,215,26.6
+Deltamethrin,Napa,2021,219,17.1
+Deltamethrin,Napa,2022,212,18.1
+Deltamethrin,Napa,2023,204,419
+Deltamethrin,Napa,2024,259,332
+Deltamethrin,Napa,2025,314,16.1
+Deltamethrin,Nevada,2020,169,39.7
+Deltamethrin,Nevada,2021,184,39.5
+Deltamethrin,Nevada,2022,181,20.1
+Deltamethrin,Nevada,2023,189,92.9
+Deltamethrin,Nevada,2024,189,292
+Deltamethrin,Nevada,2025,219,5.7
+Deltamethrin,Orange,2020,2307,993
+Deltamethrin,Orange,2021,2209,1606
+Deltamethrin,Orange,2022,2378,7556
+Deltamethrin,Orange,2023,2503,4382
+Deltamethrin,Orange,2024,2272,12049
+Deltamethrin,Orange,2025,2449,5086
+Deltamethrin,Placer,2020,616,196
+Deltamethrin,Placer,2021,547,383
+Deltamethrin,Placer,2022,688,136
+Deltamethrin,Placer,2023,715,232
+Deltamethrin,Placer,2024,651,324
+Deltamethrin,Placer,2025,595,174
+Deltamethrin,Plumas,2020,27,8.8
+Deltamethrin,Plumas,2021,38,11.8
+Deltamethrin,Plumas,2022,62,2.6
+Deltamethrin,Plumas,2023,47,2.5
+Deltamethrin,Plumas,2024,53,2.1
+Deltamethrin,Riverside,2020,2351,899
+Deltamethrin,Riverside,2021,2301,1524
+Deltamethrin,Riverside,2022,2534,4868
+Deltamethrin,Riverside,2023,2539,2226
+Deltamethrin,Riverside,2024,2481,4207
+Deltamethrin,Riverside,2025,2543,2674
+Deltamethrin,Sacramento,2020,1082,670
+Deltamethrin,Sacramento,2021,1020,1706
+Deltamethrin,Sacramento,2022,1032,1632
+Deltamethrin,Sacramento,2023,1128,743
+Deltamethrin,Sacramento,2024,1136,1384
+Deltamethrin,Sacramento,2025,1143,4082
+Deltamethrin,San Benito,2020,99,27.0
+Deltamethrin,San Benito,2021,97,13.3
+Deltamethrin,San Benito,2022,109,10.1
+Deltamethrin,San Benito,2023,109,31.9
+Deltamethrin,San Benito,2024,124,59.9
+Deltamethrin,San Benito,2025,124,15.2
+Deltamethrin,San Bernardino,2020,1941,576
+Deltamethrin,San Bernardino,2021,2075,710
+Deltamethrin,San Bernardino,2022,2143,1833
+Deltamethrin,San Bernardino,2023,2026,895
+Deltamethrin,San Bernardino,2024,1991,1164
+Deltamethrin,San Bernardino,2025,2085,603
+Deltamethrin,San Diego,2020,1852,1092
+Deltamethrin,San Diego,2021,1843,2167
+Deltamethrin,San Diego,2022,2023,1212
+Deltamethrin,San Diego,2023,2037,877
+Deltamethrin,San Diego,2024,1999,1421
+Deltamethrin,San Diego,2025,2043,1799
+Deltamethrin,San Francisco,2020,243,28.9
+Deltamethrin,San Francisco,2021,283,27.5
+Deltamethrin,San Francisco,2022,313,46.4
+Deltamethrin,San Francisco,2023,324,36.9
+Deltamethrin,San Francisco,2024,392,54.6
+Deltamethrin,San Francisco,2025,432,31.5
+Deltamethrin,San Joaquin,2020,606,267
+Deltamethrin,San Joaquin,2021,644,206
+Deltamethrin,San Joaquin,2022,664,532
+Deltamethrin,San Joaquin,2023,648,196
+Deltamethrin,San Joaquin,2024,724,251
+Deltamethrin,San Joaquin,2025,777,162
+Deltamethrin,San Luis Obispo,2020,270,48.5
+Deltamethrin,San Luis Obispo,2021,313,95.5
+Deltamethrin,San Luis Obispo,2022,330,68.2
+Deltamethrin,San Luis Obispo,2023,352,92.6
+Deltamethrin,San Luis Obispo,2024,395,153
+Deltamethrin,San Luis Obispo,2025,380,720
+Deltamethrin,San Mateo,2020,492,245
+Deltamethrin,San Mateo,2021,540,274
+Deltamethrin,San Mateo,2022,521,294
+Deltamethrin,San Mateo,2023,569,262
+Deltamethrin,San Mateo,2024,573,451
+Deltamethrin,San Mateo,2025,615,310
+Deltamethrin,Santa Barbara,2020,348,56.3
+Deltamethrin,Santa Barbara,2021,495,130
+Deltamethrin,Santa Barbara,2022,556,99.6
+Deltamethrin,Santa Barbara,2023,447,141
+Deltamethrin,Santa Barbara,2024,453,126
+Deltamethrin,Santa Barbara,2025,433,66.4
+Deltamethrin,Santa Clara,2020,884,402
+Deltamethrin,Santa Clara,2021,900,53586
+Deltamethrin,Santa Clara,2022,960,899
+Deltamethrin,Santa Clara,2023,923,177
+Deltamethrin,Santa Clara,2024,1042,819
+Deltamethrin,Santa Clara,2025,1025,246
+Deltamethrin,Santa Cruz,2020,181,63.2
+Deltamethrin,Santa Cruz,2021,185,40.7
+Deltamethrin,Santa Cruz,2022,187,42.1
+Deltamethrin,Santa Cruz,2023,187,40.1
+Deltamethrin,Santa Cruz,2024,215,120
+Deltamethrin,Santa Cruz,2025,267,70.5
+Deltamethrin,Shasta,2020,186,63.6
+Deltamethrin,Shasta,2021,209,47.5
+Deltamethrin,Shasta,2022,175,26.6
+Deltamethrin,Shasta,2023,159,15.0
+Deltamethrin,Shasta,2024,191,15.7
+Deltamethrin,Shasta,2025,216,18.0
+Deltamethrin,Sierra,2020,34,1.4
+Deltamethrin,Sierra,2021,37,1.0
+Deltamethrin,Sierra,2022,18,0.2
+Deltamethrin,Sierra,2023,22,0.2
+Deltamethrin,Sierra,2024,20,0.2
+Deltamethrin,Sierra,2025,27,2.1
+Deltamethrin,Siskiyou,2020,73,7.2
+Deltamethrin,Siskiyou,2021,96,5.5
+Deltamethrin,Siskiyou,2022,91,7.1
+Deltamethrin,Siskiyou,2023,65,7.7
+Deltamethrin,Siskiyou,2024,56,9.0
+Deltamethrin,Siskiyou,2025,64,8.9
+Deltamethrin,Solano,2020,478,141
+Deltamethrin,Solano,2021,440,58.2
+Deltamethrin,Solano,2022,453,51.9
+Deltamethrin,Solano,2023,490,53.4
+Deltamethrin,Solano,2024,525,821
+Deltamethrin,Solano,2025,576,99.1
+Deltamethrin,Sonoma,2020,360,226
+Deltamethrin,Sonoma,2021,323,148
+Deltamethrin,Sonoma,2022,361,200
+Deltamethrin,Sonoma,2023,314,4408
+Deltamethrin,Sonoma,2024,398,1173
+Deltamethrin,Sonoma,2025,502,164
+Deltamethrin,Stanislaus,2020,366,561
+Deltamethrin,Stanislaus,2021,420,2142
+Deltamethrin,Stanislaus,2022,466,343
+Deltamethrin,Stanislaus,2023,495,106
+Deltamethrin,Stanislaus,2024,567,227
+Deltamethrin,Stanislaus,2025,2,0.4
+Deltamethrin,Sutter,2020,220,86.9
+Deltamethrin,Sutter,2021,212,104
+Deltamethrin,Sutter,2022,249,38.0
+Deltamethrin,Sutter,2023,259,190
+Deltamethrin,Sutter,2024,221,21.0
+Deltamethrin,Sutter,2025,216,23.9
+Deltamethrin,Tehama,2020,135,193
+Deltamethrin,Tehama,2021,174,11.0
+Deltamethrin,Tehama,2022,165,5.4
+Deltamethrin,Tehama,2023,155,7.5
+Deltamethrin,Tehama,2024,150,8.1
+Deltamethrin,Tehama,2025,185,21.2
+Deltamethrin,Trinity,2020,2,0.0
+Deltamethrin,Trinity,2021,12,0.2
+Deltamethrin,Trinity,2022,14,0.4
+Deltamethrin,Trinity,2023,14,0.2
+Deltamethrin,Trinity,2024,14,0.1
+Deltamethrin,Trinity,2025,13,0.2
+Deltamethrin,Tulare,2020,411,208
+Deltamethrin,Tulare,2021,467,133
+Deltamethrin,Tulare,2022,465,110
+Deltamethrin,Tulare,2023,478,117
+Deltamethrin,Tulare,2024,456,114
+Deltamethrin,Tulare,2025,485,170
+Deltamethrin,Tuolumne,2020,81,153
+Deltamethrin,Tuolumne,2021,84,31.9
+Deltamethrin,Tuolumne,2022,89,9.6
+Deltamethrin,Tuolumne,2023,125,83.5
+Deltamethrin,Tuolumne,2024,157,104
+Deltamethrin,Tuolumne,2025,108,81.1
+Deltamethrin,Ventura,2020,582,270
+Deltamethrin,Ventura,2021,621,222
+Deltamethrin,Ventura,2022,671,227
+Deltamethrin,Ventura,2023,646,421
+Deltamethrin,Ventura,2024,654,925
+Deltamethrin,Ventura,2025,742,300
+Deltamethrin,Yolo,2020,471,1518
+Deltamethrin,Yolo,2021,493,237
+Deltamethrin,Yolo,2022,442,280
+Deltamethrin,Yolo,2023,423,299
+Deltamethrin,Yolo,2024,469,129
+Deltamethrin,Yolo,2025,503,95.4
+Deltamethrin,Yuba,2020,193,37.2
+Deltamethrin,Yuba,2021,182,61.1
+Deltamethrin,Yuba,2022,249,65.8
+Deltamethrin,Yuba,2023,229,2912
+Deltamethrin,Yuba,2024,221,13.5
+Deltamethrin,Yuba,2025,221,23.5

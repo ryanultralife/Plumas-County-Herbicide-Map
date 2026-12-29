@@ -1,0 +1,342 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Permethrin,Alameda,2020,266,1262
+Permethrin,Alameda,2021,216,1293
+Permethrin,Alameda,2022,190,2978
+Permethrin,Alameda,2023,181,18532
+Permethrin,Alpine,2020,5,1.7
+Permethrin,Alpine,2021,1,0.1
+Permethrin,Alpine,2022,1,0.2
+Permethrin,Alpine,2023,1,0.1
+Permethrin,Alpine,2024,6,0.2
+Permethrin,Alpine,2025,1,0.0
+Permethrin,Amador,2020,35,114
+Permethrin,Amador,2021,54,237
+Permethrin,Amador,2022,47,90.0
+Permethrin,Amador,2023,42,88.5
+Permethrin,Amador,2024,50,43.4
+Permethrin,Amador,2025,63,188
+Permethrin,Butte,2020,285,2320
+Permethrin,Butte,2021,275,2543
+Permethrin,Butte,2022,228,1806
+Permethrin,Butte,2023,283,2653
+Permethrin,Butte,2024,298,2627
+Permethrin,Butte,2025,289,2410
+Permethrin,Calaveras,2020,72,518
+Permethrin,Calaveras,2021,85,227
+Permethrin,Calaveras,2022,96,353
+Permethrin,Calaveras,2023,83,338
+Permethrin,Calaveras,2024,90,631
+Permethrin,Calaveras,2025,84,357
+Permethrin,Colusa,2020,72,1155
+Permethrin,Colusa,2021,50,318
+Permethrin,Colusa,2022,58,402
+Permethrin,Colusa,2023,78,355
+Permethrin,Colusa,2024,72,452
+Permethrin,Colusa,2025,88,492
+Permethrin,Contra Costa,2020,216,516
+Permethrin,Contra Costa,2021,178,710
+Permethrin,Contra Costa,2022,201,477
+Permethrin,Contra Costa,2023,183,661
+Permethrin,Contra Costa,2024,180,804
+Permethrin,Contra Costa,2025,185,383
+Permethrin,Del Norte,2020,78,175
+Permethrin,Del Norte,2021,32,44.6
+Permethrin,Del Norte,2022,50,45.6
+Permethrin,Del Norte,2024,37,50.2
+Permethrin,Del Norte,2025,27,54.6
+Permethrin,El Dorado,2020,130,1056
+Permethrin,El Dorado,2021,107,11238
+Permethrin,El Dorado,2022,145,8544
+Permethrin,El Dorado,2023,120,8231
+Permethrin,El Dorado,2024,157,10488
+Permethrin,El Dorado,2025,126,10694
+Permethrin,Fresno,2020,1139,12832
+Permethrin,Fresno,2021,1270,15610
+Permethrin,Fresno,2022,1094,11836
+Permethrin,Fresno,2023,1417,18449
+Permethrin,Fresno,2024,1675,16558
+Permethrin,Fresno,2025,1352,12906
+Permethrin,Glenn,2020,218,2358
+Permethrin,Glenn,2021,189,1808
+Permethrin,Glenn,2022,185,2161
+Permethrin,Glenn,2023,243,2311
+Permethrin,Glenn,2024,219,2062
+Permethrin,Glenn,2025,211,1947
+Permethrin,Humboldt,2020,21,23.4
+Permethrin,Humboldt,2021,15,4.7
+Permethrin,Humboldt,2022,13,6.7
+Permethrin,Humboldt,2023,17,17.8
+Permethrin,Humboldt,2024,22,10.4
+Permethrin,Humboldt,2025,17,1.8
+Permethrin,Imperial,2020,2770,17248
+Permethrin,Imperial,2021,2310,13940
+Permethrin,Imperial,2022,1456,9250
+Permethrin,Imperial,2023,2026,11294
+Permethrin,Imperial,2024,1512,11095
+Permethrin,Imperial,2025,1383,10088
+Permethrin,Inyo,2020,10,24.2
+Permethrin,Inyo,2021,10,25.7
+Permethrin,Inyo,2022,6,6.9
+Permethrin,Inyo,2023,6,10.2
+Permethrin,Inyo,2024,4,2.1
+Permethrin,Inyo,2025,13,5.3
+Permethrin,Kern,2020,374,4405
+Permethrin,Kern,2021,363,5259
+Permethrin,Kern,2022,350,3953
+Permethrin,Kern,2023,416,5462
+Permethrin,Kern,2024,339,4595
+Permethrin,Kern,2025,240,2508
+Permethrin,Kings,2020,341,2797
+Permethrin,Kings,2021,339,3637
+Permethrin,Kings,2022,254,2593
+Permethrin,Kings,2023,368,6157
+Permethrin,Kings,2024,385,5418
+Permethrin,Kings,2025,310,3507
+Permethrin,Lake,2020,36,143
+Permethrin,Lake,2021,30,136
+Permethrin,Lake,2022,27,57.9
+Permethrin,Lake,2023,28,253
+Permethrin,Lake,2024,26,130
+Permethrin,Lake,2025,31,40.6
+Permethrin,Lassen,2020,23,360
+Permethrin,Lassen,2021,28,40.4
+Permethrin,Lassen,2022,28,12.8
+Permethrin,Lassen,2023,20,25.8
+Permethrin,Lassen,2024,34,26.4
+Permethrin,Lassen,2025,29,14.9
+Permethrin,Los Angeles,2020,1905,5431
+Permethrin,Los Angeles,2021,1782,4691
+Permethrin,Los Angeles,2022,1681,4389
+Permethrin,Los Angeles,2023,1560,4569
+Permethrin,Los Angeles,2024,1511,4254
+Permethrin,Los Angeles,2025,1548,3121
+Permethrin,Madera,2020,419,4965
+Permethrin,Madera,2021,387,3172
+Permethrin,Madera,2022,351,3347
+Permethrin,Madera,2023,317,4353
+Permethrin,Madera,2024,397,6222
+Permethrin,Madera,2025,318,3153
+Permethrin,Marin,2020,143,172
+Permethrin,Marin,2021,144,132
+Permethrin,Marin,2022,160,174
+Permethrin,Marin,2023,130,180
+Permethrin,Marin,2024,148,283
+Permethrin,Marin,2025,202,329
+Permethrin,Mariposa,2020,22,9.3
+Permethrin,Mariposa,2021,22,16.6
+Permethrin,Mariposa,2022,35,27.3
+Permethrin,Mariposa,2023,39,21.4
+Permethrin,Mariposa,2024,56,25.3
+Permethrin,Mariposa,2025,66,23.9
+Permethrin,Mendocino,2020,20,4.6
+Permethrin,Mendocino,2021,24,11.3
+Permethrin,Mendocino,2022,21,29.0
+Permethrin,Mendocino,2023,24,68.9
+Permethrin,Mendocino,2024,25,53.6
+Permethrin,Mendocino,2025,18,83.3
+Permethrin,Merced,2020,267,2285
+Permethrin,Merced,2021,288,1936
+Permethrin,Merced,2022,302,2940
+Permethrin,Merced,2023,244,2413
+Permethrin,Merced,2024,312,3926
+Permethrin,Merced,2025,295,3991
+Permethrin,Modoc,2020,6,108
+Permethrin,Modoc,2021,6,89.0
+Permethrin,Modoc,2022,8,35.6
+Permethrin,Modoc,2023,9,149
+Permethrin,Modoc,2024,6,33.2
+Permethrin,Modoc,2025,9,17.6
+Permethrin,Mono,2020,3,0.2
+Permethrin,Mono,2021,1,0.1
+Permethrin,Mono,2024,3,1.1
+Permethrin,Monterey,2020,21478,28100
+Permethrin,Monterey,2021,20292,27086
+Permethrin,Monterey,2022,21310,27491
+Permethrin,Monterey,2023,18670,22569
+Permethrin,Monterey,2024,22828,28499
+Permethrin,Monterey,2025,20439,25824
+Permethrin,Napa,2020,77,102
+Permethrin,Napa,2021,76,62.8
+Permethrin,Napa,2022,75,40.8
+Permethrin,Napa,2023,58,105
+Permethrin,Napa,2024,92,165
+Permethrin,Napa,2025,89,148
+Permethrin,Nevada,2020,58,280
+Permethrin,Nevada,2021,65,173
+Permethrin,Nevada,2022,65,116
+Permethrin,Nevada,2023,78,112
+Permethrin,Nevada,2024,82,140
+Permethrin,Nevada,2025,67,184
+Permethrin,Orange,2020,676,1973
+Permethrin,Orange,2021,574,3860
+Permethrin,Orange,2022,573,2834
+Permethrin,Orange,2023,539,2716
+Permethrin,Orange,2024,543,3376
+Permethrin,Orange,2025,533,1401
+Permethrin,Placer,2020,214,1411
+Permethrin,Placer,2021,190,22655
+Permethrin,Placer,2022,235,22532
+Permethrin,Placer,2023,234,22738
+Permethrin,Placer,2024,251,23859
+Permethrin,Placer,2025,181,23399
+Permethrin,Plumas,2020,16,63.6
+Permethrin,Plumas,2021,33,80.8
+Permethrin,Plumas,2022,27,64.1
+Permethrin,Plumas,2023,27,83.1
+Permethrin,Plumas,2024,32,219
+Permethrin,Riverside,2020,1242,9717
+Permethrin,Riverside,2021,992,6280
+Permethrin,Riverside,2022,992,2822
+Permethrin,Riverside,2023,697,1664
+Permethrin,Riverside,2024,721,1564
+Permethrin,Riverside,2025,732,1248
+Permethrin,Sacramento,2020,418,3045
+Permethrin,Sacramento,2021,428,29832
+Permethrin,Sacramento,2022,426,1425
+Permethrin,Sacramento,2023,444,25958
+Permethrin,Sacramento,2024,416,37605
+Permethrin,Sacramento,2025,382,32817
+Permethrin,San Benito,2020,1746,2263
+Permethrin,San Benito,2021,1542,1913
+Permethrin,San Benito,2022,1243,1676
+Permethrin,San Benito,2023,985,1529
+Permethrin,San Benito,2024,936,1364
+Permethrin,San Benito,2025,885,1329
+Permethrin,San Bernardino,2020,500,1188
+Permethrin,San Bernardino,2021,511,928
+Permethrin,San Bernardino,2022,481,719
+Permethrin,San Bernardino,2023,471,508
+Permethrin,San Bernardino,2024,442,525
+Permethrin,San Bernardino,2025,400,552
+Permethrin,San Diego,2020,1182,1871
+Permethrin,San Diego,2021,1168,4315
+Permethrin,San Diego,2022,1123,11934
+Permethrin,San Diego,2023,969,2000
+Permethrin,San Diego,2024,899,1548
+Permethrin,San Diego,2025,969,1308
+Permethrin,San Francisco,2020,59,23.7
+Permethrin,San Francisco,2021,73,24.6
+Permethrin,San Francisco,2022,79,28.7
+Permethrin,San Francisco,2023,68,24.5
+Permethrin,San Francisco,2024,65,48.0
+Permethrin,San Francisco,2025,74,71.0
+Permethrin,San Joaquin,2020,379,2345
+Permethrin,San Joaquin,2021,564,4345
+Permethrin,San Joaquin,2022,474,4800
+Permethrin,San Joaquin,2023,413,4678
+Permethrin,San Joaquin,2024,424,4048
+Permethrin,San Joaquin,2025,506,4504
+Permethrin,San Luis Obispo,2020,1292,2462
+Permethrin,San Luis Obispo,2021,1269,2374
+Permethrin,San Luis Obispo,2022,1667,2998
+Permethrin,San Luis Obispo,2023,1873,2930
+Permethrin,San Luis Obispo,2024,1662,3037
+Permethrin,San Luis Obispo,2025,1422,2906
+Permethrin,San Mateo,2020,191,679
+Permethrin,San Mateo,2021,156,229
+Permethrin,San Mateo,2022,144,75.7
+Permethrin,San Mateo,2023,149,756
+Permethrin,San Mateo,2024,180,778
+Permethrin,San Mateo,2025,208,419
+Permethrin,Santa Barbara,2020,4609,7479
+Permethrin,Santa Barbara,2021,4207,7186
+Permethrin,Santa Barbara,2022,5070,8131
+Permethrin,Santa Barbara,2023,4837,8224
+Permethrin,Santa Barbara,2024,4933,9122
+Permethrin,Santa Barbara,2025,4442,7615
+Permethrin,Santa Clara,2020,1297,1239
+Permethrin,Santa Clara,2021,1136,2483
+Permethrin,Santa Clara,2022,1232,1695
+Permethrin,Santa Clara,2023,1149,1768
+Permethrin,Santa Clara,2024,799,1747
+Permethrin,Santa Clara,2025,779,1370
+Permethrin,Santa Cruz,2020,830,1217
+Permethrin,Santa Cruz,2021,759,1025
+Permethrin,Santa Cruz,2022,545,742
+Permethrin,Santa Cruz,2023,627,1149
+Permethrin,Santa Cruz,2024,779,1619
+Permethrin,Santa Cruz,2025,513,2840
+Permethrin,Shasta,2020,92,1114
+Permethrin,Shasta,2021,82,589
+Permethrin,Shasta,2022,79,717
+Permethrin,Shasta,2023,76,893
+Permethrin,Shasta,2024,86,1485
+Permethrin,Shasta,2025,107,1051
+Permethrin,Sierra,2020,18,29.3
+Permethrin,Sierra,2021,27,7.6
+Permethrin,Sierra,2022,33,2.5
+Permethrin,Sierra,2023,37,36.7
+Permethrin,Sierra,2024,23,2.3
+Permethrin,Sierra,2025,22,25.7
+Permethrin,Siskiyou,2020,7,7.7
+Permethrin,Siskiyou,2021,8,3.7
+Permethrin,Siskiyou,2022,11,3.3
+Permethrin,Siskiyou,2023,13,18.6
+Permethrin,Siskiyou,2024,15,90.2
+Permethrin,Siskiyou,2025,8,61.5
+Permethrin,Solano,2020,165,600
+Permethrin,Solano,2021,136,329
+Permethrin,Solano,2022,107,305
+Permethrin,Solano,2023,90,136
+Permethrin,Solano,2024,114,824
+Permethrin,Solano,2025,106,824
+Permethrin,Sonoma,2020,143,243
+Permethrin,Sonoma,2021,142,216
+Permethrin,Sonoma,2022,154,395
+Permethrin,Sonoma,2023,146,582
+Permethrin,Sonoma,2024,159,1116
+Permethrin,Sonoma,2025,134,1211
+Permethrin,Stanislaus,2020,777,2835
+Permethrin,Stanislaus,2021,519,3534
+Permethrin,Stanislaus,2022,464,10333
+Permethrin,Stanislaus,2023,409,2936
+Permethrin,Stanislaus,2024,448,3136
+Permethrin,Stanislaus,2025,168,2184
+Permethrin,Sutter,2020,173,1136
+Permethrin,Sutter,2021,231,1160
+Permethrin,Sutter,2022,186,1514
+Permethrin,Sutter,2023,207,2751
+Permethrin,Sutter,2024,253,1591
+Permethrin,Sutter,2025,182,868
+Permethrin,Tehama,2020,154,1437
+Permethrin,Tehama,2021,169,1311
+Permethrin,Tehama,2022,172,1296
+Permethrin,Tehama,2023,165,1251
+Permethrin,Tehama,2024,198,1991
+Permethrin,Tehama,2025,174,1377
+Permethrin,Trinity,2020,6,0.5
+Permethrin,Trinity,2021,1,0.1
+Permethrin,Trinity,2022,8,0.5
+Permethrin,Trinity,2023,9,5.9
+Permethrin,Trinity,2024,10,8.4
+Permethrin,Trinity,2025,10,1.4
+Permethrin,Tulare,2020,663,7015
+Permethrin,Tulare,2021,643,8067
+Permethrin,Tulare,2022,546,5873
+Permethrin,Tulare,2023,640,7399
+Permethrin,Tulare,2024,597,7714
+Permethrin,Tulare,2025,567,7094
+Permethrin,Tuolumne,2020,72,232
+Permethrin,Tuolumne,2021,67,182
+Permethrin,Tuolumne,2022,67,219
+Permethrin,Tuolumne,2023,69,246
+Permethrin,Tuolumne,2024,79,281
+Permethrin,Tuolumne,2025,80,321
+Permethrin,Ventura,2020,1859,3558
+Permethrin,Ventura,2021,1732,3623
+Permethrin,Ventura,2022,1618,3862
+Permethrin,Ventura,2023,1819,4691
+Permethrin,Ventura,2024,1718,4112
+Permethrin,Ventura,2025,1978,3924
+Permethrin,Yolo,2020,227,1202
+Permethrin,Yolo,2021,211,797
+Permethrin,Yolo,2022,192,652
+Permethrin,Yolo,2023,218,976
+Permethrin,Yolo,2024,242,1629
+Permethrin,Yolo,2025,189,1436
+Permethrin,Yuba,2020,132,671
+Permethrin,Yuba,2021,167,356
+Permethrin,Yuba,2022,148,477
+Permethrin,Yuba,2023,174,1012
+Permethrin,Yuba,2024,150,492
+Permethrin,Yuba,2025,132,514

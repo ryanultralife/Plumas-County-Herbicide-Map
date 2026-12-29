@@ -97,6 +97,13 @@ test('crawlers stay on / even when geo points at another state', async () => {
     'facebookexternalhit/1.1',
     'LinkedInBot/1.0',
     'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+    'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot',
+    'Claude-User (claude-code/2.0; +https://support.anthropic.com/)',
+    'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user)',
+    'Mozilla/5.0 (compatible; MistralAI-User/1.0)',
+    'Mozilla/5.0 (Linux; Android 6.0.1) Chrome/125 Mobile Safari/537.36 (compatible; GoogleOther)',
+    'Mozilla/5.0 (compatible; Google-InspectionTool/1.0;)',
+    'meta-externalfetcher/1.1',
   ];
   for (const ua of bots) {
     assert.equal(mod.isCrawler(ua), true, ua);
@@ -141,4 +148,13 @@ test('human geo redirect is a private 302, not a crawler response', async () => 
   assert.equal(res.status, 302);
   assert.equal(res.headers.get('location'), '/states/colorado/');
   assert.match(res.headers.get('cache-control'), /no-store/);
+});
+
+test('ordinary browsers are not mistaken for crawlers', () => {
+  for (const ua of [
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+    'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1',
+    'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/340.0 Mobile/15E148 Safari/604.1',
+    'Mozilla/5.0 (X11; Linux x64; rv:133.0) Gecko/20100101 Firefox/133.0',
+  ]) assert.equal(mod.isCrawler(ua), false, ua);
 });
