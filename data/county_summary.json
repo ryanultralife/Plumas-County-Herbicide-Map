@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-28",
  "about": "County-level summary for the map's county layer. Per county: rows in the site database (2020-2026) split into rows with a map point and rows without one, by source, with amounts in the unit each source reports; records received but not loaded; operator-name coverage; and records requests that name the county. Amounts are never converted between units. Built by build/gen_county_summary.py.",
- "db_rows_total": 24310519,
+ "db_rows_total": 24365468,
  "request_status_legend": {
   "drafted": "letter written, not yet sent",
   "sent": "request delivered to the agency, no substantive reply yet",
@@ -198,9 +198,9 @@
    "pur2025_note": "PUR 2025 rows for this county were left out of the statewide extract because county data is used instead."
   },
   "Alpine": {
-   "rows": 2121,
+   "rows": 2412,
    "mapped": 69,
-   "unmapped": 2052,
+   "unmapped": 2343,
    "sources": [
     {
      "id": "pur",
@@ -221,6 +221,25 @@
       }
      ],
      "acres": 1803.7
+    },
+    {
+     "id": "cpra-alpine-ag",
+     "label": "Alpine County monthly summary use reports from the El Dorado County Agricultural Commissioner (CPRA)",
+     "status": "loaded",
+     "rows": 291,
+     "mapped": 0,
+     "unmapped": 291,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-10-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 110.04,
+       "rows": 291
+      }
+     ]
     },
     {
      "id": "facts",
@@ -244,9 +263,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 49,
+    "apps": 72,
     "named": 45,
-    "pct": 91.8
+    "pct": 62.5
    },
    "region": "central-sierra",
    "requests": [
@@ -278,7 +297,7 @@
      "id": "eldorado-ag-pur-2024",
      "agency": "El Dorado County Agricultural Commissioner",
      "program": "Application-level pesticide use reports, 2024-present",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "caltrans-d10-sj-merced-foothills",
@@ -290,9 +309,9 @@
    "held_rows": 0
   },
   "Amador": {
-   "rows": 39735,
+   "rows": 39743,
    "mapped": 23116,
-   "unmapped": 16619,
+   "unmapped": 16627,
    "sources": [
     {
      "id": "pur",
@@ -332,6 +351,25 @@
        "rows": 62
       }
      ]
+    },
+    {
+     "id": "cpra-amador-pw",
+     "label": "Amador County Transportation and Public Works pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 8,
+     "mapped": 0,
+     "unmapped": 8,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-03-01",
+     "d1": "2026-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1024.13,
+       "rows": 8
+      }
+     ]
     }
    ],
    "held": [],
@@ -364,9 +402,9 @@
    "held_rows": 0
   },
   "Butte": {
-   "rows": 312451,
+   "rows": 312467,
    "mapped": 262818,
-   "unmapped": 49633,
+   "unmapped": 49649,
    "sources": [
     {
      "id": "pur",
@@ -426,6 +464,44 @@
        "rows": 91
       }
      ]
+    },
+    {
+     "id": "cpra-butte-pw",
+     "label": "Butte County Public Works pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 9,
+     "mapped": 0,
+     "unmapped": 9,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-07-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1483.93,
+       "rows": 9
+      }
+     ]
+    },
+    {
+     "id": "cpra-paradise-pw",
+     "label": "Town of Paradise pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 7,
+     "mapped": 0,
+     "unmapped": 7,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-03-01",
+     "d1": "2026-11-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1010.91,
+       "rows": 7
+      }
+     ]
     }
    ],
    "held": [],
@@ -458,7 +534,7 @@
      "id": "paradise-roadside",
      "agency": "Town of Paradise",
      "program": "Roadside Vegetation Management Program herbicide application records on town rights-of-way, 2020-present",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "caltrans-d3-valley-sierra",
@@ -538,7 +614,7 @@
      "id": "calaveras-pw-roadside",
      "agency": "Calaveras County Department of Public Works",
      "program": "Roadside weed spraying (herbicide) records for county roads, 2020-present",
-     "status": "sent"
+     "status": "delivered"
     },
     {
      "id": "ccwd-herbicide",
@@ -550,9 +626,9 @@
    "held_rows": 0
   },
   "Colusa": {
-   "rows": 259762,
-   "mapped": 245411,
-   "unmapped": 14351,
+   "rows": 262511,
+   "mapped": 245711,
+   "unmapped": 16800,
    "sources": [
     {
      "id": "pur",
@@ -573,6 +649,26 @@
       }
      ],
      "acres": 14386428.2
+    },
+    {
+     "id": "cpra-colusa-ag",
+     "label": "Colusa County Department of Agriculture use reports (CPRA)",
+     "status": "loaded",
+     "rows": 2749,
+     "mapped": 300,
+     "unmapped": 2449,
+     "y0": 2021,
+     "y1": 2026,
+     "d0": "2021-05-01",
+     "d1": "2026-11-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 177189.41,
+       "rows": 2749
+      }
+     ],
+     "acres": 2204.0
     },
     {
      "id": "cpra-caltrans-d3",
@@ -597,9 +693,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 197754,
-    "named": 197461,
-    "pct": 99.9
+    "apps": 245713,
+    "named": 198562,
+    "pct": 80.8
    },
    "region": "sacramento-valley",
    "requests": [
@@ -613,7 +709,7 @@
      "id": "colusa-ag-sites",
      "agency": "Colusa County Department of Agriculture",
      "program": "Permit holder and operator names, permit sites with locations, restricted materials permits and notices of intent, 2020-present",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "gcid-canal-herbicide",
@@ -674,7 +770,7 @@
      "id": "cc-pw-flood-roadside",
      "agency": "Contra Costa County Public Works Department / Flood Control & Water Conservation District",
      "program": "Herbicide application records on county roads and Flood Control District channels, levees and basins, 2020-present",
-     "status": "acknowledged"
+     "status": "delivered"
     },
     {
      "id": "ebrpd-herbicide",
@@ -735,9 +831,9 @@
    "held_rows": 0
   },
   "El Dorado": {
-   "rows": 88351,
-   "mapped": 37081,
-   "unmapped": 51270,
+   "rows": 101388,
+   "mapped": 41075,
+   "unmapped": 60313,
    "sources": [
     {
      "id": "pur",
@@ -758,6 +854,26 @@
       }
      ],
      "acres": 446911.1
+    },
+    {
+     "id": "cpra-el-dorado-ag",
+     "label": "El Dorado County Agricultural Commissioner use reports (CPRA)",
+     "status": "loaded",
+     "rows": 13037,
+     "mapped": 3994,
+     "unmapped": 9043,
+     "y0": 2024,
+     "y1": 2026,
+     "d0": "2024-02-01",
+     "d1": "2026-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 169814.73,
+       "rows": 13037
+      }
+     ],
+     "acres": 75436.5
     },
     {
      "id": "facts",
@@ -801,9 +917,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 32627,
-    "named": 31598,
-    "pct": 96.8
+    "apps": 41742,
+    "named": 35849,
+    "pct": 85.9
    },
    "region": "central-sierra",
    "requests": [
@@ -853,13 +969,13 @@
      "id": "eldorado-ag-pur-2024",
      "agency": "El Dorado County Agricultural Commissioner",
      "program": "Application-level pesticide use reports, 2024-present",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "eldorado-dot-roadside",
      "agency": "El Dorado County Department of Transportation",
      "program": "Roadside herbicide application records, 2020-present",
-     "status": "awaiting_us"
+     "status": "delivered"
     },
     {
      "id": "caltrans-d3",
@@ -999,9 +1115,9 @@
    "held_rows": 63
   },
   "Glenn": {
-   "rows": 266058,
+   "rows": 266078,
    "mapped": 250620,
-   "unmapped": 15438,
+   "unmapped": 15458,
    "sources": [
     {
      "id": "pur",
@@ -1042,6 +1158,25 @@
       }
      ],
      "acres": 4586.0
+    },
+    {
+     "id": "cpra-glenn-pw",
+     "label": "Glenn County Public Works Agency pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 20,
+     "mapped": 0,
+     "unmapped": 20,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-11-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1730.8,
+       "rows": 20
+      }
+     ]
     }
    ],
    "held": [],
@@ -1074,7 +1209,7 @@
      "id": "glenn-pw-roadside",
      "agency": "Glenn County Public Works Agency",
      "program": "Roadside herbicide application records on county roads (Vegetative Environmental Management program), 2020-present",
-     "status": "acknowledged"
+     "status": "ingested"
     }
    ],
    "held_rows": 0
@@ -1199,7 +1334,7 @@
      "id": "iid-herbicide",
      "agency": "Imperial Irrigation District",
      "program": "Herbicide application records for district canals, drains, and water and power rights-of-way, 2020-present",
-     "status": "acknowledged"
+     "status": "delivered"
     }
    ],
    "held_rows": 684
@@ -1371,9 +1506,9 @@
    "held_rows": 0
   },
   "Kings": {
-   "rows": 509852,
+   "rows": 509879,
    "mapped": 469698,
-   "unmapped": 40154,
+   "unmapped": 40181,
    "sources": [
     {
      "id": "pur",
@@ -1394,6 +1529,25 @@
       }
      ],
      "acres": 38519632.0
+    },
+    {
+     "id": "cpra-kings-pw",
+     "label": "Kings County Public Works pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 27,
+     "mapped": 0,
+     "unmapped": 27,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-10-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 335.74,
+       "rows": 27
+      }
+     ]
     }
    ],
    "held": [],
@@ -1825,9 +1979,9 @@
    "held_rows": 0
   },
   "Mariposa": {
-   "rows": 9818,
+   "rows": 9834,
    "mapped": 1160,
-   "unmapped": 8658,
+   "unmapped": 8674,
    "sources": [
     {
      "id": "pur",
@@ -1848,6 +2002,25 @@
       }
      ],
      "acres": 11723.4
+    },
+    {
+     "id": "cpra-mariposa-pw",
+     "label": "Mariposa County Department of Public Works pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 16,
+     "mapped": 0,
+     "unmapped": 16,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-01-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 985.97,
+       "rows": 16
+      }
+     ]
     },
     {
      "id": "facts",
@@ -2280,9 +2453,9 @@
    "held_rows": 0
   },
   "Nevada": {
-   "rows": 25296,
-   "mapped": 4395,
-   "unmapped": 20901,
+   "rows": 29731,
+   "mapped": 4828,
+   "unmapped": 24903,
    "sources": [
     {
      "id": "pur",
@@ -2303,6 +2476,26 @@
       }
      ],
      "acres": 64822.9
+    },
+    {
+     "id": "cpra-nevada-ag",
+     "label": "Nevada County Agricultural Commissioner use reports (CPRA)",
+     "status": "loaded",
+     "rows": 4435,
+     "mapped": 433,
+     "unmapped": 4002,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 60287.04,
+       "rows": 4435
+      }
+     ],
+     "acres": 12541.4
     },
     {
      "id": "cpra-caltrans-d3",
@@ -2346,9 +2539,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 3186,
-    "named": 3162,
-    "pct": 99.2
+    "apps": 4830,
+    "named": 4132,
+    "pct": 85.5
    },
    "region": "central-sierra",
    "requests": [
@@ -2386,7 +2579,7 @@
      "id": "nevada-ag-pur-2024",
      "agency": "Nevada County Agricultural Commissioner",
      "program": "Application-level pesticide use reports, 2024-present",
-     "status": "acknowledged"
+     "status": "ingested"
     },
     {
      "id": "caltrans-d3",
@@ -2511,7 +2704,7 @@
      "id": "oc-public-works-herbicide",
      "agency": "OC Public Works (Orange County Flood Control District channels and county roads)",
      "program": "Herbicide application records for flood control channels and county-maintained roads, 2020-present",
-     "status": "sent"
+     "status": "delivered"
     },
     {
      "id": "caltrans-d12",
@@ -2541,9 +2734,9 @@
    "held_rows": 80
   },
   "Placer": {
-   "rows": 116137,
+   "rows": 131966,
    "mapped": 29181,
-   "unmapped": 86956,
+   "unmapped": 102785,
    "sources": [
     {
      "id": "pur",
@@ -2564,6 +2757,26 @@
       }
      ],
      "acres": 966157.2
+    },
+    {
+     "id": "cpra-placer-ag",
+     "label": "Placer County Agricultural Commissioner use reports (CPRA)",
+     "status": "loaded",
+     "rows": 15829,
+     "mapped": 0,
+     "unmapped": 15829,
+     "y0": 2024,
+     "y1": 2026,
+     "d0": "2024-01-01",
+     "d1": "2026-11-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 198165.11,
+       "rows": 15829
+      }
+     ],
+     "acres": 8728.4
     },
     {
      "id": "cpra-caltrans-d3",
@@ -2607,9 +2820,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 24186,
-    "named": 23630,
-    "pct": 97.7
+    "apps": 29461,
+    "named": 24444,
+    "pct": 83.0
    },
    "region": "central-sierra",
    "requests": [
@@ -2659,7 +2872,7 @@
      "id": "placer-ag-pur-2024",
      "agency": "Placer County Agricultural Commissioner",
      "program": "Application-level pesticide use reports, 2024-present",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "ntpud-source-water",
@@ -2868,9 +3081,9 @@
    "pur2025_note": "PUR 2025 rows for this county were left out of the statewide extract because county data is used instead."
   },
   "Riverside": {
-   "rows": 851370,
+   "rows": 851387,
    "mapped": 550012,
-   "unmapped": 301358,
+   "unmapped": 301375,
    "sources": [
     {
      "id": "pur",
@@ -2908,6 +3121,25 @@
        "unit": "acres",
        "amount": 93.2,
        "rows": 22
+      }
+     ]
+    },
+    {
+     "id": "cpra-rcfcwcd",
+     "label": "Riverside County Flood Control and Water Conservation District pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 17,
+     "mapped": 0,
+     "unmapped": 17,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-06-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 4698.27,
+       "rows": 17
       }
      ]
     }
@@ -2973,9 +3205,9 @@
    "held_rows": 16
   },
   "Sacramento": {
-   "rows": 389815,
+   "rows": 389914,
    "mapped": 229754,
-   "unmapped": 160061,
+   "unmapped": 160160,
    "sources": [
     {
      "id": "pur",
@@ -3016,32 +3248,48 @@
       }
      ],
      "acres": 10995.6
+    },
+    {
+     "id": "cpra-sac-dot",
+     "label": "Sacramento County Department of Transportation pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 60,
+     "mapped": 0,
+     "unmapped": 60,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-11-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 4888.04,
+       "rows": 60
+      }
+     ]
+    },
+    {
+     "id": "cpra-sac-dwr",
+     "label": "Sacramento County Department of Water Resources pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 39,
+     "mapped": 0,
+     "unmapped": 39,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-09-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 534.33,
+       "rows": 39
+      }
+     ],
+     "acres": 126.4
     }
    ],
    "held": [
-    {
-     "id": "sacramento-dot-2026",
-     "label": "Sacramento County Department of Transportation monthly summaries, 2026",
-     "status": "received, not loaded",
-     "rows": 61,
-     "m0": "2026-01",
-     "m1": "2026-11",
-     "amounts": [
-      {
-       "unit": "gallon product",
-       "amount": 1530.32,
-       "rows": 45
-      },
-      {
-       "unit": "ounce product",
-       "amount": 2395.0,
-       "rows": 16
-      }
-     ],
-     "applications": 1151,
-     "note": "Monthly summary lines for January-November 2026, not yet in any CDPR release. No site, road or coordinate, so county level only. The county reports product quantity, not pounds of active ingredient.",
-     "files": "data/incoming/2026-12/sacramento-dot/"
-    },
     {
      "id": "sacramento-dot-2021-2025",
      "label": "Sacramento County Department of Transportation monthly summaries, 2021-2025",
@@ -3094,7 +3342,7 @@
      "id": "sac-dwr-drainage",
      "agency": "Sacramento County Department of Water Resources",
      "program": "Aquatic and terrestrial herbicide application records for county drainage channels, creeks and detention basins, 2020-present",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "smud-row-herbicide",
@@ -3115,12 +3363,12 @@
      "status": "acknowledged"
     }
    ],
-   "held_rows": 61
+   "held_rows": 0
   },
   "San Benito": {
-   "rows": 348270,
+   "rows": 348285,
    "mapped": 332130,
-   "unmapped": 16140,
+   "unmapped": 16155,
    "sources": [
     {
      "id": "pur",
@@ -3141,6 +3389,26 @@
       }
      ],
      "acres": 2712961.2
+    },
+    {
+     "id": "cpra-sbcwd",
+     "label": "San Benito County Water District contractor use reports (CPRA)",
+     "status": "loaded",
+     "rows": 15,
+     "mapped": 0,
+     "unmapped": 15,
+     "y0": 2025,
+     "y1": 2026,
+     "d0": "2025-07-30",
+     "d1": "2026-03-20",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 619.55,
+       "rows": 15
+      }
+     ],
+     "acres": 450.0
     }
    ],
    "held": [],
@@ -3155,7 +3423,7 @@
      "id": "san-benito",
      "agency": "San Benito County Agricultural Commissioner",
      "program": "Operator names",
-     "status": "acknowledged"
+     "status": "delivered"
     },
     {
      "id": "caltrans-d5",
@@ -3167,7 +3435,7 @@
      "id": "sbcwd-canal-herbicide",
      "agency": "San Benito County Water District",
      "program": "Herbicide and aquatic pesticide application records for district canals, reservoirs, recharge facilities and rights-of-way, 2020-present",
-     "status": "delivered"
+     "status": "ingested"
     }
    ],
    "held_rows": 0
@@ -3259,9 +3527,9 @@
    "held_rows": 0
   },
   "San Diego": {
-   "rows": 830742,
+   "rows": 830793,
    "mapped": 525071,
-   "unmapped": 305671,
+   "unmapped": 305722,
    "sources": [
     {
      "id": "pur",
@@ -3282,6 +3550,25 @@
       }
      ],
      "acres": 1737794.0
+    },
+    {
+     "id": "cpra-sd-dpw",
+     "label": "County of San Diego Department of Public Works (Roadside Vegetation Management Program) pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 51,
+     "mapped": 0,
+     "unmapped": 51,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-10-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 4327.97,
+       "rows": 51
+      }
+     ]
     },
     {
      "id": "facts",
@@ -3362,7 +3649,7 @@
      "id": "sd-dpw-roadside",
      "agency": "County of San Diego Department of Public Works (Roadside Vegetation Management Program)",
      "program": "Roadside herbicide application records on county-maintained roads, and the no-spray list, 2020-present",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "nctd-row-herbicide",
@@ -3447,9 +3734,9 @@
    "held_rows": 0
   },
   "San Joaquin": {
-   "rows": 1134530,
+   "rows": 1134545,
    "mapped": 1029474,
-   "unmapped": 105056,
+   "unmapped": 105071,
    "sources": [
     {
      "id": "pur",
@@ -3470,6 +3757,25 @@
       }
      ],
      "acres": 33759578.0
+    },
+    {
+     "id": "cpra-sj-pw",
+     "label": "San Joaquin County Department of Public Works pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 15,
+     "mapped": 0,
+     "unmapped": 15,
+     "y0": 2021,
+     "y1": 2026,
+     "d0": "2021-10-01",
+     "d1": "2026-03-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 0.0,
+       "rows": 15
+      }
+     ]
     }
    ],
    "held": [],
@@ -3490,7 +3796,7 @@
      "id": "sj-pw-roadside",
      "agency": "San Joaquin County Department of Public Works",
      "program": "Roadside, levee and channel herbicide application records, 2020-present",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "ssjid-canal-herbicide",
@@ -3508,7 +3814,7 @@
      "id": "oid-canal-herbicide",
      "agency": "Oakdale Irrigation District",
      "program": "Aquatic herbicide application records for district canals and laterals, 2020-present",
-     "status": "acknowledged"
+     "status": "delivered"
     }
    ],
    "held_rows": 0
@@ -3730,9 +4036,9 @@
    "held_rows": 0
   },
   "Santa Clara": {
-   "rows": 338213,
+   "rows": 338218,
    "mapped": 185510,
-   "unmapped": 152703,
+   "unmapped": 152708,
    "sources": [
     {
      "id": "pur",
@@ -3753,6 +4059,25 @@
       }
      ],
      "acres": 2105337.0
+    },
+    {
+     "id": "cpra-midpen",
+     "label": "Midpeninsula Regional Open Space District pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 5,
+     "mapped": 0,
+     "unmapped": 5,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-03-01",
+     "d1": "2026-10-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 33.35,
+       "rows": 5
+      }
+     ]
     }
    ],
    "held": [],
@@ -3821,9 +4146,9 @@
    "held_rows": 0
   },
   "Santa Cruz": {
-   "rows": 257561,
-   "mapped": 226283,
-   "unmapped": 31278,
+   "rows": 263196,
+   "mapped": 226563,
+   "unmapped": 36633,
    "sources": [
     {
      "id": "pur",
@@ -3844,13 +4169,33 @@
       }
      ],
      "acres": 1822979.9
+    },
+    {
+     "id": "cpra-santa-cruz-ag",
+     "label": "Santa Cruz County Agricultural Commissioner use reports (CPRA)",
+     "status": "loaded",
+     "rows": 5635,
+     "mapped": 280,
+     "unmapped": 5355,
+     "y0": 2022,
+     "y1": 2026,
+     "d0": "2022-07-01",
+     "d1": "2026-11-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 57250.74,
+       "rows": 5635
+      }
+     ],
+     "acres": 277.8
     }
    ],
    "held": [],
    "naming": {
-    "apps": 188929,
-    "named": 178223,
-    "pct": 94.3
+    "apps": 226563,
+    "named": 185651,
+    "pct": 81.9
    },
    "region": "bay-area",
    "requests": [
@@ -3864,7 +4209,7 @@
      "id": "santa-cruz-ag-sites",
      "agency": "Santa Cruz County Agricultural Commissioner",
      "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
-     "status": "acknowledged"
+     "status": "ingested"
     },
     {
      "id": "santa-cruz-pw-roadside",
@@ -3882,9 +4227,9 @@
    "held_rows": 0
   },
   "Shasta": {
-   "rows": 57517,
+   "rows": 57559,
    "mapped": 25628,
-   "unmapped": 31889,
+   "unmapped": 31931,
    "sources": [
     {
      "id": "pur",
@@ -3938,6 +4283,44 @@
      "d1": "2026-11-01",
      "amounts": [],
      "acres": 0.0
+    },
+    {
+     "id": "cpra-shasta-ag",
+     "label": "Shasta County Department of Agriculture monthly summaries (records request #26-2510)",
+     "status": "loaded",
+     "rows": 30,
+     "mapped": 0,
+     "unmapped": 30,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-09-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 56.19,
+       "rows": 30
+      }
+     ]
+    },
+    {
+     "id": "cpra-shasta-redding-spray",
+     "label": "Redding Spray Service monthly summaries for Shasta County Public Works (records request #26-2510)",
+     "status": "loaded",
+     "rows": 12,
+     "mapped": 0,
+     "unmapped": 12,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-06-01",
+     "d1": "2026-08-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 539.6,
+       "rows": 12
+      }
+     ]
     }
    ],
    "held": [],
@@ -4288,9 +4671,9 @@
    "held_rows": 0
   },
   "Stanislaus": {
-   "rows": 988096,
+   "rows": 988207,
    "mapped": 917996,
-   "unmapped": 70100,
+   "unmapped": 70211,
    "sources": [
     {
      "id": "pur",
@@ -4331,6 +4714,25 @@
       }
      ],
      "acres": 9948012.6
+    },
+    {
+     "id": "cpra-stanislaus-pw",
+     "label": "Stanislaus County Department of Public Works pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 111,
+     "mapped": 0,
+     "unmapped": 111,
+     "y0": 2025,
+     "y1": 2026,
+     "d0": "2025-01-01",
+     "d1": "2026-11-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 8637.73,
+       "rows": 111
+      }
+     ]
     }
    ],
    "held": [
@@ -4395,7 +4797,7 @@
      "id": "oid-canal-herbicide",
      "agency": "Oakdale Irrigation District",
      "program": "Aquatic herbicide application records for district canals and laterals, 2020-present",
-     "status": "acknowledged"
+     "status": "delivered"
     }
    ],
    "held_rows": 295,
@@ -4858,9 +5260,9 @@
    "held_rows": 0
   },
   "Yolo": {
-   "rows": 338168,
-   "mapped": 269353,
-   "unmapped": 68815,
+   "rows": 350434,
+   "mapped": 270266,
+   "unmapped": 80168,
    "sources": [
     {
      "id": "pur",
@@ -4883,6 +5285,26 @@
      "acres": 12565572.6
     },
     {
+     "id": "cpra-yolo-county-ag",
+     "label": "Yolo County Department of Agriculture use reports (CPRA)",
+     "status": "loaded",
+     "rows": 12231,
+     "mapped": 913,
+     "unmapped": 11318,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-02-01",
+     "d1": "2026-12-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 384237.82,
+       "rows": 12231
+      }
+     ],
+     "acres": 2286.7
+    },
+    {
      "id": "cpra-caltrans-d3",
      "label": "Caltrans District 3 roadside herbicide work orders (records request R056711)",
      "status": "loaded",
@@ -4901,12 +5323,31 @@
       }
      ],
      "acres": 8432.1
+    },
+    {
+     "id": "cpra-yolo-ag",
+     "label": "Yolo County Department of Agriculture roadside weed control use reports (CPRA)",
+     "status": "loaded",
+     "rows": 35,
+     "mapped": 0,
+     "unmapped": 35,
+     "y0": 2020,
+     "y1": 2022,
+     "d0": "2020-04-01",
+     "d1": "2022-06-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 3880.11,
+       "rows": 35
+      }
+     ]
     }
    ],
    "held": [],
    "naming": {
-    "apps": 269353,
-    "named": 262537,
+    "apps": 270266,
+    "named": 263450,
     "pct": 97.5
    },
    "region": "sacramento-valley",
@@ -4915,7 +5356,7 @@
      "id": "yolo-ag-sites",
      "agency": "Yolo County Department of Agriculture",
      "program": "Permit sites with locations, restricted materials permits and notices of intent, 2020-present",
-     "status": "sent"
+     "status": "ingested"
     },
     {
      "id": "yolo-ag-roadside",
@@ -4945,9 +5386,9 @@
    "held_rows": 0
   },
   "Yuba": {
-   "rows": 126496,
+   "rows": 126515,
    "mapped": 99076,
-   "unmapped": 27420,
+   "unmapped": 27439,
    "sources": [
     {
      "id": "pur",
@@ -5007,6 +5448,25 @@
        "rows": 84
       }
      ]
+    },
+    {
+     "id": "cpra-yuba-water",
+     "label": "Yuba Water Agency pesticide use reports (CPRA)",
+     "status": "loaded",
+     "rows": 19,
+     "mapped": 0,
+     "unmapped": 19,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-04-01",
+     "d1": "2026-11-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 727.48,
+       "rows": 19
+      }
+     ]
     }
    ],
    "held": [],
@@ -5021,7 +5481,7 @@
      "id": "yuba",
      "agency": "Yuba County Agricultural Commissioner",
      "program": "Operator names",
-     "status": "acknowledged"
+     "status": "delivered"
     },
     {
      "id": "caltrans-d3-valley-sierra",
@@ -5045,7 +5505,7 @@
      "id": "yuba-water-herbicide",
      "agency": "Yuba Water Agency",
      "program": "Herbicide application records on agency lands, reservoirs, levees and facilities, 2020-present",
-     "status": "delivered"
+     "status": "ingested"
     }
    ],
    "held_rows": 0

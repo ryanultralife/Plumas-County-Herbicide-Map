@@ -1,0 +1,107 @@
+{
+ "total": {
+  "inserted": 54217,
+  "mapped": 5920,
+  "unmapped": 48297,
+  "pre_2026": 622,
+  "adjuvant": 2541,
+  "ai_unknown": 15,
+  "lbs": 1047601.29
+ },
+ "files": {
+  "colusa-mspur": {
+   "inserted": 2749,
+   "unmapped": 2449,
+   "unmapped-countywide": 2449,
+   "pre_2026": 48,
+   "mapped": 300,
+   "approx-permit-site-section": 121,
+   "adjuvant": 181,
+   "low-permit-reference-section": 179,
+   "lbs": 177189.41
+  },
+  "alpine-mspur": {
+   "inserted": 291,
+   "unmapped": 291,
+   "unmapped-countywide": 291,
+   "adjuvant": 2,
+   "lbs": 110.04
+  },
+  "el-dorado-mspur": {
+   "inserted": 9043,
+   "unmapped": 9043,
+   "unmapped-countywide": 9043,
+   "pre_2026": 175,
+   "adjuvant": 261,
+   "lbs": 74379.18
+  },
+  "el-dorado-pur": {
+   "inserted": 3994,
+   "mapped": 3994,
+   "reported_section": 3994,
+   "adjuvant": 960,
+   "ai_unknown": 2,
+   "pre_2026": 1,
+   "lbs": 95435.55
+  },
+  "placer-mspur": {
+   "inserted": 15829,
+   "unmapped": 15829,
+   "unmapped-countywide": 15829,
+   "pre_2026": 123,
+   "ai_unknown": 7,
+   "adjuvant": 352,
+   "lbs": 198165.11
+  },
+  "yolo-mspur": {
+   "inserted": 12231,
+   "unmapped": 11318,
+   "unmapped-countywide": 11318,
+   "pre_2026": 235,
+   "adjuvant": 451,
+   "mapped": 913,
+   "approx-permit-site-section": 640,
+   "low-permit-reference-section": 273,
+   "ai_unknown": 2,
+   "lbs": 384237.83
+  },
+  "nevada-mspur": {
+   "inserted": 4002,
+   "unmapped": 4002,
+   "unmapped-countywide": 4002,
+   "ai_unknown": 4,
+   "adjuvant": 108,
+   "lbs": 31509.77
+  },
+  "nevada-pur": {
+   "inserted": 154,
+   "mapped": 154,
+   "reported_section": 154,
+   "adjuvant": 54,
+   "lbs": 27632.78
+  },
+  "nevada-prodag": {
+   "inserted": 279,
+   "mapped": 279,
+   "reported_section": 279,
+   "adjuvant": 48,
+   "lbs": 1144.49
+  },
+  "santa-cruz-mspur": {
+   "inserted": 5635,
+   "mapped": 280,
+   "approx-permit-site-section": 145,
+   "unmapped": 5355,
+   "unmapped-countywide": 5355,
+   "low-permit-reference-section": 135,
+   "adjuvant": 124,
+   "pre_2026": 40,
+   "lbs": 57250.74
+  },
+  "sbcwd-2025-notices": {
+   "inserted": 10,
+   "unmapped": 10,
+   "lbs": 546.4
+  }
+ }
+}

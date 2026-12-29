@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-28",
  "statewide": {
-  "apps": 20025014,
-  "named": 15858632,
+  "apps": 20030934,
+  "named": 15864845,
   "pct": 79.2,
   "public_counties": [
    "Colusa",
@@ -61,8 +61,8 @@
    "access": "request"
   },
   "Colusa": {
-   "apps": 245413,
-   "named": 198262,
+   "apps": 245713,
+   "named": 198562,
    "pct": 80.8,
    "region": "sacramento-valley",
    "access": "download"
@@ -82,9 +82,9 @@
    "access": "request"
   },
   "El Dorado": {
-   "apps": 37748,
-   "named": 31853,
-   "pct": 84.4,
+   "apps": 41742,
+   "named": 35849,
+   "pct": 85.9,
    "region": "central-sierra",
    "access": "request"
   },
@@ -179,7 +179,13 @@
    "region": "central-sierra",
    "access": "request"
   },
-  "Mendocino": {"apps": 59276, "named": 58563, "pct": 98.8, "region": "north-coast", "access": "request"},
+  "Mendocino": {
+   "apps": 59276,
+   "named": 58563,
+   "pct": 98.8,
+   "region": "north-coast",
+   "access": "request"
+  },
   "Merced": {
    "apps": 650303,
    "named": 553089,
@@ -216,9 +222,9 @@
    "access": "download"
   },
   "Nevada": {
-   "apps": 4397,
-   "named": 3699,
-   "pct": 84.1,
+   "apps": 4830,
+   "named": 4132,
+   "pct": 85.5,
    "region": "central-sierra",
    "access": "request"
   },
@@ -271,7 +277,13 @@
    "region": "southern-california",
    "access": "request"
   },
-  "San Diego": {"apps": 525171, "named": 432832, "pct": 82.4, "region": "southern-california", "access": "download"},
+  "San Diego": {
+   "apps": 525171,
+   "named": 432832,
+   "pct": 82.4,
+   "region": "southern-california",
+   "access": "download"
+  },
   "San Francisco": {
    "apps": 5709,
    "named": 11,
@@ -315,9 +327,9 @@
    "access": "request"
   },
   "Santa Cruz": {
-   "apps": 226283,
-   "named": 185080,
-   "pct": 81.8,
+   "apps": 226563,
+   "named": 185651,
+   "pct": 81.9,
    "region": "bay-area",
    "access": "download"
   },
@@ -406,8 +418,8 @@
    "access": "request"
   },
   "Yolo": {
-   "apps": 269353,
-   "named": 262537,
+   "apps": 270266,
+   "named": 263450,
    "pct": 97.5,
    "region": "sacramento-valley",
    "access": "download"
