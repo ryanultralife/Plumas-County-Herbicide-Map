@@ -39,7 +39,7 @@
     var media = row[5] ? ' <span style="color:#666">(' + esc(mediaLabel(row[5])) + ')</span>' : '';
     var shown;
     if (status === 'non_detect') shown = '<b>not detected</b>';
-    else if (status === 'estimated_detect') shown = '<b>detected below the reporting limit</b>' + (present(value) ? ' ' + esc(value) + unit : '');
+    else if (status === 'estimated_detect') shown = '<b>detected below the reporting limit</b>' + (present(value) ? ' ' + esc(value) + unit : ', no amount given');
     else if (status === 'estimated') shown = '<b>detected, estimated value</b>' + (present(value) ? ' ' + esc(value) + unit : '');
     else if (status === 'reported_zero') shown = '<b>reported as 0</b>' + unit;
     else if (status === 'detect') {
@@ -48,12 +48,20 @@
       else shown = '<b>detected</b>' + (present(value) ? ' ' + esc(value) + unit : '');
     }
     else shown = '<b>not reported</b>';
-    return analyte + (date ? ' (' + esc(date) + ')' : '') + ': ' + shown + media;
+    var count = +row[6] || 0;
+    var stands = count ? ' <span style="color:#666">[represents ' + count.toLocaleString() + ' result' + (count === 1 ? '' : 's') + ']</span>' : '';
+    return analyte + (date ? ' (' + esc(date) + ')' : '') + ': ' + shown + media + stands;
   }
 
   function mediaLabel(media) {
     var key = String(media || '').toLowerCase();
     if (key === 'sediment') return 'sediment sample';
+    if (key === 'runoff') return 'runoff sample';
+    if (key === 'untreated well water') return 'untreated well water';
+    if (key === 'untreated spring water') return 'untreated spring water';
+    if (key === 'untreated source water') return 'untreated source water';
+    if (key === 'monitoring site water') return 'monitoring site water';
+    if (key === 'water system sample') return 'water system sample (treatment not stated)';
     if (key === 'tissue') return 'tissue sample';
     if (key === 'rainwater') return 'rainwater';
     if (key === 'spring water') return 'spring water';
@@ -91,6 +99,7 @@
     if (media.length) {
       html += '<br><span style="color:#666">Sampled: ' + media.map(esc).join(', ') + '.</span>';
     }
+    if (present(p.summary_note)) html += '<div style="margin-top:6px">' + esc(p.location_note) + ' ' + esc(p.summary_note) + '</div>';
     html += '<br><br>';
     if (detects.length) {
       html += '<b>Detected:</b><ul style="margin:4px 0 0 16px;padding:0;max-height:160px;overflow:auto">';
@@ -112,7 +121,7 @@
     }
     if (nondetects.length) {
       html += '<div style="margin-top:8px"><b>Not detected:</b> ' + nondetects.length.toLocaleString() + ' result' + (nondetects.length === 1 ? '' : 's') + '. A non-detect is not a zero.</div>';
-      if (results.length <= 40) {
+      if (results.length <= 40 || present(p.summary_note)) {
         html += '<ul style="margin:4px 0 0 16px;padding:0;max-height:140px;overflow:auto">';
         nondetects.forEach(function (r) { html += '<li>' + resultLine(r) + '</li>'; });
         html += '</ul>';
@@ -132,9 +141,32 @@
         }
       }
     }
-    if (present(p.location_note)) html += '<div style="margin-top:8px;color:#666">' + esc(p.location_note) + '</div>';
+    if (present(p.location_note) && !present(p.summary_note)) html += '<div style="margin-top:8px;color:#666">' + esc(p.location_note) + '</div>';
+    html += aboutHtml(p.state);
     html += '<div style="margin-top:8px;font-size:11px;color:#666">Units as reported. These are water test results, not spray records, and they are not counted in the map&rsquo;s application totals.</div></div>';
     return html;
+  }
+
+  function aboutHtml(state) {
+    var data = state ? caches[dataUrl(state)] : null;
+    var meta = (data && data.metadata) || {};
+    if (!meta.coverage && !meta.attribution) return '';
+    return '<div style="margin-top:8px;font-size:11px;color:#666">' +
+      [meta.coverage, meta.attribution].filter(present).map(esc).join(' ') + '</div>';
+  }
+
+  function unpack(data) {
+    var tables = data && data.metadata && data.metadata.result_tables;
+    if (!tables || !data.features) return data;
+    var cols = Object.keys(tables).map(function (k) { return [+k, tables[k]]; });
+    data.features.forEach(function (f) {
+      var rows = (f.properties && f.properties.results) || [];
+      for (var i = 0; i < rows.length; i++) {
+        for (var j = 0; j < cols.length; j++) rows[i][cols[j][0]] = cols[j][1][rows[i][cols[j][0]]];
+      }
+    });
+    delete data.metadata.result_tables;
+    return data;
   }
 
   function popupHtml(featureOrGroup) {
@@ -198,7 +230,15 @@
     return (Math.round(c[1] / step) * step).toFixed(3) + ',' + (Math.round(c[0] / step) * step).toFixed(3);
   }
 
-  function clusterStep(zoom) {
+  function clusterStep(zoom, count) {
+    // Dense layers group more widely so the map stays responsive.
+    if (count > 600) {
+      if (zoom <= 7) return 0.3;
+      if (zoom <= 9) return 0.08;
+      if (zoom <= 10) return 0.03;
+      if (zoom <= 11) return 0.012;
+      return 0;
+    }
     if (zoom <= 7) return 0.12;
     if (zoom <= 9) return 0.035;
     return 0;
@@ -225,7 +265,7 @@
     if (caches[url]) return Promise.resolve(caches[url]);
     return fetch(url, { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error('water_tests ' + r.status); return r.json(); })
-      .then(function (j) { caches[url] = j; return j; });
+      .then(function (j) { caches[url] = unpack(j); return j; });
   }
 
   function popupOpts() {
@@ -248,7 +288,7 @@
     stale.forEach(function (layer) { group.removeLayer(layer); });
     var zoom = map ? map.getZoom() : 10;
     var bounds = map ? map.getBounds().pad(0.35) : null;
-    var groups = groupFeatures(data.features, clusterStep(zoom));
+    var groups = groupFeatures(data.features, clusterStep(zoom, data.features.length));
     groups.forEach(function (g) {
       if (bounds && !bounds.contains([g.lat, g.lon])) return;
       var title = g.features.length > 1
@@ -312,6 +352,7 @@
     LAYER_LABEL: LAYER_LABEL,
     dataUrl: dataUrl,
     load: load,
+    unpack: unpack,
     fill: fill,
     popupHtml: popupHtml,
     swatch: swatch,

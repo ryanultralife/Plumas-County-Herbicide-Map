@@ -1,0 +1,263 @@
+{
+ "rows": 61898,
+ "surface_from": "2020-01-01",
+ "drinking_from": "2025-01-01",
+ "drinking_analytes": [
+  "2,4,5-T",
+  "2,4,5-TP",
+  "2,4-D",
+  "2,4-DB",
+  "Acetochlor",
+  "Acifluorfen",
+  "Alachlor",
+  "Atraton",
+  "Atrazine",
+  "Bentazon",
+  "Bromacil",
+  "Butachlor",
+  "Chlorpropham",
+  "Cyanazine",
+  "DBCP",
+  "DCPA",
+  "DCPA mono/di-acid degradates",
+  "Dalapon",
+  "Dicamba",
+  "Dichlorprop",
+  "Dinoseb",
+  "Diphenamid",
+  "Diquat",
+  "EPTC",
+  "Endothall",
+  "Ethylene dibromide",
+  "Glyphosate",
+  "Metolachlor",
+  "Metribuzin",
+  "Molinate",
+  "Paraquat",
+  "Picloram",
+  "Prometon",
+  "Prometryn",
+  "Pronamide",
+  "Propachlor",
+  "Simazine",
+  "Terbacil",
+  "Terbutryn",
+  "Thiobencarb",
+  "Trifluralin"
+ ],
+ "drinking_systems_without_boundary": 23,
+ "drinking_systems_already_shown": 0,
+ "datasets": {
+  "ca_bay_socal_sdwis": {
+   "sites": 571,
+   "rows": 9384,
+   "first": "2025-01-03",
+   "last": "2026-11-19",
+   "media": {
+    "Treated": 250,
+    "Untreated well water": 8162,
+    "Untreated source water": 775,
+    "Water system sample": 89,
+    "Monitoring site water": 31,
+    "Untreated spring water": 77
+   },
+   "counts": {
+    "before_window": 219317,
+    "excluded_inactive_or_not_community": 24736,
+    "no_service_area_boundary": 4974,
+    "other_results_not_selected": 51756,
+    "outside_analyte_scope": 105809,
+    "raw_pesticide_rows_2023_2026": 415976,
+    "rows": 9384,
+    "status_detect": 44,
+    "status_non_detect": 9340
+   }
+  },
+  "ca_dpr_study172_surf": {
+   "sites": 13,
+   "rows": 148,
+   "first": "1999-05-01",
+   "last": "2000-04-27",
+   "media": {
+    "Water": 148
+   },
+   "counts": {
+    "raw": 148,
+    "rows": 148,
+    "status_detect": 30,
+    "status_non_detect": 118
+   }
+  },
+  "ca_r2_ceden": {
+   "sites": 31,
+   "rows": 643,
+   "first": "2020-07-15",
+   "last": "2025-07-22",
+   "media": {
+    "Sediment": 512,
+    "Water": 131
+   },
+   "counts": {
+    "before_window": 35358,
+    "excluded_qc": 251,
+    "held_suspected_miscoded_nondetect": 11,
+    "raw": 36252,
+    "rows": 643,
+    "status_detect": 159,
+    "status_estimated_detect": 85,
+    "status_non_detect": 393,
+    "status_reported_zero": 6
+   }
+  },
+  "ca_r2_surf": {
+   "sites": 9,
+   "rows": 6178,
+   "first": "2020-01-16",
+   "last": "2024-08-01",
+   "media": {
+    "Water": 6113,
+    "Sediment": 65
+   },
+   "counts": {
+    "before_window": 62476,
+    "excluded_non_pesticide": 15,
+    "raw": 69553,
+    "rows": 6178,
+    "same_place_day_as_ceden": 15,
+    "status_detect": 419,
+    "status_estimated_detect": 411,
+    "status_non_detect": 5348,
+    "surf_ceden_copy_skipped": 884
+   }
+  },
+  "ca_r4_ceden": {
+   "sites": 47,
+   "rows": 13619,
+   "first": "2020-03-16",
+   "last": "2025-06-03",
+   "media": {
+    "Sediment": 2544,
+    "Water": 11075
+   },
+   "counts": {
+    "before_window": 107530,
+    "excluded_not_reported": 5,
+    "excluded_qc": 1547,
+    "held_suspected_miscoded_nondetect": 1,
+    "held_unit_mixup": 5,
+    "overlap_loaded_ca_santa_monica_bay_wqp": 9,
+    "raw": 122710,
+    "rows": 13619,
+    "status_detect": 1338,
+    "status_estimated_detect": 324,
+    "status_non_detect": 11957
+   }
+  },
+  "ca_r4_surf": {
+   "sites": 10,
+   "rows": 5446,
+   "first": "2020-03-11",
+   "last": "2024-08-14",
+   "media": {
+    "Water": 5446
+   },
+   "counts": {
+    "before_window": 50877,
+    "excluded_non_pesticide": 31,
+    "raw": 95062,
+    "rows": 5446,
+    "status_detect": 803,
+    "status_estimated_detect": 537,
+    "status_non_detect": 4106,
+    "surf_ceden_copy_skipped": 38708
+   }
+  },
+  "ca_r8_ceden": {
+   "sites": 27,
+   "rows": 832,
+   "first": "2020-06-09",
+   "last": "2026-06-04",
+   "media": {
+    "Water": 114,
+    "Sediment": 243,
+    "Runoff": 475
+   },
+   "counts": {
+    "before_window": 32946,
+    "excluded_qc": 81,
+    "excluded_rejected": 112,
+    "held_suspected_miscoded_nondetect": 43,
+    "raw": 33971,
+    "rows": 832,
+    "status_detect": 168,
+    "status_non_detect": 621,
+    "status_reported_zero": 43
+   }
+  },
+  "ca_r8_surf": {
+   "sites": 5,
+   "rows": 9823,
+   "first": "2020-01-06",
+   "last": "2025-08-19",
+   "media": {
+    "Water": 9816,
+    "Sediment": 7
+   },
+   "counts": {
+    "before_window": 21650,
+    "excluded_non_pesticide": 16,
+    "raw": 34693,
+    "rows": 9823,
+    "status_detect": 1190,
+    "status_estimated_detect": 1052,
+    "status_non_detect": 7581,
+    "surf_ceden_copy_skipped": 3204
+   }
+  },
+  "ca_r9_ceden": {
+   "sites": 180,
+   "rows": 7502,
+   "first": "2020-02-04",
+   "last": "2025-12-23",
+   "media": {
+    "Sediment": 598,
+    "Water": 3777,
+    "Runoff": 3127
+   },
+   "counts": {
+    "before_window": 139808,
+    "excluded_qc": 3538,
+    "excluded_rejected": 25,
+    "held_placeholder_coordinates": 209,
+    "held_unclear_sample_type": 291,
+    "raw": 150873,
+    "rows": 7502,
+    "status_detect": 485,
+    "status_estimated_detect": 185,
+    "status_non_detect": 6832
+   }
+  },
+  "ca_r9_surf": {
+   "sites": 13,
+   "rows": 8323,
+   "first": "2020-03-10",
+   "last": "2024-08-13",
+   "media": {
+    "Water": 8231,
+    "Sediment": 92
+   },
+   "counts": {
+    "before_window": 60321,
+    "excluded_non_pesticide": 20,
+    "held_unclear_sample_type": 10,
+    "raw": 110846,
+    "rows": 8323,
+    "same_place_day_as_ceden": 7,
+    "status_detect": 1464,
+    "status_estimated_detect": 759,
+    "status_non_detect": 6100,
+    "surf_ceden_copy_skipped": 42182
+   }
+  }
+ }
+}
