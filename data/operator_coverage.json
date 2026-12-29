@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "statewide": {
-  "apps": 20024610,
-  "named": 15852020,
+  "apps": 20025014,
+  "named": 15858632,
   "pct": 79.2,
   "public_counties": [
    "Colusa",
@@ -179,13 +179,7 @@
    "region": "central-sierra",
    "access": "request"
   },
-  "Mendocino": {
-   "apps": 58941,
-   "named": 52020,
-   "pct": 88.3,
-   "region": "north-coast",
-   "access": "request"
-  },
+  "Mendocino": {"apps": 59276, "named": 58563, "pct": 98.8, "region": "north-coast", "access": "request"},
   "Merced": {
    "apps": 650303,
    "named": 553089,
@@ -277,13 +271,7 @@
    "region": "southern-california",
    "access": "request"
   },
-  "San Diego": {
-   "apps": 525102,
-   "named": 432763,
-   "pct": 82.4,
-   "region": "southern-california",
-   "access": "download"
-  },
+  "San Diego": {"apps": 525171, "named": 432832, "pct": 82.4, "region": "southern-california", "access": "download"},
   "San Francisco": {
    "apps": 5709,
    "named": 11,
