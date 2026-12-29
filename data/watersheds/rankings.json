@@ -1,0 +1,5793 @@
+{
+  "title": "California most-sprayed watersheds",
+  "year": 2025,
+  "year_note": "2025 is CDPR Pesticide Use Report data released on a records request and not yet in the published annual archive.",
+  "ranking_deep_link": "/?tab=data&view=watersheds",
+  "geography": "USGS Watershed Boundary Dataset",
+  "placement": "Each California record is placed by survey section at the official CDPR section centroid. The section is assigned to the watershed that contains that centroid.",
+  "pounds": "Sum of active-ingredient pounds. Adjuvant products are excluded. Extreme timberland records are held out and listed separately.",
+  "herbicide_classification": {
+    "source": "SprayMap ranking herbicide list, fuller than the map colour rule",
+    "rule": "An active ingredient is a herbicide when its CDPR chemical name matches the ranking herbicide list. Sulfur is a fungicide. Petroleum and mineral oils are adjuvants. Salts and esters of the same active ingredient are combined in the top-chemicals column."
+  },
+  "why_two_rankings": "Total pesticide pounds are dominated by sulfur, oils and fumigants. The herbicide ranking is the one to use when the question is which watersheds received the most herbicide.",
+  "california_huc8_top10_herbicides": [
+    {
+      "rank": 1,
+      "name": "Tulare Lake Bed",
+      "huc": "18030012",
+      "main_county": "Kings",
+      "pounds": 2495154.55,
+      "applications": 51324,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 1238325.67
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 350186.45
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 337966.22
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030012"
+    },
+    {
+      "rank": 2,
+      "name": "Sacramento-Stone Corral",
+      "huc": "18020104",
+      "main_county": "Colusa",
+      "pounds": 2405345.83,
+      "applications": 34179,
+      "top_chemicals": [
+        {
+          "chemical": "PROPANIL",
+          "lbs": 1124290.29
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 579546.83
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 143761.43
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020104"
+    },
+    {
+      "rank": 3,
+      "name": "Middle San Joaquin-Lower Chowchilla",
+      "huc": "18040001",
+      "main_county": "Merced",
+      "pounds": 2168313.62,
+      "applications": 52666,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 1219043.43
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 346357.42
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 197663.86
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040001"
+    },
+    {
+      "rank": 4,
+      "name": "Upper Dry",
+      "huc": "18030009",
+      "main_county": "Fresno",
+      "pounds": 1951747.0,
+      "applications": 51636,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 1072071.32
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 315138.08
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 201588.57
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030009"
+    },
+    {
+      "rank": 5,
+      "name": "Salton Sea",
+      "huc": "18100204",
+      "main_county": "Imperial",
+      "pounds": 1018934.09,
+      "applications": 14838,
+      "top_chemicals": [
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 325342.04
+        },
+        {
+          "chemical": "EPTC",
+          "lbs": 118250.81
+        },
+        {
+          "chemical": "TRIFLURALIN",
+          "lbs": 104247.49
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18100204"
+    },
+    {
+      "rank": 6,
+      "name": "Butte Creek",
+      "huc": "18020158",
+      "main_county": "Butte",
+      "pounds": 1013234.36,
+      "applications": 11801,
+      "top_chemicals": [
+        {
+          "chemical": "PROPANIL",
+          "lbs": 675662.97
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 125015.0
+        },
+        {
+          "chemical": "THIOBENCARB",
+          "lbs": 76053.44
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020158"
+    },
+    {
+      "rank": 7,
+      "name": "Upper Deer-Upper White",
+      "huc": "18030005",
+      "main_county": "Tulare",
+      "pounds": 935808.11,
+      "applications": 27099,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 516793.01
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 153335.43
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 103946.36
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030005"
+    },
+    {
+      "rank": 8,
+      "name": "Lower San Joaquin River",
+      "huc": "18040002",
+      "main_county": "Stanislaus",
+      "pounds": 848290.09,
+      "applications": 29183,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 479464.83
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 146003.48
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 69501.88
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040002"
+    },
+    {
+      "rank": 9,
+      "name": "Lower Sacramento",
+      "huc": "18020163",
+      "main_county": "Yolo",
+      "pounds": 783667.36,
+      "applications": 19855,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 425101.77
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 76922.21
+        },
+        {
+          "chemical": "S-METOLACHLOR",
+          "lbs": 44784.12
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020163"
+    },
+    {
+      "rank": 10,
+      "name": "Upper Kaweah",
+      "huc": "18030007",
+      "main_county": "Tulare",
+      "pounds": 702593.06,
+      "applications": 41941,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 379316.65
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 108237.94
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 93801.31
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030007"
+    }
+  ],
+  "california_huc8_top10_all_pesticides": [
+    {
+      "rank": 1,
+      "name": "Upper Dry",
+      "huc": "18030009",
+      "main_county": "Fresno",
+      "pounds": 14377560.24,
+      "applications": 223906,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 4437483.5
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 3461734.41
+        },
+        {
+          "chemical": "POTASSIUM N-METHYLDITHIOCARBAMATE",
+          "lbs": 1733431.41
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030009"
+    },
+    {
+      "rank": 2,
+      "name": "Tulare Lake Bed",
+      "huc": "18030012",
+      "main_county": "Kern",
+      "pounds": 13950231.23,
+      "applications": 197945,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 3439991.68
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 3387699.33
+        },
+        {
+          "chemical": "POTASSIUM N-METHYLDITHIOCARBAMATE",
+          "lbs": 1585261.75
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030012"
+    },
+    {
+      "rank": 3,
+      "name": "Middle San Joaquin-Lower Chowchilla",
+      "huc": "18040001",
+      "main_county": "Merced",
+      "pounds": 12222409.56,
+      "applications": 177041,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 4480385.53
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 2092112.13
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 1219043.43
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040001"
+    },
+    {
+      "rank": 4,
+      "name": "Upper Deer-Upper White",
+      "huc": "18030005",
+      "main_county": "Tulare",
+      "pounds": 8132423.02,
+      "applications": 116226,
+      "top_chemicals": [
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 3361364.77
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 1811803.26
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 516793.01
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030005"
+    },
+    {
+      "rank": 5,
+      "name": "Middle Kern-Upper Tehachapi-Grapevine",
+      "huc": "18030003",
+      "main_county": "Kern",
+      "pounds": 8027113.89,
+      "applications": 75319,
+      "top_chemicals": [
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 2304140.57
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 1343402.58
+        },
+        {
+          "chemical": "METAM-SODIUM",
+          "lbs": 1257251.39
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030003"
+    },
+    {
+      "rank": 6,
+      "name": "Upper Kaweah",
+      "huc": "18030007",
+      "main_county": "Tulare",
+      "pounds": 6100154.07,
+      "applications": 180001,
+      "top_chemicals": [
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 3324496.44
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 379316.65
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 347717.08
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030007"
+    },
+    {
+      "rank": 7,
+      "name": "Salinas",
+      "huc": "18060005",
+      "main_county": "Monterey",
+      "pounds": 5630543.11,
+      "applications": 500846,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 1343754.94
+        },
+        {
+          "chemical": "CHLOROPICRIN",
+          "lbs": 840812.47
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 833514.08
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060005"
+    },
+    {
+      "rank": 8,
+      "name": "Upper Mokelumne",
+      "huc": "18040012",
+      "main_county": "San Joaquin",
+      "pounds": 4865909.4,
+      "applications": 41290,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 4226323.42
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 130382.32
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 127177.13
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040012"
+    },
+    {
+      "rank": 9,
+      "name": "Calleguas",
+      "huc": "18070103",
+      "main_county": "Ventura",
+      "pounds": 4680487.77,
+      "applications": 74842,
+      "top_chemicals": [
+        {
+          "chemical": "CHLOROPICRIN",
+          "lbs": 1608560.56
+        },
+        {
+          "chemical": "POTASSIUM N-METHYLDITHIOCARBAMATE",
+          "lbs": 1130369.08
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 813153.24
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070103"
+    },
+    {
+      "rank": 10,
+      "name": "Sacramento-Stone Corral",
+      "huc": "18020104",
+      "main_county": "Colusa",
+      "pounds": 4502466.07,
+      "applications": 105055,
+      "top_chemicals": [
+        {
+          "chemical": "PROPANIL",
+          "lbs": 1124290.29
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 759700.46
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 579546.83
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020104"
+    }
+  ],
+  "california_huc4_herbicides": [
+    {
+      "rank": 1,
+      "name": "Tulare-Buena Vista Lakes",
+      "huc": "1803",
+      "main_county": "Fresno",
+      "pounds": 7675105.0,
+      "deep_link": "/?tab=data&view=watersheds&region=1803"
+    },
+    {
+      "rank": 2,
+      "name": "Sacramento",
+      "huc": "1802",
+      "main_county": "Colusa",
+      "pounds": 6272333.56,
+      "deep_link": "/?tab=data&view=watersheds&region=1802"
+    },
+    {
+      "rank": 3,
+      "name": "San Joaquin",
+      "huc": "1804",
+      "main_county": "Merced",
+      "pounds": 5666267.98,
+      "deep_link": "/?tab=data&view=watersheds&region=1804"
+    },
+    {
+      "rank": 4,
+      "name": "Central California Coastal",
+      "huc": "1806",
+      "main_county": "Monterey",
+      "pounds": 1111004.08,
+      "deep_link": "/?tab=data&view=watersheds&region=1806"
+    },
+    {
+      "rank": 5,
+      "name": "Southern Mojave-Salton Sea",
+      "huc": "1810",
+      "main_county": "Imperial",
+      "pounds": 1103335.81,
+      "deep_link": "/?tab=data&view=watersheds&region=1810"
+    },
+    {
+      "rank": 6,
+      "name": "Southern California Coastal",
+      "huc": "1807",
+      "main_county": "Ventura",
+      "pounds": 318950.52,
+      "deep_link": "/?tab=data&view=watersheds&region=1807"
+    },
+    {
+      "rank": 7,
+      "name": "Lower Colorado",
+      "huc": "1503",
+      "main_county": "Riverside",
+      "pounds": 259865.17,
+      "deep_link": "/?tab=data&view=watersheds&region=1503"
+    },
+    {
+      "rank": 8,
+      "name": "Klamath-Northern California Coastal",
+      "huc": "1801",
+      "main_county": "Siskiyou",
+      "pounds": 221895.21,
+      "deep_link": "/?tab=data&view=watersheds&region=1801"
+    },
+    {
+      "rank": 9,
+      "name": "San Francisco Bay",
+      "huc": "1805",
+      "main_county": "Napa",
+      "pounds": 89678.27,
+      "deep_link": "/?tab=data&view=watersheds&region=1805"
+    },
+    {
+      "rank": 10,
+      "name": "North Lahontan",
+      "huc": "1808",
+      "main_county": "Lassen",
+      "pounds": 40001.52,
+      "deep_link": "/?tab=data&view=watersheds&region=1808"
+    }
+  ],
+  "regions": [
+    {
+      "huc4": "1803",
+      "name": "Tulare-Buena Vista Lakes",
+      "herbicide_pounds": 7675105.0,
+      "main_county": "Fresno",
+      "deep_link": "/?tab=data&view=watersheds&region=1803",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Tulare Lake Bed",
+          "huc": "18030012",
+          "main_county": "Kings",
+          "pounds": 2495154.55,
+          "applications": 51324,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1238325.67
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 350186.45
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 337966.22
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030012"
+        },
+        {
+          "rank": 2,
+          "name": "Upper Dry",
+          "huc": "18030009",
+          "main_county": "Fresno",
+          "pounds": 1951747.0,
+          "applications": 51636,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1072071.32
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 315138.08
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 201588.57
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030009"
+        },
+        {
+          "rank": 3,
+          "name": "Upper Deer-Upper White",
+          "huc": "18030005",
+          "main_county": "Tulare",
+          "pounds": 935808.11,
+          "applications": 27099,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 516793.01
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 153335.43
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 103946.36
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030005"
+        },
+        {
+          "rank": 4,
+          "name": "Upper Kaweah",
+          "huc": "18030007",
+          "main_county": "Tulare",
+          "pounds": 702593.06,
+          "applications": 41941,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 379316.65
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 108237.94
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 93801.31
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030007"
+        },
+        {
+          "rank": 5,
+          "name": "Middle Kern-Upper Tehachapi-Grapevine",
+          "huc": "18030003",
+          "main_county": "Kern",
+          "pounds": 647651.29,
+          "applications": 15596,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 282643.04
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 108517.98
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 72027.47
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030003"
+        },
+        {
+          "rank": 6,
+          "name": "Upper Poso",
+          "huc": "18030004",
+          "main_county": "Kern",
+          "pounds": 521674.55,
+          "applications": 11272,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 287051.46
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 94508.14
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 83736.33
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030004"
+        },
+        {
+          "rank": 7,
+          "name": "Upper Tule",
+          "huc": "18030006",
+          "main_county": "Tulare",
+          "pounds": 420386.83,
+          "applications": 23809,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 222395.06
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 67000.88
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 62602.11
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030006"
+        },
+        {
+          "rank": 8,
+          "name": "Upper King",
+          "huc": "18030010",
+          "main_county": "Fresno",
+          "pounds": 89.6,
+          "applications": 6,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 61.08
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 27.38
+            },
+            {
+              "chemical": "RIMSULFURON",
+              "lbs": 0.66
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030010"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Upper Blakeley Canal-Tulare Lake Bed",
+          "huc": "1803001224",
+          "main_county": "Kings",
+          "pounds": 477232.35,
+          "applications": 2106,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 189750.77
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 76672.04
+            },
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 69668.12
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803001224"
+        },
+        {
+          "rank": 2,
+          "name": "Sage Brush Well-Poso Creek",
+          "huc": "1803000404",
+          "main_county": "Kern",
+          "pounds": 474815.96,
+          "applications": 9691,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 261822.95
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 86123.9
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 75987.47
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803000404"
+        },
+        {
+          "rank": 3,
+          "name": "Elkhorn Ditch-Liberty Ditch",
+          "huc": "1803000902",
+          "main_county": "Fresno",
+          "pounds": 471159.65,
+          "applications": 15246,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 229881.68
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 96327.49
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 51856.48
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803000902"
+        },
+        {
+          "rank": 4,
+          "name": "Goose Lake Slough",
+          "huc": "1803001208",
+          "main_county": "Kern",
+          "pounds": 387907.72,
+          "applications": 9068,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 204908.61
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 66053.03
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 58355.52
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803001208"
+        },
+        {
+          "rank": 5,
+          "name": "Gates Lake",
+          "huc": "1803000907",
+          "main_county": "Fresno",
+          "pounds": 326766.77,
+          "applications": 9294,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 187712.82
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 55540.3
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 35737.82
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803000907"
+        },
+        {
+          "rank": 6,
+          "name": "Town of Terra Bella-Deer Creek",
+          "huc": "1803000509",
+          "main_county": "Tulare",
+          "pounds": 314110.47,
+          "applications": 8479,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 195908.47
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 47377.78
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 31162.6
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803000509"
+        },
+        {
+          "rank": 7,
+          "name": "South Fork Kings River-North Fork Kings River",
+          "huc": "1803001207",
+          "main_county": "Kings",
+          "pounds": 281652.31,
+          "applications": 4692,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 153373.12
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 40308.86
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 27942.93
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803001207"
+        },
+        {
+          "rank": 8,
+          "name": "Liberty Farms South Canal-Frontal Tulare Lake Bed",
+          "huc": "1803001221",
+          "main_county": "Kings",
+          "pounds": 268894.04,
+          "applications": 3732,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 128253.42
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 42767.27
+            },
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 30092.24
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803001221"
+        },
+        {
+          "rank": 9,
+          "name": "Dog Creek",
+          "huc": "1803000905",
+          "main_county": "Fresno",
+          "pounds": 260687.29,
+          "applications": 8664,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 130283.94
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 49315.74
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 28826.3
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803000905"
+        },
+        {
+          "rank": 10,
+          "name": "Dyer Creek",
+          "huc": "1803000506",
+          "main_county": "Kern",
+          "pounds": 247557.88,
+          "applications": 8076,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 122491.15
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 37249.82
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 33172.61
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1803000506"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "huc4": "1802",
+      "name": "Sacramento",
+      "herbicide_pounds": 6272333.56,
+      "main_county": "Colusa",
+      "deep_link": "/?tab=data&view=watersheds&region=1802",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Sacramento-Stone Corral",
+          "huc": "18020104",
+          "main_county": "Colusa",
+          "pounds": 2405345.83,
+          "applications": 34179,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 1124290.29
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 579546.83
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 143761.43
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020104"
+        },
+        {
+          "rank": 2,
+          "name": "Butte Creek",
+          "huc": "18020158",
+          "main_county": "Butte",
+          "pounds": 1013234.36,
+          "applications": 11801,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 675662.97
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 125015.0
+            },
+            {
+              "chemical": "THIOBENCARB",
+              "lbs": 76053.44
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020158"
+        },
+        {
+          "rank": 3,
+          "name": "Lower Sacramento",
+          "huc": "18020163",
+          "main_county": "Yolo",
+          "pounds": 783667.36,
+          "applications": 19855,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 425101.77
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 76922.21
+            },
+            {
+              "chemical": "S-METOLACHLOR",
+              "lbs": 44784.12
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020163"
+        },
+        {
+          "rank": 4,
+          "name": "Honcut Headwaters-Lower Feather",
+          "huc": "18020159",
+          "main_county": "Yuba",
+          "pounds": 658355.54,
+          "applications": 12876,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 375875.43
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 130702.06
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 31212.53
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020159"
+        },
+        {
+          "rank": 5,
+          "name": "Upper Coon-Upper Auburn",
+          "huc": "18020161",
+          "main_county": "Sutter",
+          "pounds": 350771.03,
+          "applications": 3781,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 241798.49
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 29908.0
+            },
+            {
+              "chemical": "THIOBENCARB",
+              "lbs": 21866.95
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020161"
+        },
+        {
+          "rank": 6,
+          "name": "Big Chico Creek-Sacramento River",
+          "huc": "18020157",
+          "main_county": "Tehama",
+          "pounds": 272710.24,
+          "applications": 8945,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 170927.81
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 42212.93
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 20147.45
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020157"
+        },
+        {
+          "rank": 7,
+          "name": "Upper Bear",
+          "huc": "18020126",
+          "main_county": "Yuba",
+          "pounds": 129607.3,
+          "applications": 2724,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 50636.78
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 43440.69
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 9753.63
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020126"
+        },
+        {
+          "rank": 8,
+          "name": "Thomes Creek-Sacramento River",
+          "huc": "18020156",
+          "main_county": "Tehama",
+          "pounds": 124099.17,
+          "applications": 7815,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 79856.84
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 18336.4
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 7795.91
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020156"
+        },
+        {
+          "rank": 9,
+          "name": "North Fork Feather",
+          "huc": "18020121",
+          "main_county": "Lassen",
+          "pounds": 111298.24,
+          "applications": 986,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 77392.85
+            },
+            {
+              "chemical": "HEXAZINONE",
+              "lbs": 9920.77
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 7253.15
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020121"
+        },
+        {
+          "rank": 10,
+          "name": "Upper Cache",
+          "huc": "18020116",
+          "main_county": "Yolo",
+          "pounds": 86101.72,
+          "applications": 3241,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 48674.18
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 11023.09
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 4219.64
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020116"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Dry Creek",
+          "huc": "1802015804",
+          "main_county": "Butte",
+          "pounds": 593004.53,
+          "applications": 5593,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 437053.21
+            },
+            {
+              "chemical": "THIOBENCARB",
+              "lbs": 52307.53
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 38274.71
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802015804"
+        },
+        {
+          "rank": 2,
+          "name": "Glenn Valley Slough",
+          "huc": "1802010408",
+          "main_county": "Colusa",
+          "pounds": 514288.26,
+          "applications": 6922,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 239368.97
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 115782.38
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 35669.29
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802010408"
+        },
+        {
+          "rank": 3,
+          "name": "Long Lake-Sutter Basin",
+          "huc": "1802010411",
+          "main_county": "Sutter",
+          "pounds": 409939.18,
+          "applications": 3689,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 252760.74
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 50108.73
+            },
+            {
+              "chemical": "THIOBENCARB",
+              "lbs": 25652.94
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802010411"
+        },
+        {
+          "rank": 4,
+          "name": "Sycamore Slough",
+          "huc": "1802010409",
+          "main_county": "Colusa",
+          "pounds": 394722.59,
+          "applications": 3223,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 208291.16
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 75919.4
+            },
+            {
+              "chemical": "THIOBENCARB",
+              "lbs": 30410.45
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802010409"
+        },
+        {
+          "rank": 5,
+          "name": "Durham Slough-Butte Creek",
+          "huc": "1802015802",
+          "main_county": "Butte",
+          "pounds": 341140.96,
+          "applications": 4411,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 227477.22
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 46290.0
+            },
+            {
+              "chemical": "THIOBENCARB",
+              "lbs": 21651.42
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802015802"
+        },
+        {
+          "rank": 6,
+          "name": "Gilsizer Slough-Snake River",
+          "huc": "1802015904",
+          "main_county": "Sutter",
+          "pounds": 322080.96,
+          "applications": 7650,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 168838.83
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 76653.42
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 20566.66
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802015904"
+        },
+        {
+          "rank": 7,
+          "name": "Toe Drain-Cache Slough",
+          "huc": "1802016306",
+          "main_county": "Solano",
+          "pounds": 310904.45,
+          "applications": 8070,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 171327.48
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 31540.72
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 19889.93
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802016306"
+        },
+        {
+          "rank": 8,
+          "name": "Glenn-Colusa Canal",
+          "huc": "1802010404",
+          "main_county": "Glenn",
+          "pounds": 304147.22,
+          "applications": 5462,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 205231.5
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 38775.12
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 13982.55
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802010404"
+        },
+        {
+          "rank": 9,
+          "name": "Jack Slough",
+          "huc": "1802015905",
+          "main_county": "Yuba",
+          "pounds": 220279.78,
+          "applications": 3492,
+          "top_chemicals": [
+            {
+              "chemical": "PROPANIL",
+              "lbs": 136195.64
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 32873.8
+            },
+            {
+              "chemical": "THIOBENCARB",
+              "lbs": 13363.76
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802015905"
+        },
+        {
+          "rank": 10,
+          "name": "Clarks Ditch-Colusa Basin Drainage Canal",
+          "huc": "1802010410",
+          "main_county": "Yolo",
+          "pounds": 175008.67,
+          "applications": 4456,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 85405.73
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 26843.94
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 11894.87
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1802010410"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "huc4": "1804",
+      "name": "San Joaquin",
+      "herbicide_pounds": 5666267.98,
+      "main_county": "Merced",
+      "deep_link": "/?tab=data&view=watersheds&region=1804",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Middle San Joaquin-Lower Chowchilla",
+          "huc": "18040001",
+          "main_county": "Merced",
+          "pounds": 2168313.62,
+          "applications": 52666,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1219043.43
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 346357.42
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 197663.86
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040001"
+        },
+        {
+          "rank": 2,
+          "name": "Lower San Joaquin River",
+          "huc": "18040002",
+          "main_county": "Stanislaus",
+          "pounds": 848290.09,
+          "applications": 29183,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 479464.83
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 146003.48
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 69501.88
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040002"
+        },
+        {
+          "rank": 3,
+          "name": "San Joaquin Delta",
+          "huc": "18040003",
+          "main_county": "San Joaquin",
+          "pounds": 642115.14,
+          "applications": 24794,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 323885.46
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 78997.84
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 68378.94
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040003"
+        },
+        {
+          "rank": 4,
+          "name": "Fresno River",
+          "huc": "18040007",
+          "main_county": "Madera",
+          "pounds": 516110.1,
+          "applications": 14078,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 304342.9
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 100262.6
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 40009.09
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040007"
+        },
+        {
+          "rank": 5,
+          "name": "Rock Creek-French Camp Slough",
+          "huc": "18040051",
+          "main_county": "San Joaquin",
+          "pounds": 352774.45,
+          "applications": 12304,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 202551.66
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 57689.03
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 29198.68
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040051"
+        },
+        {
+          "rank": 6,
+          "name": "Upper Mokelumne",
+          "huc": "18040012",
+          "main_county": "San Joaquin",
+          "pounds": 276816.58,
+          "applications": 12320,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 127177.13
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 40272.0
+            },
+            {
+              "chemical": "SODIUM CHLORATE",
+              "lbs": 31900.67
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040012"
+        },
+        {
+          "rank": 7,
+          "name": "Upper Tuolumne",
+          "huc": "18040009",
+          "main_county": "Stanislaus",
+          "pounds": 266116.47,
+          "applications": 7682,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 139184.2
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 49055.42
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 39838.65
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040009"
+        },
+        {
+          "rank": 8,
+          "name": "Upper Stanislaus",
+          "huc": "18040010",
+          "main_county": "Stanislaus",
+          "pounds": 224469.97,
+          "applications": 10283,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 121365.42
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 35061.38
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 25111.6
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040010"
+        },
+        {
+          "rank": 9,
+          "name": "Upper Merced",
+          "huc": "18040008",
+          "main_county": "Merced",
+          "pounds": 219652.07,
+          "applications": 4296,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 139254.6
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 47662.42
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 9271.21
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040008"
+        },
+        {
+          "rank": 10,
+          "name": "Upper Cosumnes",
+          "huc": "18040013",
+          "main_county": "Sacramento",
+          "pounds": 82128.19,
+          "applications": 4056,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 41127.93
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 14071.07
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 6340.62
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040013"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Lone Willow Slough-San Joaquin River",
+          "huc": "1804000108",
+          "main_county": "Madera",
+          "pounds": 640495.18,
+          "applications": 13211,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 374367.16
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 128607.21
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 69834.78
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804000108"
+        },
+        {
+          "rank": 2,
+          "name": "Upper Poso Slough",
+          "huc": "1804000120",
+          "main_county": "Fresno",
+          "pounds": 506768.31,
+          "applications": 10042,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 275550.5
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 48624.14
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 44462.9
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804000120"
+        },
+        {
+          "rank": 3,
+          "name": "Salado Creek",
+          "huc": "1804000204",
+          "main_county": "Stanislaus",
+          "pounds": 427542.54,
+          "applications": 15248,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 235293.62
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 85286.43
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 32334.68
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804000204"
+        },
+        {
+          "rank": 4,
+          "name": "Berenda Creek",
+          "huc": "1804000705",
+          "main_county": "Madera",
+          "pounds": 391191.11,
+          "applications": 10686,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 227800.09
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 78392.6
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 33683.22
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804000705"
+        },
+        {
+          "rank": 5,
+          "name": "Little Salado Creek",
+          "huc": "1804000202",
+          "main_county": "Stanislaus",
+          "pounds": 361163.61,
+          "applications": 12962,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 211366.46
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 50540.1
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 27824.69
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804000202"
+        },
+        {
+          "rank": 6,
+          "name": "Upper Lone Tree Creek",
+          "huc": "1804005103",
+          "main_county": "San Joaquin",
+          "pounds": 241108.8,
+          "applications": 9172,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 138951.8
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 43076.84
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 22268.2
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804005103"
+        },
+        {
+          "rank": 7,
+          "name": "Wildcat Creek-Stanislaus River",
+          "huc": "1804001007",
+          "main_county": "Stanislaus",
+          "pounds": 210019.24,
+          "applications": 9806,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 108514.55
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 35048.85
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 25052.51
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804001007"
+        },
+        {
+          "rank": 8,
+          "name": "Town of Lodi",
+          "huc": "1804001211",
+          "main_county": "San Joaquin",
+          "pounds": 206572.64,
+          "applications": 8974,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 88144.92
+            },
+            {
+              "chemical": "SODIUM CHLORATE",
+              "lbs": 31206.1
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 27890.11
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804001211"
+        },
+        {
+          "rank": 9,
+          "name": "City of Winton-Bear Creek",
+          "huc": "1804000118",
+          "main_county": "Merced",
+          "pounds": 180828.84,
+          "applications": 6463,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 102599.29
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 41571.85
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 10985.57
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804000118"
+        },
+        {
+          "rank": 10,
+          "name": "Gallup Creek-Dry Creek",
+          "huc": "1804000913",
+          "main_county": "Stanislaus",
+          "pounds": 177320.24,
+          "applications": 3030,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 89358.56
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 33217.69
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 31687.13
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1804000913"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "huc4": "1806",
+      "name": "Central California Coastal",
+      "herbicide_pounds": 1111004.08,
+      "main_county": "Monterey",
+      "deep_link": "/?tab=data&view=watersheds&region=1806",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Salinas",
+          "huc": "18060005",
+          "main_county": "Monterey",
+          "pounds": 650705.44,
+          "applications": 43279,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 194906.73
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 161642.42
+            },
+            {
+              "chemical": "PROPYZAMIDE",
+              "lbs": 63005.36
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060005"
+        },
+        {
+          "rank": 2,
+          "name": "Pajaro",
+          "huc": "18060002",
+          "main_county": "San Benito",
+          "pounds": 115716.29,
+          "applications": 9518,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 36385.55
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 17053.62
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 12806.22
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060002"
+        },
+        {
+          "rank": 3,
+          "name": "Santa Maria",
+          "huc": "18060008",
+          "main_county": "Santa Barbara",
+          "pounds": 88896.62,
+          "applications": 7720,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 14957.18
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 13657.57
+            },
+            {
+              "chemical": "PROPYZAMIDE",
+              "lbs": 10754.66
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060008"
+        },
+        {
+          "rank": 4,
+          "name": "Monterey Bay",
+          "huc": "18060015",
+          "main_county": "Monterey",
+          "pounds": 76611.01,
+          "applications": 6211,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 32603.14
+            },
+            {
+              "chemical": "PROPYZAMIDE",
+              "lbs": 9766.25
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 8510.79
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060015"
+        },
+        {
+          "rank": 5,
+          "name": "Central Coastal",
+          "huc": "18060006",
+          "main_county": "San Luis Obispo",
+          "pounds": 45409.65,
+          "applications": 4502,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 13143.99
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 7059.33
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 5524.62
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060006"
+        },
+        {
+          "rank": 6,
+          "name": "Cuyama",
+          "huc": "18060007",
+          "main_county": "San Luis Obispo",
+          "pounds": 39681.44,
+          "applications": 420,
+          "top_chemicals": [
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 13558.16
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 9264.3
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 6079.1
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060007"
+        },
+        {
+          "rank": 7,
+          "name": "Estrella",
+          "huc": "18060004",
+          "main_county": "San Luis Obispo",
+          "pounds": 34695.54,
+          "applications": 2317,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 12082.76
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 8931.5
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 6900.22
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060004"
+        },
+        {
+          "rank": 8,
+          "name": "Santa Ynez",
+          "huc": "18060010",
+          "main_county": "Santa Barbara",
+          "pounds": 24941.77,
+          "applications": 2691,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 6720.67
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 4516.9
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 2444.26
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060010"
+        },
+        {
+          "rank": 9,
+          "name": "Santa Barbara Coastal",
+          "huc": "18060013",
+          "main_county": "Santa Barbara",
+          "pounds": 22650.27,
+          "applications": 2042,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 18613.25
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 3242.79
+            },
+            {
+              "chemical": "SIMAZINE",
+              "lbs": 399.62
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060013"
+        },
+        {
+          "rank": 10,
+          "name": "San Antonio",
+          "huc": "18060009",
+          "main_county": "Santa Barbara",
+          "pounds": 11583.51,
+          "applications": 920,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 4781.85
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 1945.47
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1542.5
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060009"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Lasher Canyon-Salinas River",
+          "huc": "1806000515",
+          "main_county": "Monterey",
+          "pounds": 338977.29,
+          "applications": 24577,
+          "top_chemicals": [
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 97895.75
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 82049.49
+            },
+            {
+              "chemical": "PROPYZAMIDE",
+              "lbs": 51151.91
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806000515"
+        },
+        {
+          "rank": 2,
+          "name": "Stonewall Creek",
+          "huc": "1806000514",
+          "main_county": "Monterey",
+          "pounds": 102394.68,
+          "applications": 7696,
+          "top_chemicals": [
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 31845.73
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 24680.29
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 11393.26
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806000514"
+        },
+        {
+          "rank": 3,
+          "name": "Pancho Rico Creek",
+          "huc": "1806000511",
+          "main_county": "Monterey",
+          "pounds": 98074.15,
+          "applications": 4958,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 41662.29
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 20833.93
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 15339.16
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806000511"
+        },
+        {
+          "rank": 4,
+          "name": "Mud Creek-Gabilan Creek",
+          "huc": "1806001501",
+          "main_county": "Monterey",
+          "pounds": 57051.22,
+          "applications": 4602,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 26075.54
+            },
+            {
+              "chemical": "PROPYZAMIDE",
+              "lbs": 7683.89
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 5205.55
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806001501"
+        },
+        {
+          "rank": 5,
+          "name": "Salsipuedes Creek",
+          "huc": "1806000208",
+          "main_county": "Santa Cruz",
+          "pounds": 56558.51,
+          "applications": 3990,
+          "top_chemicals": [
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 14342.29
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 10928.86
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 10730.19
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806000208"
+        },
+        {
+          "rank": 6,
+          "name": "Upper Orcutt Creek",
+          "huc": "1806000805",
+          "main_county": "Santa Barbara",
+          "pounds": 39564.09,
+          "applications": 3982,
+          "top_chemicals": [
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 7656.66
+            },
+            {
+              "chemical": "PROPYZAMIDE",
+              "lbs": 5675.78
+            },
+            {
+              "chemical": "PROMETRYN",
+              "lbs": 5456.03
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806000805"
+        },
+        {
+          "rank": 7,
+          "name": "Nipomo Creek",
+          "huc": "1806000806",
+          "main_county": "San Luis Obispo",
+          "pounds": 37147.06,
+          "applications": 2919,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 10672.56
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 6899.91
+            },
+            {
+              "chemical": "PROPYZAMIDE",
+              "lbs": 4750.77
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806000806"
+        },
+        {
+          "rank": 8,
+          "name": "Santa Lucia Creek",
+          "huc": "1806000513",
+          "main_county": "Monterey",
+          "pounds": 37089.61,
+          "applications": 3115,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 11477.69
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 5719.86
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 5578.55
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806000513"
+        },
+        {
+          "rank": 9,
+          "name": "Ballinger Canyon Wash",
+          "huc": "1806000702",
+          "main_county": "San Luis Obispo",
+          "pounds": 33609.34,
+          "applications": 254,
+          "top_chemicals": [
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 13510.59
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 9231.9
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2799.13
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806000702"
+        },
+        {
+          "rank": 10,
+          "name": "Oso Flaco Creek",
+          "huc": "1806000607",
+          "main_county": "San Luis Obispo",
+          "pounds": 22110.18,
+          "applications": 2347,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 7553.91
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 2405.44
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 2365.37
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1806000607"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "huc4": "1810",
+      "name": "Southern Mojave-Salton Sea",
+      "herbicide_pounds": 1103335.81,
+      "main_county": "Imperial",
+      "deep_link": "/?tab=data&view=watersheds&region=1810",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Salton Sea",
+          "huc": "18100204",
+          "main_county": "Imperial",
+          "pounds": 1018934.09,
+          "applications": 14838,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 325342.04
+            },
+            {
+              "chemical": "EPTC",
+              "lbs": 118250.81
+            },
+            {
+              "chemical": "TRIFLURALIN",
+              "lbs": 104247.49
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18100204"
+        },
+        {
+          "rank": 2,
+          "name": "Whitewater River",
+          "huc": "18100201",
+          "main_county": "Riverside",
+          "pounds": 81431.91,
+          "applications": 2069,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 19805.7
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 14949.55
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 10368.58
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18100201"
+        },
+        {
+          "rank": 3,
+          "name": "San Felipe Creek",
+          "huc": "18100203",
+          "main_county": "Imperial",
+          "pounds": 1900.32,
+          "applications": 24,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1490.87
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 200.95
+            },
+            {
+              "chemical": "Bromoxynil and esters",
+              "lbs": 102.18
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18100203"
+        },
+        {
+          "rank": 4,
+          "name": "Southern Mojave",
+          "huc": "18100100",
+          "main_county": "San Bernardino",
+          "pounds": 1069.49,
+          "applications": 27,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 787.87
+            },
+            {
+              "chemical": "CLETHODIM",
+              "lbs": 204.91
+            },
+            {
+              "chemical": "Bromoxynil and esters",
+              "lbs": 65.72
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18100100"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Ramer Lake-Alamo River",
+          "huc": "1810020408",
+          "main_county": "Imperial",
+          "pounds": 629774.67,
+          "applications": 8252,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 212966.62
+            },
+            {
+              "chemical": "EPTC",
+              "lbs": 90288.58
+            },
+            {
+              "chemical": "TRIFLURALIN",
+              "lbs": 73695.9
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020408"
+        },
+        {
+          "rank": 2,
+          "name": "Upper New River",
+          "huc": "1810020411",
+          "main_county": "Imperial",
+          "pounds": 184603.96,
+          "applications": 3096,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 68535.97
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 22037.44
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 18866.39
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020411"
+        },
+        {
+          "rank": 3,
+          "name": "181002041401",
+          "huc": "1810020414",
+          "main_county": "Imperial",
+          "pounds": 100356.27,
+          "applications": 1614,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 30443.55
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 13596.86
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 10812.15
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020414"
+        },
+        {
+          "rank": 4,
+          "name": "Martinez Canyon",
+          "huc": "1810020108",
+          "main_county": "Riverside",
+          "pounds": 72939.64,
+          "applications": 1760,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 17428.05
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 14080.36
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 9699.44
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020108"
+        },
+        {
+          "rank": 5,
+          "name": "Hidden Springs Canyon-Frontal Salton Sea",
+          "huc": "1810020412",
+          "main_county": "Riverside",
+          "pounds": 43434.03,
+          "applications": 596,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 13960.14
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 11334.89
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 7717.37
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020412"
+        },
+        {
+          "rank": 6,
+          "name": "Sea View Beach-Frontal Salton Sea",
+          "huc": "1810020415",
+          "main_county": "Riverside",
+          "pounds": 32455.62,
+          "applications": 562,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 10791.09
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 6269.92
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 5368.75
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020415"
+        },
+        {
+          "rank": 7,
+          "name": "Town of Plaster City",
+          "huc": "1810020410",
+          "main_county": "Imperial",
+          "pounds": 13243.55,
+          "applications": 268,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 6184.84
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 2694.22
+            },
+            {
+              "chemical": "EPTC",
+              "lbs": 1146.56
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020410"
+        },
+        {
+          "rank": 8,
+          "name": "Berdoo Canyon",
+          "huc": "1810020107",
+          "main_county": "Riverside",
+          "pounds": 8316.93,
+          "applications": 209,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2246.05
+            },
+            {
+              "chemical": "EPTC",
+              "lbs": 1554.45
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 869.19
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020107"
+        },
+        {
+          "rank": 9,
+          "name": "East Mesa",
+          "huc": "1810020404",
+          "main_county": "Imperial",
+          "pounds": 6556.9,
+          "applications": 102,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2130.72
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1791.39
+            },
+            {
+              "chemical": "TRIFLURALIN",
+              "lbs": 829.27
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020404"
+        },
+        {
+          "rank": 10,
+          "name": "Iris Wash",
+          "huc": "1810020413",
+          "main_county": "Imperial",
+          "pounds": 3581.77,
+          "applications": 175,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 871.01
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 672.35
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 570.88
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1810020413"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "huc4": "1807",
+      "name": "Southern California Coastal",
+      "herbicide_pounds": 318950.52,
+      "main_county": "Ventura",
+      "deep_link": "/?tab=data&view=watersheds&region=1807",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Calleguas",
+          "huc": "18070103",
+          "main_county": "Ventura",
+          "pounds": 118664.53,
+          "applications": 9333,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 53803.25
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 10823.51
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 10049.71
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070103"
+        },
+        {
+          "rank": 2,
+          "name": "Santa Clara",
+          "huc": "18070102",
+          "main_county": "Ventura",
+          "pounds": 71146.4,
+          "applications": 8526,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 42362.45
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 11481.31
+            },
+            {
+              "chemical": "PROMETRYN",
+              "lbs": 2764.12
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070102"
+        },
+        {
+          "rank": 3,
+          "name": "San Jacinto",
+          "huc": "18070202",
+          "main_county": "Riverside",
+          "pounds": 32720.22,
+          "applications": 2153,
+          "top_chemicals": [
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 12445.0
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 10144.13
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 2905.11
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070202"
+        },
+        {
+          "rank": 4,
+          "name": "San Luis Rey-Escondido",
+          "huc": "18070303",
+          "main_county": "San Diego",
+          "pounds": 32060.27,
+          "applications": 9012,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 22825.2
+            },
+            {
+              "chemical": "DIQUAT DIBROMIDE",
+              "lbs": 1764.25
+            },
+            {
+              "chemical": "SIMAZINE",
+              "lbs": 1690.01
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070303"
+        },
+        {
+          "rank": 5,
+          "name": "Santa Ana",
+          "huc": "18070203",
+          "main_county": "San Bernardino",
+          "pounds": 16476.87,
+          "applications": 4031,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 11163.04
+            },
+            {
+              "chemical": "DIQUAT DIBROMIDE",
+              "lbs": 1743.42
+            },
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 1181.05
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070203"
+        },
+        {
+          "rank": 6,
+          "name": "Ventura",
+          "huc": "18070101",
+          "main_county": "Ventura",
+          "pounds": 13403.71,
+          "applications": 672,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 7060.2
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 2913.8
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 2243.77
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070101"
+        },
+        {
+          "rank": 7,
+          "name": "Santa Margarita",
+          "huc": "18070302",
+          "main_county": "Riverside",
+          "pounds": 11671.85,
+          "applications": 2574,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 6774.02
+            },
+            {
+              "chemical": "SIMAZINE",
+              "lbs": 1593.73
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 1465.4
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070302"
+        },
+        {
+          "rank": 8,
+          "name": "San Diego",
+          "huc": "18070304",
+          "main_county": "San Diego",
+          "pounds": 11433.48,
+          "applications": 1655,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 6155.07
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 1812.65
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 1372.65
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070304"
+        },
+        {
+          "rank": 9,
+          "name": "San Gabriel",
+          "huc": "18070106",
+          "main_county": "Los Angeles",
+          "pounds": 4993.69,
+          "applications": 630,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 4599.95
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 72.79
+            },
+            {
+              "chemical": "TRIFLURALIN",
+              "lbs": 72.5
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070106"
+        },
+        {
+          "rank": 10,
+          "name": "Newport Bay",
+          "huc": "18070204",
+          "main_county": "Orange",
+          "pounds": 2153.47,
+          "applications": 211,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1958.36
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 150.45
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 23.08
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070204"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Upper Arroyo Simi",
+          "huc": "1807010301",
+          "main_county": "Ventura",
+          "pounds": 71972.06,
+          "applications": 6998,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 35942.0
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 8507.71
+            },
+            {
+              "chemical": "PROMETRYN",
+              "lbs": 6474.34
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807010301"
+        },
+        {
+          "rank": 2,
+          "name": "Mugu Lagoon",
+          "huc": "1807010302",
+          "main_county": "Ventura",
+          "pounds": 46692.47,
+          "applications": 2335,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 17861.24
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 7678.48
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 6396.47
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807010302"
+        },
+        {
+          "rank": 3,
+          "name": "Santa Paula Creek",
+          "huc": "1807010209",
+          "main_county": "Ventura",
+          "pounds": 36467.79,
+          "applications": 3727,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 19551.34
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 6879.16
+            },
+            {
+              "chemical": "PROMETRYN",
+              "lbs": 2596.88
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807010209"
+        },
+        {
+          "rank": 4,
+          "name": "Hopper Canyon",
+          "huc": "1807010208",
+          "main_county": "Ventura",
+          "pounds": 23625.11,
+          "applications": 3013,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 14434.33
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 3040.65
+            },
+            {
+              "chemical": "DITHIOPYR",
+              "lbs": 2224.92
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807010208"
+        },
+        {
+          "rank": 5,
+          "name": "Paradise Creek-San Luis Rey River",
+          "huc": "1807030302",
+          "main_county": "San Diego",
+          "pounds": 21433.22,
+          "applications": 3832,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 15663.95
+            },
+            {
+              "chemical": "SIMAZINE",
+              "lbs": 1391.51
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 641.6
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807030302"
+        },
+        {
+          "rank": 6,
+          "name": "Laborde Canyon-San Jacinto River",
+          "huc": "1807020202",
+          "main_county": "Riverside",
+          "pounds": 18571.08,
+          "applications": 1138,
+          "top_chemicals": [
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 5793.15
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 5661.07
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 2100.41
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807020202"
+        },
+        {
+          "rank": 7,
+          "name": "Menifee Valley",
+          "huc": "1807020203",
+          "main_county": "Riverside",
+          "pounds": 13860.37,
+          "applications": 942,
+          "top_chemicals": [
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 6651.85
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 4353.52
+            },
+            {
+              "chemical": "TRIFLURALIN",
+              "lbs": 816.28
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807020203"
+        },
+        {
+          "rank": 8,
+          "name": "Matilija Creek",
+          "huc": "1807010101",
+          "main_county": "Ventura",
+          "pounds": 11666.42,
+          "applications": 487,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 5910.3
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 2717.42
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 2092.55
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807010101"
+        },
+        {
+          "rank": 9,
+          "name": "Sandia Canyon",
+          "huc": "1807030205",
+          "main_county": "Riverside",
+          "pounds": 8738.9,
+          "applications": 1990,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 4864.47
+            },
+            {
+              "chemical": "SIMAZINE",
+              "lbs": 1380.43
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 1302.7
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807030205"
+        },
+        {
+          "rank": 10,
+          "name": "Boden Canyon-Santa Ysabel Creek",
+          "huc": "1807030402",
+          "main_county": "San Diego",
+          "pounds": 8289.09,
+          "applications": 1014,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 3839.61
+            },
+            {
+              "chemical": "CAPRYLIC ACID",
+              "lbs": 1693.72
+            },
+            {
+              "chemical": "CAPRIC ACID",
+              "lbs": 1291.67
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1807030402"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "huc4": "1503",
+      "name": "Lower Colorado",
+      "herbicide_pounds": 259865.17,
+      "main_county": "Riverside",
+      "deep_link": "/?tab=data&view=watersheds&region=1503",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Imperial Reservoir",
+          "huc": "15030104",
+          "main_county": "Riverside",
+          "pounds": 224193.42,
+          "applications": 7553,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 132639.33
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 34693.13
+            },
+            {
+              "chemical": "TRIFLURALIN",
+              "lbs": 14095.39
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=15030104"
+        },
+        {
+          "rank": 2,
+          "name": "Lower Colorado",
+          "huc": "15030107",
+          "main_county": "Imperial",
+          "pounds": 35671.75,
+          "applications": 1123,
+          "top_chemicals": [
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 16339.24
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 14576.83
+            },
+            {
+              "chemical": "PROPYZAMIDE",
+              "lbs": 1533.94
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=15030107"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "McCoy Mountains",
+          "huc": "1503010408",
+          "main_county": "Riverside",
+          "pounds": 189638.06,
+          "applications": 6435,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 112083.74
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 30457.21
+            },
+            {
+              "chemical": "TRIFLURALIN",
+              "lbs": 11017.33
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1503010408"
+        },
+        {
+          "rank": 2,
+          "name": "Haughtelin Lake-Colorado River",
+          "huc": "1503010701",
+          "main_county": "Imperial",
+          "pounds": 35671.75,
+          "applications": 1123,
+          "top_chemicals": [
+            {
+              "chemical": "BENSULIDE",
+              "lbs": 16339.24
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 14576.83
+            },
+            {
+              "chemical": "PROPYZAMIDE",
+              "lbs": 1533.94
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1503010701"
+        },
+        {
+          "rank": 3,
+          "name": "Town of Ehrenberg-Colorado River",
+          "huc": "1503010406",
+          "main_county": "Riverside",
+          "pounds": 15269.5,
+          "applications": 280,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 10972.05
+            },
+            {
+              "chemical": "UREA DIHYDROGEN SULFATE",
+              "lbs": 2171.35
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 752.74
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1503010406"
+        },
+        {
+          "rank": 4,
+          "name": "Petes Wash-Colorado River",
+          "huc": "1503010407",
+          "main_county": "Riverside",
+          "pounds": 11930.6,
+          "applications": 486,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 7325.8
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1967.2
+            },
+            {
+              "chemical": "UREA DIHYDROGEN SULFATE",
+              "lbs": 503.43
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1503010407"
+        },
+        {
+          "rank": 5,
+          "name": "Cibola Lake-Colorado River",
+          "huc": "1503010411",
+          "main_county": "Imperial",
+          "pounds": 5444.72,
+          "applications": 318,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1899.05
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1515.98
+            },
+            {
+              "chemical": "TRIFLURALIN",
+              "lbs": 1082.0
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1503010411"
+        },
+        {
+          "rank": 6,
+          "name": "Riverside Mountains",
+          "huc": "1503010404",
+          "main_county": "Riverside",
+          "pounds": 1910.53,
+          "applications": 34,
+          "top_chemicals": [
+            {
+              "chemical": "TRIFLURALIN",
+              "lbs": 1548.0
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 358.69
+            },
+            {
+              "chemical": "FLUMIOXAZIN",
+              "lbs": 3.84
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1503010404"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "huc4": "1801",
+      "name": "Klamath-Northern California Coastal",
+      "herbicide_pounds": 221895.21,
+      "main_county": "Siskiyou",
+      "deep_link": "/?tab=data&view=watersheds&region=1801",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Russian",
+          "huc": "18010110",
+          "main_county": "Sonoma",
+          "pounds": 68383.29,
+          "applications": 8823,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 38061.87
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 15879.51
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 4780.65
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010110"
+        },
+        {
+          "rank": 2,
+          "name": "Lost",
+          "huc": "18010204",
+          "main_county": "Modoc",
+          "pounds": 52650.66,
+          "applications": 1701,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 11375.46
+            },
+            {
+              "chemical": "METRIBUZIN",
+              "lbs": 8852.88
+            },
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 8384.94
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010204"
+        },
+        {
+          "rank": 3,
+          "name": "Butte",
+          "huc": "18010205",
+          "main_county": "Siskiyou",
+          "pounds": 20365.77,
+          "applications": 374,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 8229.81
+            },
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 2887.22
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1481.56
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010205"
+        },
+        {
+          "rank": 4,
+          "name": "Trinity",
+          "huc": "18010211",
+          "main_county": "Trinity",
+          "pounds": 17992.22,
+          "applications": 471,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 13886.7
+            },
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 2801.59
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 783.96
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010211"
+        },
+        {
+          "rank": 5,
+          "name": "Scott",
+          "huc": "18010208",
+          "main_county": "Siskiyou",
+          "pounds": 13063.93,
+          "applications": 637,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 5345.56
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 1494.85
+            },
+            {
+              "chemical": "METRIBUZIN",
+              "lbs": 1465.56
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010208"
+        },
+        {
+          "rank": 6,
+          "name": "Mad-Redwood",
+          "huc": "18010102",
+          "main_county": "Humboldt",
+          "pounds": 10372.32,
+          "applications": 812,
+          "top_chemicals": [
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 5334.1
+            },
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 2699.99
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1132.48
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010102"
+        },
+        {
+          "rank": 7,
+          "name": "Upper Klamath",
+          "huc": "18010206",
+          "main_county": "Siskiyou",
+          "pounds": 8842.25,
+          "applications": 87,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 5158.91
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 2641.49
+            },
+            {
+              "chemical": "Clopyralid and salts",
+              "lbs": 408.68
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010206"
+        },
+        {
+          "rank": 8,
+          "name": "Big-Navarro-Garcia",
+          "huc": "18010108",
+          "main_county": "Mendocino",
+          "pounds": 7729.49,
+          "applications": 506,
+          "top_chemicals": [
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 3243.61
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2899.4
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 663.19
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010108"
+        },
+        {
+          "rank": 9,
+          "name": "Lower Klamath",
+          "huc": "18010209",
+          "main_county": "Humboldt",
+          "pounds": 5688.72,
+          "applications": 330,
+          "top_chemicals": [
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 3496.61
+            },
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 1995.25
+            },
+            {
+              "chemical": "Clopyralid and salts",
+              "lbs": 117.74
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010209"
+        },
+        {
+          "rank": 10,
+          "name": "Shasta",
+          "huc": "18010207",
+          "main_county": "Siskiyou",
+          "pounds": 4934.16,
+          "applications": 234,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2163.79
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 932.21
+            },
+            {
+              "chemical": "HEXAZINONE",
+              "lbs": 772.06
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18010207"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Anderson Rose Diversion Dam-Lost River",
+          "huc": "1801020409",
+          "main_county": "Modoc",
+          "pounds": 32665.17,
+          "applications": 1083,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 7561.42
+            },
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 6349.5
+            },
+            {
+              "chemical": "METRIBUZIN",
+              "lbs": 5438.56
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801020409"
+        },
+        {
+          "rank": 2,
+          "name": "Gill Creek-Russian River",
+          "huc": "1801011006",
+          "main_county": "Sonoma",
+          "pounds": 24580.02,
+          "applications": 2468,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 15664.31
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 4865.16
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1842.92
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801011006"
+        },
+        {
+          "rank": 3,
+          "name": "Lower Santa Rosa Creek",
+          "huc": "1801011007",
+          "main_county": "Sonoma",
+          "pounds": 12509.36,
+          "applications": 2220,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 5111.24
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 4449.52
+            },
+            {
+              "chemical": "FLUMIOXAZIN",
+              "lbs": 830.72
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801011007"
+        },
+        {
+          "rank": 4,
+          "name": "Feliz Creek",
+          "huc": "1801011004",
+          "main_county": "Mendocino",
+          "pounds": 11669.21,
+          "applications": 1089,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 7210.92
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 1433.8
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 1349.97
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801011004"
+        },
+        {
+          "rank": 5,
+          "name": "The Panhandle",
+          "huc": "1801020410",
+          "main_county": "Modoc",
+          "pounds": 11442.69,
+          "applications": 378,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1967.17
+            },
+            {
+              "chemical": "METRIBUZIN",
+              "lbs": 1675.79
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 1670.38
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801020410"
+        },
+        {
+          "rank": 6,
+          "name": "Modac Gulch-Butte Valley",
+          "huc": "1801020503",
+          "main_county": "Siskiyou",
+          "pounds": 10981.89,
+          "applications": 212,
+          "top_chemicals": [
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 2887.22
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2761.33
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1481.56
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801020503"
+        },
+        {
+          "rank": 7,
+          "name": "Porter Creek-Russian River",
+          "huc": "1801011009",
+          "main_county": "Sonoma",
+          "pounds": 10320.1,
+          "applications": 1663,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 5058.83
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 2666.94
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 999.48
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801011009"
+        },
+        {
+          "rank": 8,
+          "name": "Garner Mountain-Long Prairie",
+          "huc": "1801020502",
+          "main_county": "Siskiyou",
+          "pounds": 8461.5,
+          "applications": 133,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 4942.06
+            },
+            {
+              "chemical": "MCPA and salts",
+              "lbs": 1171.3
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 738.25
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801020502"
+        },
+        {
+          "rank": 9,
+          "name": "Horse Creek",
+          "huc": "1801020610",
+          "main_county": "Siskiyou",
+          "pounds": 7444.8,
+          "applications": 56,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 4105.72
+            },
+            {
+              "chemical": "OXYFLUORFEN",
+              "lbs": 2641.49
+            },
+            {
+              "chemical": "Clopyralid and salts",
+              "lbs": 396.01
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801020610"
+        },
+        {
+          "rank": 10,
+          "name": "Big French Creek",
+          "huc": "1801021111",
+          "main_county": "Trinity",
+          "pounds": 6429.06,
+          "applications": 70,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 5510.19
+            },
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 874.14
+            },
+            {
+              "chemical": "Clopyralid and salts",
+              "lbs": 17.8
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1801021111"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "huc4": "1805",
+      "name": "San Francisco Bay",
+      "herbicide_pounds": 89678.27,
+      "main_county": "Napa",
+      "deep_link": "/?tab=data&view=watersheds&region=1805",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "San Pablo Bay",
+          "huc": "18050002",
+          "main_county": "Napa",
+          "pounds": 55478.71,
+          "applications": 7554,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 27652.96
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 10744.86
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 5751.89
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18050002"
+        },
+        {
+          "rank": 2,
+          "name": "Suisun Bay",
+          "huc": "18050001",
+          "main_county": "Solano",
+          "pounds": 25368.49,
+          "applications": 1061,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 7484.9
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 7061.49
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 3690.63
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18050001"
+        },
+        {
+          "rank": 3,
+          "name": "San Francisco Bay",
+          "huc": "18050004",
+          "main_county": "Alameda",
+          "pounds": 5353.97,
+          "applications": 1184,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2226.28
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1183.43
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 778.41
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18050004"
+        },
+        {
+          "rank": 4,
+          "name": "Coyote",
+          "huc": "18050003",
+          "main_county": "Santa Clara",
+          "pounds": 2060.9,
+          "applications": 214,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1136.95
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 178.92
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 170.45
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18050003"
+        },
+        {
+          "rank": 5,
+          "name": "San Francisco Coastal South",
+          "huc": "18050006",
+          "main_county": "San Mateo",
+          "pounds": 918.5,
+          "applications": 141,
+          "top_chemicals": [
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 576.75
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 118.18
+            },
+            {
+              "chemical": "SIMAZINE",
+              "lbs": 53.87
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18050006"
+        },
+        {
+          "rank": 6,
+          "name": "Tomales-Drake Bays",
+          "huc": "18050005",
+          "main_county": "Marin",
+          "pounds": 497.7,
+          "applications": 75,
+          "top_chemicals": [
+            {
+              "chemical": "Aminopyralid and salts",
+              "lbs": 243.05
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 141.84
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 39.77
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18050005"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Lake Curry-Suisun Creek",
+          "huc": "1805000101",
+          "main_county": "Solano",
+          "pounds": 23757.28,
+          "applications": 971,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 7185.45
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 7061.49
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 3664.17
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000101"
+        },
+        {
+          "rank": 2,
+          "name": "Upper Napa River",
+          "huc": "1805000202",
+          "main_county": "Napa",
+          "pounds": 20668.9,
+          "applications": 3353,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 10283.28
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 3508.75
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 2693.17
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000202"
+        },
+        {
+          "rank": 3,
+          "name": "Carneros Creek-Frontal San Pablo Bay Estuaries",
+          "huc": "1805000205",
+          "main_county": "Sonoma",
+          "pounds": 10069.17,
+          "applications": 1115,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 5766.58
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 2019.31
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 612.62
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000205"
+        },
+        {
+          "rank": 4,
+          "name": "Chiles Creek",
+          "huc": "1805000201",
+          "main_county": "Napa",
+          "pounds": 7248.41,
+          "applications": 1240,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 3184.06
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 1798.89
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 942.47
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000201"
+        },
+        {
+          "rank": 5,
+          "name": "Novato Creek-Frontal San Pablo Bay Estuaries",
+          "huc": "1805000208",
+          "main_county": "Sonoma",
+          "pounds": 4876.37,
+          "applications": 206,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2486.87
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 801.9
+            },
+            {
+              "chemical": "Bromoxynil and esters",
+              "lbs": 774.45
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000208"
+        },
+        {
+          "rank": 6,
+          "name": "Upper Sonoma Creek",
+          "huc": "1805000203",
+          "main_county": "Sonoma",
+          "pounds": 4783.82,
+          "applications": 615,
+          "top_chemicals": [
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 1778.9
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1705.01
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 573.43
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000203"
+        },
+        {
+          "rank": 7,
+          "name": "American Canyon Creek-Frontal San Pablo Bay Estuaries",
+          "huc": "1805000204",
+          "main_county": "Napa",
+          "pounds": 4482.11,
+          "applications": 455,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2628.04
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 628.83
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 401.32
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000204"
+        },
+        {
+          "rank": 8,
+          "name": "Tolay Creek-Frontal San Pablo Bay Estuaries",
+          "huc": "1805000206",
+          "main_county": "Sonoma",
+          "pounds": 3290.91,
+          "applications": 531,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1566.3
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 776.03
+            },
+            {
+              "chemical": "Clopyralid and salts",
+              "lbs": 292.86
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000206"
+        },
+        {
+          "rank": 9,
+          "name": "Upper Arroyo Mocho",
+          "huc": "1805000403",
+          "main_county": "Alameda",
+          "pounds": 2364.13,
+          "applications": 606,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1012.95
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 691.91
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 344.4
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000403"
+        },
+        {
+          "rank": 10,
+          "name": "Upper Penitencia Creek-Coyote Creek",
+          "huc": "1805000302",
+          "main_county": "Santa Clara",
+          "pounds": 1514.91,
+          "applications": 150,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 766.08
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 170.45
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 164.82
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1805000302"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "huc4": "1808",
+      "name": "North Lahontan",
+      "herbicide_pounds": 40001.52,
+      "main_county": "Lassen",
+      "deep_link": "/?tab=data&view=watersheds&region=1808",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Honey-Eagle Lakes",
+          "huc": "18080003",
+          "main_county": "Lassen",
+          "pounds": 27843.0,
+          "applications": 458,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 18277.45
+            },
+            {
+              "chemical": "HEXAZINONE",
+              "lbs": 5195.65
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 801.6
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18080003"
+        },
+        {
+          "rank": 2,
+          "name": "Madeline Plains",
+          "huc": "18080002",
+          "main_county": "Lassen",
+          "pounds": 8219.77,
+          "applications": 150,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 3396.24
+            },
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 2242.48
+            },
+            {
+              "chemical": "METRIBUZIN",
+              "lbs": 1568.41
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18080002"
+        },
+        {
+          "rank": 3,
+          "name": "Surprise Valley",
+          "huc": "18080001",
+          "main_county": "Modoc",
+          "pounds": 3938.76,
+          "applications": 102,
+          "top_chemicals": [
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 2214.9
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 772.6
+            },
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 359.02
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18080001"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Headwaters Susan River",
+          "huc": "1808000304",
+          "main_county": "Lassen",
+          "pounds": 19816.32,
+          "applications": 253,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 15124.68
+            },
+            {
+              "chemical": "HEXAZINONE",
+              "lbs": 3394.88
+            },
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 653.67
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000304"
+        },
+        {
+          "rank": 2,
+          "name": "Van Loan Creek",
+          "huc": "1808000202",
+          "main_county": "Lassen",
+          "pounds": 8219.77,
+          "applications": 150,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 3396.24
+            },
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 2242.48
+            },
+            {
+              "chemical": "METRIBUZIN",
+              "lbs": 1568.41
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000202"
+        },
+        {
+          "rank": 3,
+          "name": "Lake Leavitt-Susan River",
+          "huc": "1808000307",
+          "main_county": "Lassen",
+          "pounds": 2743.66,
+          "applications": 96,
+          "top_chemicals": [
+            {
+              "chemical": "HEXAZINONE",
+              "lbs": 1252.5
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 613.15
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 301.82
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000307"
+        },
+        {
+          "rank": 4,
+          "name": "Sand Creek-Frontal Middle Alkali Lake",
+          "huc": "1808000102",
+          "main_county": "Modoc",
+          "pounds": 2728.68,
+          "applications": 85,
+          "top_chemicals": [
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 1866.55
+            },
+            {
+              "chemical": "PARAQUAT DICHLORIDE",
+              "lbs": 359.02
+            },
+            {
+              "chemical": "Dicamba and salts",
+              "lbs": 302.65
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000102"
+        },
+        {
+          "rank": 5,
+          "name": "Robinson Canyon-Long Valley Creek",
+          "huc": "1808000313",
+          "main_county": "Lassen",
+          "pounds": 2302.61,
+          "applications": 52,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 589.62
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 557.05
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 452.65
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000313"
+        },
+        {
+          "rank": 6,
+          "name": "Headwaters Long Valley Creek",
+          "huc": "1808000312",
+          "main_county": "Lassen",
+          "pounds": 1274.19,
+          "applications": 15,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1274.19
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000312"
+        },
+        {
+          "rank": 7,
+          "name": "Schamp Creek",
+          "huc": "1808000101",
+          "main_county": "Modoc",
+          "pounds": 972.55,
+          "applications": 15,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 564.75
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 348.34
+            },
+            {
+              "chemical": "Dicamba and salts",
+              "lbs": 36.0
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000101"
+        },
+        {
+          "rank": 8,
+          "name": "Headwaters Pine Creek",
+          "huc": "1808000301",
+          "main_county": "Lassen",
+          "pounds": 786.53,
+          "applications": 14,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 637.8
+            },
+            {
+              "chemical": "HEXAZINONE",
+              "lbs": 140.28
+            },
+            {
+              "chemical": "Aminopyralid and salts",
+              "lbs": 8.45
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000301"
+        },
+        {
+          "rank": 9,
+          "name": "Baxter Creek",
+          "huc": "1808000308",
+          "main_county": "Lassen",
+          "pounds": 487.1,
+          "applications": 14,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 253.79
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 124.06
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 38.01
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000308"
+        },
+        {
+          "rank": 10,
+          "name": "Pine Creek-Frontal Horse Lake",
+          "huc": "1808000306",
+          "main_county": "Lassen",
+          "pounds": 427.81,
+          "applications": 12,
+          "top_chemicals": [
+            {
+              "chemical": "HEXAZINONE",
+              "lbs": 403.5
+            },
+            {
+              "chemical": "Aminopyralid and salts",
+              "lbs": 24.31
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1808000306"
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "huc4": "1809",
+      "name": "Northern Mojave-Mono Lake",
+      "herbicide_pounds": 28430.8,
+      "main_county": "Los Angeles",
+      "deep_link": "/?tab=data&view=watersheds&region=1809",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Antelope-Fremont Valleys",
+          "huc": "18090206",
+          "main_county": "Los Angeles",
+          "pounds": 17245.06,
+          "applications": 379,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 7829.06
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 3337.53
+            },
+            {
+              "chemical": "DIURON",
+              "lbs": 1307.64
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18090206"
+        },
+        {
+          "rank": 2,
+          "name": "Coyote-Cuddeback Lakes",
+          "huc": "18090207",
+          "main_county": "San Bernardino",
+          "pounds": 5149.22,
+          "applications": 39,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 3916.91
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1193.75
+            },
+            {
+              "chemical": "Imazethapyr and salts",
+              "lbs": 38.56
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18090207"
+        },
+        {
+          "rank": 3,
+          "name": "Indian Wells-Searles Valleys",
+          "huc": "18090205",
+          "main_county": "Kern",
+          "pounds": 2207.18,
+          "applications": 31,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2052.92
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 46.98
+            },
+            {
+              "chemical": "Bromoxynil and esters",
+              "lbs": 42.06
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18090205"
+        },
+        {
+          "rank": 4,
+          "name": "Mojave",
+          "huc": "18090208",
+          "main_county": "San Bernardino",
+          "pounds": 1830.85,
+          "applications": 23,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 1364.93
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 312.5
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 113.89
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18090208"
+        },
+        {
+          "rank": 5,
+          "name": "Crowley Lake",
+          "huc": "18090102",
+          "main_county": "Inyo",
+          "pounds": 1615.44,
+          "applications": 32,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1136.36
+            },
+            {
+              "chemical": "DIURON",
+              "lbs": 212.6
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 126.41
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18090102"
+        },
+        {
+          "rank": 6,
+          "name": "Owens Lake",
+          "huc": "18090103",
+          "main_county": "Inyo",
+          "pounds": 383.06,
+          "applications": 5,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 380.06
+            },
+            {
+              "chemical": "Imazamox and salts",
+              "lbs": 2.99
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18090103"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "180902062401",
+          "huc": "1809020624",
+          "main_county": "Los Angeles",
+          "pounds": 7487.05,
+          "applications": 115,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 4080.66
+            },
+            {
+              "chemical": "DIURON",
+              "lbs": 1307.64
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 862.93
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809020624"
+        },
+        {
+          "rank": 2,
+          "name": "Hinkley Valley",
+          "huc": "1809020710",
+          "main_county": "San Bernardino",
+          "pounds": 4430.29,
+          "applications": 36,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 3197.99
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1193.75
+            },
+            {
+              "chemical": "Imazethapyr and salts",
+              "lbs": 38.56
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809020710"
+        },
+        {
+          "rank": 3,
+          "name": "Tylerhorse Canyon",
+          "huc": "1809020618",
+          "main_county": "Kern",
+          "pounds": 2648.13,
+          "applications": 18,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2047.03
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 583.73
+            },
+            {
+              "chemical": "SAFLUFENACIL",
+              "lbs": 17.37
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809020618"
+        },
+        {
+          "rank": 4,
+          "name": "Mescal Creek",
+          "huc": "1809020619",
+          "main_county": "Los Angeles",
+          "pounds": 2400.08,
+          "applications": 89,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 873.66
+            },
+            {
+              "chemical": "LINURON",
+              "lbs": 337.5
+            },
+            {
+              "chemical": "PRODIAMINE",
+              "lbs": 282.96
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809020619"
+        },
+        {
+          "rank": 5,
+          "name": "Indian Wells Canyon",
+          "huc": "1809020507",
+          "main_county": "Kern",
+          "pounds": 2207.18,
+          "applications": 31,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 2052.92
+            },
+            {
+              "chemical": "Glufosinate and salts",
+              "lbs": 46.98
+            },
+            {
+              "chemical": "Bromoxynil and esters",
+              "lbs": 42.06
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809020507"
+        },
+        {
+          "rank": 6,
+          "name": "Sangers Slough-Owens River",
+          "huc": "1809010208",
+          "main_county": "Inyo",
+          "pounds": 1155.32,
+          "applications": 9,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1136.36
+            },
+            {
+              "chemical": "Imazamox and salts",
+              "lbs": 18.96
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809010208"
+        },
+        {
+          "rank": 7,
+          "name": "Town of Lenwood-Mojave River",
+          "huc": "1809020811",
+          "main_county": "San Bernardino",
+          "pounds": 1147.63,
+          "applications": 8,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 825.69
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 312.5
+            },
+            {
+              "chemical": "Imazethapyr and salts",
+              "lbs": 9.44
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809020811"
+        },
+        {
+          "rank": 8,
+          "name": "Rock Creek",
+          "huc": "1809020623",
+          "main_county": "Los Angeles",
+          "pounds": 1093.64,
+          "applications": 60,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 633.41
+            },
+            {
+              "chemical": "LINURON",
+              "lbs": 180.0
+            },
+            {
+              "chemical": "FLUAZIFOP-P-BUTYL",
+              "lbs": 166.96
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809020623"
+        },
+        {
+          "rank": 9,
+          "name": "Piute Ponds",
+          "huc": "1809020615",
+          "main_county": "Los Angeles",
+          "pounds": 1018.5,
+          "applications": 20,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 897.8
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 58.08
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 35.83
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809020615"
+        },
+        {
+          "rank": 10,
+          "name": "Le Montaine Creek",
+          "huc": "1809020609",
+          "main_county": "Los Angeles",
+          "pounds": 936.58,
+          "applications": 11,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 698.94
+            },
+            {
+              "chemical": "S-METOLACHLOR",
+              "lbs": 146.07
+            },
+            {
+              "chemical": "LINURON",
+              "lbs": 91.58
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1809020609"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "huc4": "1606",
+      "name": "Central Nevada Desert Basins",
+      "herbicide_pounds": 4221.81,
+      "main_county": "Mono",
+      "deep_link": "/?tab=data&view=watersheds&region=1606",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Fish Lake-Soda Spring Valleys",
+          "huc": "16060010",
+          "main_county": "Mono",
+          "pounds": 3214.88,
+          "applications": 19,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 2229.16
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 845.28
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 140.45
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=16060010"
+        },
+        {
+          "rank": 2,
+          "name": "Ivanpah-Pahrump Valleys",
+          "huc": "16060015",
+          "main_county": "San Bernardino",
+          "pounds": 1006.93,
+          "applications": 12,
+          "top_chemicals": [
+            {
+              "chemical": "DIURON",
+              "lbs": 759.7
+            },
+            {
+              "chemical": "CLETHODIM",
+              "lbs": 128.63
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 113.64
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=16060015"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Fish Lake",
+          "huc": "1606001013",
+          "main_county": "Mono",
+          "pounds": 2315.64,
+          "applications": 11,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 1566.28
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 749.36
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1606001013"
+        },
+        {
+          "rank": 2,
+          "name": "Keystone Wash-Frontal Mesquite Lake",
+          "huc": "1606001508",
+          "main_county": "San Bernardino",
+          "pounds": 1006.93,
+          "applications": 12,
+          "top_chemicals": [
+            {
+              "chemical": "DIURON",
+              "lbs": 759.7
+            },
+            {
+              "chemical": "CLETHODIM",
+              "lbs": 128.63
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 113.64
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1606001508"
+        },
+        {
+          "rank": 3,
+          "name": "Sylvania Canyon-Frontal Fish Lake Valley",
+          "huc": "1606001010",
+          "main_county": "Mono",
+          "pounds": 712.42,
+          "applications": 4,
+          "top_chemicals": [
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 571.97
+            },
+            {
+              "chemical": "2,4-D and salts",
+              "lbs": 140.45
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1606001010"
+        },
+        {
+          "rank": 4,
+          "name": "Toler Creek-Frontal Fish Lake Valley",
+          "huc": "1606001009",
+          "main_county": "Mono",
+          "pounds": 186.83,
+          "applications": 4,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 95.92
+            },
+            {
+              "chemical": "PENDIMETHALIN",
+              "lbs": 90.91
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1606001009"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "huc4": "1710",
+      "name": "Oregon-Washington Coastal",
+      "herbicide_pounds": 1506.37,
+      "main_county": "Del Norte",
+      "deep_link": "/?tab=data&view=watersheds&region=1710",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Illinois",
+          "huc": "17100311",
+          "main_county": "Del Norte",
+          "pounds": 1230.89,
+          "applications": 22,
+          "top_chemicals": [
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 1222.31
+            },
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 8.58
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=17100311"
+        },
+        {
+          "rank": 2,
+          "name": "Chetco",
+          "huc": "17100312",
+          "main_county": "Del Norte",
+          "pounds": 275.48,
+          "applications": 28,
+          "top_chemicals": [
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 97.05
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 60.61
+            },
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 43.67
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=17100312"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Elk Creek",
+          "huc": "1710031104",
+          "main_county": "Del Norte",
+          "pounds": 1230.89,
+          "applications": 22,
+          "top_chemicals": [
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 1222.31
+            },
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 8.58
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1710031104"
+        },
+        {
+          "rank": 2,
+          "name": "Tuttle Creek-Frontal Pacific Ocean",
+          "huc": "1710031203",
+          "main_county": "Del Norte",
+          "pounds": 166.98,
+          "applications": 16,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 43.67
+            },
+            {
+              "chemical": "DIURON",
+              "lbs": 36.03
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 34.0
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1710031203"
+        },
+        {
+          "rank": 3,
+          "name": "South Fork Winchuck River-Winchuck River",
+          "huc": "1710031202",
+          "main_county": "Del Norte",
+          "pounds": 108.5,
+          "applications": 12,
+          "top_chemicals": [
+            {
+              "chemical": "Imazapyr and salts",
+              "lbs": 76.05
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 26.61
+            },
+            {
+              "chemical": "Clopyralid and salts",
+              "lbs": 4.75
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1710031202"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "huc4": "1605",
+      "name": "Central Lahontan",
+      "herbicide_pounds": 241.55,
+      "main_county": "Placer",
+      "deep_link": "/?tab=data&view=watersheds&region=1605",
+      "top_huc8_herbicides": [
+        {
+          "rank": 1,
+          "name": "Truckee",
+          "huc": "16050102",
+          "main_county": "Placer",
+          "pounds": 241.55,
+          "applications": 11,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 235.12
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 6.42
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=16050102"
+        }
+      ],
+      "top_huc10_herbicides": [
+        {
+          "rank": 1,
+          "name": "Washeshu Creek-Truckee River",
+          "huc": "1605010202",
+          "main_county": "Placer",
+          "pounds": 241.55,
+          "applications": 11,
+          "top_chemicals": [
+            {
+              "chemical": "Glyphosate and salts",
+              "lbs": 235.12
+            },
+            {
+              "chemical": "Triclopyr and salts",
+              "lbs": 6.42
+            }
+          ],
+          "deep_link": "/?tab=map&layer=watersheds&scale=huc10&huc=1605010202"
+        }
+      ],
+      "rank": 14
+    }
+  ],
+  "oregon_huc8": [
+    {
+      "rank": 1,
+      "name": "Umpqua",
+      "huc": "17100303",
+      "applications": 13790,
+      "acres": 910536.0,
+      "unit": "applications_and_acres"
+    },
+    {
+      "rank": 2,
+      "name": "Upper Willamette",
+      "huc": "17090003",
+      "applications": 8651,
+      "acres": 647777.3,
+      "unit": "applications_and_acres"
+    },
+    {
+      "rank": 3,
+      "name": "South Umpqua",
+      "huc": "17100302",
+      "applications": 7613,
+      "acres": 524420.7,
+      "unit": "applications_and_acres"
+    },
+    {
+      "rank": 4,
+      "name": "Coquille",
+      "huc": "17100305",
+      "applications": 6812,
+      "acres": 358947.2,
+      "unit": "applications_and_acres"
+    },
+    {
+      "rank": 5,
+      "name": "Lower Rogue",
+      "huc": "17100310",
+      "applications": 4610,
+      "acres": 126361.1,
+      "unit": "applications_and_acres"
+    },
+    {
+      "rank": 6,
+      "name": "South Santiam",
+      "huc": "17090006",
+      "applications": 4479,
+      "acres": 335046.2,
+      "unit": "applications_and_acres"
+    },
+    {
+      "rank": 7,
+      "name": "North Umpqua",
+      "huc": "17100301",
+      "applications": 3872,
+      "acres": 425133.0,
+      "unit": "applications_and_acres"
+    },
+    {
+      "rank": 8,
+      "name": "Siuslaw",
+      "huc": "17100206",
+      "applications": 3612,
+      "acres": 246772.1,
+      "unit": "applications_and_acres"
+    },
+    {
+      "rank": 9,
+      "name": "Upper Rogue",
+      "huc": "17100307",
+      "applications": 3598,
+      "acres": 285742.4,
+      "unit": "applications_and_acres"
+    },
+    {
+      "rank": 10,
+      "name": "Nehalem",
+      "huc": "17100202",
+      "applications": 3578,
+      "acres": 232319.8,
+      "unit": "applications_and_acres"
+    }
+  ],
+  "oregon_note": "Oregon mapped records have application counts and acres, not pounds. They are listed separately.",
+  "coverage_warning": "Only California has comparable statewide pound data on this site. These rankings are not a national census.",
+  "years_california": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "california_huc8_2024_herbicides": [
+    {
+      "rank": 1,
+      "name": "Tulare Lake Bed",
+      "huc": "18030012",
+      "main_county": "Kings",
+      "pounds": 2540191.82,
+      "applications": 49238,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 1204913.9
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 369248.22
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 287797.68
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030012"
+    },
+    {
+      "rank": 2,
+      "name": "Sacramento-Stone Corral",
+      "huc": "18020104",
+      "main_county": "Colusa",
+      "pounds": 2118681.49,
+      "applications": 31081,
+      "top_chemicals": [
+        {
+          "chemical": "PROPANIL",
+          "lbs": 1038177.69
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 531038.55
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 112852.7
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020104"
+    },
+    {
+      "rank": 3,
+      "name": "Middle San Joaquin-Lower Chowchilla",
+      "huc": "18040001",
+      "main_county": "Merced",
+      "pounds": 2060328.46,
+      "applications": 50097,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 1168427.72
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 305568.31
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 193478.11
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040001"
+    },
+    {
+      "rank": 4,
+      "name": "Upper Dry",
+      "huc": "18030009",
+      "main_county": "Fresno",
+      "pounds": 1915448.91,
+      "applications": 48431,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 1059302.01
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 267575.43
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 213354.14
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030009"
+    },
+    {
+      "rank": 5,
+      "name": "Salton Sea",
+      "huc": "18100204",
+      "main_county": "Imperial",
+      "pounds": 1092075.4,
+      "applications": 16300,
+      "top_chemicals": [
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 329423.17
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 171710.97
+        },
+        {
+          "chemical": "EPTC",
+          "lbs": 116266.77
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18100204"
+    },
+    {
+      "rank": 6,
+      "name": "Butte Creek",
+      "huc": "18020158",
+      "main_county": "Butte",
+      "pounds": 881559.15,
+      "applications": 10263,
+      "top_chemicals": [
+        {
+          "chemical": "PROPANIL",
+          "lbs": 553061.39
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 120036.01
+        },
+        {
+          "chemical": "THIOBENCARB",
+          "lbs": 83939.16
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020158"
+    },
+    {
+      "rank": 7,
+      "name": "Middle Kern-Upper Tehachapi-Grapevine",
+      "huc": "18030003",
+      "main_county": "Kern",
+      "pounds": 826940.46,
+      "applications": 15689,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 343216.6
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 135800.63
+        },
+        {
+          "chemical": "OXYFLUORFEN",
+          "lbs": 111973.32
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030003"
+    },
+    {
+      "rank": 8,
+      "name": "Upper Deer-Upper White",
+      "huc": "18030005",
+      "main_county": "Tulare",
+      "pounds": 816500.83,
+      "applications": 25151,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 421675.55
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 142155.62
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 114708.78
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030005"
+    },
+    {
+      "rank": 9,
+      "name": "Lower San Joaquin River",
+      "huc": "18040002",
+      "main_county": "Stanislaus",
+      "pounds": 700250.25,
+      "applications": 24474,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 411687.51
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 113424.97
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 43811.63
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040002"
+    },
+    {
+      "rank": 10,
+      "name": "Lower Sacramento",
+      "huc": "18020163",
+      "main_county": "Yolo",
+      "pounds": 687916.41,
+      "applications": 16552,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 352768.59
+        },
+        {
+          "chemical": "Glufosinate and salts",
+          "lbs": 59870.88
+        },
+        {
+          "chemical": "S-METOLACHLOR",
+          "lbs": 53217.03
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020163"
+    }
+  ],
+  "california_huc8_2024_all_pesticides": [
+    {
+      "rank": 1,
+      "name": "Upper Dry",
+      "huc": "18030009",
+      "main_county": "Fresno",
+      "pounds": 14650480.11,
+      "applications": 211792,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 4908919.59
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 2677270.44
+        },
+        {
+          "chemical": "POTASSIUM N-METHYLDITHIOCARBAMATE",
+          "lbs": 2293077.66
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030009"
+    },
+    {
+      "rank": 2,
+      "name": "Tulare Lake Bed",
+      "huc": "18030012",
+      "main_county": "Kern",
+      "pounds": 14076856.49,
+      "applications": 192812,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 3791676.94
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 3473891.28
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 1204913.9
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030012"
+    },
+    {
+      "rank": 3,
+      "name": "Middle San Joaquin-Lower Chowchilla",
+      "huc": "18040001",
+      "main_county": "Madera",
+      "pounds": 11870584.38,
+      "applications": 178828,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 4528427.98
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 1674731.9
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 1168427.72
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040001"
+    },
+    {
+      "rank": 4,
+      "name": "Middle Kern-Upper Tehachapi-Grapevine",
+      "huc": "18030003",
+      "main_county": "Kern",
+      "pounds": 8612761.17,
+      "applications": 72916,
+      "top_chemicals": [
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 2809652.87
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 1536800.57
+        },
+        {
+          "chemical": "METAM-SODIUM",
+          "lbs": 1148510.19
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030003"
+    },
+    {
+      "rank": 5,
+      "name": "Upper Deer-Upper White",
+      "huc": "18030005",
+      "main_county": "Tulare",
+      "pounds": 7986589.66,
+      "applications": 107315,
+      "top_chemicals": [
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 3003316.17
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 1998197.21
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 421675.55
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030005"
+    },
+    {
+      "rank": 6,
+      "name": "Upper Kaweah",
+      "huc": "18030007",
+      "main_county": "Tulare",
+      "pounds": 5972938.78,
+      "applications": 167417,
+      "top_chemicals": [
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 3259314.78
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 370611.82
+        },
+        {
+          "chemical": "KAOLIN",
+          "lbs": 338408.15
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030007"
+    },
+    {
+      "rank": 7,
+      "name": "Salinas",
+      "huc": "18060005",
+      "main_county": "Monterey",
+      "pounds": 5561377.99,
+      "applications": 489228,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 1014314.99
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 909092.92
+        },
+        {
+          "chemical": "CHLOROPICRIN",
+          "lbs": 767676.28
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060005"
+    },
+    {
+      "rank": 8,
+      "name": "Upper Mokelumne",
+      "huc": "18040012",
+      "main_county": "San Joaquin",
+      "pounds": 4954883.97,
+      "applications": 40331,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 4392597.73
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 115828.96
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 115571.35
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040012"
+    },
+    {
+      "rank": 9,
+      "name": "Calleguas",
+      "huc": "18070103",
+      "main_county": "Ventura",
+      "pounds": 4326743.57,
+      "applications": 72830,
+      "top_chemicals": [
+        {
+          "chemical": "CHLOROPICRIN",
+          "lbs": 1577974.46
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 829453.09
+        },
+        {
+          "chemical": "POTASSIUM N-METHYLDITHIOCARBAMATE",
+          "lbs": 721898.56
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070103"
+    },
+    {
+      "rank": 10,
+      "name": "Lower Sacramento",
+      "huc": "18020163",
+      "main_county": "Yolo",
+      "pounds": 4292946.56,
+      "applications": 62688,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 2458019.12
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 576036.66
+        },
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 352768.59
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020163"
+    }
+  ],
+  "prior_year": 2024
+}

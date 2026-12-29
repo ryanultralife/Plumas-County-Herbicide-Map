@@ -1,0 +1,66 @@
+{
+  "source_2020_2024": "CDPR Pesticide Use Report archives, https://files.cdpr.ca.gov/pub/outgoing/pur_archives/",
+  "source_2025": "CDPR statewide 2025 Pesticide Use Report released on a public records request. Not yet in the published annual archive.",
+  "wbd": "USGS Watershed Boundary Dataset",
+  "placement": "CDPR PLSS centroids for COMTRS; section assigned to the watershed that contains the centroid",
+  "straddle_rule": "A section is flagged when sample points about 800 m from the centroid fall in more than one HUC12. The whole section stays with the centroid watershed.",
+  "outlier_rule": "Timberland records (site 30000) are held out when the treated area is at least 1 acre, the chemical amount is at least 50 lb, and the chemical's lb/acre is more than 50 times that chemical's median timberland lb/acre across 2020-2025. The median uses chemicals with at least 8 qualifying timberland rates. Held-out pounds are removed from totals. No corrected amount is substituted.",
+  "years_built": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "placed_applications": 19856076,
+  "placed_lbs": 896462380.95,
+  "unplaced_applications": 4361054,
+  "unplaced_lbs": 94883178.77,
+  "straddle_applications": 9475030,
+  "straddle_lbs": 430901906.65,
+  "held_out_timberland_lbs": 35926.36,
+  "held_out_timberland_chemical_lines": 48,
+  "years": {
+    "2020": {
+      "applications": 4205887,
+      "pesticide_lbs": 191454707.64,
+      "held_out_lbs": 5012.13,
+      "placed_lbs": 174496484.72
+    },
+    "2021": {
+      "applications": 3970181,
+      "pesticide_lbs": 168925930.2,
+      "held_out_lbs": 14763.46,
+      "placed_lbs": 152180232.85
+    },
+    "2022": {
+      "applications": 3885519,
+      "pesticide_lbs": 159748764.74,
+      "held_out_lbs": 5917.66,
+      "placed_lbs": 144563844.44
+    },
+    "2023": {
+      "applications": 3921818,
+      "pesticide_lbs": 153619181.27,
+      "held_out_lbs": 2734.47,
+      "placed_lbs": 138802972.31
+    },
+    "2024": {
+      "applications": 4039148,
+      "pesticide_lbs": 157314754.0,
+      "held_out_lbs": 3666.51,
+      "placed_lbs": 141690359.73
+    },
+    "2025": {
+      "applications": 4194624,
+      "pesticide_lbs": 160282221.87,
+      "held_out_lbs": 5699.79,
+      "placed_lbs": 144728486.9,
+      "source": "records-request release, not yet in the published archive"
+    }
+  },
+  "oregon_mapped_applications": 133706,
+  "oregon_placed_applications": 133706,
+  "county_level_only_excluded": true
+}
