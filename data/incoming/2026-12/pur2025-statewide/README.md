@@ -13,7 +13,9 @@ Prepared, **not loaded**. Database loads are paused until the IO budget recovers
 Same row shape as `build/ingest_dpr_pur.py` / `build/ingest_pur_statewide.py`: `app_id = pur:2025:{USE_NO}`,
 source `pur`, one row per application keeping the active ingredient with the most pounds (amount is that
 AI's pounds, never a sum), adjuvant-only products keep a blank AI and amount, method from `AER_GND_IND`,
-acres from `AREA_TREATED` where the unit is A, lat/lon = PLSS section centroid (blank when COMTRS has no section).
+acres from `AREA_TREATED` where the unit is A, lat/lon = CDPR PLSS section centroid from
+`lib.co_mtrs_centroid` (blank when COMTRS has no section). The earlier `normalize_summary.json`
+counts were produced with the meridian approximation and were not regenerated.
 
 | | Count |
 |---|---|

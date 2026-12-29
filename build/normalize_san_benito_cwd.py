@@ -152,7 +152,8 @@ def plss_centroid(mer, twp, rng, sec):
     g, gd = split_trs(rng)
     if not (t and g):
         return (None, None)
-    return lib.comtrs_centroid(mer, t, td, g, gd, str(sec).strip())
+    lat, lon, _src = lib.plss_centroid(COUNTY_CD, mer, t, td, g, gd, str(sec).strip())
+    return (lat, lon)
 
 
 def find(raw_dir, pattern):

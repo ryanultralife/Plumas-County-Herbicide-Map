@@ -57,6 +57,10 @@ AI pounds.
 rights-of-way, so the point stands for the permit site's section, not a surveyed spot on the
 ditch: approximate.
 
+The committed CSVs were written with `lib.comtrs_centroid` and were not regenerated.
+`build/normalize_san_benito_cwd.py` now calls `lib.plss_centroid` for San Benito (`35`).
+This release is still not loaded.
+
 ## Monthly non-production summary (50 rows)
 
 Report months 2020-05 to 2023-07 (2020: 10 rows, 2021: 14, 2022: 16, 2023: 10).

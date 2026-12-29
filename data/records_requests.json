@@ -13192,14 +13192,14 @@
       "agency": "Metropolitan Council (MN), Data Practices Office",
       "county": "Twin Cities Metro, MN",
       "program": "Regional parks, wastewater treatment facilities, transit rights-of-way and watershed pesticide and herbicide application records, IPM policy and contracts, 2020-present",
-      "channel": "Email (Metropolitan Council)",
+      "channel": "email -> Metropolitan Council online data request portal",
       "ref": null,
       "sent": "2026-12-20",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New MN public records request drafted, not sent. Unsent Gmail draft ID: r-8910184290861120800 (Label_2 / Records Requests). Official channel: Email (datapractices@metc.state.mn.us), verified on https://metrocouncil.org/About-Us/Contact/Data-Requests.aspx. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/056-mn-met-council-herbicide.txt. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Regional parks, wastewater treatment facilities, transit rights-of-way and watershed pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:54 AM PT): Metropolitan Council said all data requests must be submitted via the online data request form on its Data Practices webpage. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-8 2026-12-20] New MN public records request drafted, not sent. Unsent Gmail draft ID: r-8910184290861120800 (Label_2 / Records Requests). Official channel: Email (datapractices@metc.state.mn.us), verified on https://metrocouncil.org/About-Us/Contact/Data-Requests.aspx. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/056-mn-met-council-herbicide.txt. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Regional parks, wastewater treatment facilities, transit rights-of-way and watershed pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:54 AM PT): Metropolitan Council said all data requests must be submitted via the online data request form on its Data Practices webpage. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the Metropolitan Council online data request portal (https://metropolitancouncildatarequest.powerappsportals.us/), the route named in the December 21 reply. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b3-01-mn-met-council-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "mn-washington-county-herbicide",
@@ -14879,7 +14879,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-10 2026-12-20] New MT public records request drafted, not sent. Unsent Gmail draft ID: r-3569668274029802238 (Label_2 / Records Requests). Official channel: Email (cityclerk@laurel.mt.gov), verified on https://cityoflaurelmontana.com/1309/Public-Records-Request. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/023-mt-laurel-city-herbicide.txt. Law cited: Montana Right to Know and Public Records Act (Mont. Code Ann. § 2-6-1001 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, rights-of-way, roadsides, stormwater/drainage channels, trails, golf courses and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 8:20 AM PT): City of Laurel attached a Public Records Request form and said the request will not be processed until the completed form is returned. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-10 2026-12-20] New MT public records request drafted, not sent. Unsent Gmail draft ID: r-3569668274029802238 (Label_2 / Records Requests). Official channel: Email (cityclerk@laurel.mt.gov), verified on https://cityoflaurelmontana.com/1309/Public-Records-Request. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/023-mt-laurel-city-herbicide.txt. Law cited: Montana Right to Know and Public Records Act (Mont. Code Ann. § 2-6-1001 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, rights-of-way, roadsides, stormwater/drainage channels, trails, golf courses and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 8:20 AM PT): City of Laurel attached a Public Records Request form and said the request will not be processed until the completed form is returned. Status sent -> awaiting_us. [refile 2026-12-29] Skipped, fee_deferred: the online Public Records Request form says that by submitting the request, the requester agrees to pay the fees associated with the request. No text prepared. Status stays awaiting_us."
     },
     {
       "id": "mt-columbia-falls-city-herbicide",
@@ -15012,14 +15012,14 @@
       "agency": "City of Poughkeepsie (NY), Office of the City Chamberlain (FOIL)",
       "county": "Dutchess County, NY",
       "program": "Municipal parks, rights-of-way, roadsides, stormwater/drainage channels, trails, golf courses and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
-      "channel": "Email (City of Poughkeepsie)",
+      "channel": "email -> City NextRequest portal",
       "ref": null,
       "sent": "2026-12-20",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-10 2026-12-20] New NY public records request drafted, not sent. Unsent Gmail draft ID: r8199174764419479969 (Label_2 / Records Requests). Official channel: Email (CityChamberlain_Clerks@cityofpoughkeepsie.com), verified on https://cityofpoughkeepsie.com/399/Freedom-of-Information-Request-FOIL. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/033-ny-poughkeepsie-city-herbicide.txt. Law cited: New York Freedom of Information Law (Public Officers Law Art. 6, §§ 84–90). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, rights-of-way, roadsides, stormwater/drainage channels, trails, golf courses and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency requires its own form or portal before it will process the request. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-10 2026-12-20] New NY public records request drafted, not sent. Unsent Gmail draft ID: r8199174764419479969 (Label_2 / Records Requests). Official channel: Email (CityChamberlain_Clerks@cityofpoughkeepsie.com), verified on https://cityofpoughkeepsie.com/399/Freedom-of-Information-Request-FOIL. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/033-ny-poughkeepsie-city-herbicide.txt. Law cited: New York Freedom of Information Law (Public Officers Law Art. 6, §§ 84–90). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, rights-of-way, roadsides, stormwater/drainage channels, trails, golf courses and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency requires its own form or portal before it will process the request. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the City of Poughkeepsie NextRequest portal (https://cityofpoughkeepsie.nextrequest.com/), the route named in the December 21 reply. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b3-02-ny-poughkeepsie-city-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "ny-cortland-county-herbicide",
@@ -15082,14 +15082,14 @@
       "agency": "Upper Big Blue Natural Resources District (NE)",
       "county": "Multi-County (Big Blue Basin), NE",
       "program": "Water supply watersheds, reservoirs, aqueducts, drainage/river corridors, aquatic weed-control, rights-of-way and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
-      "channel": "Email (Upper Big Blue NRD)",
+      "channel": "email -> District Public Information Request Form by email",
       "ref": null,
       "sent": "2026-12-20",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-10 2026-12-20] New NE public records request drafted, not sent. Unsent Gmail draft ID: r-914092255395395849 (Label_2 / Records Requests). Official channel: Email (info@upperbigblue.org), verified on https://www.upperbigblue.org/about/frequently-asked-questions. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/038-ne-upper-big-blue-nrd-herbicide.txt. Law cited: Nebraska Public Records Statutes (Neb. Rev. Stat. § 84-712 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Water supply watersheds, reservoirs, aqueducts, drainage/river corridors, aquatic weed-control, rights-of-way and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-24] 2026-12-23 (about 8:05 AM PT): the district acknowledged the request and asked that its online Public Information Request Form be completed for tracking. Form request recorded; no form submitted by intake. Status sent -> awaiting_us."
+      "notes": "[nationwide-wave-10 2026-12-20] New NE public records request drafted, not sent. Unsent Gmail draft ID: r-914092255395395849 (Label_2 / Records Requests). Official channel: Email (info@upperbigblue.org), verified on https://www.upperbigblue.org/about/frequently-asked-questions. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/038-ne-upper-big-blue-nrd-herbicide.txt. Law cited: Nebraska Public Records Statutes (Neb. Rev. Stat. § 84-712 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Water supply watersheds, reservoirs, aqueducts, drainage/river corridors, aquatic weed-control, rights-of-way and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-24] 2026-12-23 (about 8:05 AM PT): the district acknowledged the request and asked that its online Public Information Request Form be completed for tracking. Form request recorded; no form submitted by intake. Status sent -> awaiting_us. [refile 2026-12-29] Email drafted, unsent, with the completed Public Information Request Form attached (dated 12/29/2026; requester details given). The form has no signature line and can be submitted electronically to the district office email. Gmail draft r1538166628889338393. Copy: records-requests/outbox/2026-12-29-refiles/b3-10-ne-upper-big-blue-nrd-form-email.txt. Status stays awaiting_us until it is sent."
     },
     {
       "id": "ne-lower-platte-north-nrd-herbicide",
@@ -16440,14 +16440,14 @@
       "agency": "Westmoreland County (PA), Open Records Officer",
       "county": "Westmoreland County, PA",
       "program": "County roads and rights-of-way, parks, water and drainage facilities, and publicly operated golf courses: pesticide and herbicide application records, IPM or vegetation management policy, contracts, and maps, 2020-present",
-      "channel": "Email (Westmoreland County (PA), Open Records Officer)",
+      "channel": "email -> County RTK form by email",
       "ref": "2026-606",
       "sent": "2026-12-23",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-23-batch] New PA public records request drafted, not sent. Unsent Gmail draft ID: r3878857688939922325 (Label_2 / Records Requests). Official channel: Email (records@westmorelandcountypa.gov). The Westmoreland County Open Records Request page (https://www.westmorelandcountypa.gov/431/Open-Records-Request) says requests may be emailed to the Open Records Officer mailbox. The county offers an optional request form; no signature requirement was identified. MX records for westmorelandcountypa.gov checked 2026-12-23. Copy: records-requests/outbox/2026-12-23-batch/22-pa-westmoreland-county-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (RTKL, 65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder, or Drafts, so this is a new request, not a follow-up. Scope: one county letter covering County roads and rights-of-way, parks, water and drainage facilities, and publicly operated golf courses: pesticide and herbicide application records, IPM or vegetation management policy, contracts, and maps, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a40681566d707). Status drafted -> sent. [intake 2026-12-28] 2026-12-28 12:31 PM PT: 2026-606: County asks that its open records form be completed and returned before review begins. Status sent -> awaiting_us."
+      "notes": "[2026-12-23-batch] New PA public records request drafted, not sent. Unsent Gmail draft ID: r3878857688939922325 (Label_2 / Records Requests). Official channel: Email (records@westmorelandcountypa.gov). The Westmoreland County Open Records Request page (https://www.westmorelandcountypa.gov/431/Open-Records-Request) says requests may be emailed to the Open Records Officer mailbox. The county offers an optional request form; no signature requirement was identified. MX records for westmorelandcountypa.gov checked 2026-12-23. Copy: records-requests/outbox/2026-12-23-batch/22-pa-westmoreland-county-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (RTKL, 65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder, or Drafts, so this is a new request, not a follow-up. Scope: one county letter covering County roads and rights-of-way, parks, water and drainage facilities, and publicly operated golf courses: pesticide and herbicide application records, IPM or vegetation management policy, contracts, and maps, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a40681566d707). Status drafted -> sent. [intake 2026-12-28] 2026-12-28 12:31 PM PT: 2026-606: County asks that its open records form be completed and returned before review begins. Status sent -> awaiting_us. [refile 2026-12-29] In-thread reply drafted, unsent, with the completed County RTK form attached (dated 12/29/2026; requester details given). The form has no signature line; its U.S. legal residency affirmation is acceptable. Gmail draft r3649608027741096479. Copy: records-requests/outbox/2026-12-29-refiles/b3-11-pa-westmoreland-county-rtkl-form-email.txt. Status stays awaiting_us until it is sent."
     },
     {
       "id": "pa-city-of-allentown-herbicide",
@@ -16482,14 +16482,14 @@
       "agency": "City of Scranton (PA), Right-to-Know Office",
       "county": "Lackawanna County, PA",
       "program": "Municipal roads and rights-of-way, parks, water and drainage facilities, and publicly operated golf courses: pesticide and herbicide application records, IPM or vegetation management policy, contracts, and maps, 2020-present",
-      "channel": "Email (City of Scranton (PA), Right-to-Know Office)",
+      "channel": "email -> City RTKL form by email",
       "ref": null,
       "sent": "2026-12-23",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-23-batch] New PA public records request drafted, not sent. Unsent Gmail draft ID: r-7467195994645546860 (Label_2 / Records Requests). Official channel: Email (rtk@scrantonpa.gov). The City of Scranton Right to Know Request page (https://scrantonpa.gov/services/right-to-know-request/) says to email Right-to-Know requests to the City's RTK mailbox. MX records for scrantonpa.gov checked 2026-12-23. Copy: records-requests/outbox/2026-12-23-batch/25-pa-city-of-scranton-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (RTKL, 65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder, or Drafts, so this is a new request, not a follow-up. Scope: one city letter covering Municipal roads and rights-of-way, parks, water and drainage facilities, and publicly operated golf courses: pesticide and herbicide application records, IPM or vegetation management policy, contracts, and maps, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a405d88942764). Status drafted -> sent. [intake 2026-12-28] 2026-12-28 5:53 AM PT: City requires a Right-to-Know request through its online system or form. Status sent -> awaiting_us."
+      "notes": "[2026-12-23-batch] New PA public records request drafted, not sent. Unsent Gmail draft ID: r-7467195994645546860 (Label_2 / Records Requests). Official channel: Email (rtk@scrantonpa.gov). The City of Scranton Right to Know Request page (https://scrantonpa.gov/services/right-to-know-request/) says to email Right-to-Know requests to the City's RTK mailbox. MX records for scrantonpa.gov checked 2026-12-23. Copy: records-requests/outbox/2026-12-23-batch/25-pa-city-of-scranton-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (RTKL, 65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder, or Drafts, so this is a new request, not a follow-up. Scope: one city letter covering Municipal roads and rights-of-way, parks, water and drainage facilities, and publicly operated golf courses: pesticide and herbicide application records, IPM or vegetation management policy, contracts, and maps, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a405d88942764). Status drafted -> sent. [intake 2026-12-28] 2026-12-28 5:53 AM PT: City requires a Right-to-Know request through its online system or form. Status sent -> awaiting_us. [refile 2026-12-29] In-thread reply drafted, unsent, with the completed City Right-to-Know request form attached (dated 12/29/2026; requester details given). The City also offered its online system or filing in person; the emailed form is used. The form has no signature line; its U.S. legal residency affirmation is acceptable. Gmail draft r8777913930979783961. Copy: records-requests/outbox/2026-12-29-refiles/b3-12-pa-scranton-city-rtkl-form-email.txt. Status stays awaiting_us until it is sent."
     },
     {
       "id": "il-dupage-county-herbicide",
@@ -17126,14 +17126,14 @@
       "agency": "Lebanon County (PA), Records Officer (County Commissioners)",
       "county": null,
       "program": "Roads and rights-of-way, parks, water and drainage facilities, and publicly operated golf courses: pesticide and herbicide application records, IPM or vegetation management policy, contracts, and maps, 2020-present",
-      "channel": "email",
+      "channel": "email -> County RTKL form by email",
       "ref": null,
       "sent": "2026-12-23",
       "status": "awaiting_us",
       "received": null,
       "outcome": "Skipped: County requires its standard Right-to-Know request form",
       "effect": null,
-      "notes": "[tracker 2026-12-23] New PA public records request sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a43f854187e13). Official channel: email to recordsofficer@lebanoncountypa.gov, verified on https://lebanoncountypa.gov/right-to-know. One letter covering roads, parks, water and public golf courses, 2020-present. Status set to sent. [tracker 2026-12-23 evening] 2026-12-23 (12:46 PM PT): the County asked that a standard Right-to-Know request form be filled out and the request resubmitted. Skipped under the rule for form requirements; no form prepared. Status sent -> awaiting_us."
+      "notes": "[tracker 2026-12-23] New PA public records request sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a43f854187e13). Official channel: email to recordsofficer@lebanoncountypa.gov, verified on https://lebanoncountypa.gov/right-to-know. One letter covering roads, parks, water and public golf courses, 2020-present. Status set to sent. [tracker 2026-12-23 evening] 2026-12-23 (12:46 PM PT): the County asked that a standard Right-to-Know request form be filled out and the request resubmitted. Skipped under the rule for form requirements; no form prepared. Status sent -> awaiting_us. [refile 2026-12-29] In-thread reply drafted, unsent, with the completed standard Right-to-Know request form attached (dated 12/29/2026; requester details given). The form has no signature line; its U.S. legal residency affirmation is acceptable. Gmail draft r6627805490799302527. Copy: records-requests/outbox/2026-12-29-refiles/b3-13-pa-lebanon-county-rtkl-form-email.txt. Status stays awaiting_us until it is sent."
     },
     {
       "id": "nm-city-of-alamogordo-herbicide",
@@ -17686,14 +17686,14 @@
       "agency": "Capital Region Water (Harrisburg, PA), Open-Records Officer",
       "county": "Dauphin County, PA",
       "program": "Water supply lands, reservoirs, treatment facilities, combined sewer and stormwater green infrastructure sites, rights-of-way, easements and grounds pesticide and herbicide application records, vegetation management policy and contracts, 2020-present",
-      "channel": "email",
+      "channel": "email -> RTK form by email",
       "ref": "RTK 2026-059",
       "sent": "2026-12-23",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[mi-pa-ia 2026-12-23] New PA public records request drafted, not sent. Unsent Gmail draft ID: r4867788743199267981 (Label_2 / Records Requests). Official channel: email to info@capitalregionwater.com. The Capital Region Water Contact Us page (https://capitalregionwater.com/contact/) says to complete and return its Right-to-Know request form, lists the Open-Records Officer contacts only as individual staff addresses (not used), and lists the generic info@ mailbox for its administrative offices. The request is written as a letter to the generic mailbox and asks that it be routed to the Open-Records Officer. The form itself has no signature line; it has a checkbox affirming the requester's contact information and U.S. residency, which is not used. The PA RTKL asks that a request include the requester's name and address: requester details given. capitalregionwater.com has working MX records (checked 2026-12-23 via DNS-over-HTTPS). Copy: records-requests/outbox/2026-12-23-mi-pa-ia/05-pa-capital-region-water-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a4ce48502f7e9), with requester details given; labeled Records Requests. Status drafted -> sent. [intake 2026-12-28] 2026-12-28 6:42 AM PT: RTK 2026-059: Capital Region Water asks for its completed Right-to-Know form. Status sent -> awaiting_us."
+      "notes": "[mi-pa-ia 2026-12-23] New PA public records request drafted, not sent. Unsent Gmail draft ID: r4867788743199267981 (Label_2 / Records Requests). Official channel: email to info@capitalregionwater.com. The Capital Region Water Contact Us page (https://capitalregionwater.com/contact/) says to complete and return its Right-to-Know request form, lists the Open-Records Officer contacts only as individual staff addresses (not used), and lists the generic info@ mailbox for its administrative offices. The request is written as a letter to the generic mailbox and asks that it be routed to the Open-Records Officer. The form itself has no signature line; it has a checkbox affirming the requester's contact information and U.S. residency, which is not used. The PA RTKL asks that a request include the requester's name and address: requester details given. capitalregionwater.com has working MX records (checked 2026-12-23 via DNS-over-HTTPS). Copy: records-requests/outbox/2026-12-23-mi-pa-ia/05-pa-capital-region-water-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a4ce48502f7e9), with requester details given; labeled Records Requests. Status drafted -> sent. [intake 2026-12-28] 2026-12-28 6:42 AM PT: RTK 2026-059: Capital Region Water asks for its completed Right-to-Know form. Status sent -> awaiting_us. [refile 2026-12-29] In-thread reply drafted, unsent, with the completed Right-to-Know form attached (dated 12/29/2026; requester details given). The form has no signature line; the contact-preference question and the U.S. legal residency affirmation are completed. The agency asked for the completed form by 4 p.m. on January 5, 2027. Gmail draft r-1930472523439485723. Copy: records-requests/outbox/2026-12-29-refiles/b3-14-pa-capital-region-water-rtkl-form-email.txt. Status stays awaiting_us until it is sent."
     },
     {
       "id": "pa-state-college-borough-herbicide",
@@ -19492,14 +19492,14 @@
       "agency": "Ferry County Noxious Weed Control Board (WA)",
       "county": "Ferry County, WA",
       "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to present",
-      "channel": "Email",
+      "channel": "email -> County GovQA portal",
       "ref": null,
       "sent": "2026-12-27",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Washington State Noxious Weed Control Board county page. Law cited: Washington Public Records Act (RCW 42.56). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 9:17 AM PT: County requires the request to go through its public records officer via the County website. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Washington State Noxious Weed Control Board county page. Law cited: Washington Public Records Act (RCW 42.56). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 9:17 AM PT: County requires the request to go through its public records officer via the County website. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the Ferry County GovQA public records portal (https://ferrycountywa.govqa.us/WEBAPP/_rs/supporthome.aspx), linked from the County public records requests page named in the December 28 reply. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b3-03-wa-ferry-county-weed-program-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "wa-franklin-county-weed-program-herbicide",
@@ -19534,14 +19534,14 @@
       "agency": "Grays Harbor County Noxious Weed Control Board (WA)",
       "county": "Grays Harbor County, WA",
       "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to present",
-      "channel": "Email",
+      "channel": "email -> County JustFOIA portal",
       "ref": null,
       "sent": "2026-12-27",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Washington State Noxious Weed Control Board county page. Law cited: Washington Public Records Act (RCW 42.56). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-27 9:07 PM PT: County weed board asks that the request be made through the County website. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Washington State Noxious Weed Control Board county page. Law cited: Washington Public Records Act (RCW 42.56). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-27 9:07 PM PT: County weed board asks that the request be made through the County website. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the Grays Harbor County JustFOIA public records portal (https://graysharborcountywa.justfoia.com/publicportal/home/newrequest), linked from the County public records page. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b3-04-wa-grays-harbor-county-weed-program-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "wa-island-county-weed-program-herbicide",
@@ -19674,14 +19674,14 @@
       "agency": "Pend Oreille County Noxious Weed Control Board (WA)",
       "county": "Pend Oreille County, WA",
       "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to present",
-      "channel": "Email",
+      "channel": "email -> County GovQA portal",
       "ref": null,
       "sent": "2026-12-27",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Washington State Noxious Weed Control Board county page. Law cited: Washington Public Records Act (RCW 42.56). Copy: records-requests/outbox/2026-12-27-weed-programs/. [bounce 2026-12-27] Undeliverable. No other confirmed email address was found on the County site; file through the County records portal. Status sent -> drafted. [intake 2026-12-28] 2026-12-27 12:15 PM PT: Request email sent 2026-12-27 bounced: 550 5.4.1 recipient address rejected, access denied. Not retried by intake. [intake 2026-12-28] The original message shows the request was sent 2026-12-27; a different delivery route is needed. Status drafted -> awaiting_us. [area-gaps 2026-12-28] Portal-ready text prepared for the county GovQA records portal linked from the county public records request page, covering 2020 to present. Not submitted. Copy: records-requests/outbox/2026-12-28-area-gaps/04-wa-pend-oreille-county-weed-program-portal.txt. [march 2026-12-28 evening] Not filed: the portal required sign-in or a new account that could not be completed in this run. Status stays awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Washington State Noxious Weed Control Board county page. Law cited: Washington Public Records Act (RCW 42.56). Copy: records-requests/outbox/2026-12-27-weed-programs/. [bounce 2026-12-27] Undeliverable. No other confirmed email address was found on the County site; file through the County records portal. Status sent -> drafted. [intake 2026-12-28] 2026-12-27 12:15 PM PT: Request email sent 2026-12-27 bounced: 550 5.4.1 recipient address rejected, access denied. Not retried by intake. [intake 2026-12-28] The original message shows the request was sent 2026-12-27; a different delivery route is needed. Status drafted -> awaiting_us. [area-gaps 2026-12-28] Portal-ready text prepared for the county GovQA records portal linked from the county public records request page, covering 2020 to present. Not submitted. Copy: records-requests/outbox/2026-12-28-area-gaps/04-wa-pend-oreille-county-weed-program-portal.txt. [march 2026-12-28 evening] Not filed: the portal required sign-in or a new account that could not be completed in this run. Status stays awaiting_us. [refile 2026-12-29] Portal text prepared for the Pend Oreille County GovQA records portal (https://pendoreille.govqa.us/WEBAPP/_rs/), keeping the original scope, January 1, 2024 to today. It replaces the December 28 portal text, which was not submitted and used a wider date range. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b3-05-wa-pend-oreille-county-weed-program-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "wa-san-juan-county-weed-program-herbicide",
@@ -19772,14 +19772,14 @@
       "agency": "Whatcom County Noxious Weed Control Board (WA)",
       "county": "Whatcom County, WA",
       "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to present",
-      "channel": "Email",
+      "channel": "email -> County records portal",
       "ref": null,
       "sent": "2026-12-27",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Washington State Noxious Weed Control Board county page. Law cited: Washington Public Records Act (RCW 42.56). Copy: records-requests/outbox/2026-12-27-weed-programs/. [bounce 2026-12-27] Undeliverable. No other confirmed email address was found on the County site; file through the County records portal. Status sent -> drafted. [intake 2026-12-28] 2026-12-27 12:15 PM PT: Request email sent 2026-12-27 bounced: 554 5.4.14 recipient unknown. Not retried by intake. [intake 2026-12-28] The original message shows the request was sent 2026-12-27; a different delivery route is needed. Status drafted -> awaiting_us. [area-gaps 2026-12-28] Portal-ready text prepared for the county records portal named on the county public records disclosure page, covering 2020 to present. Not submitted. Copy: records-requests/outbox/2026-12-28-area-gaps/03-wa-whatcom-county-weed-program-portal.txt. [march 2026-12-28 evening] Not filed: the portal required sign-in or a new account that could not be completed in this run. Status stays awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Washington State Noxious Weed Control Board county page. Law cited: Washington Public Records Act (RCW 42.56). Copy: records-requests/outbox/2026-12-27-weed-programs/. [bounce 2026-12-27] Undeliverable. No other confirmed email address was found on the County site; file through the County records portal. Status sent -> drafted. [intake 2026-12-28] 2026-12-27 12:15 PM PT: Request email sent 2026-12-27 bounced: 554 5.4.14 recipient unknown. Not retried by intake. [intake 2026-12-28] The original message shows the request was sent 2026-12-27; a different delivery route is needed. Status drafted -> awaiting_us. [area-gaps 2026-12-28] Portal-ready text prepared for the county records portal named on the county public records disclosure page, covering 2020 to present. Not submitted. Copy: records-requests/outbox/2026-12-28-area-gaps/03-wa-whatcom-county-weed-program-portal.txt. [march 2026-12-28 evening] Not filed: the portal required sign-in or a new account that could not be completed in this run. Status stays awaiting_us. [refile 2026-12-29] Portal text prepared for the Whatcom County Public Records Request Portal linked from the County Public Records Disclosure page, choosing County records. It keeps the original scope, January 1, 2024 to today, and replaces the December 28 portal text, which was not submitted and used a wider date range. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b3-06-wa-whatcom-county-weed-program-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "wa-whitman-county-weed-program-herbicide",
@@ -19891,7 +19891,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [bounce 2026-12-27] The first address was undeliverable. [sent 2026-12-27] Sent again the same day (12:39 PM PT) to the Public Works office mailbox on the County noxious weed page. [intake 2026-12-28] 2026-12-28 3:38 PM PT: County requires its CORA request form to be completed and returned before processing. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [bounce 2026-12-27] The first address was undeliverable. [sent 2026-12-27] Sent again the same day (12:39 PM PT) to the Public Works office mailbox on the County noxious weed page. [intake 2026-12-28] 2026-12-28 3:38 PM PT: County requires its CORA request form to be completed and returned before processing. Status sent -> awaiting_us. [refile 2026-12-29] Skipped, signature: the County records request form has a signature line. No text prepared. Status stays awaiting_us."
     },
     {
       "id": "co-costilla-county-weed-program-herbicide",
@@ -19989,7 +19989,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-27 7:05 PM PT: County requires the CORA request to be submitted through its website. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-27 7:05 PM PT: County requires the CORA request to be submitted through its website. Status sent -> awaiting_us. [refile 2026-12-29] Skipped, signature: the County open records form has a signature line. No text prepared. Status stays awaiting_us."
     },
     {
       "id": "co-gunnison-county-weed-program-herbicide",
@@ -20101,7 +20101,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 11:06 AM PT: County requires its CORA request form before processing. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 11:06 AM PT: County requires its CORA request form before processing. Status sent -> awaiting_us. [refile 2026-12-29] Skipped, signature: the County CORA form has a signature line. No text prepared. Status stays awaiting_us."
     },
     {
       "id": "co-montezuma-county-weed-program-herbicide",
@@ -20122,14 +20122,14 @@
       "agency": "Montrose County weed program (CO)",
       "county": "Montrose County, CO",
       "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to present",
-      "channel": "Email",
+      "channel": "email -> County NextRequest portal",
       "ref": null,
       "sent": "2026-12-27",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 9:51 AM PT: County requires submission through its online public records system. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 9:51 AM PT: County requires submission through its online public records system. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the Montrose County NextRequest portal (https://montrosecounty.nextrequest.com/), linked from the online records page named in the December 28 reply. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b3-07-co-montrose-county-weed-program-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "co-phillips-county-weed-program-herbicide",
@@ -20381,7 +20381,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Minnesota Department of Agriculture's county inspector list. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 8:16 AM PT: Cass County, Minnesota directed us to the information-request steps on its website. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Minnesota Department of Agriculture's county inspector list. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 8:16 AM PT: Cass County, Minnesota directed us to the information-request steps on its website. Status sent -> awaiting_us. [refile 2026-12-29] Hold: the December 28 reply pointed to the County information-request steps. The County guide allows the form provided or a letter, by mail, email, or fax. The form itself could not be opened, so a signature or fee-agreement requirement could not be checked. No text or draft prepared. This is Cass County, Minnesota. Status stays awaiting_us."
     },
     {
       "id": "mn-chisago-county-weed-program-herbicide",
@@ -20416,14 +20416,14 @@
       "agency": "Cook County (MN), agricultural inspector",
       "county": "Cook County, MN",
       "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to present",
-      "channel": "Email",
+      "channel": "email -> County online Public Data Request Form",
       "ref": null,
       "sent": "2026-12-27",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Minnesota Department of Agriculture's county inspector list. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 12:47 PM PT: County asks that the request be submitted through the data practices request form on its website. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Minnesota Department of Agriculture's county inspector list. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 12:47 PM PT: County asks that the request be submitted through the data practices request form on its website. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the Cook County Public Data Request Form (https://www.cookcountymn.gov/how_do_i/request/public_records.php), the route named in the December 28 reply. The form has no signature line. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b3-08-mn-cook-county-weed-program-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "mn-cottonwood-county-weed-program-herbicide",
@@ -20661,7 +20661,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Minnesota Department of Agriculture's county inspector list. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 5:58 AM PT: County requires requests through the County Administrator's office using its records form. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Minnesota Department of Agriculture's county inspector list. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). Copy: records-requests/outbox/2026-12-27-weed-programs/. [intake 2026-12-28] 2026-12-28 5:58 AM PT: County requires requests through the County Administrator's office using its records form. Status sent -> awaiting_us. [refile 2026-12-29] Skipped, signature: the online records form says an electronic signature is valid and binding, and that the requester agrees to pay fees assessed. No text prepared. Status stays awaiting_us."
     },
     {
       "id": "mn-mower-county-weed-program-herbicide",
@@ -22194,14 +22194,14 @@
       "agency": "Marathon County Highway Department (WI)",
       "county": "Marathon County, WI",
       "program": "County highway department: spray records for county and state roadsides, yearly summary of weed or brush spraying, maps or GIS of treated areas, 2024-01-01 to present",
-      "channel": "Email",
+      "channel": "email -> County NextRequest portal",
       "ref": null,
       "sent": "2026-12-27",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 2:40-2:50 PM PT). Address from the Wisconsin County Highway Association's 2026 directory. Law cited: Wisconsin Public Records Law (Wis. Stat. §§ 19.31-19.39). Asked for no charge over $25 without notice. Copy: records-requests/outbox/2026-12-27-nd-wi-state-requests/. [intake 2026-12-28] 2026-12-28 5:08 AM PT: County asks that the request be submitted through its open records portal to reduce staff time. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 2:40-2:50 PM PT). Address from the Wisconsin County Highway Association's 2026 directory. Law cited: Wisconsin Public Records Law (Wis. Stat. §§ 19.31-19.39). Asked for no charge over $25 without notice. Copy: records-requests/outbox/2026-12-27-nd-wi-state-requests/. [intake 2026-12-28] 2026-12-28 5:08 AM PT: County asks that the request be submitted through its open records portal to reduce staff time. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the Marathon County NextRequest portal (https://marathoncountywi.nextrequest.com/), the route named in the December 28 reply. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b3-09-wi-marathon-county-highway-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "wi-marinette-county-highway-herbicide",

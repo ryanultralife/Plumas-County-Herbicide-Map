@@ -26,6 +26,12 @@ the county total is identical (5,294,353 lb); about 1,000 rows name a different 
 Method comes from AER_GND_IND and acres from ACRE_TREATED where the unit is A, so no separate
 method or acres backfill is needed. Blank source fields stay blank.
 
+## Coordinates
+The 2024 infill was loaded with `lib.comtrs_centroid`. Those mapped rows were not rewritten.
+`normalize_pur2024.py` now uses `lib.plss_centroid` (CDPR CO_MTRS centroids; approximation only
+as a flagged fallback). Re-running the normalizer would change coordinates; this code change
+does not regenerate the staged CSV or touch the database.
+
 ## Steps (all through the Supabase SQL connector; no direct DB connection)
 1. `python normalize_pur2024.py` -> `data/raw/pur/applications_pur_2024_infill.csv` + `normalize_summary.json`
 2. `python gen_sql_batches.py data/raw/pur/applications_pur_2024_infill.csv <outdir> p24`

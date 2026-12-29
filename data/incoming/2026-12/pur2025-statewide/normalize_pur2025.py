@@ -15,7 +15,7 @@ Row shape follows build/ingest_dpr_pur.py and build/ingest_pur_statewide.py fiel
   amount   that AI's LBS_CHM_USED (never summed across AIs)
   method   lib.applic_method(AER_GND_IND)
   date     APPLIC_END_DT, else APPLIC_START_DT, as MM/DD/YYYY
-  lat/lon  lib.comtrs_centroid of COMTRS (NULL when COMTRS has no section)
+  lat/lon  lib.co_mtrs_centroid of COMTRS (NULL when COMTRS has no section)
   acres    AREA_TREATED only when UNIT_TREATED = 'A'
   land     lib.classify(owner, site_name) or 'ag'
 Rows with no AI (adjuvants, blank CHEM_CODE) keep the product with a blank AI and amount.
@@ -57,7 +57,8 @@ def parse_comtrs(cm):
     cm = (cm or "").strip()
     if len(cm) != 11:
         return (None, None)
-    return lib.comtrs_centroid(cm[2], cm[3:5], cm[5], cm[6:8], cm[8], cm[9:11])
+    lat, lon, _src = lib.co_mtrs_centroid(cm)
+    return (lat, lon)
 
 def main():
     cmap = county_maps()
