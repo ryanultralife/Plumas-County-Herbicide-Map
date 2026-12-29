@@ -1,0 +1,9 @@
+{
+  "source": "CEDEN AgencyLookUp, https://ceden.waterboards.ca.gov/CEDEN_Checker/DisplayLookUp.aspx?List=AgencyLookUp",
+  "labels": {
+    "PER": "Pacific Ecorisk",
+    "CLERC": "Clear Lake Environmental Research Center",
+    "PNSSNS": "PNSSNS Subwatershed Group"
+  },
+  "fallback": "Central Valley Regional Water Quality Control Board"
+}

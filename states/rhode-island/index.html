@@ -60,16 +60,35 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 .card .t{padding:10px 12px}
 .card .t strong{display:block;font-size:17px}
 .card .t span{font-size:13px;color:#9da7b3}
+
+.map-static{display:none}
+.map-live{position:relative}
+#stateMap{width:100%;height:min(72vh,680px);background:#0d1526}
+.legend{display:flex;flex-wrap:wrap;gap:10px 14px;margin:8px 0 0;font-size:12px;color:#9da7b3}
+.leaflet-container{background:#0d1526;font:13px/1.4 inherit}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#111a2b;color:#e6edf3}
+.leaflet-popup-content{margin:10px 12px}
+.leaflet-control-attribution{background:rgba(11,18,32,.8)!important;color:#9da7b3!important}
+.leaflet-control-layers{background:#111a2b;color:#e6edf3}
 </style>
+<link rel="stylesheet" href="../../vendor/leaflet/leaflet.css"/>
+<script src="../../vendor/leaflet/leaflet.js"></script>
 <script src="/js/us-states.js"></script>
 <script src="/js/state-switcher.js"></script>
 <script src="/js/fee-pins.js"></script>
+<script src="/js/water-tests.js"></script>
+<script src="/js/state-water-map.js"></script>
 <script src="/js/farm-use.js"></script>
 </head><body><div class="wrap">
 <header class="top"><a class="brand" href="/?state=ca">SPRAYMAP</a><nav><button type="button" class="state-switch-btn" data-state-switcher="open">Switch state</button><a href="/states/">All state maps</a><a href="/partners/">Partners</a><a href="/?state=ca">Live map</a><a href="https://x.com/SprayMap">@SprayMap on X</a></nav></header>
 <h1>Rhode Island</h1><p class="sub">Public herbicide &amp; pesticide spray map, built from public records</p>
 <div class="layout">
-<figure class="map"><a href="/states/maps/ri.png"><img src="/states/maps/ri.png" width="1540" height="946" alt="Rhode Island public herbicide and pesticide spray map by SprayMap"></a></figure>
+<div>
+<figure class="map map-static"><a href="/states/maps/ri.png"><img src="/states/maps/ri.png" width="1540" height="946" alt="Rhode Island public herbicide and pesticide spray map by SprayMap"></a></figure>
+<div class="map map-live"><div id="stateMap" role="application" aria-label="Interactive Rhode Island map of water test results"></div></div>
+<p class="legend"><span>Blue or orange rings are water test results, not spraying. Orange means a pesticide was detected. A non-detect is not a zero.</span></p>
+<p class="note">Open this map with the water-test layer on: <a href="?layer=water-tests">?layer=water-tests</a>.</p>
+</div>
 <aside class="panel">
 <div class="stat"><div class="k" style="color:#e3b341">USGS glyphosate (2013–2019 high est.)</div><div class="v">11.5K lbs</div><div class="n">Across 5 counties</div></div>
 <div class="stat"><div class="k" style="color:#58a6ff">State &amp; DOI public records</div><div class="v">31 records</div><div class="n">RI DEM Mosquito Larvicide &amp; Aquatic Invasive Herbicide (30; 3.5K aerial ac) &amp; USFWS (1; 2024–2026)</div></div>
@@ -81,4 +100,9 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 <div data-farm-use="RI"></div>
 <div data-fee-pins="RI"></div>
 <footer>SprayMap maps public herbicide and pesticide records. <a href="/?state=ca">Explore the live map</a> &middot; <a href="/states/">All state maps</a> &middot; <a href="/partners/">Partners</a> &middot; <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
-</div></body></html>
+</div><noscript><style>.map-static{display:block!important}.map-live,.legend{display:none!important}</style></noscript>
+<script>
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', function(){ StateWaterMap.start({state:'RI', mapId:'stateMap'}); });
+else StateWaterMap.start({state:'RI', mapId:'stateMap'});
+</script>
+</body></html>

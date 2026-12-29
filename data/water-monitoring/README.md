@@ -100,6 +100,14 @@ python3 data/water-monitoring/load_water_monitoring.py --out <output-directory>
 
 Apply `schema.sql`, then the generated batches. Do not commit the generated SQL or a new copy of the raw results.
 
+The public map layer is a separate extract. After new results are loaded to staging, regenerate it with:
+
+```
+python3 data/water-monitoring/build_public_extract.py --out data/water_tests
+```
+
+That script writes the public GeoJSON under `data/water_tests/` and the accounting summary to `data/water-monitoring/public_extract_summary.json`. Non-pesticide exclusions are listed in `data/water-monitoring/non_pesticide_analytes.json`.
+
 ## Questions for the source
 
 Tracker id: `nid`.

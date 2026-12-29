@@ -1,0 +1,250 @@
+{
+  "source": {
+    "name": "California Drinking Water System Area Boundaries (SABL), State Water Resources Control Board Division of Drinking Water",
+    "url": "https://gispublic.waterboards.ca.gov/portalserver/rest/services/Drinking_Water/California_Drinking_Water_System_Area_Boundaries/FeatureServer/0",
+    "method": "service_area_centroid from returnCentroid, WGS84"
+  },
+  "fallback_source": {
+    "name": "Town centroid via OpenStreetMap Nominatim, from the city on the SABL record",
+    "url": "https://nominatim.openstreetmap.org/",
+    "method": "town_centroid_approx, used only when SABL has no boundary for that system id"
+  },
+  "match_sources": [
+    "data/water/placer.json system_list (State Water Board EDT / SDWIS names and ids)",
+    "data/water/el-dorado.json system_list",
+    "https://sdwis.waterboards.ca.gov/PDWW/ system detail pages for PCWA Foothill CA3110025 and Auburn/Bowman CA3110005",
+    "PCWA rules: seven drinking water systems Alta, Monte Vista, Colfax, Weimar, Applegate, Auburn/Bowman, and Foothill/Sunset"
+  ],
+  "privacy": "Street addresses, phone numbers, and contact names from the state system pages are not stored.",
+  "systems": {
+    "CA3110024": {
+      "pwsid": "CA3110024",
+      "name": "Placer County Water Agency, Alta",
+      "match": "PCWA Alta",
+      "state_name": "PLACER CWA - ALTA",
+      "city": "AUBURN",
+      "county": "PLACER",
+      "lat": 39.21027,
+      "lon": -120.8103,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110025": {
+      "pwsid": "CA3110025",
+      "name": "Placer County Water Agency, Foothill/Sunset",
+      "match": "PCWA Foothill, Sunset, and American River",
+      "state_name": "PLACER CWA - FOOTHILL",
+      "city": "AUBURN",
+      "county": "PLACER",
+      "lat": 38.81713,
+      "lon": -121.21202,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110005": {
+      "pwsid": "CA3110005",
+      "name": "Placer County Water Agency, Auburn/Bowman",
+      "match": "PCWA Auburn and Bowman",
+      "state_name": "PLACER CWA - AUBURN/BOWMAN",
+      "city": "AUBURN",
+      "county": "PLACER",
+      "lat": 38.90946,
+      "lon": -121.08123,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110006": {
+      "pwsid": "CA3110006",
+      "name": "Placer County Water Agency, Colfax",
+      "match": "PCWA Colfax",
+      "state_name": "PLACER CWA - COLFAX",
+      "city": "AUBURN",
+      "county": "PLACER",
+      "lat": 39.09969,
+      "lon": -120.95782,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110035": {
+      "pwsid": "CA3110035",
+      "name": "Placer County Water Agency, Weimar",
+      "match": "PCWA Weimar",
+      "state_name": "PCWA - WEIMAR",
+      "city": "AUBURN",
+      "county": "PLACER",
+      "lat": 39.04421,
+      "lon": -120.96774,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110050": {
+      "pwsid": "CA3110050",
+      "name": "Placer County Water Agency, Applegate",
+      "match": "PCWA Applegate",
+      "state_name": "PLACER CWA - APPLEGATE",
+      "city": "AUBURN",
+      "county": "PLACER",
+      "lat": 38.9837,
+      "lon": -121.0024,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110124": {
+      "pwsid": "CA3110124",
+      "name": "Placer County Water Agency, Monte Vista",
+      "match": "PCWA Monte Vista",
+      "state_name": "PLACER CWA - MONTE VISTA",
+      "city": "AUBURN",
+      "county": "PLACER",
+      "lat": 39.19081,
+      "lon": -120.82965,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA0910001": {
+      "pwsid": "CA0910001",
+      "name": "El Dorado Irrigation District, Main",
+      "match": "EID triennial treatment-plant results",
+      "state_name": "EL DORADO ID - MAIN",
+      "city": "PLACERVILLE",
+      "county": "EL DORADO",
+      "lat": 38.71052,
+      "lon": -120.8463,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 2,
+      "note": "State boundary layer returned more than one polygon for this system id; point is the average of those centroids."
+    },
+    "CA0910002": {
+      "pwsid": "CA0910002",
+      "name": "South Tahoe Public Utility District",
+      "match": "STPUD well results",
+      "state_name": "SOUTH TAHOE PUD - MAIN",
+      "city": "SOUTH LAKE TAHOE",
+      "county": "EL DORADO",
+      "lat": 38.89906,
+      "lon": -119.99107,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110001": {
+      "pwsid": "CA3110001",
+      "name": "North Tahoe Public Utility District, Tahoe Main",
+      "match": "NTPUD Tahoe Main",
+      "state_name": "NORTH TAHOE PUD - MAIN",
+      "city": "TAHOE VISTA",
+      "county": "PLACER",
+      "lat": 39.24395,
+      "lon": -120.03844,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110023": {
+      "pwsid": "CA3110023",
+      "name": "North Tahoe Public Utility District, Carnelian Woods",
+      "match": "NTPUD Carnelian Woods",
+      "state_name": "NORTH TAHOE PUD - CARNELIAN WOODS",
+      "city": "TAHOE VISTA",
+      "county": "PLACER",
+      "lat": 39.2292,
+      "lon": -120.08283,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110010": {
+      "pwsid": "CA3110010",
+      "name": "Tahoe City Public Utility District, Main",
+      "match": "TCPUD Tahoe City Main",
+      "state_name": "TAHOE CITY PUD - MAIN",
+      "city": "TAHOE CITY",
+      "county": "PLACER",
+      "lat": 39.17967,
+      "lon": -120.13026,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110044": {
+      "pwsid": "CA3110044",
+      "name": "Tahoe City Public Utility District, Alpine Peaks",
+      "match": "TCPUD Alpine Peaks",
+      "state_name": "TAHOE CITY PUD - ALPINE PEAKS",
+      "city": "TAHOE CITY",
+      "county": "PLACER",
+      "lat": 39.14709,
+      "lon": -120.21639,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3100029": {
+      "pwsid": "CA3100029",
+      "name": "Tahoe City Public Utility District, Timberland",
+      "match": "TCPUD Timberland",
+      "state_name": "TAHOE CITY PUD - TIMBERLAND",
+      "city": "TAHOE CITY",
+      "county": "PLACER",
+      "lat": 39.12741,
+      "lon": -120.1665,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110042": {
+      "pwsid": "CA3110042",
+      "name": "Tahoe City Public Utility District, Tahoe Swiss Village",
+      "match": "TCPUD Tahoe Swiss Village",
+      "state_name": "TAHOE CITY PUD - TAHOE SWISS VILLAGE",
+      "city": "",
+      "county": "PLACER",
+      "lat": 39.0881,
+      "lon": -120.16321,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110043": {
+      "pwsid": "CA3110043",
+      "name": "Tahoe City Public Utility District, Madden Creek",
+      "match": "TCPUD Madden Creek",
+      "state_name": "TAHOE CITY PUD - MADDEN CREEK",
+      "city": "TAHOE CITY",
+      "county": "PLACER",
+      "lat": 39.08803,
+      "lon": -120.16214,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110011": {
+      "pwsid": "CA3110011",
+      "name": "Tahoe City Public Utility District, McKinney/Quail",
+      "match": "TCPUD McKinney/Quail",
+      "state_name": "TAHOE CITY PUD - MCKINNEY/QUAIL",
+      "city": "TAHOE CITY",
+      "county": "PLACER",
+      "lat": 39.0721,
+      "lon": -120.15004,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA3110013": {
+      "pwsid": "CA3110013",
+      "name": "Tahoe City Public Utility District, Tahoe Cedars",
+      "match": "TCPUD Tahoe Cedars",
+      "state_name": "TAHOE CITY PUD - TAHOE CEDARS",
+      "city": "TAHOE CITY",
+      "county": "PLACER",
+      "lat": 39.06376,
+      "lon": -120.13257,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    },
+    "CA0910012": {
+      "pwsid": "CA0910012",
+      "name": "Tahoe City Public Utility District, Rubicon",
+      "match": "TCPUD Rubicon",
+      "state_name": "TAHOE CITY PUD - RUBICON",
+      "city": "TAHOE CITY",
+      "county": "EL DORADO",
+      "lat": 39.01723,
+      "lon": -120.11859,
+      "geom": "service_area_centroid",
+      "sabl_polygons": 1
+    }
+  }
+}
