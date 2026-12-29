@@ -115,6 +115,15 @@ def nice_name(s):
     return s
 
 
+def pounds_cell(lb):
+    return num(lb) if lb >= 0.05 else 'under 0.1'
+
+
+def where(c):
+    """What the page covers, for its title: no state table means California only."""
+    return 'by county and state' if c.get('usgs') else 'in California by county'
+
+
 def year_cell(county, year, n):
     part = year in DATA['partly_in'].get(county, [])
     if year in DATA['not_in_yet'].get(county, []) or (part and not n):
@@ -196,7 +205,7 @@ def sec_ca(c, pounds=True):
     nm = low(c)
     out = f'<h2>Where is {e(nm)} used in California?</h2>'
     if pounds:
-        rows = [[e(k), num(n), year_cell(k, YEARS[-1], last), num(lb)] for n, lb, last, k in by_county]
+        rows = [[e(k), num(n), year_cell(k, YEARS[-1], last), pounds_cell(lb)] for n, lb, last, k in by_county]
         head = ['County', 'Applications, 2020 to 2025', 'In 2025', 'Pounds, 2020 to 2025']
     else:
         rows = [[e(k), num(n), year_cell(k, YEARS[-1], last)] for n, lb, last, k in by_county]
@@ -282,7 +291,7 @@ def sec_cite(c, url, files):
     nm = short(c)
     links = ' · '.join(f'<a href="{f}">{e(t)}</a>' for f, t in files)
     return (f'<h2>Use this data</h2><p>Free to reuse with credit, under <a href="/license/">CC BY 4.0</a>. {links}</p>'
-            f'<p class="cite">Cite as: SprayMap, &ldquo;{e(nm)}: reported use by county and state,&rdquo; counted {nice_date(DATA["counted"])}, {url}</p>')
+            f'<p class="cite">Cite as: SprayMap, &ldquo;{e(nm)}: reported use {where(c)},&rdquo; counted {nice_date(DATA["counted"])}, {url}</p>')
 
 
 def nice_date(s):
@@ -308,7 +317,7 @@ def related(c, slug):
 
 def jsonld(c, url, title, desc, files, image):
     ca = ca_totals(c)[2] > 0
-    ds = {'@type': 'Dataset', '@id': url + '#dataset', 'name': f'{short(c)}: reported use by county and state', 'description': desc, 'url': url,
+    ds = {'@type': 'Dataset', '@id': url + '#dataset', 'name': f'{short(c)}: reported use {where(c)}', 'description': desc, 'url': url,
           'license': 'https://creativecommons.org/licenses/by/4.0/', 'isAccessibleForFree': True, 'creator': {'@id': SITE + '/#organization'}, 'publisher': {'@id': SITE + '/#organization'},
           'dateModified': DATA['counted'], 'keywords': [short(c), c['kind'], 'pesticide use', 'pesticide map', 'pesticide use by county'],
           'temporalCoverage': '2020/2025' if ca else '2013/2019',
@@ -432,7 +441,7 @@ def build_page(slug, c, images):
     url = f'{SITE}/chemicals/{slug}/'
     _, by_county, total = ca_totals(c)
     n = short(c)
-    title = f'{n} use by county and state: map and records | SprayMap'
+    title = f'{n} use {where(c)}: map and records | SprayMap'
     if total >= 500:
         desc = f'Where {low(c)} is used: {num(total)} applications reported in California, 2020 to 2025, by county, year, month and product'
         desc += ', plus US farm-use estimates by state. Free data with sources.' if c.get('usgs') else '. Free data with sources.'
@@ -444,7 +453,7 @@ def build_page(slug, c, images):
     files = write_csvs(slug, c)
     ca = total >= 500
     body = head(title, desc, url, img, jsonld(c, url, title, desc, files, img))
-    body += f'<nav class="crumbs"><a href="/">SprayMap</a> › <a href="/chemicals/">Chemicals</a> › {e(n)}</nav>\n<h1>{e(n)} use by county and state</h1>\n<article class="chem">\n<p class="lead">{lead(c)}</p>\n'
+    body += f'<nav class="crumbs"><a href="/">SprayMap</a> › <a href="/chemicals/">Chemicals</a> › {e(n)}</nav>\n<h1>{e(n)} use {where(c)}</h1>\n<article class="chem">\n<p class="lead">{lead(c)}</p>\n'
     if ca:
         body += map_html(c)
     body += '\n'.join(x for x in (sec_what(c), sec_ca(c), sec_us(c), sec_near(), sec_limits(ca), sec_cite(c, url, files), sources(c, ca), related(c, slug)) if x)
