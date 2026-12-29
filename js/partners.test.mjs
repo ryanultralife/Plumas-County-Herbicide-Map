@@ -16,8 +16,8 @@ test('committed partners.json lists only consented organizations with required f
   const data = JSON.parse(fs.readFileSync(path.join(repo, 'data', 'partners.json'), 'utf8'));
   assert.equal(Array.isArray(data), true);
   const listed = Partners.listedPartners(data);
-  assert.equal(listed.length, 4);
-  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe,poison-free-malibu,epic');
+  assert.equal(listed.length, 5);
+  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe,poison-free-malibu,epic,nature-rights-council');
   for (const entry of data) {
     assert.equal(typeof entry.listed, 'boolean', entry.slug || entry.name || 'entry');
     if (entry.listed) {
@@ -54,6 +54,16 @@ test('committed partners.json lists only consented organizations with required f
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'epic-on-dark.png')), true);
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'epic-thumb.png')), true);
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'epic-thumb-on-dark.png')), true);
+  assert.equal(listed[4].url, 'https://naturerightscouncil.org/');
+  assert.equal(listed[4].logo, '/images/partners/nature-rights-council.png');
+  assert.equal(listed[4].logo_dark, '/images/partners/nature-rights-council-on-dark.png');
+  assert.equal(listed[4].thumbnail, '/images/partners/nature-rights-council-thumb.png');
+  assert.equal(listed[4].thumbnail_dark, '/images/partners/nature-rights-council-thumb-on-dark.png');
+  assert.equal(listed[4].map_url, 'https://www.spraymapca.org/?tab=map&layer=watersheds&scale=huc8&huc=18010209');
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'nature-rights-council.png')), true);
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'nature-rights-council-on-dark.png')), true);
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'nature-rights-council-thumb.png')), true);
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'nature-rights-council-thumb-on-dark.png')), true);
 });
 
 test('listedPartners keeps only consented http(s) entries', () => {

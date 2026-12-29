@@ -54,5 +54,19 @@
     "map_url": "https://www.spraymapca.org/?county=Humboldt",
     "listed": true,
     "consent_note": "Asked to be listed as a partner, 2026-12-29 (email)."
+  },
+  {
+    "slug": "nature-rights-council",
+    "name": "Nature Rights Council",
+    "url": "https://naturerightscouncil.org/",
+    "logo": "images/partners/nature-rights-council.png",
+    "logo_dark": "images/partners/nature-rights-council-on-dark.png",
+    "thumbnail": "images/partners/nature-rights-council-thumb.png",
+    "thumbnail_dark": "images/partners/nature-rights-council-thumb-on-dark.png",
+    "area": "Klamath River region, Northern California",
+    "blurb": "A nonprofit working toward a sustainable future through advocacy, education and social change, with an emphasis on traditional ecological knowledge.",
+    "map_url": "https://www.spraymapca.org/?tab=map&layer=watersheds&scale=huc8&huc=18010209",
+    "listed": true,
+    "consent_note": "Asked to be listed as a partner, 2026-12-29 (email)."
   }
 ]
