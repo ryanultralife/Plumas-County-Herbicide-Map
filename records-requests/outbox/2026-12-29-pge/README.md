@@ -30,7 +30,7 @@ Requester mailing address or phone, if a portal asks, is supplied separately: re
 | 18-ca-merced-ag-pesticide-use-roster.txt | Merced County Agricultural Commissioner | ca-merced-ag-pesticide-use-roster | Unsent Gmail draft r-3379264548303218987 |
 | 19-ca-monterey-ag-pesticide-use-roster.txt | Monterey County Agricultural Commissioner | ca-monterey-ag-pesticide-use-roster | Unsent Gmail draft r2945959736388518104 |
 | 20-ca-napa-ag-pesticide-use-roster.txt | Napa County Agricultural Commissioner | ca-napa-ag-pesticide-use-roster | Unsent Gmail draft r-5336260408264662967 |
-| 21-ca-nevada-ag-pesticide-use-roster-portal.txt | Nevada County Agricultural Commissioner | ca-nevada-ag-pesticide-use-roster | Portal text: https://nevadacountyca.govqa.us/WEBAPP/_rs/SupportHome.aspx |
+| 21-ca-nevada-ag-pesticide-use-roster-portal.txt | Nevada County Agricultural Commissioner | ca-nevada-ag-pesticide-use-roster | FILED on GovQA 2026-12-29, reference C008728-122926. Do not file again. |
 | 22-ca-placer-ag-pesticide-use-roster.txt | Placer County Agricultural Commissioner | ca-placer-ag-pesticide-use-roster | Unsent Gmail draft r-8070911313860428755 |
 | 23-ca-plumas-sierra-ag-pesticide-use-roster.txt | Plumas-Sierra Counties Department of Agriculture | ca-plumas-sierra-ag-pesticide-use-roster | Unsent Gmail draft r4170403734614004476 |
 | 24-ca-sacramento-ag-pesticide-use-roster-portal.txt | Sacramento County Agricultural Commissioner | ca-sacramento-ag-pesticide-use-roster | Portal text: https://saccounty.nextrequest.com/ |
@@ -60,7 +60,7 @@ Requester mailing address or phone, if a portal asks, is supplied separately: re
 | 48-ca-kern-county-public-works-portal.txt | Kern County Public Works, Roads | ca-kern-county-public-works-herbicide | Portal text: https://kerncountyca.nextrequest.com/ |
 | 49-ca-fresno-county-public-works-portal.txt | Fresno County Department of Public Works and Planning | ca-fresno-county-public-works-herbicide | Portal text: https://fresnocountyca.nextrequest.com/ |
 | 50-in-oisc-pesticide-records-portal.txt | Office of Indiana State Chemist | in-oisc-pesticide-records | Portal text: https://purdue.ca1.qualtrics.com/jfe/form/SV_1N5olJnvTFbn662 |
-| 51-in-indot-roadside-portal.txt | Indiana Department of Transportation (INDOT) | in-indot-roadside | Portal text: https://in.accessgov.com/indot-apra |
+| 51-in-indot-roadside-portal.txt | Indiana Department of Transportation (INDOT) | in-indot-roadside | DO NOT FILE - skipped, not submitted. The form requires a Requestor's Signature Attestation checkbox, which counts as a digital signature. |
 | 52-in-bloomington-city-herbicide.txt | City of Bloomington (IN) | in-bloomington-city-herbicide | Portal text: https://bloomingtonin.nextrequest.com/ |
 
 ## Combined offices and coverage
@@ -92,3 +92,8 @@ Under 18 CFR 388.109(b)(2)(iii), requesters in the all-other category receive th
 ## Priority items added 2026-12-29
 
 Kern County Public Works and Fresno County Public Works were moved here from the second December 29 area-gap batch. The Office of Indiana State Chemist, INDOT and City of Bloomington portal texts were moved here from earlier outbox folders, and those earlier copies are marked SUPERSEDED. Kern County Agricultural Commissioner and Fresno County Agricultural Commissioner were already in the table above, so no second row was added. These seven are listed here so the sending run picks them up first.
+
+## December 29 portal outcomes
+
+- Nevada County Agricultural Commissioner (ca-nevada-ag-pesticide-use-roster): filed on GovQA on December 29, 2026, reference C008728-122926. Confirmation message 1a2c32945ef329e2. The README entry is marked filed.
+- INDOT (in-indot-roadside): skipped, not submitted. The form requires a "Requestor's Signature Attestation" checkbox that counts as a digital signature. The current copy is marked DO NOT FILE.
