@@ -1141,10 +1141,10 @@
       "channel": "NextRequest portal",
       "ref": "#26-3749",
       "sent": "2026-12-04",
-      "status": "delivered",
+      "status": "ingested",
       "received": null,
       "outcome": null,
-      "effect": null,
+      "effect": "Staged 43 unmapped Washoe County NV roads vegetation-control work orders (source 168) and 9 unmapped parks fiscal-year usage summaries for FY2024-FY2026 (source 169). Nine work orders were not staged: seven with no spray evidence, one planned, and one where spraying was not confirmed. Roads annual usage forms overlap the work orders and are catalogued, not staged. State page unchanged because the rows are unmapped.",
       "notes": "Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04/03-washoe-county-tahoe-herbicide-portal.txt. Official channel is the county NextRequest portal (https://washoecountynv.nextrequest.com/), reached from https://www.washoecounty.gov/311/prr-request-form.php; select department Community Services Department (roads, stormwater, and parks/open space). The county does not publish a generic records email for general requests, so this was not drafted as email. The five-business-day response under NRS 239.0107 starts when the request is filed. Separate from already-filed requests to Incline Village General Improvement District (#26-163), the Tahoe Regional Planning Agency (ADMIN2026-0069), the Nevada Division of Environmental Protection, and the Nevada Department of Agriculture. 2026-12-04: filed through the Washoe County NextRequest portal (https://washoecountynv.nextrequest.com/requests/26-3749) to the Community Services Department at about 1:09 PM PT, as a guest, signed SprayMap California. Five-business-day response under NRS 239.0107 due 2026-12-11. No records produced yet. [intake 2026-12-04] 2026-12-04 (about 1:22 PM PT): Washoe311 confirmed the County Manager's Office routed the request to the appropriate department; staff to respond within 5 business days (NRS 239.0107). No records yet. [tracker 2026-12-07 evening] 2026-12-07 (about 3:11 PM PT): the county released 37 documents for #26-3749 on its NextRequest portal, including county pesticide/herbicide usage forms for FY2024-FY2026, treatment maps, vegetation-management plans, product labels and a work order report for vegetation control on roads 2020-2027. At about 3:12 PM PT the request was closed and published for public view. The closure text says the released documents are all known documents in the county's possession concerning herbicide and pesticide use from January 1, 2020 to the present, and that the county does not maintain park properties in the Lake Tahoe basin that require pesticide use, with the Lake Tahoe basin records contained in the attached work order document. The document links are valid until 2027-01-07 and need a portal sign-in after that. Thank-you sent 2026-12-07 (about 4:40 PM PT)."
     },
     {
@@ -4683,10 +4683,10 @@
       "channel": "Email (cityclerk@meridiancity.org)",
       "ref": "PRR 26-9099",
       "sent": "2026-12-18",
-      "status": "delivered",
+      "status": "ingested",
       "received": "2026-12-28",
       "outcome": null,
-      "effect": null,
+      "effect": "Staged 17 unmapped City of Meridian ID applications (source 170): 9 water-division group projects covering 127 site work orders, plus 8 wastewater work orders. Purchase invoice catalogued, not staged. State page unchanged because the rows are unmapped.",
       "notes": "[nationwide-100 2026-12-18] New Idaho public records request drafted, not sent. Official channel: email to cityclerk@meridiancity.org. The City of Meridian Public Records page (https://meridiancity.org/city-clerk/public-records/) says the City Clerk is the City's custodian of records designated to receive public records requests, gives the City Clerk's Office email, and lists that office for general records requests. Unsent Gmail draft r10518267936223121 in the spraymapca inbox. Copy: records-requests/outbox/2026-12-18-nationwide-100/017-id-city-of-meridian-herbicide.txt. Law cited: Idaho Public Records Act, Idaho Code Title 74, Chapter 1. Scope: Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [inbox catch-up 2026-12-22] 2026-12-18: agency asks for requester name and contact details. Status sent -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged. [sweep 2026-12-23 afternoon] 2026-12-23 (12:17 PM PT sweep): City of Meridian ID assigned PRR 26-9099. Status stays acknowledged. [intake 2026-12-28] 2026-12-28 2:29 PM PT: PRR 26-9099 granted in part and denied in part; the City said responsive records are provided via a Meridian web link, with mailing-list addresses redacted. Not downloaded by intake; retrieval pending. Status acknowledged -> delivered."
     },
     {
@@ -5789,10 +5789,10 @@
       "channel": "Email (Community Services Department FOIA email)",
       "ref": "W345748-121826",
       "sent": "2026-12-18",
-      "status": "delivered",
+      "status": "ingested",
       "received": "2026-12-28",
       "outcome": null,
-      "effect": null,
+      "effect": "No application records in the release. Catalogued the unique contracts, amendments and work order in data/incoming/2026-12/us-out-of-state-backlog/non_application_catalogue.csv, separate from confirmed spraying. Duplicate copies catalogued once. Not staged.",
       "notes": "[nationwide-100 2026-12-18] New Illinois public records request drafted, not sent. Official channel: Email NapervilleClerks@naperville.il.us (Community Services Department) per https://www.naperville.il.us/foia; subject line marked ATTENTION-FOIA OFFICER. Unsent Gmail draft saved (Gmail draft ID r4680391680623985800). Copy: records-requests/outbox/2026-12-18-nationwide-100/103-il-city-of-naperville.txt. Law cited: Illinois Freedom of Information Act (FOIA), 5 ILCS 140/1 et seq. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [inbox catch-up 2026-12-22] 2026-12-18: agency confirmed receipt; agency reference W345748-121826. Status sent -> acknowledged. [intake 2026-12-28] 2026-12-28 9:38 AM PT: W345748-121826: City completed the request; retrieval requires signing in to the portal. Not downloaded by intake; retrieval pending. Status acknowledged -> delivered."
     },
     {
@@ -11977,10 +11977,10 @@
       "channel": "Email (Brazos River Authority)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "delivered",
+      "status": "ingested",
       "received": "2026-12-28",
       "outcome": null,
-      "effect": null,
+      "effect": "No confirmed application records staged. Catalogued 11 service-provider contracts, two 2022 Possum Kingdom Lake aquatic vegetation treatment proposals, and park maps in data/incoming/2026-12/us-out-of-state-backlog/non_application_catalogue.csv. Proposals are planned use, not counted as spraying.",
       "notes": "[nationwide-wave-7 2026-12-19] New TX public records request drafted, not sent. Unsent Gmail draft ID: r6746829316231467652 (Label_2 / Records Requests). Official channel: Email (open.records@brazos.org), verified on https://brazos.org/Portals/0/Documents/Forms/OpenRecordsPIAPoster.pdf. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/042-tx-brazos-river-authority-herbicide.txt. Law cited: Texas Public Information Act (Tex. Gov't Code Ch. 552). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Aquatic herbicide, algaecide, reservoir, watershed, canal, levee and facility pesticide/herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-28] 2026-12-28 11:13 AM PT: Brazos River Authority sent a link to all records it says are responsive. Not downloaded by intake; retrieval pending. Status sent -> delivered."
     },
     {
@@ -13741,10 +13741,10 @@
       "channel": "Email (Illinois Tollway FOIA)",
       "ref": "2026-0659",
       "sent": "2026-12-20",
-      "status": "delivered",
+      "status": "ingested",
       "received": "2026-12-28",
       "outcome": null,
-      "effect": null,
+      "effect": "Staged 1,174 unmapped completed Illinois Tollway roadside spraying tasks (source 171), 2020-07-01 to 2026-09-27. Excluded 33 of 1,207 task rows: 1 in progress, 1 void, and 31 setup, repair or cleanup tasks with no spraying stated. Material usage and manhours reports catalogued, not staged. State page unchanged because the rows are unmapped.",
       "notes": "[nationwide-wave-9 2026-12-20] New IL public records request drafted, not sent. Unsent Gmail draft ID: r-8422809255270639970 (Label_2 / Records Requests). Official channel: Email (FOIA@GetIPass.com), verified on https://www.illinois.gov/about/foia-contacts.html. Copy: records-requests/outbox/2026-12-20-nationwide-wave-9/018-il-tollway-roadside-herbicide.txt. Law cited: Illinois Freedom of Information Act (5 ILCS 140/). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide turnpike and tollway roadsides, medians, rights-of-way, drainage channels and facilities pesticide and herbicide application records, vegetation management policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 2:42-2:43 PM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency confirmed receipt; agency reference 2026-0659. Status sent -> acknowledged. [intake 2026-12-28] 2026-12-28 10:44 AM PT: 2026-0659: Illinois Tollway request complete and documents ready on its portal. Not downloaded by intake; retrieval pending. Status acknowledged -> delivered."
     },
     {
@@ -14357,10 +14357,10 @@
       "channel": "Email (Town of Charlestown APRA)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "delivered",
+      "status": "ingested",
       "received": "2026-12-22",
       "outcome": null,
-      "effect": null,
+      "effect": "Staged 3 unmapped Charlestown RI Ninigret Park mosquito and tick treatment events on 2026-07-08 in staging.state_records as source 166. Product not listed on the invoice. State page unchanged because the rows are unmapped.",
       "notes": "[nationwide-wave-9 2026-12-20] New RI public records request drafted, not sent. Unsent Gmail draft ID: r2416710087744378263 (Label_2 / Records Requests). Official channel: Email (records_request@charlestownri.gov), verified on https://charlestownri.gov/index.asp?SEC=CD67EF22-5D8F-4CD1-8AF5-0CC375FD66C8&DE=2EB08A90-D3E7-4887-B345-AFAF576F0E23. Copy: records-requests/outbox/2026-12-20-nationwide-wave-9/062-ri-charlestown-town-herbicide.txt. Law cited: Rhode Island Access to Public Records Act (R.I. Gen. Laws § 38-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 2:42-2:43 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22 (about 8:21 AM PT): the Town sent mosquito spraying correspondence (one redacted), bid and bid award documents. Correspondence and procurement records, not application logs; not loaded. Status sent -> delivered. 2026-12-22 release (Invoice #2641 + Ninigret Park mosquito bid/award) transcribed (3 treatment rows) into data/incoming/2026-12/charlestown-ri/. [sweep 2026-12-23 evening] A thank-you for the release was found in the spraymapca Sent folder, so none was drafted."
     },
     {
@@ -14413,10 +14413,10 @@
       "channel": "Email (Town of Barrington Town Clerk)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "delivered",
+      "status": "ingested",
       "received": "2026-12-22",
       "outcome": null,
-      "effect": null,
+      "effect": "Staged 14 unmapped Barrington RI herbicide-fertilizer applications (2023-2024) in staging.state_records as source 165. Fertilizer-only rows were omitted. State page unchanged because the rows are unmapped.",
       "notes": "[nationwide-wave-9 2026-12-20] New RI public records request drafted, not sent. Unsent Gmail draft ID: r3514816608347471142 (Label_2 / Records Requests). Official channel: Email ([official agency records email]), verified on https://www.barrington.ri.gov/166/Town-Clerk. Copy: records-requests/outbox/2026-12-20-nationwide-wave-9/066-ri-barrington-town-herbicide.txt. Law cited: Rhode Island Access to Public Records Act (R.I. Gen. Laws § 38-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 2:42-2:43 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22 (about 1:02 PM PT): the Town sent two scanned PDFs, '2023 Year' and '2024 Year', field fertilization program tables, and said this completes the APRA request. Scans, not spray logs; not normalized or loaded. Status sent -> delivered. 2026-12-22 release (2023 & 2024 Field Fertilization Program scans) transcribed (14 herbicide rows) into data/incoming/2026-12/barrington-ri/. [sweep 2026-12-23 evening] A thank-you for the release was found in the spraymapca Sent folder, so none was drafted."
     },
     {
@@ -15057,10 +15057,10 @@
       "channel": "Email (Lower Elkhorn NRD)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "delivered",
+      "status": "ingested",
       "received": "2026-12-22",
       "outcome": null,
-      "effect": null,
+      "effect": "Staged 11 unmapped Lower Elkhorn NRD NE herbicide application records (2024-05-29 to 2026-10-19) in staging.state_records as source 167. State page unchanged because the rows are unmapped.",
       "notes": "[nationwide-wave-10 2026-12-20] New NE public records request drafted, not sent. Unsent Gmail draft ID: r-1529994827463339780 (Label_2 / Records Requests). Official channel: Email (lenrd@lenrd.org), verified on https://www.lenrd.org/contact. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/037-ne-lower-elkhorn-nrd-herbicide.txt. Law cited: Nebraska Public Records Statutes (Neb. Rev. Stat. § 84-712 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Water supply watersheds, reservoirs, aqueducts, drainage/river corridors, aquatic weed-control, rights-of-way and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 6:55-6:57 PM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-22 (about 11:50 AM PT): the NRD sent 'Copies of Herbicide Application Records' (10-page scan of handwritten application records) and a phragmites aerial-application invoice. The scan carries applicator names, which must be withheld before staging. Not yet transcribed or loaded. Status sent -> delivered. 2026-12-22 release (10 handwritten logs + Phragmites drone invoice) transcribed (11 rows, PII omitted) into data/incoming/2026-12/lower-elkhorn-nrd/. [sweep 2026-12-23 evening] A thank-you for the release was found in the spraymapca Sent folder, so none was drafted."
     },
     {
