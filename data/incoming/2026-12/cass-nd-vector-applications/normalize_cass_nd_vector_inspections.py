@@ -196,12 +196,13 @@ def main():
                 centre = centres.get(key)
                 if centre is None:
                     reason = "section centre is not a Cass County or Clay County PLSS section centre"
-        if centre and tr and sec and f"{int(tr)}-{int(sec):02d}" in SPLIT_RIVER_SECTIONS:
-            # Keep the earlier state label, but do not place the row.
-            _, _, _, state, county = centre
-            props["location"] = "unmapped; section is split by the Red River and the workbook does not show which side the rows are on"
-            props["state_label"] = "previous geometric assignment; side not confirmed by workbook fields"
-        elif centre:
+        if centre:
+            lat, lon, basis, state, county = centre
+            props["location"] = "approximate section-level location: centre of the PLSS section"
+            props["location_basis"] = basis
+            if tr and sec and f"{int(tr)}-{int(sec):02d}" in SPLIT_RIVER_SECTIONS:
+                props["river_section"] = "section straddles the Red River; side not confirmed"
+        elif False:
             lat, lon, basis, state, county = centre
             props["location"] = "approximate section-level location: centre of the PLSS section"
             props["location_basis"] = basis

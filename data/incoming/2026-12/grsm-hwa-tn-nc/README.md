@@ -54,7 +54,26 @@ A sign flip, a latitude/longitude swap, or swapping two digits in the longitude 
 
 ## Questions for the source
 
-Public source: NPS GRSM historic HWA treatment layer.
+Cass County Vector Control workbook `InspectionsAndApplications.xlsx`. The record id is the workbook column `ID`. The date is `field_TreatmentDate`. The location columns are `field_TownshipRange` and `field_Section`. Tracker id: `nd-cass-county-herbicide`.
 
-1. Records 47525, 47526, 47527, 47528 and 47529 are 2017 points in Greene County, Tennessee, in or within about 1 km of Cherokee National Forest, and about 42 to 53 km outside Great Smoky Mountains National Park. Are these park treatments, partner treatments, or coordinate errors?
+1. In `field_Section`, what do the codes 48, 49, 80, 87 and 89 through 99 mean? Please answer with the meaning of each code, or say if a code is a site type such as a catch basin, storm drain or ditch.
 
+2. For these Altosid XR briquet records, does `field_AcresTreated` hold treated acres or a briquet count?
+   - `ID` 41078, `field_TreatmentDate` 2023-05-16, `field_TownshipRange` and `field_Section` blank, `field_AcresTreated` 14
+   - `ID` 41265, `field_TreatmentDate` 2023-05-16, `field_TownshipRange` 14049, `field_Section` 23, `field_AcresTreated` 366
+   - `ID` 41382, `field_TreatmentDate` 2023-05-16, `field_TownshipRange` 14049, `field_Section` 25, `field_AcresTreated` 306
+   - `ID` 41397, `field_TreatmentDate` 2023-05-16, `field_TownshipRange` 14049, `field_Section` 25, `field_AcresTreated` 172
+   - `ID` 44032, `field_TreatmentDate` 2023-05-25, `field_TownshipRange` 13949, `field_Section` 5, `field_AcresTreated` 63
+
+3. Some sections in range 48 are crossed by the Red River, including 14048-32, 14048-17 and 14048-20. Does any field in this workbook indicate the city or the state for those records? If yes, please name the column.
+
+4. For `ID` 56606, `field_TreatmentDate` 2023-06-29, `field_Section` is 20, but `field_SiteCode` begins with 1404817. Which section is correct?
+
+Great Smoky Mountains National Park historic hemlock treatment locations. Dataset title: `GRSM_HWA_TREATMENT_HISTORIC`. URL: https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRSM_HWA_TREATMENT_HISTORIC/FeatureServer . Published contact: Great Smoky Mountains National Park, Resource Management & Science, Vegetation Management Branch.
+
+5. Are these 2017 points park treatments, partner treatments outside the park, or coordinate errors? The source ids are the layer `OBJECTID` and `GlobalID`.
+   - `OBJECTID` 47525, `GlobalID` b5a52341-3ac3-4254-8559-266b41121bb4, year 2017, latitude 36.037058, longitude -82.840504
+   - `OBJECTID` 47526, `GlobalID` 59673c5d-838a-4aa3-8df4-299649300063, year 2017, latitude 36.076919, longitude -82.771472
+   - `OBJECTID` 47527, `GlobalID` 380f36a2-0da0-436f-8ad8-7a6a28ecb08e, year 2017, latitude 36.052013, longitude -82.725402
+   - `OBJECTID` 47528, `GlobalID` b2403af5-71de-42c4-99f6-e152f1a4d10c, year 2017, latitude 36.053941, longitude -82.723015
+   - `OBJECTID` 47529, `GlobalID` 0fc95049-c237-454e-aa40-c02ba8f815b3, year 2017, latitude 36.054442, longitude -82.722333

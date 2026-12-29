@@ -72,18 +72,20 @@ The 1,379 rows whose PLSS section exists only on the Minnesota side of the Red R
 
 Section 14048-32 and the other range 48 sections that have both a North Dakota polygon and a Minnesota polygon are split by the river. The workbook has no city column and no street-address column. `field_Site` is a site number, not a site-type name. Jurisdiction codes are shared across both sides, so they do not identify a state. Notes on the staged split-section rows do not name Moorhead, Clay County, Fargo, or a street, except one staged note that names a Moorhead neighborhood. That note is on record 56606. Its section field is 14048-20, and its site code points to 14048-17. Two unstaged workbook rows in 14048-17 name the same Moorhead neighborhood. That is evidence that some sites associated with 14048-17 are in Moorhead. It does not show which side every row in 14048-17 or 14048-20 is on, and a split section can contain land on both sides.
 
-No split section has workbook evidence that places all of its rows on one side. All 1,974 staged rows in those split sections are left unmapped: 1,766 previously placed on the North Dakota section centre, and 208 in 14048-32 previously placed on the Minnesota portion centroid. The stored state label is the earlier geometric assignment and is not confirmed by the workbook. The 208 rows in 14048-32 stay labeled Minnesota, Clay County, and unmapped. The other split-section rows stay labeled North Dakota, Cass County, and unmapped.
+The source 78 larvicide index does not settle the side. Its rows for these sections are labeled Cass County, North Dakota, but the index coordinate for a split section falls in Cass County for some sections and in Clay County, Minnesota, for others, including 14048-32. A section summary point is not a visit location.
 
-No staged Minnesota source covers Clay County mosquito applications. The 1,587 rows labeled Clay County were moved from North Dakota so they are not counted twice. Of those, 1,379 remain mapped.
+All 1,974 rows in those split sections are placed again at the approximate section point used before they were unmapped. Each row keeps its current state label: 1,766 remain North Dakota, Cass County, and 208 in 14048-32 remain Minnesota, Clay County. Each of those rows has the property `river_section`: "section straddles the Red River; side not confirmed".
+
+No staged Minnesota source covers Clay County mosquito applications. The 1,587 rows labeled Clay County were moved from North Dakota so they are not counted twice. All 1,587 are mapped.
 
 After this change, source 175 is:
 
 | State | Rows | Mapped | Unmapped |
 |---|---:|---:|---:|
-| North Dakota, Cass County | 19,192 | 8,364 | 10,828 |
-| Minnesota, Clay County | 1,587 | 1,379 | 208 |
+| North Dakota, Cass County | 19,192 | 10,130 | 9,062 |
+| Minnesota, Clay County | 1,587 | 1,587 | 0 |
 
-North Dakota mapped records are 48,634. Minnesota mapped records are 2,003. State record totals are unchanged: North Dakota 59,634 and Minnesota 3,565.
+North Dakota mapped records are 50,400. Minnesota mapped records are 2,211. State record totals are unchanged: North Dakota 59,634 and Minnesota 3,565.
 
 Some of those sections are only partly inside Moorhead. Dilworth reports that it does its own mosquito spraying. The section centres are in Clay County, Minnesota, and the rows are staged as Clay County rather than assigned to a city.
 
@@ -107,10 +109,26 @@ Five Altosid XR briquet rows have acres equal to the material amount: 41078 (14)
 
 ## Questions for the source
 
-Tracker id: `nd-cass-county-herbicide`. Public source: Cass County Vector Control inspections and applications workbook.
+Cass County Vector Control workbook `InspectionsAndApplications.xlsx`. The record id is the workbook column `ID`. The date is `field_TreatmentDate`. The location columns are `field_TownshipRange` and `field_Section`. Tracker id: `nd-cass-county-herbicide`.
 
-1. What do section codes 87, 89-99, and the other codes outside 1-36 (48, 49 and 80), mean? Do any of them mean catch basins, storm drains, ditches, or another site type within the recorded township?
-2. Records 41078, 41265, 41382, 41397 and 44032 are Altosid XR briquet rows whose acres equal the material amount (14, 366, 306, 172 and 63). Are those acres values briquet counts, or treated acres?
-3. For sections that the Red River splits, including 14048-32, 14048-17 and 14048-20, which side of the river were the recorded treatments on? The workbook does not say.
-4. Record 56606 has section 20, while its site code begins with 1404817. Which section is correct?
+1. In `field_Section`, what do the codes 48, 49, 80, 87 and 89 through 99 mean? Please answer with the meaning of each code, or say if a code is a site type such as a catch basin, storm drain or ditch.
 
+2. For these Altosid XR briquet records, does `field_AcresTreated` hold treated acres or a briquet count?
+   - `ID` 41078, `field_TreatmentDate` 2023-05-16, `field_TownshipRange` and `field_Section` blank, `field_AcresTreated` 14
+   - `ID` 41265, `field_TreatmentDate` 2023-05-16, `field_TownshipRange` 14049, `field_Section` 23, `field_AcresTreated` 366
+   - `ID` 41382, `field_TreatmentDate` 2023-05-16, `field_TownshipRange` 14049, `field_Section` 25, `field_AcresTreated` 306
+   - `ID` 41397, `field_TreatmentDate` 2023-05-16, `field_TownshipRange` 14049, `field_Section` 25, `field_AcresTreated` 172
+   - `ID` 44032, `field_TreatmentDate` 2023-05-25, `field_TownshipRange` 13949, `field_Section` 5, `field_AcresTreated` 63
+
+3. Some sections in range 48 are crossed by the Red River, including 14048-32, 14048-17 and 14048-20. Does any field in this workbook indicate the city or the state for those records? If yes, please name the column.
+
+4. For `ID` 56606, `field_TreatmentDate` 2023-06-29, `field_Section` is 20, but `field_SiteCode` begins with 1404817. Which section is correct?
+
+Great Smoky Mountains National Park historic hemlock treatment locations. Dataset title: `GRSM_HWA_TREATMENT_HISTORIC`. URL: https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRSM_HWA_TREATMENT_HISTORIC/FeatureServer . Published contact: Great Smoky Mountains National Park, Resource Management & Science, Vegetation Management Branch.
+
+5. Are these 2017 points park treatments, partner treatments outside the park, or coordinate errors? The source ids are the layer `OBJECTID` and `GlobalID`.
+   - `OBJECTID` 47525, `GlobalID` b5a52341-3ac3-4254-8559-266b41121bb4, year 2017, latitude 36.037058, longitude -82.840504
+   - `OBJECTID` 47526, `GlobalID` 59673c5d-838a-4aa3-8df4-299649300063, year 2017, latitude 36.076919, longitude -82.771472
+   - `OBJECTID` 47527, `GlobalID` 380f36a2-0da0-436f-8ad8-7a6a28ecb08e, year 2017, latitude 36.052013, longitude -82.725402
+   - `OBJECTID` 47528, `GlobalID` b2403af5-71de-42c4-99f6-e152f1a4d10c, year 2017, latitude 36.053941, longitude -82.723015
+   - `OBJECTID` 47529, `GlobalID` 0fc95049-c237-454e-aa40-c02ba8f815b3, year 2017, latitude 36.054442, longitude -82.722333
