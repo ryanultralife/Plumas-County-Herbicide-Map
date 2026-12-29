@@ -345,6 +345,82 @@
       "request_id": "sbcwd-canal-herbicide"
     },
     {
+      "date": "2026-12-28",
+      "counties": [
+        "San Benito"
+      ],
+      "kind": "names",
+      "source": "San Benito County Agricultural Commissioner permit roster (request #26-661)",
+      "summary": "Operator names for 663 San Benito operator IDs from the county's 2020-2026 permit list. Private individuals are withheld. Mapped San Benito applications with a named operator went from 9.3% to 97.5% (323,769 of 332,130).",
+      "rows": 663,
+      "request_id": "san-benito"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Alpine",
+        "Amador",
+        "Butte",
+        "Calaveras",
+        "Colusa",
+        "Contra Costa",
+        "El Dorado",
+        "Fresno",
+        "Glenn",
+        "Humboldt",
+        "Imperial",
+        "Kern",
+        "Kings",
+        "Lassen",
+        "Los Angeles",
+        "Madera",
+        "Mendocino",
+        "Merced",
+        "Monterey",
+        "Napa",
+        "Nevada",
+        "Orange",
+        "Placer",
+        "Riverside",
+        "Sacramento",
+        "San Bernardino",
+        "San Diego",
+        "San Francisco",
+        "San Joaquin",
+        "San Luis Obispo",
+        "Santa Barbara",
+        "Santa Clara",
+        "Santa Cruz",
+        "Shasta",
+        "Sierra",
+        "Siskiyou",
+        "Solano",
+        "Sonoma",
+        "Sutter",
+        "Tehama",
+        "Trinity",
+        "Tulare",
+        "Tuolumne",
+        "Ventura",
+        "Yuba"
+      ],
+      "kind": "names",
+      "source": "County permit rosters already on file, applied to CDPR PUR 2025 operator IDs",
+      "summary": "Operator names for 9,013 more operator IDs from county rosters already on file, matched on the permit number within each county, including 312 in Ventura (57.4% to 66.7%). Private individuals are withheld. With San Benito, statewide named share of mapped applications went from 79.2% to 91.7%.",
+      "rows": 9013
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "San Mateo"
+      ],
+      "kind": "applications",
+      "source": "San Mateo County Agriculture/Weights & Measures monthly summary use reports (records reply, Dec 2026)",
+      "summary": "258 more 2026 monthly use lines, loaded as cpra-san-mateo-ag. All are unmapped countywide and have no amounts, because the county export has no site or quantity columns.",
+      "rows": 258,
+      "request_id": "san-mateo-ag-sites"
+    },
+    {
       "date": "2026-12-27",
       "counties": [
         "San Mateo",

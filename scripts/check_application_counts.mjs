@@ -43,6 +43,8 @@ check(!pageLead(vermont).includes('1,543'), 'Vermont page must not lead with 1,5
 
 check(/Count applications by distinct application/.test(counting), 'Counting rules doc is missing');
 check(/Never count by map section, work area/.test(counting), 'Counting rules doc must forbid section and work-area counts');
+check(/sum of every active-ingredient weight/.test(counting), 'Counting rules doc must state the all-ingredient PUR pound sum');
+check(/heaviest one/.test(counting), 'Counting rules doc must say the named ingredient is the heaviest one');
 
 async function rpc(name) {
   const r = await fetch(SB_URL + '/rest/v1/rpc/' + name, {

@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-28",
  "about": "County-level summary for the map's county layer. Per county: rows in the site database (2020-2026) split into rows with a map point and rows without one, by source, with amounts in the unit each source reports; records received but not loaded; operator-name coverage; and records requests that name the county. Amounts are never converted between units. Built by build/gen_county_summary.py.",
- "db_rows_total": 24365468,
+ "db_rows_total": 24387293,
  "request_status_legend": {
   "drafted": "letter written, not yet sent",
   "sent": "request delivered to the agency, no substantive reply yet",
@@ -65,8 +65,8 @@
  ],
  "counties": {
   "Alameda": {
-   "rows": 145604,
-   "mapped": 54632,
+   "rows": 146283,
+   "mapped": 55311,
    "unmapped": 90972,
    "sources": [
     {
@@ -147,13 +147,32 @@
        "rows": 1
       }
      ]
+    },
+    {
+     "id": "cpra-sf-environment",
+     "label": "San Francisco Environment Department integrated pest management records (CPRA)",
+     "status": "loaded",
+     "rows": 679,
+     "mapped": 679,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-02",
+     "d1": "2026-11-06",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2288.03,
+       "rows": 679
+      }
+     ]
     }
    ],
    "held": [],
    "naming": {
-    "apps": 54632,
+    "apps": 55311,
     "named": 51431,
-    "pct": 94.1
+    "pct": 93.0
    },
    "region": "bay-area",
    "requests": [
@@ -291,7 +310,7 @@
      "id": "cvrwqcb-r5s-tahoe-counties",
      "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Rancho Cordova office",
      "program": "Water monitoring",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "eldorado-ag-pur-2024",
@@ -374,9 +393,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 20466,
-    "named": 20215,
-    "pct": 98.8
+    "apps": 23293,
+    "named": 22030,
+    "pct": 94.6
    },
    "region": "central-sierra",
    "requests": [
@@ -506,9 +525,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 215059,
-    "named": 213454,
-    "pct": 99.3
+    "apps": 263019,
+    "named": 247249,
+    "pct": 94.0
    },
    "region": "northern-sierra",
    "requests": [
@@ -592,9 +611,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 8794,
-    "named": 6138,
-    "pct": 69.8
+    "apps": 9927,
+    "named": 7166,
+    "pct": 72.2
    },
    "region": "central-sierra",
    "requests": [
@@ -694,8 +713,8 @@
    "held": [],
    "naming": {
     "apps": 245713,
-    "named": 198562,
-    "pct": 80.8
+    "named": 230730,
+    "pct": 93.9
    },
    "region": "sacramento-valley",
    "requests": [
@@ -748,9 +767,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 57705,
-    "named": 53015,
-    "pct": 91.9
+    "apps": 69222,
+    "named": 62918,
+    "pct": 90.9
    },
    "region": "bay-area",
    "requests": [
@@ -809,7 +828,7 @@
    ],
    "held": [],
    "naming": {
-    "apps": 12483,
+    "apps": 14033,
     "named": 0,
     "pct": 0.0
    },
@@ -918,8 +937,8 @@
    "held": [],
    "naming": {
     "apps": 41742,
-    "named": 35849,
-    "pct": 85.9
+    "named": 40075,
+    "pct": 96.0
    },
    "region": "central-sierra",
    "requests": [
@@ -951,7 +970,7 @@
      "id": "cvrwqcb-r5s-tahoe-counties",
      "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Rancho Cordova office",
      "program": "Water monitoring",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "eid",
@@ -1069,9 +1088,9 @@
     }
    ],
    "naming": {
-    "apps": 1641336,
-    "named": 1631603,
-    "pct": 99.4
+    "apps": 1988379,
+    "named": 1899925,
+    "pct": 95.6
    },
    "region": "san-joaquin-valley",
    "requests": [
@@ -1181,9 +1200,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 202405,
-    "named": 201520,
-    "pct": 99.6
+    "apps": 250625,
+    "named": 237141,
+    "pct": 94.6
    },
    "region": "shasta-cascade",
    "requests": [
@@ -1242,8 +1261,8 @@
    ],
    "held": [],
    "naming": {
-    "apps": 18932,
-    "named": 18915,
+    "apps": 22316,
+    "named": 22296,
     "pct": 99.9
    },
    "region": "north-coast",
@@ -1306,9 +1325,9 @@
     }
    ],
    "naming": {
-    "apps": 438134,
-    "named": 437928,
-    "pct": 100.0
+    "apps": 512014,
+    "named": 508177,
+    "pct": 99.3
    },
    "region": "southern-california",
    "requests": [
@@ -1386,7 +1405,7 @@
    ],
    "held": [],
    "naming": {
-    "apps": 386,
+    "apps": 421,
     "named": 0,
     "pct": 0.0
    },
@@ -1460,9 +1479,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 1005478,
-    "named": 932500,
-    "pct": 92.7
+    "apps": 1220344,
+    "named": 1122937,
+    "pct": 92.0
    },
    "region": "san-joaquin-valley",
    "requests": [
@@ -1552,9 +1571,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 389919,
-    "named": 146580,
-    "pct": 37.6
+    "apps": 469698,
+    "named": 170482,
+    "pct": 36.3
    },
    "region": "san-joaquin-valley",
    "requests": [
@@ -1632,9 +1651,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 39555,
+    "apps": 48883,
     "named": 3756,
-    "pct": 9.5
+    "pct": 7.7
    },
    "region": "north-coast",
    "requests": [
@@ -1706,9 +1725,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 8923,
-    "named": 485,
-    "pct": 5.4
+    "apps": 11826,
+    "named": 721,
+    "pct": 6.1
    },
    "region": "northern-sierra",
    "requests": [
@@ -1799,8 +1818,8 @@
    "held": [],
    "naming": {
     "apps": 58733,
-    "named": 2796,
-    "pct": 4.8
+    "named": 2983,
+    "pct": 5.1
    },
    "region": "southern-california",
    "requests": [
@@ -1884,9 +1903,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 462683,
-    "named": 456333,
-    "pct": 98.6
+    "apps": 561152,
+    "named": 541534,
+    "pct": 96.5
    },
    "region": "san-joaquin-valley",
    "requests": [
@@ -1945,9 +1964,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 2539,
-    "named": 3,
-    "pct": 0.1
+    "apps": 3019,
+    "named": 2766,
+    "pct": 91.6
    },
    "region": "bay-area",
    "requests": [
@@ -2044,9 +2063,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 1211,
-    "named": 0,
-    "pct": 0.0
+    "apps": 1294,
+    "named": 589,
+    "pct": 45.5
    },
    "region": "central-sierra",
    "requests": [
@@ -2072,17 +2091,17 @@
    "held_rows": 0
   },
   "Mendocino": {
-   "rows": 73029,
-   "mapped": 58932,
-   "unmapped": 14097,
+   "rows": 73031,
+   "mapped": 59274,
+   "unmapped": 13757,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
      "rows": 73024,
-     "mapped": 58927,
-     "unmapped": 14097,
+     "mapped": 59267,
+     "unmapped": 13757,
      "y0": 2020,
      "y1": 2025,
      "d0": "2020-01-01",
@@ -2114,13 +2133,32 @@
        "rows": 5
       }
      ]
+    },
+    {
+     "id": "cpra-ukiah",
+     "label": "City of Ukiah pesticide use records (PRA #26-261)",
+     "status": "loaded",
+     "rows": 2,
+     "mapped": 2,
+     "unmapped": 0,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-01-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 0.7,
+       "rows": 2
+      }
+     ]
     }
    ],
    "held": [],
    "naming": {
-    "apps": 49078,
-    "named": 48735,
-    "pct": 99.3
+    "apps": 59283,
+    "named": 58759,
+    "pct": 99.1
    },
    "region": "north-coast",
    "requests": [
@@ -2173,9 +2211,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 540367,
-    "named": 531113,
-    "pct": 98.3
+    "apps": 650303,
+    "named": 611121,
+    "pct": 94.0
    },
    "region": "san-joaquin-valley",
    "requests": [
@@ -2247,7 +2285,7 @@
    ],
    "held": [],
    "naming": {
-    "apps": 19160,
+    "apps": 23036,
     "named": 0,
     "pct": 0.0
    },
@@ -2315,7 +2353,7 @@
    ],
    "held": [],
    "naming": {
-    "apps": 632,
+    "apps": 726,
     "named": 0,
     "pct": 0.0
    },
@@ -2370,9 +2408,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 2914903,
-    "named": 2845936,
-    "pct": 97.6
+    "apps": 3520917,
+    "named": 3424632,
+    "pct": 97.3
    },
    "region": "central-coast",
    "requests": [
@@ -2425,9 +2463,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 269607,
-    "named": 268231,
-    "pct": 99.5
+    "apps": 326567,
+    "named": 320790,
+    "pct": 98.2
    },
    "region": "bay-area",
    "requests": [
@@ -2540,8 +2578,8 @@
    "held": [],
    "naming": {
     "apps": 4830,
-    "named": 4132,
-    "pct": 85.5
+    "named": 4725,
+    "pct": 97.8
    },
    "region": "central-sierra",
    "requests": [
@@ -2567,7 +2605,7 @@
      "id": "cvrwqcb-r5s-tahoe-counties",
      "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Rancho Cordova office",
      "program": "Water monitoring",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "nid",
@@ -2688,9 +2726,9 @@
     }
    ],
    "naming": {
-    "apps": 19104,
-    "named": 10498,
-    "pct": 55.0
+    "apps": 41329,
+    "named": 30991,
+    "pct": 75.0
    },
    "region": "southern-california",
    "requests": [
@@ -2821,8 +2859,8 @@
    "held": [],
    "naming": {
     "apps": 29461,
-    "named": 24444,
-    "pct": 83.0
+    "named": 27429,
+    "pct": 93.1
    },
    "region": "central-sierra",
    "requests": [
@@ -2854,7 +2892,7 @@
      "id": "cvrwqcb-r5s-tahoe-counties",
      "agency": "Central Valley Regional Water Quality Control Board (Region 5) - Rancho Cordova office",
      "program": "Water monitoring",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "pcwa",
@@ -3165,9 +3203,9 @@
     }
    ],
    "naming": {
-    "apps": 461862,
-    "named": 441662,
-    "pct": 95.6
+    "apps": 550083,
+    "named": 523070,
+    "pct": 95.1
    },
    "region": "southern-california",
    "requests": [
@@ -3320,9 +3358,9 @@
     }
    ],
    "naming": {
-    "apps": 187669,
-    "named": 187276,
-    "pct": 99.8
+    "apps": 229754,
+    "named": 223087,
+    "pct": 97.1
    },
    "region": "sacramento-valley",
    "requests": [
@@ -3413,9 +3451,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 278006,
-    "named": 30868,
-    "pct": 11.1
+    "apps": 332130,
+    "named": 323769,
+    "pct": 97.5
    },
    "region": "bay-area",
    "requests": [
@@ -3423,7 +3461,7 @@
      "id": "san-benito",
      "agency": "San Benito County Agricultural Commissioner",
      "program": "Operator names",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "caltrans-d5",
@@ -3487,9 +3525,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 30484,
-    "named": 30302,
-    "pct": 99.4
+    "apps": 35854,
+    "named": 34851,
+    "pct": 97.2
    },
    "region": "southern-california",
    "requests": [
@@ -3527,9 +3565,9 @@
    "held_rows": 0
   },
   "San Diego": {
-   "rows": 830793,
-   "mapped": 525071,
-   "unmapped": 305722,
+   "rows": 830868,
+   "mapped": 525140,
+   "unmapped": 305728,
    "sources": [
     {
      "id": "pur",
@@ -3550,6 +3588,26 @@
       }
      ],
      "acres": 1737794.0
+    },
+    {
+     "id": "cpra-nctd",
+     "label": "North County Transit District (NCTD) contractor pesticide use (records request NC-42000)",
+     "status": "loaded",
+     "rows": 75,
+     "mapped": 69,
+     "unmapped": 6,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-11-18",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 49.19,
+       "rows": 75
+      }
+     ],
+     "acres": 29.4
     },
     {
      "id": "cpra-sd-dpw",
@@ -3592,26 +3650,6 @@
    ],
    "held": [
     {
-     "id": "nctd",
-     "label": "North County Transit District (NCTD) contractor pesticide use",
-     "status": "received, not loaded",
-     "rows": 268,
-     "rows_note": "211 station lines from monthly summary reports and 57 Santa Fe Depot station log lines",
-     "m0": "2022-09",
-     "m1": "2026-11",
-     "amounts": [
-      {
-       "unit": "oz product",
-       "amount": 5606.0,
-       "rows": 268
-      }
-     ],
-     "applications": 593,
-     "applications_note": "applications counted on the monthly summary lines only",
-     "note": "No coordinates in the release, so these rows cannot be dots. Amounts are fluid ounces of product as written; pounds of active ingredient are not derived.",
-     "files": "data/incoming/2026-12/nctd/"
-    },
-    {
      "id": "caltrans-d11",
      "label": "Caltrans District 11 chemical control work orders",
      "status": "received, not loaded",
@@ -3627,9 +3665,9 @@
     }
    ],
    "naming": {
-    "apps": 439609,
-    "named": 432757,
-    "pct": 98.4
+    "apps": 525171,
+    "named": 515657,
+    "pct": 98.2
    },
    "region": "southern-california",
    "requests": [
@@ -3664,12 +3702,12 @@
      "status": "delivered"
     }
    ],
-   "held_rows": 3713
+   "held_rows": 3445
   },
   "San Francisco": {
-   "rows": 62139,
-   "mapped": 5709,
-   "unmapped": 56430,
+   "rows": 78728,
+   "mapped": 16497,
+   "unmapped": 62231,
    "sources": [
     {
      "id": "pur",
@@ -3690,13 +3728,32 @@
       }
      ],
      "acres": 34005.7
+    },
+    {
+     "id": "cpra-sf-environment",
+     "label": "San Francisco Environment Department integrated pest management records (CPRA)",
+     "status": "loaded",
+     "rows": 16589,
+     "mapped": 10788,
+     "unmapped": 5801,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-02",
+     "d1": "2026-11-23",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 14862.92,
+       "rows": 16589
+      }
+     ]
     }
    ],
    "held": [],
    "naming": {
-    "apps": 5199,
-    "named": 11,
-    "pct": 0.2
+    "apps": 16497,
+    "named": 147,
+    "pct": 0.9
    },
    "region": "bay-area",
    "requests": [
@@ -3734,8 +3791,8 @@
    "held_rows": 0
   },
   "San Joaquin": {
-   "rows": 1134545,
-   "mapped": 1029474,
+   "rows": 1134633,
+   "mapped": 1029562,
    "unmapped": 105071,
    "sources": [
     {
@@ -3759,6 +3816,25 @@
      "acres": 33759578.0
     },
     {
+     "id": "cpra-sf-environment",
+     "label": "San Francisco Environment Department integrated pest management records (CPRA)",
+     "status": "loaded",
+     "rows": 88,
+     "mapped": 88,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-21",
+     "d1": "2026-09-15",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 208.01,
+       "rows": 88
+      }
+     ]
+    },
+    {
      "id": "cpra-sj-pw",
      "label": "San Joaquin County Department of Public Works pesticide use reports (CPRA)",
      "status": "loaded",
@@ -3780,9 +3856,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 855522,
-    "named": 839181,
-    "pct": 98.1
+    "apps": 1029562,
+    "named": 994865,
+    "pct": 96.6
    },
    "region": "san-joaquin-valley",
    "requests": [
@@ -3847,9 +3923,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 403592,
-    "named": 402245,
-    "pct": 99.7
+    "apps": 487001,
+    "named": 476399,
+    "pct": 97.8
    },
    "region": "central-coast",
    "requests": [
@@ -3875,9 +3951,9 @@
    "held_rows": 0
   },
   "San Mateo": {
-   "rows": 118696,
-   "mapped": 33160,
-   "unmapped": 85536,
+   "rows": 121979,
+   "mapped": 36185,
+   "unmapped": 85794,
    "sources": [
     {
      "id": "pur",
@@ -3900,12 +3976,31 @@
      "acres": 86476.9
     },
     {
+     "id": "cpra-sf-environment",
+     "label": "San Francisco Environment Department integrated pest management records (CPRA)",
+     "status": "loaded",
+     "rows": 3025,
+     "mapped": 3025,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-01",
+     "d1": "2026-11-25",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 2526.7,
+       "rows": 3025
+      }
+     ]
+    },
+    {
      "id": "cpra-san-mateo-ag",
      "label": "San Mateo County Agriculture/Weights & Measures monthly summary use reports (CPRA)",
      "status": "loaded",
-     "rows": 959,
+     "rows": 1217,
      "mapped": 959,
-     "unmapped": 0,
+     "unmapped": 258,
      "y0": 2026,
      "y1": 2026,
      "d0": "2026-01-01",
@@ -3916,9 +4011,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 22328,
-    "named": 7,
-    "pct": 0.0
+    "apps": 36185,
+    "named": 31663,
+    "pct": 87.5
    },
    "region": "bay-area",
    "requests": [
@@ -4008,9 +4103,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 798610,
-    "named": 745803,
-    "pct": 93.4
+    "apps": 960756,
+    "named": 901536,
+    "pct": 93.8
    },
    "region": "central-coast",
    "requests": [
@@ -4082,9 +4177,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 154519,
-    "named": 149674,
-    "pct": 96.9
+    "apps": 185510,
+    "named": 180232,
+    "pct": 97.2
    },
    "region": "bay-area",
    "requests": [
@@ -4194,8 +4289,8 @@
    "held": [],
    "naming": {
     "apps": 226563,
-    "named": 185651,
-    "pct": 81.9
+    "named": 211146,
+    "pct": 93.2
    },
    "region": "bay-area",
    "requests": [
@@ -4227,8 +4322,8 @@
    "held_rows": 0
   },
   "Shasta": {
-   "rows": 57559,
-   "mapped": 25628,
+   "rows": 58023,
+   "mapped": 26092,
    "unmapped": 31931,
    "sources": [
     {
@@ -4269,6 +4364,26 @@
        "rows": 892
       }
      ]
+    },
+    {
+     "id": "cpra-shasta-ag-dpw",
+     "label": "Shasta County Department of Public Works spray logs (records request #26-2510)",
+     "status": "loaded",
+     "rows": 464,
+     "mapped": 464,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-29",
+     "d1": "2026-09-30",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 144.72,
+       "rows": 452
+      }
+     ],
+     "acres": 1266.2
     },
     {
      "id": "cpra-redding-reu",
@@ -4325,9 +4440,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 21259,
-    "named": 19787,
-    "pct": 93.1
+    "apps": 26640,
+    "named": 23121,
+    "pct": 86.8
    },
    "region": "shasta-cascade",
    "requests": [
@@ -4411,9 +4526,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 707,
-    "named": 569,
-    "pct": 80.5
+    "apps": 776,
+    "named": 636,
+    "pct": 82.0
    },
    "region": "northern-sierra",
    "requests": [
@@ -4497,9 +4612,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 33195,
-    "named": 753,
-    "pct": 2.3
+    "apps": 40671,
+    "named": 866,
+    "pct": 2.1
    },
    "region": "shasta-cascade",
    "requests": [
@@ -4525,17 +4640,17 @@
    "held_rows": 0
   },
   "Solano": {
-   "rows": 227271,
-   "mapped": 154925,
-   "unmapped": 72346,
+   "rows": 227303,
+   "mapped": 154934,
+   "unmapped": 72369,
    "sources": [
     {
      "id": "pur",
      "label": "CDPR Pesticide Use Reports (PUR)",
      "status": "loaded",
      "rows": 227271,
-     "mapped": 154925,
-     "unmapped": 72346,
+     "mapped": 154928,
+     "unmapped": 72343,
      "y0": 2020,
      "y1": 2025,
      "d0": "2020-01-01",
@@ -4548,13 +4663,33 @@
       }
      ],
      "acres": 6473274.1
+    },
+    {
+     "id": "cpra-solano-pw",
+     "label": "Solano County Public Works pesticide use records (CPRA)",
+     "status": "loaded",
+     "rows": 32,
+     "mapped": 6,
+     "unmapped": 26,
+     "y0": 2026,
+     "y1": 2026,
+     "d0": "2026-01-01",
+     "d1": "2026-10-01",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 3237.32,
+       "rows": 32
+      }
+     ],
+     "acres": 114.6
     }
    ],
    "held": [],
    "naming": {
-    "apps": 124275,
-    "named": 124025,
-    "pct": 99.8
+    "apps": 154934,
+    "named": 148469,
+    "pct": 95.8
    },
    "region": "sacramento-valley",
    "requests": [
@@ -4625,9 +4760,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 367889,
-    "named": 300802,
-    "pct": 81.8
+    "apps": 450517,
+    "named": 385310,
+    "pct": 85.5
    },
    "region": "bay-area",
    "requests": [
@@ -4671,8 +4806,8 @@
    "held_rows": 0
   },
   "Stanislaus": {
-   "rows": 988207,
-   "mapped": 917996,
+   "rows": 988387,
+   "mapped": 918176,
    "unmapped": 70211,
    "sources": [
     {
@@ -4716,6 +4851,25 @@
      "acres": 9948012.6
     },
     {
+     "id": "cpra-sf-environment",
+     "label": "San Francisco Environment Department integrated pest management records (CPRA)",
+     "status": "loaded",
+     "rows": 180,
+     "mapped": 180,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-08-12",
+     "d1": "2026-11-17",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 365.58,
+       "rows": 180
+      }
+     ]
+    },
+    {
      "id": "cpra-stanislaus-pw",
      "label": "Stanislaus County Department of Public Works pesticide use reports (CPRA)",
      "status": "loaded",
@@ -4751,7 +4905,7 @@
     }
    ],
    "naming": {
-    "apps": 917996,
+    "apps": 918176,
     "named": 822912,
     "pct": 89.6
    },
@@ -4851,9 +5005,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 195917,
-    "named": 195917,
-    "pct": 100.0
+    "apps": 240757,
+    "named": 226213,
+    "pct": 94.0
    },
    "region": "sacramento-valley",
    "requests": [
@@ -4919,9 +5073,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 139976,
-    "named": 139832,
-    "pct": 99.9
+    "apps": 173375,
+    "named": 165101,
+    "pct": 95.2
    },
    "region": "shasta-cascade",
    "requests": [
@@ -4980,9 +5134,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 2832,
-    "named": 1968,
-    "pct": 69.5
+    "apps": 3727,
+    "named": 2574,
+    "pct": 69.1
    },
    "region": "north-coast",
    "requests": [
@@ -5048,9 +5202,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 1507052,
-    "named": 1428002,
-    "pct": 94.8
+    "apps": 1835404,
+    "named": 1721219,
+    "pct": 93.8
    },
    "region": "san-joaquin-valley",
    "requests": [
@@ -5088,8 +5242,8 @@
    "held_rows": 0
   },
   "Tuolumne": {
-   "rows": 22114,
-   "mapped": 5449,
+   "rows": 22547,
+   "mapped": 5882,
    "unmapped": 16665,
    "sources": [
     {
@@ -5130,13 +5284,32 @@
        "rows": 729
       }
      ]
+    },
+    {
+     "id": "cpra-sf-environment",
+     "label": "San Francisco Environment Department integrated pest management records (CPRA)",
+     "status": "loaded",
+     "rows": 433,
+     "mapped": 433,
+     "unmapped": 0,
+     "y0": 2020,
+     "y1": 2026,
+     "d0": "2020-01-01",
+     "d1": "2026-12-11",
+     "amounts": [
+      {
+       "unit": "lbs",
+       "amount": 1221.69,
+       "rows": 433
+      }
+     ]
     }
    ],
    "held": [],
    "naming": {
-    "apps": 4965,
-    "named": 3989,
-    "pct": 80.3
+    "apps": 6129,
+    "named": 4682,
+    "pct": 76.4
    },
    "region": "central-sierra",
    "requests": [
@@ -5226,9 +5399,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 569966,
-    "named": 382677,
-    "pct": 67.1
+    "apps": 678501,
+    "named": 452628,
+    "pct": 66.7
    },
    "region": "central-coast",
    "requests": [
@@ -5236,7 +5409,7 @@
      "id": "ventura",
      "agency": "Ventura County Agriculture/Weights & Measures",
      "program": "Operator names",
-     "status": "delivered"
+     "status": "ingested"
     },
     {
      "id": "metrolink-row-herbicide",
@@ -5471,9 +5644,9 @@
    ],
    "held": [],
    "naming": {
-    "apps": 80520,
-    "named": 80146,
-    "pct": 99.5
+    "apps": 99156,
+    "named": 94555,
+    "pct": 95.4
    },
    "region": "northern-sierra",
    "requests": [

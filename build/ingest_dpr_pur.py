@@ -9,16 +9,16 @@ ON CONFLICT (app_id) DO NOTHING so a re-run can never duplicate rows.
 Column mapping mirrors scraper/sources/pur.py (the authoritative transform):
   app_id            = pur:{YEAR}:{USE_NO}
   owner             = GROWER_ID            product = PRODUCT_NAME
-  active_ingredient = CHEMNAME             amount  = LBS_CHM_USED   unit = lbs
+  active_ingredient = heaviest CHEMNAME    amount  = sum of LBS_CHM_USED   unit = lbs
   activity          = SITE_CODE            date    = APPLIC_END/START_DT -> MM/DD/YYYY
   lat/lon           = CDPR PLSS centroid of COMTRS/CO_MTRS (null when COMTRS lacks a section).
                       Corrected approximation only as a flagged fallback.
   county            = Title(COUNTY)        region  = REGION[county]
   land_type         = lib.classify(owner, site) or 'ag'
 PUR reports one product per USE_NO but expands to one row per active ingredient;
-we collapse to one row per (year,use_no) keeping the AI with the largest
-LBS_CHM_USED (deterministic; co-formulated AIs share a chem_class). Amount stays
-that single AI's pounds (never summed) — matching the existing table's grain.
+we collapse to one row per (year,use_no). Amount is the sum of LBS_CHM_USED.
+The named ingredient is the heaviest CHEMNAME, which also sets the chemical class.
+Identical repeated ingredient lines count once. Adjuvant-only rows stay blank.
 
 Coordinates are section CENTROIDS here; run the water-safe placement afterward
 (build/fix_water_coords.py rule) so no 2023-2024 dot lands in a lake.
@@ -32,6 +32,7 @@ import sys, os, csv, subprocess, tempfile, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
 import lib  # plss_centroid, classify
+import pur_pounds
 
 csv.field_size_limit(100_000_000)
 SRC = os.path.join(ROOT, "data", "raw", "cpra", "dpr_data.csv")
@@ -76,38 +77,48 @@ def to_f(v):
 
 
 def transform():
-    best = {}  # (year,use_no) -> (lbs_for_ranking, row_fields)
+    best = {}  # (year,use_no) -> [ApplicationPounds, row_fields]
     scanned = 0
     with open(SRC, encoding="utf-8") as f:
         r = csv.reader(f)
-        next(r)
+        hdr = next(r)
+        chem_i = hdr.index("CHEM_CODE") if "CHEM_CODE" in hdr else None
         for row in r:
             scanned += 1
             if row[I["YEAR"]] not in NEW_YEARS:
                 continue
             key = (row[I["YEAR"]], row[I["USE_NO"]])
-            lbs = to_f(row[I["LBS_CHM_USED"]]) or 0.0
             cur = best.get(key)
-            if cur is not None and lbs <= cur[0]:
-                continue  # keep the higher-lbs active ingredient
-            county = (row[I["COUNTY"]] or "").title()
-            lat, lon, _src = parse_comtrs(row[I["COMTRS"]])
-            owner = (row[I["GROWER_ID"]] or "").strip()
-            site = row[I["SITE_NAME"]] or row[I["SITE_CODE"]]
-            rec = {
-                "app_id": f"pur:{row[I['YEAR']]}:{row[I['USE_NO']]}",
-                "source": "pur", "region": REGION.get(county, ""),
-                "date": fmt_date(row[I["APPLIC_END_DT"]], row[I["APPLIC_START_DT"]]),
-                "year": row[I["YEAR"]], "lat": lat, "lon": lon, "county": county,
-                "land_type": lib.classify(owner=owner, site=site) or "ag",
-                "owner": owner, "product": row[I["PRODUCT_NAME"]],
-                "active_ingredient": row[I["CHEMNAME"]],
-                "amount": to_f(row[I["LBS_CHM_USED"]]), "unit": "lbs",
-                "method": lib.applic_method(row[I["AER_GND_IND"]] if len(row) > I["AER_GND_IND"] else None),
-                "activity": row[I["SITE_CODE"]], "project": None,
-                "status": "completed", "url": "https://calpip.cdpr.ca.gov/",
-                "pulled": time.strftime("%Y-%m-%d")}
-            best[key] = (lbs, rec)
+            if cur is None:
+                county = (row[I["COUNTY"]] or "").title()
+                lat, lon, _src = parse_comtrs(row[I["COMTRS"]])
+                owner = (row[I["GROWER_ID"]] or "").strip()
+                site = row[I["SITE_NAME"]] or row[I["SITE_CODE"]]
+                rec = {
+                    "app_id": f"pur:{row[I['YEAR']]}:{row[I['USE_NO']]}",
+                    "source": "pur", "region": REGION.get(county, ""),
+                    "date": fmt_date(row[I["APPLIC_END_DT"]], row[I["APPLIC_START_DT"]]),
+                    "year": row[I["YEAR"]], "lat": lat, "lon": lon, "county": county,
+                    "land_type": lib.classify(owner=owner, site=site) or "ag",
+                    "owner": owner, "product": row[I["PRODUCT_NAME"]],
+                    "active_ingredient": "",
+                    "amount": None, "unit": "lbs",
+                    "method": lib.applic_method(row[I["AER_GND_IND"]] if len(row) > I["AER_GND_IND"] else None),
+                    "activity": row[I["SITE_CODE"]], "project": None,
+                    "status": "completed", "url": "https://calpip.cdpr.ca.gov/",
+                    "pulled": time.strftime("%Y-%m-%d")}
+                cur = [pur_pounds.ApplicationPounds(), rec]
+                best[key] = cur
+            code = row[chem_i] if chem_i is not None and len(row) > chem_i else ""
+            name = row[I["CHEMNAME"]]
+            if pur_pounds.is_inert_name(name):
+                continue
+            if not str(code).strip() and (name or "").strip():
+                code = name  # name is stable identity when the extract omits CHEM_CODE
+            cur[0].add(code, name, row[I["LBS_CHM_USED"]])
+            ai, amount = cur[0].result()
+            cur[1]["active_ingredient"] = ai
+            cur[1]["amount"] = amount
     rows = [v[1] for v in best.values()]
     with open(OUT, "w", newline="", encoding="utf-8") as o:
         w = csv.DictWriter(o, fieldnames=COLS)

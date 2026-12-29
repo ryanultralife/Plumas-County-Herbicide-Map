@@ -17,8 +17,9 @@ Row shape is matched field-for-field against an existing pur:2022 row:
   acres  = acre_treated, only when unit_treated = 'A'
 
 PUR emits one row per ACTIVE INGREDIENT per application. The table's grain is one row per
-application, so we collapse on (year, use_no) keeping the AI with the largest lbs_chm_used.
-That matches build/ingest_dpr_pur.py exactly. Amount is that single AI's pounds, never a sum.
+application, so we collapse on (year, use_no). Amount is the sum of lbs_chm_used. The named
+active ingredient is the heaviest one, which also sets the chemical class. Identical repeated
+ingredient lines count once. That matches build/ingest_dpr_pur.py exactly.
 
 Insert is ON CONFLICT (app_id) DO NOTHING, so re-running can never duplicate, and the
 Northern-Sierra 2023 rows already loaded from the CPRA extract win over these.
@@ -32,6 +33,7 @@ import sys, os, csv, glob, json, subprocess, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
 import lib
+import pur_pounds
 
 csv.field_size_limit(200000000)
 
@@ -97,38 +99,39 @@ def transform(year, outpath):
                 use_no = (row.get("use_no") or "").strip()
                 if not use_no:
                     continue
-                lbs = to_f(row.get("lbs_chm_used")) or 0.0
                 prev = best.get(use_no)
-                if prev is not None and prev[0] >= lbs:
-                    continue
-
-                lat, lon, src = lib.plss_centroid(
-                    cc, row.get("base_ln_mer"), row.get("township"), row.get("tship_dir"),
-                    row.get("range"), row.get("range_dir"), row.get("section"))
-                if lat is None:
-                    no_section += 1
-                elif src == "approx":
-                    n_approx += 1
-
-                acres = None
-                if (row.get("unit_treated") or "").strip().upper() == "A":
-                    acres = to_f(row.get("acre_treated"))
-
-                owner = (row.get("grower_id") or "").strip() or None
-                site_name = (row.get("site_name") or "").strip() or None
-                land = lib.classify(owner=owner, site=site_name) or "ag"
-
-                best[use_no] = (lbs, [
-                    "pur:" + str(year) + ":" + use_no, "pur", region,
-                    fmt_date(row.get("applic_dt")),
-                    year, lat, lon, county, land, owner,
-                    (row.get("product_name") or "").strip(),
-                    (row.get("chemname") or "").strip(),
-                    to_f(row.get("lbs_chm_used")), "lbs",
-                    lib.applic_method(row.get("aer_gnd_ind")),
-                    (row.get("site_code") or "").strip() or None,
-                    None, "completed", "https://calpip.cdpr.ca.gov/", pulled, acres,
-                ])
+                if prev is None:
+                    lat, lon, src = lib.plss_centroid(
+                        cc, row.get("base_ln_mer"), row.get("township"), row.get("tship_dir"),
+                        row.get("range"), row.get("range_dir"), row.get("section"))
+                    if lat is None:
+                        no_section += 1
+                    elif src == "approx":
+                        n_approx += 1
+                    acres = None
+                    if (row.get("unit_treated") or "").strip().upper() == "A":
+                        acres = to_f(row.get("acre_treated"))
+                    owner = (row.get("grower_id") or "").strip() or None
+                    site_name = (row.get("site_name") or "").strip() or None
+                    land = lib.classify(owner=owner, site=site_name) or "ag"
+                    acc = pur_pounds.ApplicationPounds()
+                    rec = [
+                        "pur:" + str(year) + ":" + use_no, "pur", region,
+                        fmt_date(row.get("applic_dt")),
+                        year, lat, lon, county, land, owner,
+                        (row.get("product_name") or "").strip(),
+                        "", None, "lbs",
+                        lib.applic_method(row.get("aer_gnd_ind")),
+                        (row.get("site_code") or "").strip() or None,
+                        None, "completed", "https://calpip.cdpr.ca.gov/", pulled, acres,
+                    ]
+                    best[use_no] = [acc, rec]
+                else:
+                    acc, rec = prev
+                acc.add(row.get("chem_code"), row.get("chemname"), row.get("lbs_chm_used"))
+                ai, amount = acc.result()
+                rec[11] = ai
+                rec[12] = amount
         print("  [" + os.path.basename(path) + "] scanned=" + format(scanned, ",")
               + " kept=" + format(len(best), ","), flush=True)
 
@@ -136,10 +139,10 @@ def transform(year, outpath):
         w = csv.writer(f)
         w.writerow(COLS)
         for _, r in best.values():
-            w.writerow(r)
+            w.writerow(r[1])
 
-    with_ll = sum(1 for _, r in best.values() if r[5] is not None)
-    with_ac = sum(1 for _, r in best.values() if r[20] is not None)
+    with_ll = sum(1 for _, r in best.values() if r[1][5] is not None)
+    with_ac = sum(1 for _, r in best.values() if r[1][20] is not None)
     n = max(len(best), 1)
     print("")
     print("scanned AI-rows  : " + format(scanned, ","))

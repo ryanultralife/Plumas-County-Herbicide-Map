@@ -10,8 +10,9 @@ contact details are stored.
 
 2024 and earlier come from CDPR's statewide archive (source 'pur'), so only 2025 and 2026 are
 taken here (CDPR has not published those years). Grain matches the CDPR rows: one row per
-product line, keeping the active ingredient with the most pounds (chem code 0 = inert is never
-picked); a line with no real AI keeps its product with a blank AI and amount.
+product line, summing every real active-ingredient pound value (chem code 0 = inert is never
+included). The named ingredient is the heaviest one. A line with no real AI keeps its product
+with a blank AI and amount. Identical repeated ingredient slots count once.
 
   app_id   purcac:stan:{Document#}:{Site_ID}:{EPA reg no}:{n}  (n = repeat count inside that key)
   source   pur-cac-stanislaus
@@ -33,6 +34,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.d
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
 sys.path.insert(0, os.path.join(ROOT, "build"))
 import lib
+import pur_pounds
 from ingest_pur_statewide import COLS, to_f
 RAW = os.path.join(ROOT, "data", "raw", "county-pur", "stan")
 OUT = os.path.join(RAW, "applications_stanislaus_cac_2025_2026.csv")
@@ -68,16 +70,10 @@ def main():
                         st["excluded_rejected"] += 1; continue
                     if (r["Sub_Status"] or "").strip() == "DFT":
                         st["excluded_draft"] += 1; continue
-                    ai, lbs = "", None
+                    acc = pur_pounds.ApplicationPounds()
                     for i in range(1, 16):
-                        code = (r.get(f"AI_{i}_Chem_Code") or "").strip()
-                        if not code or code == "0":
-                            continue
-                        v = to_f(r.get(f"AI_{i}_Pounds"))
-                        if lbs is None or (v or 0) > (lbs or 0):
-                            ai, lbs = (r.get(f"AI_{i}_Chem_Name") or "").strip(), v
-                    if not ai:
-                        lbs = None
+                        acc.add(r.get(f"AI_{i}_Chem_Code"), r.get(f"AI_{i}_Chem_Name"), r.get(f"AI_{i}_Pounds"))
+                    ai, lbs = acc.result()
                     t, td = split_trs(r["Township"]); g, gd = split_trs(r["Range_"])
                     lat, lon, _src = lib.plss_centroid("50", r["Meridian"], t, td, g, gd, r["Section"]) if t and g else (None, None, None)
                     permit = re.sub(r"\D", "", r["Permit__"] or "")

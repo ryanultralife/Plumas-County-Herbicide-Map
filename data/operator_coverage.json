@@ -1,9 +1,9 @@
 {
  "generated": "2026-12-28",
  "statewide": {
-  "apps": 20030934,
-  "named": 15864845,
-  "pct": 79.2,
+  "apps": 20046607,
+  "named": 18385528,
+  "pct": 91.7,
   "public_counties": [
    "Colusa",
    "Contra Costa",
@@ -26,9 +26,9 @@
  },
  "counties": {
   "Alameda": {
-   "apps": 54632,
+   "apps": 55311,
    "named": 51431,
-   "pct": 94.1,
+   "pct": 93.0,
    "region": "bay-area",
    "access": "request"
   },
@@ -41,36 +41,36 @@
   },
   "Amador": {
    "apps": 23293,
-   "named": 20215,
-   "pct": 86.8,
+   "named": 22030,
+   "pct": 94.6,
    "region": "central-sierra",
    "access": "request"
   },
   "Butte": {
    "apps": 263019,
-   "named": 215101,
-   "pct": 81.8,
+   "named": 247249,
+   "pct": 94.0,
    "region": "northern-sierra",
    "access": "request"
   },
   "Calaveras": {
    "apps": 9927,
-   "named": 6574,
-   "pct": 66.2,
+   "named": 7166,
+   "pct": 72.2,
    "region": "central-sierra",
    "access": "request"
   },
   "Colusa": {
    "apps": 245713,
-   "named": 198562,
-   "pct": 80.8,
+   "named": 230730,
+   "pct": 93.9,
    "region": "sacramento-valley",
    "access": "download"
   },
   "Contra Costa": {
    "apps": 69222,
-   "named": 53015,
-   "pct": 76.6,
+   "named": 62918,
+   "pct": 90.9,
    "region": "bay-area",
    "access": "download"
   },
@@ -83,36 +83,36 @@
   },
   "El Dorado": {
    "apps": 41742,
-   "named": 35849,
-   "pct": 85.9,
+   "named": 40075,
+   "pct": 96.0,
    "region": "central-sierra",
    "access": "request"
   },
   "Fresno": {
    "apps": 1988379,
-   "named": 1705254,
-   "pct": 85.8,
+   "named": 1899925,
+   "pct": 95.6,
    "region": "san-joaquin-valley",
    "access": "download"
   },
   "Glenn": {
    "apps": 250625,
-   "named": 211891,
-   "pct": 84.5,
+   "named": 237141,
+   "pct": 94.6,
    "region": "shasta-cascade",
    "access": "request"
   },
   "Humboldt": {
    "apps": 22316,
-   "named": 18919,
-   "pct": 84.8,
+   "named": 22296,
+   "pct": 99.9,
    "region": "north-coast",
    "access": "request"
   },
   "Imperial": {
    "apps": 512014,
-   "named": 472931,
-   "pct": 92.4,
+   "named": 508177,
+   "pct": 99.3,
    "region": "southern-california",
    "access": "request"
   },
@@ -125,15 +125,15 @@
   },
   "Kern": {
    "apps": 1220344,
-   "named": 932500,
-   "pct": 76.4,
+   "named": 1122937,
+   "pct": 92.0,
    "region": "san-joaquin-valley",
    "access": "download"
   },
   "Kings": {
    "apps": 469698,
-   "named": 146584,
-   "pct": 31.2,
+   "named": 170482,
+   "pct": 36.3,
    "region": "san-joaquin-valley",
    "access": "download"
   },
@@ -146,22 +146,22 @@
   },
   "Lassen": {
    "apps": 11826,
-   "named": 696,
-   "pct": 5.9,
+   "named": 721,
+   "pct": 6.1,
    "region": "northern-sierra",
    "access": "request"
   },
   "Los Angeles": {
    "apps": 58733,
-   "named": 2796,
-   "pct": 4.8,
+   "named": 2983,
+   "pct": 5.1,
    "region": "southern-california",
    "access": "request"
   },
   "Madera": {
    "apps": 561152,
-   "named": 473998,
-   "pct": 84.5,
+   "named": 541534,
+   "pct": 96.5,
    "region": "san-joaquin-valley",
    "access": "request"
   },
@@ -180,16 +180,16 @@
    "access": "request"
   },
   "Mendocino": {
-   "apps": 59276,
-   "named": 58563,
-   "pct": 98.8,
+   "apps": 59283,
+   "named": 58759,
+   "pct": 99.1,
    "region": "north-coast",
    "access": "request"
   },
   "Merced": {
    "apps": 650303,
-   "named": 553089,
-   "pct": 85.1,
+   "named": 611121,
+   "pct": 94.0,
    "region": "san-joaquin-valley",
    "access": "download"
   },
@@ -209,36 +209,36 @@
   },
   "Monterey": {
    "apps": 3520917,
-   "named": 2875990,
-   "pct": 81.7,
+   "named": 3424632,
+   "pct": 97.3,
    "region": "central-coast",
    "access": "download"
   },
   "Napa": {
    "apps": 326567,
-   "named": 268231,
-   "pct": 82.1,
+   "named": 320790,
+   "pct": 98.2,
    "region": "bay-area",
    "access": "download"
   },
   "Nevada": {
    "apps": 4830,
-   "named": 4132,
-   "pct": 85.5,
+   "named": 4725,
+   "pct": 97.8,
    "region": "central-sierra",
    "access": "request"
   },
   "Orange": {
    "apps": 41329,
-   "named": 28411,
-   "pct": 68.7,
+   "named": 30991,
+   "pct": 75.0,
    "region": "southern-california",
    "access": "request"
   },
   "Placer": {
    "apps": 29461,
-   "named": 24444,
-   "pct": 83.0,
+   "named": 27429,
+   "pct": 93.1,
    "region": "central-sierra",
    "access": "request"
   },
@@ -251,125 +251,125 @@
   },
   "Riverside": {
    "apps": 550083,
-   "named": 446220,
-   "pct": 81.1,
+   "named": 523070,
+   "pct": 95.1,
    "region": "southern-california",
    "access": "download"
   },
   "Sacramento": {
    "apps": 229754,
-   "named": 194399,
-   "pct": 84.6,
+   "named": 223087,
+   "pct": 97.1,
    "region": "sacramento-valley",
    "access": "request"
   },
   "San Benito": {
    "apps": 332130,
-   "named": 30868,
-   "pct": 9.3,
+   "named": 323769,
+   "pct": 97.5,
    "region": "bay-area",
    "access": "request"
   },
   "San Bernardino": {
    "apps": 35854,
-   "named": 30988,
-   "pct": 86.4,
+   "named": 34851,
+   "pct": 97.2,
    "region": "southern-california",
    "access": "request"
   },
   "San Diego": {
    "apps": 525171,
-   "named": 432832,
-   "pct": 82.4,
+   "named": 515657,
+   "pct": 98.2,
    "region": "southern-california",
    "access": "download"
   },
   "San Francisco": {
-   "apps": 5709,
-   "named": 11,
-   "pct": 0.2,
+   "apps": 16497,
+   "named": 147,
+   "pct": 0.9,
    "region": "bay-area",
    "access": "request"
   },
   "San Joaquin": {
-   "apps": 1029474,
-   "named": 883861,
-   "pct": 85.9,
+   "apps": 1029562,
+   "named": 994865,
+   "pct": 96.6,
    "region": "san-joaquin-valley",
    "access": "download"
   },
   "San Luis Obispo": {
    "apps": 487001,
-   "named": 420234,
-   "pct": 86.3,
+   "named": 476399,
+   "pct": 97.8,
    "region": "central-coast",
    "access": "request"
   },
   "San Mateo": {
-   "apps": 33160,
+   "apps": 36185,
    "named": 31663,
-   "pct": 95.5,
+   "pct": 87.5,
    "region": "bay-area",
    "access": "request"
   },
   "Santa Barbara": {
    "apps": 960756,
-   "named": 752093,
-   "pct": 78.3,
+   "named": 901536,
+   "pct": 93.8,
    "region": "central-coast",
    "access": "download"
   },
   "Santa Clara": {
    "apps": 185510,
-   "named": 149768,
-   "pct": 80.7,
+   "named": 180232,
+   "pct": 97.2,
    "region": "bay-area",
    "access": "request"
   },
   "Santa Cruz": {
    "apps": 226563,
-   "named": 185651,
-   "pct": 81.9,
+   "named": 211146,
+   "pct": 93.2,
    "region": "bay-area",
    "access": "download"
   },
   "Shasta": {
-   "apps": 26176,
-   "named": 20410,
-   "pct": 78.0,
+   "apps": 26640,
+   "named": 23121,
+   "pct": 86.8,
    "region": "shasta-cascade",
    "access": "request"
   },
   "Sierra": {
    "apps": 776,
-   "named": 569,
-   "pct": 73.3,
+   "named": 636,
+   "pct": 82.0,
    "region": "northern-sierra",
    "access": "request"
   },
   "Siskiyou": {
    "apps": 40671,
-   "named": 753,
-   "pct": 1.9,
+   "named": 866,
+   "pct": 2.1,
    "region": "shasta-cascade",
    "access": "request"
   },
   "Solano": {
-   "apps": 154925,
-   "named": 128293,
-   "pct": 82.8,
+   "apps": 154934,
+   "named": 148469,
+   "pct": 95.8,
    "region": "sacramento-valley",
    "access": "request"
   },
   "Sonoma": {
    "apps": 450517,
-   "named": 304042,
-   "pct": 67.5,
+   "named": 385310,
+   "pct": 85.5,
    "region": "bay-area",
    "access": "request"
   },
   "Stanislaus": {
-   "apps": 917996,
+   "apps": 918176,
    "named": 822912,
    "pct": 89.6,
    "region": "san-joaquin-valley",
@@ -377,43 +377,43 @@
   },
   "Sutter": {
    "apps": 240757,
-   "named": 196740,
-   "pct": 81.7,
+   "named": 226213,
+   "pct": 94.0,
    "region": "sacramento-valley",
    "access": "download"
   },
   "Tehama": {
    "apps": 173375,
-   "named": 139832,
-   "pct": 80.7,
+   "named": 165101,
+   "pct": 95.2,
    "region": "shasta-cascade",
    "access": "request"
   },
   "Trinity": {
    "apps": 3727,
-   "named": 1968,
-   "pct": 52.8,
+   "named": 2574,
+   "pct": 69.1,
    "region": "north-coast",
    "access": "request"
   },
   "Tulare": {
    "apps": 1835404,
-   "named": 1583222,
-   "pct": 86.3,
+   "named": 1721219,
+   "pct": 93.8,
    "region": "san-joaquin-valley",
    "access": "request"
   },
   "Tuolumne": {
-   "apps": 5696,
-   "named": 3989,
-   "pct": 70.0,
+   "apps": 6129,
+   "named": 4682,
+   "pct": 76.4,
    "region": "central-sierra",
    "access": "request"
   },
   "Ventura": {
    "apps": 678501,
-   "named": 389130,
-   "pct": 57.4,
+   "named": 452628,
+   "pct": 66.7,
    "region": "central-coast",
    "access": "request"
   },
@@ -426,8 +426,8 @@
   },
   "Yuba": {
    "apps": 99156,
-   "named": 80643,
-   "pct": 81.3,
+   "named": 94555,
+   "pct": 95.4,
    "region": "northern-sierra",
    "access": "request"
   }
