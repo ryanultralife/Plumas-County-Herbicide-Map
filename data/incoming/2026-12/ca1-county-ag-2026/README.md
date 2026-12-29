@@ -1,6 +1,6 @@
 # County agricultural commissioner use reports, CA-1 batch (loaded 2026-12-28)
 
-54,217 rows with 1,047,601.29 lb of active ingredient were inserted into `public.applications`: 54,207 from the county
+54,217 rows with 801,669.30 lb of active ingredient were inserted into `public.applications`: 54,207 from the county
 CalAgPermits exports for Colusa, El Dorado and Alpine, Placer, Yolo, Nevada and Santa Cruz, and 10 from 2025 San Benito
 County Water District use reports. 5,920 rows are mapped (167,763.02 lb) and 48,297 are `unmapped-countywide`.
 
@@ -16,6 +16,7 @@ Raw releases stay outside git.
 - `normalize_ca1_county_ag.py` writes `ca1-inserted-rows.csv`, `ca1-operator-names.csv` and `normalize_summary.json`.
 - `line-decisions.json` accounts for every line in the ten exports.
 - `dpr-ai-rates.csv`: CDPR pounds of main active ingredient per unit of product, by registration number. `basis` says whether the rate comes from the same registration in CDPR 2025 or 2024, a related registration suffix, a same-name product, the CDPR 2024 product table, or a unit conversion.
+- `amount-withheld.csv`: 11 lines kept with a blank `amount` (see Values to review).
 - `site-codes.csv`: CDPR site names used in `project` and for land type.
 - `permit-single-section.csv`: the 78 permit-years whose permit sites for that year fall in exactly one PLSS section.
 
@@ -45,9 +46,9 @@ Source checksums (sha256) as received:
 | alpine-mspur | `cpra-alpine-ag` | 1,694 | 759 | 291 | 0 | 291 | 0 | 110.04 | 498 pre2026 zero use, 3 pre2026 incomplete or error, 143 zero use |
 | el-dorado-mspur | `cpra-el-dorado-ag` | 30,819 | 18,710 | 9,043 | 0 | 9,043 | 175 | 74,379.18 | 136 pre2026 draft, 67 draft, 72 incomplete or error, 2,002 pre2026 zero use, 751 zero use, 18 superseded by accepted report, 5 pre2026 unresolved, 12 overlap cpra caltrans d3, 3 overlap facts usfs |
 | el-dorado-pur | `cpra-el-dorado-ag` | 14,464 | 10,249 | 3,994 | 3,994 | 0 | 1 | 95,435.55 | 112 pre2026 draft, 73 draft, 29 superseded by accepted report, 7 incomplete or error |
-| placer-mspur | `cpra-placer-ag` | 48,604 | 30,149 | 15,829 | 0 | 15,829 | 123 | 198,165.11 | 1,670 pre2026 no quantity, 693 no product line, 149 pre2026 unresolved, 4 no registration, 14 incomplete no operator site or unit, 24 overlap cpra caltrans d3, 72 product without quantity |
-| yolo-mspur | `cpra-yolo-county-ag` | 81,483 | 68,549 | 12,231 | 913 | 11,318 | 235 | 384,237.83 | 113 pre2026 unresolved, 394 pre2026 draft, 19 pre2026 incomplete or error, 2 pre2026 rejected, 86 draft, 17 overlap cpra caltrans d3, 56 incomplete or error, 16 superseded by accepted report |
-| nevada-mspur | `cpra-nevada-ag` | 13,519 | 7,595 | 4,002 | 0 | 4,002 | 0 | 31,509.77 | 96 pre2026 draft, 101 draft, 1,203 pre2026 zero use, 6 pre2026 incomplete or error, 9 overlap cpra caltrans d3, 504 zero use, 3 incomplete or error |
+| placer-mspur | `cpra-placer-ag` | 48,604 | 30,149 | 15,829 | 0 | 15,829 | 123 | 132,570.12 | 1,670 pre2026 no quantity, 693 no product line, 149 pre2026 unresolved, 4 no registration, 14 incomplete no operator site or unit, 24 overlap cpra caltrans d3, 72 product without quantity |
+| yolo-mspur | `cpra-yolo-county-ag` | 81,483 | 68,549 | 12,231 | 913 | 11,318 | 235 | 204,977.25 | 113 pre2026 unresolved, 394 pre2026 draft, 19 pre2026 incomplete or error, 2 pre2026 rejected, 86 draft, 17 overlap cpra caltrans d3, 56 incomplete or error, 16 superseded by accepted report |
+| nevada-mspur | `cpra-nevada-ag` | 13,519 | 7,595 | 4,002 | 0 | 4,002 | 0 | 30,433.34 | 96 pre2026 draft, 101 draft, 1,203 pre2026 zero use, 6 pre2026 incomplete or error, 9 overlap cpra caltrans d3, 504 zero use, 3 incomplete or error |
 | nevada-pur | `cpra-nevada-ag` | 675 | 520 | 154 | 154 | 0 | 0 | 27,632.78 | 1 pre2026 draft |
 | nevada-prodag | `cpra-nevada-ag` | 1,081 | 757 | 279 | 279 | 0 | 0 | 1,144.49 | 22 pre2026 draft, 4 no date, 3 draft, 16 duplicate of nevada pur |
 | santa-cruz-mspur | `cpra-santa-cruz-ag` | 28,237 | 18,806 | 5,635 | 280 | 5,355 | 40 | 57,250.74 | 119 pre2026 draft, 140 draft, 2,730 pre2026 zero use, 785 zero use, 18 pre2026 unresolved, 3 incomplete or error, 1 no date |
@@ -107,7 +108,26 @@ of existing CDPR PUR rows was changed.
 ## Values to review
 
 - 15 rows for six products (Adament Flow, Sumari Triton Ant Gel Bait, Pre-Empt Fly Bait, Rightline Dithiopyr 2 EW, Elisys Fungicide, Apivar 2.0) have no CDPR reference and carry no ingredient or amount. Their `project` ends "(active ingredient unknown)".
-- Large values are left as reported. In Yolo, Farm Air Flying Service reported up to 102,280 lb of Summit Bti MP in one month; CDPR records that technical product at about 1 lb of active ingredient per pound. In Placer, Rocklin Pest Control Services reported 15,900 liters of carbon dioxide in August 2026; the CDPR rate is about 3.36 lb per liter, or 53,485 lb.
+- 11 rows are kept with a blank active-ingredient amount. The reported product quantity stays in the CSV and in `project`; no substitute is estimated. All 11 are unmapped, so the map is unchanged. Their previous values are backed up in `staging._undo_ca1_amount_withheld_20261228`.
+
+| app_id | Product | Reported | Amount previously derived (lb) |
+|---|---|---:|---:|
+| `cpra-placer-ag:2026-08:mspur:42305` | IGI CARBON DIOXIDE | 15,900 LI | 53,485.14 |
+| `cpra-placer-ag:2026-02:mspur:42307` | IGI CARBON DIOXIDE | 2,100 LI | 7,064.08 |
+| `cpra-placer-ag:2026-01:mspur:42326` | IGI CARBON DIOXIDE | 1,500 LI | 5,045.77 |
+| `cpra-yolo-county-ag:2026-06:mspur:75175` | SUMMIT BTI MP | 7,230 LB | 7,230.83 |
+| `cpra-yolo-county-ag:2026-07:mspur:76465` | SUMMIT BTI MP | 18,860 LB | 18,862.16 |
+| `cpra-yolo-county-ag:2026-08:mspur:77698` | SUMMIT BTI MP | 102,280 LB | 102,291.74 |
+| `cpra-yolo-county-ag:2026-09:mspur:78888` | SUMMIT BTI MP | 38,670 LB | 38,674.44 |
+| `cpra-yolo-county-ag:2026-10:mspur:79933` | SUMMIT BTI MP | 12,200 LB | 12,201.40 |
+| `cpra-nevada-ag:2026-05:mspur:13089` | IGI CARBON DIOXIDE | 20 LI | 67.28 |
+| `cpra-nevada-ag:2026-04:mspur:13123` | IGI CARBON DIOXIDE | 200 LI | 672.77 |
+| `cpra-nevada-ag:2026-03:mspur:13124` | IGI CARBON DIOXIDE | 100 LI | 336.38 |
+
+**Carbon dioxide reported in liters** (IGI Carbon Dioxide, 7173-313-AA). CDPR lists the product as a pressurized gas and converts liters at about 3.37 lb of product per liter, from a density of 12.748 lb per gallon and a specific gravity of 1.53. That specific gravity matches carbon dioxide gas relative to air, and a liter of gas weighs far less than 3.37 lb. CDPR itself applied this factor to the same operator's 11 Nevada County lines for December 2024 to December 2025 (120 to 600 liters, mostly 300 liters per application, or about 1,009 lb each). The operator has no CDPR carbon dioxide history in Placer. In 2026 the same operator reported the product in pounds at 54.1 lb for 20 applications in Placer and 200 and 250 lb per application in Nevada. Statewide in CDPR 2023-2025, pounds reported per application have a median of 10 lb, against 50.5 lb derived from liter reports. Only one CDPR line exceeds 10,000 liters. Because the liter conversion is not credible, all six liter-reported carbon dioxide rows in this batch have a blank amount. Carbon dioxide reported by weight is unchanged.
+
+**Summit Bti MP** (6218-83). CDPR 2020-2025 has 9 lines for this registration statewide, all for one Orange County operator and all between 7.5 and 91 grams. None is in Yolo. The five 2026 Yolo lines report 7,230 to 102,280 lb each. The operator's past use in Yolo was of formulated larvicide granules, not this technical powder. No comparable CDPR use exists for the product, so the amounts are blank.
+
 - The Placer ag PUR export has no dates, so it was not loaded.
 
 ## San Benito County Water District 2025 notices

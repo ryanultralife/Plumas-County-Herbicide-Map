@@ -17,6 +17,9 @@ A row is mapped when the line itself carries a PLSS section, or when its permit
 lists exactly one section for that year (permit-single-section.csv). Other rows
 are unmapped-countywide.
 
+Lines listed in amount-withheld.csv keep their reported product quantity but get a blank
+amount; no substitute is estimated.
+
 Usage: python data/incoming/2026-12/ca1-county-ag-2026/normalize_ca1_county_ag.py
 """
 import csv, json, os, sys
@@ -87,6 +90,7 @@ def main():
     rates = {(r["reg_no"], r["unit"]): r for r in read("dpr-ai-rates.csv")}
     sites = {r["site_code"]: r["site_name"] for r in read("site-codes.csv")}
     single = {(r["county_cd"], r["permit"], r["year"]): r for r in read("permit-single-section.csv")}
+    held = {(r["file"], r["source_row"]): r for r in read("amount-withheld.csv")}
     out, names = [], {}
     stats = defaultdict(Counter)
     lbs = defaultdict(float)
@@ -96,6 +100,10 @@ def main():
         y, m, d = x["date"].split("-")
         rate = rates[(x["reg_no"], x["product_unit"])]
         ai, amt = pounds(rate, x["product_qty"])
+        hold = held.get((x["file"], x["source_row"]))
+        if hold:
+            assert (hold["reg_no"], hold["product_qty"], hold["product_unit"]) == (x["reg_no"], x["product_qty"], x["product_unit"])
+            amt = ""
         owner = f"{cc}{y[2:]}{x['permit']}" if x["permit"] else x["operator"]
         if owner and x["operator"]:
             names[owner] = (x["operator"], county, source)
@@ -114,6 +122,8 @@ def main():
             project += " (filed late, absent from CDPR PUR)"
         if rate["basis"] == "no_dpr_reference":
             project += " (active ingredient unknown)"
+        if hold:
+            project += f" (amount withheld, reported {x['product_qty']} {x['product_unit']} of product)"
         out.append({
             "app_id": f"{source}:{y}-{m}:{tag}:{x['source_row']}", "source": source, "region": region,
             "date": f"{m}/{d}/{y}", "year": y, "lat": lat, "lon": lon, "county": county,
@@ -129,6 +139,8 @@ def main():
         st[lq or "reported_section"] += 1
         if y != "2026":
             st["pre_2026"] += 1
+        if hold:
+            st["amount_withheld"] += 1
         if not ai:
             st["ai_unknown" if rate["basis"] == "no_dpr_reference" else "adjuvant"] += 1
         lbs[x["file"]] += amt or 0
@@ -162,7 +174,7 @@ def main():
             else:
                 w.writerow([k, nm, county, source])
     summ = {k: {**dict(v), "lbs": round(lbs[k], 2)} for k, v in stats.items()}
-    total = {key: sum(v.get(key, 0) for v in summ.values()) for key in ("inserted", "mapped", "unmapped", "pre_2026", "adjuvant", "ai_unknown")}
+    total = {key: sum(v.get(key, 0) for v in summ.values()) for key in ("inserted", "mapped", "unmapped", "pre_2026", "adjuvant", "ai_unknown", "amount_withheld")}
     total["lbs"] = round(sum(lbs.values()), 2)
     with open(os.path.join(HERE, "normalize_summary.json"), "w", encoding="utf-8") as f:
         json.dump({"total": total, "files": summ}, f, indent=1)

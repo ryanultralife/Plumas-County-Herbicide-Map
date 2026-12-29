@@ -6,7 +6,8 @@
   "pre_2026": 622,
   "adjuvant": 2541,
   "ai_unknown": 15,
-  "lbs": 1047601.29
+  "amount_withheld": 11,
+  "lbs": 801669.3
  },
  "files": {
   "colusa-mspur": {
@@ -51,7 +52,8 @@
    "pre_2026": 123,
    "ai_unknown": 7,
    "adjuvant": 352,
-   "lbs": 198165.11
+   "amount_withheld": 3,
+   "lbs": 132570.12
   },
   "yolo-mspur": {
    "inserted": 12231,
@@ -63,7 +65,8 @@
    "approx-permit-site-section": 640,
    "low-permit-reference-section": 273,
    "ai_unknown": 2,
-   "lbs": 384237.83
+   "amount_withheld": 5,
+   "lbs": 204977.25
   },
   "nevada-mspur": {
    "inserted": 4002,
@@ -71,7 +74,8 @@
    "unmapped-countywide": 4002,
    "ai_unknown": 4,
    "adjuvant": 108,
-   "lbs": 31509.77
+   "amount_withheld": 3,
+   "lbs": 30433.34
   },
   "nevada-pur": {
    "inserted": 154,

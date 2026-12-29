@@ -296,7 +296,7 @@
       ],
       "kind": "applications",
       "source": "Placer County Agricultural Commissioner pesticide use reports (records reply, Dec 2026)",
-      "summary": "15,829 use report rows with 198,165.11 lb of active ingredient, loaded as cpra-placer-ag, including 123 pre-2026 lines filed late and absent from CDPR PUR. 0 are mapped and 15,829 are unmapped countywide. 30,173 lines already recorded or duplicated were skipped.",
+      "summary": "15,829 use report rows with 132,570.12 lb of active ingredient, loaded as cpra-placer-ag, including 123 pre-2026 lines filed late and absent from CDPR PUR. 0 are mapped and 15,829 are unmapped countywide. 30,173 lines already recorded or duplicated were skipped. 3 Rocklin Pest Control carbon dioxide lines reported in liters are kept with a blank amount.",
       "rows": 15829,
       "request_id": "placer-ag-pur-2024"
     },
@@ -307,7 +307,7 @@
       ],
       "kind": "applications",
       "source": "Yolo County Department of Agriculture pesticide use reports (records reply, Dec 2026)",
-      "summary": "12,231 use report rows with 384,237.83 lb of active ingredient, loaded as cpra-yolo-county-ag, including 235 pre-2026 lines filed late and absent from CDPR PUR. 913 are mapped and 11,318 are unmapped countywide. 68,582 lines already recorded or duplicated were skipped.",
+      "summary": "12,231 use report rows with 204,977.25 lb of active ingredient, loaded as cpra-yolo-county-ag, including 235 pre-2026 lines filed late and absent from CDPR PUR. 913 are mapped and 11,318 are unmapped countywide. 68,582 lines already recorded or duplicated were skipped. 5 Summit Bti MP lines are kept with a blank amount because CDPR has no comparable use of that product.",
       "rows": 12231,
       "request_id": "yolo-ag-sites"
     },
@@ -318,7 +318,7 @@
       ],
       "kind": "applications",
       "source": "Nevada County Agricultural Commissioner pesticide use reports (records reply, Dec 2026)",
-      "summary": "4,435 use report rows with 60,287.04 lb of active ingredient, loaded as cpra-nevada-ag. 433 are mapped and 4,002 are unmapped countywide. 8,897 lines already recorded or duplicated were skipped.",
+      "summary": "4,435 use report rows with 59,210.61 lb of active ingredient, loaded as cpra-nevada-ag. 433 are mapped and 4,002 are unmapped countywide. 8,897 lines already recorded or duplicated were skipped. 3 Rocklin Pest Control carbon dioxide lines reported in liters are kept with a blank amount.",
       "rows": 4435,
       "request_id": "nevada-ag-pur-2024"
     },
