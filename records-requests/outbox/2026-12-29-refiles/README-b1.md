@@ -34,7 +34,7 @@ Counts: 13 portal or form texts, 4 unsent Gmail drafts, 6 skips.
 
 HOLD: the named requester reviews and submits this personally. The prepared text no longer confirms who is submitting it.
 
-PRR-2026-475 was closed on December 28, 2026 because the City did not receive the confirmation it asked for on December 23, 2026. The City asked for a new request through its online portal, confirming that the requester is the person submitting it. No reply confirming the requester, and no later portal submission, was found in the spraymapca mailbox. A new portal text with the same scope is prepared, with that confirmation stated in the body. It is not submitted. New California filings stop on January 1, 2027.
+PRR-2026-475 was closed on December 28, 2026 because the City did not receive the confirmation it asked for on December 23, 2026. The City asked for a new request through its online portal, confirming that the requester is the person submitting it. No reply confirming the requester, and no later portal submission, was found in the spraymapca mailbox. A new portal text with the same scope is prepared. It is not submitted. New California filings stop on January 1, 2027.
 
 ## Skipped in this batch
 
