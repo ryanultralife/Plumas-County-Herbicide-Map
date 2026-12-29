@@ -8,7 +8,7 @@
 <meta property="og:url" content="https://www.spraymapca.org/states/oregon/">
 <meta property="og:title" content="Oregon Herbicide &amp; Pesticide Spray Map | SprayMap">
 <meta property="og:description" content="Oregon herbicide spray map from public records: 9.34M lbs of agricultural glyphosate (USGS high estimate, 2013–2019, 36 counties); 32,112 OR ODF FERNS forestry notifications of planned operations, covering 77,423 work areas (2014–2026); 14,389 USFS national forest chemical treatments (FY2020–2027); 42,931 BLM treatment polygons. Mapped by SprayMap.">
-<meta property="og:image" content="https://www.spraymapca.org/states/maps/or.png">
+<meta property="og:image" content="https://www.spraymapca.org/states/maps/or-v2.png">
 <meta property="og:image:width" content="1540">
 <meta property="og:image:height" content="946">
 <meta property="og:image:alt" content="Oregon public herbicide and pesticide spray map by SprayMap">
@@ -16,7 +16,7 @@
 <meta name="twitter:site" content="@SprayMap">
 <meta name="twitter:title" content="Oregon Herbicide &amp; Pesticide Spray Map | SprayMap">
 <meta name="twitter:description" content="Oregon herbicide spray map from public records: 9.34M lbs of agricultural glyphosate (USGS high estimate, 2013–2019, 36 counties); 32,112 OR ODF FERNS forestry notifications of planned operations, covering 77,423 work areas (2014–2026); 14,389 USFS national forest chemical treatments (FY2020–2027); 42,931 BLM treatment polygons. Mapped by SprayMap.">
-<meta name="twitter:image" content="https://www.spraymapca.org/states/maps/or.png">
+<meta name="twitter:image" content="https://www.spraymapca.org/states/maps/or-v2.png">
 <meta name="twitter:image:alt" content="Oregon public herbicide and pesticide spray map by SprayMap">
 <meta name="theme-color" content="#0b1220">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232E5E3A'/%3E%3Ccircle cx='16' cy='14' r='6' fill='%23ff5a1f'/%3E%3Crect x='14.5' y='19' width='3' height='8' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
@@ -119,7 +119,7 @@ html.embed #embedCredit{display:block}
 </div>
 <div class="layout">
 <div>
-<figure class="map map-static"><a href="/states/maps/or.png"><img src="/states/maps/or.png" width="1540" height="946" alt="Oregon public herbicide and pesticide spray map by SprayMap"></a></figure>
+<figure class="map map-static"><a href="/states/maps/or-v2.png"><img src="/states/maps/or-v2.png" width="1540" height="946" alt="Oregon public herbicide and pesticide spray map by SprayMap"></a></figure>
 <div class="map map-live"><div id="orMap" role="application" aria-label="Interactive Oregon spray map"></div><a id="embedCredit" href="https://www.spraymapca.org/states/oregon/" target="_blank" rel="noopener">SprayMap</a></div>
 <p class="legend" aria-hidden="true"><span><i class="aerial"></i>Aerial / helicopter</span><span><i class="ferns"></i>ODF FERNS</span><span><i class="usfs"></i>USFS FACTS</span><span><i class="blm"></i>BLM</span><span><i style="background:#37474f;border-radius:3px;border:1px solid #fff"></i>$ Agency that asked for a fee (home town, not a spray site)</span></p>
 </div>
@@ -131,7 +131,7 @@ html.embed #embedCredit{display:block}
 <div class="top3"><h2>Top counties by glyphosate (2013–2019)</h2><ol><li><span>Umatilla County</span><span>1.95M lbs</span></li><li><span>Morrow County</span><span>1.52M lbs</span></li><li><span>Sherman County</span><span>1.27M lbs</span></li></ol></div>
 <div class="actions"><a class="btn primary" href="/?state=ca">Explore the live SprayMap map</a><a class="btn secondary" href="https://x.com/SprayMap">Follow @SprayMap on X</a><a class="btn secondary" href="/states/">See all state maps</a></div>
 <p class="sources">Sources: USGS PNSP (2013–2019) | OR ODF FERNS Forestry Notifications of planned operations (2014–2026) | USFS FACTS (FY2020–2027) | BLM | Verified public records via spraymapca.org</p>
-<p class="note">USGS figures are estimated agricultural glyphosate use by county (high estimate), summed 2013–2019. Other counts are public records of treatments, notices or applications from the agencies named. ODF FERNS records are notifications of planned forest operations filed before the work, not confirmed applications. One notification can cover many work areas, and the map counts each work area as a record. It shows 77,423 of the 79,098 work areas we hold; 1,675 from 2020–2026 have no coordinates and are not drawn. For 9,218 work areas the helicopter status is unknown, and they are not counted as aerial.</p>
+<p class="note">USGS figures are estimated agricultural glyphosate use by county (high estimate), summed 2013–2019. Other counts are public records of treatments, notices or applications from the agencies named. ODF FERNS records are notifications of planned forest operations filed before the work, not confirmed applications. Count notifications by distinct notification number, never by work area, map section or cell. One notification can cover many work areas. The map draws 77,423 of the 79,098 work areas we hold; 1,675 from 2020–2026 have no coordinates and are not drawn. For 9,218 work areas the helicopter status is unknown, and they are not counted as aerial.</p>
 </aside></div>
 <div data-farm-use="OR"></div>
 <footer>SprayMap maps public herbicide and pesticide records. <a href="/?state=ca">Explore the live map</a> &middot; <a href="/states/">All state maps</a> &middot; <a href="/partners/">Partners</a> &middot; <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
@@ -145,6 +145,7 @@ var CELLS_URL=SB_URL+'/rest/v1/oregon_map_agg?select=lat,lon,src,n,aerial_n,acre
 var OM=window.OregonMap;
 var Q=OM.parseQuery(location.search);
 var CELLS=[];
+var TOTALS=null;
 var map=null;
 var layerGroup=null;
 var canvas=null;
@@ -198,7 +199,9 @@ function visibleCells(){
 
 function updateStats(){
   if(!CELLS.length){setStatus('Loading Oregon records…'); return;}
-  setStatus(OM.formatStats(OM.summarize(visibleCells(), state.layer), state.layer));
+  var visible=visibleCells();
+  var totals=TOTALS?{notifications_mapped:TOTALS.notifications_mapped, aerial_notifications_mapped:TOTALS.aerial_notifications_mapped}:null;
+  setStatus(OM.formatStats(OM.summarize(visible, state.layer), state.layer, totals));
 }
 
 function syncButtons(){
@@ -304,8 +307,12 @@ function boot(){
   syncButtons();
   if(!window.L){ setStatus('Map library failed to load'); return; }
   buildMap();
-  pagedFetch(CELLS_URL).then(function(rows){
-    CELLS=rows||[];
+  Promise.all([
+    pagedFetch(CELLS_URL),
+    fetch(SB_URL+'/rest/v1/rpc/oregon_count_totals',{method:'POST',headers:{apikey:SB_KEY,Authorization:'Bearer '+SB_KEY,'Content-Type':'application/json'},body:'{}'}).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;})
+  ]).then(function(pair){
+    CELLS=pair[0]||[];
+    TOTALS=pair[1];
     drawCells();
     syncUrl();
   }).catch(function(){

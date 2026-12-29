@@ -53,3 +53,7 @@ Larger cities previously left unprepared because the channel was unconfirmed or 
 No new bounce was added. Bounces already recorded on December 27 were left as recorded.
 
 Requester mailing address or phone, if a portal asks, is supplied separately: requester details given.
+
+## Hold
+
+Five follow-ups are on hold because the agencies replied on 2026-12-28 that they need more time: LA County Fire and California State Parks Angeles District (their Gmail drafts were deleted), and Petaluma, Salinas and Modesto (portal texts, not to be posted).
