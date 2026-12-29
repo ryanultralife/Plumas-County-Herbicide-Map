@@ -16,7 +16,7 @@ Public, downloadable data only. Writes are limited to `staging.*` and `states/`.
 | 148 | mi_oakland_parks_cisma_chemical_control | 3,719 | 2007-2026 | Oakland County Parks and Recreation / CISMA "View_Chemical_Control" layer 0, 13,447 acres |
 | 149 | mi_cake_cisma_invasive_treatments | 31 | 2026 | CAKE CISMA December 2026 triclopyr treatments, Antrim County |
 | 150 | mi_dnr_state_forest_pesticide_treatments | 972 | 2010-2024 | Michigan DNR Public Forest Inventory "Completed Treatments", TreatmentType 6 = Pesticide, 37,942 acres |
-| 151 | vt_vaafm_row_herbicide_permits_2016_2025 | 1,274 | 2016-2025 | 138 unique VAAFM final right-of-way herbicide permits, expanded to permit x town rows like the 2026 source (id 108) |
+| 151 | vt_vaafm_row_herbicide_permits_2016_2025 | 1,274 | 2016-2025 | 136 distinct VAAFM final right-of-way herbicide permit numbers (the committed permit list has 138 rows), expanded to permit x town rows like the 2026 source (id 108). Count permits, not town rows. |
 | 152 | vt_essex_junction_2026_parks_program | 14 | 2026 | City of Essex Junction 2026 Parks & Rec program sheet entries |
 
 ## Michigan

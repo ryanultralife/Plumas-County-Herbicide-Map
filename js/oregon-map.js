@@ -185,13 +185,27 @@
     return { records: records, aerial: aerial, acres: acres };
   }
 
-  function formatStats(summary, layer) {
+  function formatStats(summary, layer, totals) {
     summary = summary || { records: 0, aerial: 0, acres: 0 };
     var acres = ' · ' + fmtAcres(summary.acres) + ' acres';
     // Acres are only known for the whole cell, so the aerial view leaves them out.
-    if (layer === 'aerial') return fmtInt(summary.aerial) + ' planned aerial work areas';
-    if (layer === 'ferns') return fmtInt(summary.records) + ' planned work areas · ' + fmtInt(summary.aerial) + ' aerial' + acres;
-    return fmtInt(summary.records) + ' records · ' + fmtInt(summary.aerial) + ' planned aerial work areas' + acres;
+    // Work areas are map units. Notification counts come from distinct noap_id, never from summing cells.
+    if (layer === 'aerial') {
+      if (totals && totals.aerial_notifications_mapped != null) {
+        return fmtInt(totals.aerial_notifications_mapped) + ' aerial notifications · ' + fmtInt(summary.aerial) + ' planned aerial work areas in view';
+      }
+      return fmtInt(summary.aerial) + ' planned aerial work areas';
+    }
+    if (layer === 'ferns') {
+      if (totals && totals.notifications_mapped != null) {
+        return fmtInt(totals.notifications_mapped) + ' notifications · ' + fmtInt(summary.records) + ' planned work areas in view · ' + fmtInt(summary.aerial) + ' aerial' + acres;
+      }
+      return fmtInt(summary.records) + ' planned work areas · ' + fmtInt(summary.aerial) + ' aerial' + acres;
+    }
+    if (totals && totals.notifications_mapped != null) {
+      return fmtInt(totals.notifications_mapped) + ' notifications · ' + fmtInt(summary.records) + ' mapped work areas and treatments in view · ' + fmtInt(summary.aerial) + ' planned aerial work areas' + acres;
+    }
+    return fmtInt(summary.records) + ' mapped work areas and treatments · ' + fmtInt(summary.aerial) + ' planned aerial work areas' + acres;
   }
 
   function buildQuery(opts) {

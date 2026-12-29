@@ -93,6 +93,8 @@ The difference from the 79,098 staged rows (51,609 + 27,489) is 1,675 rows in `o
 
 Corrected 2026-12-27: each staged row is one work area, not one notification. The 77,423 mapped rows come from 32,112 distinct notifications (`raw_props.noap_id`), 1,738 of them with helicopter spraying. All 79,098 rows come from 33,280 notifications. Helicopter status is unknown for 9,218 rows (4,184 from 2020-2026 and 5,034 from before 2020). The page and picture now lead with notifications. The state switcher and the `/?state=ca` links are unchanged.
 
+Corrected 2026-12-29: the live Oregon map and embed still added work-area rows and labeled the mixed total as records. `public.oregon_count_totals()` now returns the distinct notification counts, and the live status uses those counts on the statewide view. Counting rules are in `docs/counting-rules.md`.
+
 ## License and terms
 
 Oregon GEO states that state geospatial data is in the public domain and free to use, and advises reading each dataset's metadata (https://www.oregon.gov/eis/geo/pages/faq.aspx). The FERNS service metadata names Oregon Department of Forestry as the source and states no separate license.
