@@ -49,7 +49,7 @@ for f in sorted(sel, key=lambda f: f['attributes']['objectid']):
         'reported_acres_accomplished': a['nbr_units_accomplished'],
         'site_nbr_of_units': a['site_nbr_of_units'],
         'gis_acres': a['gis_acres'],
-        'acres_basis': 'FACTS acres accomplished, reported value; not included in treated-acre totals',
+        'acres_basis': 'FACTS acres accomplished, reported value',
         'has_polygon': bool(f.get('geometry')),
     }
     if note:
@@ -64,7 +64,7 @@ for f in sorted(sel, key=lambda f: f['attributes']['objectid']):
         'activity': a['activity'],
         'chemical': 'Herbicide / Chemical (USFS FACTS)',
         'helicopter': 'false',
-        'acres': '',
+        'acres': a['nbr_units_accomplished'],
         'lat': '' if lat is None else lat,
         'lon': '' if lon is None else lon,
         'raw_props': props(rp),
