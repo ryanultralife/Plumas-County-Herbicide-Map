@@ -62,21 +62,40 @@ The 92-page handwritten Cass spray-report transcription remains open.
 
 ## Follow-up after #387
 
-The staged file before this follow-up is backed up in `nd_cass_vector_source175_before_followup_backup.csv`.
+The staged file before this follow-up is kept locally, outside this pull request. Earlier git history already holds that 20,779-row backup.
 
 ### Clay County, Minnesota
 
 The City of Moorhead states that Cass County Vector Control is the city's mosquito control contractor and that its services include larvicide application: https://www.cityofmoorhead.com/departments/public-works/mosquito-control-information-methodology/mosquito-control-services. The operator name in the records remains Cass County Vector Control. An official page using the name Cass Clay Vector Control was not found.
 
-The 1,379 rows whose PLSS section is in Minnesota, plus the 208 rows in section 14048-32, are Clay County, Minnesota work. Section 14048-32 is split by the Red River. Its North Dakota portion is a small riverside sliver, and the Minnesota portion centroid falls in Clay County and inside Moorhead. Those 208 rows are placed at the Minnesota portion centroid.
+The 1,379 rows whose PLSS section exists only on the Minnesota side of the Red River are Clay County, Minnesota work. They stay mapped at the Minnesota PLSS section centroid.
 
-No staged Minnesota source covers Clay County mosquito applications. The 1,587 rows were moved from North Dakota, Cass County to Minnesota, Clay County, so they are not counted twice. Each is placed at the BLM PLSS section centroid and labeled an approximate section-level location. 21 sections.
+Section 14048-32 and the other range 48 sections that have both a North Dakota polygon and a Minnesota polygon are split by the river. The workbook has no city column and no street-address column. `field_Site` is a site number, not a site-type name. Jurisdiction codes are shared across both sides, so they do not identify a state. Notes on the staged split-section rows do not name Moorhead, Clay County, Fargo, or a street, except one staged note that names a Moorhead neighborhood. That note is on record 56606. Its section field is 14048-20, and its site code points to 14048-17. Two unstaged workbook rows in 14048-17 name the same Moorhead neighborhood. That is evidence that some sites associated with 14048-17 are in Moorhead. It does not show which side every row in 14048-17 or 14048-20 is on, and a split section can contain land on both sides.
+
+No split section has workbook evidence that places all of its rows on one side. All 1,974 staged rows in those split sections are left unmapped: 1,766 previously placed on the North Dakota section centre, and 208 in 14048-32 previously placed on the Minnesota portion centroid. The stored state label is the earlier geometric assignment and is not confirmed by the workbook. The 208 rows in 14048-32 stay labeled Minnesota, Clay County, and unmapped. The other split-section rows stay labeled North Dakota, Cass County, and unmapped.
+
+No staged Minnesota source covers Clay County mosquito applications. The 1,587 rows labeled Clay County were moved from North Dakota so they are not counted twice. Of those, 1,379 remain mapped.
+
+After this change, source 175 is:
+
+| State | Rows | Mapped | Unmapped |
+|---|---:|---:|---:|
+| North Dakota, Cass County | 19,192 | 8,364 | 10,828 |
+| Minnesota, Clay County | 1,587 | 1,379 | 208 |
+
+North Dakota mapped records are 48,634. Minnesota mapped records are 2,003. State record totals are unchanged: North Dakota 59,634 and Minnesota 3,565.
 
 Some of those sections are only partly inside Moorhead. Dilworth reports that it does its own mosquito spraying. The section centres are in Clay County, Minnesota, and the rows are staged as Clay County rather than assigned to a city.
 
 ### Section codes outside 1-36
 
-8,964 rows have a section outside 1-36, including 8,109 with section 99. The sheet has no codebook. Site numbers on section 99 rows are mostly in the 200s and 400s, unlike many ordinary sections, but that does not show that 99 means catch basins. These rows stay unmapped. They are not placed at a township point.
+8,964 rows have a section outside 1-36, including 8,109 with section 99. The sheet has no codebook, and no public district document found explains the codes.
+
+The notes, site number, jurisdiction, action, product and month columns were checked. There is no site-type column. Section 99 has 8,109 staged rows, almost all with site numbers 201-498. Its product is mostly Vectoprime FG (7,642). Months run May through September, similar to ordinary sections. Of the workbook notes on section 99, a few mention a ditch or a culvert, and none mention a catch basin or a storm drain. One section 99 note refers to Horace, which is inland in Cass County, so 99 is not only riverside work.
+
+Sections 90 through 98 are almost all 2026, mostly Vectoprime FG, and mostly site numbers 200 or higher. Sections 87 and 89 match that site-number pattern. Sections 48, 49 and 80 do not: their site numbers are mostly under 200, and the product is mostly Wisdom TC.
+
+Site numbers of 200 or higher also occur on 2,060 ordinary section rows, so that range is not unique to the 90s codes. The correlation does not define the codes. These rows stay unmapped. They are not placed at a township point.
 
 ### Acres
 
@@ -85,3 +104,13 @@ Five Altosid XR briquet rows have acres equal to the material amount: 41078 (14)
 ### Source 78 section-years with no matching visits
 
 28 source 78 section-years, about 936 acres, have no matching staged source 175 visit in the same year and section. Several pairs have identical 2023 and 2024 acres, including 14049-11 at about 268 acres and 14052-36 at about 58 acres. Many of those section-years have inspection rows with no positive amount or acres, or no workbook rows at all. The repeated acres and the treated-site counts fit a site inventory of mapped breeding-site area more than a visit log. Because source 78 was removed as an overlapping summary, those section-years are not restored. They are not evidence that staged visit-level treatments were deleted.
+
+## Questions for the source
+
+Tracker id: `nd-cass-county-herbicide`. Public source: Cass County Vector Control inspections and applications workbook.
+
+1. What do section codes 87, 89-99, and the other codes outside 1-36 (48, 49 and 80), mean? Do any of them mean catch basins, storm drains, ditches, or another site type within the recorded township?
+2. Records 41078, 41265, 41382, 41397 and 44032 are Altosid XR briquet rows whose acres equal the material amount (14, 366, 306, 172 and 63). Are those acres values briquet counts, or treated acres?
+3. For sections that the Red River splits, including 14048-32, 14048-17 and 14048-20, which side of the river were the recorded treatments on? The workbook does not say.
+4. Record 56606 has section 20, while its site code begins with 1404817. Which section is correct?
+

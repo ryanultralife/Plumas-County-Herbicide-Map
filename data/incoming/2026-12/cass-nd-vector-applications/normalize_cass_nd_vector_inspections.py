@@ -20,6 +20,15 @@ NOTE_EVIDENCED_IDS = {47553, 56555, 58353, 60942, 70182, 78333, 83308, 88031, 88
 CENTRES = HERE / "cass_plss_section_centres.csv"
 # Altosid XR briquet rows whose acres equal the material amount and exceed the other briquet acres (maximum 8).
 IMPLAUSIBLE_BRIQUET_ACRES = {"41078", "41265", "41382", "41397", "44032"}
+# Range 48 sections that exist on both the North Dakota and Minnesota PLSS.
+# Workbook fields do not show which side of the Red River the rows are on.
+SPLIT_RIVER_SECTIONS = {
+    "13848-06", "13848-07", "13848-17", "13848-18", "13848-19", "13848-30", "13848-31",
+    "13948-05", "13948-06", "13948-07", "13948-08", "13948-17", "13948-18", "13948-19",
+    "13948-20", "13948-30", "13948-31",
+    "14048-06", "14048-17", "14048-18", "14048-19", "14048-20", "14048-21", "14048-28",
+    "14048-29", "14048-32",
+}
 
 BARRIER = {"50 wisdom tc", "80 zenivex e4"}
 PRODUCT = {
@@ -187,7 +196,12 @@ def main():
                 centre = centres.get(key)
                 if centre is None:
                     reason = "section centre is not a Cass County or Clay County PLSS section centre"
-        if centre:
+        if centre and tr and sec and f"{int(tr)}-{int(sec):02d}" in SPLIT_RIVER_SECTIONS:
+            # Keep the earlier state label, but do not place the row.
+            _, _, _, state, county = centre
+            props["location"] = "unmapped; section is split by the Red River and the workbook does not show which side the rows are on"
+            props["state_label"] = "previous geometric assignment; side not confirmed by workbook fields"
+        elif centre:
             lat, lon, basis, state, county = centre
             props["location"] = "approximate section-level location: centre of the PLSS section"
             props["location_basis"] = basis

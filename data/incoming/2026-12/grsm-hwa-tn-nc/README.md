@@ -33,3 +33,28 @@ Before and after:
 | 146 | Tennessee ash/EAB | 1,163 | 1,163 |
 
 Source 52 after = 87,119 + 834 Tennessee-side additions - 301 moved to North Carolina.
+
+## Greene County points
+
+Source: NPS GRSM historic HWA layer, `tn_nps_grsm_hwa_historic` (source 52). Record ids 47525, 47526, 47527, 47528 and 47529, all 2017.
+
+The original layer attributes for these five points have year 2017 and data access Unrestricted. Location name, location id, treatment type, county, state, and the layer latitude and longitude fields are empty. The coordinates are the layer geometry, and they match the staged coordinates.
+
+| Record | Latitude | Longitude | Cherokee National Forest |
+|---|---:|---:|---|
+| 47525 | 36.037058 | -82.840504 | about 1.0 km outside |
+| 47526 | 36.076919 | -82.771472 | about 0.7 km outside |
+| 47527 | 36.052013 | -82.725402 | inside |
+| 47528 | 36.053941 | -82.723015 | inside |
+| 47529 | 36.054442 | -82.722333 | inside |
+
+All five are in Greene County, Tennessee, and about 42 to 53 km outside the Great Smoky Mountains National Park boundary. Neighboring record 47524 is also outside the park, in Cocke County, and about 2.2 km from Cherokee National Forest.
+
+A sign flip, a latitude/longitude swap, or swapping two digits in the longitude does not place these points in or within 2 km of the park. The values are already geographic degrees, so they are not a projected-coordinate mixup. They are not moved out of the mapped data. The forest proximity is consistent with treatment near Cherokee National Forest, but the empty source attributes do not confirm a partner treatment.
+
+## Questions for the source
+
+Public source: NPS GRSM historic HWA treatment layer.
+
+1. Records 47525, 47526, 47527, 47528 and 47529 are 2017 points in Greene County, Tennessee, in or within about 1 km of Cherokee National Forest, and about 42 to 53 km outside Great Smoky Mountains National Park. Are these park treatments, partner treatments, or coordinate errors?
+
