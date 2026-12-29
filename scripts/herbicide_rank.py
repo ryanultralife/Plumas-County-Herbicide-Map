@@ -48,7 +48,7 @@ EXTRA_HERBICIDE = re.compile(
     r"BENTAZON|PYRIDATE|"
     r"PARAQUAT|DIQUAT|"
     r"GLYPHOSATE|GLUFOSINATE|"
-    r"2,4-D|2,4-DB|MCPA|MCPB|DICHLORPROP|MECOPROP|"
+    r"2,4-D(?![A-Z])|2,4-DB|MCPA|MCPB|DICHLORPROP|MECOPROP|"
     r"DICAMBA|CLOPYRALID|"
     r"OXADIAZON|OXADIARGYL|SULFENTRAZONE|FLUMIOXAZIN|FLUMICLORAC|"
     r"OXYFLUORFEN|LACTOFEN|FOMESAFEN|ACIFLUORFEN|"
@@ -132,7 +132,7 @@ PARENTS = (
     ("GLUFOSINATE", "Glufosinate and salts"),
     ("3,6-DICHLORO-O-ANISIC", "Dicamba and salts"),
     ("DICAMBA", "Dicamba and salts"),
-    ("2,4-D", "2,4-D and salts"),
+    ("2,4-D", "2,4-D and salts"),  # matched with a boundary in canonical_chemical
     ("TRICLOPYR", "Triclopyr and salts"),
     ("CLOPYRALID", "Clopyralid and salts"),
     ("AMINOPYRALID", "Aminopyralid and salts"),
@@ -173,6 +173,10 @@ def canonical_chemical(name):
         return "Not reported"
     upper = str(name).upper()
     for needle, label in PARENTS:
+        if needle == "2,4-D":
+            if re.search(r"2,4-D(?![A-Z])", upper):
+                return label
+            continue
         if needle in upper:
             return label
     return str(name).strip()

@@ -2549,7 +2549,7 @@
         },
         {
           "rank": 3,
-          "name": "181002041401",
+          "name": "Unnamed watershed in Salton Sea",
           "huc": "1810020414",
           "main_county": "Imperial",
           "pounds": 100356.27,
@@ -4698,7 +4698,7 @@
       "top_huc10_herbicides": [
         {
           "rank": 1,
-          "name": "180902062401",
+          "name": "Unnamed watershed in Antelope-Fremont Valleys",
           "huc": "1809020624",
           "main_county": "Los Angeles",
           "pounds": 7487.05,
@@ -5466,29 +5466,6 @@
     },
     {
       "rank": 7,
-      "name": "Middle Kern-Upper Tehachapi-Grapevine",
-      "huc": "18030003",
-      "main_county": "Kern",
-      "pounds": 826940.46,
-      "applications": 15689,
-      "top_chemicals": [
-        {
-          "chemical": "Glyphosate and salts",
-          "lbs": 343216.6
-        },
-        {
-          "chemical": "PENDIMETHALIN",
-          "lbs": 135800.63
-        },
-        {
-          "chemical": "OXYFLUORFEN",
-          "lbs": 111973.32
-        }
-      ],
-      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030003"
-    },
-    {
-      "rank": 8,
       "name": "Upper Deer-Upper White",
       "huc": "18030005",
       "main_county": "Tulare",
@@ -5509,6 +5486,29 @@
         }
       ],
       "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030005"
+    },
+    {
+      "rank": 8,
+      "name": "Middle Kern-Upper Tehachapi-Grapevine",
+      "huc": "18030003",
+      "main_county": "Kern",
+      "pounds": 738247.15,
+      "applications": 15689,
+      "top_chemicals": [
+        {
+          "chemical": "Glyphosate and salts",
+          "lbs": 343216.6
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 135800.63
+        },
+        {
+          "chemical": "OXYFLUORFEN",
+          "lbs": 23280.01
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030003"
     },
     {
       "rank": 9,
@@ -5632,7 +5632,7 @@
       "name": "Middle Kern-Upper Tehachapi-Grapevine",
       "huc": "18030003",
       "main_county": "Kern",
-      "pounds": 8612761.17,
+      "pounds": 8524067.86,
       "applications": 72916,
       "top_chemicals": [
         {

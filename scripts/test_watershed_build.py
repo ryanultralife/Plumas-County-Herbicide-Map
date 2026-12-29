@@ -49,18 +49,45 @@ class ChemClassTest(unittest.TestCase):
         self.assertEqual(canonical_chemical("GLYPHOSATE, POTASSIUM SALT"), "Glyphosate and salts")
         self.assertEqual(canonical_chemical("GLYPHOSATE, ISOPROPYLAMINE SALT"), "Glyphosate and salts")
         self.assertEqual(canonical_chemical("DIGLYCOLAMINE SALT OF 3,6-DICHLORO-O-ANISIC ACID"), "Dicamba and salts")
+        self.assertEqual(canonical_chemical("2,4-D, DIMETHYLAMINE SALT"), "2,4-D and salts")
+        self.assertNotEqual(canonical_chemical("2,4-DECADIENOIC ACID, ETHYL ESTER, (2E,4Z)-"), "2,4-D and salts")
+        self.assertFalse(is_herbicide("2,4-DECADIENOIC ACID, ETHYL ESTER, (2E,4Z)-"))
 
     def test_private_timber_names_are_grouped(self):
         from timber_names import public_label
-        self.assertEqual(public_label("EMMET AND MARIANN JONES TRUST"), "Private landowners")
-        self.assertEqual(public_label("FRED & DIANE MASSETTI"), "Private landowners")
-        self.assertEqual(public_label("BEAR RIVER LLC C/O DANE LOWRY"), "BEAR RIVER LLC")
+        self.assertEqual(public_label("ALEX AND JORDAN LEE TRUST"), "Private landowners")
+        self.assertEqual(public_label("CASEY & RILEY MORGAN"), "Private landowners")
+        self.assertEqual(public_label("BEAR RIVER LLC C/O PAT QUINN"), "BEAR RIVER LLC")
         self.assertEqual(public_label("JANE DOE C/O JOHN DOE"), "Private landowners")
+        self.assertEqual(public_label("CAMPBELL GLOBAL"), "Campbell Global")
+        self.assertEqual(public_label("FRANKLIN LOGGING"), "FRANKLIN LOGGING")
+        self.assertEqual(public_label("YUBA WATER AGENCY"), "YUBA WATER AGENCY")
+        self.assertEqual(public_label("USFS GROVELAND DISTRICT"), "USDA Forest Service")
+        self.assertEqual(public_label("USDA PLUMAS NATIONAL FOREST"), "USDA Forest Service")
         self.assertEqual(public_label("Private individual (withheld)"), "Private landowners")
         self.assertEqual(public_label("SIERRA PACIFIC INDUSTRIES-STIRLING DIST."), "Sierra Pacific Industries")
         self.assertEqual(public_label("COLLINS PINE COMPANY |"), "Collins Pine Company")
         self.assertEqual(public_label("PACIFIC FOREST TRUST"), "PACIFIC FOREST TRUST")
+        self.assertEqual(public_label("HEARST FORESTS, LLC"), "HEARST FORESTS, LLC")
+        self.assertEqual(
+            public_label("OAK RIDGE LLC, JANE DOE, JOHN DOE"),
+            "OAK RIDGE LLC; Private landowners",
+        )
+        self.assertEqual(
+            public_label("DOE LAND TRUST, JANE DOE"),
+            "Private landowners",
+        )
+        self.assertEqual(public_label("BIG SUR LAND TRUST"), "BIG SUR LAND TRUST")
+        self.assertEqual(public_label("DOE FAMILY TIMBER LLC"), "Private landowners")
+        self.assertEqual(public_label("DOE FAMILY LP"), "Private landowners")
         self.assertEqual(public_label(""), "Unknown")
+        from timber_names import display_operator, operator_key
+        self.assertEqual(operator_key("Redwood Timber Co"), operator_key("REDWOOD TIMBER COMPANY"))
+        self.assertEqual(operator_key("Hearst Forests LLC"), operator_key("HEARST FORESTS, LLC"))
+        self.assertEqual(operator_key("Grreen Diamond Resource Co"), operator_key("Green Diamond Resource Company"))
+        self.assertEqual(operator_key("CA Jackson Demonstration State Forest"), operator_key("JACKSON DEMONSTRATION STATE FOREST"))
+        self.assertEqual(display_operator(""), "Operator not identified")
+        self.assertEqual(display_operator("JANE DOE"), "Private landowners")
 
     def test_outlier_rule_holds_extreme_timber_rate(self):
         from pur_outliers import is_held_out, median_rates

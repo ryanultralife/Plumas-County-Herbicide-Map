@@ -33,6 +33,20 @@ The rankings file lists the California HUC8 top 10 for 2025, two ways: herbicide
 
 Timberland records are held out when the treated area is at least 1 acre, the chemical amount is at least 50 lb, and the chemical’s pounds per acre are more than 50 times that chemical’s median timberland rate for 2020–2025. No corrected amount is guessed. Held-out pounds are removed from timberland and watershed totals and listed in `data/timberland/flagged_records.json`.
 
+The flagged file lists 53 timberland chemical lines. `coverage.json` counts 48 held-out timberland lines because 5 of those 2024 Placer records have no survey section, so they were never placed in a watershed total. Their pounds are still listed in the flagged file and kept out of the timberland table.
+
+A separate rule holds out a non-timberland herbicide record when the treated area is at least 1 acre, the chemical amount is at least 10,000 lb, the rate is at least 100 lb/acre, and the rate is more than 500 times the median rate for that herbicide on the same site code. In 2020–2024 that rule holds out one 2024 Kern County cherry record. It is listed in the same flagged file and is not part of the timberland line counts.
+
+## Timber harvest plans
+
+CAL FIRE timber harvest plan boundaries come from the public Timber Harvesting Plans view. Each plan lists plan number, units, timber owner, status, approval date, and acres. Private co-owners are classified separately. A company name does not keep a private individual's name. Family companies, family land trusts, and similar small family entities are grouped as Private landowners. These are plan areas, not confirmed spraying.
+
+The map loads `data/timber_harvest/index.json` and then only the county plan files in view, from `data/timber_harvest/plans/`, once the map is zoomed in. Below zoom 8 the layer asks the visitor to zoom in. A plan deep link opens that plan, and later pans load neighboring counties without moving the map back. Opening a plan loads that county's use file from `data/timber_harvest/use/`.
+
+Clicking a plan shows timberland pesticide use reported in the survey sections the plan overlaps, from the approval date or Jan 1, 2020, whichever is later, through 2025. Sections are BLM PLSS polygons. A section is kept when the overlap is at least 1 acre or 1 percent of the plan, whichever is smaller, and the largest overlap is always kept. Use is placed with the CDPR survey-section code, and the same timberland outlier hold-out is applied. The popup lists the reporting operators with the same public labels as the timberland table. An operator is marked as matching the plan owner only when the normalized names match. Other operators are not labeled as a different company. Use reports carry no plan number and are located only to about a square mile, so this is overlap, not proof that an application happened inside the unit. The same record can appear under several nearby plans. Plans approved before 2020 say that the data starts in 2020.
+
+Deep link: `/?tab=map&layer=timber-harvest&plan=1-25-00105-HUM`
+
 ## Drinking-water sources
 
 The water-test maps can show an optional overlay of published source information:
@@ -49,7 +63,7 @@ Deep link for the California overlay: `/?tab=map&layer=drinking-water`
 
 ## Timberland trends
 
-`data/timberland/trends.csv` is annual California timberland pesticide use from PUR site code 30000, Forest, timberland. Company names come from the operator names the site already publishes. Private individuals, couples, family trusts, and care-of personal names are grouped as Private landowners. Operators with no published name are Unknown. Each ingredient’s pounds are listed under that ingredient.
+`data/timberland/trends.csv` is annual California timberland pesticide use from PUR site code 30000, Forest, timberland. Company names come from the operator names the site already publishes. Private individuals, couples, family trusts, and care-of personal names are grouped as Private landowners. Operators with no published name are Unknown. Forest Service district labels are merged as USDA Forest Service. Each ingredient’s pounds are listed under that ingredient.
 
 Deep link, for example Humboldt: `/?tab=data&view=timber&county=Humboldt`
 

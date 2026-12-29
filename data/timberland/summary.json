@@ -9,12 +9,12 @@
     2024,
     2025
   ],
-  "rows": 7916,
-  "named_lbs": 1666581.18,
-  "private_landowner_lbs": 10238.46,
+  "rows": 7915,
+  "named_lbs": 1672282.47,
+  "private_landowner_lbs": 4537.17,
   "unknown_lbs": 568794.69,
   "unknown_share_of_lbs": 0.2533,
   "held_out_chemical_lines": 53,
   "held_out_lbs": 37793.99,
-  "note": "Company names come from operator names the site already publishes. Private individuals, couples, family trusts, and care-of personal names are grouped as Private landowners. Operators with no published name are Unknown. Each ingredient's pounds are listed under that ingredient. Extreme records are held out and listed in flagged_records.json."
+  "note": "Company names come from operator names the site already publishes. Private individuals, couples, family trusts, and care-of personal names are grouped as Private landowners. Operators with no published name are Unknown. Forest Service district labels are merged as USDA Forest Service. Each ingredient's pounds are listed under that ingredient. Extreme records are held out and listed in flagged_records.json."
 }
