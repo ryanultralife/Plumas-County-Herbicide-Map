@@ -1,0 +1,171 @@
+{
+  "source_key": "or_oda_noxious_weed_pars_2020_2026",
+  "agency": "Oregon Department of Agriculture \u2014 Noxious Weed Control Program",
+  "release_zip_sha256": "ca718b1c1448119ddf489cd795d4381ed6aa806e1d50d849210647ac2eb5d5c1",
+  "gdb_layers": [
+    {
+      "layer": "ODA_PARs_2020_2026",
+      "geometry_type": "MultiPolygon",
+      "feature_count": 2224,
+      "crs": "EPSG:2994"
+    },
+    {
+      "layer": "ODA_PARs_2020_2026__ATTACH",
+      "geometry_type": null,
+      "feature_count": 58,
+      "crs": ""
+    },
+    {
+      "layer": "ODA_ObserationPT_20_26",
+      "geometry_type": "Point",
+      "feature_count": 8962,
+      "crs": "EPSG:2994"
+    },
+    {
+      "layer": "ODA_ObserationPT_20_26__ATTACH",
+      "geometry_type": null,
+      "feature_count": 141,
+      "crs": ""
+    },
+    {
+      "layer": "ODA_ObserationLN_20_26",
+      "geometry_type": "MultiLineString",
+      "feature_count": 489,
+      "crs": "EPSG:2994"
+    },
+    {
+      "layer": "ODA_ObserationLN_20_26__ATTACH",
+      "geometry_type": null,
+      "feature_count": 0,
+      "crs": ""
+    },
+    {
+      "layer": "ODA_ObserationPLY_20_26",
+      "geometry_type": "MultiPolygon",
+      "feature_count": 1158,
+      "crs": "EPSG:2994"
+    },
+    {
+      "layer": "ODA_ObserationPLY_20_26__ATTACH",
+      "geometry_type": null,
+      "feature_count": 13,
+      "crs": ""
+    }
+  ],
+  "pars_raw_features": 2224,
+  "pars_exact_duplicates_removed": 17,
+  "pars_distinct_applications_staged": 2207,
+  "observations_catalogued_not_staged": {
+    "total_features": 10609,
+    "attachments": 154,
+    "by_year": {
+      "1899_placeholder": 13,
+      "2020": 1215,
+      "2021": 1226,
+      "2022": 1124,
+      "2023": 1222,
+      "2024": 2509,
+      "2025": 1210,
+      "2026": 2043,
+      "undated": 47
+    }
+  },
+  "ferns_overlap": {
+    "operator_overlap_with_ferns": 0,
+    "same_year_1km_cell_coincidences": 14,
+    "forest_site_coincidences": 1,
+    "double_counted_applications": 0,
+    "note": "ODA PARs are completed state noxious-weed applications; ODF FERNS records are planned forestry notifications (NOAPs) by different operators."
+  },
+  "totals": {
+    "applications": 2207,
+    "with_named_product": 2201,
+    "with_converted_ai": 2142,
+    "net_acres": 3386.54,
+    "gross_acres": 2478035.19,
+    "mix_gal": 73865.07,
+    "ai_lbs": 1385.89,
+    "ai_kg": 628.63
+  },
+  "by_year": {
+    "2020": {
+      "applications": 263,
+      "with_named_product": 262,
+      "with_converted_ai": 256,
+      "net_acres": 526.88,
+      "gross_acres": 381051.02,
+      "mix_gal": 10453.28,
+      "ai_lbs": 137.42,
+      "ai_kg": 62.33
+    },
+    "2021": {
+      "applications": 247,
+      "with_named_product": 247,
+      "with_converted_ai": 239,
+      "net_acres": 557.94,
+      "gross_acres": 142663.07,
+      "mix_gal": 11032.78,
+      "ai_lbs": 155.0,
+      "ai_kg": 70.31
+    },
+    "2022": {
+      "applications": 295,
+      "with_named_product": 291,
+      "with_converted_ai": 283,
+      "net_acres": 472.93,
+      "gross_acres": 273581.57,
+      "mix_gal": 10736.23,
+      "ai_lbs": 224.86,
+      "ai_kg": 102.0
+    },
+    "2023": {
+      "applications": 302,
+      "with_named_product": 302,
+      "with_converted_ai": 297,
+      "net_acres": 589.55,
+      "gross_acres": 351584.94,
+      "mix_gal": 12828.32,
+      "ai_lbs": 252.0,
+      "ai_kg": 114.3
+    },
+    "2024": {
+      "applications": 360,
+      "with_named_product": 360,
+      "with_converted_ai": 347,
+      "net_acres": 606.29,
+      "gross_acres": 635927.24,
+      "mix_gal": 12140.5,
+      "ai_lbs": 240.08,
+      "ai_kg": 108.9
+    },
+    "2025": {
+      "applications": 323,
+      "with_named_product": 322,
+      "with_converted_ai": 306,
+      "net_acres": 349.53,
+      "gross_acres": 490871.05,
+      "mix_gal": 7352.94,
+      "ai_lbs": 150.95,
+      "ai_kg": 68.47
+    },
+    "2026": {
+      "applications": 417,
+      "with_named_product": 417,
+      "with_converted_ai": 414,
+      "net_acres": 283.43,
+      "gross_acres": 202356.29,
+      "mix_gal": 9321.03,
+      "ai_lbs": 225.58,
+      "ai_kg": 102.32
+    }
+  },
+  "unmatched_product_slots_not_in_xlsx": {
+    "HiDep": 92,
+    "Class 40A 2,4-D": 1,
+    "Other (unspecified)": 12
+  },
+  "ambiguous_concentration_slots_excluded_from_kg": {
+    "Opensight": 13,
+    "ProcellaCOR SC": 40
+  }
+}

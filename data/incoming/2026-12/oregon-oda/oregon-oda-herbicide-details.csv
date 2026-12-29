@@ -1,0 +1,43 @@
+herbicide,epa_reg_no,active_ingredients,concentration_raw,conversion_kind,conversion_factor,conversion_note
+"2,4-D Amine 4",1381-103,"2,4-D",3.8 lb/gal,lb_per_gal,3.8,liquid concentrate lb ai/ae per gal
+Accord XRT II,62719-556,glyphosate,5.4 lb/gal,lb_per_gal,5.4,liquid concentrate lb ai/ae per gal
+Alligare 2-4D Amine,81927-38,"2,4-D",3.8 lbs./gal,lb_per_gal,3.8,liquid concentrate lb ai/ae per gal
+Alligare Ecomazapyr 2 SL,81927-22,imazapyr,2 lb/gal,lb_per_gal,2.0,liquid concentrate lb ai/ae per gal
+Alligare Imazapyr 4 SL,81927-24,imazapyr,4 lb/gal,lb_per_gal,4.0,liquid concentrate lb ai/ae per gal
+Aquamaster,524-343,glyphosate,5.4 lb/gal,lb_per_gal,5.4,liquid concentrate lb ai/ae per gal
+Aquaneat,228-365,glyphosate,5.4 lb/gal,lb_per_gal,5.4,liquid concentrate lb ai/ae per gal
+Capstone,62719-572,aminopyralid; triclopyr,"0.1, 1 lb/gal",lb_per_gal,1.1,liquid concentrate lb ai/ae per gal
+Clearcast,241-437-67690,imazamox,1lb/gal,lb_per_gal,1.0,liquid concentrate lb ai/ae per gal
+Diablo,228-379,dicamba,4 lb/gal,lb_per_gal,4.0,liquid concentrate lb ai/ae per gal
+Element 3A,62719-37,triclopyr,3 lb/gal,lb_per_gal,3.0,liquid concentrate lb ai/ae per gal
+Escort XP,432-1549,metsulfuron,60% DF,pct_df,60.0,dry flowable % ai
+Freelexx,62719-634,"2,4-D choline",3.8 lb/gal,lb_per_gal,3.8,liquid concentrate lb ai/ae per gal
+Gallery SC,62719-658,isoxaben,4.16 lb/gal,lb_per_gal,4.16,liquid concentrate lb ai/ae per gal
+Garlon 3A,62719-37,triclopyr,3 lb/gal,lb_per_gal,3.0,liquid concentrate lb ai/ae per gal
+Garlon 4,62719-40,triclopyr,4 lb/gal,lb_per_gal,4.0,liquid concentrate lb ai/ae per gal
+GlyStar Plus,42750-61,glyphosate,3 lb/gal,lb_per_gal,3.0,liquid concentrate lb ai/ae per gal
+Habitat,241-426,imazapyr,2 lb/gal,lb_per_gal,2.0,liquid concentrate lb ai/ae per gal
+Littora,67690-53,diquat,2 lb/gal,lb_per_gal,2.0,liquid concentrate lb ai/ae per gal
+Mecamine-D,34704-239,"2,4-D; mecoprop-p; dicamba","2.44, 0.65, 0.22 lb/gal",lb_per_gal,3.31,liquid concentrate lb ai/ae per gal
+Milestone,62719-519,aminopyralid,2 lb/gal,lb_per_gal,2.0,liquid concentrate lb ai/ae per gal
+Milestone VM,62719-537,aminopyralid,2 lb/gal,lb_per_gal,2.0,liquid concentrate lb ai/ae per gal
+Milestone VM Plus,62719-572,aminopyralid; triclopyr,"0.1, 1 lb/gal",lb_per_gal,1.1,liquid concentrate lb ai/ae per gal
+Nautique,67690-10,dicamba,9.1%,ambiguous,,unconverted concentration format: 9.1%
+Opensight,62719-597,aminopyralid; metsulfuron,0.62; 0.0954 lb/gal,ambiguous,,dry granule listed with lb/gal in Herbicide Details.xlsx; skipped from kg conversion
+Plateau,241-365,imazapic,2 lb/gal,lb_per_gal,2.0,liquid concentrate lb ai/ae per gal
+Polaris,228-534,imazapyr,2 lb/gal,lb_per_gal,2.0,liquid concentrate lb ai/ae per gal
+Polaris SP,228-536,imazapyr,2 lb/gal,lb_per_gal,2.0,liquid concentrate lb ai/ae per gal
+ProcellaCOR SC,67690-79,florpyrauxifen-benzyl,.21 lb/gal,ambiguous,,aquatic herbicide (PDU/fl oz ambiguity); skipped from kg conversion
+Ranger Pro,93236-5,glyphosate,4 lb/gal,lb_per_gal,4.0,liquid concentrate lb ai/ae per gal
+Rejuvra,432-1609,indaziflam,1.67 lbs/gal,lb_per_gal,1.67,liquid concentrate lb ai/ae per gal
+Rodeo,62719-324,glyphosate,5.4 lb/gal,lb_per_gal,5.4,liquid concentrate lb ai/ae per gal
+Roundup,524-445,glyphosate,4 lb/gal,lb_per_gal,4.0,liquid concentrate lb ai/ae per gal
+Roundup Custom,524-343,glyphosate,5.4 lb/gal,lb_per_gal,5.4,liquid concentrate lb ai/ae per gal
+Roundup Pro,524-475,glyphosate,3 lb/gal,lb_per_gal,3.0,liquid concentrate lb ai/ae per gal
+Roundup Pro Concentrate,524-529,glyphosate,3.7 lb/gal,lb_per_gal,3.7,liquid concentrate lb ai/ae per gal
+Telar XP,432-1561,chlorsulfuron,60% DF,pct_df,60.0,dry flowable % ai
+Tordon 22K,62719-6,picloram,2 lb/gal,lb_per_gal,2.0,liquid concentrate lb ai/ae per gal
+Transline,62719-259,clopyralid,1 lb/gal,lb_per_gal,1.0,liquid concentrate lb ai/ae per gal
+Vastlan,62719-687,triclopyr,4 lb/gal,lb_per_gal,4.0,liquid concentrate lb ai/ae per gal
+"Weedar 64 2,4-D",71368-1,"2,4-D",3.8 lb/gal,lb_per_gal,3.8,liquid concentrate lb ai/ae per gal
+Weedmaster,55947-24,"2,4-D; dicamba","1, 2.87 lb/gal",lb_per_gal,3.87,liquid concentrate lb ai/ae per gal
