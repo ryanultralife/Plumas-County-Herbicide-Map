@@ -1,0 +1,3 @@
+app_id,source,region,date,year,lat,lon,county,land_type,owner,product,active_ingredient,amount,unit,method,activity,project,status,acres,loc_quality,reported_applications,product_qty,product_unit
+cpra-ukiah:2026-01:WEB264264808:1,cpra-ukiah,north-coast,01/01/2026,2026,39.1138,-123.1931,Mendocino,other,CITY OF UKIAH WWTP,CORNERSTONE PLUS BY WINFIELD,"GLYPHOSATE, ISOPROPYLAMINE SALT",0.687617,lbs,ground,30 LANDSCAPE MAIN,MSPUR WEB264264808 (Draft),draft,,approx-facility-centroid,1,22.0,OZ
+cpra-ukiah:2026-01:WEB264264808:2,cpra-ukiah,north-coast,01/01/2026,2026,39.1138,-123.1931,Mendocino,other,CITY OF UKIAH WWTP,CHATEAU EZ HERBICIDE,FLUMIOXAZIN,0.012417,lbs,ground,30 LANDSCAPE MAIN,MSPUR WEB264264808 (Draft),draft,,approx-facility-centroid,1,0.4,OZ

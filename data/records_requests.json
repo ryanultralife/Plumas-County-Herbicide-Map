@@ -2233,10 +2233,10 @@
       "channel": "email",
       "ref": "1a24349a09128bba",
       "sent": "2026-12-04",
-      "status": "delivered",
+      "status": "loaded",
       "received": "2026-12-28",
-      "outcome": null,
-      "effect": null,
+      "outcome": "Released 167 files (2020-2026 MSPUR reports, 2024-2026 roadside logs, PCA recommendations, procurement, guideline). 195 existing 2020-2025 PUR rows enriched (3 July 2025 rows placed at corridor midpoint, 302.39 lb AI); 32 new 2026 rows loaded (147 reported applications, 3,237.32 lb AI; 6 mapped at corridor midpoints, 26 unmapped countywide).",
+      "effect": "32 new 2026 rows loaded (6 mapped, 150.62 lb AI) + 3 existing 2025 PUR rows placed (302.39 lb AI) + 192 existing 2020-2025 PUR rows enriched; operator 48254800284 named.",
       "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349a09128bba). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r6839738325922091514. Channel: The Department of Resource Management, which includes Public Works, links its Public Records Request button to this inbox (https://www.solanocounty.gov/government/resource-management). Copy: records-requests/outbox/2026-12-04-statewide-w3/08-solano-pw-roadside.txt. Solano County's 2026 herbicide solicitation buys glyphosate, triclopyr and other products for roadside right-of-way maintenance. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [tracker 2026-12-10] 2026-12-09 (about 9:33 AM PT): the Department of Resource Management emailed an acknowledgement of the request, with its standard copy rates ($0.40 first page, $0.25 each additional page, $2.00 per square foot oversized; research and postage fees may also apply), and said it will contact us on status. This is a rate notice, not a fee demand; no fee agreed. No records yet. Status sent -> acknowledged. The 10-day determination was due about 2026-12-14. [sweep 2026-12-15 evening] 2026-12-15 (about 1:58 PM PT): Solano County Resource Management sent a 14-day extension notice. It said additional time is needed to consult with another agency that has a substantial interest in the determination, and that it will inform us if there are responsive records on or before January 2, 2027. No records yet. Status stays acknowledged. No reply needed. [intake 2026-12-28] 2026-12-28 9:35 AM PT: Solano County Department of Resource Management sent a SharePoint link to currently available records; further records may follow on a rolling basis. Not downloaded by intake; retrieval pending. Status acknowledged -> delivered."
     },
     {
@@ -3269,10 +3269,10 @@
       "channel": "email",
       "ref": "PRA #26-261",
       "sent": "2026-12-17",
-      "status": "delivered",
+      "status": "loaded",
       "received": "2026-12-28",
-      "outcome": null,
-      "effect": null,
+      "outcome": "Released 35 PDFs (3 WWTP MSPUR reports Mar-Apr 2025 & Jan 2026, 2 resolutions, 3 Hunters Services contracts, 27 invoices with 1 exact duplicate). 5 existing 2025 PUR rows placed at WWTP (45.73 lb AI); 2 new Jan 2026 rows loaded (0.70 lb AI). 6 unique multi-page Hunters Services invoice packets with handwritten service slips logged in transcription backlog.",
+      "effect": "5 existing 2025 PUR rows placed (45.73 lb AI) + 2 new Jan 2026 rows loaded (0.70 lb AI) at City of Ukiah WWTP (approx-facility-centroid); operator 23252300528 named.",
       "notes": "[cities-wave-1 2026-12-17] New CPRA request drafted, not sent. Official channel: email to City Clerk's Office. The City of Ukiah City Clerk page (https://cityofukiah.com/city-clerk/) lists the City Clerk's Office email as the contact for Public Records Act (PRA) information requests. Saved as unsent Gmail draft r5013335658112798490 in the spraymapca inbox (not sent). Copy: records-requests/outbox/2026-12-17-cities-wave-1/08-city-of-ukiah-pca.txt. No earlier request to this City was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Mendocino County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 17, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-17-cities-wave-1/README.md. [sweep 2026-12-17 evening] Sent 2026-12-17 (about 6:17 PM PT) by email from the spraymapca inbox (Gmail message 1a286f0ab3f508b8). Status drafted -> sent. 10-day determination under Gov. Code section 7922.535 due 2026-12-28. [inbox catch-up 2026-12-22] 2026-12-21: agency confirmed receipt; agency reference PRA #26-261. Status sent -> acknowledged. [intake 2026-12-28] 2026-12-28 9:29 AM PT: COU PRA #26-261: City sent a Microsoft link to responsive documents, with some personal information redacted. Not downloaded by intake; retrieval pending. Status acknowledged -> delivered."
     },
     {
