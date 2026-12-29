@@ -66,6 +66,15 @@ test('timber harvest deep link and popup name the plan fields', () => {
   assert.match(popup, /Timber owner: Green Diamond Resource Company/);
   assert.match(popup, /Approved: 2025-09-15/);
   assert.match(popup, /not a confirmed pesticide application/);
+  const withUse = TimberHarvest.popupHtml(
+    { plan: '1-25-00105-HUM', units: 'A', timber_owner: 'Green Diamond Resource Company', status: 'Approved', approved: '2025-09-15', acres: 175.94 },
+    { records: 2, pounds: 12.5, same_company_records: 1, same_company_pounds: 10, other_operator_records: 1, other_operator_pounds: 2.5, from_year: 2025, approved_before_data: false, top_products: [{ product: 'Example product', pounds: 10 }], rows: [{ date: '2025-06-01', product: 'Example product', pounds: 10, operator: 'same' }] }
+  );
+  assert.match(withUse, /Use reports carry no plan number/);
+  assert.match(withUse, /about a square mile/);
+  assert.match(withUse, /several nearby plans/);
+  assert.match(withUse, /Same company/);
+  assert.match(withUse, /Show product and date list/);
 });
 
 test('numeric watershed names get a readable label', () => {

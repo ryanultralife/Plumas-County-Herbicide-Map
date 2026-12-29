@@ -39,7 +39,11 @@ A separate rule holds out a non-timberland herbicide record when the treated are
 
 ## Timber harvest plans
 
-`data/timber_harvest/plans.geojson` is a simplified layer of CAL FIRE timber harvest plan boundaries from the public Timber Harvesting Plans view. Each plan lists plan number, units, timber owner, status, approval date, and acres. Private timber-owner names are grouped as Private landowners. These are plan areas, not confirmed spraying.
+CAL FIRE timber harvest plan boundaries come from the public Timber Harvesting Plans view. Each plan lists plan number, units, timber owner, status, approval date, and acres. Private co-owners are classified separately. A company name does not keep a private individual's name. Family companies, family land trusts, and similar small family entities are grouped as Private landowners. These are plan areas, not confirmed spraying.
+
+The map loads `data/timber_harvest/index.json` and then only the county plan files in view, from `data/timber_harvest/plans/`, once the map is zoomed in. A plan deep link loads that plan's county only. Opening a plan loads that county's use file from `data/timber_harvest/use/`.
+
+Clicking a plan shows timberland pesticide use reported in the survey sections the plan overlaps, from the approval year or 2020, whichever is later, through 2025. Sections are BLM PLSS polygons. Use is placed with the CDPR survey-section code, and the same timberland outlier hold-out is applied. The popup separates use by the same company from other operators when published names match. Use reports carry no plan number and are located only to about a square mile, so this is overlap, not proof that an application happened inside the unit. The same record can appear under several nearby plans. Plans approved before 2020 say that the data starts in 2020.
 
 Deep link: `/?tab=map&layer=timber-harvest&plan=1-25-00105-HUM`
 
