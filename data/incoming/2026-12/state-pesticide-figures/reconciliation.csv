@@ -1,0 +1,250 @@
+state,year,kind,ingredient,sum_of_parts,printed_total,comparison,status
+MN,2020,sales,"2,4-D",2740384.31,2740384.3,product-type rows summed vs summary by chemical,match
+MN,2020,sales,ATRAZINE,2139166.11,2139166.11,product-type rows summed vs summary by chemical,match
+MN,2020,sales,DICAMBA,1555066.5,1555066.5,product-type rows summed vs summary by chemical,match
+MN,2020,sales,DIMETHYLAMINE SALT OF DICAMBA,0.0,0.0,product-type rows summed vs summary by chemical,match
+MN,2020,sales,GLUFOSINATE-AMMONIUM,1587369.21,1587369.22,product-type rows summed vs summary by chemical,match
+MN,2020,sales,GLYPHOSATE,18066276.61,18066276.61,product-type rows summed vs summary by chemical,match
+MN,2020,sales,"ISOOCTYL: (2-ETHYLHEXYL ESTER) OF 2,4-DICHLOROPHENOXYACETIC ACID",0.0,0.0,product-type rows summed vs summary by chemical,match
+MN,2020,sales,PARAQUAT,72125.55,72125.55,product-type rows summed vs summary by chemical,match
+MN,2020,sales,SIMAZINE,4444.34,4444.34,product-type rows summed vs summary by chemical,match
+MN,2020,sales,TRICLOPYR,54077.8,54077.79,product-type rows summed vs summary by chemical,match
+MN,2021,sales,"2,4-D",4870920.7,4870920.71,product-type rows summed vs summary by chemical,match
+MN,2021,sales,ATRAZINE,2449714.34,2449714.34,product-type rows summed vs summary by chemical,match
+MN,2021,sales,DICAMBA,1375827.85,1375827.86,product-type rows summed vs summary by chemical,match
+MN,2021,sales,DIMETHYLAMINE SALT OF DICAMBA,0.0,0.0,product-type rows summed vs summary by chemical,match
+MN,2021,sales,GLUFOSINATE-AMMONIUM,1958557.15,1958557.15,product-type rows summed vs summary by chemical,match
+MN,2021,sales,GLYPHOSATE,19156597.04,19156597.03,product-type rows summed vs summary by chemical,match
+MN,2021,sales,"GLYPHOSATE, N-(PHOSPHONOMETHYL) GLYCINE, IN THE FORM OF ITS ISOPROPYLAMINE SALT",0.0,0.0,product-type rows summed vs summary by chemical,match
+MN,2021,sales,"GLYPHOSATE, N-(PHOSPHONOMETHYL) GLYCINE, IN THE FORM OF ITS POTASSIUM SALT",0.0,0.0,product-type rows summed vs summary by chemical,match
+MN,2021,sales,PARAQUAT,58346.36,58346.36,product-type rows summed vs summary by chemical,match
+MN,2021,sales,SIMAZINE,1507.77,1507.77,product-type rows summed vs summary by chemical,match
+MN,2021,sales,TRICLOPYR,55978.37,55978.37,product-type rows summed vs summary by chemical,match
+MN,2022,sales,"2,4-D",6658741.1,6658741.11,product-type rows summed vs summary by chemical,match
+MN,2022,sales,ATRAZINE,2557505.09,2557505.09,product-type rows summed vs summary by chemical,match
+MN,2022,sales,DICAMBA,1065114.84,1065114.83,product-type rows summed vs summary by chemical,match
+MN,2022,sales,GLUFOSINATE-AMMONIUM,1268786.73,1268786.74,product-type rows summed vs summary by chemical,match
+MN,2022,sales,GLYPHOSATE,14848105.92,14848105.92,product-type rows summed vs summary by chemical,match
+MN,2022,sales,PARAQUAT,78831.48,78831.48,product-type rows summed vs summary by chemical,match
+MN,2022,sales,SIMAZINE,1640.33,1640.34,product-type rows summed vs summary by chemical,match
+MN,2022,sales,TRICLOPYR,103686.26,103686.24,product-type rows summed vs summary by chemical,match within 0.02 pound rounding
+MN,2023,sales,"2,4-D",6667236.63,6667236.63,product-type rows summed vs summary by chemical,match
+MN,2023,sales,ATRAZINE,2693054.57,2693054.57,product-type rows summed vs summary by chemical,match
+MN,2023,sales,DICAMBA,830700.69,830700.68,product-type rows summed vs summary by chemical,match
+MN,2023,sales,GLUFOSINATE-AMMONIUM,1780130.76,1780130.75,product-type rows summed vs summary by chemical,match
+MN,2023,sales,GLYPHOSATE,16519367.95,16519367.95,product-type rows summed vs summary by chemical,match
+MN,2023,sales,PARAQUAT,74405.28,74405.28,product-type rows summed vs summary by chemical,match
+MN,2023,sales,SIMAZINE,1266.12,1266.12,product-type rows summed vs summary by chemical,match
+MN,2023,sales,TRICLOPYR,100297.12,100297.13,product-type rows summed vs summary by chemical,match
+MN,2024,sales,"2,4-D",7294947.34,7294947.34,product-type rows summed vs summary by chemical,match
+MN,2024,sales,ATRAZINE,2569711.63,2569711.63,product-type rows summed vs summary by chemical,match
+MN,2024,sales,DICAMBA,853620.41,853620.41,product-type rows summed vs summary by chemical,match
+MN,2024,sales,GLUFOSINATE-AMMONIUM,3256303.62,3256303.62,product-type rows summed vs summary by chemical,match
+MN,2024,sales,GLUFOSINATE-P-AMMONIUM,154.02,154.02,product-type rows summed vs summary by chemical,match
+MN,2024,sales,GLYPHOSATE,16326421.55,16326421.55,product-type rows summed vs summary by chemical,match
+MN,2024,sales,PARAQUAT,125000.13,125000.13,product-type rows summed vs summary by chemical,match
+MN,2024,sales,SIMAZINE,2055.97,2055.97,product-type rows summed vs summary by chemical,match
+MN,2024,sales,TRICLOPYR,93150.9,93150.89,product-type rows summed vs summary by chemical,match
+MN,2025,sales,"2,4-D",7595882.02,7595882.02,product-type rows summed vs summary by chemical,match
+MN,2025,sales,ATRAZINE,2862768.15,2862768.15,product-type rows summed vs summary by chemical,match
+MN,2025,sales,DICAMBA,506009.47,506009.47,product-type rows summed vs summary by chemical,match
+MN,2025,sales,GLUFOSINATE-AMMONIUM,3173256.66,3173256.66,product-type rows summed vs summary by chemical,match
+MN,2025,sales,GLUFOSINATE-P-AMMONIUM,844722.19,844722.19,product-type rows summed vs summary by chemical,match
+MN,2025,sales,GLYPHOSATE,17386630.34,17386630.34,product-type rows summed vs summary by chemical,match
+MN,2025,sales,PARAQUAT,143105.79,143105.79,product-type rows summed vs summary by chemical,match
+MN,2025,sales,SIMAZINE,2035.3,2035.3,product-type rows summed vs summary by chemical,match
+MN,2025,sales,TRICLOPYR,135391.45,135391.45,product-type rows summed vs summary by chemical,match
+NJ,2021,survey,all pesticides,,1007251,printed statewide total,context only
+NJ,2021,survey,herbicides,,469157,printed herbicide total,context only
+NY,2020,sales,"ACETIC ACID, (2,4-DICHLOROPHENOXY)-, 2-ETHYLHEXYL ESTER",56602.2436,56602.2465,county rows summed vs statewide file,match
+NY,2020,sales,"ALKYL* AMINE 2,4-DICHLOROPHENOXYACETATE *(100% C12)",0.2299,0.2299,county rows summed vs statewide file,match
+NY,2020,sales,"ALKYL* AMINE 2,4-DICHLOROPHENOXYACETATE *(100% C14)",0.0577,0.0577,county rows summed vs statewide file,match
+NY,2020,sales,ATRAZINE,469820.6073,469820.6098,county rows summed vs statewide file,match
+NY,2020,sales,"BIS-(3-AMINOPROPYL) METHYLAMINE SALT OF 3,6-DICHLORO-O-ANISIC ACID",5395.9392,5395.9393,county rows summed vs statewide file,match
+NY,2020,sales,"BUTOXYETHYL 2,4-DICHLOROPHENOXYACETATE",3058.542,3058.5455,county rows summed vs statewide file,match
+NY,2020,sales,BUTOXYETHYL TRICLOPYR,8402.5847,8402.5876,county rows summed vs statewide file,match
+NY,2020,sales,DICAMBA,3996.5024,3996.5034,county rows summed vs statewide file,match
+NY,2020,sales,"DICAMBA, DIGLYCOAMINE SALT",22509.2488,22509.2498,county rows summed vs statewide file,match
+NY,2020,sales,"DICAMBA, DIMETHYLAMINE SALT",19751.6419,19751.6436,county rows summed vs statewide file,match
+NY,2020,sales,"DICAMBA, POTASSIUM SALT",12.9905,12.9905,county rows summed vs statewide file,match
+NY,2020,sales,"DICAMBA, SODIUM SALT",8135.5245,8135.5245,county rows summed vs statewide file,match
+NY,2020,sales,"DIMETHYLAMINE 2,4-DICHLOROPHENOXYACETATE",54142.673,54142.6746,county rows summed vs statewide file,match
+NY,2020,sales,GLUFOSINATE,20638.5859,20638.5879,county rows summed vs statewide file,match
+NY,2020,sales,GLYPHOSATE,35783.8506,35783.8518,county rows summed vs statewide file,match
+NY,2020,sales,"GLYPHOSATE, AMMONIUM SALT",1203.989,1203.9891,county rows summed vs statewide file,match
+NY,2020,sales,"GLYPHOSATE, DIMETHYLAMMONIUM SALT",162583.4469,162583.447,county rows summed vs statewide file,match
+NY,2020,sales,GLYPHOSATE-ISOPROPYLAMMONIUM,654266.9819,654266.9847,county rows summed vs statewide file,match
+NY,2020,sales,"ISOOCTYL(2-ETHYL-4-METHYLPENTYL) 2,4-DICHLOROPHENOXYACETATE",613.302,613.3022,county rows summed vs statewide file,match
+NY,2020,sales,PARAQUAT DICHLORIDE,42494.1568,42494.1605,county rows summed vs statewide file,match
+NY,2020,sales,SIMAZINE,22703.6984,22703.6994,county rows summed vs statewide file,match
+NY,2020,sales,"SODIUM 2,4-DICHLOROPHENOXYACETATE",190.75,190.75,county rows summed vs statewide file,match
+NY,2020,sales,TRICLOPYR,36.7264,36.7264,county rows summed vs statewide file,match
+NY,2020,sales,TRIETHYLAMINE TRICLOPYR,106.6622,106.6623,county rows summed vs statewide file,match
+NY,2020,sales,"TRIISOPROPANOLAMINE 2,4-DICHLOROPHENOXYACETATE",331.736,331.7364,county rows summed vs statewide file,match
+NY,2021,sales,"ACETIC ACID, (2,4-DICHLOROPHENOXY)-, 2-ETHYLHEXYL ESTER",48082.3109,48082.3131,county rows summed vs statewide file,match
+NY,2021,sales,ATRAZINE,386585.8226,386585.8254,county rows summed vs statewide file,match
+NY,2021,sales,"BIS-(3-AMINOPROPYL) METHYLAMINE SALT OF 3,6-DICHLORO-O-ANISIC ACID",3493.3248,3493.3248,county rows summed vs statewide file,match
+NY,2021,sales,"BUTOXYETHYL 2,4-DICHLOROPHENOXYACETATE",2980.9786,2980.9824,county rows summed vs statewide file,match
+NY,2021,sales,BUTOXYETHYL TRICLOPYR,1627.1298,1627.1333,county rows summed vs statewide file,match
+NY,2021,sales,DICAMBA,15345.6663,15345.6667,county rows summed vs statewide file,match
+NY,2021,sales,"DICAMBA, DIGLYCOAMINE SALT",16030.6339,16030.635,county rows summed vs statewide file,match
+NY,2021,sales,"DICAMBA, DIMETHYLAMINE SALT",17408.7246,17408.7264,county rows summed vs statewide file,match
+NY,2021,sales,"DICAMBA, SODIUM SALT",6453.1829,6453.183,county rows summed vs statewide file,match
+NY,2021,sales,"DIMETHYLAMINE 2,4-DICHLOROPHENOXYACETATE",58254.4267,58254.4285,county rows summed vs statewide file,match
+NY,2021,sales,GLUFOSINATE,24795.9951,24795.9968,county rows summed vs statewide file,match
+NY,2021,sales,GLYPHOSATE,72051.9636,72051.9648,county rows summed vs statewide file,match
+NY,2021,sales,"GLYPHOSATE, AMMONIUM SALT",1037.1821,1037.1825,county rows summed vs statewide file,match
+NY,2021,sales,"GLYPHOSATE, DIMETHYLAMMONIUM SALT",95153.1445,95153.1447,county rows summed vs statewide file,match
+NY,2021,sales,GLYPHOSATE-ISOPROPYLAMMONIUM,546397.5548,546397.5578,county rows summed vs statewide file,match
+NY,2021,sales,"ISOOCTYL(2-ETHYL-4-METHYLPENTYL) 2,4-DICHLOROPHENOXYACETATE",244.6317,244.6317,county rows summed vs statewide file,match
+NY,2021,sales,PARAQUAT DICHLORIDE,62510.2802,62510.2827,county rows summed vs statewide file,match
+NY,2021,sales,SIMAZINE,20257.0194,20257.0201,county rows summed vs statewide file,match
+NY,2021,sales,"SODIUM 2,4-DICHLOROPHENOXYACETATE",147.0,147.0,county rows summed vs statewide file,match
+NY,2021,sales,TRIETHYLAMINE TRICLOPYR,178.9387,178.9391,county rows summed vs statewide file,match
+NY,2021,sales,"TRIISOPROPANOLAMINE 2,4-DICHLOROPHENOXYACETATE",323.2192,323.2195,county rows summed vs statewide file,match
+NY,2021,sales,Triclopyr choline,11.3927,11.3927,county rows summed vs statewide file,match
+NY,2022,sales,"ACETIC ACID, (2,4-DICHLOROPHENOXY)-, 2-ETHYLHEXYL ESTER",23921.9701,23921.9701,county rows summed vs statewide file,match
+NY,2022,sales,ATRAZINE,529895.2564,529895.2564,county rows summed vs statewide file,match
+NY,2022,sales,"BUTOXYETHYL 2,4-DICHLOROPHENOXYACETATE",4203.535,4203.535,county rows summed vs statewide file,match
+NY,2022,sales,BUTOXYETHYL TRICLOPYR,1437.6722,1437.6722,county rows summed vs statewide file,match
+NY,2022,sales,DICAMBA,515.7771,515.7771,county rows summed vs statewide file,match
+NY,2022,sales,"DICAMBA, DIGLYCOAMINE SALT",6614.2724,6614.2724,county rows summed vs statewide file,match
+NY,2022,sales,"DICAMBA, DIMETHYLAMINE SALT",27440.3653,27440.3653,county rows summed vs statewide file,match
+NY,2022,sales,"DICAMBA, POTASSIUM SALT",7152.7662,7152.7662,county rows summed vs statewide file,match
+NY,2022,sales,"DICAMBA, SODIUM SALT",1643.8322,1643.8322,county rows summed vs statewide file,match
+NY,2022,sales,"DIMETHYLAMINE 2,4-DICHLOROPHENOXYACETATE",58906.4551,58906.4551,county rows summed vs statewide file,match
+NY,2022,sales,GLUFOSINATE,1849.2812,1849.2812,county rows summed vs statewide file,match
+NY,2022,sales,GLYPHOSATE,40766.8935,40766.8935,county rows summed vs statewide file,match
+NY,2022,sales,"GLYPHOSATE, AMMONIUM SALT",349.4495,349.4495,county rows summed vs statewide file,match
+NY,2022,sales,GLYPHOSATE-ISOPROPYLAMMONIUM,378010.864,378010.864,county rows summed vs statewide file,match
+NY,2022,sales,GLYPHOSATE-TRIMESIUM,27698.7466,27698.7466,county rows summed vs statewide file,match
+NY,2022,sales,PARAQUAT DICHLORIDE,48478.0231,48478.0231,county rows summed vs statewide file,match
+NY,2022,sales,SIMAZINE,55681.373,55681.373,county rows summed vs statewide file,match
+NY,2022,sales,"SODIUM 2,4-DICHLOROPHENOXYACETATE",406.0,406.0,county rows summed vs statewide file,match
+NY,2022,sales,TRIETHYLAMINE TRICLOPYR,153.9722,153.9722,county rows summed vs statewide file,match
+NY,2022,sales,"TRIISOPROPANOLAMINE 2,4-DICHLOROPHENOXYACETATE",711.3518,711.3518,county rows summed vs statewide file,match
+NY,2020,reported_use,"ACETIC ACID, (2,4-DICHLOROPHENOXY)-, 2-ETHYLHEXYL ESTER",101511.0202,101511.0234,county rows summed vs statewide file,match
+NY,2020,reported_use,ATRAZINE,348060.9814,348060.9837,county rows summed vs statewide file,match
+NY,2020,reported_use,"BIS-(3-AMINOPROPYL) METHYLAMINE SALT OF 3,6-DICHLORO-O-ANISIC ACID",1459.4804,1459.4807,county rows summed vs statewide file,match
+NY,2020,reported_use,"BUTOXYETHYL 2,4-DICHLOROPHENOXYACETATE",6166.9028,6166.9053,county rows summed vs statewide file,match
+NY,2020,reported_use,BUTOXYETHYL TRICLOPYR,23392.5349,23392.5377,county rows summed vs statewide file,match
+NY,2020,reported_use,DICAMBA,11719.384,11719.3871,county rows summed vs statewide file,match
+NY,2020,reported_use,"DICAMBA, DIGLYCOAMINE SALT",13899.4789,13899.4811,county rows summed vs statewide file,match
+NY,2020,reported_use,"DICAMBA, DIMETHYLAMINE SALT",38040.3913,38040.3943,county rows summed vs statewide file,match
+NY,2020,reported_use,"DICAMBA, POTASSIUM SALT",94.4823,94.4824,county rows summed vs statewide file,match
+NY,2020,reported_use,"DICAMBA, SODIUM SALT",5397.8498,5397.8511,county rows summed vs statewide file,match
+NY,2020,reported_use,"DIETHANOLAMINE (2,4-DICHLOROPHENOXY)ACETATE",3876.998,3876.9987,county rows summed vs statewide file,match
+NY,2020,reported_use,"DIMETHYLAMINE 2,4-DICHLOROPHENOXYACETATE",123485.816,123485.819,county rows summed vs statewide file,match
+NY,2020,reported_use,GLUFOSINATE,2894.3029,2894.3056,county rows summed vs statewide file,match
+NY,2020,reported_use,GLYPHOSATE,35061.3186,35061.3198,county rows summed vs statewide file,match
+NY,2020,reported_use,"GLYPHOSATE, AMMONIUM SALT",5304.7086,5304.7108,county rows summed vs statewide file,match
+NY,2020,reported_use,"GLYPHOSATE, DIMETHYLAMMONIUM SALT",95059.2947,95059.2975,county rows summed vs statewide file,match
+NY,2020,reported_use,GLYPHOSATE-ISOPROPYLAMMONIUM,260147.0237,260147.0271,county rows summed vs statewide file,match
+NY,2020,reported_use,"ISOOCTYL(2-ETHYL-4-METHYLPENTYL) 2,4-DICHLOROPHENOXYACETATE",5175.5066,5175.5077,county rows summed vs statewide file,match
+NY,2020,reported_use,"ISOPROPYLAMINE 2,4-DICHLOROPHENOXYACETATE",2.0057,2.0057,county rows summed vs statewide file,match
+NY,2020,reported_use,"METHYLAMINE 2,4-DICHLOROPHENOXYACETATE",0.0251,0.0251,county rows summed vs statewide file,match
+NY,2020,reported_use,PARAQUAT DICHLORIDE,4988.1145,4988.1154,county rows summed vs statewide file,match
+NY,2020,reported_use,SIMAZINE,2823.1905,2823.1908,county rows summed vs statewide file,match
+NY,2020,reported_use,TRICLOPYR,157.6653,157.6657,county rows summed vs statewide file,match
+NY,2020,reported_use,TRIETHYLAMINE TRICLOPYR,19078.3348,19078.3378,county rows summed vs statewide file,match
+NY,2020,reported_use,"TRIISOPROPANOLAMINE 2,4-DICHLOROPHENOXYACETATE",59068.9571,59068.9605,county rows summed vs statewide file,match
+NY,2020,reported_use,Triclopyr choline,8300.4287,8300.4312,county rows summed vs statewide file,match
+NY,2021,reported_use,"ACETIC ACID, (2,4-DICHLOROPHENOXY)-, 2-ETHYLHEXYL ESTER",64013.8999,64013.9033,county rows summed vs statewide file,match
+NY,2021,reported_use,ATRAZINE,368171.4554,368171.458,county rows summed vs statewide file,match
+NY,2021,reported_use,"BIS-(3-AMINOPROPYL) METHYLAMINE SALT OF 3,6-DICHLORO-O-ANISIC ACID",831.4676,831.4678,county rows summed vs statewide file,match
+NY,2021,reported_use,"BUTOXYETHYL 2,4-DICHLOROPHENOXYACETATE",3842.7381,3842.7402,county rows summed vs statewide file,match
+NY,2021,reported_use,BUTOXYETHYL TRICLOPYR,17141.694,17141.6969,county rows summed vs statewide file,match
+NY,2021,reported_use,"BUTYL 2,4-DICHLOROPHENOXYACETATE",10.8955,10.8955,county rows summed vs statewide file,match
+NY,2021,reported_use,DICAMBA,12486.5096,12486.5126,county rows summed vs statewide file,match
+NY,2021,reported_use,"DICAMBA, DIETHANOLAMINE SALT",0.0927,0.0927,county rows summed vs statewide file,match
+NY,2021,reported_use,"DICAMBA, DIGLYCOAMINE SALT",9067.9689,9067.9714,county rows summed vs statewide file,match
+NY,2021,reported_use,"DICAMBA, DIMETHYLAMINE SALT",44523.2555,44523.2588,county rows summed vs statewide file,match
+NY,2021,reported_use,"DICAMBA, POTASSIUM SALT",0.0419,0.0419,county rows summed vs statewide file,match
+NY,2021,reported_use,"DICAMBA, SODIUM SALT",4874.5738,4874.5752,county rows summed vs statewide file,match
+NY,2021,reported_use,"DIETHANOLAMINE (2,4-DICHLOROPHENOXY)ACETATE",7667.8746,7667.8752,county rows summed vs statewide file,match
+NY,2021,reported_use,"DIMETHYLAMINE 2,4-DICHLOROPHENOXYACETATE",213517.3773,213517.3801,county rows summed vs statewide file,match
+NY,2021,reported_use,GLUFOSINATE,3395.2243,3395.2267,county rows summed vs statewide file,match
+NY,2021,reported_use,GLYPHOSATE,64246.2443,64246.2462,county rows summed vs statewide file,match
+NY,2021,reported_use,"GLYPHOSATE, AMMONIUM SALT",5847.506,5847.5083,county rows summed vs statewide file,match
+NY,2021,reported_use,"GLYPHOSATE, DIMETHYLAMMONIUM SALT",63906.7957,63906.7987,county rows summed vs statewide file,match
+NY,2021,reported_use,GLYPHOSATE-ISOPROPYLAMMONIUM,276012.5211,276012.5244,county rows summed vs statewide file,match
+NY,2021,reported_use,"ISOOCTYL(2-ETHYL-4-METHYLPENTYL) 2,4-DICHLOROPHENOXYACETATE",3089.7688,3089.7699,county rows summed vs statewide file,match
+NY,2021,reported_use,"ISOPROPYLAMINE 2,4-DICHLOROPHENOXYACETATE",468.4231,468.4231,county rows summed vs statewide file,match
+NY,2021,reported_use,PARAQUAT DICHLORIDE,4246.3105,4246.3113,county rows summed vs statewide file,match
+NY,2021,reported_use,SIMAZINE,1197.349,1197.3493,county rows summed vs statewide file,match
+NY,2021,reported_use,TRICLOPYR,124.2254,124.2259,county rows summed vs statewide file,match
+NY,2021,reported_use,TRIETHYLAMINE TRICLOPYR,16113.4215,16113.4242,county rows summed vs statewide file,match
+NY,2021,reported_use,"TRIISOPROPANOLAMINE 2,4-DICHLOROPHENOXYACETATE",90577.5279,90577.5307,county rows summed vs statewide file,match
+NY,2021,reported_use,Triclopyr choline,167709.9722,167709.9752,county rows summed vs statewide file,match
+NY,2022,reported_use,"ACETIC ACID, (2,4-DICHLOROPHENOXY)-, 2-ETHYLHEXYL ESTER",33842.187,33842.187,county rows summed vs statewide file,match
+NY,2022,reported_use,ATRAZINE,329526.1428,329526.1428,county rows summed vs statewide file,match
+NY,2022,reported_use,"BUTOXYETHYL 2,4-DICHLOROPHENOXYACETATE",104363.9995,104363.9995,county rows summed vs statewide file,match
+NY,2022,reported_use,BUTOXYETHYL TRICLOPYR,58887.7523,58887.7523,county rows summed vs statewide file,match
+NY,2022,reported_use,DICAMBA,4219.9702,4219.9702,county rows summed vs statewide file,match
+NY,2022,reported_use,"DICAMBA, DIGLYCOAMINE SALT",3146.9526,3146.9526,county rows summed vs statewide file,match
+NY,2022,reported_use,"DICAMBA, DIMETHYLAMINE SALT",23385.8066,23385.8066,county rows summed vs statewide file,match
+NY,2022,reported_use,"DICAMBA, POTASSIUM SALT",2148.2184,2148.2184,county rows summed vs statewide file,match
+NY,2022,reported_use,"DICAMBA, SODIUM SALT",1613.8699,1613.8699,county rows summed vs statewide file,match
+NY,2022,reported_use,"DIETHANOLAMINE (2,4-DICHLOROPHENOXY)ACETATE",181.0683,181.0683,county rows summed vs statewide file,match
+NY,2022,reported_use,"DIMETHYLAMINE 2,4-DICHLOROPHENOXYACETATE",101240.4963,101240.4963,county rows summed vs statewide file,match
+NY,2022,reported_use,GLUFOSINATE,694.5392,694.5392,county rows summed vs statewide file,match
+NY,2022,reported_use,GLYPHOSATE,20905.4583,20905.4583,county rows summed vs statewide file,match
+NY,2022,reported_use,"GLYPHOSATE, AMMONIUM SALT",1103.4692,1103.4692,county rows summed vs statewide file,match
+NY,2022,reported_use,GLYPHOSATE-ISOPROPYLAMMONIUM,192630.933,192630.933,county rows summed vs statewide file,match
+NY,2022,reported_use,GLYPHOSATE-TRIMESIUM,12422.0736,12422.0736,county rows summed vs statewide file,match
+NY,2022,reported_use,"ISOOCTYL(2-OCTYL) 2,4-DICHLOROPHENOXYACETATE",0.8008,0.8008,county rows summed vs statewide file,match
+NY,2022,reported_use,"ISOPROPYLAMINE 2,4-DICHLOROPHENOXYACETATE",0.2556,0.2556,county rows summed vs statewide file,match
+NY,2022,reported_use,"OLEYL-1,3-PROPANEDIAMINE 2,4-DICHLOROPHENOXYACETATE",1.157,1.157,county rows summed vs statewide file,match
+NY,2022,reported_use,PARAQUAT DICHLORIDE,5980.8334,5980.8334,county rows summed vs statewide file,match
+NY,2022,reported_use,"PROPYLENE GLYCOL BUTYL ETHER 2,4-DICHLOROPHENOXYACETATE",0.0162,0.0162,county rows summed vs statewide file,match
+NY,2022,reported_use,SIMAZINE,14045.5997,14045.5997,county rows summed vs statewide file,match
+NY,2022,reported_use,"SODIUM 2,4-DICHLOROPHENOXYACETATE",133.3268,133.3268,county rows summed vs statewide file,match
+NY,2022,reported_use,"TRIETHANOLAMINE 2,4-DICHLOROPHENOXYACETATE",1.9144,1.9144,county rows summed vs statewide file,match
+NY,2022,reported_use,TRIETHYLAMINE TRICLOPYR,5219.6723,5219.6723,county rows summed vs statewide file,match
+NY,2022,reported_use,"TRIISOPROPANOLAMINE 2,4-DICHLOROPHENOXYACETATE",27176.3287,27176.3287,county rows summed vs statewide file,match
+VT,2020,reported_use,"2,4-D",3769.1595,3769.1595,county rows summed vs statewide active-ingredient list,match
+VT,2020,reported_use,Atrazine,61559.7594,61559.7594,county rows summed vs statewide active-ingredient list,match
+VT,2020,reported_use,Dicamba,2222.1185,2222.1185,county rows summed vs statewide active-ingredient list,match
+VT,2020,reported_use,Glufosinate ammonium,47.7451,47.7451,county rows summed vs statewide active-ingredient list,match
+VT,2020,reported_use,Glyphosate,34312.3346,34312.3346,county rows summed vs statewide active-ingredient list,match
+VT,2020,reported_use,Paraquat,36.0,36.0,county rows summed vs statewide active-ingredient list,match
+VT,2020,reported_use,Simazine,1571.15,1571.15,county rows summed vs statewide active-ingredient list,match
+VT,2020,reported_use,Triclopyr,983.8166,983.8166,county rows summed vs statewide active-ingredient list,match
+VT,2021,reported_use,"2,4-D",4978.3735,5175.3735,county rows summed vs statewide active-ingredient list,county report differs from later statewide revision
+VT,2021,reported_use,Atrazine,79759.2646,79759.2646,county rows summed vs statewide active-ingredient list,match
+VT,2021,reported_use,Dicamba,2462.5667,2462.5667,county rows summed vs statewide active-ingredient list,match
+VT,2021,reported_use,"Diglycolamine salt of 3,6-dichloro-o-anisic acid",508.0,508.0,county rows summed vs statewide active-ingredient list,match
+VT,2021,reported_use,Glufosinate ammonium,22.3246,22.3246,county rows summed vs statewide active-ingredient list,match
+VT,2021,reported_use,Glyphosate,69620.3392,66191.5572,county rows summed vs statewide active-ingredient list,county report differs from later statewide revision
+VT,2021,reported_use,Simazine,3574.65,3574.65,county rows summed vs statewide active-ingredient list,match
+VT,2021,reported_use,Triclopyr,888.2719,986.7719,county rows summed vs statewide active-ingredient list,county report differs from later statewide revision
+VT,2022,reported_use,"2,4-D",4167.8225,4167.8225,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,Atrazine,69593.897,69593.897,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,Dicamba,2800.5743,2800.5743,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,"Diglycolamine salt of 3,6-dichloro-o-anisic acid",10.2,10.2,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,Glufosinate ammonium,36.3398,36.3398,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,Glyphosate,69607.5006,69607.5006,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,Paraquat,750.0,750.0,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,Simazine,3187.9342,3187.9342,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,Triclopyr,844.201,844.201,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,Triclopyr butoxyethyl ester,0.875,0.875,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,dicamba acid,5.408,5.408,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,diglycolamine salt,994.52,994.52,county rows summed vs statewide active-ingredient list,match
+VT,2022,reported_use,sodium salt of dicamba,99.0,99.0,county rows summed vs statewide active-ingredient list,match
+VT,2023,reported_use,"2,4-D",4971.7006,4971.700593,county rows summed vs statewide active-ingredient list,match
+VT,2023,reported_use,Atrazine,68846.4829,68846.4829,county rows summed vs statewide active-ingredient list,match
+VT,2023,reported_use,Dicamba,3138.773,3138.773024,county rows summed vs statewide active-ingredient list,match
+VT,2023,reported_use,"Diglycolamine salt of 3,6-dichloro-o-anisic acid",173.2,173.2,county rows summed vs statewide active-ingredient list,match
+VT,2023,reported_use,Glufosinate ammonium,32.98,32.97996,county rows summed vs statewide active-ingredient list,match
+VT,2023,reported_use,Glyphosate,82201.3404,82201.34044,county rows summed vs statewide active-ingredient list,match
+VT,2023,reported_use,Simazine,5117.47,5117.47,county rows summed vs statewide active-ingredient list,match
+VT,2023,reported_use,Triclopyr,4081.2181,4081.218115,county rows summed vs statewide active-ingredient list,match
+VT,2023,reported_use,Triclopyr butoxyethyl ester,1.4,1.4,county rows summed vs statewide active-ingredient list,match
+VT,2024,reported_use,"2,4-D",4876.497,4876.496975,county rows summed vs statewide active-ingredient list,match
+VT,2024,reported_use,Atrazine,66936.7681,66936.76813,county rows summed vs statewide active-ingredient list,match
+VT,2024,reported_use,Dicamba,3545.6553,3545.655342,county rows summed vs statewide active-ingredient list,match
+VT,2024,reported_use,"Diglycolamine salt of 3,6-dichloro-o-anisic acid",8.6,8.6,county rows summed vs statewide active-ingredient list,match
+VT,2024,reported_use,Glufosinate ammonium,245.2515,245.2515,county rows summed vs statewide active-ingredient list,match
+VT,2024,reported_use,Glyphosate,56749.1485,56749.14853,county rows summed vs statewide active-ingredient list,match
+VT,2024,reported_use,Simazine,2638.2226,2638.2226,county rows summed vs statewide active-ingredient list,match
+VT,2024,reported_use,Triclopyr,9524.0889,9524.088885,county rows summed vs statewide active-ingredient list,match
