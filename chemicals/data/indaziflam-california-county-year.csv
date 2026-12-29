@@ -1,0 +1,341 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Indaziflam,Alameda,2020,104,295
+Indaziflam,Alameda,2021,252,217
+Indaziflam,Alameda,2022,100,530
+Indaziflam,Alameda,2023,94,201
+Indaziflam,Alpine,2020,2,0.5
+Indaziflam,Alpine,2025,1,0.0
+Indaziflam,Amador,2020,107,89.7
+Indaziflam,Amador,2021,89,62.1
+Indaziflam,Amador,2022,94,36.6
+Indaziflam,Amador,2023,77,45.5
+Indaziflam,Amador,2024,84,66.4
+Indaziflam,Amador,2025,129,59.3
+Indaziflam,Butte,2020,1058,1200
+Indaziflam,Butte,2021,807,1083
+Indaziflam,Butte,2022,869,1397
+Indaziflam,Butte,2023,845,1540
+Indaziflam,Butte,2024,802,1114
+Indaziflam,Butte,2025,753,1074
+Indaziflam,Calaveras,2020,49,33.4
+Indaziflam,Calaveras,2021,80,317
+Indaziflam,Calaveras,2022,79,67.6
+Indaziflam,Calaveras,2023,101,216
+Indaziflam,Calaveras,2024,86,72.3
+Indaziflam,Calaveras,2025,68,124
+Indaziflam,Colusa,2020,593,1141
+Indaziflam,Colusa,2021,514,1013
+Indaziflam,Colusa,2022,514,971
+Indaziflam,Colusa,2023,411,722
+Indaziflam,Colusa,2024,522,849
+Indaziflam,Colusa,2025,421,830
+Indaziflam,Contra Costa,2020,147,381
+Indaziflam,Contra Costa,2021,115,314
+Indaziflam,Contra Costa,2022,105,214
+Indaziflam,Contra Costa,2023,173,413
+Indaziflam,Contra Costa,2024,125,240
+Indaziflam,Contra Costa,2025,146,359
+Indaziflam,Del Norte,2020,3,3.5
+Indaziflam,Del Norte,2022,1,3.1
+Indaziflam,Del Norte,2023,4,4.1
+Indaziflam,Del Norte,2024,8,14.4
+Indaziflam,Del Norte,2025,4,5.7
+Indaziflam,El Dorado,2020,155,370
+Indaziflam,El Dorado,2021,127,222
+Indaziflam,El Dorado,2022,96,189
+Indaziflam,El Dorado,2023,230,751
+Indaziflam,El Dorado,2024,127,323
+Indaziflam,El Dorado,2025,186,416
+Indaziflam,Fresno,2020,3843,5419
+Indaziflam,Fresno,2021,3522,5344
+Indaziflam,Fresno,2022,3094,5135
+Indaziflam,Fresno,2023,3279,4619
+Indaziflam,Fresno,2024,3418,7431
+Indaziflam,Fresno,2025,4053,7492
+Indaziflam,Glenn,2020,781,1104
+Indaziflam,Glenn,2021,702,929
+Indaziflam,Glenn,2022,651,922
+Indaziflam,Glenn,2023,667,958
+Indaziflam,Glenn,2024,941,990
+Indaziflam,Glenn,2025,769,1313
+Indaziflam,Humboldt,2020,10,1.3
+Indaziflam,Humboldt,2021,40,49.6
+Indaziflam,Humboldt,2022,34,32.4
+Indaziflam,Humboldt,2023,28,41.2
+Indaziflam,Humboldt,2024,49,73.4
+Indaziflam,Humboldt,2025,92,140
+Indaziflam,Imperial,2020,6,10.3
+Indaziflam,Imperial,2021,15,29.2
+Indaziflam,Imperial,2022,18,29.3
+Indaziflam,Imperial,2023,20,33.3
+Indaziflam,Imperial,2024,16,34.0
+Indaziflam,Imperial,2025,21,58.2
+Indaziflam,Inyo,2020,8,1.4
+Indaziflam,Inyo,2021,11,9.7
+Indaziflam,Inyo,2022,13,17.1
+Indaziflam,Inyo,2023,7,11.4
+Indaziflam,Inyo,2024,9,19.3
+Indaziflam,Inyo,2025,8,4.1
+Indaziflam,Kern,2020,2347,5876
+Indaziflam,Kern,2021,2057,5678
+Indaziflam,Kern,2022,2316,5479
+Indaziflam,Kern,2023,2298,5376
+Indaziflam,Kern,2024,2496,6091
+Indaziflam,Kern,2025,2398,6045
+Indaziflam,Kings,2020,533,854
+Indaziflam,Kings,2021,470,695
+Indaziflam,Kings,2022,540,785
+Indaziflam,Kings,2023,450,616
+Indaziflam,Kings,2024,498,898
+Indaziflam,Kings,2025,508,785
+Indaziflam,Lake,2020,199,106
+Indaziflam,Lake,2021,151,117
+Indaziflam,Lake,2022,208,122
+Indaziflam,Lake,2023,161,150
+Indaziflam,Lake,2024,86,43.1
+Indaziflam,Lake,2025,98,63.4
+Indaziflam,Lassen,2020,9,2.5
+Indaziflam,Lassen,2021,4,0.1
+Indaziflam,Lassen,2022,9,4.0
+Indaziflam,Lassen,2023,18,46.9
+Indaziflam,Lassen,2024,14,49.0
+Indaziflam,Lassen,2025,139,809
+Indaziflam,Los Angeles,2020,133,573
+Indaziflam,Los Angeles,2021,149,469
+Indaziflam,Los Angeles,2022,170,417
+Indaziflam,Los Angeles,2023,171,1698
+Indaziflam,Los Angeles,2024,185,1188
+Indaziflam,Los Angeles,2025,220,757
+Indaziflam,Madera,2020,1376,3448
+Indaziflam,Madera,2021,1312,2351
+Indaziflam,Madera,2022,1292,2732
+Indaziflam,Madera,2023,995,1857
+Indaziflam,Madera,2024,872,1770
+Indaziflam,Madera,2025,1321,2277
+Indaziflam,Marin,2020,20,14.9
+Indaziflam,Marin,2021,5,1.3
+Indaziflam,Marin,2022,9,4.8
+Indaziflam,Marin,2023,11,6.6
+Indaziflam,Marin,2024,19,19.6
+Indaziflam,Marin,2025,17,20.3
+Indaziflam,Mariposa,2020,15,8.4
+Indaziflam,Mariposa,2021,12,27.1
+Indaziflam,Mariposa,2022,18,30.8
+Indaziflam,Mariposa,2023,24,58.0
+Indaziflam,Mariposa,2024,23,56.1
+Indaziflam,Mariposa,2025,12,8.8
+Indaziflam,Mendocino,2020,264,87.6
+Indaziflam,Mendocino,2021,137,82.6
+Indaziflam,Mendocino,2022,139,87.0
+Indaziflam,Mendocino,2023,161,104
+Indaziflam,Mendocino,2024,294,138
+Indaziflam,Mendocino,2025,161,95.2
+Indaziflam,Merced,2020,1427,2423
+Indaziflam,Merced,2021,990,1499
+Indaziflam,Merced,2022,855,1741
+Indaziflam,Merced,2023,753,1468
+Indaziflam,Merced,2024,953,1632
+Indaziflam,Merced,2025,1045,2087
+Indaziflam,Modoc,2020,3,0.9
+Indaziflam,Modoc,2021,5,28.7
+Indaziflam,Modoc,2022,5,8.8
+Indaziflam,Modoc,2023,11,49.7
+Indaziflam,Modoc,2024,14,22.9
+Indaziflam,Modoc,2025,13,50.3
+Indaziflam,Mono,2020,2,0.1
+Indaziflam,Mono,2021,6,0.2
+Indaziflam,Mono,2022,8,7.5
+Indaziflam,Mono,2023,4,6.5
+Indaziflam,Mono,2024,2,1.7
+Indaziflam,Mono,2025,4,7.9
+Indaziflam,Monterey,2020,216,125
+Indaziflam,Monterey,2021,256,189
+Indaziflam,Monterey,2022,289,194
+Indaziflam,Monterey,2023,211,131
+Indaziflam,Monterey,2024,314,169
+Indaziflam,Monterey,2025,300,233
+Indaziflam,Napa,2020,1589,306
+Indaziflam,Napa,2021,734,283
+Indaziflam,Napa,2022,540,218
+Indaziflam,Napa,2023,490,198
+Indaziflam,Napa,2024,647,178
+Indaziflam,Napa,2025,583,186
+Indaziflam,Nevada,2020,19,51.7
+Indaziflam,Nevada,2021,18,24.4
+Indaziflam,Nevada,2022,22,50.2
+Indaziflam,Nevada,2023,24,25.0
+Indaziflam,Nevada,2024,24,12.9
+Indaziflam,Nevada,2025,35,38.6
+Indaziflam,Orange,2020,224,278
+Indaziflam,Orange,2021,207,178
+Indaziflam,Orange,2022,215,249
+Indaziflam,Orange,2023,250,239
+Indaziflam,Orange,2024,297,230
+Indaziflam,Orange,2025,284,282
+Indaziflam,Placer,2020,106,207
+Indaziflam,Placer,2021,98,209
+Indaziflam,Placer,2022,115,172
+Indaziflam,Placer,2023,204,362
+Indaziflam,Placer,2024,121,172
+Indaziflam,Placer,2025,209,341
+Indaziflam,Plumas,2020,17,53.7
+Indaziflam,Plumas,2021,11,5.1
+Indaziflam,Plumas,2022,22,75.0
+Indaziflam,Plumas,2023,21,109
+Indaziflam,Plumas,2024,29,488
+Indaziflam,Riverside,2020,365,390
+Indaziflam,Riverside,2021,415,445
+Indaziflam,Riverside,2022,454,451
+Indaziflam,Riverside,2023,402,478
+Indaziflam,Riverside,2024,353,375
+Indaziflam,Riverside,2025,401,1290
+Indaziflam,Sacramento,2020,536,833
+Indaziflam,Sacramento,2021,603,810
+Indaziflam,Sacramento,2022,547,566
+Indaziflam,Sacramento,2023,571,751
+Indaziflam,Sacramento,2024,528,725
+Indaziflam,Sacramento,2025,611,885
+Indaziflam,San Benito,2020,113,59.0
+Indaziflam,San Benito,2021,36,25.1
+Indaziflam,San Benito,2022,85,43.8
+Indaziflam,San Benito,2023,17,9.4
+Indaziflam,San Benito,2024,85,55.6
+Indaziflam,San Benito,2025,36,28.4
+Indaziflam,San Bernardino,2020,107,469
+Indaziflam,San Bernardino,2021,162,632
+Indaziflam,San Bernardino,2022,131,466
+Indaziflam,San Bernardino,2023,150,598
+Indaziflam,San Bernardino,2024,173,1739
+Indaziflam,San Bernardino,2025,196,797
+Indaziflam,San Diego,2020,760,197
+Indaziflam,San Diego,2021,705,273
+Indaziflam,San Diego,2022,821,312
+Indaziflam,San Diego,2023,820,217
+Indaziflam,San Diego,2024,835,274
+Indaziflam,San Diego,2025,870,408
+Indaziflam,San Francisco,2020,7,5.8
+Indaziflam,San Francisco,2021,3,0.1
+Indaziflam,San Francisco,2022,6,4.6
+Indaziflam,San Francisco,2023,7,0.6
+Indaziflam,San Francisco,2024,6,1.3
+Indaziflam,San Francisco,2025,7,3.0
+Indaziflam,San Joaquin,2020,2499,2318
+Indaziflam,San Joaquin,2021,2529,2147
+Indaziflam,San Joaquin,2022,1780,1852
+Indaziflam,San Joaquin,2023,2048,1990
+Indaziflam,San Joaquin,2024,1763,1559
+Indaziflam,San Joaquin,2025,1887,1847
+Indaziflam,San Luis Obispo,2020,227,237
+Indaziflam,San Luis Obispo,2021,250,202
+Indaziflam,San Luis Obispo,2022,231,165
+Indaziflam,San Luis Obispo,2023,235,244
+Indaziflam,San Luis Obispo,2024,232,278
+Indaziflam,San Luis Obispo,2025,220,186
+Indaziflam,San Mateo,2020,18,18.7
+Indaziflam,San Mateo,2021,14,1.8
+Indaziflam,San Mateo,2022,13,17.6
+Indaziflam,San Mateo,2023,20,11.4
+Indaziflam,San Mateo,2024,15,4.2
+Indaziflam,San Mateo,2025,18,28.6
+Indaziflam,Santa Barbara,2020,152,137
+Indaziflam,Santa Barbara,2021,114,148
+Indaziflam,Santa Barbara,2022,55,35.9
+Indaziflam,Santa Barbara,2023,93,117
+Indaziflam,Santa Barbara,2024,172,53.3
+Indaziflam,Santa Barbara,2025,107,45.9
+Indaziflam,Santa Clara,2020,79,156
+Indaziflam,Santa Clara,2021,46,24.5
+Indaziflam,Santa Clara,2022,52,70.8
+Indaziflam,Santa Clara,2023,58,79.1
+Indaziflam,Santa Clara,2024,111,75.8
+Indaziflam,Santa Clara,2025,128,109
+Indaziflam,Santa Cruz,2020,47,14.6
+Indaziflam,Santa Cruz,2021,50,12.0
+Indaziflam,Santa Cruz,2022,36,8.4
+Indaziflam,Santa Cruz,2023,38,64.5
+Indaziflam,Santa Cruz,2024,33,31.1
+Indaziflam,Santa Cruz,2025,31,44.3
+Indaziflam,Shasta,2020,89,142
+Indaziflam,Shasta,2021,90,123
+Indaziflam,Shasta,2022,86,167
+Indaziflam,Shasta,2023,89,143
+Indaziflam,Shasta,2024,128,278
+Indaziflam,Shasta,2025,163,307
+Indaziflam,Sierra,2020,5,0.4
+Indaziflam,Sierra,2021,4,0.1
+Indaziflam,Sierra,2022,6,0.2
+Indaziflam,Sierra,2023,1,0.1
+Indaziflam,Sierra,2024,2,3.9
+Indaziflam,Sierra,2025,17,19.5
+Indaziflam,Siskiyou,2020,17,131
+Indaziflam,Siskiyou,2021,21,53.8
+Indaziflam,Siskiyou,2022,45,309
+Indaziflam,Siskiyou,2023,48,108
+Indaziflam,Siskiyou,2024,67,158
+Indaziflam,Siskiyou,2025,48,137
+Indaziflam,Solano,2020,350,510
+Indaziflam,Solano,2021,287,311
+Indaziflam,Solano,2022,214,432
+Indaziflam,Solano,2023,247,342
+Indaziflam,Solano,2024,317,630
+Indaziflam,Solano,2025,402,797
+Indaziflam,Sonoma,2020,1488,509
+Indaziflam,Sonoma,2021,1190,417
+Indaziflam,Sonoma,2022,951,386
+Indaziflam,Sonoma,2023,841,394
+Indaziflam,Sonoma,2024,1293,535
+Indaziflam,Sonoma,2025,936,463
+Indaziflam,Stanislaus,2020,1652,2177
+Indaziflam,Stanislaus,2021,1589,2201
+Indaziflam,Stanislaus,2022,1294,1766
+Indaziflam,Stanislaus,2023,1399,1729
+Indaziflam,Stanislaus,2024,1274,1537
+Indaziflam,Stanislaus,2025,1339,1550
+Indaziflam,Sutter,2020,631,681
+Indaziflam,Sutter,2021,574,674
+Indaziflam,Sutter,2022,548,623
+Indaziflam,Sutter,2023,666,561
+Indaziflam,Sutter,2024,445,451
+Indaziflam,Sutter,2025,596,609
+Indaziflam,Tehama,2020,632,766
+Indaziflam,Tehama,2021,556,682
+Indaziflam,Tehama,2022,619,700
+Indaziflam,Tehama,2023,654,659
+Indaziflam,Tehama,2024,1439,1009
+Indaziflam,Tehama,2025,713,1076
+Indaziflam,Trinity,2020,7,23.3
+Indaziflam,Trinity,2021,14,21.2
+Indaziflam,Trinity,2022,33,76.0
+Indaziflam,Trinity,2023,28,91.6
+Indaziflam,Trinity,2024,56,165
+Indaziflam,Trinity,2025,46,125
+Indaziflam,Tulare,2020,5126,5824
+Indaziflam,Tulare,2021,5037,5590
+Indaziflam,Tulare,2022,5135,5976
+Indaziflam,Tulare,2023,4858,5556
+Indaziflam,Tulare,2024,5294,5529
+Indaziflam,Tulare,2025,6358,6475
+Indaziflam,Tuolumne,2020,90,136
+Indaziflam,Tuolumne,2021,135,509
+Indaziflam,Tuolumne,2022,80,128
+Indaziflam,Tuolumne,2023,56,48.1
+Indaziflam,Tuolumne,2024,76,120
+Indaziflam,Tuolumne,2025,54,61.2
+Indaziflam,Ventura,2020,157,178
+Indaziflam,Ventura,2021,222,278
+Indaziflam,Ventura,2022,191,198
+Indaziflam,Ventura,2023,215,260
+Indaziflam,Ventura,2024,194,198
+Indaziflam,Ventura,2025,532,411
+Indaziflam,Yolo,2020,568,972
+Indaziflam,Yolo,2021,617,918
+Indaziflam,Yolo,2022,606,880
+Indaziflam,Yolo,2023,679,3258
+Indaziflam,Yolo,2024,504,3135
+Indaziflam,Yolo,2025,742,2265
+Indaziflam,Yuba,2020,334,305
+Indaziflam,Yuba,2021,237,221
+Indaziflam,Yuba,2022,289,259
+Indaziflam,Yuba,2023,261,288
+Indaziflam,Yuba,2024,243,310
+Indaziflam,Yuba,2025,262,302

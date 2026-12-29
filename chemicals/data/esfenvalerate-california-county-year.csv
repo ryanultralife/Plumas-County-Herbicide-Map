@@ -1,0 +1,313 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Esfenvalerate,Alameda,2020,109,26.0
+Esfenvalerate,Alameda,2021,93,17.5
+Esfenvalerate,Alameda,2022,124,8.8
+Esfenvalerate,Alameda,2023,121,19.2
+Esfenvalerate,Alpine,2020,4,0.0
+Esfenvalerate,Alpine,2021,1,0.0
+Esfenvalerate,Alpine,2022,2,0.0
+Esfenvalerate,Alpine,2023,1,0.0
+Esfenvalerate,Amador,2020,10,0.0
+Esfenvalerate,Amador,2021,4,0.0
+Esfenvalerate,Amador,2022,1,0.0
+Esfenvalerate,Amador,2023,6,0.1
+Esfenvalerate,Amador,2024,9,0.4
+Esfenvalerate,Amador,2025,13,0.2
+Esfenvalerate,Butte,2020,604,2134
+Esfenvalerate,Butte,2021,468,1578
+Esfenvalerate,Butte,2022,452,1559
+Esfenvalerate,Butte,2023,311,950
+Esfenvalerate,Butte,2024,347,1225
+Esfenvalerate,Butte,2025,380,1272
+Esfenvalerate,Calaveras,2020,24,3.3
+Esfenvalerate,Calaveras,2021,21,0.8
+Esfenvalerate,Calaveras,2022,13,0.6
+Esfenvalerate,Calaveras,2023,18,0.4
+Esfenvalerate,Calaveras,2024,24,2.2
+Esfenvalerate,Calaveras,2025,18,0.8
+Esfenvalerate,Colusa,2020,194,560
+Esfenvalerate,Colusa,2021,118,437
+Esfenvalerate,Colusa,2022,117,297
+Esfenvalerate,Colusa,2023,71,249
+Esfenvalerate,Colusa,2024,149,484
+Esfenvalerate,Colusa,2025,79,272
+Esfenvalerate,Contra Costa,2020,479,482
+Esfenvalerate,Contra Costa,2021,381,418
+Esfenvalerate,Contra Costa,2022,491,444
+Esfenvalerate,Contra Costa,2023,455,448
+Esfenvalerate,Contra Costa,2024,514,598
+Esfenvalerate,Contra Costa,2025,568,836
+Esfenvalerate,Del Norte,2020,4,0.0
+Esfenvalerate,Del Norte,2021,8,0.0
+Esfenvalerate,Del Norte,2022,2,0.0
+Esfenvalerate,Del Norte,2023,3,0.0
+Esfenvalerate,El Dorado,2020,19,0.2
+Esfenvalerate,El Dorado,2021,6,0.1
+Esfenvalerate,El Dorado,2022,18,0.3
+Esfenvalerate,El Dorado,2023,30,0.5
+Esfenvalerate,El Dorado,2024,24,0.3
+Esfenvalerate,El Dorado,2025,30,1234
+Esfenvalerate,Fresno,2020,4092,9579
+Esfenvalerate,Fresno,2021,3284,7236
+Esfenvalerate,Fresno,2022,2601,5820
+Esfenvalerate,Fresno,2023,2196,3864
+Esfenvalerate,Fresno,2024,3028,6052
+Esfenvalerate,Fresno,2025,2721,5857
+Esfenvalerate,Glenn,2020,396,1758
+Esfenvalerate,Glenn,2021,220,1087
+Esfenvalerate,Glenn,2022,170,910
+Esfenvalerate,Glenn,2023,205,955
+Esfenvalerate,Glenn,2024,307,1594
+Esfenvalerate,Glenn,2025,240,1018
+Esfenvalerate,Humboldt,2020,9,0.0
+Esfenvalerate,Humboldt,2021,10,0.1
+Esfenvalerate,Humboldt,2022,7,0.1
+Esfenvalerate,Humboldt,2023,3,0.0
+Esfenvalerate,Imperial,2020,1965,4920
+Esfenvalerate,Imperial,2021,1341,3348
+Esfenvalerate,Imperial,2022,1128,2970
+Esfenvalerate,Imperial,2023,1410,3531
+Esfenvalerate,Imperial,2024,1631,4280
+Esfenvalerate,Imperial,2025,937,1974
+Esfenvalerate,Inyo,2022,4,0.1
+Esfenvalerate,Inyo,2023,6,0.1
+Esfenvalerate,Inyo,2024,10,0.4
+Esfenvalerate,Inyo,2025,5,0.0
+Esfenvalerate,Kern,2020,897,4513
+Esfenvalerate,Kern,2021,513,2287
+Esfenvalerate,Kern,2022,528,2604
+Esfenvalerate,Kern,2023,407,2719
+Esfenvalerate,Kern,2024,410,2196
+Esfenvalerate,Kern,2025,402,2938
+Esfenvalerate,Kings,2020,398,1832
+Esfenvalerate,Kings,2021,177,409
+Esfenvalerate,Kings,2022,173,523
+Esfenvalerate,Kings,2023,260,595
+Esfenvalerate,Kings,2024,308,608
+Esfenvalerate,Kings,2025,295,634
+Esfenvalerate,Lake,2020,56,27.7
+Esfenvalerate,Lake,2021,51,19.8
+Esfenvalerate,Lake,2022,26,3.0
+Esfenvalerate,Lake,2023,24,2.5
+Esfenvalerate,Lake,2024,27,5.5
+Esfenvalerate,Lake,2025,25,7.2
+Esfenvalerate,Lassen,2021,1,0.0
+Esfenvalerate,Los Angeles,2020,885,774
+Esfenvalerate,Los Angeles,2021,837,237
+Esfenvalerate,Los Angeles,2022,773,1362
+Esfenvalerate,Los Angeles,2023,419,494
+Esfenvalerate,Los Angeles,2024,458,836
+Esfenvalerate,Los Angeles,2025,405,535
+Esfenvalerate,Madera,2020,678,3081
+Esfenvalerate,Madera,2021,516,1993
+Esfenvalerate,Madera,2022,586,2118
+Esfenvalerate,Madera,2023,165,442
+Esfenvalerate,Madera,2024,320,953
+Esfenvalerate,Madera,2025,331,904
+Esfenvalerate,Marin,2020,98,3.1
+Esfenvalerate,Marin,2021,112,2.6
+Esfenvalerate,Marin,2022,78,1.5
+Esfenvalerate,Marin,2023,64,2.3
+Esfenvalerate,Marin,2024,82,1.8
+Esfenvalerate,Marin,2025,72,2.4
+Esfenvalerate,Mariposa,2020,25,2.5
+Esfenvalerate,Mariposa,2021,22,3.1
+Esfenvalerate,Mariposa,2022,15,0.5
+Esfenvalerate,Mariposa,2023,17,0.7
+Esfenvalerate,Mariposa,2024,15,0.4
+Esfenvalerate,Mariposa,2025,28,1.0
+Esfenvalerate,Mendocino,2020,35,54.8
+Esfenvalerate,Mendocino,2021,27,27.7
+Esfenvalerate,Mendocino,2022,32,33.2
+Esfenvalerate,Mendocino,2023,24,6.5
+Esfenvalerate,Mendocino,2024,15,6.0
+Esfenvalerate,Mendocino,2025,8,5.9
+Esfenvalerate,Merced,2020,552,1308
+Esfenvalerate,Merced,2021,552,1381
+Esfenvalerate,Merced,2022,581,1412
+Esfenvalerate,Merced,2023,404,673
+Esfenvalerate,Merced,2024,456,1005
+Esfenvalerate,Merced,2025,442,1286
+Esfenvalerate,Modoc,2020,4,8.0
+Esfenvalerate,Modoc,2021,3,7.3
+Esfenvalerate,Modoc,2022,8,23.8
+Esfenvalerate,Modoc,2023,9,21.9
+Esfenvalerate,Modoc,2024,10,29.5
+Esfenvalerate,Modoc,2025,3,5.2
+Esfenvalerate,Mono,2020,5,2.3
+Esfenvalerate,Mono,2021,1,0.6
+Esfenvalerate,Mono,2022,1,0.6
+Esfenvalerate,Mono,2023,2,0.0
+Esfenvalerate,Mono,2024,6,0.0
+Esfenvalerate,Monterey,2020,2035,978
+Esfenvalerate,Monterey,2021,2345,1021
+Esfenvalerate,Monterey,2022,2273,1026
+Esfenvalerate,Monterey,2023,1892,878
+Esfenvalerate,Monterey,2024,1815,824
+Esfenvalerate,Monterey,2025,2425,1055
+Esfenvalerate,Napa,2020,77,2.1
+Esfenvalerate,Napa,2021,78,2.9
+Esfenvalerate,Napa,2022,100,1.7
+Esfenvalerate,Napa,2023,75,3.4
+Esfenvalerate,Napa,2024,78,9.0
+Esfenvalerate,Napa,2025,82,11.4
+Esfenvalerate,Nevada,2020,1,0.0
+Esfenvalerate,Nevada,2022,3,0.0
+Esfenvalerate,Nevada,2023,7,0.3
+Esfenvalerate,Nevada,2024,9,0.1
+Esfenvalerate,Nevada,2025,7,0.0
+Esfenvalerate,Orange,2020,465,74.2
+Esfenvalerate,Orange,2021,429,104
+Esfenvalerate,Orange,2022,440,127
+Esfenvalerate,Orange,2023,236,70.9
+Esfenvalerate,Orange,2024,253,593
+Esfenvalerate,Orange,2025,206,123
+Esfenvalerate,Placer,2020,173,39.7
+Esfenvalerate,Placer,2021,111,14.2
+Esfenvalerate,Placer,2022,76,32.2
+Esfenvalerate,Placer,2023,80,5.5
+Esfenvalerate,Placer,2024,92,64.1
+Esfenvalerate,Placer,2025,100,43.3
+Esfenvalerate,Riverside,2020,1016,565
+Esfenvalerate,Riverside,2021,840,901
+Esfenvalerate,Riverside,2022,1056,533
+Esfenvalerate,Riverside,2023,903,522
+Esfenvalerate,Riverside,2024,825,481
+Esfenvalerate,Riverside,2025,722,555
+Esfenvalerate,Sacramento,2020,161,69.5
+Esfenvalerate,Sacramento,2021,199,67.2
+Esfenvalerate,Sacramento,2022,193,75.8
+Esfenvalerate,Sacramento,2023,129,82.2
+Esfenvalerate,Sacramento,2024,109,68.8
+Esfenvalerate,Sacramento,2025,104,79.7
+Esfenvalerate,San Benito,2020,353,151
+Esfenvalerate,San Benito,2021,217,137
+Esfenvalerate,San Benito,2022,213,99.9
+Esfenvalerate,San Benito,2023,153,81.9
+Esfenvalerate,San Benito,2024,125,51.6
+Esfenvalerate,San Benito,2025,170,100
+Esfenvalerate,San Bernardino,2020,247,33.8
+Esfenvalerate,San Bernardino,2021,256,36.9
+Esfenvalerate,San Bernardino,2022,248,31.9
+Esfenvalerate,San Bernardino,2023,101,34.3
+Esfenvalerate,San Bernardino,2024,106,42.5
+Esfenvalerate,San Bernardino,2025,94,14.5
+Esfenvalerate,San Diego,2020,362,171
+Esfenvalerate,San Diego,2021,376,179
+Esfenvalerate,San Diego,2022,350,82.5
+Esfenvalerate,San Diego,2023,278,101
+Esfenvalerate,San Diego,2024,265,71.1
+Esfenvalerate,San Diego,2025,251,72.6
+Esfenvalerate,San Francisco,2020,24,0.5
+Esfenvalerate,San Francisco,2021,30,3.3
+Esfenvalerate,San Francisco,2022,37,0.8
+Esfenvalerate,San Francisco,2023,23,0.6
+Esfenvalerate,San Francisco,2024,47,2.9
+Esfenvalerate,San Francisco,2025,37,1.5
+Esfenvalerate,San Joaquin,2020,729,1151
+Esfenvalerate,San Joaquin,2021,751,1108
+Esfenvalerate,San Joaquin,2022,1069,1840
+Esfenvalerate,San Joaquin,2023,753,1032
+Esfenvalerate,San Joaquin,2024,929,1184
+Esfenvalerate,San Joaquin,2025,1072,1481
+Esfenvalerate,San Luis Obispo,2020,90,35.8
+Esfenvalerate,San Luis Obispo,2021,113,20.7
+Esfenvalerate,San Luis Obispo,2022,227,53.6
+Esfenvalerate,San Luis Obispo,2023,183,39.3
+Esfenvalerate,San Luis Obispo,2024,168,38.7
+Esfenvalerate,San Luis Obispo,2025,68,445
+Esfenvalerate,San Mateo,2020,70,4.3
+Esfenvalerate,San Mateo,2021,95,4.1
+Esfenvalerate,San Mateo,2022,98,4.6
+Esfenvalerate,San Mateo,2023,84,4.7
+Esfenvalerate,San Mateo,2024,100,7.5
+Esfenvalerate,San Mateo,2025,90,13.0
+Esfenvalerate,Santa Barbara,2020,139,69.8
+Esfenvalerate,Santa Barbara,2021,122,48.1
+Esfenvalerate,Santa Barbara,2022,126,21.3
+Esfenvalerate,Santa Barbara,2023,112,40.4
+Esfenvalerate,Santa Barbara,2024,102,31.4
+Esfenvalerate,Santa Barbara,2025,104,27.7
+Esfenvalerate,Santa Clara,2020,345,160
+Esfenvalerate,Santa Clara,2021,510,261
+Esfenvalerate,Santa Clara,2022,471,685
+Esfenvalerate,Santa Clara,2023,457,232
+Esfenvalerate,Santa Clara,2024,504,229
+Esfenvalerate,Santa Clara,2025,502,291
+Esfenvalerate,Santa Cruz,2020,58,37.3
+Esfenvalerate,Santa Cruz,2021,42,29.2
+Esfenvalerate,Santa Cruz,2022,31,5.4
+Esfenvalerate,Santa Cruz,2023,51,7.8
+Esfenvalerate,Santa Cruz,2024,81,12.3
+Esfenvalerate,Santa Cruz,2025,65,14.9
+Esfenvalerate,Shasta,2020,16,1.2
+Esfenvalerate,Shasta,2021,16,0.4
+Esfenvalerate,Shasta,2022,14,0.2
+Esfenvalerate,Shasta,2023,21,0.5
+Esfenvalerate,Shasta,2024,12,0.5
+Esfenvalerate,Shasta,2025,16,0.3
+Esfenvalerate,Siskiyou,2020,5,7.3
+Esfenvalerate,Siskiyou,2022,12,20.1
+Esfenvalerate,Siskiyou,2023,19,28.2
+Esfenvalerate,Siskiyou,2024,15,17.6
+Esfenvalerate,Siskiyou,2025,8,3.4
+Esfenvalerate,Solano,2020,152,326
+Esfenvalerate,Solano,2021,161,204
+Esfenvalerate,Solano,2022,181,232
+Esfenvalerate,Solano,2023,147,264
+Esfenvalerate,Solano,2024,95,151
+Esfenvalerate,Solano,2025,92,290
+Esfenvalerate,Sonoma,2020,94,6.7
+Esfenvalerate,Sonoma,2021,110,7.0
+Esfenvalerate,Sonoma,2022,131,9.6
+Esfenvalerate,Sonoma,2023,99,6.8
+Esfenvalerate,Sonoma,2024,112,9.8
+Esfenvalerate,Sonoma,2025,103,20.2
+Esfenvalerate,Stanislaus,2020,815,1150
+Esfenvalerate,Stanislaus,2021,716,888
+Esfenvalerate,Stanislaus,2022,749,1275
+Esfenvalerate,Stanislaus,2023,522,843
+Esfenvalerate,Stanislaus,2024,664,1233
+Esfenvalerate,Stanislaus,2025,566,1404
+Esfenvalerate,Sutter,2020,1080,2173
+Esfenvalerate,Sutter,2021,1063,1984
+Esfenvalerate,Sutter,2022,1072,1701
+Esfenvalerate,Sutter,2023,792,1492
+Esfenvalerate,Sutter,2024,955,1555
+Esfenvalerate,Sutter,2025,1094,1652
+Esfenvalerate,Tehama,2020,236,577
+Esfenvalerate,Tehama,2021,181,551
+Esfenvalerate,Tehama,2022,161,446
+Esfenvalerate,Tehama,2023,135,400
+Esfenvalerate,Tehama,2024,196,629
+Esfenvalerate,Tehama,2025,198,477
+Esfenvalerate,Tulare,2020,1488,2012
+Esfenvalerate,Tulare,2021,1405,1863
+Esfenvalerate,Tulare,2022,1447,1734
+Esfenvalerate,Tulare,2023,1329,1313
+Esfenvalerate,Tulare,2024,1558,2011
+Esfenvalerate,Tulare,2025,1380,2135
+Esfenvalerate,Tuolumne,2020,14,5.6
+Esfenvalerate,Tuolumne,2021,14,1.6
+Esfenvalerate,Tuolumne,2022,9,1.1
+Esfenvalerate,Tuolumne,2023,13,0.1
+Esfenvalerate,Tuolumne,2024,18,0.1
+Esfenvalerate,Tuolumne,2025,14,0.1
+Esfenvalerate,Ventura,2020,434,83.4
+Esfenvalerate,Ventura,2021,269,37.5
+Esfenvalerate,Ventura,2022,235,56.9
+Esfenvalerate,Ventura,2023,108,37.3
+Esfenvalerate,Ventura,2024,217,99.5
+Esfenvalerate,Ventura,2025,203,110
+Esfenvalerate,Yolo,2020,200,424
+Esfenvalerate,Yolo,2021,200,299
+Esfenvalerate,Yolo,2022,165,413
+Esfenvalerate,Yolo,2023,152,326
+Esfenvalerate,Yolo,2024,169,492
+Esfenvalerate,Yolo,2025,141,338
+Esfenvalerate,Yuba,2020,423,1121
+Esfenvalerate,Yuba,2021,364,818
+Esfenvalerate,Yuba,2022,335,739
+Esfenvalerate,Yuba,2023,302,594
+Esfenvalerate,Yuba,2024,308,561
+Esfenvalerate,Yuba,2025,336,545

@@ -1,0 +1,145 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Ziram,Butte,2020,366,86696
+Ziram,Butte,2021,246,53223
+Ziram,Butte,2022,193,40233
+Ziram,Butte,2023,187,40625
+Ziram,Butte,2024,92,17153
+Ziram,Butte,2025,56,5017
+Ziram,Colusa,2020,31,9256
+Ziram,Colusa,2021,4,302
+Ziram,Colusa,2022,6,3423
+Ziram,Colusa,2023,2,334
+Ziram,Colusa,2024,1,486
+Ziram,Colusa,2025,2,3.9
+Ziram,Contra Costa,2020,31,973
+Ziram,Contra Costa,2021,10,117
+Ziram,Contra Costa,2022,19,290
+Ziram,Contra Costa,2023,20,357
+Ziram,Contra Costa,2024,20,340
+Ziram,Contra Costa,2025,16,132
+Ziram,El Dorado,2020,7,166
+Ziram,El Dorado,2021,8,153
+Ziram,El Dorado,2022,3,32.4
+Ziram,El Dorado,2023,7,266
+Ziram,El Dorado,2024,3,90.4
+Ziram,El Dorado,2025,3,51.7
+Ziram,Fresno,2020,1442,118247
+Ziram,Fresno,2021,1529,138274
+Ziram,Fresno,2022,1296,108362
+Ziram,Fresno,2023,1365,124264
+Ziram,Fresno,2024,1361,115769
+Ziram,Fresno,2025,1088,84617
+Ziram,Glenn,2020,187,79760
+Ziram,Glenn,2021,140,46469
+Ziram,Glenn,2022,65,26766
+Ziram,Glenn,2023,106,45692
+Ziram,Glenn,2024,57,19708
+Ziram,Glenn,2025,3,2213
+Ziram,Kern,2020,5,199
+Ziram,Kern,2021,2,214
+Ziram,Kern,2022,19,1496
+Ziram,Kern,2023,1,137
+Ziram,Kern,2025,6,313
+Ziram,Kings,2020,242,20894
+Ziram,Kings,2021,307,28534
+Ziram,Kings,2022,261,25156
+Ziram,Kings,2023,247,21798
+Ziram,Kings,2024,135,11546
+Ziram,Kings,2025,123,10139
+Ziram,Lake,2020,61,5430
+Ziram,Lake,2021,44,4536
+Ziram,Lake,2022,60,5688
+Ziram,Lake,2023,67,7375
+Ziram,Lake,2024,11,1175
+Ziram,Lassen,2022,1,4.6
+Ziram,Los Angeles,2022,1,9.1
+Ziram,Madera,2020,43,3844
+Ziram,Madera,2021,2,341
+Ziram,Madera,2022,23,4366
+Ziram,Madera,2023,39,4866
+Ziram,Madera,2024,9,1788
+Ziram,Madera,2025,9,2000
+Ziram,Mendocino,2020,79,10422
+Ziram,Mendocino,2021,57,8683
+Ziram,Mendocino,2022,66,9716
+Ziram,Mendocino,2023,52,9166
+Ziram,Mendocino,2024,19,2688
+Ziram,Mendocino,2025,14,1582
+Ziram,Merced,2020,30,4618
+Ziram,Merced,2021,24,3784
+Ziram,Merced,2022,20,2184
+Ziram,Merced,2023,23,3610
+Ziram,Merced,2024,16,1459
+Ziram,Merced,2025,17,1228
+Ziram,Napa,2020,1,0.4
+Ziram,Napa,2021,1,3.0
+Ziram,Napa,2024,1,1.5
+Ziram,Napa,2025,1,1.5
+Ziram,Placer,2020,12,270
+Ziram,Placer,2021,11,109
+Ziram,Placer,2022,9,141
+Ziram,Placer,2023,10,55.5
+Ziram,Placer,2024,3,223
+Ziram,Placer,2025,5,202
+Ziram,Riverside,2025,6,2869
+Ziram,Sacramento,2020,6,1044
+Ziram,Sacramento,2021,18,5157
+Ziram,Sacramento,2022,4,2269
+Ziram,Sacramento,2023,1,907
+Ziram,Sacramento,2024,6,711
+Ziram,Sacramento,2025,4,897
+Ziram,San Diego,2020,1,9.1
+Ziram,San Diego,2021,1,18.2
+Ziram,San Joaquin,2020,79,9356
+Ziram,San Joaquin,2021,110,21359
+Ziram,San Joaquin,2022,47,5675
+Ziram,San Joaquin,2023,64,7659
+Ziram,San Joaquin,2024,38,4200
+Ziram,San Joaquin,2025,10,119
+Ziram,Santa Barbara,2022,3,2.5
+Ziram,Shasta,2020,2,54.7
+Ziram,Shasta,2024,1,12.2
+Ziram,Solano,2020,25,6262
+Ziram,Solano,2021,14,381
+Ziram,Solano,2022,10,241
+Ziram,Solano,2023,19,236
+Ziram,Solano,2024,7,53.8
+Ziram,Solano,2025,3,244
+Ziram,Sonoma,2023,4,9.5
+Ziram,Sonoma,2024,1,3.8
+Ziram,Stanislaus,2020,54,3961
+Ziram,Stanislaus,2021,32,1643
+Ziram,Stanislaus,2022,70,5685
+Ziram,Stanislaus,2023,35,3081
+Ziram,Stanislaus,2024,44,2924
+Ziram,Stanislaus,2025,31,2009
+Ziram,Sutter,2020,310,28630
+Ziram,Sutter,2021,399,31734
+Ziram,Sutter,2022,321,23042
+Ziram,Sutter,2023,372,25637
+Ziram,Sutter,2024,190,14317
+Ziram,Sutter,2025,341,20742
+Ziram,Tehama,2020,128,36927
+Ziram,Tehama,2021,96,27034
+Ziram,Tehama,2022,20,5289
+Ziram,Tehama,2023,93,29587
+Ziram,Tehama,2024,13,4283
+Ziram,Tehama,2025,1,122
+Ziram,Tulare,2020,1543,99216
+Ziram,Tulare,2021,1624,102568
+Ziram,Tulare,2022,1628,108697
+Ziram,Tulare,2023,1569,97381
+Ziram,Tulare,2024,1432,89339
+Ziram,Tulare,2025,1178,71454
+Ziram,Yolo,2020,32,5513
+Ziram,Yolo,2021,36,4900
+Ziram,Yolo,2022,2,22.9
+Ziram,Yolo,2023,3,198
+Ziram,Yolo,2024,3,192
+Ziram,Yolo,2025,5,120
+Ziram,Yuba,2020,103,11176
+Ziram,Yuba,2021,148,8413
+Ziram,Yuba,2022,112,6932
+Ziram,Yuba,2023,143,9053
+Ziram,Yuba,2024,51,3144
+Ziram,Yuba,2025,75,5101

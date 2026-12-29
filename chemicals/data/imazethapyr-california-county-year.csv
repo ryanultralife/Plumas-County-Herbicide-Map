@@ -1,0 +1,157 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Imazethapyr,Alpine,2020,2,13.9
+Imazethapyr,Butte,2021,1,0.4
+Imazethapyr,Butte,2024,1,2.0
+Imazethapyr,Butte,2025,4,4.1
+Imazethapyr,Colusa,2020,2,24.1
+Imazethapyr,Colusa,2022,4,50.4
+Imazethapyr,Colusa,2023,3,9.3
+Imazethapyr,Colusa,2024,5,13.3
+Imazethapyr,Colusa,2025,9,56.7
+Imazethapyr,Contra Costa,2021,2,1.8
+Imazethapyr,Contra Costa,2022,1,8.5
+Imazethapyr,Fresno,2020,23,87.6
+Imazethapyr,Fresno,2021,28,147
+Imazethapyr,Fresno,2022,25,125
+Imazethapyr,Fresno,2023,26,152
+Imazethapyr,Fresno,2024,84,317
+Imazethapyr,Fresno,2025,33,114
+Imazethapyr,Glenn,2020,2,19.9
+Imazethapyr,Glenn,2021,6,12.1
+Imazethapyr,Glenn,2022,1,4.1
+Imazethapyr,Glenn,2023,17,81.7
+Imazethapyr,Glenn,2024,9,46.3
+Imazethapyr,Glenn,2025,1,2.3
+Imazethapyr,Imperial,2020,524,2545
+Imazethapyr,Imperial,2021,377,2020
+Imazethapyr,Imperial,2022,445,2109
+Imazethapyr,Imperial,2023,492,2512
+Imazethapyr,Imperial,2024,355,1809
+Imazethapyr,Imperial,2025,422,2233
+Imazethapyr,Inyo,2023,3,9.3
+Imazethapyr,Kern,2020,67,346
+Imazethapyr,Kern,2021,47,295
+Imazethapyr,Kern,2022,81,348
+Imazethapyr,Kern,2023,107,495
+Imazethapyr,Kern,2024,38,216
+Imazethapyr,Kern,2025,60,346
+Imazethapyr,Kings,2020,64,418
+Imazethapyr,Kings,2021,68,261
+Imazethapyr,Kings,2022,52,178
+Imazethapyr,Kings,2023,45,190
+Imazethapyr,Kings,2024,24,88.3
+Imazethapyr,Kings,2025,39,144
+Imazethapyr,Lassen,2020,23,164
+Imazethapyr,Lassen,2021,22,176
+Imazethapyr,Lassen,2022,25,194
+Imazethapyr,Lassen,2023,111,1123
+Imazethapyr,Lassen,2024,86,812
+Imazethapyr,Lassen,2025,36,188
+Imazethapyr,Los Angeles,2022,2,34.7
+Imazethapyr,Los Angeles,2024,3,22.9
+Imazethapyr,Madera,2020,9,28.5
+Imazethapyr,Madera,2021,7,35.0
+Imazethapyr,Madera,2022,8,30.4
+Imazethapyr,Madera,2023,12,43.8
+Imazethapyr,Madera,2024,14,74.4
+Imazethapyr,Madera,2025,14,80.9
+Imazethapyr,Merced,2020,54,189
+Imazethapyr,Merced,2021,63,285
+Imazethapyr,Merced,2022,50,163
+Imazethapyr,Merced,2023,37,169
+Imazethapyr,Merced,2024,79,327
+Imazethapyr,Merced,2025,76,246
+Imazethapyr,Modoc,2020,25,135
+Imazethapyr,Modoc,2021,10,82.1
+Imazethapyr,Modoc,2022,14,76.2
+Imazethapyr,Modoc,2023,47,334
+Imazethapyr,Modoc,2024,94,566
+Imazethapyr,Modoc,2025,25,183
+Imazethapyr,Mono,2020,2,5.5
+Imazethapyr,Mono,2021,6,25.5
+Imazethapyr,Mono,2023,2,7.6
+Imazethapyr,Mono,2024,7,23.3
+Imazethapyr,Monterey,2021,1,2.2
+Imazethapyr,Monterey,2022,4,2.6
+Imazethapyr,Monterey,2023,3,11.9
+Imazethapyr,Monterey,2024,1,4.6
+Imazethapyr,Monterey,2025,2,3.5
+Imazethapyr,Placer,2022,1,3.7
+Imazethapyr,Plumas,2021,5,65.2
+Imazethapyr,Riverside,2020,134,268
+Imazethapyr,Riverside,2021,73,199
+Imazethapyr,Riverside,2022,82,243
+Imazethapyr,Riverside,2023,124,352
+Imazethapyr,Riverside,2024,89,236
+Imazethapyr,Riverside,2025,152,455
+Imazethapyr,Sacramento,2020,8,14.4
+Imazethapyr,Sacramento,2021,2,8.3
+Imazethapyr,Sacramento,2022,5,25.3
+Imazethapyr,Sacramento,2023,1,6.2
+Imazethapyr,Sacramento,2024,2,3.3
+Imazethapyr,Sacramento,2025,6,15.4
+Imazethapyr,San Bernardino,2022,2,11.9
+Imazethapyr,San Bernardino,2024,3,50.5
+Imazethapyr,San Bernardino,2025,3,48.0
+Imazethapyr,San Joaquin,2020,84,280
+Imazethapyr,San Joaquin,2021,37,148
+Imazethapyr,San Joaquin,2022,18,58.1
+Imazethapyr,San Joaquin,2023,33,109
+Imazethapyr,San Joaquin,2024,35,136
+Imazethapyr,San Joaquin,2025,54,178
+Imazethapyr,San Luis Obispo,2020,1,1.7
+Imazethapyr,San Luis Obispo,2021,1,0.1
+Imazethapyr,San Luis Obispo,2022,2,2.8
+Imazethapyr,San Luis Obispo,2024,4,11.3
+Imazethapyr,San Mateo,2022,1,1.0
+Imazethapyr,San Mateo,2023,4,1.6
+Imazethapyr,Santa Barbara,2020,3,8.5
+Imazethapyr,Santa Barbara,2021,4,8.9
+Imazethapyr,Santa Barbara,2023,9,11.1
+Imazethapyr,Santa Barbara,2024,6,7.2
+Imazethapyr,Santa Barbara,2025,11,15.4
+Imazethapyr,Shasta,2020,6,18.4
+Imazethapyr,Shasta,2021,9,29.3
+Imazethapyr,Shasta,2022,6,27.2
+Imazethapyr,Shasta,2023,6,28.1
+Imazethapyr,Shasta,2024,9,46.4
+Imazethapyr,Shasta,2025,7,43.7
+Imazethapyr,Sierra,2020,3,16.5
+Imazethapyr,Sierra,2022,9,53.8
+Imazethapyr,Sierra,2023,2,16.9
+Imazethapyr,Sierra,2024,7,36.4
+Imazethapyr,Siskiyou,2020,34,248
+Imazethapyr,Siskiyou,2021,39,215
+Imazethapyr,Siskiyou,2022,26,147
+Imazethapyr,Siskiyou,2023,87,456
+Imazethapyr,Siskiyou,2024,93,426
+Imazethapyr,Siskiyou,2025,71,256
+Imazethapyr,Solano,2020,5,2.9
+Imazethapyr,Solano,2025,14,46.4
+Imazethapyr,Stanislaus,2020,30,101
+Imazethapyr,Stanislaus,2021,33,78.6
+Imazethapyr,Stanislaus,2022,21,62.7
+Imazethapyr,Stanislaus,2023,35,112
+Imazethapyr,Stanislaus,2024,28,112
+Imazethapyr,Stanislaus,2025,46,170
+Imazethapyr,Sutter,2020,3,12.9
+Imazethapyr,Sutter,2021,1,2.1
+Imazethapyr,Sutter,2023,2,3.1
+Imazethapyr,Sutter,2024,2,2.3
+Imazethapyr,Sutter,2025,1,1.2
+Imazethapyr,Tehama,2021,6,17.9
+Imazethapyr,Tehama,2022,1,1.6
+Imazethapyr,Tehama,2023,1,8.1
+Imazethapyr,Tulare,2020,89,420
+Imazethapyr,Tulare,2021,53,262
+Imazethapyr,Tulare,2022,55,202
+Imazethapyr,Tulare,2023,50,162
+Imazethapyr,Tulare,2024,54,258
+Imazethapyr,Tulare,2025,28,114
+Imazethapyr,Yolo,2020,14,106
+Imazethapyr,Yolo,2021,1,5.6
+Imazethapyr,Yolo,2022,2,12.2
+Imazethapyr,Yolo,2023,13,99.8
+Imazethapyr,Yolo,2024,6,27.7
+Imazethapyr,Yolo,2025,2,9.0
+Imazethapyr,Yuba,2024,1,4.0

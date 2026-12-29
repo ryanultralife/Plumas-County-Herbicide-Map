@@ -1,0 +1,229 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Picloram,Alabama,2013,38495,38495,0
+Picloram,Alabama,2014,44938,49176,16
+Picloram,Alabama,2015,35779,45424,26
+Picloram,Alabama,2016,38785,41741,16
+Picloram,Alabama,2017,19850,38210,37
+Picloram,Alabama,2018,18623,27667,12
+Picloram,Arizona,2013,4498,4498,0
+Picloram,Arizona,2014,41,41,0
+Picloram,Arizona,2015,5136,5136,0
+Picloram,Arizona,2016,169,169,0
+Picloram,Arizona,2017,3585,3585,0
+Picloram,Arkansas,2013,108052,120228,8
+Picloram,Arkansas,2014,193693,199110,6
+Picloram,Arkansas,2015,58095,62983,16
+Picloram,Arkansas,2016,75389,76193,15
+Picloram,Arkansas,2017,44808,61593,39
+Picloram,Arkansas,2018,55499,56367,10
+Picloram,Colorado,2013,8532,11147,0
+Picloram,Colorado,2014,13357,19697,9
+Picloram,Colorado,2015,2586,7157,28
+Picloram,Colorado,2016,7391,23335,27
+Picloram,Colorado,2017,13776,47006,17
+Picloram,Colorado,2018,50,2961,36
+Picloram,Delaware,2013,0,76,1
+Picloram,Delaware,2014,0,80,1
+Picloram,Delaware,2015,0,70,1
+Picloram,Delaware,2016,0,31,1
+Picloram,Delaware,2017,0,29,1
+Picloram,Delaware,2018,0,38,1
+Picloram,Florida,2013,10783,19245,26
+Picloram,Florida,2014,7097,18375,45
+Picloram,Florida,2015,7301,9307,19
+Picloram,Florida,2016,0,97975,67
+Picloram,Florida,2017,12083,36739,45
+Picloram,Florida,2018,8196,13424,26
+Picloram,Georgia,2013,24609,30779,38
+Picloram,Georgia,2014,10030,14844,82
+Picloram,Georgia,2015,23234,40670,78
+Picloram,Georgia,2016,30406,35537,55
+Picloram,Georgia,2017,31584,42655,58
+Picloram,Georgia,2018,20995,29764,58
+Picloram,Idaho,2013,1468,8473,34
+Picloram,Idaho,2014,0,2933,44
+Picloram,Idaho,2015,87,538,18
+Picloram,Idaho,2016,4,693,34
+Picloram,Idaho,2017,0,1181,44
+Picloram,Idaho,2018,9902,25722,28
+Picloram,Illinois,2013,36476,60472,39
+Picloram,Illinois,2014,0,3445,102
+Picloram,Illinois,2015,0,8136,102
+Picloram,Illinois,2016,1970,6494,67
+Picloram,Illinois,2017,0,4348,102
+Picloram,Illinois,2018,169,5528,91
+Picloram,Indiana,2013,838,2531,20
+Picloram,Indiana,2014,0,720,32
+Picloram,Indiana,2015,0,814,32
+Picloram,Indiana,2016,0,718,32
+Picloram,Indiana,2017,0,1629,32
+Picloram,Indiana,2018,0,1428,32
+Picloram,Iowa,2013,15548,20373,45
+Picloram,Iowa,2014,13759,14027,11
+Picloram,Iowa,2015,11945,13807,23
+Picloram,Iowa,2016,16402,16585,11
+Picloram,Iowa,2017,17982,19115,22
+Picloram,Iowa,2018,18850,24430,55
+Picloram,Kansas,2013,7869,44939,12
+Picloram,Kansas,2014,17722,36796,46
+Picloram,Kansas,2015,12817,26685,0
+Picloram,Kansas,2016,19700,32962,0
+Picloram,Kansas,2017,37681,54544,11
+Picloram,Kansas,2018,9379,12552,0
+Picloram,Kentucky,2013,0,27358,108
+Picloram,Kentucky,2014,0,4460,108
+Picloram,Kentucky,2015,0,10686,108
+Picloram,Kentucky,2016,0,14317,108
+Picloram,Kentucky,2017,2120,15652,73
+Picloram,Kentucky,2018,12485,25927,97
+Picloram,Louisiana,2013,57952,60770,8
+Picloram,Louisiana,2014,16338,22181,34
+Picloram,Louisiana,2015,62160,91111,23
+Picloram,Louisiana,2016,11945,14812,24
+Picloram,Louisiana,2017,28707,66209,38
+Picloram,Louisiana,2018,21543,35906,17
+Picloram,Maryland,2013,491,833,12
+Picloram,Maryland,2014,90,930,14
+Picloram,Maryland,2015,58,988,14
+Picloram,Maryland,2016,49,236,14
+Picloram,Maryland,2017,840,1002,5
+Picloram,Maryland,2018,125,325,5
+Picloram,Minnesota,2013,204,6418,55
+Picloram,Minnesota,2014,361,4214,67
+Picloram,Minnesota,2015,117,2034,69
+Picloram,Minnesota,2016,13207,19635,48
+Picloram,Minnesota,2017,41,2417,70
+Picloram,Minnesota,2018,11416,20824,57
+Picloram,Mississippi,2013,14716,18357,17
+Picloram,Mississippi,2014,31688,33599,12
+Picloram,Mississippi,2015,21710,41220,29
+Picloram,Mississippi,2016,14774,16728,24
+Picloram,Mississippi,2017,36617,43760,20
+Picloram,Mississippi,2018,43100,53205,28
+Picloram,Missouri,2013,85103,87424,18
+Picloram,Missouri,2014,30901,32128,18
+Picloram,Missouri,2015,63837,69762,28
+Picloram,Missouri,2016,68414,72058,22
+Picloram,Missouri,2017,24291,51680,59
+Picloram,Missouri,2018,34819,35907,18
+Picloram,Montana,2013,8429,12611,9
+Picloram,Montana,2014,2119,7349,10
+Picloram,Montana,2015,2986,34760,17
+Picloram,Montana,2016,18108,44019,15
+Picloram,Montana,2017,1238,3498,25
+Picloram,Montana,2018,2228,5970,8
+Picloram,Nebraska,2013,12101,14179,11
+Picloram,Nebraska,2014,7370,10885,11
+Picloram,Nebraska,2015,15034,18461,0
+Picloram,Nebraska,2016,7265,11560,0
+Picloram,Nebraska,2017,10601,11047,9
+Picloram,Nebraska,2018,20540,21086,11
+Picloram,Nevada,2013,1386,1281,0
+Picloram,Nevada,2014,546,488,0
+Picloram,Nevada,2015,280,348,0
+Picloram,Nevada,2016,172,148,0
+Picloram,Nevada,2017,807,815,0
+Picloram,Nevada,2018,213,185,0
+Picloram,New Mexico,2013,5616,5390,0
+Picloram,New Mexico,2014,5964,5775,0
+Picloram,New Mexico,2015,5179,5269,0
+Picloram,New Mexico,2016,1829,2147,0
+Picloram,New Mexico,2017,5011,5024,0
+Picloram,New Mexico,2018,1330,1236,0
+Picloram,New York,2018,0,270,9
+Picloram,North Carolina,2013,4152,12533,65
+Picloram,North Carolina,2014,12615,16487,54
+Picloram,North Carolina,2015,9474,10822,25
+Picloram,North Carolina,2016,7952,24323,65
+Picloram,North Carolina,2017,17756,27638,71
+Picloram,North Carolina,2018,6813,9240,58
+Picloram,North Dakota,2013,2007,2610,6
+Picloram,North Dakota,2014,1289,1766,24
+Picloram,North Dakota,2015,920,6618,30
+Picloram,North Dakota,2016,2411,4669,19
+Picloram,North Dakota,2017,1406,3818,29
+Picloram,North Dakota,2018,2232,6105,19
+Picloram,Ohio,2013,3356,7206,31
+Picloram,Ohio,2014,0,4565,60
+Picloram,Ohio,2015,0,5817,38
+Picloram,Ohio,2016,0,2354,60
+Picloram,Ohio,2017,0,2681,38
+Picloram,Ohio,2018,154,1483,60
+Picloram,Oklahoma,2013,76963,80677,0
+Picloram,Oklahoma,2014,105782,109696,5
+Picloram,Oklahoma,2015,73667,87875,10
+Picloram,Oklahoma,2016,16053,22068,6
+Picloram,Oklahoma,2017,64196,73216,6
+Picloram,Oklahoma,2018,65773,73943,10
+Picloram,Oregon,2013,0,12277,36
+Picloram,Oregon,2014,0,4428,36
+Picloram,Oregon,2015,0,2447,36
+Picloram,Oregon,2016,28,2422,27
+Picloram,Oregon,2017,0,1597,36
+Picloram,Oregon,2018,0,2092,18
+Picloram,Pennsylvania,2013,0,2437,13
+Picloram,Pennsylvania,2014,0,1922,13
+Picloram,Pennsylvania,2015,0,2222,13
+Picloram,Pennsylvania,2016,0,378,13
+Picloram,Pennsylvania,2017,0,768,13
+Picloram,Pennsylvania,2018,501,1280,31
+Picloram,South Carolina,2013,25420,28316,7
+Picloram,South Carolina,2014,8375,12215,22
+Picloram,South Carolina,2015,11845,17939,26
+Picloram,South Carolina,2016,21418,28289,31
+Picloram,South Carolina,2017,13409,15751,26
+Picloram,South Carolina,2018,8595,13892,25
+Picloram,South Dakota,2013,10041,11179,6
+Picloram,South Dakota,2014,5508,9675,35
+Picloram,South Dakota,2015,6248,10443,6
+Picloram,South Dakota,2016,54812,84763,14
+Picloram,South Dakota,2017,8509,18160,24
+Picloram,South Dakota,2018,8637,12947,14
+Picloram,Tennessee,2013,16254,27919,34
+Picloram,Tennessee,2014,2512,13627,37
+Picloram,Tennessee,2015,5150,15139,21
+Picloram,Tennessee,2016,3458,95418,51
+Picloram,Tennessee,2017,16923,23577,65
+Picloram,Tennessee,2018,573,22572,83
+Picloram,Texas,2013,135834,154005,32
+Picloram,Texas,2014,118123,147344,63
+Picloram,Texas,2015,251486,304065,40
+Picloram,Texas,2016,136731,151580,21
+Picloram,Texas,2017,338213,428087,61
+Picloram,Texas,2018,200484,220967,34
+Picloram,Utah,2013,2471,2999,8
+Picloram,Utah,2014,1240,2562,15
+Picloram,Utah,2015,1837,3085,13
+Picloram,Utah,2016,35,586,22
+Picloram,Utah,2017,439,1970,21
+Picloram,Utah,2018,0,5526,29
+Picloram,Virginia,2013,1977,7590,33
+Picloram,Virginia,2014,2311,7956,66
+Picloram,Virginia,2015,20735,25874,45
+Picloram,Virginia,2016,2299,2635,37
+Picloram,Virginia,2017,9490,11033,37
+Picloram,Virginia,2018,3767,13716,89
+Picloram,Washington,2013,18532,25206,19
+Picloram,Washington,2014,2314,3325,24
+Picloram,Washington,2015,471,3680,35
+Picloram,Washington,2016,132,477,30
+Picloram,Washington,2017,4945,8248,24
+Picloram,Washington,2018,1341,5424,15
+Picloram,West Virginia,2013,0,7128,55
+Picloram,West Virginia,2014,0,4247,55
+Picloram,West Virginia,2015,1323,4939,41
+Picloram,West Virginia,2016,264,736,41
+Picloram,West Virginia,2017,0,4307,55
+Picloram,West Virginia,2018,2669,3511,18
+Picloram,Wisconsin,2013,0,11912,7
+Picloram,Wisconsin,2014,0,7454,31
+Picloram,Wisconsin,2015,0,451,7
+Picloram,Wisconsin,2016,0,1463,31
+Picloram,Wisconsin,2017,549,1070,24
+Picloram,Wisconsin,2018,0,3118,31
+Picloram,Wyoming,2013,388,450,0
+Picloram,Wyoming,2014,2690,3946,4
+Picloram,Wyoming,2015,2710,5329,0
+Picloram,Wyoming,2016,276,10447,1
+Picloram,Wyoming,2017,1571,2224,5
+Picloram,Wyoming,2018,444,1645,5

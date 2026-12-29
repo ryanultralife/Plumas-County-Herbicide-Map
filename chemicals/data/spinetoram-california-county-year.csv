@@ -1,0 +1,242 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Spinetoram,Alameda,2021,14,8.2
+Spinetoram,Alameda,2023,3,0.8
+Spinetoram,Butte,2020,250,310
+Spinetoram,Butte,2021,554,514
+Spinetoram,Butte,2022,208,394
+Spinetoram,Butte,2023,109,270
+Spinetoram,Butte,2024,191,233
+Spinetoram,Butte,2025,207,370
+Spinetoram,Calaveras,2024,1,3.3
+Spinetoram,Colusa,2020,136,391
+Spinetoram,Colusa,2021,94,159
+Spinetoram,Colusa,2022,125,227
+Spinetoram,Colusa,2023,140,407
+Spinetoram,Colusa,2024,119,447
+Spinetoram,Colusa,2025,126,561
+Spinetoram,Contra Costa,2020,51,52.6
+Spinetoram,Contra Costa,2021,47,67.9
+Spinetoram,Contra Costa,2022,28,34.8
+Spinetoram,Contra Costa,2023,52,63.5
+Spinetoram,Contra Costa,2024,136,118
+Spinetoram,Contra Costa,2025,72,77.4
+Spinetoram,El Dorado,2020,18,11.7
+Spinetoram,El Dorado,2021,30,22.5
+Spinetoram,El Dorado,2022,27,15.1
+Spinetoram,El Dorado,2023,33,24.6
+Spinetoram,El Dorado,2024,21,11.2
+Spinetoram,El Dorado,2025,25,20.5
+Spinetoram,Fresno,2020,4680,12997
+Spinetoram,Fresno,2021,3606,10160
+Spinetoram,Fresno,2022,3146,8746
+Spinetoram,Fresno,2023,2945,5962
+Spinetoram,Fresno,2024,2434,4370
+Spinetoram,Fresno,2025,2668,4932
+Spinetoram,Glenn,2020,88,147
+Spinetoram,Glenn,2021,49,134
+Spinetoram,Glenn,2022,56,114
+Spinetoram,Glenn,2023,31,175
+Spinetoram,Glenn,2024,177,128
+Spinetoram,Glenn,2025,201,121
+Spinetoram,Humboldt,2025,4,1.9
+Spinetoram,Imperial,2020,2859,4108
+Spinetoram,Imperial,2021,3016,4011
+Spinetoram,Imperial,2022,2374,3307
+Spinetoram,Imperial,2023,2444,3348
+Spinetoram,Imperial,2024,2521,3804
+Spinetoram,Imperial,2025,2156,3093
+Spinetoram,Kern,2020,1448,4923
+Spinetoram,Kern,2021,1707,5390
+Spinetoram,Kern,2022,1662,4969
+Spinetoram,Kern,2023,1361,4402
+Spinetoram,Kern,2024,1184,3402
+Spinetoram,Kern,2025,1434,4205
+Spinetoram,Kings,2020,453,1290
+Spinetoram,Kings,2021,443,1435
+Spinetoram,Kings,2022,466,1278
+Spinetoram,Kings,2023,299,1400
+Spinetoram,Kings,2024,186,460
+Spinetoram,Kings,2025,272,616
+Spinetoram,Lake,2020,11,22.3
+Spinetoram,Lake,2021,12,27.2
+Spinetoram,Lake,2022,7,20.0
+Spinetoram,Lake,2023,19,46.4
+Spinetoram,Lake,2024,18,41.7
+Spinetoram,Lake,2025,19,37.4
+Spinetoram,Lassen,2024,6,0.4
+Spinetoram,Los Angeles,2020,18,44.1
+Spinetoram,Los Angeles,2021,5,8.2
+Spinetoram,Los Angeles,2022,9,8.7
+Spinetoram,Los Angeles,2023,28,20.8
+Spinetoram,Los Angeles,2024,32,2.0
+Spinetoram,Los Angeles,2025,73,54.0
+Spinetoram,Madera,2020,611,2294
+Spinetoram,Madera,2021,662,2579
+Spinetoram,Madera,2022,564,2691
+Spinetoram,Madera,2023,148,330
+Spinetoram,Madera,2024,100,258
+Spinetoram,Madera,2025,134,384
+Spinetoram,Mendocino,2020,25,108
+Spinetoram,Mendocino,2021,13,48.4
+Spinetoram,Mendocino,2022,9,37.3
+Spinetoram,Mendocino,2023,10,37.4
+Spinetoram,Mendocino,2024,7,24.0
+Spinetoram,Mendocino,2025,8,15.6
+Spinetoram,Merced,2020,474,1443
+Spinetoram,Merced,2021,425,1783
+Spinetoram,Merced,2022,396,1120
+Spinetoram,Merced,2023,184,425
+Spinetoram,Merced,2024,101,174
+Spinetoram,Merced,2025,137,246
+Spinetoram,Modoc,2020,9,30.4
+Spinetoram,Modoc,2021,9,35.1
+Spinetoram,Modoc,2022,10,41.5
+Spinetoram,Modoc,2023,12,42.6
+Spinetoram,Modoc,2024,10,27.3
+Spinetoram,Modoc,2025,4,8.4
+Spinetoram,Monterey,2020,23445,12955
+Spinetoram,Monterey,2021,25787,14057
+Spinetoram,Monterey,2022,24545,12953
+Spinetoram,Monterey,2023,22252,11745
+Spinetoram,Monterey,2024,23569,12274
+Spinetoram,Monterey,2025,27131,13676
+Spinetoram,Orange,2020,3,1.3
+Spinetoram,Orange,2021,12,17.3
+Spinetoram,Orange,2022,2,0.5
+Spinetoram,Orange,2023,11,12.9
+Spinetoram,Orange,2024,6,7.0
+Spinetoram,Orange,2025,11,13.0
+Spinetoram,Placer,2020,14,11.4
+Spinetoram,Placer,2021,10,5.8
+Spinetoram,Placer,2022,12,32.7
+Spinetoram,Placer,2023,20,49.2
+Spinetoram,Placer,2024,8,3.5
+Spinetoram,Placer,2025,26,124
+Spinetoram,Riverside,2020,1544,1821
+Spinetoram,Riverside,2021,1681,1712
+Spinetoram,Riverside,2022,2550,2006
+Spinetoram,Riverside,2023,2085,1859
+Spinetoram,Riverside,2024,2148,1980
+Spinetoram,Riverside,2025,2528,2113
+Spinetoram,Sacramento,2020,111,471
+Spinetoram,Sacramento,2021,118,428
+Spinetoram,Sacramento,2022,58,221
+Spinetoram,Sacramento,2023,66,187
+Spinetoram,Sacramento,2024,72,310
+Spinetoram,Sacramento,2025,53,190
+Spinetoram,San Benito,2020,1958,728
+Spinetoram,San Benito,2021,2088,795
+Spinetoram,San Benito,2022,1935,775
+Spinetoram,San Benito,2023,1492,635
+Spinetoram,San Benito,2024,1847,635
+Spinetoram,San Benito,2025,1874,710
+Spinetoram,San Bernardino,2020,101,112
+Spinetoram,San Bernardino,2021,54,48.4
+Spinetoram,San Bernardino,2022,47,22.4
+Spinetoram,San Bernardino,2023,77,62.6
+Spinetoram,San Bernardino,2024,84,58.3
+Spinetoram,San Bernardino,2025,90,61.3
+Spinetoram,San Diego,2020,502,429
+Spinetoram,San Diego,2021,432,447
+Spinetoram,San Diego,2022,309,327
+Spinetoram,San Diego,2023,300,289
+Spinetoram,San Diego,2024,507,334
+Spinetoram,San Diego,2025,442,375
+Spinetoram,San Joaquin,2020,421,1105
+Spinetoram,San Joaquin,2021,310,850
+Spinetoram,San Joaquin,2022,646,1198
+Spinetoram,San Joaquin,2023,402,334
+Spinetoram,San Joaquin,2024,533,441
+Spinetoram,San Joaquin,2025,815,458
+Spinetoram,San Luis Obispo,2020,1862,1169
+Spinetoram,San Luis Obispo,2021,1897,1084
+Spinetoram,San Luis Obispo,2022,2208,1081
+Spinetoram,San Luis Obispo,2023,1822,992
+Spinetoram,San Luis Obispo,2024,1631,821
+Spinetoram,San Luis Obispo,2025,2240,1223
+Spinetoram,San Mateo,2020,89,64.7
+Spinetoram,San Mateo,2021,95,44.6
+Spinetoram,San Mateo,2022,101,50.5
+Spinetoram,San Mateo,2023,81,50.1
+Spinetoram,San Mateo,2024,84,44.9
+Spinetoram,San Mateo,2025,72,43.9
+Spinetoram,Santa Barbara,2020,5123,3348
+Spinetoram,Santa Barbara,2021,4612,2821
+Spinetoram,Santa Barbara,2022,4196,2603
+Spinetoram,Santa Barbara,2023,3516,2298
+Spinetoram,Santa Barbara,2024,3315,2188
+Spinetoram,Santa Barbara,2025,5042,3331
+Spinetoram,Santa Clara,2020,539,327
+Spinetoram,Santa Clara,2021,625,476
+Spinetoram,Santa Clara,2022,687,489
+Spinetoram,Santa Clara,2023,654,497
+Spinetoram,Santa Clara,2024,611,360
+Spinetoram,Santa Clara,2025,820,489
+Spinetoram,Santa Cruz,2020,891,788
+Spinetoram,Santa Cruz,2021,650,621
+Spinetoram,Santa Cruz,2022,687,636
+Spinetoram,Santa Cruz,2023,707,668
+Spinetoram,Santa Cruz,2024,635,537
+Spinetoram,Santa Cruz,2025,794,658
+Spinetoram,Shasta,2020,33,6.6
+Spinetoram,Shasta,2021,26,5.2
+Spinetoram,Shasta,2022,1,1.5
+Spinetoram,Shasta,2023,1,0.0
+Spinetoram,Siskiyou,2020,12,23.2
+Spinetoram,Siskiyou,2021,4,9.9
+Spinetoram,Siskiyou,2023,10,15.3
+Spinetoram,Siskiyou,2024,4,2.2
+Spinetoram,Solano,2020,84,392
+Spinetoram,Solano,2021,106,407
+Spinetoram,Solano,2022,66,448
+Spinetoram,Solano,2023,60,201
+Spinetoram,Solano,2024,124,232
+Spinetoram,Solano,2025,182,339
+Spinetoram,Sonoma,2020,7,12.0
+Spinetoram,Sonoma,2021,3,2.3
+Spinetoram,Sonoma,2022,4,1.8
+Spinetoram,Sonoma,2023,8,11.9
+Spinetoram,Sonoma,2024,13,18.2
+Spinetoram,Sonoma,2025,3,0.3
+Spinetoram,Stanislaus,2020,2165,1630
+Spinetoram,Stanislaus,2021,1511,1858
+Spinetoram,Stanislaus,2022,1322,1475
+Spinetoram,Stanislaus,2023,1159,333
+Spinetoram,Stanislaus,2024,1059,311
+Spinetoram,Stanislaus,2025,1120,334
+Spinetoram,Sutter,2020,150,397
+Spinetoram,Sutter,2021,166,325
+Spinetoram,Sutter,2022,148,300
+Spinetoram,Sutter,2023,97,296
+Spinetoram,Sutter,2024,74,124
+Spinetoram,Sutter,2025,141,288
+Spinetoram,Tehama,2020,115,117
+Spinetoram,Tehama,2021,48,78.4
+Spinetoram,Tehama,2022,26,61.6
+Spinetoram,Tehama,2023,27,84.9
+Spinetoram,Tehama,2024,509,201
+Spinetoram,Tehama,2025,608,324
+Spinetoram,Tulare,2020,3389,6388
+Spinetoram,Tulare,2021,3957,6974
+Spinetoram,Tulare,2022,3883,6683
+Spinetoram,Tulare,2023,2950,5179
+Spinetoram,Tulare,2024,2239,3984
+Spinetoram,Tulare,2025,2835,4804
+Spinetoram,Ventura,2020,2834,2576
+Spinetoram,Ventura,2021,2874,2396
+Spinetoram,Ventura,2022,2579,2245
+Spinetoram,Ventura,2023,2095,2027
+Spinetoram,Ventura,2024,1993,2195
+Spinetoram,Ventura,2025,1753,1880
+Spinetoram,Yolo,2020,168,313
+Spinetoram,Yolo,2021,95,136
+Spinetoram,Yolo,2022,135,183
+Spinetoram,Yolo,2023,137,229
+Spinetoram,Yolo,2024,119,166
+Spinetoram,Yolo,2025,127,260
+Spinetoram,Yuba,2020,81,78.7
+Spinetoram,Yuba,2021,68,118
+Spinetoram,Yuba,2022,39,81.0
+Spinetoram,Yuba,2023,28,68.5
+Spinetoram,Yuba,2024,21,55.7
+Spinetoram,Yuba,2025,54,122

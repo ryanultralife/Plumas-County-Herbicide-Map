@@ -1,0 +1,313 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Diuron,Alameda,2020,13,116
+Diuron,Alameda,2021,11,86.8
+Diuron,Alameda,2022,8,70.5
+Diuron,Alameda,2023,9,85.7
+Diuron,Amador,2020,2,2.1
+Diuron,Amador,2021,6,95.5
+Diuron,Amador,2022,6,63.1
+Diuron,Amador,2023,7,74.7
+Diuron,Amador,2025,3,22.6
+Diuron,Butte,2020,42,1606
+Diuron,Butte,2021,33,920
+Diuron,Butte,2022,31,810
+Diuron,Butte,2023,19,599
+Diuron,Butte,2024,26,1036
+Diuron,Butte,2025,16,793
+Diuron,Calaveras,2020,17,307
+Diuron,Calaveras,2021,6,77.4
+Diuron,Calaveras,2022,14,268
+Diuron,Calaveras,2023,7,70.9
+Diuron,Calaveras,2024,11,204
+Diuron,Calaveras,2025,5,149
+Diuron,Colusa,2020,24,2528
+Diuron,Colusa,2021,32,3359
+Diuron,Colusa,2022,27,1596
+Diuron,Colusa,2023,18,1206
+Diuron,Colusa,2024,12,1166
+Diuron,Colusa,2025,16,724
+Diuron,Contra Costa,2020,19,890
+Diuron,Contra Costa,2021,32,1172
+Diuron,Contra Costa,2022,16,432
+Diuron,Contra Costa,2023,7,474
+Diuron,Contra Costa,2024,12,555
+Diuron,Contra Costa,2025,10,895
+Diuron,Del Norte,2020,111,1438
+Diuron,Del Norte,2021,105,1343
+Diuron,Del Norte,2022,100,969
+Diuron,Del Norte,2023,65,685
+Diuron,Del Norte,2024,93,894
+Diuron,Del Norte,2025,52,695
+Diuron,El Dorado,2020,10,58.7
+Diuron,El Dorado,2021,7,27.9
+Diuron,El Dorado,2022,3,4.8
+Diuron,El Dorado,2023,2,0.9
+Diuron,El Dorado,2024,1,0.8
+Diuron,El Dorado,2025,1,0.4
+Diuron,Fresno,2020,502,12782
+Diuron,Fresno,2021,354,10068
+Diuron,Fresno,2022,364,10878
+Diuron,Fresno,2023,60,6170
+Diuron,Fresno,2024,56,7970
+Diuron,Fresno,2025,43,8275
+Diuron,Glenn,2020,62,10100
+Diuron,Glenn,2021,117,7354
+Diuron,Glenn,2022,110,7877
+Diuron,Glenn,2023,35,5725
+Diuron,Glenn,2024,30,6164
+Diuron,Glenn,2025,31,9930
+Diuron,Humboldt,2020,57,54.8
+Diuron,Humboldt,2021,42,64.8
+Diuron,Humboldt,2022,2,0.5
+Diuron,Humboldt,2023,1,3.0
+Diuron,Imperial,2020,13,156
+Diuron,Imperial,2021,19,346
+Diuron,Imperial,2022,34,417
+Diuron,Imperial,2023,9,259
+Diuron,Imperial,2024,15,412
+Diuron,Imperial,2025,22,396
+Diuron,Inyo,2020,11,145
+Diuron,Inyo,2021,10,131
+Diuron,Inyo,2022,3,9.7
+Diuron,Inyo,2023,12,149
+Diuron,Inyo,2024,1,2.4
+Diuron,Inyo,2025,7,208
+Diuron,Kern,2020,204,18028
+Diuron,Kern,2021,175,12507
+Diuron,Kern,2022,192,9982
+Diuron,Kern,2023,69,10142
+Diuron,Kern,2024,99,13474
+Diuron,Kern,2025,71,10917
+Diuron,Kings,2020,307,17983
+Diuron,Kings,2021,193,13463
+Diuron,Kings,2022,191,5662
+Diuron,Kings,2023,19,7740
+Diuron,Kings,2024,22,10440
+Diuron,Kings,2025,30,16946
+Diuron,Lake,2020,77,13394
+Diuron,Lake,2021,75,10236
+Diuron,Lake,2022,37,1531
+Diuron,Lake,2023,37,2831
+Diuron,Lake,2024,45,1839
+Diuron,Lake,2025,48,1863
+Diuron,Lassen,2020,4,5.1
+Diuron,Lassen,2021,2,3.8
+Diuron,Lassen,2022,1,3.0
+Diuron,Lassen,2023,6,13.9
+Diuron,Lassen,2024,1,15.0
+Diuron,Los Angeles,2020,22,2062
+Diuron,Los Angeles,2021,30,2020
+Diuron,Los Angeles,2022,24,1841
+Diuron,Los Angeles,2023,20,218
+Diuron,Los Angeles,2024,14,518
+Diuron,Los Angeles,2025,32,1753
+Diuron,Madera,2020,98,7889
+Diuron,Madera,2021,40,1226
+Diuron,Madera,2022,19,1536
+Diuron,Madera,2023,43,1698
+Diuron,Madera,2024,46,3044
+Diuron,Madera,2025,24,1783
+Diuron,Marin,2020,2,2.9
+Diuron,Marin,2023,1,1.9
+Diuron,Mariposa,2020,2,1.1
+Diuron,Mariposa,2022,1,0.8
+Diuron,Mendocino,2020,3,314
+Diuron,Mendocino,2021,1,144
+Diuron,Mendocino,2022,1,144
+Diuron,Mendocino,2023,1,2.1
+Diuron,Mendocino,2024,1,2.3
+Diuron,Merced,2020,629,10816
+Diuron,Merced,2021,466,8434
+Diuron,Merced,2022,544,3741
+Diuron,Merced,2023,37,2856
+Diuron,Merced,2024,22,2678
+Diuron,Merced,2025,29,2242
+Diuron,Modoc,2020,1,9.6
+Diuron,Modoc,2021,1,107
+Diuron,Modoc,2022,2,48.0
+Diuron,Modoc,2023,2,81.6
+Diuron,Modoc,2025,1,4.8
+Diuron,Mono,2020,22,1478
+Diuron,Mono,2021,23,1794
+Diuron,Mono,2022,21,1603
+Diuron,Mono,2023,13,826
+Diuron,Mono,2024,30,1322
+Diuron,Mono,2025,2,94.2
+Diuron,Monterey,2020,74,1221
+Diuron,Monterey,2021,34,477
+Diuron,Monterey,2022,42,711
+Diuron,Monterey,2023,20,530
+Diuron,Monterey,2024,4,404
+Diuron,Monterey,2025,15,130
+Diuron,Napa,2020,8,104
+Diuron,Napa,2021,2,24.0
+Diuron,Napa,2022,4,11.0
+Diuron,Napa,2023,3,3.7
+Diuron,Napa,2024,5,69.3
+Diuron,Napa,2025,1,1.6
+Diuron,Nevada,2020,4,10.9
+Diuron,Nevada,2021,2,15.5
+Diuron,Nevada,2022,2,59.2
+Diuron,Nevada,2023,2,20.1
+Diuron,Nevada,2024,2,40.0
+Diuron,Nevada,2025,2,9.6
+Diuron,Orange,2020,8,892
+Diuron,Orange,2021,8,262
+Diuron,Orange,2022,4,54.5
+Diuron,Orange,2023,6,167
+Diuron,Orange,2024,5,167
+Diuron,Orange,2025,5,169
+Diuron,Placer,2020,10,153
+Diuron,Placer,2021,8,198
+Diuron,Placer,2022,20,1408
+Diuron,Placer,2023,10,219
+Diuron,Placer,2024,7,166
+Diuron,Placer,2025,2,159
+Diuron,Plumas,2020,1,0.1
+Diuron,Plumas,2021,2,0.7
+Diuron,Plumas,2022,2,2.8
+Diuron,Plumas,2023,1,1.7
+Diuron,Riverside,2020,55,1262
+Diuron,Riverside,2021,70,1767
+Diuron,Riverside,2022,101,1550
+Diuron,Riverside,2023,39,1380
+Diuron,Riverside,2024,64,1771
+Diuron,Riverside,2025,130,5085
+Diuron,Sacramento,2020,69,5374
+Diuron,Sacramento,2021,45,1230
+Diuron,Sacramento,2022,51,3142
+Diuron,Sacramento,2023,15,510
+Diuron,Sacramento,2024,5,25.1
+Diuron,Sacramento,2025,10,381
+Diuron,San Benito,2020,12,257
+Diuron,San Benito,2021,5,304
+Diuron,San Benito,2022,8,4373
+Diuron,San Benito,2023,13,436
+Diuron,San Benito,2024,6,552
+Diuron,San Benito,2025,19,1004
+Diuron,San Bernardino,2020,48,1769
+Diuron,San Bernardino,2021,25,738
+Diuron,San Bernardino,2022,40,1306
+Diuron,San Bernardino,2023,48,970
+Diuron,San Bernardino,2024,40,1409
+Diuron,San Bernardino,2025,53,2038
+Diuron,San Diego,2020,113,1301
+Diuron,San Diego,2021,106,913
+Diuron,San Diego,2022,89,628
+Diuron,San Diego,2023,63,300
+Diuron,San Diego,2024,76,593
+Diuron,San Diego,2025,57,535
+Diuron,San Francisco,2022,3,24.8
+Diuron,San Francisco,2023,1,0.0
+Diuron,San Francisco,2024,1,12.0
+Diuron,San Francisco,2025,1,10.0
+Diuron,San Joaquin,2020,250,10178
+Diuron,San Joaquin,2021,139,6437
+Diuron,San Joaquin,2022,202,10619
+Diuron,San Joaquin,2023,86,3394
+Diuron,San Joaquin,2024,63,6988
+Diuron,San Joaquin,2025,98,4811
+Diuron,San Luis Obispo,2020,10,114
+Diuron,San Luis Obispo,2021,17,676
+Diuron,San Luis Obispo,2022,14,227
+Diuron,San Luis Obispo,2023,14,208
+Diuron,San Luis Obispo,2024,10,176
+Diuron,San Luis Obispo,2025,7,58.9
+Diuron,San Mateo,2020,7,33.8
+Diuron,San Mateo,2021,3,8.0
+Diuron,San Mateo,2022,5,16.5
+Diuron,San Mateo,2023,4,3.7
+Diuron,San Mateo,2024,15,34.8
+Diuron,San Mateo,2025,2,4.4
+Diuron,Santa Barbara,2020,19,854
+Diuron,Santa Barbara,2021,6,111
+Diuron,Santa Barbara,2022,5,73.2
+Diuron,Santa Barbara,2023,2,11.7
+Diuron,Santa Barbara,2024,4,43.9
+Diuron,Santa Barbara,2025,3,27.2
+Diuron,Santa Clara,2020,14,288
+Diuron,Santa Clara,2021,8,238
+Diuron,Santa Clara,2022,6,267
+Diuron,Santa Clara,2023,8,603
+Diuron,Santa Clara,2024,9,618
+Diuron,Santa Clara,2025,9,461
+Diuron,Santa Cruz,2020,3,12.8
+Diuron,Santa Cruz,2021,6,22.5
+Diuron,Santa Cruz,2024,1,4.0
+Diuron,Santa Cruz,2025,2,10.0
+Diuron,Shasta,2020,10,145
+Diuron,Shasta,2021,6,46.2
+Diuron,Shasta,2022,1,1.2
+Diuron,Shasta,2023,4,13.7
+Diuron,Shasta,2024,2,2.0
+Diuron,Shasta,2025,5,20.1
+Diuron,Sierra,2023,1,27.0
+Diuron,Siskiyou,2020,6,212
+Diuron,Siskiyou,2021,12,276
+Diuron,Siskiyou,2022,5,130
+Diuron,Siskiyou,2023,2,11.4
+Diuron,Siskiyou,2024,3,24.1
+Diuron,Siskiyou,2025,3,36.4
+Diuron,Solano,2020,5,113
+Diuron,Solano,2021,4,128
+Diuron,Solano,2022,8,146
+Diuron,Solano,2023,3,6.9
+Diuron,Solano,2024,2,40.0
+Diuron,Sonoma,2020,2,4.7
+Diuron,Sonoma,2021,6,1.0
+Diuron,Sonoma,2022,7,1.6
+Diuron,Sonoma,2023,2,2.3
+Diuron,Sonoma,2024,7,2.7
+Diuron,Sonoma,2025,8,6.5
+Diuron,Stanislaus,2020,72,3810
+Diuron,Stanislaus,2021,36,1103
+Diuron,Stanislaus,2022,53,2214
+Diuron,Stanislaus,2023,56,1382
+Diuron,Stanislaus,2024,32,1208
+Diuron,Stanislaus,2025,12,641
+Diuron,Sutter,2020,25,1110
+Diuron,Sutter,2021,4,30.8
+Diuron,Sutter,2022,10,352
+Diuron,Sutter,2023,5,58.2
+Diuron,Sutter,2024,1,3.2
+Diuron,Sutter,2025,2,22.4
+Diuron,Tehama,2020,38,3111
+Diuron,Tehama,2021,85,3087
+Diuron,Tehama,2022,64,2118
+Diuron,Tehama,2023,58,1268
+Diuron,Tehama,2024,3,153
+Diuron,Tehama,2025,24,830
+Diuron,Trinity,2020,2,0.4
+Diuron,Trinity,2021,2,0.2
+Diuron,Trinity,2022,1,2.1
+Diuron,Trinity,2023,1,1.4
+Diuron,Tulare,2020,358,20574
+Diuron,Tulare,2021,177,10606
+Diuron,Tulare,2022,176,7860
+Diuron,Tulare,2023,66,1797
+Diuron,Tulare,2024,38,1466
+Diuron,Tulare,2025,109,3934
+Diuron,Tuolumne,2020,16,378
+Diuron,Tuolumne,2021,6,50.1
+Diuron,Tuolumne,2022,13,411
+Diuron,Tuolumne,2023,11,164
+Diuron,Tuolumne,2024,12,211
+Diuron,Tuolumne,2025,6,107
+Diuron,Ventura,2020,23,412
+Diuron,Ventura,2021,33,1825
+Diuron,Ventura,2022,17,276
+Diuron,Ventura,2023,5,148
+Diuron,Ventura,2024,19,323
+Diuron,Ventura,2025,33,2514
+Diuron,Yolo,2020,36,1670
+Diuron,Yolo,2021,29,1122
+Diuron,Yolo,2022,27,1449
+Diuron,Yolo,2023,3,5.1
+Diuron,Yolo,2024,4,10.4
+Diuron,Yolo,2025,8,67.3
+Diuron,Yuba,2020,11,352
+Diuron,Yuba,2021,8,86.1
+Diuron,Yuba,2022,6,191
+Diuron,Yuba,2023,6,82.2
+Diuron,Yuba,2024,1,1.6
+Diuron,Yuba,2025,2,66.9

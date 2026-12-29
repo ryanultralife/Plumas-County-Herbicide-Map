@@ -1,0 +1,300 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Rimsulfuron,Alameda,2020,51,20.5
+Rimsulfuron,Alameda,2021,225,49.2
+Rimsulfuron,Alameda,2022,42,11.2
+Rimsulfuron,Alameda,2023,33,4.3
+Rimsulfuron,Amador,2020,59,15.9
+Rimsulfuron,Amador,2021,62,24.8
+Rimsulfuron,Amador,2022,96,29.3
+Rimsulfuron,Amador,2023,147,39.5
+Rimsulfuron,Amador,2024,117,61.8
+Rimsulfuron,Amador,2025,113,39.7
+Rimsulfuron,Butte,2020,506,548
+Rimsulfuron,Butte,2021,459,539
+Rimsulfuron,Butte,2022,505,640
+Rimsulfuron,Butte,2023,562,614
+Rimsulfuron,Butte,2024,585,722
+Rimsulfuron,Butte,2025,704,880
+Rimsulfuron,Calaveras,2020,5,0.9
+Rimsulfuron,Calaveras,2021,6,1.7
+Rimsulfuron,Calaveras,2022,26,27.8
+Rimsulfuron,Calaveras,2023,74,103
+Rimsulfuron,Calaveras,2024,58,445
+Rimsulfuron,Calaveras,2025,60,146
+Rimsulfuron,Colusa,2020,453,829
+Rimsulfuron,Colusa,2021,458,826
+Rimsulfuron,Colusa,2022,510,827
+Rimsulfuron,Colusa,2023,478,754
+Rimsulfuron,Colusa,2024,544,1032
+Rimsulfuron,Colusa,2025,459,853
+Rimsulfuron,Contra Costa,2020,69,31.4
+Rimsulfuron,Contra Costa,2021,47,25.7
+Rimsulfuron,Contra Costa,2022,60,39.9
+Rimsulfuron,Contra Costa,2023,83,94.5
+Rimsulfuron,Contra Costa,2024,99,67.1
+Rimsulfuron,Contra Costa,2025,102,77.6
+Rimsulfuron,El Dorado,2020,85,24.0
+Rimsulfuron,El Dorado,2021,80,36.1
+Rimsulfuron,El Dorado,2022,24,15.7
+Rimsulfuron,El Dorado,2023,74,13.2
+Rimsulfuron,El Dorado,2024,83,13.5
+Rimsulfuron,El Dorado,2025,46,8.0
+Rimsulfuron,Fresno,2020,4830,7102
+Rimsulfuron,Fresno,2021,5117,7270
+Rimsulfuron,Fresno,2022,4152,6156
+Rimsulfuron,Fresno,2023,5182,7733
+Rimsulfuron,Fresno,2024,4937,7478
+Rimsulfuron,Fresno,2025,5211,7046
+Rimsulfuron,Glenn,2020,304,661
+Rimsulfuron,Glenn,2021,250,323
+Rimsulfuron,Glenn,2022,266,387
+Rimsulfuron,Glenn,2023,381,565
+Rimsulfuron,Glenn,2024,552,652
+Rimsulfuron,Glenn,2025,561,1202
+Rimsulfuron,Humboldt,2020,1,0.0
+Rimsulfuron,Humboldt,2021,1,1.5
+Rimsulfuron,Humboldt,2022,1,0.3
+Rimsulfuron,Humboldt,2023,1,0.1
+Rimsulfuron,Humboldt,2024,2,0.2
+Rimsulfuron,Humboldt,2025,1,0.1
+Rimsulfuron,Imperial,2020,1,0.5
+Rimsulfuron,Imperial,2021,13,13.9
+Rimsulfuron,Imperial,2022,12,15.1
+Rimsulfuron,Imperial,2023,19,21.4
+Rimsulfuron,Imperial,2024,17,18.3
+Rimsulfuron,Imperial,2025,15,11.4
+Rimsulfuron,Kern,2020,3151,8237
+Rimsulfuron,Kern,2021,2991,6885
+Rimsulfuron,Kern,2022,3397,7882
+Rimsulfuron,Kern,2023,3388,7332
+Rimsulfuron,Kern,2024,3648,8574
+Rimsulfuron,Kern,2025,3771,8649
+Rimsulfuron,Kings,2020,910,1416
+Rimsulfuron,Kings,2021,809,1177
+Rimsulfuron,Kings,2022,834,1511
+Rimsulfuron,Kings,2023,614,993
+Rimsulfuron,Kings,2024,743,1508
+Rimsulfuron,Kings,2025,814,1601
+Rimsulfuron,Lake,2020,129,62.2
+Rimsulfuron,Lake,2021,116,70.0
+Rimsulfuron,Lake,2022,117,44.4
+Rimsulfuron,Lake,2023,113,43.3
+Rimsulfuron,Lake,2024,132,72.0
+Rimsulfuron,Lake,2025,142,77.7
+Rimsulfuron,Lassen,2020,2,7.4
+Rimsulfuron,Lassen,2022,1,0.0
+Rimsulfuron,Los Angeles,2020,18,25.7
+Rimsulfuron,Los Angeles,2021,11,18.9
+Rimsulfuron,Los Angeles,2022,7,38.4
+Rimsulfuron,Los Angeles,2023,15,67.7
+Rimsulfuron,Los Angeles,2024,8,8.5
+Rimsulfuron,Los Angeles,2025,4,4.8
+Rimsulfuron,Madera,2020,1448,3201
+Rimsulfuron,Madera,2021,1290,2761
+Rimsulfuron,Madera,2022,1367,3470
+Rimsulfuron,Madera,2023,1333,2835
+Rimsulfuron,Madera,2024,1437,3316
+Rimsulfuron,Madera,2025,1504,3037
+Rimsulfuron,Marin,2020,11,4.5
+Rimsulfuron,Marin,2021,1,0.4
+Rimsulfuron,Marin,2022,1,2.5
+Rimsulfuron,Marin,2023,1,0.5
+Rimsulfuron,Marin,2024,1,0.0
+Rimsulfuron,Marin,2025,3,0.3
+Rimsulfuron,Mariposa,2020,4,0.5
+Rimsulfuron,Mariposa,2021,1,0.0
+Rimsulfuron,Mariposa,2022,2,2.1
+Rimsulfuron,Mariposa,2023,8,8.9
+Rimsulfuron,Mariposa,2024,8,27.8
+Rimsulfuron,Mariposa,2025,11,10.4
+Rimsulfuron,Mendocino,2020,162,58.4
+Rimsulfuron,Mendocino,2021,93,49.8
+Rimsulfuron,Mendocino,2022,102,50.0
+Rimsulfuron,Mendocino,2023,104,93.2
+Rimsulfuron,Mendocino,2024,144,86.9
+Rimsulfuron,Mendocino,2025,114,55.0
+Rimsulfuron,Merced,2020,1247,2242
+Rimsulfuron,Merced,2021,1108,1663
+Rimsulfuron,Merced,2022,1156,2276
+Rimsulfuron,Merced,2023,1009,1787
+Rimsulfuron,Merced,2024,1247,2281
+Rimsulfuron,Merced,2025,1291,2642
+Rimsulfuron,Modoc,2020,64,80.3
+Rimsulfuron,Modoc,2021,61,76.3
+Rimsulfuron,Modoc,2022,51,56.4
+Rimsulfuron,Modoc,2023,87,108
+Rimsulfuron,Modoc,2024,64,82.5
+Rimsulfuron,Modoc,2025,78,87.0
+Rimsulfuron,Monterey,2020,316,223
+Rimsulfuron,Monterey,2021,325,305
+Rimsulfuron,Monterey,2022,255,313
+Rimsulfuron,Monterey,2023,330,332
+Rimsulfuron,Monterey,2024,509,466
+Rimsulfuron,Monterey,2025,211,295
+Rimsulfuron,Napa,2020,864,120
+Rimsulfuron,Napa,2021,356,85.4
+Rimsulfuron,Napa,2022,221,65.0
+Rimsulfuron,Napa,2023,221,78.7
+Rimsulfuron,Napa,2024,142,32.5
+Rimsulfuron,Napa,2025,240,112
+Rimsulfuron,Nevada,2020,1,0.0
+Rimsulfuron,Nevada,2021,1,0.1
+Rimsulfuron,Nevada,2022,3,0.4
+Rimsulfuron,Nevada,2023,6,10.4
+Rimsulfuron,Nevada,2024,6,10.4
+Rimsulfuron,Nevada,2025,2,5.1
+Rimsulfuron,Orange,2023,2,1.8
+Rimsulfuron,Orange,2024,1,1.8
+Rimsulfuron,Orange,2025,2,1.8
+Rimsulfuron,Placer,2020,38,58.3
+Rimsulfuron,Placer,2021,57,58.6
+Rimsulfuron,Placer,2022,54,68.8
+Rimsulfuron,Placer,2023,50,50.5
+Rimsulfuron,Placer,2024,46,77.1
+Rimsulfuron,Placer,2025,37,70.4
+Rimsulfuron,Plumas,2020,3,0.8
+Rimsulfuron,Plumas,2022,1,0.1
+Rimsulfuron,Plumas,2024,2,0.1
+Rimsulfuron,Riverside,2020,160,238
+Rimsulfuron,Riverside,2021,186,202
+Rimsulfuron,Riverside,2022,122,170
+Rimsulfuron,Riverside,2023,151,284
+Rimsulfuron,Riverside,2024,97,181
+Rimsulfuron,Riverside,2025,125,158
+Rimsulfuron,Sacramento,2020,328,342
+Rimsulfuron,Sacramento,2021,637,544
+Rimsulfuron,Sacramento,2022,630,435
+Rimsulfuron,Sacramento,2023,636,676
+Rimsulfuron,Sacramento,2024,464,579
+Rimsulfuron,Sacramento,2025,559,652
+Rimsulfuron,San Benito,2020,28,14.4
+Rimsulfuron,San Benito,2021,48,28.4
+Rimsulfuron,San Benito,2022,55,26.0
+Rimsulfuron,San Benito,2023,70,33.8
+Rimsulfuron,San Benito,2024,51,25.4
+Rimsulfuron,San Benito,2025,45,35.3
+Rimsulfuron,San Bernardino,2020,1,0.8
+Rimsulfuron,San Bernardino,2021,9,3.1
+Rimsulfuron,San Bernardino,2022,15,35.1
+Rimsulfuron,San Bernardino,2023,12,24.7
+Rimsulfuron,San Bernardino,2024,25,13.8
+Rimsulfuron,San Bernardino,2025,17,10.8
+Rimsulfuron,San Diego,2020,5,5.0
+Rimsulfuron,San Diego,2021,2,1.7
+Rimsulfuron,San Diego,2022,3,3.3
+Rimsulfuron,San Diego,2023,3,2.4
+Rimsulfuron,San Diego,2024,3,1.6
+Rimsulfuron,San Diego,2025,6,3.5
+Rimsulfuron,San Francisco,2020,1,0.0
+Rimsulfuron,San Francisco,2022,1,0.0
+Rimsulfuron,San Francisco,2024,1,0.0
+Rimsulfuron,San Joaquin,2020,2203,1831
+Rimsulfuron,San Joaquin,2021,2519,2304
+Rimsulfuron,San Joaquin,2022,2116,2615
+Rimsulfuron,San Joaquin,2023,2215,2278
+Rimsulfuron,San Joaquin,2024,1954,1963
+Rimsulfuron,San Joaquin,2025,2389,2299
+Rimsulfuron,San Luis Obispo,2020,165,163
+Rimsulfuron,San Luis Obispo,2021,311,393
+Rimsulfuron,San Luis Obispo,2022,131,167
+Rimsulfuron,San Luis Obispo,2023,242,210
+Rimsulfuron,San Luis Obispo,2024,233,215
+Rimsulfuron,San Luis Obispo,2025,215,183
+Rimsulfuron,San Mateo,2020,1,0.0
+Rimsulfuron,San Mateo,2022,2,0.0
+Rimsulfuron,San Mateo,2023,3,0.3
+Rimsulfuron,San Mateo,2024,1,0.0
+Rimsulfuron,San Mateo,2025,2,0.8
+Rimsulfuron,Santa Barbara,2020,184,126
+Rimsulfuron,Santa Barbara,2021,89,75.7
+Rimsulfuron,Santa Barbara,2022,35,55.7
+Rimsulfuron,Santa Barbara,2023,35,43.5
+Rimsulfuron,Santa Barbara,2024,38,100
+Rimsulfuron,Santa Barbara,2025,43,86.7
+Rimsulfuron,Santa Clara,2020,37,51.9
+Rimsulfuron,Santa Clara,2021,46,34.5
+Rimsulfuron,Santa Clara,2022,73,75.0
+Rimsulfuron,Santa Clara,2023,45,29.5
+Rimsulfuron,Santa Clara,2024,60,23.7
+Rimsulfuron,Santa Clara,2025,53,25.1
+Rimsulfuron,Santa Cruz,2020,1,0.9
+Rimsulfuron,Santa Cruz,2021,2,0.3
+Rimsulfuron,Santa Cruz,2022,3,1.2
+Rimsulfuron,Santa Cruz,2024,2,1.2
+Rimsulfuron,Santa Cruz,2025,2,0.1
+Rimsulfuron,Shasta,2020,48,35.2
+Rimsulfuron,Shasta,2021,24,17.4
+Rimsulfuron,Shasta,2022,24,24.1
+Rimsulfuron,Shasta,2023,25,15.4
+Rimsulfuron,Shasta,2024,15,14.5
+Rimsulfuron,Shasta,2025,22,24.7
+Rimsulfuron,Sierra,2022,1,0.0
+Rimsulfuron,Sierra,2023,1,0.0
+Rimsulfuron,Sierra,2024,2,0.1
+Rimsulfuron,Siskiyou,2020,67,60.5
+Rimsulfuron,Siskiyou,2021,54,62.4
+Rimsulfuron,Siskiyou,2022,51,58.2
+Rimsulfuron,Siskiyou,2023,66,63.7
+Rimsulfuron,Siskiyou,2024,60,62.5
+Rimsulfuron,Siskiyou,2025,62,64.2
+Rimsulfuron,Solano,2020,323,483
+Rimsulfuron,Solano,2021,278,476
+Rimsulfuron,Solano,2022,332,525
+Rimsulfuron,Solano,2023,455,619
+Rimsulfuron,Solano,2024,431,857
+Rimsulfuron,Solano,2025,452,711
+Rimsulfuron,Sonoma,2020,1083,192
+Rimsulfuron,Sonoma,2021,288,107
+Rimsulfuron,Sonoma,2022,245,82.6
+Rimsulfuron,Sonoma,2023,404,167
+Rimsulfuron,Sonoma,2024,156,66.4
+Rimsulfuron,Sonoma,2025,305,138
+Rimsulfuron,Stanislaus,2020,1338,2210
+Rimsulfuron,Stanislaus,2021,1388,1828
+Rimsulfuron,Stanislaus,2022,1295,2526
+Rimsulfuron,Stanislaus,2023,1507,2488
+Rimsulfuron,Stanislaus,2024,1532,2544
+Rimsulfuron,Stanislaus,2025,1815,2927
+Rimsulfuron,Sutter,2020,751,768
+Rimsulfuron,Sutter,2021,711,644
+Rimsulfuron,Sutter,2022,549,634
+Rimsulfuron,Sutter,2023,681,661
+Rimsulfuron,Sutter,2024,434,494
+Rimsulfuron,Sutter,2025,759,791
+Rimsulfuron,Tehama,2020,357,341
+Rimsulfuron,Tehama,2021,304,351
+Rimsulfuron,Tehama,2022,425,468
+Rimsulfuron,Tehama,2023,451,498
+Rimsulfuron,Tehama,2024,1164,861
+Rimsulfuron,Tehama,2025,492,684
+Rimsulfuron,Trinity,2022,1,0.0
+Rimsulfuron,Tulare,2020,5107,5492
+Rimsulfuron,Tulare,2021,5499,6378
+Rimsulfuron,Tulare,2022,5859,6263
+Rimsulfuron,Tulare,2023,5453,6271
+Rimsulfuron,Tulare,2024,5533,5781
+Rimsulfuron,Tulare,2025,6485,6789
+Rimsulfuron,Tuolumne,2020,1,0.1
+Rimsulfuron,Tuolumne,2021,3,0.3
+Rimsulfuron,Tuolumne,2022,3,16.9
+Rimsulfuron,Tuolumne,2023,13,77.2
+Rimsulfuron,Tuolumne,2024,25,362
+Rimsulfuron,Tuolumne,2025,36,214
+Rimsulfuron,Ventura,2020,39,29.3
+Rimsulfuron,Ventura,2021,45,33.4
+Rimsulfuron,Ventura,2022,65,43.9
+Rimsulfuron,Ventura,2023,54,49.8
+Rimsulfuron,Ventura,2024,37,65.0
+Rimsulfuron,Ventura,2025,119,123
+Rimsulfuron,Yolo,2020,662,1098
+Rimsulfuron,Yolo,2021,738,1154
+Rimsulfuron,Yolo,2022,802,962
+Rimsulfuron,Yolo,2023,776,956
+Rimsulfuron,Yolo,2024,752,1066
+Rimsulfuron,Yolo,2025,849,1354
+Rimsulfuron,Yuba,2020,268,295
+Rimsulfuron,Yuba,2021,132,182
+Rimsulfuron,Yuba,2022,250,188
+Rimsulfuron,Yuba,2023,190,190
+Rimsulfuron,Yuba,2024,257,272
+Rimsulfuron,Yuba,2025,255,306

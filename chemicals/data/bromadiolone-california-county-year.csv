@@ -1,0 +1,318 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Bromadiolone,Alameda,2020,855,0.8
+Bromadiolone,Alameda,2021,180,0.1
+Bromadiolone,Alameda,2022,156,0.1
+Bromadiolone,Alameda,2023,134,0.1
+Bromadiolone,Alpine,2020,42,0.0
+Bromadiolone,Alpine,2021,4,0.0
+Bromadiolone,Alpine,2022,1,0.0
+Bromadiolone,Amador,2020,147,0.0
+Bromadiolone,Amador,2021,12,0.0
+Bromadiolone,Amador,2022,12,0.0
+Bromadiolone,Amador,2023,2,0.0
+Bromadiolone,Butte,2020,402,0.3
+Bromadiolone,Butte,2021,125,0.0
+Bromadiolone,Butte,2022,119,0.0
+Bromadiolone,Butte,2023,96,0.0
+Bromadiolone,Butte,2024,76,0.0
+Bromadiolone,Butte,2025,51,0.0
+Bromadiolone,Calaveras,2020,171,0.1
+Bromadiolone,Calaveras,2021,33,0.0
+Bromadiolone,Calaveras,2022,17,0.0
+Bromadiolone,Calaveras,2023,7,0.0
+Bromadiolone,Calaveras,2024,6,0.0
+Bromadiolone,Calaveras,2025,2,0.0
+Bromadiolone,Colusa,2020,109,0.1
+Bromadiolone,Colusa,2021,39,0.0
+Bromadiolone,Colusa,2022,30,0.0
+Bromadiolone,Colusa,2023,40,0.0
+Bromadiolone,Colusa,2024,38,0.0
+Bromadiolone,Colusa,2025,17,0.0
+Bromadiolone,Contra Costa,2020,891,0.6
+Bromadiolone,Contra Costa,2021,122,0.0
+Bromadiolone,Contra Costa,2022,69,0.0
+Bromadiolone,Contra Costa,2023,54,0.0
+Bromadiolone,Contra Costa,2024,70,0.0
+Bromadiolone,Contra Costa,2025,54,0.0
+Bromadiolone,Del Norte,2020,35,0.1
+Bromadiolone,Del Norte,2021,1,0.0
+Bromadiolone,Del Norte,2023,1,0.0
+Bromadiolone,El Dorado,2020,476,0.2
+Bromadiolone,El Dorado,2021,40,0.0
+Bromadiolone,El Dorado,2022,43,0.0
+Bromadiolone,El Dorado,2023,29,0.0
+Bromadiolone,El Dorado,2024,23,0.0
+Bromadiolone,El Dorado,2025,29,0.0
+Bromadiolone,Fresno,2020,784,0.8
+Bromadiolone,Fresno,2021,363,0.4
+Bromadiolone,Fresno,2022,320,0.4
+Bromadiolone,Fresno,2023,286,0.3
+Bromadiolone,Fresno,2024,213,0.3
+Bromadiolone,Fresno,2025,169,0.2
+Bromadiolone,Glenn,2020,154,0.1
+Bromadiolone,Glenn,2021,57,0.0
+Bromadiolone,Glenn,2022,47,0.0
+Bromadiolone,Glenn,2023,43,0.0
+Bromadiolone,Glenn,2024,26,0.0
+Bromadiolone,Glenn,2025,11,0.0
+Bromadiolone,Humboldt,2020,77,0.5
+Bromadiolone,Humboldt,2021,13,0.0
+Bromadiolone,Humboldt,2022,1,0.0
+Bromadiolone,Humboldt,2023,3,0.0
+Bromadiolone,Humboldt,2024,1,0.0
+Bromadiolone,Imperial,2020,65,0.0
+Bromadiolone,Imperial,2021,12,0.0
+Bromadiolone,Imperial,2022,1,0.0
+Bromadiolone,Imperial,2024,11,0.0
+Bromadiolone,Inyo,2020,6,0.0
+Bromadiolone,Inyo,2021,1,0.0
+Bromadiolone,Inyo,2022,3,0.0
+Bromadiolone,Inyo,2023,6,0.0
+Bromadiolone,Kern,2020,350,9.6
+Bromadiolone,Kern,2021,113,0.1
+Bromadiolone,Kern,2022,119,0.1
+Bromadiolone,Kern,2023,121,0.3
+Bromadiolone,Kern,2024,100,0.6
+Bromadiolone,Kern,2025,104,0.1
+Bromadiolone,Kings,2020,184,0.1
+Bromadiolone,Kings,2021,96,0.0
+Bromadiolone,Kings,2022,69,0.1
+Bromadiolone,Kings,2023,72,0.0
+Bromadiolone,Kings,2024,38,0.0
+Bromadiolone,Kings,2025,38,0.0
+Bromadiolone,Lake,2020,104,0.1
+Bromadiolone,Lake,2021,10,0.0
+Bromadiolone,Lake,2022,8,0.0
+Bromadiolone,Lake,2023,11,0.0
+Bromadiolone,Lake,2024,2,0.0
+Bromadiolone,Lake,2025,3,0.0
+Bromadiolone,Lassen,2020,41,0.0
+Bromadiolone,Lassen,2021,6,0.0
+Bromadiolone,Lassen,2022,6,0.0
+Bromadiolone,Lassen,2023,3,0.0
+Bromadiolone,Lassen,2024,5,0.0
+Bromadiolone,Lassen,2025,7,0.0
+Bromadiolone,Los Angeles,2020,3722,6.6
+Bromadiolone,Los Angeles,2021,991,0.6
+Bromadiolone,Los Angeles,2022,749,0.6
+Bromadiolone,Los Angeles,2023,562,0.5
+Bromadiolone,Los Angeles,2024,522,0.5
+Bromadiolone,Los Angeles,2025,358,0.2
+Bromadiolone,Madera,2020,362,0.1
+Bromadiolone,Madera,2021,137,0.0
+Bromadiolone,Madera,2022,151,0.0
+Bromadiolone,Madera,2023,135,0.1
+Bromadiolone,Madera,2024,118,0.0
+Bromadiolone,Madera,2025,67,0.0
+Bromadiolone,Marin,2020,345,0.2
+Bromadiolone,Marin,2021,45,0.0
+Bromadiolone,Marin,2022,36,0.0
+Bromadiolone,Marin,2023,37,0.0
+Bromadiolone,Marin,2024,31,0.0
+Bromadiolone,Marin,2025,36,0.0
+Bromadiolone,Mariposa,2020,107,0.1
+Bromadiolone,Mariposa,2021,4,0.0
+Bromadiolone,Mariposa,2023,3,0.0
+Bromadiolone,Mariposa,2025,1,0.0
+Bromadiolone,Mendocino,2020,124,0.0
+Bromadiolone,Mendocino,2021,13,0.0
+Bromadiolone,Mendocino,2022,13,0.0
+Bromadiolone,Mendocino,2023,11,0.0
+Bromadiolone,Mendocino,2024,1,0.0
+Bromadiolone,Mendocino,2025,3,0.0
+Bromadiolone,Merced,2020,376,0.3
+Bromadiolone,Merced,2021,175,0.2
+Bromadiolone,Merced,2022,148,0.2
+Bromadiolone,Merced,2023,127,0.1
+Bromadiolone,Merced,2024,134,0.1
+Bromadiolone,Merced,2025,96,0.1
+Bromadiolone,Modoc,2020,25,0.0
+Bromadiolone,Modoc,2021,12,0.0
+Bromadiolone,Modoc,2022,1,0.0
+Bromadiolone,Modoc,2024,2,0.0
+Bromadiolone,Mono,2020,17,0.0
+Bromadiolone,Mono,2021,1,0.0
+Bromadiolone,Mono,2022,3,0.0
+Bromadiolone,Mono,2023,6,0.0
+Bromadiolone,Monterey,2020,290,0.7
+Bromadiolone,Monterey,2021,75,0.1
+Bromadiolone,Monterey,2022,75,0.1
+Bromadiolone,Monterey,2023,46,0.0
+Bromadiolone,Monterey,2024,39,0.1
+Bromadiolone,Monterey,2025,30,0.0
+Bromadiolone,Napa,2020,336,0.3
+Bromadiolone,Napa,2021,42,0.0
+Bromadiolone,Napa,2022,37,0.0
+Bromadiolone,Napa,2023,30,0.0
+Bromadiolone,Napa,2024,21,0.0
+Bromadiolone,Napa,2025,5,0.0
+Bromadiolone,Nevada,2020,136,0.0
+Bromadiolone,Nevada,2021,24,0.0
+Bromadiolone,Nevada,2022,13,0.0
+Bromadiolone,Nevada,2023,6,0.0
+Bromadiolone,Nevada,2024,7,0.0
+Bromadiolone,Nevada,2025,13,0.0
+Bromadiolone,Orange,2020,2171,7.0
+Bromadiolone,Orange,2021,442,0.5
+Bromadiolone,Orange,2022,334,0.6
+Bromadiolone,Orange,2023,310,0.3
+Bromadiolone,Orange,2024,231,0.2
+Bromadiolone,Orange,2025,200,0.1
+Bromadiolone,Placer,2020,618,0.2
+Bromadiolone,Placer,2021,39,0.0
+Bromadiolone,Placer,2022,41,0.0
+Bromadiolone,Placer,2023,40,0.0
+Bromadiolone,Placer,2024,59,0.0
+Bromadiolone,Placer,2025,45,0.0
+Bromadiolone,Plumas,2020,31,0.0
+Bromadiolone,Plumas,2021,4,0.0
+Bromadiolone,Plumas,2022,11,0.0
+Bromadiolone,Plumas,2023,13,0.0
+Bromadiolone,Plumas,2024,10,0.0
+Bromadiolone,Riverside,2020,2366,3.0
+Bromadiolone,Riverside,2021,485,0.3
+Bromadiolone,Riverside,2022,323,0.2
+Bromadiolone,Riverside,2023,253,0.1
+Bromadiolone,Riverside,2024,247,0.2
+Bromadiolone,Riverside,2025,197,0.2
+Bromadiolone,Sacramento,2020,1057,1.1
+Bromadiolone,Sacramento,2021,123,0.1
+Bromadiolone,Sacramento,2022,105,0.0
+Bromadiolone,Sacramento,2023,87,0.0
+Bromadiolone,Sacramento,2024,93,0.0
+Bromadiolone,Sacramento,2025,90,0.0
+Bromadiolone,San Benito,2020,153,0.1
+Bromadiolone,San Benito,2021,68,0.0
+Bromadiolone,San Benito,2022,71,0.0
+Bromadiolone,San Benito,2023,54,0.0
+Bromadiolone,San Benito,2024,23,0.0
+Bromadiolone,San Benito,2025,18,0.0
+Bromadiolone,San Bernardino,2020,1507,1.1
+Bromadiolone,San Bernardino,2021,367,0.1
+Bromadiolone,San Bernardino,2022,227,0.1
+Bromadiolone,San Bernardino,2023,172,0.1
+Bromadiolone,San Bernardino,2024,173,0.0
+Bromadiolone,San Bernardino,2025,128,0.1
+Bromadiolone,San Diego,2020,1910,10.1
+Bromadiolone,San Diego,2021,424,0.3
+Bromadiolone,San Diego,2022,251,0.3
+Bromadiolone,San Diego,2023,197,0.3
+Bromadiolone,San Diego,2024,155,0.2
+Bromadiolone,San Diego,2025,87,0.1
+Bromadiolone,San Francisco,2020,268,0.2
+Bromadiolone,San Francisco,2021,26,0.0
+Bromadiolone,San Francisco,2022,12,0.0
+Bromadiolone,San Francisco,2023,38,0.0
+Bromadiolone,San Francisco,2024,20,0.0
+Bromadiolone,San Francisco,2025,1,0.0
+Bromadiolone,San Joaquin,2020,566,0.6
+Bromadiolone,San Joaquin,2021,136,0.1
+Bromadiolone,San Joaquin,2022,112,0.1
+Bromadiolone,San Joaquin,2023,113,0.1
+Bromadiolone,San Joaquin,2024,102,0.1
+Bromadiolone,San Joaquin,2025,68,0.1
+Bromadiolone,San Luis Obispo,2020,347,1.3
+Bromadiolone,San Luis Obispo,2021,86,0.0
+Bromadiolone,San Luis Obispo,2022,68,0.0
+Bromadiolone,San Luis Obispo,2023,17,0.0
+Bromadiolone,San Luis Obispo,2024,21,0.0
+Bromadiolone,San Luis Obispo,2025,20,0.0
+Bromadiolone,San Mateo,2020,583,0.7
+Bromadiolone,San Mateo,2021,76,0.0
+Bromadiolone,San Mateo,2022,45,0.0
+Bromadiolone,San Mateo,2023,57,0.0
+Bromadiolone,San Mateo,2024,42,0.0
+Bromadiolone,San Mateo,2025,41,0.0
+Bromadiolone,Santa Barbara,2020,508,1.7
+Bromadiolone,Santa Barbara,2021,46,0.0
+Bromadiolone,Santa Barbara,2022,52,0.0
+Bromadiolone,Santa Barbara,2023,37,0.0
+Bromadiolone,Santa Barbara,2024,40,0.1
+Bromadiolone,Santa Barbara,2025,44,0.1
+Bromadiolone,Santa Clara,2020,823,1.5
+Bromadiolone,Santa Clara,2021,160,0.1
+Bromadiolone,Santa Clara,2022,126,0.0
+Bromadiolone,Santa Clara,2023,117,0.0
+Bromadiolone,Santa Clara,2024,95,0.0
+Bromadiolone,Santa Clara,2025,66,0.0
+Bromadiolone,Santa Cruz,2020,271,0.3
+Bromadiolone,Santa Cruz,2021,22,0.0
+Bromadiolone,Santa Cruz,2022,14,0.0
+Bromadiolone,Santa Cruz,2023,15,0.0
+Bromadiolone,Santa Cruz,2024,15,0.0
+Bromadiolone,Santa Cruz,2025,19,0.0
+Bromadiolone,Shasta,2020,177,0.1
+Bromadiolone,Shasta,2021,12,0.0
+Bromadiolone,Shasta,2022,7,0.0
+Bromadiolone,Shasta,2023,11,0.0
+Bromadiolone,Shasta,2024,9,0.0
+Bromadiolone,Shasta,2025,1,0.0
+Bromadiolone,Sierra,2020,33,0.0
+Bromadiolone,Sierra,2025,1,0.0
+Bromadiolone,Siskiyou,2020,93,0.0
+Bromadiolone,Siskiyou,2021,30,0.0
+Bromadiolone,Siskiyou,2022,16,0.0
+Bromadiolone,Siskiyou,2023,14,0.0
+Bromadiolone,Siskiyou,2024,15,0.0
+Bromadiolone,Siskiyou,2025,12,0.0
+Bromadiolone,Solano,2020,643,0.4
+Bromadiolone,Solano,2021,76,0.0
+Bromadiolone,Solano,2022,61,0.0
+Bromadiolone,Solano,2023,42,0.0
+Bromadiolone,Solano,2024,51,0.0
+Bromadiolone,Solano,2025,34,0.0
+Bromadiolone,Sonoma,2020,519,0.4
+Bromadiolone,Sonoma,2021,157,0.1
+Bromadiolone,Sonoma,2022,205,0.1
+Bromadiolone,Sonoma,2023,132,0.1
+Bromadiolone,Sonoma,2024,150,0.1
+Bromadiolone,Sonoma,2025,48,0.0
+Bromadiolone,Stanislaus,2020,515,0.6
+Bromadiolone,Stanislaus,2021,205,0.3
+Bromadiolone,Stanislaus,2022,161,0.3
+Bromadiolone,Stanislaus,2023,135,0.2
+Bromadiolone,Stanislaus,2024,140,0.2
+Bromadiolone,Stanislaus,2025,5,0.0
+Bromadiolone,Sutter,2020,319,0.1
+Bromadiolone,Sutter,2021,48,0.0
+Bromadiolone,Sutter,2022,76,0.0
+Bromadiolone,Sutter,2023,84,0.0
+Bromadiolone,Sutter,2024,61,0.0
+Bromadiolone,Sutter,2025,31,0.0
+Bromadiolone,Tehama,2020,173,0.0
+Bromadiolone,Tehama,2021,44,0.0
+Bromadiolone,Tehama,2022,29,0.0
+Bromadiolone,Tehama,2023,26,0.0
+Bromadiolone,Tehama,2024,18,0.0
+Bromadiolone,Tehama,2025,13,0.0
+Bromadiolone,Trinity,2020,22,0.0
+Bromadiolone,Tulare,2020,422,0.2
+Bromadiolone,Tulare,2021,214,0.1
+Bromadiolone,Tulare,2022,154,0.1
+Bromadiolone,Tulare,2023,152,0.1
+Bromadiolone,Tulare,2024,114,0.0
+Bromadiolone,Tulare,2025,63,0.0
+Bromadiolone,Tuolumne,2020,155,0.1
+Bromadiolone,Tuolumne,2021,33,0.0
+Bromadiolone,Tuolumne,2022,37,0.0
+Bromadiolone,Tuolumne,2023,6,0.0
+Bromadiolone,Tuolumne,2024,8,0.0
+Bromadiolone,Tuolumne,2025,1,0.0
+Bromadiolone,Ventura,2020,825,1.1
+Bromadiolone,Ventura,2021,122,0.0
+Bromadiolone,Ventura,2022,81,0.0
+Bromadiolone,Ventura,2023,47,0.0
+Bromadiolone,Ventura,2024,38,0.0
+Bromadiolone,Ventura,2025,16,0.0
+Bromadiolone,Yolo,2020,529,0.3
+Bromadiolone,Yolo,2021,59,0.0
+Bromadiolone,Yolo,2022,42,0.0
+Bromadiolone,Yolo,2023,40,0.0
+Bromadiolone,Yolo,2024,49,0.0
+Bromadiolone,Yolo,2025,32,0.0
+Bromadiolone,Yuba,2020,302,0.1
+Bromadiolone,Yuba,2021,45,0.0
+Bromadiolone,Yuba,2022,59,0.0
+Bromadiolone,Yuba,2023,54,0.0
+Bromadiolone,Yuba,2024,37,0.0
+Bromadiolone,Yuba,2025,4,0.0

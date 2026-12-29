@@ -1,0 +1,6 @@
+# Search engines and AI assistants are welcome here. The data is free to reuse with credit (CC BY 4.0).
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.spraymapca.org/sitemap.xml

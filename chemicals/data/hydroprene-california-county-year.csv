@@ -1,0 +1,324 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Hydroprene,Alameda,2020,420,28.1
+Hydroprene,Alameda,2021,499,39.6
+Hydroprene,Alameda,2022,559,145
+Hydroprene,Alameda,2023,636,144
+Hydroprene,Alpine,2023,1,0.0
+Hydroprene,Alpine,2024,1,0.0
+Hydroprene,Alpine,2025,1,0.0
+Hydroprene,Amador,2020,15,0.0
+Hydroprene,Amador,2021,19,0.4
+Hydroprene,Amador,2022,15,0.1
+Hydroprene,Amador,2023,12,1.7
+Hydroprene,Amador,2024,18,0.1
+Hydroprene,Amador,2025,28,0.3
+Hydroprene,Butte,2020,178,9.6
+Hydroprene,Butte,2021,153,16.9
+Hydroprene,Butte,2022,146,27.7
+Hydroprene,Butte,2023,157,47.9
+Hydroprene,Butte,2024,251,39.8
+Hydroprene,Butte,2025,260,12.0
+Hydroprene,Calaveras,2020,14,0.3
+Hydroprene,Calaveras,2021,13,1.0
+Hydroprene,Calaveras,2022,23,0.1
+Hydroprene,Calaveras,2023,13,3.3
+Hydroprene,Calaveras,2024,27,0.2
+Hydroprene,Calaveras,2025,34,0.4
+Hydroprene,Colusa,2020,26,0.3
+Hydroprene,Colusa,2021,33,1.0
+Hydroprene,Colusa,2022,29,1.1
+Hydroprene,Colusa,2023,35,0.9
+Hydroprene,Colusa,2024,47,0.9
+Hydroprene,Colusa,2025,70,0.8
+Hydroprene,Contra Costa,2020,470,67.6
+Hydroprene,Contra Costa,2021,517,49.7
+Hydroprene,Contra Costa,2022,528,638
+Hydroprene,Contra Costa,2023,640,128
+Hydroprene,Contra Costa,2024,641,653
+Hydroprene,Contra Costa,2025,683,166
+Hydroprene,Del Norte,2020,24,1.0
+Hydroprene,Del Norte,2021,32,2.9
+Hydroprene,Del Norte,2022,28,3.9
+Hydroprene,Del Norte,2023,18,2.1
+Hydroprene,Del Norte,2024,26,3.1
+Hydroprene,Del Norte,2025,23,2.2
+Hydroprene,El Dorado,2020,83,2.0
+Hydroprene,El Dorado,2021,92,1.8
+Hydroprene,El Dorado,2022,115,2.1
+Hydroprene,El Dorado,2023,121,20.3
+Hydroprene,El Dorado,2024,133,2.9
+Hydroprene,El Dorado,2025,151,2.5
+Hydroprene,Fresno,2020,315,85.2
+Hydroprene,Fresno,2021,315,66.0
+Hydroprene,Fresno,2022,372,40.8
+Hydroprene,Fresno,2023,416,200
+Hydroprene,Fresno,2024,409,238
+Hydroprene,Fresno,2025,373,134
+Hydroprene,Glenn,2020,29,7.7
+Hydroprene,Glenn,2021,51,5.5
+Hydroprene,Glenn,2022,52,2.7
+Hydroprene,Glenn,2023,61,8.4
+Hydroprene,Glenn,2024,66,11.0
+Hydroprene,Glenn,2025,98,9.7
+Hydroprene,Humboldt,2020,51,9.9
+Hydroprene,Humboldt,2021,40,3.9
+Hydroprene,Humboldt,2022,36,3.3
+Hydroprene,Humboldt,2023,35,4.6
+Hydroprene,Humboldt,2024,32,4.2
+Hydroprene,Humboldt,2025,35,3.5
+Hydroprene,Imperial,2020,15,0.7
+Hydroprene,Imperial,2021,10,0.6
+Hydroprene,Imperial,2022,23,0.7
+Hydroprene,Imperial,2023,13,0.2
+Hydroprene,Imperial,2024,25,0.6
+Hydroprene,Imperial,2025,43,1.4
+Hydroprene,Inyo,2020,1,0.0
+Hydroprene,Inyo,2021,1,0.0
+Hydroprene,Inyo,2022,3,0.0
+Hydroprene,Inyo,2023,2,0.0
+Hydroprene,Inyo,2024,2,0.0
+Hydroprene,Inyo,2025,4,0.0
+Hydroprene,Kern,2020,241,19.1
+Hydroprene,Kern,2021,235,10.6
+Hydroprene,Kern,2022,353,1635
+Hydroprene,Kern,2023,371,113
+Hydroprene,Kern,2024,359,59.7
+Hydroprene,Kern,2025,398,95.0
+Hydroprene,Kings,2020,91,4.7
+Hydroprene,Kings,2021,90,2.2
+Hydroprene,Kings,2022,138,18.7
+Hydroprene,Kings,2023,168,12.6
+Hydroprene,Kings,2024,124,5.3
+Hydroprene,Kings,2025,131,4.9
+Hydroprene,Lake,2020,42,3.7
+Hydroprene,Lake,2021,39,22.3
+Hydroprene,Lake,2022,44,9.1
+Hydroprene,Lake,2023,42,1.0
+Hydroprene,Lake,2024,68,1.0
+Hydroprene,Lake,2025,68,0.9
+Hydroprene,Lassen,2020,2,0.1
+Hydroprene,Lassen,2021,2,0.0
+Hydroprene,Lassen,2022,1,0.0
+Hydroprene,Lassen,2024,4,0.0
+Hydroprene,Lassen,2025,5,0.0
+Hydroprene,Los Angeles,2020,1883,614
+Hydroprene,Los Angeles,2021,1931,344
+Hydroprene,Los Angeles,2022,2136,724
+Hydroprene,Los Angeles,2023,2256,1870
+Hydroprene,Los Angeles,2024,2206,1659
+Hydroprene,Los Angeles,2025,2295,1206
+Hydroprene,Madera,2020,89,6.9
+Hydroprene,Madera,2021,86,4.2
+Hydroprene,Madera,2022,99,3.0
+Hydroprene,Madera,2023,136,14.4
+Hydroprene,Madera,2024,141,143
+Hydroprene,Madera,2025,142,90.4
+Hydroprene,Marin,2020,166,525
+Hydroprene,Marin,2021,169,4.2
+Hydroprene,Marin,2022,204,6.7
+Hydroprene,Marin,2023,185,9.8
+Hydroprene,Marin,2024,217,12.6
+Hydroprene,Marin,2025,225,5.1
+Hydroprene,Mariposa,2020,11,0.6
+Hydroprene,Mariposa,2021,7,0.0
+Hydroprene,Mariposa,2022,6,0.3
+Hydroprene,Mariposa,2023,10,0.1
+Hydroprene,Mariposa,2024,3,0.0
+Hydroprene,Mariposa,2025,18,1.6
+Hydroprene,Mendocino,2020,32,0.9
+Hydroprene,Mendocino,2021,43,1.4
+Hydroprene,Mendocino,2022,65,2.0
+Hydroprene,Mendocino,2023,81,5.8
+Hydroprene,Mendocino,2024,95,3.0
+Hydroprene,Mendocino,2025,92,5.2
+Hydroprene,Merced,2020,141,15.4
+Hydroprene,Merced,2021,145,7.5
+Hydroprene,Merced,2022,165,9.9
+Hydroprene,Merced,2023,217,21.6
+Hydroprene,Merced,2024,195,19.7
+Hydroprene,Merced,2025,169,21.9
+Hydroprene,Modoc,2020,15,1.8
+Hydroprene,Mono,2021,3,0.0
+Hydroprene,Mono,2022,2,0.0
+Hydroprene,Mono,2023,1,0.0
+Hydroprene,Mono,2024,3,0.0
+Hydroprene,Monterey,2020,102,13.0
+Hydroprene,Monterey,2021,112,11.6
+Hydroprene,Monterey,2022,130,3.2
+Hydroprene,Monterey,2023,115,4.6
+Hydroprene,Monterey,2024,158,17.4
+Hydroprene,Monterey,2025,183,25.7
+Hydroprene,Napa,2020,72,2.6
+Hydroprene,Napa,2021,77,1.5
+Hydroprene,Napa,2022,94,1.1
+Hydroprene,Napa,2023,83,10.3
+Hydroprene,Napa,2024,132,7.5
+Hydroprene,Napa,2025,167,20.2
+Hydroprene,Nevada,2020,48,0.2
+Hydroprene,Nevada,2021,39,0.2
+Hydroprene,Nevada,2022,44,0.2
+Hydroprene,Nevada,2023,35,0.1
+Hydroprene,Nevada,2024,41,0.5
+Hydroprene,Nevada,2025,40,0.1
+Hydroprene,Orange,2020,730,148
+Hydroprene,Orange,2021,717,165
+Hydroprene,Orange,2022,784,566
+Hydroprene,Orange,2023,918,210
+Hydroprene,Orange,2024,898,185
+Hydroprene,Orange,2025,1009,193
+Hydroprene,Placer,2020,225,24.4
+Hydroprene,Placer,2021,173,31.9
+Hydroprene,Placer,2022,299,12.4
+Hydroprene,Placer,2023,350,18.7
+Hydroprene,Placer,2024,354,35.6
+Hydroprene,Placer,2025,327,50.5
+Hydroprene,Plumas,2021,2,0.0
+Hydroprene,Plumas,2023,1,0.0
+Hydroprene,Plumas,2024,5,0.0
+Hydroprene,Riverside,2020,612,222
+Hydroprene,Riverside,2021,598,113
+Hydroprene,Riverside,2022,660,221
+Hydroprene,Riverside,2023,699,99.3
+Hydroprene,Riverside,2024,738,133
+Hydroprene,Riverside,2025,774,120
+Hydroprene,Sacramento,2020,584,264
+Hydroprene,Sacramento,2021,582,191
+Hydroprene,Sacramento,2022,641,2977
+Hydroprene,Sacramento,2023,805,162
+Hydroprene,Sacramento,2024,869,484
+Hydroprene,Sacramento,2025,886,311
+Hydroprene,San Benito,2020,39,0.9
+Hydroprene,San Benito,2021,52,2.7
+Hydroprene,San Benito,2022,37,0.7
+Hydroprene,San Benito,2023,43,0.3
+Hydroprene,San Benito,2024,47,0.5
+Hydroprene,San Benito,2025,53,0.9
+Hydroprene,San Bernardino,2020,507,75.2
+Hydroprene,San Bernardino,2021,596,74.0
+Hydroprene,San Bernardino,2022,622,678
+Hydroprene,San Bernardino,2023,644,95.6
+Hydroprene,San Bernardino,2024,585,140
+Hydroprene,San Bernardino,2025,661,168
+Hydroprene,San Diego,2020,621,102
+Hydroprene,San Diego,2021,605,71.7
+Hydroprene,San Diego,2022,671,127
+Hydroprene,San Diego,2023,792,137
+Hydroprene,San Diego,2024,766,149
+Hydroprene,San Diego,2025,892,176
+Hydroprene,San Francisco,2020,234,155
+Hydroprene,San Francisco,2021,291,37.1
+Hydroprene,San Francisco,2022,327,38.2
+Hydroprene,San Francisco,2023,366,91.9
+Hydroprene,San Francisco,2024,451,101
+Hydroprene,San Francisco,2025,496,82.2
+Hydroprene,San Joaquin,2020,315,51.2
+Hydroprene,San Joaquin,2021,357,375
+Hydroprene,San Joaquin,2022,400,136
+Hydroprene,San Joaquin,2023,522,251
+Hydroprene,San Joaquin,2024,542,117
+Hydroprene,San Joaquin,2025,559,115
+Hydroprene,San Luis Obispo,2020,96,4.7
+Hydroprene,San Luis Obispo,2021,86,1.6
+Hydroprene,San Luis Obispo,2022,82,184
+Hydroprene,San Luis Obispo,2023,70,4.2
+Hydroprene,San Luis Obispo,2024,97,19.7
+Hydroprene,San Luis Obispo,2025,110,160
+Hydroprene,San Mateo,2020,232,9.9
+Hydroprene,San Mateo,2021,262,17.6
+Hydroprene,San Mateo,2022,291,25.3
+Hydroprene,San Mateo,2023,295,30.0
+Hydroprene,San Mateo,2024,368,37.1
+Hydroprene,San Mateo,2025,450,21.2
+Hydroprene,Santa Barbara,2020,108,5.1
+Hydroprene,Santa Barbara,2021,122,2.8
+Hydroprene,Santa Barbara,2022,158,4.2
+Hydroprene,Santa Barbara,2023,137,3.6
+Hydroprene,Santa Barbara,2024,168,10.9
+Hydroprene,Santa Barbara,2025,142,3.8
+Hydroprene,Santa Clara,2020,545,49.4
+Hydroprene,Santa Clara,2021,595,51.6
+Hydroprene,Santa Clara,2022,668,38.2
+Hydroprene,Santa Clara,2023,714,65.0
+Hydroprene,Santa Clara,2024,774,3663
+Hydroprene,Santa Clara,2025,850,3706
+Hydroprene,Santa Cruz,2020,74,7.9
+Hydroprene,Santa Cruz,2021,82,1.1
+Hydroprene,Santa Cruz,2022,85,2.7
+Hydroprene,Santa Cruz,2023,104,7.3
+Hydroprene,Santa Cruz,2024,130,8.6
+Hydroprene,Santa Cruz,2025,156,3.3
+Hydroprene,Shasta,2020,106,8.7
+Hydroprene,Shasta,2021,76,1.7
+Hydroprene,Shasta,2022,80,2.9
+Hydroprene,Shasta,2023,84,96.4
+Hydroprene,Shasta,2024,114,101
+Hydroprene,Shasta,2025,101,22.0
+Hydroprene,Sierra,2023,3,0.0
+Hydroprene,Sierra,2025,1,0.0
+Hydroprene,Siskiyou,2020,17,0.3
+Hydroprene,Siskiyou,2021,15,0.1
+Hydroprene,Siskiyou,2022,7,0.2
+Hydroprene,Siskiyou,2023,16,0.3
+Hydroprene,Siskiyou,2024,13,0.9
+Hydroprene,Siskiyou,2025,9,0.0
+Hydroprene,Solano,2020,248,11.7
+Hydroprene,Solano,2021,255,7.2
+Hydroprene,Solano,2022,288,5.6
+Hydroprene,Solano,2023,347,14.7
+Hydroprene,Solano,2024,380,37.0
+Hydroprene,Solano,2025,398,21.5
+Hydroprene,Sonoma,2020,141,15.8
+Hydroprene,Sonoma,2021,121,2.1
+Hydroprene,Sonoma,2022,193,27.7
+Hydroprene,Sonoma,2023,173,28.1
+Hydroprene,Sonoma,2024,195,15.9
+Hydroprene,Sonoma,2025,228,541
+Hydroprene,Stanislaus,2020,183,14.2
+Hydroprene,Stanislaus,2021,221,25.1
+Hydroprene,Stanislaus,2022,249,80.9
+Hydroprene,Stanislaus,2023,273,9.1
+Hydroprene,Stanislaus,2024,328,20.9
+Hydroprene,Sutter,2020,88,8.0
+Hydroprene,Sutter,2021,94,4.0
+Hydroprene,Sutter,2022,116,14.7
+Hydroprene,Sutter,2023,165,22.5
+Hydroprene,Sutter,2024,178,18.0
+Hydroprene,Sutter,2025,197,18.5
+Hydroprene,Tehama,2020,85,3.9
+Hydroprene,Tehama,2021,64,2.7
+Hydroprene,Tehama,2022,51,1.2
+Hydroprene,Tehama,2023,65,14.3
+Hydroprene,Tehama,2024,72,11.6
+Hydroprene,Tehama,2025,105,8.4
+Hydroprene,Trinity,2022,1,0.0
+Hydroprene,Trinity,2025,1,0.0
+Hydroprene,Tulare,2020,148,34.3
+Hydroprene,Tulare,2021,145,9.5
+Hydroprene,Tulare,2022,189,10.5
+Hydroprene,Tulare,2023,233,14.6
+Hydroprene,Tulare,2024,204,29.6
+Hydroprene,Tulare,2025,221,43.5
+Hydroprene,Tuolumne,2020,7,0.1
+Hydroprene,Tuolumne,2021,7,0.0
+Hydroprene,Tuolumne,2022,12,0.7
+Hydroprene,Tuolumne,2023,24,3.5
+Hydroprene,Tuolumne,2024,28,0.6
+Hydroprene,Tuolumne,2025,29,1.6
+Hydroprene,Ventura,2020,214,20.7
+Hydroprene,Ventura,2021,209,11.8
+Hydroprene,Ventura,2022,260,36.4
+Hydroprene,Ventura,2023,258,31.5
+Hydroprene,Ventura,2024,285,44.2
+Hydroprene,Ventura,2025,281,29.6
+Hydroprene,Yolo,2020,247,6.0
+Hydroprene,Yolo,2021,231,6.7
+Hydroprene,Yolo,2022,259,4.7
+Hydroprene,Yolo,2023,315,11.8
+Hydroprene,Yolo,2024,317,19.5
+Hydroprene,Yolo,2025,355,17.3
+Hydroprene,Yuba,2020,80,3.9
+Hydroprene,Yuba,2021,89,5.9
+Hydroprene,Yuba,2022,111,11.8
+Hydroprene,Yuba,2023,147,2.8
+Hydroprene,Yuba,2024,137,11.5
+Hydroprene,Yuba,2025,184,5.8

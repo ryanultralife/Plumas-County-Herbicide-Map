@@ -1,0 +1,328 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Novaluron,Alameda,2020,68,218
+Novaluron,Alameda,2021,81,3.5
+Novaluron,Alameda,2022,101,15.8
+Novaluron,Alameda,2023,100,10.7
+Novaluron,Alpine,2020,1,0.0
+Novaluron,Alpine,2022,1,0.0
+Novaluron,Amador,2020,8,0.2
+Novaluron,Amador,2021,5,0.2
+Novaluron,Amador,2022,15,0.6
+Novaluron,Amador,2023,18,2.8
+Novaluron,Amador,2024,35,0.6
+Novaluron,Amador,2025,23,0.1
+Novaluron,Butte,2020,18,0.3
+Novaluron,Butte,2021,29,0.9
+Novaluron,Butte,2022,23,0.9
+Novaluron,Butte,2023,48,1.5
+Novaluron,Butte,2024,61,3.0
+Novaluron,Butte,2025,62,0.7
+Novaluron,Calaveras,2020,6,0.1
+Novaluron,Calaveras,2021,3,0.1
+Novaluron,Calaveras,2022,9,3.2
+Novaluron,Calaveras,2023,16,8.8
+Novaluron,Calaveras,2024,29,0.7
+Novaluron,Calaveras,2025,25,0.2
+Novaluron,Colusa,2020,5,0.1
+Novaluron,Colusa,2021,11,1.2
+Novaluron,Colusa,2022,7,0.3
+Novaluron,Colusa,2023,13,0.5
+Novaluron,Colusa,2024,49,106
+Novaluron,Colusa,2025,35,103
+Novaluron,Contra Costa,2020,129,68.5
+Novaluron,Contra Costa,2021,119,64.2
+Novaluron,Contra Costa,2022,144,69.1
+Novaluron,Contra Costa,2023,241,138
+Novaluron,Contra Costa,2024,411,157
+Novaluron,Contra Costa,2025,308,171
+Novaluron,Del Norte,2021,6,0.2
+Novaluron,Del Norte,2022,4,1.2
+Novaluron,Del Norte,2023,9,0.4
+Novaluron,Del Norte,2024,7,0.2
+Novaluron,Del Norte,2025,4,0.6
+Novaluron,El Dorado,2020,30,3.9
+Novaluron,El Dorado,2021,29,5.8
+Novaluron,El Dorado,2022,41,2.4
+Novaluron,El Dorado,2023,48,1.8
+Novaluron,El Dorado,2024,41,1.8
+Novaluron,El Dorado,2025,64,0.9
+Novaluron,Fresno,2020,509,1740
+Novaluron,Fresno,2021,370,1159
+Novaluron,Fresno,2022,454,1843
+Novaluron,Fresno,2023,629,2197
+Novaluron,Fresno,2024,735,2024
+Novaluron,Fresno,2025,530,1398
+Novaluron,Glenn,2021,8,0.3
+Novaluron,Glenn,2022,12,0.2
+Novaluron,Glenn,2023,19,1.6
+Novaluron,Glenn,2024,36,9.8
+Novaluron,Glenn,2025,31,47.6
+Novaluron,Humboldt,2020,2,0.0
+Novaluron,Humboldt,2021,4,0.1
+Novaluron,Humboldt,2022,9,0.4
+Novaluron,Humboldt,2023,15,0.3
+Novaluron,Humboldt,2024,17,0.2
+Novaluron,Humboldt,2025,14,0.2
+Novaluron,Imperial,2020,9,0.3
+Novaluron,Imperial,2021,7,0.7
+Novaluron,Imperial,2022,6,7.8
+Novaluron,Imperial,2023,15,18.7
+Novaluron,Imperial,2024,20,0.2
+Novaluron,Imperial,2025,6,2.7
+Novaluron,Inyo,2021,2,0.0
+Novaluron,Inyo,2022,3,0.1
+Novaluron,Inyo,2023,2,0.1
+Novaluron,Inyo,2024,1,0.0
+Novaluron,Kern,2020,32,78.1
+Novaluron,Kern,2021,58,48.3
+Novaluron,Kern,2022,157,418
+Novaluron,Kern,2023,152,411
+Novaluron,Kern,2024,269,428
+Novaluron,Kern,2025,195,90.7
+Novaluron,Kings,2020,513,8414
+Novaluron,Kings,2021,291,4158
+Novaluron,Kings,2022,381,5604
+Novaluron,Kings,2023,293,4487
+Novaluron,Kings,2024,559,8047
+Novaluron,Kings,2025,340,4410
+Novaluron,Lake,2020,6,0.0
+Novaluron,Lake,2021,5,0.0
+Novaluron,Lake,2022,7,0.0
+Novaluron,Lake,2023,3,0.0
+Novaluron,Lake,2024,18,0.0
+Novaluron,Lake,2025,15,0.2
+Novaluron,Lassen,2020,2,0.0
+Novaluron,Lassen,2021,2,0.0
+Novaluron,Lassen,2022,1,0.6
+Novaluron,Lassen,2023,5,0.1
+Novaluron,Lassen,2024,9,0.3
+Novaluron,Lassen,2025,7,0.2
+Novaluron,Los Angeles,2020,427,146
+Novaluron,Los Angeles,2021,501,161
+Novaluron,Los Angeles,2022,604,112
+Novaluron,Los Angeles,2023,660,132
+Novaluron,Los Angeles,2024,1387,170
+Novaluron,Los Angeles,2025,838,121
+Novaluron,Madera,2020,31,1.5
+Novaluron,Madera,2021,28,10.5
+Novaluron,Madera,2022,41,1.2
+Novaluron,Madera,2023,40,3.1
+Novaluron,Madera,2024,119,1.0
+Novaluron,Madera,2025,76,1.1
+Novaluron,Marin,2020,5,0.0
+Novaluron,Marin,2021,14,0.2
+Novaluron,Marin,2022,32,0.4
+Novaluron,Marin,2023,31,0.4
+Novaluron,Marin,2024,64,1.2
+Novaluron,Marin,2025,43,1.0
+Novaluron,Mariposa,2020,7,0.4
+Novaluron,Mariposa,2021,4,0.2
+Novaluron,Mariposa,2022,9,0.1
+Novaluron,Mariposa,2023,3,0.2
+Novaluron,Mariposa,2024,13,0.1
+Novaluron,Mariposa,2025,12,0.1
+Novaluron,Mendocino,2020,9,1.9
+Novaluron,Mendocino,2021,9,0.0
+Novaluron,Mendocino,2022,11,0.0
+Novaluron,Mendocino,2023,9,0.1
+Novaluron,Mendocino,2024,25,0.3
+Novaluron,Mendocino,2025,9,0.2
+Novaluron,Merced,2020,384,981
+Novaluron,Merced,2021,276,532
+Novaluron,Merced,2022,301,656
+Novaluron,Merced,2023,484,1313
+Novaluron,Merced,2024,577,1164
+Novaluron,Merced,2025,571,1301
+Novaluron,Modoc,2020,2,0.0
+Novaluron,Modoc,2022,1,0.0
+Novaluron,Modoc,2023,3,0.1
+Novaluron,Modoc,2024,9,0.1
+Novaluron,Modoc,2025,7,0.0
+Novaluron,Mono,2023,1,0.0
+Novaluron,Monterey,2020,2217,2695
+Novaluron,Monterey,2021,2624,3025
+Novaluron,Monterey,2022,2495,3158
+Novaluron,Monterey,2023,1864,2426
+Novaluron,Monterey,2024,2890,3345
+Novaluron,Monterey,2025,2628,2875
+Novaluron,Napa,2020,29,0.1
+Novaluron,Napa,2021,22,0.4
+Novaluron,Napa,2022,28,0.3
+Novaluron,Napa,2023,36,0.5
+Novaluron,Napa,2024,81,7.1
+Novaluron,Napa,2025,44,0.6
+Novaluron,Nevada,2020,13,0.4
+Novaluron,Nevada,2021,8,0.5
+Novaluron,Nevada,2022,9,1.3
+Novaluron,Nevada,2023,14,1.1
+Novaluron,Nevada,2024,16,0.6
+Novaluron,Nevada,2025,13,0.1
+Novaluron,Orange,2020,226,41.5
+Novaluron,Orange,2021,231,39.5
+Novaluron,Orange,2022,298,37.8
+Novaluron,Orange,2023,280,127
+Novaluron,Orange,2024,634,80.3
+Novaluron,Orange,2025,411,35.6
+Novaluron,Placer,2020,32,1.0
+Novaluron,Placer,2021,39,2.5
+Novaluron,Placer,2022,56,2.5
+Novaluron,Placer,2023,53,2.6
+Novaluron,Placer,2024,85,2.7
+Novaluron,Placer,2025,89,1.9
+Novaluron,Plumas,2020,2,0.1
+Novaluron,Plumas,2021,3,0.1
+Novaluron,Plumas,2022,2,0.1
+Novaluron,Plumas,2023,7,0.3
+Novaluron,Plumas,2024,10,0.2
+Novaluron,Riverside,2020,128,12.1
+Novaluron,Riverside,2021,177,70.4
+Novaluron,Riverside,2022,222,115
+Novaluron,Riverside,2023,227,95.6
+Novaluron,Riverside,2024,495,111
+Novaluron,Riverside,2025,429,134
+Novaluron,Sacramento,2020,119,8.5
+Novaluron,Sacramento,2021,130,14.0
+Novaluron,Sacramento,2022,160,26.1
+Novaluron,Sacramento,2023,187,14.3
+Novaluron,Sacramento,2024,333,20.5
+Novaluron,Sacramento,2025,236,23.5
+Novaluron,San Benito,2020,15,1.0
+Novaluron,San Benito,2021,71,67.7
+Novaluron,San Benito,2022,69,29.2
+Novaluron,San Benito,2023,88,44.1
+Novaluron,San Benito,2024,45,13.4
+Novaluron,San Benito,2025,39,16.8
+Novaluron,San Bernardino,2020,85,5.8
+Novaluron,San Bernardino,2021,118,16.9
+Novaluron,San Bernardino,2022,161,24.6
+Novaluron,San Bernardino,2023,204,34.2
+Novaluron,San Bernardino,2024,395,37.8
+Novaluron,San Bernardino,2025,228,11.8
+Novaluron,San Diego,2020,248,137
+Novaluron,San Diego,2021,359,195
+Novaluron,San Diego,2022,411,169
+Novaluron,San Diego,2023,442,170
+Novaluron,San Diego,2024,660,151
+Novaluron,San Diego,2025,474,147
+Novaluron,San Francisco,2020,23,0.2
+Novaluron,San Francisco,2021,23,0.5
+Novaluron,San Francisco,2022,32,1.0
+Novaluron,San Francisco,2023,47,1.9
+Novaluron,San Francisco,2024,117,2.5
+Novaluron,San Francisco,2025,77,2.4
+Novaluron,San Joaquin,2020,80,82.8
+Novaluron,San Joaquin,2021,121,95.2
+Novaluron,San Joaquin,2022,171,144
+Novaluron,San Joaquin,2023,197,84.4
+Novaluron,San Joaquin,2024,356,126
+Novaluron,San Joaquin,2025,238,92.2
+Novaluron,San Luis Obispo,2020,338,793
+Novaluron,San Luis Obispo,2021,379,714
+Novaluron,San Luis Obispo,2022,406,729
+Novaluron,San Luis Obispo,2023,351,542
+Novaluron,San Luis Obispo,2024,400,586
+Novaluron,San Luis Obispo,2025,446,978
+Novaluron,San Mateo,2020,62,11.9
+Novaluron,San Mateo,2021,53,6.7
+Novaluron,San Mateo,2022,54,5.7
+Novaluron,San Mateo,2023,48,2.3
+Novaluron,San Mateo,2024,139,36.7
+Novaluron,San Mateo,2025,103,6.6
+Novaluron,Santa Barbara,2020,1187,1962
+Novaluron,Santa Barbara,2021,882,1578
+Novaluron,Santa Barbara,2022,1195,2071
+Novaluron,Santa Barbara,2023,751,1687
+Novaluron,Santa Barbara,2024,964,1761
+Novaluron,Santa Barbara,2025,1069,1658
+Novaluron,Santa Clara,2020,103,14.6
+Novaluron,Santa Clara,2021,115,72.2
+Novaluron,Santa Clara,2022,138,53.0
+Novaluron,Santa Clara,2023,212,119
+Novaluron,Santa Clara,2024,284,91.0
+Novaluron,Santa Clara,2025,293,130
+Novaluron,Santa Cruz,2020,301,354
+Novaluron,Santa Cruz,2021,186,290
+Novaluron,Santa Cruz,2022,290,410
+Novaluron,Santa Cruz,2023,218,330
+Novaluron,Santa Cruz,2024,274,318
+Novaluron,Santa Cruz,2025,326,451
+Novaluron,Shasta,2020,15,0.4
+Novaluron,Shasta,2021,22,3.5
+Novaluron,Shasta,2022,33,0.9
+Novaluron,Shasta,2023,41,1.3
+Novaluron,Shasta,2024,92,6.0
+Novaluron,Shasta,2025,80,19.2
+Novaluron,Sierra,2020,1,0.0
+Novaluron,Sierra,2021,1,0.0
+Novaluron,Sierra,2023,1,0.0
+Novaluron,Sierra,2025,1,0.1
+Novaluron,Siskiyou,2020,11,21.9
+Novaluron,Siskiyou,2021,27,49.5
+Novaluron,Siskiyou,2022,11,0.2
+Novaluron,Siskiyou,2023,26,0.4
+Novaluron,Siskiyou,2024,31,6.2
+Novaluron,Siskiyou,2025,36,0.8
+Novaluron,Solano,2020,59,1.4
+Novaluron,Solano,2021,58,4.4
+Novaluron,Solano,2022,75,8.5
+Novaluron,Solano,2023,82,6.8
+Novaluron,Solano,2024,141,5.0
+Novaluron,Solano,2025,99,62.7
+Novaluron,Sonoma,2020,14,0.2
+Novaluron,Sonoma,2021,13,0.5
+Novaluron,Sonoma,2022,26,0.4
+Novaluron,Sonoma,2023,15,1.3
+Novaluron,Sonoma,2024,66,3.0
+Novaluron,Sonoma,2025,39,1.9
+Novaluron,Stanislaus,2020,137,41.6
+Novaluron,Stanislaus,2021,167,40.3
+Novaluron,Stanislaus,2022,113,83.3
+Novaluron,Stanislaus,2023,127,481
+Novaluron,Stanislaus,2024,258,127
+Novaluron,Stanislaus,2025,83,54.3
+Novaluron,Sutter,2020,16,0.2
+Novaluron,Sutter,2021,18,7.6
+Novaluron,Sutter,2022,31,6.2
+Novaluron,Sutter,2023,26,11.6
+Novaluron,Sutter,2024,59,36.2
+Novaluron,Sutter,2025,53,33.8
+Novaluron,Tehama,2020,7,0.1
+Novaluron,Tehama,2021,20,0.3
+Novaluron,Tehama,2022,20,0.2
+Novaluron,Tehama,2023,36,1.9
+Novaluron,Tehama,2024,39,3.6
+Novaluron,Tehama,2025,57,1.7
+Novaluron,Trinity,2021,2,1.1
+Novaluron,Trinity,2022,1,0.0
+Novaluron,Trinity,2023,3,0.0
+Novaluron,Trinity,2024,1,0.0
+Novaluron,Tulare,2020,100,107
+Novaluron,Tulare,2021,106,82.2
+Novaluron,Tulare,2022,99,87.4
+Novaluron,Tulare,2023,104,15.2
+Novaluron,Tulare,2024,207,94.1
+Novaluron,Tulare,2025,123,24.8
+Novaluron,Tuolumne,2020,13,0.4
+Novaluron,Tuolumne,2021,4,0.1
+Novaluron,Tuolumne,2022,14,0.8
+Novaluron,Tuolumne,2023,9,0.3
+Novaluron,Tuolumne,2024,28,0.3
+Novaluron,Tuolumne,2025,15,0.3
+Novaluron,Ventura,2020,1071,1677
+Novaluron,Ventura,2021,1033,1688
+Novaluron,Ventura,2022,1098,1901
+Novaluron,Ventura,2023,723,1452
+Novaluron,Ventura,2024,976,1666
+Novaluron,Ventura,2025,795,1522
+Novaluron,Yolo,2020,56,0.7
+Novaluron,Yolo,2021,46,1.5
+Novaluron,Yolo,2022,61,1.7
+Novaluron,Yolo,2023,75,2.3
+Novaluron,Yolo,2024,138,16.9
+Novaluron,Yolo,2025,131,13.5
+Novaluron,Yuba,2020,7,0.2
+Novaluron,Yuba,2021,21,22.6
+Novaluron,Yuba,2022,20,10.2
+Novaluron,Yuba,2023,26,0.9
+Novaluron,Yuba,2024,51,16.6
+Novaluron,Yuba,2025,36,18.3

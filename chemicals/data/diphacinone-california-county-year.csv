@@ -1,0 +1,338 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Diphacinone,Alameda,2020,623,4.0
+Diphacinone,Alameda,2021,1127,5.9
+Diphacinone,Alameda,2022,1232,3.5
+Diphacinone,Alameda,2023,1196,2.8
+Diphacinone,Alpine,2020,12,0.0
+Diphacinone,Alpine,2021,18,0.0
+Diphacinone,Alpine,2022,34,0.0
+Diphacinone,Alpine,2023,20,0.0
+Diphacinone,Alpine,2024,12,0.0
+Diphacinone,Alpine,2025,1,0.0
+Diphacinone,Amador,2020,21,0.0
+Diphacinone,Amador,2021,116,0.0
+Diphacinone,Amador,2022,99,0.0
+Diphacinone,Amador,2023,89,0.0
+Diphacinone,Amador,2024,12,0.0
+Diphacinone,Amador,2025,3,0.0
+Diphacinone,Butte,2020,167,0.2
+Diphacinone,Butte,2021,371,0.4
+Diphacinone,Butte,2022,416,0.4
+Diphacinone,Butte,2023,419,0.4
+Diphacinone,Butte,2024,142,0.1
+Diphacinone,Butte,2025,79,0.1
+Diphacinone,Calaveras,2020,32,0.0
+Diphacinone,Calaveras,2021,103,0.0
+Diphacinone,Calaveras,2022,117,0.0
+Diphacinone,Calaveras,2023,94,0.0
+Diphacinone,Calaveras,2024,19,0.0
+Diphacinone,Calaveras,2025,6,0.0
+Diphacinone,Colusa,2020,64,0.5
+Diphacinone,Colusa,2021,121,0.1
+Diphacinone,Colusa,2022,61,0.0
+Diphacinone,Colusa,2023,91,0.1
+Diphacinone,Colusa,2024,40,0.1
+Diphacinone,Colusa,2025,20,0.1
+Diphacinone,Contra Costa,2020,769,2.0
+Diphacinone,Contra Costa,2021,1110,2.5
+Diphacinone,Contra Costa,2022,1072,3.8
+Diphacinone,Contra Costa,2023,1063,4.4
+Diphacinone,Contra Costa,2024,175,0.2
+Diphacinone,Contra Costa,2025,69,0.5
+Diphacinone,Del Norte,2020,2,0.0
+Diphacinone,Del Norte,2021,38,0.2
+Diphacinone,Del Norte,2022,35,0.2
+Diphacinone,Del Norte,2023,34,0.1
+Diphacinone,Del Norte,2024,2,0.0
+Diphacinone,El Dorado,2020,180,0.0
+Diphacinone,El Dorado,2021,302,0.3
+Diphacinone,El Dorado,2022,360,0.2
+Diphacinone,El Dorado,2023,363,0.5
+Diphacinone,El Dorado,2024,38,0.0
+Diphacinone,El Dorado,2025,21,0.0
+Diphacinone,Fresno,2020,1090,2.6
+Diphacinone,Fresno,2021,1552,7.6
+Diphacinone,Fresno,2022,1661,3.6
+Diphacinone,Fresno,2023,1368,2.2
+Diphacinone,Fresno,2024,831,2.9
+Diphacinone,Fresno,2025,977,19.8
+Diphacinone,Glenn,2020,53,0.0
+Diphacinone,Glenn,2021,171,0.1
+Diphacinone,Glenn,2022,199,0.2
+Diphacinone,Glenn,2023,193,0.1
+Diphacinone,Glenn,2024,94,7.9
+Diphacinone,Glenn,2025,34,0.0
+Diphacinone,Humboldt,2020,8,0.0
+Diphacinone,Humboldt,2021,50,0.8
+Diphacinone,Humboldt,2022,49,0.7
+Diphacinone,Humboldt,2023,54,0.8
+Diphacinone,Humboldt,2024,5,0.0
+Diphacinone,Humboldt,2025,3,0.0
+Diphacinone,Imperial,2020,21,0.0
+Diphacinone,Imperial,2021,49,0.1
+Diphacinone,Imperial,2022,53,0.1
+Diphacinone,Imperial,2023,68,0.1
+Diphacinone,Imperial,2024,13,0.0
+Diphacinone,Imperial,2025,6,0.0
+Diphacinone,Inyo,2020,29,0.2
+Diphacinone,Inyo,2021,37,0.1
+Diphacinone,Inyo,2022,52,0.1
+Diphacinone,Inyo,2023,37,0.1
+Diphacinone,Inyo,2024,11,0.1
+Diphacinone,Inyo,2025,11,0.2
+Diphacinone,Kern,2020,315,1.3
+Diphacinone,Kern,2021,531,1.6
+Diphacinone,Kern,2022,663,1.8
+Diphacinone,Kern,2023,604,4.4
+Diphacinone,Kern,2024,369,6.9
+Diphacinone,Kern,2025,365,8.7
+Diphacinone,Kings,2020,94,0.2
+Diphacinone,Kings,2021,160,0.2
+Diphacinone,Kings,2022,289,0.9
+Diphacinone,Kings,2023,268,1.2
+Diphacinone,Kings,2024,118,1.1
+Diphacinone,Kings,2025,97,1.5
+Diphacinone,Lake,2020,107,0.1
+Diphacinone,Lake,2021,143,0.2
+Diphacinone,Lake,2022,124,0.2
+Diphacinone,Lake,2023,161,0.2
+Diphacinone,Lake,2024,86,0.1
+Diphacinone,Lake,2025,156,0.1
+Diphacinone,Lassen,2020,20,0.0
+Diphacinone,Lassen,2021,27,0.0
+Diphacinone,Lassen,2022,39,0.0
+Diphacinone,Lassen,2023,41,0.0
+Diphacinone,Lassen,2024,13,0.0
+Diphacinone,Lassen,2025,2,0.0
+Diphacinone,Los Angeles,2020,2440,3.6
+Diphacinone,Los Angeles,2021,5140,12.1
+Diphacinone,Los Angeles,2022,5418,12.5
+Diphacinone,Los Angeles,2023,5514,15.4
+Diphacinone,Los Angeles,2024,791,1.0
+Diphacinone,Los Angeles,2025,266,0.7
+Diphacinone,Madera,2020,311,1.1
+Diphacinone,Madera,2021,633,1.4
+Diphacinone,Madera,2022,834,1.8
+Diphacinone,Madera,2023,495,60.6
+Diphacinone,Madera,2024,250,0.8
+Diphacinone,Madera,2025,352,1.2
+Diphacinone,Marin,2020,174,0.3
+Diphacinone,Marin,2021,317,0.4
+Diphacinone,Marin,2022,351,0.7
+Diphacinone,Marin,2023,309,0.6
+Diphacinone,Marin,2024,30,0.0
+Diphacinone,Marin,2025,2,0.0
+Diphacinone,Mariposa,2020,32,0.0
+Diphacinone,Mariposa,2021,119,0.0
+Diphacinone,Mariposa,2022,99,0.0
+Diphacinone,Mariposa,2023,78,0.0
+Diphacinone,Mariposa,2024,1,0.0
+Diphacinone,Mariposa,2025,1,0.0
+Diphacinone,Mendocino,2020,12,0.0
+Diphacinone,Mendocino,2021,74,0.0
+Diphacinone,Mendocino,2022,111,0.0
+Diphacinone,Mendocino,2023,113,0.0
+Diphacinone,Mendocino,2024,24,0.0
+Diphacinone,Mendocino,2025,5,0.0
+Diphacinone,Merced,2020,387,81.2
+Diphacinone,Merced,2021,628,1.4
+Diphacinone,Merced,2022,787,2.5
+Diphacinone,Merced,2023,572,2.0
+Diphacinone,Merced,2024,223,0.9
+Diphacinone,Merced,2025,184,1.3
+Diphacinone,Modoc,2021,3,0.0
+Diphacinone,Modoc,2023,15,0.0
+Diphacinone,Modoc,2024,6,0.0
+Diphacinone,Modoc,2025,5,0.0
+Diphacinone,Mono,2020,9,0.0
+Diphacinone,Mono,2021,22,0.0
+Diphacinone,Mono,2022,14,0.0
+Diphacinone,Mono,2023,21,0.0
+Diphacinone,Mono,2024,2,0.0
+Diphacinone,Monterey,2020,509,1.0
+Diphacinone,Monterey,2021,676,1.6
+Diphacinone,Monterey,2022,662,2.2
+Diphacinone,Monterey,2023,581,1.1
+Diphacinone,Monterey,2024,236,0.9
+Diphacinone,Monterey,2025,265,1.1
+Diphacinone,Napa,2020,202,0.2
+Diphacinone,Napa,2021,401,0.4
+Diphacinone,Napa,2022,434,0.6
+Diphacinone,Napa,2023,471,0.4
+Diphacinone,Napa,2024,79,0.1
+Diphacinone,Napa,2025,13,0.0
+Diphacinone,Nevada,2020,130,0.1
+Diphacinone,Nevada,2021,205,0.1
+Diphacinone,Nevada,2022,205,0.1
+Diphacinone,Nevada,2023,199,0.1
+Diphacinone,Nevada,2024,5,0.0
+Diphacinone,Nevada,2025,1,0.0
+Diphacinone,Orange,2020,1025,1.0
+Diphacinone,Orange,2021,2567,7.4
+Diphacinone,Orange,2022,2690,7.2
+Diphacinone,Orange,2023,2808,7.5
+Diphacinone,Orange,2024,335,0.2
+Diphacinone,Orange,2025,103,0.0
+Diphacinone,Placer,2020,322,0.1
+Diphacinone,Placer,2021,455,0.2
+Diphacinone,Placer,2022,655,0.3
+Diphacinone,Placer,2023,646,0.4
+Diphacinone,Placer,2024,58,0.0
+Diphacinone,Placer,2025,16,0.0
+Diphacinone,Plumas,2020,15,0.0
+Diphacinone,Plumas,2021,17,0.0
+Diphacinone,Plumas,2022,20,0.0
+Diphacinone,Plumas,2023,22,0.0
+Diphacinone,Plumas,2024,6,0.0
+Diphacinone,Riverside,2020,1323,2.0
+Diphacinone,Riverside,2021,2790,5.5
+Diphacinone,Riverside,2022,3040,6.0
+Diphacinone,Riverside,2023,2984,5.1
+Diphacinone,Riverside,2024,614,0.6
+Diphacinone,Riverside,2025,186,0.3
+Diphacinone,Sacramento,2020,444,0.2
+Diphacinone,Sacramento,2021,829,0.8
+Diphacinone,Sacramento,2022,854,0.8
+Diphacinone,Sacramento,2023,805,7.4
+Diphacinone,Sacramento,2024,130,0.1
+Diphacinone,Sacramento,2025,44,0.0
+Diphacinone,San Benito,2020,108,0.2
+Diphacinone,San Benito,2021,128,0.2
+Diphacinone,San Benito,2022,172,0.3
+Diphacinone,San Benito,2023,155,0.3
+Diphacinone,San Benito,2024,31,0.1
+Diphacinone,San Benito,2025,229,0.2
+Diphacinone,San Bernardino,2020,1010,1.0
+Diphacinone,San Bernardino,2021,2132,1.8
+Diphacinone,San Bernardino,2022,2355,2.5
+Diphacinone,San Bernardino,2023,2229,2.5
+Diphacinone,San Bernardino,2024,460,0.4
+Diphacinone,San Bernardino,2025,186,0.2
+Diphacinone,San Diego,2020,2446,3.3
+Diphacinone,San Diego,2021,4012,16.5
+Diphacinone,San Diego,2022,3539,12.2
+Diphacinone,San Diego,2023,3190,13.0
+Diphacinone,San Diego,2024,908,0.5
+Diphacinone,San Diego,2025,556,0.5
+Diphacinone,San Francisco,2020,154,0.1
+Diphacinone,San Francisco,2021,382,0.5
+Diphacinone,San Francisco,2022,440,0.5
+Diphacinone,San Francisco,2023,476,0.4
+Diphacinone,San Francisco,2024,35,0.0
+Diphacinone,San Francisco,2025,4,0.0
+Diphacinone,San Joaquin,2020,434,0.7
+Diphacinone,San Joaquin,2021,666,0.8
+Diphacinone,San Joaquin,2022,713,0.6
+Diphacinone,San Joaquin,2023,772,1.7
+Diphacinone,San Joaquin,2024,233,0.2
+Diphacinone,San Joaquin,2025,124,0.2
+Diphacinone,San Luis Obispo,2020,570,1.8
+Diphacinone,San Luis Obispo,2021,798,1.9
+Diphacinone,San Luis Obispo,2022,810,2.0
+Diphacinone,San Luis Obispo,2023,893,1.6
+Diphacinone,San Luis Obispo,2024,425,1.1
+Diphacinone,San Luis Obispo,2025,357,1.0
+Diphacinone,San Mateo,2020,336,0.2
+Diphacinone,San Mateo,2021,645,1.1
+Diphacinone,San Mateo,2022,618,0.5
+Diphacinone,San Mateo,2023,673,0.7
+Diphacinone,San Mateo,2024,30,0.0
+Diphacinone,Santa Barbara,2020,515,1.1
+Diphacinone,Santa Barbara,2021,817,2.0
+Diphacinone,Santa Barbara,2022,839,2.3
+Diphacinone,Santa Barbara,2023,745,2.0
+Diphacinone,Santa Barbara,2024,193,0.6
+Diphacinone,Santa Barbara,2025,88,0.2
+Diphacinone,Santa Clara,2020,438,0.6
+Diphacinone,Santa Clara,2021,963,1.6
+Diphacinone,Santa Clara,2022,975,3.7
+Diphacinone,Santa Clara,2023,968,1.8
+Diphacinone,Santa Clara,2024,98,0.0
+Diphacinone,Santa Clara,2025,59,0.0
+Diphacinone,Santa Cruz,2020,148,0.1
+Diphacinone,Santa Cruz,2021,319,0.2
+Diphacinone,Santa Cruz,2022,296,0.7
+Diphacinone,Santa Cruz,2023,318,0.3
+Diphacinone,Santa Cruz,2024,57,0.0
+Diphacinone,Santa Cruz,2025,40,0.0
+Diphacinone,Shasta,2020,84,0.0
+Diphacinone,Shasta,2021,196,0.1
+Diphacinone,Shasta,2022,185,0.1
+Diphacinone,Shasta,2023,184,0.1
+Diphacinone,Shasta,2024,31,0.0
+Diphacinone,Shasta,2025,4,0.0
+Diphacinone,Sierra,2020,10,0.0
+Diphacinone,Sierra,2021,26,0.0
+Diphacinone,Sierra,2022,28,0.0
+Diphacinone,Sierra,2023,21,0.0
+Diphacinone,Siskiyou,2020,23,0.0
+Diphacinone,Siskiyou,2021,75,0.0
+Diphacinone,Siskiyou,2022,96,0.0
+Diphacinone,Siskiyou,2023,74,0.0
+Diphacinone,Siskiyou,2024,10,0.0
+Diphacinone,Siskiyou,2025,9,0.0
+Diphacinone,Solano,2020,242,0.1
+Diphacinone,Solano,2021,534,0.2
+Diphacinone,Solano,2022,492,0.2
+Diphacinone,Solano,2023,552,0.3
+Diphacinone,Solano,2024,56,0.0
+Diphacinone,Solano,2025,37,0.0
+Diphacinone,Sonoma,2020,180,0.3
+Diphacinone,Sonoma,2021,393,0.4
+Diphacinone,Sonoma,2022,475,0.7
+Diphacinone,Sonoma,2023,421,0.8
+Diphacinone,Sonoma,2024,54,0.0
+Diphacinone,Sonoma,2025,31,0.0
+Diphacinone,Stanislaus,2020,381,0.9
+Diphacinone,Stanislaus,2021,609,1.2
+Diphacinone,Stanislaus,2022,715,1.3
+Diphacinone,Stanislaus,2023,745,1.1
+Diphacinone,Stanislaus,2024,261,0.6
+Diphacinone,Stanislaus,2025,21,0.1
+Diphacinone,Sutter,2020,146,0.1
+Diphacinone,Sutter,2021,324,0.3
+Diphacinone,Sutter,2022,316,0.3
+Diphacinone,Sutter,2023,316,0.3
+Diphacinone,Sutter,2024,33,0.1
+Diphacinone,Sutter,2025,14,0.0
+Diphacinone,Tehama,2020,197,0.1
+Diphacinone,Tehama,2021,254,0.1
+Diphacinone,Tehama,2022,259,0.2
+Diphacinone,Tehama,2023,214,0.1
+Diphacinone,Tehama,2024,32,0.1
+Diphacinone,Tehama,2025,24,0.1
+Diphacinone,Trinity,2020,1,0.0
+Diphacinone,Trinity,2021,11,0.0
+Diphacinone,Trinity,2022,26,0.0
+Diphacinone,Trinity,2023,23,0.0
+Diphacinone,Trinity,2024,3,0.0
+Diphacinone,Trinity,2025,1,0.0
+Diphacinone,Tulare,2020,531,1.5
+Diphacinone,Tulare,2021,737,3.4
+Diphacinone,Tulare,2022,868,4.1
+Diphacinone,Tulare,2023,648,5.5
+Diphacinone,Tulare,2024,510,3.0
+Diphacinone,Tulare,2025,526,1.9
+Diphacinone,Tuolumne,2020,66,0.0
+Diphacinone,Tuolumne,2021,104,0.0
+Diphacinone,Tuolumne,2022,112,0.0
+Diphacinone,Tuolumne,2023,102,0.0
+Diphacinone,Tuolumne,2024,12,0.0
+Diphacinone,Ventura,2020,937,1.2
+Diphacinone,Ventura,2021,1265,2.0
+Diphacinone,Ventura,2022,1172,1.3
+Diphacinone,Ventura,2023,1115,2.6
+Diphacinone,Ventura,2024,512,0.3
+Diphacinone,Ventura,2025,328,0.2
+Diphacinone,Yolo,2020,254,0.3
+Diphacinone,Yolo,2021,390,0.3
+Diphacinone,Yolo,2022,336,0.2
+Diphacinone,Yolo,2023,370,0.3
+Diphacinone,Yolo,2024,80,0.1
+Diphacinone,Yolo,2025,59,0.1
+Diphacinone,Yuba,2020,204,0.2
+Diphacinone,Yuba,2021,262,0.1
+Diphacinone,Yuba,2022,251,0.1
+Diphacinone,Yuba,2023,266,0.1
+Diphacinone,Yuba,2024,22,0.5
+Diphacinone,Yuba,2025,1,0.0

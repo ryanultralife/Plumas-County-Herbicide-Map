@@ -1,0 +1,337 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Metribuzin,Alabama,2013,458,8680,26
+Metribuzin,Alabama,2014,6915,15839,2
+Metribuzin,Alabama,2015,17085,42239,0
+Metribuzin,Alabama,2016,23645,32827,36
+Metribuzin,Alabama,2017,22271,33354,11
+Metribuzin,Alabama,2018,986,11045,29
+Metribuzin,Alabama,2019,4878,11457,16
+Metribuzin,Arizona,2013,154,22520,3
+Metribuzin,Arizona,2014,2,10253,9
+Metribuzin,Arizona,2015,12,9268,3
+Metribuzin,Arizona,2016,1,8827,9
+Metribuzin,Arizona,2017,509,37810,2
+Metribuzin,Arizona,2018,338,11255,4
+Metribuzin,Arizona,2019,12,13,3
+Metribuzin,Arkansas,2013,78624,125242,17
+Metribuzin,Arkansas,2014,71503,74054,22
+Metribuzin,Arkansas,2015,12152,115182,29
+Metribuzin,Arkansas,2016,302090,313028,18
+Metribuzin,Arkansas,2017,448026,461089,19
+Metribuzin,Arkansas,2018,367354,369606,3
+Metribuzin,Arkansas,2019,257955,262867,4
+Metribuzin,California,2013,26112,26112,0
+Metribuzin,California,2014,23831,23831,0
+Metribuzin,California,2015,28028,28028,0
+Metribuzin,California,2016,22612,22612,0
+Metribuzin,California,2017,21346,21346,0
+Metribuzin,California,2018,26405,26405,0
+Metribuzin,California,2019,24464,24464,0
+Metribuzin,Colorado,2013,23634,39957,9
+Metribuzin,Colorado,2014,11595,43477,10
+Metribuzin,Colorado,2015,15948,86547,10
+Metribuzin,Colorado,2016,20347,54907,6
+Metribuzin,Colorado,2017,26521,84525,5
+Metribuzin,Colorado,2018,20845,52763,9
+Metribuzin,Colorado,2019,54738,78716,13
+Metribuzin,Connecticut,2013,27,27,0
+Metribuzin,Connecticut,2014,15,15,0
+Metribuzin,Connecticut,2015,24,30,0
+Metribuzin,Connecticut,2016,9,9,0
+Metribuzin,Connecticut,2017,7,7,0
+Metribuzin,Connecticut,2018,23,23,0
+Metribuzin,Connecticut,2019,20,20,0
+Metribuzin,Delaware,2013,441,1598,0
+Metribuzin,Delaware,2014,2505,2505,0
+Metribuzin,Delaware,2015,4672,5729,0
+Metribuzin,Delaware,2016,1455,3606,2
+Metribuzin,Delaware,2017,741,3132,0
+Metribuzin,Delaware,2018,11647,11647,0
+Metribuzin,Delaware,2019,17416,21166,0
+Metribuzin,Florida,2013,256083,257085,1
+Metribuzin,Florida,2014,142005,143707,1
+Metribuzin,Florida,2015,172946,175235,1
+Metribuzin,Florida,2016,91654,93008,2
+Metribuzin,Florida,2017,17142,21837,15
+Metribuzin,Florida,2018,13820,16677,4
+Metribuzin,Florida,2019,22982,29805,17
+Metribuzin,Georgia,2013,2187,6163,72
+Metribuzin,Georgia,2014,2227,6427,68
+Metribuzin,Georgia,2015,288,6529,72
+Metribuzin,Georgia,2016,4,6801,113
+Metribuzin,Georgia,2017,968,7783,91
+Metribuzin,Georgia,2018,847,5517,69
+Metribuzin,Georgia,2019,140,2643,86
+Metribuzin,Idaho,2013,185011,197528,0
+Metribuzin,Idaho,2014,221738,234315,0
+Metribuzin,Idaho,2015,264352,275617,0
+Metribuzin,Idaho,2016,264205,270855,1
+Metribuzin,Idaho,2017,248464,261039,1
+Metribuzin,Idaho,2018,262850,274787,1
+Metribuzin,Idaho,2019,218270,235959,0
+Metribuzin,Illinois,2013,167844,209634,0
+Metribuzin,Illinois,2014,193910,262463,0
+Metribuzin,Illinois,2015,296680,308695,0
+Metribuzin,Illinois,2016,438430,485093,0
+Metribuzin,Illinois,2017,756023,790313,0
+Metribuzin,Illinois,2018,743362,767958,0
+Metribuzin,Illinois,2019,612246,680203,5
+Metribuzin,Indiana,2013,150524,166892,0
+Metribuzin,Indiana,2014,224782,292308,0
+Metribuzin,Indiana,2015,475956,519988,0
+Metribuzin,Indiana,2016,274114,290709,0
+Metribuzin,Indiana,2017,279561,344243,1
+Metribuzin,Indiana,2018,454488,474917,0
+Metribuzin,Indiana,2019,289692,330278,0
+Metribuzin,Iowa,2013,56093,100239,3
+Metribuzin,Iowa,2014,154058,171770,0
+Metribuzin,Iowa,2015,274366,318984,0
+Metribuzin,Iowa,2016,246418,287501,0
+Metribuzin,Iowa,2017,283640,314586,0
+Metribuzin,Iowa,2018,293970,350573,0
+Metribuzin,Iowa,2019,198104,232307,0
+Metribuzin,Kansas,2013,79261,100015,20
+Metribuzin,Kansas,2014,80112,144768,17
+Metribuzin,Kansas,2015,206768,245974,0
+Metribuzin,Kansas,2016,201877,312849,4
+Metribuzin,Kansas,2017,370120,464740,0
+Metribuzin,Kansas,2018,382440,432851,9
+Metribuzin,Kansas,2019,243996,361242,9
+Metribuzin,Kentucky,2013,25470,41519,0
+Metribuzin,Kentucky,2014,25450,52754,12
+Metribuzin,Kentucky,2015,109920,117467,12
+Metribuzin,Kentucky,2016,114967,120757,24
+Metribuzin,Kentucky,2017,93684,97501,21
+Metribuzin,Kentucky,2018,75914,88311,12
+Metribuzin,Kentucky,2019,61160,69570,24
+Metribuzin,Louisiana,2013,731362,746411,8
+Metribuzin,Louisiana,2014,677514,729789,16
+Metribuzin,Louisiana,2015,751404,762616,24
+Metribuzin,Louisiana,2016,786130,789207,14
+Metribuzin,Louisiana,2017,133066,143523,22
+Metribuzin,Louisiana,2018,193959,216961,24
+Metribuzin,Louisiana,2019,92863,95029,15
+Metribuzin,Maine,2013,19300,19299,0
+Metribuzin,Maine,2014,14514,14514,0
+Metribuzin,Maine,2015,14853,14864,9
+Metribuzin,Maine,2016,19809,19875,9
+Metribuzin,Maine,2017,20059,20332,9
+Metribuzin,Maine,2018,19604,19693,9
+Metribuzin,Maine,2019,15362,15353,0
+Metribuzin,Maryland,2013,15075,15948,0
+Metribuzin,Maryland,2014,13799,14217,0
+Metribuzin,Maryland,2015,859,6916,0
+Metribuzin,Maryland,2016,17042,41721,10
+Metribuzin,Maryland,2017,26364,33778,0
+Metribuzin,Maryland,2018,26759,39957,0
+Metribuzin,Maryland,2019,23816,23816,0
+Metribuzin,Massachusetts,2013,930,930,0
+Metribuzin,Massachusetts,2014,1012,1012,0
+Metribuzin,Massachusetts,2015,912,1101,0
+Metribuzin,Massachusetts,2016,347,342,0
+Metribuzin,Massachusetts,2017,315,315,0
+Metribuzin,Massachusetts,2018,909,909,0
+Metribuzin,Massachusetts,2019,776,776,0
+Metribuzin,Michigan,2013,43661,66355,0
+Metribuzin,Michigan,2014,94740,116094,0
+Metribuzin,Michigan,2015,88657,104028,0
+Metribuzin,Michigan,2016,194843,209979,0
+Metribuzin,Michigan,2017,117525,138016,1
+Metribuzin,Michigan,2018,140706,155526,5
+Metribuzin,Michigan,2019,166735,176910,13
+Metribuzin,Minnesota,2013,36034,64925,13
+Metribuzin,Minnesota,2014,50363,100988,0
+Metribuzin,Minnesota,2015,133376,154680,12
+Metribuzin,Minnesota,2016,166370,206040,0
+Metribuzin,Minnesota,2017,262455,306537,12
+Metribuzin,Minnesota,2018,200487,228460,0
+Metribuzin,Minnesota,2019,111474,123631,0
+Metribuzin,Mississippi,2013,29510,33315,17
+Metribuzin,Mississippi,2014,155192,172507,17
+Metribuzin,Mississippi,2015,212809,217477,8
+Metribuzin,Mississippi,2016,197926,206037,23
+Metribuzin,Mississippi,2017,221670,239495,8
+Metribuzin,Mississippi,2018,311319,321978,8
+Metribuzin,Mississippi,2019,241925,280138,36
+Metribuzin,Missouri,2013,144046,180869,17
+Metribuzin,Missouri,2014,67606,83405,17
+Metribuzin,Missouri,2015,201951,212889,17
+Metribuzin,Missouri,2016,145099,164440,17
+Metribuzin,Missouri,2017,199061,228256,27
+Metribuzin,Missouri,2018,288705,328713,11
+Metribuzin,Missouri,2019,190297,221602,6
+Metribuzin,Montana,2013,7869,26051,28
+Metribuzin,Montana,2014,7237,64195,20
+Metribuzin,Montana,2015,7783,54869,10
+Metribuzin,Montana,2016,8699,44390,21
+Metribuzin,Montana,2017,3105,64946,24
+Metribuzin,Montana,2018,6844,55105,31
+Metribuzin,Montana,2019,3999,34396,23
+Metribuzin,Nebraska,2013,58452,113479,26
+Metribuzin,Nebraska,2014,65239,99725,17
+Metribuzin,Nebraska,2015,67398,203484,25
+Metribuzin,Nebraska,2016,100831,130441,15
+Metribuzin,Nebraska,2017,130021,183615,16
+Metribuzin,Nebraska,2018,159455,212319,18
+Metribuzin,Nebraska,2019,133198,182875,34
+Metribuzin,Nevada,2013,20982,34753,4
+Metribuzin,Nevada,2014,2465,24374,6
+Metribuzin,Nevada,2015,3748,12573,6
+Metribuzin,Nevada,2016,3775,6456,4
+Metribuzin,Nevada,2017,19431,19431,0
+Metribuzin,Nevada,2018,9312,9312,0
+Metribuzin,Nevada,2019,2762,2762,0
+Metribuzin,New Hampshire,2013,25,25,0
+Metribuzin,New Hampshire,2014,25,25,0
+Metribuzin,New Hampshire,2015,32,39,0
+Metribuzin,New Hampshire,2016,11,11,0
+Metribuzin,New Hampshire,2017,21,21,0
+Metribuzin,New Hampshire,2018,26,26,0
+Metribuzin,New Hampshire,2019,23,23,0
+Metribuzin,New Jersey,2013,1832,1832,0
+Metribuzin,New Jersey,2014,1335,1335,0
+Metribuzin,New Jersey,2015,3545,3545,0
+Metribuzin,New Jersey,2016,3504,3504,0
+Metribuzin,New Jersey,2017,1383,1383,0
+Metribuzin,New Jersey,2018,1672,1672,0
+Metribuzin,New Jersey,2019,6311,6311,0
+Metribuzin,New Mexico,2013,2302,5583,10
+Metribuzin,New Mexico,2014,917,6307,12
+Metribuzin,New Mexico,2015,7471,11114,5
+Metribuzin,New Mexico,2016,2306,8736,6
+Metribuzin,New Mexico,2017,4570,9997,6
+Metribuzin,New Mexico,2018,5012,7604,6
+Metribuzin,New Mexico,2019,2686,6277,13
+Metribuzin,New York,2013,7388,7497,5
+Metribuzin,New York,2014,9665,20810,0
+Metribuzin,New York,2015,8095,10013,8
+Metribuzin,New York,2016,7208,14434,10
+Metribuzin,New York,2017,7332,13972,8
+Metribuzin,New York,2018,4997,5085,0
+Metribuzin,New York,2019,6606,11127,10
+Metribuzin,North Carolina,2013,31017,44179,3
+Metribuzin,North Carolina,2014,58014,80811,14
+Metribuzin,North Carolina,2015,144142,214270,3
+Metribuzin,North Carolina,2016,13282,43592,17
+Metribuzin,North Carolina,2017,39234,39951,2
+Metribuzin,North Carolina,2018,17268,63337,20
+Metribuzin,North Carolina,2019,11222,20633,19
+Metribuzin,North Dakota,2013,23947,38597,4
+Metribuzin,North Dakota,2014,66950,82073,2
+Metribuzin,North Dakota,2015,97319,107969,4
+Metribuzin,North Dakota,2016,261813,301035,3
+Metribuzin,North Dakota,2017,404436,451878,4
+Metribuzin,North Dakota,2018,234141,293590,7
+Metribuzin,North Dakota,2019,177692,211148,12
+Metribuzin,Ohio,2013,262047,277554,8
+Metribuzin,Ohio,2014,273126,292225,0
+Metribuzin,Ohio,2015,401719,411635,0
+Metribuzin,Ohio,2016,519667,528329,0
+Metribuzin,Ohio,2017,426953,439897,0
+Metribuzin,Ohio,2018,349256,374032,7
+Metribuzin,Ohio,2019,390391,404349,0
+Metribuzin,Oklahoma,2013,586,6963,42
+Metribuzin,Oklahoma,2014,221,7315,47
+Metribuzin,Oklahoma,2015,403,20497,48
+Metribuzin,Oklahoma,2016,2799,17719,36
+Metribuzin,Oklahoma,2017,8122,52213,60
+Metribuzin,Oklahoma,2018,7003,22063,37
+Metribuzin,Oklahoma,2019,13782,23780,36
+Metribuzin,Oregon,2013,55338,69617,2
+Metribuzin,Oregon,2014,62180,80163,4
+Metribuzin,Oregon,2015,21134,62664,5
+Metribuzin,Oregon,2016,21023,31696,1
+Metribuzin,Oregon,2017,42671,47495,0
+Metribuzin,Oregon,2018,45745,67673,2
+Metribuzin,Oregon,2019,68033,107568,2
+Metribuzin,Pennsylvania,2013,6952,11160,0
+Metribuzin,Pennsylvania,2014,7755,17187,8
+Metribuzin,Pennsylvania,2015,29564,36481,0
+Metribuzin,Pennsylvania,2016,30131,35499,1
+Metribuzin,Pennsylvania,2017,35669,45968,6
+Metribuzin,Pennsylvania,2018,38711,54379,6
+Metribuzin,Pennsylvania,2019,63109,82738,6
+Metribuzin,Rhode Island,2013,142,141,0
+Metribuzin,Rhode Island,2014,153,153,0
+Metribuzin,Rhode Island,2015,142,173,0
+Metribuzin,Rhode Island,2016,54,54,0
+Metribuzin,Rhode Island,2017,124,124,0
+Metribuzin,Rhode Island,2018,152,152,0
+Metribuzin,Rhode Island,2019,130,130,0
+Metribuzin,South Carolina,2013,7969,12595,23
+Metribuzin,South Carolina,2014,2247,4245,23
+Metribuzin,South Carolina,2015,11,14453,14
+Metribuzin,South Carolina,2016,22743,28091,24
+Metribuzin,South Carolina,2017,4720,6216,17
+Metribuzin,South Carolina,2018,74014,78463,17
+Metribuzin,South Carolina,2019,80,6521,20
+Metribuzin,South Dakota,2013,148124,156760,5
+Metribuzin,South Dakota,2014,61287,65901,9
+Metribuzin,South Dakota,2015,160781,208486,9
+Metribuzin,South Dakota,2016,208084,230249,1
+Metribuzin,South Dakota,2017,417126,455140,0
+Metribuzin,South Dakota,2018,349499,391063,3
+Metribuzin,South Dakota,2019,197423,208959,3
+Metribuzin,Tennessee,2013,14123,35461,40
+Metribuzin,Tennessee,2014,38829,48654,0
+Metribuzin,Tennessee,2015,105772,121068,14
+Metribuzin,Tennessee,2016,15383,26724,50
+Metribuzin,Tennessee,2017,106612,134404,53
+Metribuzin,Tennessee,2018,7223,65040,58
+Metribuzin,Tennessee,2019,8740,49417,64
+Metribuzin,Texas,2013,28723,39318,48
+Metribuzin,Texas,2014,2588,8316,38
+Metribuzin,Texas,2015,7641,23962,62
+Metribuzin,Texas,2016,9691,20266,65
+Metribuzin,Texas,2017,13837,36625,88
+Metribuzin,Texas,2018,1646,14133,82
+Metribuzin,Texas,2019,4549,15852,94
+Metribuzin,Utah,2013,7989,13559,3
+Metribuzin,Utah,2014,6705,18760,3
+Metribuzin,Utah,2015,29368,39818,1
+Metribuzin,Utah,2016,31198,41783,1
+Metribuzin,Utah,2017,31364,83687,3
+Metribuzin,Utah,2018,205,47146,8
+Metribuzin,Utah,2019,2088,10415,6
+Metribuzin,Vermont,2013,87,87,0
+Metribuzin,Vermont,2014,269,269,0
+Metribuzin,Vermont,2015,231,241,0
+Metribuzin,Vermont,2016,193,155,0
+Metribuzin,Vermont,2017,218,218,0
+Metribuzin,Vermont,2018,405,405,0
+Metribuzin,Vermont,2019,318,318,0
+Metribuzin,Virginia,2013,6023,45143,21
+Metribuzin,Virginia,2014,9503,16434,0
+Metribuzin,Virginia,2015,5295,12024,0
+Metribuzin,Virginia,2016,34686,71274,62
+Metribuzin,Virginia,2017,19513,49177,12
+Metribuzin,Virginia,2018,3694,8458,12
+Metribuzin,Virginia,2019,1039,20207,22
+Metribuzin,Washington,2013,134732,167510,0
+Metribuzin,Washington,2014,147774,192798,0
+Metribuzin,Washington,2015,86507,110424,0
+Metribuzin,Washington,2016,184916,211953,2
+Metribuzin,Washington,2017,103815,146339,0
+Metribuzin,Washington,2018,109592,188514,0
+Metribuzin,Washington,2019,90865,182273,0
+Metribuzin,West Virginia,2013,1141,1321,11
+Metribuzin,West Virginia,2014,1760,1760,0
+Metribuzin,West Virginia,2015,1225,1225,0
+Metribuzin,West Virginia,2016,1802,1832,23
+Metribuzin,West Virginia,2017,2781,2937,35
+Metribuzin,West Virginia,2018,1389,1389,0
+Metribuzin,West Virginia,2019,1897,1897,0
+Metribuzin,Wisconsin,2013,28333,39285,2
+Metribuzin,Wisconsin,2014,29726,57372,1
+Metribuzin,Wisconsin,2015,34455,66135,11
+Metribuzin,Wisconsin,2016,31242,69345,2
+Metribuzin,Wisconsin,2017,32324,113848,2
+Metribuzin,Wisconsin,2018,86234,133160,10
+Metribuzin,Wisconsin,2019,66874,81844,2
+Metribuzin,Wyoming,2013,943,4219,5
+Metribuzin,Wyoming,2014,130,10409,7
+Metribuzin,Wyoming,2015,3764,11408,9
+Metribuzin,Wyoming,2016,35,8419,7
+Metribuzin,Wyoming,2017,12,11209,17
+Metribuzin,Wyoming,2018,6837,29017,13
+Metribuzin,Wyoming,2019,997,5847,14

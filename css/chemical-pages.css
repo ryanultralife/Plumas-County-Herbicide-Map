@@ -55,3 +55,18 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 .legend .swatch{display:inline-flex;align-items:center;gap:6px}
 .legend i{display:inline-block;width:14px;height:14px;border-radius:3px;border:1px solid #30363d}
 .legend .na{background:#243044}
+/* Text pages and text blocks from build/gen_chemical_pages.py */
+.crumbs{font-size:13px;color:#8b949e;margin-bottom:10px}
+.chem{max-width:860px}
+.chem .lead{font-size:18px;margin:0 0 18px}
+.chem h2{font-size:22px;margin:30px 0 8px}
+.chem h3{font-size:16px;margin:18px 0 6px}
+.chem .map{max-width:640px}
+.chem .map .hint{display:block}
+.chem .chem-maps h2{font-size:18px;margin:0 0 8px}
+.tablewrap{overflow-x:auto;margin:8px 0 12px}
+table.data{border-collapse:collapse;width:100%;font-size:14px}
+table.data th,table.data td{border-bottom:1px solid #1f2a3d;padding:6px 10px;text-align:right}
+table.data th:first-child{text-align:left;font-weight:400}
+table.data thead th{color:#9da7b3;font-weight:700;background:#111a2b}
+.chem .cite{font-size:14px;color:#c9d1d9;background:#111a2b;border:1px solid #1f2a3d;border-radius:8px;padding:10px 12px;overflow-wrap:anywhere}

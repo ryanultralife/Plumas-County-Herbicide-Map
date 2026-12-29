@@ -1,0 +1,283 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Imazamox,Alameda,2020,12,35.7
+Imazamox,Alameda,2021,12,56.3
+Imazamox,Alameda,2022,13,74.6
+Imazamox,Alameda,2023,18,124
+Imazamox,Amador,2020,1,2.9
+Imazamox,Amador,2021,4,2.6
+Imazamox,Amador,2023,1,0.3
+Imazamox,Amador,2025,3,0.6
+Imazamox,Butte,2020,10,23.3
+Imazamox,Butte,2021,9,10.1
+Imazamox,Butte,2022,1,1.5
+Imazamox,Butte,2023,4,2.8
+Imazamox,Butte,2024,8,4.8
+Imazamox,Butte,2025,10,6.2
+Imazamox,Calaveras,2022,1,0.5
+Imazamox,Calaveras,2024,2,0.4
+Imazamox,Calaveras,2025,1,4.2
+Imazamox,Colusa,2020,16,29.5
+Imazamox,Colusa,2021,9,11.5
+Imazamox,Colusa,2022,10,17.5
+Imazamox,Colusa,2023,4,9.7
+Imazamox,Colusa,2024,21,44.1
+Imazamox,Colusa,2025,45,86.1
+Imazamox,Contra Costa,2020,17,17.0
+Imazamox,Contra Costa,2021,24,111
+Imazamox,Contra Costa,2022,12,354
+Imazamox,Contra Costa,2023,27,768
+Imazamox,Contra Costa,2024,22,380
+Imazamox,Contra Costa,2025,35,250
+Imazamox,El Dorado,2020,13,2.5
+Imazamox,El Dorado,2021,9,8.1
+Imazamox,El Dorado,2022,11,1.5
+Imazamox,El Dorado,2023,10,2.8
+Imazamox,El Dorado,2024,16,3.8
+Imazamox,El Dorado,2025,17,12.4
+Imazamox,Fresno,2020,55,382
+Imazamox,Fresno,2021,49,445
+Imazamox,Fresno,2022,53,165
+Imazamox,Fresno,2023,40,166
+Imazamox,Fresno,2024,129,524
+Imazamox,Fresno,2025,97,657
+Imazamox,Glenn,2020,35,80.2
+Imazamox,Glenn,2021,20,41.8
+Imazamox,Glenn,2022,23,28.9
+Imazamox,Glenn,2023,49,112
+Imazamox,Glenn,2024,5,15.8
+Imazamox,Glenn,2025,11,31.7
+Imazamox,Humboldt,2023,1,0.1
+Imazamox,Imperial,2020,817,2193
+Imazamox,Imperial,2021,678,1825
+Imazamox,Imperial,2022,800,2073
+Imazamox,Imperial,2023,870,2195
+Imazamox,Imperial,2024,814,2215
+Imazamox,Imperial,2025,958,2626
+Imazamox,Inyo,2020,5,14.2
+Imazamox,Inyo,2024,1,5.0
+Imazamox,Inyo,2025,5,22.0
+Imazamox,Kern,2020,117,592
+Imazamox,Kern,2021,100,594
+Imazamox,Kern,2022,119,945
+Imazamox,Kern,2023,156,1455
+Imazamox,Kern,2024,134,1295
+Imazamox,Kern,2025,144,1544
+Imazamox,Kings,2020,62,166
+Imazamox,Kings,2021,52,113
+Imazamox,Kings,2022,45,89.4
+Imazamox,Kings,2023,24,91.3
+Imazamox,Kings,2024,17,62.1
+Imazamox,Kings,2025,22,58.4
+Imazamox,Lake,2021,1,1.1
+Imazamox,Lake,2024,1,1.1
+Imazamox,Lake,2025,2,2.5
+Imazamox,Lassen,2020,2,4.4
+Imazamox,Lassen,2021,1,1.0
+Imazamox,Lassen,2022,2,1.9
+Imazamox,Lassen,2023,2,2.2
+Imazamox,Lassen,2024,24,59.3
+Imazamox,Lassen,2025,8,12.0
+Imazamox,Los Angeles,2020,9,40.6
+Imazamox,Los Angeles,2021,3,13.5
+Imazamox,Los Angeles,2022,2,0.5
+Imazamox,Los Angeles,2023,5,9.6
+Imazamox,Los Angeles,2024,3,17.1
+Imazamox,Madera,2020,28,242
+Imazamox,Madera,2021,13,51.8
+Imazamox,Madera,2022,11,71.8
+Imazamox,Madera,2023,14,32.1
+Imazamox,Madera,2024,19,111
+Imazamox,Madera,2025,34,158
+Imazamox,Marin,2020,1,6.4
+Imazamox,Marin,2022,3,6.7
+Imazamox,Marin,2023,2,4.9
+Imazamox,Marin,2024,3,9.8
+Imazamox,Marin,2025,1,0.6
+Imazamox,Mendocino,2020,1,0.1
+Imazamox,Mendocino,2021,1,3.2
+Imazamox,Mendocino,2022,1,5.3
+Imazamox,Mendocino,2024,2,8.4
+Imazamox,Mendocino,2025,2,7.7
+Imazamox,Merced,2020,77,158
+Imazamox,Merced,2021,101,168
+Imazamox,Merced,2022,78,161
+Imazamox,Merced,2023,81,230
+Imazamox,Merced,2024,140,363
+Imazamox,Merced,2025,100,464
+Imazamox,Modoc,2020,11,31.1
+Imazamox,Modoc,2021,7,45.1
+Imazamox,Modoc,2022,8,44.5
+Imazamox,Modoc,2023,16,93.0
+Imazamox,Modoc,2024,18,86.9
+Imazamox,Modoc,2025,34,110
+Imazamox,Mono,2021,1,1.9
+Imazamox,Mono,2022,3,3.3
+Imazamox,Mono,2023,5,7.4
+Imazamox,Mono,2025,13,32.5
+Imazamox,Monterey,2020,7,16.3
+Imazamox,Monterey,2021,2,4.3
+Imazamox,Monterey,2022,8,7.6
+Imazamox,Monterey,2023,6,9.5
+Imazamox,Monterey,2024,5,3.0
+Imazamox,Monterey,2025,1,0.1
+Imazamox,Napa,2020,2,26.4
+Imazamox,Napa,2021,2,1.5
+Imazamox,Napa,2022,3,4.4
+Imazamox,Napa,2023,2,1.4
+Imazamox,Napa,2024,3,2.0
+Imazamox,Napa,2025,5,3.2
+Imazamox,Nevada,2020,6,7.4
+Imazamox,Nevada,2021,4,0.3
+Imazamox,Nevada,2022,6,21.7
+Imazamox,Nevada,2023,12,72.2
+Imazamox,Nevada,2024,11,36.3
+Imazamox,Nevada,2025,18,5.7
+Imazamox,Orange,2020,1,2.1
+Imazamox,Orange,2021,1,14.3
+Imazamox,Orange,2022,2,3.2
+Imazamox,Orange,2023,1,0.3
+Imazamox,Orange,2024,3,6.1
+Imazamox,Orange,2025,5,1.1
+Imazamox,Placer,2020,31,12.4
+Imazamox,Placer,2021,78,16.5
+Imazamox,Placer,2022,81,48.1
+Imazamox,Placer,2023,81,69.3
+Imazamox,Placer,2024,20,57.2
+Imazamox,Placer,2025,93,24.4
+Imazamox,Plumas,2020,4,28.0
+Imazamox,Plumas,2022,3,20.1
+Imazamox,Plumas,2024,3,20.3
+Imazamox,Riverside,2020,346,471
+Imazamox,Riverside,2021,343,407
+Imazamox,Riverside,2022,177,206
+Imazamox,Riverside,2023,190,211
+Imazamox,Riverside,2024,246,280
+Imazamox,Riverside,2025,480,535
+Imazamox,Sacramento,2020,14,19.9
+Imazamox,Sacramento,2021,26,74.9
+Imazamox,Sacramento,2022,28,134
+Imazamox,Sacramento,2023,60,226
+Imazamox,Sacramento,2024,45,395
+Imazamox,Sacramento,2025,46,346
+Imazamox,San Benito,2022,3,2.7
+Imazamox,San Benito,2023,1,1.1
+Imazamox,San Benito,2024,2,0.5
+Imazamox,San Benito,2025,2,1.3
+Imazamox,San Bernardino,2020,7,17.8
+Imazamox,San Bernardino,2021,6,23.8
+Imazamox,San Bernardino,2022,3,2.4
+Imazamox,San Bernardino,2023,5,12.0
+Imazamox,San Bernardino,2024,4,11.6
+Imazamox,San Bernardino,2025,3,12.2
+Imazamox,San Diego,2020,6,1.2
+Imazamox,San Diego,2021,6,0.2
+Imazamox,San Diego,2022,9,6.1
+Imazamox,San Diego,2023,9,7.4
+Imazamox,San Diego,2024,6,2.4
+Imazamox,San Diego,2025,3,1.1
+Imazamox,San Francisco,2020,10,1.2
+Imazamox,San Francisco,2021,6,1.2
+Imazamox,San Francisco,2022,2,0.2
+Imazamox,San Francisco,2023,5,0.8
+Imazamox,San Francisco,2024,6,1.4
+Imazamox,San Francisco,2025,7,1.3
+Imazamox,San Joaquin,2020,75,206
+Imazamox,San Joaquin,2021,99,386
+Imazamox,San Joaquin,2022,67,1688
+Imazamox,San Joaquin,2023,74,1816
+Imazamox,San Joaquin,2024,57,1636
+Imazamox,San Joaquin,2025,84,1279
+Imazamox,San Luis Obispo,2020,14,10.5
+Imazamox,San Luis Obispo,2021,7,5.0
+Imazamox,San Luis Obispo,2022,6,2.8
+Imazamox,San Luis Obispo,2024,4,5.7
+Imazamox,San Luis Obispo,2025,1,1.1
+Imazamox,San Mateo,2020,6,0.6
+Imazamox,San Mateo,2021,12,7.0
+Imazamox,San Mateo,2022,15,20.6
+Imazamox,San Mateo,2023,10,881
+Imazamox,San Mateo,2024,23,600
+Imazamox,San Mateo,2025,29,320
+Imazamox,Santa Barbara,2020,8,5.6
+Imazamox,Santa Barbara,2021,11,7.4
+Imazamox,Santa Barbara,2022,6,2.0
+Imazamox,Santa Barbara,2023,7,2.7
+Imazamox,Santa Barbara,2024,10,2.9
+Imazamox,Santa Barbara,2025,16,9.5
+Imazamox,Santa Clara,2020,7,84.4
+Imazamox,Santa Clara,2021,4,0.9
+Imazamox,Santa Clara,2022,5,6.0
+Imazamox,Santa Clara,2023,5,14.4
+Imazamox,Santa Clara,2024,12,29.2
+Imazamox,Santa Clara,2025,8,15.5
+Imazamox,Santa Cruz,2020,1,0.1
+Imazamox,Santa Cruz,2023,1,0.1
+Imazamox,Santa Cruz,2024,1,0.0
+Imazamox,Shasta,2020,1,1.1
+Imazamox,Shasta,2021,5,2.7
+Imazamox,Shasta,2022,1,1.1
+Imazamox,Shasta,2023,3,1.8
+Imazamox,Shasta,2024,10,22.4
+Imazamox,Shasta,2025,8,5.8
+Imazamox,Sierra,2020,1,3.3
+Imazamox,Siskiyou,2020,27,70.6
+Imazamox,Siskiyou,2021,20,73.1
+Imazamox,Siskiyou,2022,15,68.2
+Imazamox,Siskiyou,2023,48,114
+Imazamox,Siskiyou,2024,52,104
+Imazamox,Siskiyou,2025,27,69.4
+Imazamox,Solano,2020,17,17.4
+Imazamox,Solano,2021,39,102
+Imazamox,Solano,2022,18,74.4
+Imazamox,Solano,2023,19,92.6
+Imazamox,Solano,2024,27,293
+Imazamox,Solano,2025,31,179
+Imazamox,Sonoma,2020,3,35.1
+Imazamox,Sonoma,2021,1,0.5
+Imazamox,Sonoma,2022,2,1.3
+Imazamox,Sonoma,2023,4,4.2
+Imazamox,Sonoma,2024,4,1.4
+Imazamox,Sonoma,2025,5,3.7
+Imazamox,Stanislaus,2020,39,56.5
+Imazamox,Stanislaus,2021,66,160
+Imazamox,Stanislaus,2022,43,166
+Imazamox,Stanislaus,2023,68,296
+Imazamox,Stanislaus,2024,61,505
+Imazamox,Stanislaus,2025,50,79.0
+Imazamox,Sutter,2020,6,9.5
+Imazamox,Sutter,2021,6,9.3
+Imazamox,Sutter,2022,1,1.1
+Imazamox,Sutter,2023,16,26.9
+Imazamox,Sutter,2024,17,39.2
+Imazamox,Sutter,2025,13,56.8
+Imazamox,Tehama,2020,3,2.3
+Imazamox,Tehama,2021,3,8.7
+Imazamox,Tehama,2022,1,2.5
+Imazamox,Tehama,2023,3,6.2
+Imazamox,Tehama,2024,1,10.5
+Imazamox,Tehama,2025,5,35.7
+Imazamox,Tulare,2020,105,211
+Imazamox,Tulare,2021,65,161
+Imazamox,Tulare,2022,58,170
+Imazamox,Tulare,2023,62,153
+Imazamox,Tulare,2024,53,159
+Imazamox,Tulare,2025,40,110
+Imazamox,Tuolumne,2020,1,1.1
+Imazamox,Tuolumne,2021,1,1.1
+Imazamox,Tuolumne,2022,2,1.1
+Imazamox,Tuolumne,2024,2,0.5
+Imazamox,Tuolumne,2025,2,6.5
+Imazamox,Ventura,2023,1,1.1
+Imazamox,Ventura,2024,2,1.2
+Imazamox,Ventura,2025,1,0.0
+Imazamox,Yolo,2020,54,187
+Imazamox,Yolo,2021,23,56.5
+Imazamox,Yolo,2022,24,49.9
+Imazamox,Yolo,2023,72,161
+Imazamox,Yolo,2024,47,134
+Imazamox,Yolo,2025,65,206
+Imazamox,Yuba,2020,1,0.2
+Imazamox,Yuba,2022,2,2.8
+Imazamox,Yuba,2023,6,15.1
+Imazamox,Yuba,2024,5,13.8
+Imazamox,Yuba,2025,8,7.2

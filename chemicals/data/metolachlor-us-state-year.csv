@@ -1,0 +1,337 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Metolachlor,Alabama,2013,416401,640646,0
+Metolachlor,Alabama,2014,352354,787485,0
+Metolachlor,Alabama,2015,205821,622894,0
+Metolachlor,Alabama,2016,663618,821177,0
+Metolachlor,Alabama,2017,583590,842475,0
+Metolachlor,Alabama,2018,319350,781208,0
+Metolachlor,Alabama,2019,343364,543653,0
+Metolachlor,Arizona,2013,22418,22418,0
+Metolachlor,Arizona,2014,15669,15670,0
+Metolachlor,Arizona,2015,8280,8375,0
+Metolachlor,Arizona,2016,17491,17596,0
+Metolachlor,Arizona,2017,19173,19219,1
+Metolachlor,Arizona,2018,10200,10286,0
+Metolachlor,Arizona,2019,99296,101136,0
+Metolachlor,Arkansas,2013,3206308,3440428,3
+Metolachlor,Arkansas,2014,2491152,2648495,4
+Metolachlor,Arkansas,2015,3326698,3538787,1
+Metolachlor,Arkansas,2016,4272712,4362276,5
+Metolachlor,Arkansas,2017,4675097,4851676,1
+Metolachlor,Arkansas,2018,5655263,5853643,1
+Metolachlor,Arkansas,2019,4079106,4191288,2
+Metolachlor,California,2013,389254,389254,0
+Metolachlor,California,2014,428101,428101,0
+Metolachlor,California,2015,418633,418633,0
+Metolachlor,California,2016,386451,386451,0
+Metolachlor,California,2017,387943,387943,0
+Metolachlor,California,2018,389600,389600,0
+Metolachlor,California,2019,332394,332394,0
+Metolachlor,Colorado,2013,686659,832955,1
+Metolachlor,Colorado,2014,367898,554674,0
+Metolachlor,Colorado,2015,587502,693411,0
+Metolachlor,Colorado,2016,1122735,1226296,1
+Metolachlor,Colorado,2017,566736,861890,0
+Metolachlor,Colorado,2018,860415,1034134,1
+Metolachlor,Colorado,2019,560200,1009373,1
+Metolachlor,Connecticut,2013,27763,27849,0
+Metolachlor,Connecticut,2014,7694,8201,0
+Metolachlor,Connecticut,2015,8375,8684,0
+Metolachlor,Connecticut,2016,28224,28973,0
+Metolachlor,Connecticut,2017,14084,13786,0
+Metolachlor,Connecticut,2018,12238,12935,0
+Metolachlor,Connecticut,2019,14173,13964,0
+Metolachlor,Delaware,2013,188170,316286,0
+Metolachlor,Delaware,2014,97069,163199,0
+Metolachlor,Delaware,2015,238401,309235,0
+Metolachlor,Delaware,2016,148905,285407,0
+Metolachlor,Delaware,2017,83899,263136,0
+Metolachlor,Delaware,2018,34728,136820,0
+Metolachlor,Delaware,2019,234791,293598,0
+Metolachlor,Florida,2013,211976,221449,0
+Metolachlor,Florida,2014,186912,240332,0
+Metolachlor,Florida,2015,129284,238283,1
+Metolachlor,Florida,2016,179764,237222,0
+Metolachlor,Florida,2017,198755,291193,1
+Metolachlor,Florida,2018,159013,245919,3
+Metolachlor,Florida,2019,93349,117576,2
+Metolachlor,Georgia,2013,1010021,1347333,1
+Metolachlor,Georgia,2014,1034346,1248409,1
+Metolachlor,Georgia,2015,901181,1202067,1
+Metolachlor,Georgia,2016,982640,1166489,1
+Metolachlor,Georgia,2017,741893,907851,14
+Metolachlor,Georgia,2018,731967,1183254,3
+Metolachlor,Georgia,2019,748635,876153,7
+Metolachlor,Idaho,2013,107656,181462,1
+Metolachlor,Idaho,2014,135608,312061,1
+Metolachlor,Idaho,2015,103702,224835,1
+Metolachlor,Idaho,2016,131603,229816,1
+Metolachlor,Idaho,2017,102977,177778,1
+Metolachlor,Idaho,2018,128659,220489,3
+Metolachlor,Idaho,2019,169545,213208,3
+Metolachlor,Illinois,2013,5547733,5786088,0
+Metolachlor,Illinois,2014,4887562,5337301,0
+Metolachlor,Illinois,2015,7417578,8166830,0
+Metolachlor,Illinois,2016,9139769,9253110,0
+Metolachlor,Illinois,2017,9020814,9443905,0
+Metolachlor,Illinois,2018,10650670,10880601,0
+Metolachlor,Illinois,2019,8952911,9480967,0
+Metolachlor,Indiana,2013,2425720,2678069,0
+Metolachlor,Indiana,2014,2054005,2544043,0
+Metolachlor,Indiana,2015,2548881,2898284,0
+Metolachlor,Indiana,2016,2902241,3122971,0
+Metolachlor,Indiana,2017,3343376,3608676,0
+Metolachlor,Indiana,2018,3608737,3830517,0
+Metolachlor,Indiana,2019,3678859,4048112,0
+Metolachlor,Iowa,2013,3401534,4070851,0
+Metolachlor,Iowa,2014,3942688,4292197,0
+Metolachlor,Iowa,2015,5426469,5752586,0
+Metolachlor,Iowa,2016,6999321,7088638,0
+Metolachlor,Iowa,2017,6698095,6756430,0
+Metolachlor,Iowa,2018,6647263,7034749,0
+Metolachlor,Iowa,2019,6941579,7181514,0
+Metolachlor,Kansas,2013,5456447,5804928,0
+Metolachlor,Kansas,2014,4332453,4604508,0
+Metolachlor,Kansas,2015,5337943,5767353,0
+Metolachlor,Kansas,2016,5878792,6091101,0
+Metolachlor,Kansas,2017,6366932,6975772,0
+Metolachlor,Kansas,2018,6406591,6660280,0
+Metolachlor,Kansas,2019,6217469,6594171,0
+Metolachlor,Kentucky,2013,391528,992290,0
+Metolachlor,Kentucky,2014,747060,1086244,0
+Metolachlor,Kentucky,2015,935345,1201371,0
+Metolachlor,Kentucky,2016,798569,1016592,0
+Metolachlor,Kentucky,2017,662210,1044502,0
+Metolachlor,Kentucky,2018,843837,1197738,0
+Metolachlor,Kentucky,2019,1946993,2204493,0
+Metolachlor,Louisiana,2013,785917,969672,5
+Metolachlor,Louisiana,2014,598858,869450,4
+Metolachlor,Louisiana,2015,1095969,2009347,7
+Metolachlor,Louisiana,2016,1185222,1450454,7
+Metolachlor,Louisiana,2017,1278380,2086001,4
+Metolachlor,Louisiana,2018,1877655,1956597,12
+Metolachlor,Louisiana,2019,2041537,2244140,5
+Metolachlor,Maine,2013,18664,44650,0
+Metolachlor,Maine,2014,16966,48509,0
+Metolachlor,Maine,2015,15351,17390,0
+Metolachlor,Maine,2016,12257,24295,0
+Metolachlor,Maine,2017,22634,24267,0
+Metolachlor,Maine,2018,17166,71729,1
+Metolachlor,Maine,2019,20643,77406,1
+Metolachlor,Maryland,2013,504251,631340,0
+Metolachlor,Maryland,2014,453069,559694,0
+Metolachlor,Maryland,2015,431021,541502,0
+Metolachlor,Maryland,2016,355273,627811,0
+Metolachlor,Maryland,2017,486787,775655,0
+Metolachlor,Maryland,2018,299837,382631,0
+Metolachlor,Maryland,2019,471180,574258,0
+Metolachlor,Massachusetts,2013,21095,22988,0
+Metolachlor,Massachusetts,2014,21134,21777,0
+Metolachlor,Massachusetts,2015,16528,16813,0
+Metolachlor,Massachusetts,2016,16344,18241,1
+Metolachlor,Massachusetts,2017,21854,21610,0
+Metolachlor,Massachusetts,2018,25222,25235,0
+Metolachlor,Massachusetts,2019,15936,15944,0
+Metolachlor,Michigan,2013,1217512,1324176,0
+Metolachlor,Michigan,2014,1395173,1991528,0
+Metolachlor,Michigan,2015,1220553,1373092,0
+Metolachlor,Michigan,2016,1195819,1351480,0
+Metolachlor,Michigan,2017,1417282,1604044,0
+Metolachlor,Michigan,2018,1448919,1675865,0
+Metolachlor,Michigan,2019,1077687,1234122,0
+Metolachlor,Minnesota,2013,2370086,2676912,0
+Metolachlor,Minnesota,2014,1427423,1994643,0
+Metolachlor,Minnesota,2015,2029996,2379910,0
+Metolachlor,Minnesota,2016,3311273,3480393,0
+Metolachlor,Minnesota,2017,3574332,3830200,0
+Metolachlor,Minnesota,2018,3454360,3772387,0
+Metolachlor,Minnesota,2019,3610046,3894243,0
+Metolachlor,Mississippi,2013,2254866,2713789,1
+Metolachlor,Mississippi,2014,1952453,2491264,0
+Metolachlor,Mississippi,2015,3437553,3823472,0
+Metolachlor,Mississippi,2016,2148405,2409960,0
+Metolachlor,Mississippi,2017,2320571,2828658,5
+Metolachlor,Mississippi,2018,2140556,2488582,7
+Metolachlor,Mississippi,2019,1808686,2568274,0
+Metolachlor,Missouri,2013,1792194,2106960,0
+Metolachlor,Missouri,2014,2980644,3323990,0
+Metolachlor,Missouri,2015,3218672,3552273,5
+Metolachlor,Missouri,2016,4062566,4206518,0
+Metolachlor,Missouri,2017,3587641,4082524,3
+Metolachlor,Missouri,2018,4123384,4282113,0
+Metolachlor,Missouri,2019,2962912,3523845,1
+Metolachlor,Montana,2013,2953,88251,17
+Metolachlor,Montana,2014,7571,41820,4
+Metolachlor,Montana,2015,36497,131797,7
+Metolachlor,Montana,2016,9763,65484,20
+Metolachlor,Montana,2017,2376,369762,35
+Metolachlor,Montana,2018,5447,236505,27
+Metolachlor,Montana,2019,22528,65758,14
+Metolachlor,Nebraska,2013,4690491,5309144,0
+Metolachlor,Nebraska,2014,4119981,4824708,0
+Metolachlor,Nebraska,2015,4018064,4790818,0
+Metolachlor,Nebraska,2016,5342546,5640044,0
+Metolachlor,Nebraska,2017,4811179,5315411,0
+Metolachlor,Nebraska,2018,4544304,5030256,5
+Metolachlor,Nebraska,2019,4649036,5107567,0
+Metolachlor,Nevada,2013,3709,3645,0
+Metolachlor,Nevada,2014,5699,6147,0
+Metolachlor,Nevada,2015,6413,6413,0
+Metolachlor,Nevada,2016,5926,5954,0
+Metolachlor,Nevada,2017,3662,3662,0
+Metolachlor,Nevada,2018,3045,3045,0
+Metolachlor,Nevada,2019,3083,3083,0
+Metolachlor,New Hampshire,2013,8197,8366,0
+Metolachlor,New Hampshire,2014,4933,5189,0
+Metolachlor,New Hampshire,2015,7285,7463,0
+Metolachlor,New Hampshire,2016,5064,5531,0
+Metolachlor,New Hampshire,2017,9104,8932,0
+Metolachlor,New Hampshire,2018,8160,8451,0
+Metolachlor,New Hampshire,2019,6832,6589,0
+Metolachlor,New Jersey,2013,87993,92071,0
+Metolachlor,New Jersey,2014,74738,136411,0
+Metolachlor,New Jersey,2015,80870,83137,0
+Metolachlor,New Jersey,2016,53896,58311,0
+Metolachlor,New Jersey,2017,63455,64528,0
+Metolachlor,New Jersey,2018,74518,76197,0
+Metolachlor,New Jersey,2019,70439,73105,0
+Metolachlor,New Mexico,2013,43350,93442,0
+Metolachlor,New Mexico,2014,189909,279470,0
+Metolachlor,New Mexico,2015,58073,109291,0
+Metolachlor,New Mexico,2016,95378,119524,0
+Metolachlor,New Mexico,2017,171762,175905,0
+Metolachlor,New Mexico,2018,109933,112122,0
+Metolachlor,New Mexico,2019,125473,175476,3
+Metolachlor,New York,2013,586401,704900,1
+Metolachlor,New York,2014,729955,948435,2
+Metolachlor,New York,2015,646521,715718,6
+Metolachlor,New York,2016,622007,723510,1
+Metolachlor,New York,2017,702864,909788,1
+Metolachlor,New York,2018,710325,851322,1
+Metolachlor,New York,2019,706658,853482,0
+Metolachlor,North Carolina,2013,1289613,1507740,0
+Metolachlor,North Carolina,2014,1276548,1493784,0
+Metolachlor,North Carolina,2015,1892415,2641643,0
+Metolachlor,North Carolina,2016,1083600,1317044,0
+Metolachlor,North Carolina,2017,1146355,2057606,0
+Metolachlor,North Carolina,2018,1055631,1657009,1
+Metolachlor,North Carolina,2019,911205,1065655,1
+Metolachlor,North Dakota,2013,203220,720973,4
+Metolachlor,North Dakota,2014,201535,798892,0
+Metolachlor,North Dakota,2015,697979,1556167,4
+Metolachlor,North Dakota,2016,874533,1321481,0
+Metolachlor,North Dakota,2017,753961,1554810,0
+Metolachlor,North Dakota,2018,1616078,2930953,0
+Metolachlor,North Dakota,2019,2194425,2711946,2
+Metolachlor,Ohio,2013,1345248,1536579,0
+Metolachlor,Ohio,2014,2045823,2278687,0
+Metolachlor,Ohio,2015,1420670,1567870,0
+Metolachlor,Ohio,2016,1861414,2038709,1
+Metolachlor,Ohio,2017,2154180,2538710,0
+Metolachlor,Ohio,2018,2295051,2617647,1
+Metolachlor,Ohio,2019,1717212,2121999,1
+Metolachlor,Oklahoma,2013,317404,483848,3
+Metolachlor,Oklahoma,2014,485174,719980,1
+Metolachlor,Oklahoma,2015,994336,1302376,10
+Metolachlor,Oklahoma,2016,526199,647409,4
+Metolachlor,Oklahoma,2017,1099508,1384902,2
+Metolachlor,Oklahoma,2018,1136740,1653934,13
+Metolachlor,Oklahoma,2019,551663,838529,3
+Metolachlor,Oregon,2013,69897,89845,0
+Metolachlor,Oregon,2014,74667,83812,0
+Metolachlor,Oregon,2015,98292,130619,0
+Metolachlor,Oregon,2016,62057,63192,0
+Metolachlor,Oregon,2017,74307,89400,0
+Metolachlor,Oregon,2018,72781,79815,0
+Metolachlor,Oregon,2019,89044,98917,1
+Metolachlor,Pennsylvania,2013,852769,1096790,0
+Metolachlor,Pennsylvania,2014,895644,1296449,0
+Metolachlor,Pennsylvania,2015,807647,1013129,0
+Metolachlor,Pennsylvania,2016,665205,818376,0
+Metolachlor,Pennsylvania,2017,828388,1053139,0
+Metolachlor,Pennsylvania,2018,845046,938857,0
+Metolachlor,Pennsylvania,2019,709201,895220,0
+Metolachlor,Rhode Island,2013,2010,2326,0
+Metolachlor,Rhode Island,2014,2192,2250,0
+Metolachlor,Rhode Island,2015,1817,1872,0
+Metolachlor,Rhode Island,2016,1337,1434,0
+Metolachlor,Rhode Island,2017,2332,2314,0
+Metolachlor,Rhode Island,2018,2579,2614,0
+Metolachlor,Rhode Island,2019,1497,1470,0
+Metolachlor,South Carolina,2013,361301,550739,0
+Metolachlor,South Carolina,2014,518865,634368,0
+Metolachlor,South Carolina,2015,495797,1089105,0
+Metolachlor,South Carolina,2016,370440,530929,0
+Metolachlor,South Carolina,2017,322174,705090,1
+Metolachlor,South Carolina,2018,241524,444503,3
+Metolachlor,South Carolina,2019,302179,454537,0
+Metolachlor,South Dakota,2013,1104043,1408066,1
+Metolachlor,South Dakota,2014,709078,1298856,0
+Metolachlor,South Dakota,2015,1356494,2034918,1
+Metolachlor,South Dakota,2016,2207256,2560576,0
+Metolachlor,South Dakota,2017,1844976,2540845,1
+Metolachlor,South Dakota,2018,1816771,2524866,1
+Metolachlor,South Dakota,2019,1615298,2080623,0
+Metolachlor,Tennessee,2013,887996,1354741,0
+Metolachlor,Tennessee,2014,1439788,1831002,0
+Metolachlor,Tennessee,2015,2190422,2375499,0
+Metolachlor,Tennessee,2016,1372117,1541384,0
+Metolachlor,Tennessee,2017,1343107,1806853,4
+Metolachlor,Tennessee,2018,1244943,1897162,0
+Metolachlor,Tennessee,2019,826346,1310575,0
+Metolachlor,Texas,2013,1891001,2237527,22
+Metolachlor,Texas,2014,2188028,2751244,36
+Metolachlor,Texas,2015,2312243,2749604,11
+Metolachlor,Texas,2016,2595792,3032537,32
+Metolachlor,Texas,2017,1716945,3031196,34
+Metolachlor,Texas,2018,2811906,3681003,27
+Metolachlor,Texas,2019,3120841,3680798,16
+Metolachlor,Utah,2013,24968,24963,0
+Metolachlor,Utah,2014,43526,62552,0
+Metolachlor,Utah,2015,29243,29218,0
+Metolachlor,Utah,2016,25664,26535,0
+Metolachlor,Utah,2017,34171,34184,0
+Metolachlor,Utah,2018,19931,19946,0
+Metolachlor,Utah,2019,53926,56304,0
+Metolachlor,Vermont,2013,31379,31630,0
+Metolachlor,Vermont,2014,45932,49546,0
+Metolachlor,Vermont,2015,73149,74173,0
+Metolachlor,Vermont,2016,19202,21734,0
+Metolachlor,Vermont,2017,108097,106754,0
+Metolachlor,Vermont,2018,82728,82730,0
+Metolachlor,Vermont,2019,57124,57130,0
+Metolachlor,Virginia,2013,545367,610011,0
+Metolachlor,Virginia,2014,430662,487977,0
+Metolachlor,Virginia,2015,584512,854149,0
+Metolachlor,Virginia,2016,359229,449206,0
+Metolachlor,Virginia,2017,441263,864327,0
+Metolachlor,Virginia,2018,541284,889409,0
+Metolachlor,Virginia,2019,542075,700276,2
+Metolachlor,Washington,2013,20481,115095,2
+Metolachlor,Washington,2014,108905,188251,2
+Metolachlor,Washington,2015,130147,243926,0
+Metolachlor,Washington,2016,73721,90444,0
+Metolachlor,Washington,2017,88066,299080,5
+Metolachlor,Washington,2018,134851,227571,2
+Metolachlor,Washington,2019,146541,306169,2
+Metolachlor,West Virginia,2013,37201,37564,0
+Metolachlor,West Virginia,2014,32743,32743,0
+Metolachlor,West Virginia,2015,32403,32403,0
+Metolachlor,West Virginia,2016,11779,12001,0
+Metolachlor,West Virginia,2017,32041,32041,0
+Metolachlor,West Virginia,2018,28527,30699,0
+Metolachlor,West Virginia,2019,55650,54860,0
+Metolachlor,Wisconsin,2013,2023375,2236505,0
+Metolachlor,Wisconsin,2014,2109817,2682121,0
+Metolachlor,Wisconsin,2015,1736277,1854225,0
+Metolachlor,Wisconsin,2016,1890669,2069357,0
+Metolachlor,Wisconsin,2017,1909792,2427250,1
+Metolachlor,Wisconsin,2018,1979393,2393627,0
+Metolachlor,Wisconsin,2019,2581320,2910967,0
+Metolachlor,Wyoming,2013,4620,51401,5
+Metolachlor,Wyoming,2014,3413,27478,2
+Metolachlor,Wyoming,2015,3521,35936,5
+Metolachlor,Wyoming,2016,2949,22228,5
+Metolachlor,Wyoming,2017,19243,42968,0
+Metolachlor,Wyoming,2018,17946,57436,1
+Metolachlor,Wyoming,2019,10957,53991,6

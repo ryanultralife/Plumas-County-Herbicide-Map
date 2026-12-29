@@ -1,0 +1,229 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Cyprodinil,Alabama,2013,204,204,0
+Cyprodinil,Alabama,2014,5,5,0
+Cyprodinil,Alabama,2015,0,16,9
+Cyprodinil,Alabama,2018,421,464,9
+Cyprodinil,Arizona,2013,289,300,0
+Cyprodinil,Arizona,2014,6857,6876,0
+Cyprodinil,Arizona,2015,5830,5827,0
+Cyprodinil,Arizona,2016,1355,4845,0
+Cyprodinil,Arizona,2017,1701,4236,0
+Cyprodinil,Arizona,2018,1825,5102,2
+Cyprodinil,Arizona,2019,2041,5163,1
+Cyprodinil,California,2013,169417,169417,0
+Cyprodinil,California,2014,162084,162084,0
+Cyprodinil,California,2015,166277,166277,0
+Cyprodinil,California,2016,177909,177909,0
+Cyprodinil,California,2017,193674,193674,0
+Cyprodinil,California,2018,176485,176485,0
+Cyprodinil,California,2019,227395,227395,0
+Cyprodinil,Colorado,2015,588,588,0
+Cyprodinil,Connecticut,2013,301,335,0
+Cyprodinil,Connecticut,2014,551,551,0
+Cyprodinil,Connecticut,2015,245,245,0
+Cyprodinil,Connecticut,2016,263,263,0
+Cyprodinil,Connecticut,2017,357,522,0
+Cyprodinil,Connecticut,2018,1411,1411,0
+Cyprodinil,Connecticut,2019,201,201,0
+Cyprodinil,Delaware,2013,0,0,0
+Cyprodinil,Delaware,2014,3,3,0
+Cyprodinil,Delaware,2015,0,0,0
+Cyprodinil,Delaware,2016,0,0,0
+Cyprodinil,Delaware,2017,0,0,0
+Cyprodinil,Florida,2013,12814,14306,5
+Cyprodinil,Florida,2014,13805,19213,24
+Cyprodinil,Florida,2015,23746,25000,0
+Cyprodinil,Florida,2016,5935,8021,21
+Cyprodinil,Florida,2017,20451,22482,4
+Cyprodinil,Florida,2018,15279,18205,20
+Cyprodinil,Florida,2019,21546,21739,9
+Cyprodinil,Georgia,2013,615,3167,63
+Cyprodinil,Georgia,2014,1121,2383,63
+Cyprodinil,Georgia,2015,8997,9293,28
+Cyprodinil,Georgia,2016,5238,6803,41
+Cyprodinil,Georgia,2017,8383,19284,36
+Cyprodinil,Georgia,2018,10838,12088,4
+Cyprodinil,Georgia,2019,3291,3645,24
+Cyprodinil,Idaho,2013,30,30,0
+Cyprodinil,Idaho,2014,68,68,0
+Cyprodinil,Idaho,2015,20,20,0
+Cyprodinil,Idaho,2016,32,32,0
+Cyprodinil,Idaho,2017,104,106,0
+Cyprodinil,Idaho,2018,121,121,0
+Cyprodinil,Idaho,2019,21,21,0
+Cyprodinil,Illinois,2013,146,323,47
+Cyprodinil,Illinois,2014,252,504,45
+Cyprodinil,Illinois,2015,174,1854,62
+Cyprodinil,Illinois,2016,165,165,0
+Cyprodinil,Illinois,2017,2374,2405,7
+Cyprodinil,Illinois,2018,55,248,47
+Cyprodinil,Indiana,2013,1323,1474,38
+Cyprodinil,Indiana,2014,2674,2640,9
+Cyprodinil,Indiana,2015,340,625,41
+Cyprodinil,Indiana,2016,909,1443,27
+Cyprodinil,Indiana,2017,3111,5596,53
+Cyprodinil,Indiana,2018,304,433,14
+Cyprodinil,Indiana,2019,123,123,0
+Cyprodinil,Kentucky,2013,298,298,0
+Cyprodinil,Kentucky,2014,395,431,26
+Cyprodinil,Kentucky,2015,66,90,15
+Cyprodinil,Kentucky,2016,106,106,0
+Cyprodinil,Kentucky,2017,417,417,0
+Cyprodinil,Kentucky,2018,62,62,0
+Cyprodinil,Kentucky,2019,81,83,0
+Cyprodinil,Maine,2013,287,469,6
+Cyprodinil,Maine,2014,443,708,6
+Cyprodinil,Maine,2015,120,251,6
+Cyprodinil,Maine,2016,134,310,6
+Cyprodinil,Maine,2017,498,675,6
+Cyprodinil,Maine,2018,544,760,6
+Cyprodinil,Maine,2019,553,777,6
+Cyprodinil,Maryland,2013,414,450,0
+Cyprodinil,Maryland,2014,622,666,0
+Cyprodinil,Maryland,2015,246,246,0
+Cyprodinil,Maryland,2016,405,405,0
+Cyprodinil,Maryland,2017,514,514,0
+Cyprodinil,Maryland,2018,513,513,0
+Cyprodinil,Maryland,2019,555,555,0
+Cyprodinil,Massachusetts,2013,207,498,0
+Cyprodinil,Massachusetts,2014,1362,1362,0
+Cyprodinil,Massachusetts,2015,485,485,0
+Cyprodinil,Massachusetts,2016,475,500,1
+Cyprodinil,Massachusetts,2017,846,1099,0
+Cyprodinil,Massachusetts,2018,2366,2366,0
+Cyprodinil,Massachusetts,2019,327,327,0
+Cyprodinil,Michigan,2013,5439,6135,0
+Cyprodinil,Michigan,2014,6503,6792,0
+Cyprodinil,Michigan,2015,5998,6288,19
+Cyprodinil,Michigan,2016,6491,7997,6
+Cyprodinil,Michigan,2017,10512,11039,0
+Cyprodinil,Michigan,2018,8956,9166,10
+Cyprodinil,Michigan,2019,14146,17282,21
+Cyprodinil,Minnesota,2013,77,162,9
+Cyprodinil,Minnesota,2014,309,228,0
+Cyprodinil,Minnesota,2015,123,210,9
+Cyprodinil,Minnesota,2016,53,38,0
+Cyprodinil,Minnesota,2017,481,495,0
+Cyprodinil,Minnesota,2018,223,223,0
+Cyprodinil,Minnesota,2019,218,403,10
+Cyprodinil,Mississippi,2013,37,37,0
+Cyprodinil,Nevada,2013,13,13,0
+Cyprodinil,Nevada,2014,49,49,0
+Cyprodinil,Nevada,2015,33,33,0
+Cyprodinil,Nevada,2016,8,8,0
+Cyprodinil,Nevada,2017,33,33,0
+Cyprodinil,Nevada,2018,6,6,0
+Cyprodinil,Nevada,2019,24,24,0
+Cyprodinil,New Hampshire,2013,232,258,0
+Cyprodinil,New Hampshire,2014,504,519,0
+Cyprodinil,New Hampshire,2015,176,215,0
+Cyprodinil,New Hampshire,2016,168,233,0
+Cyprodinil,New Hampshire,2017,406,463,0
+Cyprodinil,New Hampshire,2018,443,441,0
+Cyprodinil,New Hampshire,2019,496,496,0
+Cyprodinil,New Jersey,2013,242,356,0
+Cyprodinil,New Jersey,2014,873,1088,0
+Cyprodinil,New Jersey,2015,690,979,0
+Cyprodinil,New Jersey,2016,286,774,1
+Cyprodinil,New Jersey,2017,3391,4225,1
+Cyprodinil,New Jersey,2018,710,710,0
+Cyprodinil,New Jersey,2019,755,888,0
+Cyprodinil,New Mexico,2014,0,0,0
+Cyprodinil,New Mexico,2015,17,17,0
+Cyprodinil,New Mexico,2018,49,49,0
+Cyprodinil,New York,2013,12364,12963,2
+Cyprodinil,New York,2014,13106,15110,0
+Cyprodinil,New York,2015,16411,17243,4
+Cyprodinil,New York,2016,17867,18759,1
+Cyprodinil,New York,2017,16640,17839,2
+Cyprodinil,New York,2018,26834,27967,0
+Cyprodinil,New York,2019,30452,30964,0
+Cyprodinil,North Carolina,2013,2264,2758,5
+Cyprodinil,North Carolina,2014,221,463,23
+Cyprodinil,North Carolina,2015,656,1699,33
+Cyprodinil,North Carolina,2016,1163,1186,1
+Cyprodinil,North Carolina,2017,2115,3242,12
+Cyprodinil,North Carolina,2018,920,4813,25
+Cyprodinil,North Carolina,2019,2193,3442,10
+Cyprodinil,Ohio,2013,285,492,37
+Cyprodinil,Ohio,2014,1573,2345,29
+Cyprodinil,Ohio,2015,208,486,50
+Cyprodinil,Ohio,2016,422,399,0
+Cyprodinil,Ohio,2017,489,509,0
+Cyprodinil,Ohio,2018,669,696,8
+Cyprodinil,Ohio,2019,842,846,0
+Cyprodinil,Oklahoma,2018,16,16,0
+Cyprodinil,Oregon,2013,6987,7316,0
+Cyprodinil,Oregon,2014,8306,8385,0
+Cyprodinil,Oregon,2015,3809,4011,0
+Cyprodinil,Oregon,2016,3442,3450,0
+Cyprodinil,Oregon,2017,4875,4957,0
+Cyprodinil,Oregon,2018,3221,3300,0
+Cyprodinil,Oregon,2019,1789,1828,0
+Cyprodinil,Pennsylvania,2013,3705,4473,8
+Cyprodinil,Pennsylvania,2014,5534,6671,6
+Cyprodinil,Pennsylvania,2015,3451,4379,7
+Cyprodinil,Pennsylvania,2016,2941,4142,19
+Cyprodinil,Pennsylvania,2017,6993,8473,22
+Cyprodinil,Pennsylvania,2018,7362,7522,5
+Cyprodinil,Pennsylvania,2019,7171,7811,5
+Cyprodinil,Rhode Island,2013,60,62,0
+Cyprodinil,Rhode Island,2014,92,96,0
+Cyprodinil,Rhode Island,2015,41,48,0
+Cyprodinil,Rhode Island,2016,31,41,0
+Cyprodinil,Rhode Island,2017,59,73,0
+Cyprodinil,Rhode Island,2018,65,64,0
+Cyprodinil,Rhode Island,2019,80,80,0
+Cyprodinil,South Carolina,2013,2298,2795,0
+Cyprodinil,South Carolina,2014,7711,8808,0
+Cyprodinil,South Carolina,2015,3964,5728,9
+Cyprodinil,South Carolina,2016,6824,9445,8
+Cyprodinil,South Carolina,2017,6285,6896,0
+Cyprodinil,South Carolina,2018,4364,7838,14
+Cyprodinil,South Carolina,2019,9633,9746,2
+Cyprodinil,Tennessee,2013,99,99,0
+Cyprodinil,Tennessee,2014,0,0,0
+Cyprodinil,Tennessee,2015,3,3,0
+Cyprodinil,Tennessee,2016,47,47,0
+Cyprodinil,Tennessee,2017,41,41,0
+Cyprodinil,Tennessee,2018,49,49,0
+Cyprodinil,Tennessee,2019,59,60,0
+Cyprodinil,Texas,2013,1218,1218,0
+Cyprodinil,Texas,2014,1443,1443,0
+Cyprodinil,Texas,2018,230,646,7
+Cyprodinil,Utah,2015,6,6,0
+Cyprodinil,Vermont,2013,326,357,0
+Cyprodinil,Vermont,2014,394,386,0
+Cyprodinil,Vermont,2015,178,178,0
+Cyprodinil,Vermont,2016,207,308,0
+Cyprodinil,Vermont,2017,644,708,0
+Cyprodinil,Vermont,2018,1312,1312,0
+Cyprodinil,Vermont,2019,783,783,0
+Cyprodinil,Virginia,2013,2723,2816,17
+Cyprodinil,Virginia,2014,1095,1652,38
+Cyprodinil,Virginia,2015,829,829,0
+Cyprodinil,Virginia,2016,5758,6365,17
+Cyprodinil,Virginia,2017,1047,1415,21
+Cyprodinil,Virginia,2018,1192,1528,23
+Cyprodinil,Virginia,2019,2282,2365,10
+Cyprodinil,Washington,2013,12129,13220,0
+Cyprodinil,Washington,2014,11669,12007,5
+Cyprodinil,Washington,2015,11731,13465,0
+Cyprodinil,Washington,2016,16340,16354,0
+Cyprodinil,Washington,2017,16797,30177,0
+Cyprodinil,Washington,2018,18422,18429,2
+Cyprodinil,Washington,2019,1243,1735,11
+Cyprodinil,West Virginia,2013,1290,1290,0
+Cyprodinil,West Virginia,2014,2966,2966,0
+Cyprodinil,West Virginia,2015,137,342,14
+Cyprodinil,West Virginia,2016,866,866,0
+Cyprodinil,West Virginia,2017,132,132,0
+Cyprodinil,West Virginia,2018,290,290,0
+Cyprodinil,West Virginia,2019,486,493,0
+Cyprodinil,Wisconsin,2013,552,2494,17
+Cyprodinil,Wisconsin,2014,145,461,34
+Cyprodinil,Wisconsin,2015,1062,3803,7
+Cyprodinil,Wisconsin,2016,553,2141,14
+Cyprodinil,Wisconsin,2017,1009,2502,7
+Cyprodinil,Wisconsin,2018,159,640,36
+Cyprodinil,Wisconsin,2019,539,1661,27

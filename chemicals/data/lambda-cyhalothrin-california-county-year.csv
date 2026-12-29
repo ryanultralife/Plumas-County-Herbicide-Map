@@ -1,0 +1,346 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Lambda-cyhalothrin,Alameda,2020,256,117
+Lambda-cyhalothrin,Alameda,2021,319,123
+Lambda-cyhalothrin,Alameda,2022,405,378
+Lambda-cyhalothrin,Alameda,2023,471,262
+Lambda-cyhalothrin,Alpine,2020,12,1.3
+Lambda-cyhalothrin,Alpine,2021,10,0.1
+Lambda-cyhalothrin,Alpine,2022,12,0.2
+Lambda-cyhalothrin,Alpine,2023,22,0.2
+Lambda-cyhalothrin,Alpine,2024,12,0.1
+Lambda-cyhalothrin,Alpine,2025,8,0.2
+Lambda-cyhalothrin,Amador,2020,52,24.7
+Lambda-cyhalothrin,Amador,2021,71,17.0
+Lambda-cyhalothrin,Amador,2022,66,41.9
+Lambda-cyhalothrin,Amador,2023,67,8.5
+Lambda-cyhalothrin,Amador,2024,102,19.6
+Lambda-cyhalothrin,Amador,2025,89,10.1
+Lambda-cyhalothrin,Butte,2020,1094,1603
+Lambda-cyhalothrin,Butte,2021,1125,1743
+Lambda-cyhalothrin,Butte,2022,855,1222
+Lambda-cyhalothrin,Butte,2023,820,1057
+Lambda-cyhalothrin,Butte,2024,736,1018
+Lambda-cyhalothrin,Butte,2025,943,1683
+Lambda-cyhalothrin,Calaveras,2020,56,3.3
+Lambda-cyhalothrin,Calaveras,2021,63,3.2
+Lambda-cyhalothrin,Calaveras,2022,73,4.5
+Lambda-cyhalothrin,Calaveras,2023,55,5.0
+Lambda-cyhalothrin,Calaveras,2024,59,2.1
+Lambda-cyhalothrin,Calaveras,2025,72,0.7
+Lambda-cyhalothrin,Colusa,2020,1408,2752
+Lambda-cyhalothrin,Colusa,2021,1044,1537
+Lambda-cyhalothrin,Colusa,2022,312,444
+Lambda-cyhalothrin,Colusa,2023,1342,1712
+Lambda-cyhalothrin,Colusa,2024,1772,2383
+Lambda-cyhalothrin,Colusa,2025,1737,3380
+Lambda-cyhalothrin,Contra Costa,2020,446,269
+Lambda-cyhalothrin,Contra Costa,2021,536,544
+Lambda-cyhalothrin,Contra Costa,2022,621,519
+Lambda-cyhalothrin,Contra Costa,2023,665,673
+Lambda-cyhalothrin,Contra Costa,2024,685,428
+Lambda-cyhalothrin,Contra Costa,2025,680,1193
+Lambda-cyhalothrin,Del Norte,2020,21,0.5
+Lambda-cyhalothrin,Del Norte,2021,24,0.4
+Lambda-cyhalothrin,Del Norte,2022,16,0.7
+Lambda-cyhalothrin,Del Norte,2023,24,1.1
+Lambda-cyhalothrin,Del Norte,2024,26,2.0
+Lambda-cyhalothrin,Del Norte,2025,24,1.3
+Lambda-cyhalothrin,El Dorado,2020,123,24.1
+Lambda-cyhalothrin,El Dorado,2021,135,92.1
+Lambda-cyhalothrin,El Dorado,2022,167,26.9
+Lambda-cyhalothrin,El Dorado,2023,172,21.3
+Lambda-cyhalothrin,El Dorado,2024,243,62.6
+Lambda-cyhalothrin,El Dorado,2025,257,128
+Lambda-cyhalothrin,Fresno,2020,7257,15317
+Lambda-cyhalothrin,Fresno,2021,6285,13145
+Lambda-cyhalothrin,Fresno,2022,6419,14004
+Lambda-cyhalothrin,Fresno,2023,7044,18285
+Lambda-cyhalothrin,Fresno,2024,6377,16070
+Lambda-cyhalothrin,Fresno,2025,6915,14749
+Lambda-cyhalothrin,Glenn,2020,735,879
+Lambda-cyhalothrin,Glenn,2021,645,718
+Lambda-cyhalothrin,Glenn,2022,268,418
+Lambda-cyhalothrin,Glenn,2023,993,1195
+Lambda-cyhalothrin,Glenn,2024,947,1289
+Lambda-cyhalothrin,Glenn,2025,678,1090
+Lambda-cyhalothrin,Humboldt,2020,36,9.8
+Lambda-cyhalothrin,Humboldt,2021,43,11.9
+Lambda-cyhalothrin,Humboldt,2022,32,13.5
+Lambda-cyhalothrin,Humboldt,2023,33,19.8
+Lambda-cyhalothrin,Humboldt,2024,42,47.0
+Lambda-cyhalothrin,Humboldt,2025,41,113
+Lambda-cyhalothrin,Imperial,2020,5224,7992
+Lambda-cyhalothrin,Imperial,2021,5056,6999
+Lambda-cyhalothrin,Imperial,2022,4691,6839
+Lambda-cyhalothrin,Imperial,2023,4559,6693
+Lambda-cyhalothrin,Imperial,2024,4203,6530
+Lambda-cyhalothrin,Imperial,2025,3756,5267
+Lambda-cyhalothrin,Inyo,2020,17,0.6
+Lambda-cyhalothrin,Inyo,2021,21,0.1
+Lambda-cyhalothrin,Inyo,2022,27,2.9
+Lambda-cyhalothrin,Inyo,2023,28,4.2
+Lambda-cyhalothrin,Inyo,2024,26,0.2
+Lambda-cyhalothrin,Inyo,2025,28,0.1
+Lambda-cyhalothrin,Kern,2020,2832,9675
+Lambda-cyhalothrin,Kern,2021,2667,8434
+Lambda-cyhalothrin,Kern,2022,2840,9758
+Lambda-cyhalothrin,Kern,2023,2783,12211
+Lambda-cyhalothrin,Kern,2024,3276,12931
+Lambda-cyhalothrin,Kern,2025,3624,13078
+Lambda-cyhalothrin,Kings,2020,1633,4380
+Lambda-cyhalothrin,Kings,2021,1770,4341
+Lambda-cyhalothrin,Kings,2022,1891,4204
+Lambda-cyhalothrin,Kings,2023,1758,4835
+Lambda-cyhalothrin,Kings,2024,1590,4254
+Lambda-cyhalothrin,Kings,2025,1447,3974
+Lambda-cyhalothrin,Lake,2020,19,0.4
+Lambda-cyhalothrin,Lake,2021,53,8.4
+Lambda-cyhalothrin,Lake,2022,40,2.0
+Lambda-cyhalothrin,Lake,2023,29,0.8
+Lambda-cyhalothrin,Lake,2024,32,1.0
+Lambda-cyhalothrin,Lake,2025,31,2.2
+Lambda-cyhalothrin,Lassen,2020,43,39.7
+Lambda-cyhalothrin,Lassen,2021,71,266
+Lambda-cyhalothrin,Lassen,2022,135,419
+Lambda-cyhalothrin,Lassen,2023,41,12.9
+Lambda-cyhalothrin,Lassen,2024,35,25.2
+Lambda-cyhalothrin,Lassen,2025,27,4.8
+Lambda-cyhalothrin,Los Angeles,2020,1911,1625
+Lambda-cyhalothrin,Los Angeles,2021,1989,1811
+Lambda-cyhalothrin,Los Angeles,2022,2311,3711
+Lambda-cyhalothrin,Los Angeles,2023,2380,3564
+Lambda-cyhalothrin,Los Angeles,2024,2439,12195
+Lambda-cyhalothrin,Los Angeles,2025,2705,25249
+Lambda-cyhalothrin,Madera,2020,1786,4083
+Lambda-cyhalothrin,Madera,2021,1684,3900
+Lambda-cyhalothrin,Madera,2022,1870,4538
+Lambda-cyhalothrin,Madera,2023,1386,3137
+Lambda-cyhalothrin,Madera,2024,1640,3573
+Lambda-cyhalothrin,Madera,2025,1642,3574
+Lambda-cyhalothrin,Marin,2020,88,8.8
+Lambda-cyhalothrin,Marin,2021,84,9.1
+Lambda-cyhalothrin,Marin,2022,131,17.9
+Lambda-cyhalothrin,Marin,2023,130,87.3
+Lambda-cyhalothrin,Marin,2024,185,1364
+Lambda-cyhalothrin,Marin,2025,180,169
+Lambda-cyhalothrin,Mariposa,2020,42,1.2
+Lambda-cyhalothrin,Mariposa,2021,57,0.4
+Lambda-cyhalothrin,Mariposa,2022,67,4.1
+Lambda-cyhalothrin,Mariposa,2023,67,19.5
+Lambda-cyhalothrin,Mariposa,2024,79,8.2
+Lambda-cyhalothrin,Mariposa,2025,85,5.2
+Lambda-cyhalothrin,Mendocino,2020,30,0.1
+Lambda-cyhalothrin,Mendocino,2021,52,4.8
+Lambda-cyhalothrin,Mendocino,2022,44,1.6
+Lambda-cyhalothrin,Mendocino,2023,43,5.6
+Lambda-cyhalothrin,Mendocino,2024,50,11.3
+Lambda-cyhalothrin,Mendocino,2025,44,9.6
+Lambda-cyhalothrin,Merced,2020,2478,4273
+Lambda-cyhalothrin,Merced,2021,2286,3912
+Lambda-cyhalothrin,Merced,2022,2295,4267
+Lambda-cyhalothrin,Merced,2023,2024,3664
+Lambda-cyhalothrin,Merced,2024,2573,4486
+Lambda-cyhalothrin,Merced,2025,2101,4127
+Lambda-cyhalothrin,Modoc,2020,116,223
+Lambda-cyhalothrin,Modoc,2021,94,194
+Lambda-cyhalothrin,Modoc,2022,262,568
+Lambda-cyhalothrin,Modoc,2023,246,433
+Lambda-cyhalothrin,Modoc,2024,103,194
+Lambda-cyhalothrin,Modoc,2025,116,238
+Lambda-cyhalothrin,Mono,2020,24,152
+Lambda-cyhalothrin,Mono,2021,23,0.8
+Lambda-cyhalothrin,Mono,2022,22,0.9
+Lambda-cyhalothrin,Mono,2023,24,6.4
+Lambda-cyhalothrin,Mono,2024,14,0.1
+Lambda-cyhalothrin,Mono,2025,15,0.0
+Lambda-cyhalothrin,Monterey,2020,23415,7139
+Lambda-cyhalothrin,Monterey,2021,21809,6415
+Lambda-cyhalothrin,Monterey,2022,22499,6383
+Lambda-cyhalothrin,Monterey,2023,21791,6786
+Lambda-cyhalothrin,Monterey,2024,18199,5260
+Lambda-cyhalothrin,Monterey,2025,18981,5148
+Lambda-cyhalothrin,Napa,2020,98,5.8
+Lambda-cyhalothrin,Napa,2021,119,394
+Lambda-cyhalothrin,Napa,2022,142,13.2
+Lambda-cyhalothrin,Napa,2023,170,40.6
+Lambda-cyhalothrin,Napa,2024,187,93.9
+Lambda-cyhalothrin,Napa,2025,233,115
+Lambda-cyhalothrin,Nevada,2020,63,0.9
+Lambda-cyhalothrin,Nevada,2021,73,19.5
+Lambda-cyhalothrin,Nevada,2022,66,3.0
+Lambda-cyhalothrin,Nevada,2023,69,55.0
+Lambda-cyhalothrin,Nevada,2024,75,4.0
+Lambda-cyhalothrin,Nevada,2025,85,3.0
+Lambda-cyhalothrin,Orange,2020,919,2859
+Lambda-cyhalothrin,Orange,2021,967,1135
+Lambda-cyhalothrin,Orange,2022,1158,2731
+Lambda-cyhalothrin,Orange,2023,1237,1217
+Lambda-cyhalothrin,Orange,2024,1258,2954
+Lambda-cyhalothrin,Orange,2025,1422,4532
+Lambda-cyhalothrin,Placer,2020,320,218
+Lambda-cyhalothrin,Placer,2021,337,491
+Lambda-cyhalothrin,Placer,2022,473,458
+Lambda-cyhalothrin,Placer,2023,418,277
+Lambda-cyhalothrin,Placer,2024,418,2772
+Lambda-cyhalothrin,Placer,2025,437,640
+Lambda-cyhalothrin,Plumas,2020,10,35.1
+Lambda-cyhalothrin,Plumas,2021,30,48.6
+Lambda-cyhalothrin,Plumas,2022,37,14.2
+Lambda-cyhalothrin,Plumas,2023,37,3.6
+Lambda-cyhalothrin,Plumas,2024,24,2.1
+Lambda-cyhalothrin,Riverside,2020,2800,2400
+Lambda-cyhalothrin,Riverside,2021,2141,4157
+Lambda-cyhalothrin,Riverside,2022,2565,4012
+Lambda-cyhalothrin,Riverside,2023,2455,2996
+Lambda-cyhalothrin,Riverside,2024,2708,3296
+Lambda-cyhalothrin,Riverside,2025,2770,4304
+Lambda-cyhalothrin,Sacramento,2020,894,1106
+Lambda-cyhalothrin,Sacramento,2021,848,1498
+Lambda-cyhalothrin,Sacramento,2022,880,1408
+Lambda-cyhalothrin,Sacramento,2023,744,746
+Lambda-cyhalothrin,Sacramento,2024,904,1060
+Lambda-cyhalothrin,Sacramento,2025,832,23449
+Lambda-cyhalothrin,San Benito,2020,1048,355
+Lambda-cyhalothrin,San Benito,2021,1315,391
+Lambda-cyhalothrin,San Benito,2022,1337,453
+Lambda-cyhalothrin,San Benito,2023,1382,408
+Lambda-cyhalothrin,San Benito,2024,1236,341
+Lambda-cyhalothrin,San Benito,2025,1219,373
+Lambda-cyhalothrin,San Bernardino,2020,706,442
+Lambda-cyhalothrin,San Bernardino,2021,780,1528
+Lambda-cyhalothrin,San Bernardino,2022,926,752
+Lambda-cyhalothrin,San Bernardino,2023,1043,1020
+Lambda-cyhalothrin,San Bernardino,2024,1110,3124
+Lambda-cyhalothrin,San Bernardino,2025,1255,4119
+Lambda-cyhalothrin,San Diego,2020,786,854
+Lambda-cyhalothrin,San Diego,2021,814,2997
+Lambda-cyhalothrin,San Diego,2022,907,2136
+Lambda-cyhalothrin,San Diego,2023,1070,2357
+Lambda-cyhalothrin,San Diego,2024,1098,3106
+Lambda-cyhalothrin,San Diego,2025,1203,2011
+Lambda-cyhalothrin,San Francisco,2020,109,11.0
+Lambda-cyhalothrin,San Francisco,2021,103,10.0
+Lambda-cyhalothrin,San Francisco,2022,166,50.6
+Lambda-cyhalothrin,San Francisco,2023,156,26.6
+Lambda-cyhalothrin,San Francisco,2024,213,55.5
+Lambda-cyhalothrin,San Francisco,2025,258,142
+Lambda-cyhalothrin,San Joaquin,2020,4254,5338
+Lambda-cyhalothrin,San Joaquin,2021,4443,5407
+Lambda-cyhalothrin,San Joaquin,2022,3405,4415
+Lambda-cyhalothrin,San Joaquin,2023,3019,3430
+Lambda-cyhalothrin,San Joaquin,2024,3132,3352
+Lambda-cyhalothrin,San Joaquin,2025,3032,3050
+Lambda-cyhalothrin,San Luis Obispo,2020,1026,255
+Lambda-cyhalothrin,San Luis Obispo,2021,1045,247
+Lambda-cyhalothrin,San Luis Obispo,2022,648,167
+Lambda-cyhalothrin,San Luis Obispo,2023,591,148
+Lambda-cyhalothrin,San Luis Obispo,2024,761,208
+Lambda-cyhalothrin,San Luis Obispo,2025,849,291
+Lambda-cyhalothrin,San Mateo,2020,311,70.2
+Lambda-cyhalothrin,San Mateo,2021,310,46.5
+Lambda-cyhalothrin,San Mateo,2022,392,87.8
+Lambda-cyhalothrin,San Mateo,2023,352,78.5
+Lambda-cyhalothrin,San Mateo,2024,449,148
+Lambda-cyhalothrin,San Mateo,2025,424,382
+Lambda-cyhalothrin,Santa Barbara,2020,2406,798
+Lambda-cyhalothrin,Santa Barbara,2021,2331,689
+Lambda-cyhalothrin,Santa Barbara,2022,1944,625
+Lambda-cyhalothrin,Santa Barbara,2023,1493,2434
+Lambda-cyhalothrin,Santa Barbara,2024,1075,306
+Lambda-cyhalothrin,Santa Barbara,2025,1229,307
+Lambda-cyhalothrin,Santa Clara,2020,897,363
+Lambda-cyhalothrin,Santa Clara,2021,1100,754
+Lambda-cyhalothrin,Santa Clara,2022,1237,876
+Lambda-cyhalothrin,Santa Clara,2023,1509,703
+Lambda-cyhalothrin,Santa Clara,2024,1835,1056
+Lambda-cyhalothrin,Santa Clara,2025,1712,1052
+Lambda-cyhalothrin,Santa Cruz,2020,782,244
+Lambda-cyhalothrin,Santa Cruz,2021,838,260
+Lambda-cyhalothrin,Santa Cruz,2022,888,248
+Lambda-cyhalothrin,Santa Cruz,2023,747,194
+Lambda-cyhalothrin,Santa Cruz,2024,514,134
+Lambda-cyhalothrin,Santa Cruz,2025,453,125
+Lambda-cyhalothrin,Shasta,2020,103,130
+Lambda-cyhalothrin,Shasta,2021,140,118
+Lambda-cyhalothrin,Shasta,2022,130,107
+Lambda-cyhalothrin,Shasta,2023,108,111
+Lambda-cyhalothrin,Shasta,2024,124,115
+Lambda-cyhalothrin,Shasta,2025,124,121
+Lambda-cyhalothrin,Sierra,2020,1,0.0
+Lambda-cyhalothrin,Sierra,2021,7,0.4
+Lambda-cyhalothrin,Sierra,2022,8,0.1
+Lambda-cyhalothrin,Sierra,2023,3,0.0
+Lambda-cyhalothrin,Sierra,2024,7,0.1
+Lambda-cyhalothrin,Sierra,2025,2,0.1
+Lambda-cyhalothrin,Siskiyou,2020,165,387
+Lambda-cyhalothrin,Siskiyou,2021,137,283
+Lambda-cyhalothrin,Siskiyou,2022,219,346
+Lambda-cyhalothrin,Siskiyou,2023,235,412
+Lambda-cyhalothrin,Siskiyou,2024,178,220
+Lambda-cyhalothrin,Siskiyou,2025,213,328
+Lambda-cyhalothrin,Solano,2020,921,1272
+Lambda-cyhalothrin,Solano,2021,799,977
+Lambda-cyhalothrin,Solano,2022,788,753
+Lambda-cyhalothrin,Solano,2023,816,804
+Lambda-cyhalothrin,Solano,2024,827,727
+Lambda-cyhalothrin,Solano,2025,969,1032
+Lambda-cyhalothrin,Sonoma,2020,94,4.2
+Lambda-cyhalothrin,Sonoma,2021,92,15.5
+Lambda-cyhalothrin,Sonoma,2022,118,19.1
+Lambda-cyhalothrin,Sonoma,2023,117,96.6
+Lambda-cyhalothrin,Sonoma,2024,131,174
+Lambda-cyhalothrin,Sonoma,2025,156,1305
+Lambda-cyhalothrin,Stanislaus,2020,3650,5435
+Lambda-cyhalothrin,Stanislaus,2021,3107,71666
+Lambda-cyhalothrin,Stanislaus,2022,2955,4092
+Lambda-cyhalothrin,Stanislaus,2023,2181,3309
+Lambda-cyhalothrin,Stanislaus,2024,2408,3542
+Lambda-cyhalothrin,Stanislaus,2025,2256,3339
+Lambda-cyhalothrin,Sutter,2020,1523,3022
+Lambda-cyhalothrin,Sutter,2021,1358,1931
+Lambda-cyhalothrin,Sutter,2022,994,2340
+Lambda-cyhalothrin,Sutter,2023,1130,2204
+Lambda-cyhalothrin,Sutter,2024,935,1523
+Lambda-cyhalothrin,Sutter,2025,1150,1930
+Lambda-cyhalothrin,Tehama,2020,181,286
+Lambda-cyhalothrin,Tehama,2021,260,387
+Lambda-cyhalothrin,Tehama,2022,205,289
+Lambda-cyhalothrin,Tehama,2023,128,92.1
+Lambda-cyhalothrin,Tehama,2024,143,114
+Lambda-cyhalothrin,Tehama,2025,182,203
+Lambda-cyhalothrin,Trinity,2020,23,1.8
+Lambda-cyhalothrin,Trinity,2021,26,2.9
+Lambda-cyhalothrin,Trinity,2022,46,6.8
+Lambda-cyhalothrin,Trinity,2023,37,7.2
+Lambda-cyhalothrin,Trinity,2024,40,10.6
+Lambda-cyhalothrin,Trinity,2025,34,6.9
+Lambda-cyhalothrin,Tulare,2020,2895,4554
+Lambda-cyhalothrin,Tulare,2021,2717,4510
+Lambda-cyhalothrin,Tulare,2022,3162,5808
+Lambda-cyhalothrin,Tulare,2023,3058,4394
+Lambda-cyhalothrin,Tulare,2024,2748,4557
+Lambda-cyhalothrin,Tulare,2025,2643,4528
+Lambda-cyhalothrin,Tuolumne,2020,24,0.1
+Lambda-cyhalothrin,Tuolumne,2021,27,0.1
+Lambda-cyhalothrin,Tuolumne,2022,33,1.4
+Lambda-cyhalothrin,Tuolumne,2023,29,2.9
+Lambda-cyhalothrin,Tuolumne,2024,48,0.3
+Lambda-cyhalothrin,Tuolumne,2025,54,1.0
+Lambda-cyhalothrin,Ventura,2020,395,166
+Lambda-cyhalothrin,Ventura,2021,596,218
+Lambda-cyhalothrin,Ventura,2022,564,194
+Lambda-cyhalothrin,Ventura,2023,625,255
+Lambda-cyhalothrin,Ventura,2024,519,168
+Lambda-cyhalothrin,Ventura,2025,610,160
+Lambda-cyhalothrin,Yolo,2020,1131,2688
+Lambda-cyhalothrin,Yolo,2021,936,1516
+Lambda-cyhalothrin,Yolo,2022,757,1091
+Lambda-cyhalothrin,Yolo,2023,791,1154
+Lambda-cyhalothrin,Yolo,2024,998,6855
+Lambda-cyhalothrin,Yolo,2025,941,1388
+Lambda-cyhalothrin,Yuba,2020,685,841
+Lambda-cyhalothrin,Yuba,2021,650,754
+Lambda-cyhalothrin,Yuba,2022,745,1159
+Lambda-cyhalothrin,Yuba,2023,710,1014
+Lambda-cyhalothrin,Yuba,2024,710,726
+Lambda-cyhalothrin,Yuba,2025,848,860

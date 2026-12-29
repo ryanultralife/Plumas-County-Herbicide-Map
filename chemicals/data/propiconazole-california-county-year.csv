@@ -1,0 +1,304 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Propiconazole,Alameda,2020,60,110
+Propiconazole,Alameda,2021,54,93.9
+Propiconazole,Alameda,2022,65,126
+Propiconazole,Alameda,2023,52,124
+Propiconazole,Amador,2020,4,2.3
+Propiconazole,Amador,2021,2,4.3
+Propiconazole,Amador,2022,3,4.4
+Propiconazole,Amador,2023,2,4.4
+Propiconazole,Amador,2024,2,4.4
+Propiconazole,Amador,2025,1,2.2
+Propiconazole,Butte,2020,803,9359
+Propiconazole,Butte,2021,725,8473
+Propiconazole,Butte,2022,676,8598
+Propiconazole,Butte,2023,847,9553
+Propiconazole,Butte,2024,665,6575
+Propiconazole,Butte,2025,986,9766
+Propiconazole,Calaveras,2020,4,6.7
+Propiconazole,Calaveras,2021,4,4.2
+Propiconazole,Calaveras,2022,11,33.1
+Propiconazole,Calaveras,2023,9,33.5
+Propiconazole,Calaveras,2024,8,26.9
+Propiconazole,Calaveras,2025,9,35.4
+Propiconazole,Colusa,2020,338,5295
+Propiconazole,Colusa,2021,309,4527
+Propiconazole,Colusa,2022,188,2645
+Propiconazole,Colusa,2023,353,5953
+Propiconazole,Colusa,2024,626,9001
+Propiconazole,Colusa,2025,533,7574
+Propiconazole,Contra Costa,2020,170,307
+Propiconazole,Contra Costa,2021,137,236
+Propiconazole,Contra Costa,2022,151,174
+Propiconazole,Contra Costa,2023,145,177
+Propiconazole,Contra Costa,2024,167,301
+Propiconazole,Contra Costa,2025,186,469
+Propiconazole,Del Norte,2020,2,0.0
+Propiconazole,Del Norte,2022,1,0.0
+Propiconazole,Del Norte,2023,1,0.0
+Propiconazole,El Dorado,2020,71,128
+Propiconazole,El Dorado,2021,53,104
+Propiconazole,El Dorado,2022,55,78.0
+Propiconazole,El Dorado,2023,41,55.6
+Propiconazole,El Dorado,2024,46,97.6
+Propiconazole,El Dorado,2025,53,47.8
+Propiconazole,Fresno,2020,2869,16165
+Propiconazole,Fresno,2021,2695,13414
+Propiconazole,Fresno,2022,2265,12013
+Propiconazole,Fresno,2023,2502,11697
+Propiconazole,Fresno,2024,2556,14614
+Propiconazole,Fresno,2025,2517,18541
+Propiconazole,Glenn,2020,760,8751
+Propiconazole,Glenn,2021,452,5528
+Propiconazole,Glenn,2022,342,3897
+Propiconazole,Glenn,2023,537,6646
+Propiconazole,Glenn,2024,720,12207
+Propiconazole,Glenn,2025,1124,15753
+Propiconazole,Humboldt,2020,4,17.7
+Propiconazole,Humboldt,2021,6,24.7
+Propiconazole,Humboldt,2022,8,35.8
+Propiconazole,Humboldt,2023,8,15.7
+Propiconazole,Humboldt,2024,4,13.5
+Propiconazole,Humboldt,2025,6,8.8
+Propiconazole,Imperial,2020,382,3101
+Propiconazole,Imperial,2021,373,2640
+Propiconazole,Imperial,2022,321,2542
+Propiconazole,Imperial,2023,326,2389
+Propiconazole,Imperial,2024,373,2699
+Propiconazole,Imperial,2025,276,1913
+Propiconazole,Inyo,2020,2,1.4
+Propiconazole,Inyo,2021,3,3.0
+Propiconazole,Inyo,2022,2,3.1
+Propiconazole,Inyo,2023,6,8.9
+Propiconazole,Inyo,2024,6,10.2
+Propiconazole,Inyo,2025,4,6.2
+Propiconazole,Kern,2020,256,6885
+Propiconazole,Kern,2021,139,4257
+Propiconazole,Kern,2022,140,1739
+Propiconazole,Kern,2023,125,1813
+Propiconazole,Kern,2024,193,3058
+Propiconazole,Kern,2025,154,3137
+Propiconazole,Kings,2020,458,3018
+Propiconazole,Kings,2021,509,2005
+Propiconazole,Kings,2022,342,1272
+Propiconazole,Kings,2023,384,1458
+Propiconazole,Kings,2024,455,2066
+Propiconazole,Kings,2025,471,2653
+Propiconazole,Lake,2020,4,9.9
+Propiconazole,Lake,2021,5,3.4
+Propiconazole,Lake,2022,5,3.5
+Propiconazole,Lake,2023,2,3.3
+Propiconazole,Lake,2024,6,8.5
+Propiconazole,Lake,2025,4,6.5
+Propiconazole,Lassen,2023,1,2.3
+Propiconazole,Lassen,2024,2,6.3
+Propiconazole,Lassen,2025,2,1.7
+Propiconazole,Los Angeles,2020,496,1119
+Propiconazole,Los Angeles,2021,490,2392
+Propiconazole,Los Angeles,2022,428,1325
+Propiconazole,Los Angeles,2023,506,1385
+Propiconazole,Los Angeles,2024,436,1460
+Propiconazole,Los Angeles,2025,395,690
+Propiconazole,Madera,2020,419,6762
+Propiconazole,Madera,2021,392,4961
+Propiconazole,Madera,2022,503,7257
+Propiconazole,Madera,2023,417,5702
+Propiconazole,Madera,2024,513,7576
+Propiconazole,Madera,2025,419,5379
+Propiconazole,Marin,2020,93,41.6
+Propiconazole,Marin,2021,77,81.8
+Propiconazole,Marin,2022,75,52.5
+Propiconazole,Marin,2023,74,91.2
+Propiconazole,Marin,2024,66,69.1
+Propiconazole,Marin,2025,62,80.4
+Propiconazole,Mendocino,2020,12,4846
+Propiconazole,Mendocino,2021,10,4264
+Propiconazole,Mendocino,2022,13,4869
+Propiconazole,Mendocino,2023,9,1063
+Propiconazole,Mendocino,2024,1,1.3
+Propiconazole,Mendocino,2025,5,2.7
+Propiconazole,Merced,2020,284,2295
+Propiconazole,Merced,2021,269,2567
+Propiconazole,Merced,2022,268,3096
+Propiconazole,Merced,2023,351,4258
+Propiconazole,Merced,2024,459,4758
+Propiconazole,Merced,2025,504,6696
+Propiconazole,Modoc,2020,1,10.5
+Propiconazole,Mono,2020,1,1.8
+Propiconazole,Mono,2021,2,6.4
+Propiconazole,Monterey,2020,1776,2041
+Propiconazole,Monterey,2021,1825,2252
+Propiconazole,Monterey,2022,2185,2696
+Propiconazole,Monterey,2023,2102,2327
+Propiconazole,Monterey,2024,2406,2511
+Propiconazole,Monterey,2025,2347,2415
+Propiconazole,Napa,2020,35,89.4
+Propiconazole,Napa,2021,36,107
+Propiconazole,Napa,2022,29,85.3
+Propiconazole,Napa,2023,33,77.1
+Propiconazole,Napa,2024,37,160
+Propiconazole,Napa,2025,45,214
+Propiconazole,Nevada,2020,13,64.7
+Propiconazole,Nevada,2021,14,64.2
+Propiconazole,Nevada,2022,8,69.3
+Propiconazole,Nevada,2023,14,68.0
+Propiconazole,Nevada,2024,14,30.2
+Propiconazole,Nevada,2025,18,57.5
+Propiconazole,Orange,2020,240,750
+Propiconazole,Orange,2021,228,543
+Propiconazole,Orange,2022,278,771
+Propiconazole,Orange,2023,294,731
+Propiconazole,Orange,2024,221,933
+Propiconazole,Orange,2025,252,484
+Propiconazole,Placer,2020,85,216
+Propiconazole,Placer,2021,85,286
+Propiconazole,Placer,2022,81,330
+Propiconazole,Placer,2023,118,681
+Propiconazole,Placer,2024,112,928
+Propiconazole,Placer,2025,101,790
+Propiconazole,Plumas,2020,8,20.8
+Propiconazole,Plumas,2021,12,26.0
+Propiconazole,Plumas,2022,8,21.1
+Propiconazole,Plumas,2023,8,22.2
+Propiconazole,Plumas,2024,11,26.0
+Propiconazole,Riverside,2020,252,329
+Propiconazole,Riverside,2021,199,276
+Propiconazole,Riverside,2022,267,356
+Propiconazole,Riverside,2023,287,416
+Propiconazole,Riverside,2024,317,514
+Propiconazole,Riverside,2025,385,953
+Propiconazole,Sacramento,2020,109,268
+Propiconazole,Sacramento,2021,87,202
+Propiconazole,Sacramento,2022,108,206
+Propiconazole,Sacramento,2023,93,283
+Propiconazole,Sacramento,2024,117,324
+Propiconazole,Sacramento,2025,125,397
+Propiconazole,San Benito,2020,294,126
+Propiconazole,San Benito,2021,273,160
+Propiconazole,San Benito,2022,184,316
+Propiconazole,San Benito,2023,165,69.2
+Propiconazole,San Benito,2024,169,72.6
+Propiconazole,San Benito,2025,256,135
+Propiconazole,San Bernardino,2020,53,87.9
+Propiconazole,San Bernardino,2021,58,153
+Propiconazole,San Bernardino,2022,72,427
+Propiconazole,San Bernardino,2023,68,170
+Propiconazole,San Bernardino,2024,57,126
+Propiconazole,San Bernardino,2025,76,110
+Propiconazole,San Diego,2020,608,795
+Propiconazole,San Diego,2021,660,757
+Propiconazole,San Diego,2022,715,885
+Propiconazole,San Diego,2023,687,688
+Propiconazole,San Diego,2024,584,695
+Propiconazole,San Diego,2025,638,1775
+Propiconazole,San Francisco,2020,27,118
+Propiconazole,San Francisco,2021,25,71.0
+Propiconazole,San Francisco,2022,23,367
+Propiconazole,San Francisco,2023,25,136
+Propiconazole,San Francisco,2024,30,88.7
+Propiconazole,San Francisco,2025,38,40.9
+Propiconazole,San Joaquin,2020,614,3095
+Propiconazole,San Joaquin,2021,415,1832
+Propiconazole,San Joaquin,2022,396,1835
+Propiconazole,San Joaquin,2023,412,1687
+Propiconazole,San Joaquin,2024,456,1984
+Propiconazole,San Joaquin,2025,494,3461
+Propiconazole,San Luis Obispo,2020,307,592
+Propiconazole,San Luis Obispo,2021,341,688
+Propiconazole,San Luis Obispo,2022,311,479
+Propiconazole,San Luis Obispo,2023,363,435
+Propiconazole,San Luis Obispo,2024,346,444
+Propiconazole,San Luis Obispo,2025,307,556
+Propiconazole,San Mateo,2020,100,209
+Propiconazole,San Mateo,2021,57,169
+Propiconazole,San Mateo,2022,61,121
+Propiconazole,San Mateo,2023,69,102
+Propiconazole,San Mateo,2024,77,99.2
+Propiconazole,San Mateo,2025,86,468
+Propiconazole,Santa Barbara,2020,1089,1461
+Propiconazole,Santa Barbara,2021,1212,1822
+Propiconazole,Santa Barbara,2022,1016,1662
+Propiconazole,Santa Barbara,2023,1168,1919
+Propiconazole,Santa Barbara,2024,1149,1711
+Propiconazole,Santa Barbara,2025,1134,1987
+Propiconazole,Santa Clara,2020,206,288
+Propiconazole,Santa Clara,2021,175,348
+Propiconazole,Santa Clara,2022,185,274
+Propiconazole,Santa Clara,2023,188,247
+Propiconazole,Santa Clara,2024,189,382
+Propiconazole,Santa Clara,2025,230,456
+Propiconazole,Santa Cruz,2020,171,127
+Propiconazole,Santa Cruz,2021,121,111
+Propiconazole,Santa Cruz,2022,121,78.8
+Propiconazole,Santa Cruz,2023,78,65.3
+Propiconazole,Santa Cruz,2024,74,65.3
+Propiconazole,Santa Cruz,2025,71,83.3
+Propiconazole,Shasta,2020,23,31.4
+Propiconazole,Shasta,2021,14,5.9
+Propiconazole,Shasta,2022,20,20.6
+Propiconazole,Shasta,2023,30,24.3
+Propiconazole,Shasta,2024,30,32.3
+Propiconazole,Shasta,2025,22,18.5
+Propiconazole,Siskiyou,2020,28,112
+Propiconazole,Siskiyou,2021,29,87.1
+Propiconazole,Siskiyou,2022,18,35.1
+Propiconazole,Siskiyou,2023,23,67.8
+Propiconazole,Siskiyou,2024,16,34.8
+Propiconazole,Siskiyou,2025,15,35.6
+Propiconazole,Solano,2020,101,434
+Propiconazole,Solano,2021,87,624
+Propiconazole,Solano,2022,67,327
+Propiconazole,Solano,2023,130,1263
+Propiconazole,Solano,2024,150,1810
+Propiconazole,Solano,2025,209,1864
+Propiconazole,Sonoma,2020,59,69.5
+Propiconazole,Sonoma,2021,47,82.4
+Propiconazole,Sonoma,2022,45,73.0
+Propiconazole,Sonoma,2023,59,94.5
+Propiconazole,Sonoma,2024,70,143
+Propiconazole,Sonoma,2025,56,174
+Propiconazole,Stanislaus,2020,546,4765
+Propiconazole,Stanislaus,2021,522,6126
+Propiconazole,Stanislaus,2022,439,4520
+Propiconazole,Stanislaus,2023,607,6498
+Propiconazole,Stanislaus,2024,476,5065
+Propiconazole,Stanislaus,2025,625,8304
+Propiconazole,Sutter,2020,806,3120
+Propiconazole,Sutter,2021,911,2877
+Propiconazole,Sutter,2022,816,2818
+Propiconazole,Sutter,2023,896,3151
+Propiconazole,Sutter,2024,916,4225
+Propiconazole,Sutter,2025,1075,5231
+Propiconazole,Tehama,2020,482,4471
+Propiconazole,Tehama,2021,408,3510
+Propiconazole,Tehama,2022,285,2226
+Propiconazole,Tehama,2023,269,2721
+Propiconazole,Tehama,2024,384,3527
+Propiconazole,Tehama,2025,537,5115
+Propiconazole,Tulare,2020,2461,6167
+Propiconazole,Tulare,2021,2257,5091
+Propiconazole,Tulare,2022,2141,5348
+Propiconazole,Tulare,2023,2315,4878
+Propiconazole,Tulare,2024,2005,5602
+Propiconazole,Tulare,2025,1850,4257
+Propiconazole,Tuolumne,2020,1,4.1
+Propiconazole,Tuolumne,2021,3,1.6
+Propiconazole,Tuolumne,2022,4,6.2
+Propiconazole,Ventura,2020,1747,4999
+Propiconazole,Ventura,2021,1613,3753
+Propiconazole,Ventura,2022,1719,4712
+Propiconazole,Ventura,2023,1837,6440
+Propiconazole,Ventura,2024,1782,5599
+Propiconazole,Ventura,2025,1619,4683
+Propiconazole,Yolo,2020,224,1844
+Propiconazole,Yolo,2021,86,406
+Propiconazole,Yolo,2022,49,443
+Propiconazole,Yolo,2023,141,1881
+Propiconazole,Yolo,2024,345,4239
+Propiconazole,Yolo,2025,311,3537
+Propiconazole,Yuba,2020,299,2114
+Propiconazole,Yuba,2021,328,1797
+Propiconazole,Yuba,2022,228,1128
+Propiconazole,Yuba,2023,289,2391
+Propiconazole,Yuba,2024,234,1391
+Propiconazole,Yuba,2025,286,1407

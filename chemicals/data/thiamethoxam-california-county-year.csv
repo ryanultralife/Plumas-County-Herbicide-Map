@@ -1,0 +1,330 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Thiamethoxam,Alameda,2020,128,3.6
+Thiamethoxam,Alameda,2021,163,21.3
+Thiamethoxam,Alameda,2022,147,5.2
+Thiamethoxam,Alameda,2023,112,3.3
+Thiamethoxam,Alpine,2020,2,0.0
+Thiamethoxam,Alpine,2021,2,0.0
+Thiamethoxam,Alpine,2022,5,0.1
+Thiamethoxam,Alpine,2024,2,0.0
+Thiamethoxam,Amador,2020,26,4.9
+Thiamethoxam,Amador,2021,18,3.6
+Thiamethoxam,Amador,2022,31,11.0
+Thiamethoxam,Amador,2023,19,45.8
+Thiamethoxam,Amador,2024,31,19.0
+Thiamethoxam,Amador,2025,24,0.0
+Thiamethoxam,Butte,2020,33,0.3
+Thiamethoxam,Butte,2021,35,1.0
+Thiamethoxam,Butte,2022,34,8.2
+Thiamethoxam,Butte,2023,34,1.8
+Thiamethoxam,Butte,2024,36,0.7
+Thiamethoxam,Butte,2025,52,104
+Thiamethoxam,Calaveras,2020,14,10.4
+Thiamethoxam,Calaveras,2021,10,44.0
+Thiamethoxam,Calaveras,2022,16,27.5
+Thiamethoxam,Calaveras,2023,16,15.4
+Thiamethoxam,Calaveras,2024,14,0.1
+Thiamethoxam,Calaveras,2025,17,11.6
+Thiamethoxam,Colusa,2020,14,8679
+Thiamethoxam,Colusa,2021,18,99.4
+Thiamethoxam,Colusa,2022,20,308
+Thiamethoxam,Colusa,2023,20,148
+Thiamethoxam,Colusa,2024,28,340
+Thiamethoxam,Colusa,2025,16,134
+Thiamethoxam,Contra Costa,2020,156,20.3
+Thiamethoxam,Contra Costa,2021,165,7.4
+Thiamethoxam,Contra Costa,2022,145,10.6
+Thiamethoxam,Contra Costa,2023,142,51.9
+Thiamethoxam,Contra Costa,2024,171,1.9
+Thiamethoxam,Contra Costa,2025,155,17.2
+Thiamethoxam,Del Norte,2020,29,0.0
+Thiamethoxam,Del Norte,2021,31,0.0
+Thiamethoxam,Del Norte,2022,36,0.7
+Thiamethoxam,Del Norte,2023,28,0.0
+Thiamethoxam,Del Norte,2024,30,0.0
+Thiamethoxam,Del Norte,2025,39,0.0
+Thiamethoxam,El Dorado,2020,45,7.4
+Thiamethoxam,El Dorado,2021,60,16.3
+Thiamethoxam,El Dorado,2022,72,56.3
+Thiamethoxam,El Dorado,2023,63,63.6
+Thiamethoxam,El Dorado,2024,52,63.2
+Thiamethoxam,El Dorado,2025,42,5.5
+Thiamethoxam,Fresno,2020,1722,5271
+Thiamethoxam,Fresno,2021,1501,4879
+Thiamethoxam,Fresno,2022,1396,7019
+Thiamethoxam,Fresno,2023,1219,8570
+Thiamethoxam,Fresno,2024,1061,6711
+Thiamethoxam,Fresno,2025,897,6152
+Thiamethoxam,Glenn,2020,11,0.0
+Thiamethoxam,Glenn,2021,14,0.0
+Thiamethoxam,Glenn,2022,2,0.0
+Thiamethoxam,Glenn,2023,6,4.9
+Thiamethoxam,Glenn,2024,5,0.7
+Thiamethoxam,Glenn,2025,7,13.6
+Thiamethoxam,Humboldt,2020,39,8.0
+Thiamethoxam,Humboldt,2021,39,4.1
+Thiamethoxam,Humboldt,2022,40,4.0
+Thiamethoxam,Humboldt,2023,38,2.4
+Thiamethoxam,Humboldt,2024,39,8.6
+Thiamethoxam,Humboldt,2025,45,7.8
+Thiamethoxam,Imperial,2020,169,283
+Thiamethoxam,Imperial,2021,97,131
+Thiamethoxam,Imperial,2022,104,290
+Thiamethoxam,Imperial,2023,78,137
+Thiamethoxam,Imperial,2024,106,296
+Thiamethoxam,Imperial,2025,75,205
+Thiamethoxam,Inyo,2020,1,0.0
+Thiamethoxam,Inyo,2022,7,0.0
+Thiamethoxam,Inyo,2024,2,22.4
+Thiamethoxam,Inyo,2025,2,5.4
+Thiamethoxam,Kern,2020,1017,2561
+Thiamethoxam,Kern,2021,847,2258
+Thiamethoxam,Kern,2022,1026,4548
+Thiamethoxam,Kern,2023,970,3627
+Thiamethoxam,Kern,2024,765,2584
+Thiamethoxam,Kern,2025,571,1499
+Thiamethoxam,Kings,2020,215,1549
+Thiamethoxam,Kings,2021,147,644
+Thiamethoxam,Kings,2022,188,1218
+Thiamethoxam,Kings,2023,108,1084
+Thiamethoxam,Kings,2024,66,754
+Thiamethoxam,Kings,2025,108,1681
+Thiamethoxam,Lake,2020,27,11.4
+Thiamethoxam,Lake,2021,21,52.1
+Thiamethoxam,Lake,2022,25,0.0
+Thiamethoxam,Lake,2023,46,98.2
+Thiamethoxam,Lake,2024,56,14.8
+Thiamethoxam,Lake,2025,39,30.0
+Thiamethoxam,Lassen,2020,9,0.0
+Thiamethoxam,Lassen,2021,4,0.0
+Thiamethoxam,Lassen,2022,3,0.0
+Thiamethoxam,Lassen,2023,4,0.0
+Thiamethoxam,Lassen,2024,1,0.0
+Thiamethoxam,Lassen,2025,3,0.0
+Thiamethoxam,Los Angeles,2020,959,204
+Thiamethoxam,Los Angeles,2021,958,219
+Thiamethoxam,Los Angeles,2022,1013,220
+Thiamethoxam,Los Angeles,2023,897,167
+Thiamethoxam,Los Angeles,2024,936,103
+Thiamethoxam,Los Angeles,2025,900,106
+Thiamethoxam,Madera,2020,99,221
+Thiamethoxam,Madera,2021,130,354
+Thiamethoxam,Madera,2022,138,726
+Thiamethoxam,Madera,2023,171,1270
+Thiamethoxam,Madera,2024,180,1047
+Thiamethoxam,Madera,2025,162,1185
+Thiamethoxam,Marin,2020,99,3.0
+Thiamethoxam,Marin,2021,124,2.3
+Thiamethoxam,Marin,2022,139,4.6
+Thiamethoxam,Marin,2023,128,1.7
+Thiamethoxam,Marin,2024,117,0.6
+Thiamethoxam,Marin,2025,128,1.0
+Thiamethoxam,Mariposa,2020,1,0.0
+Thiamethoxam,Mariposa,2021,3,0.0
+Thiamethoxam,Mariposa,2022,2,0.0
+Thiamethoxam,Mariposa,2023,1,0.0
+Thiamethoxam,Mariposa,2025,8,0.0
+Thiamethoxam,Mendocino,2020,32,5.1
+Thiamethoxam,Mendocino,2021,24,5.0
+Thiamethoxam,Mendocino,2022,41,28.3
+Thiamethoxam,Mendocino,2023,31,28.4
+Thiamethoxam,Mendocino,2024,100,85.6
+Thiamethoxam,Mendocino,2025,46,49.5
+Thiamethoxam,Merced,2020,274,1220
+Thiamethoxam,Merced,2021,284,1314
+Thiamethoxam,Merced,2022,401,4230
+Thiamethoxam,Merced,2023,353,4153
+Thiamethoxam,Merced,2024,271,3728
+Thiamethoxam,Merced,2025,299,3748
+Thiamethoxam,Modoc,2020,13,0.0
+Thiamethoxam,Modoc,2021,2,0.0
+Thiamethoxam,Modoc,2022,3,49.9
+Thiamethoxam,Modoc,2023,4,0.0
+Thiamethoxam,Modoc,2025,6,42.9
+Thiamethoxam,Mono,2020,1,0.0
+Thiamethoxam,Mono,2021,1,0.0
+Thiamethoxam,Mono,2023,2,0.0
+Thiamethoxam,Mono,2024,1,0.0
+Thiamethoxam,Monterey,2020,10452,8211
+Thiamethoxam,Monterey,2021,9415,7859
+Thiamethoxam,Monterey,2022,8111,8579
+Thiamethoxam,Monterey,2023,10332,8569
+Thiamethoxam,Monterey,2024,12289,9414
+Thiamethoxam,Monterey,2025,13230,10046
+Thiamethoxam,Napa,2020,264,282
+Thiamethoxam,Napa,2021,279,524
+Thiamethoxam,Napa,2022,351,836
+Thiamethoxam,Napa,2023,295,1032
+Thiamethoxam,Napa,2024,329,1069
+Thiamethoxam,Napa,2025,380,1096
+Thiamethoxam,Nevada,2020,10,0.1
+Thiamethoxam,Nevada,2021,10,0.0
+Thiamethoxam,Nevada,2022,10,0.0
+Thiamethoxam,Nevada,2023,11,0.0
+Thiamethoxam,Nevada,2024,5,0.0
+Thiamethoxam,Nevada,2025,6,0.0
+Thiamethoxam,Orange,2020,515,151
+Thiamethoxam,Orange,2021,486,192
+Thiamethoxam,Orange,2022,544,395
+Thiamethoxam,Orange,2023,431,92.7
+Thiamethoxam,Orange,2024,400,120
+Thiamethoxam,Orange,2025,428,65.5
+Thiamethoxam,Placer,2020,139,7.0
+Thiamethoxam,Placer,2021,92,4.6
+Thiamethoxam,Placer,2022,140,6.1
+Thiamethoxam,Placer,2023,82,5.5
+Thiamethoxam,Placer,2024,95,11.6
+Thiamethoxam,Placer,2025,58,10.5
+Thiamethoxam,Plumas,2020,3,0.0
+Thiamethoxam,Plumas,2021,2,0.0
+Thiamethoxam,Plumas,2022,1,0.0
+Thiamethoxam,Riverside,2020,742,597
+Thiamethoxam,Riverside,2021,765,944
+Thiamethoxam,Riverside,2022,889,1038
+Thiamethoxam,Riverside,2023,622,717
+Thiamethoxam,Riverside,2024,678,1002
+Thiamethoxam,Riverside,2025,662,785
+Thiamethoxam,Sacramento,2020,513,1585
+Thiamethoxam,Sacramento,2021,577,1902
+Thiamethoxam,Sacramento,2022,684,2724
+Thiamethoxam,Sacramento,2023,646,4077
+Thiamethoxam,Sacramento,2024,599,3556
+Thiamethoxam,Sacramento,2025,705,3568
+Thiamethoxam,San Benito,2020,411,209
+Thiamethoxam,San Benito,2021,493,316
+Thiamethoxam,San Benito,2022,273,233
+Thiamethoxam,San Benito,2023,365,354
+Thiamethoxam,San Benito,2024,369,298
+Thiamethoxam,San Benito,2025,445,353
+Thiamethoxam,San Bernardino,2020,415,86.0
+Thiamethoxam,San Bernardino,2021,386,111
+Thiamethoxam,San Bernardino,2022,426,116
+Thiamethoxam,San Bernardino,2023,272,29.1
+Thiamethoxam,San Bernardino,2024,318,33.5
+Thiamethoxam,San Bernardino,2025,304,22.1
+Thiamethoxam,San Diego,2020,1195,2024
+Thiamethoxam,San Diego,2021,1009,588
+Thiamethoxam,San Diego,2022,1116,611
+Thiamethoxam,San Diego,2023,1048,318
+Thiamethoxam,San Diego,2024,1035,319
+Thiamethoxam,San Diego,2025,1067,390
+Thiamethoxam,San Francisco,2020,60,0.7
+Thiamethoxam,San Francisco,2021,98,56.9
+Thiamethoxam,San Francisco,2022,103,36.5
+Thiamethoxam,San Francisco,2023,89,0.8
+Thiamethoxam,San Francisco,2024,123,0.3
+Thiamethoxam,San Francisco,2025,119,0.5
+Thiamethoxam,San Joaquin,2020,922,2575
+Thiamethoxam,San Joaquin,2021,1055,2957
+Thiamethoxam,San Joaquin,2022,1016,4501
+Thiamethoxam,San Joaquin,2023,1054,6470
+Thiamethoxam,San Joaquin,2024,837,4881
+Thiamethoxam,San Joaquin,2025,786,4714
+Thiamethoxam,San Luis Obispo,2020,523,512
+Thiamethoxam,San Luis Obispo,2021,635,455
+Thiamethoxam,San Luis Obispo,2022,477,558
+Thiamethoxam,San Luis Obispo,2023,500,610
+Thiamethoxam,San Luis Obispo,2024,568,477
+Thiamethoxam,San Luis Obispo,2025,336,687
+Thiamethoxam,San Mateo,2020,130,13.1
+Thiamethoxam,San Mateo,2021,183,110
+Thiamethoxam,San Mateo,2022,170,65.7
+Thiamethoxam,San Mateo,2023,155,54.1
+Thiamethoxam,San Mateo,2024,183,61.9
+Thiamethoxam,San Mateo,2025,192,39.4
+Thiamethoxam,Santa Barbara,2020,869,878
+Thiamethoxam,Santa Barbara,2021,1015,1075
+Thiamethoxam,Santa Barbara,2022,1023,1621
+Thiamethoxam,Santa Barbara,2023,1237,1041
+Thiamethoxam,Santa Barbara,2024,761,578
+Thiamethoxam,Santa Barbara,2025,946,580
+Thiamethoxam,Santa Clara,2020,256,80.6
+Thiamethoxam,Santa Clara,2021,415,252
+Thiamethoxam,Santa Clara,2022,386,315
+Thiamethoxam,Santa Clara,2023,545,415
+Thiamethoxam,Santa Clara,2024,479,309
+Thiamethoxam,Santa Clara,2025,735,376
+Thiamethoxam,Santa Cruz,2020,86,31.4
+Thiamethoxam,Santa Cruz,2021,138,55.4
+Thiamethoxam,Santa Cruz,2022,135,78.5
+Thiamethoxam,Santa Cruz,2023,226,116
+Thiamethoxam,Santa Cruz,2024,157,62.5
+Thiamethoxam,Santa Cruz,2025,166,87.5
+Thiamethoxam,Shasta,2020,61,0.6
+Thiamethoxam,Shasta,2021,60,0.0
+Thiamethoxam,Shasta,2022,57,0.0
+Thiamethoxam,Shasta,2023,37,0.5
+Thiamethoxam,Shasta,2024,49,0.0
+Thiamethoxam,Shasta,2025,62,0.0
+Thiamethoxam,Sierra,2025,1,0.0
+Thiamethoxam,Siskiyou,2020,15,2.3
+Thiamethoxam,Siskiyou,2021,22,0.3
+Thiamethoxam,Siskiyou,2022,28,0.0
+Thiamethoxam,Siskiyou,2023,15,0.0
+Thiamethoxam,Siskiyou,2024,13,0.0
+Thiamethoxam,Siskiyou,2025,17,0.0
+Thiamethoxam,Solano,2020,128,130
+Thiamethoxam,Solano,2021,142,112
+Thiamethoxam,Solano,2022,150,214
+Thiamethoxam,Solano,2023,242,704
+Thiamethoxam,Solano,2024,176,402
+Thiamethoxam,Solano,2025,183,309
+Thiamethoxam,Sonoma,2020,227,242
+Thiamethoxam,Sonoma,2021,281,430
+Thiamethoxam,Sonoma,2022,382,703
+Thiamethoxam,Sonoma,2023,514,1211
+Thiamethoxam,Sonoma,2024,390,891
+Thiamethoxam,Sonoma,2025,459,1214
+Thiamethoxam,Stanislaus,2020,299,566
+Thiamethoxam,Stanislaus,2021,86,218
+Thiamethoxam,Stanislaus,2022,143,334
+Thiamethoxam,Stanislaus,2023,137,561
+Thiamethoxam,Stanislaus,2024,170,570
+Thiamethoxam,Stanislaus,2025,42,439
+Thiamethoxam,Sutter,2020,43,353
+Thiamethoxam,Sutter,2021,50,63.4
+Thiamethoxam,Sutter,2022,46,84.2
+Thiamethoxam,Sutter,2023,85,183
+Thiamethoxam,Sutter,2024,27,32.8
+Thiamethoxam,Sutter,2025,15,3.8
+Thiamethoxam,Tehama,2020,43,0.0
+Thiamethoxam,Tehama,2021,44,0.0
+Thiamethoxam,Tehama,2022,31,0.0
+Thiamethoxam,Tehama,2023,17,4.0
+Thiamethoxam,Tehama,2024,28,0.0
+Thiamethoxam,Tehama,2025,38,12.0
+Thiamethoxam,Trinity,2020,3,0.0
+Thiamethoxam,Trinity,2021,6,0.0
+Thiamethoxam,Trinity,2022,6,0.0
+Thiamethoxam,Trinity,2023,2,0.0
+Thiamethoxam,Trinity,2024,3,0.0
+Thiamethoxam,Tulare,2020,5292,7941
+Thiamethoxam,Tulare,2021,4410,6564
+Thiamethoxam,Tulare,2022,4573,7143
+Thiamethoxam,Tulare,2023,2865,4272
+Thiamethoxam,Tulare,2024,3160,5006
+Thiamethoxam,Tulare,2025,2766,4589
+Thiamethoxam,Tuolumne,2020,18,0.0
+Thiamethoxam,Tuolumne,2021,4,0.0
+Thiamethoxam,Tuolumne,2022,8,0.0
+Thiamethoxam,Tuolumne,2023,9,0.0
+Thiamethoxam,Tuolumne,2024,7,0.0
+Thiamethoxam,Tuolumne,2025,10,0.0
+Thiamethoxam,Ventura,2020,1453,1914
+Thiamethoxam,Ventura,2021,1109,1440
+Thiamethoxam,Ventura,2022,1105,5879
+Thiamethoxam,Ventura,2023,826,4191
+Thiamethoxam,Ventura,2024,466,2626
+Thiamethoxam,Ventura,2025,504,8975
+Thiamethoxam,Yolo,2020,247,876
+Thiamethoxam,Yolo,2021,197,632
+Thiamethoxam,Yolo,2022,287,1224
+Thiamethoxam,Yolo,2023,342,1538
+Thiamethoxam,Yolo,2024,248,1299
+Thiamethoxam,Yolo,2025,334,2090
+Thiamethoxam,Yuba,2020,23,4.5
+Thiamethoxam,Yuba,2021,36,4.3
+Thiamethoxam,Yuba,2022,26,0.5
+Thiamethoxam,Yuba,2023,27,30.4
+Thiamethoxam,Yuba,2024,27,16.0
+Thiamethoxam,Yuba,2025,20,29.5

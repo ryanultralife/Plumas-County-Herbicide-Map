@@ -1,0 +1,237 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Carbaryl,Alameda,2020,1,0.3
+Carbaryl,Alpine,2020,1,1030
+Carbaryl,Butte,2020,4,1.4
+Carbaryl,Butte,2021,9,397
+Carbaryl,Butte,2022,1,0.1
+Carbaryl,Butte,2023,5,31.9
+Carbaryl,Butte,2024,8,375
+Carbaryl,Butte,2025,4,35.5
+Carbaryl,Calaveras,2021,2,0.4
+Carbaryl,Colusa,2020,15,710
+Carbaryl,Colusa,2021,101,3829
+Carbaryl,Colusa,2022,88,2501
+Carbaryl,Colusa,2023,106,3708
+Carbaryl,Colusa,2024,63,2362
+Carbaryl,Colusa,2025,74,2524
+Carbaryl,Contra Costa,2020,49,1606
+Carbaryl,Contra Costa,2021,79,1870
+Carbaryl,Contra Costa,2022,75,2095
+Carbaryl,Contra Costa,2023,87,2347
+Carbaryl,Contra Costa,2024,60,1519
+Carbaryl,Contra Costa,2025,50,1166
+Carbaryl,El Dorado,2020,1,0.2
+Carbaryl,El Dorado,2021,1,4.9
+Carbaryl,El Dorado,2022,2,0.5
+Carbaryl,El Dorado,2023,2,0.3
+Carbaryl,El Dorado,2024,2,8.0
+Carbaryl,El Dorado,2025,7,105
+Carbaryl,Fresno,2020,295,24058
+Carbaryl,Fresno,2021,238,15739
+Carbaryl,Fresno,2022,354,18951
+Carbaryl,Fresno,2023,377,19546
+Carbaryl,Fresno,2024,304,14980
+Carbaryl,Fresno,2025,356,21328
+Carbaryl,Glenn,2020,8,909
+Carbaryl,Glenn,2021,5,1012
+Carbaryl,Glenn,2022,9,1526
+Carbaryl,Glenn,2023,14,404
+Carbaryl,Glenn,2024,14,524
+Carbaryl,Glenn,2025,10,400
+Carbaryl,Humboldt,2020,1,19.2
+Carbaryl,Humboldt,2022,1,0.5
+Carbaryl,Humboldt,2023,2,0.1
+Carbaryl,Humboldt,2024,1,0.1
+Carbaryl,Imperial,2020,197,18306
+Carbaryl,Imperial,2021,141,13558
+Carbaryl,Imperial,2022,61,5126
+Carbaryl,Imperial,2023,72,6040
+Carbaryl,Imperial,2024,51,5582
+Carbaryl,Imperial,2025,10,196
+Carbaryl,Kern,2020,54,4502
+Carbaryl,Kern,2021,41,3146
+Carbaryl,Kern,2022,77,2547
+Carbaryl,Kern,2023,125,5796
+Carbaryl,Kern,2024,116,6858
+Carbaryl,Kern,2025,93,7444
+Carbaryl,Kings,2020,166,10664
+Carbaryl,Kings,2021,162,9179
+Carbaryl,Kings,2022,171,11712
+Carbaryl,Kings,2023,50,4588
+Carbaryl,Kings,2024,128,9092
+Carbaryl,Kings,2025,91,6256
+Carbaryl,Lassen,2021,1,32.1
+Carbaryl,Lassen,2024,2,4.0
+Carbaryl,Los Angeles,2020,222,280
+Carbaryl,Los Angeles,2021,296,515
+Carbaryl,Los Angeles,2022,246,677
+Carbaryl,Los Angeles,2023,174,334
+Carbaryl,Los Angeles,2024,210,143
+Carbaryl,Los Angeles,2025,155,192
+Carbaryl,Madera,2020,22,711
+Carbaryl,Madera,2021,17,2399
+Carbaryl,Madera,2022,10,236
+Carbaryl,Madera,2023,9,344
+Carbaryl,Madera,2024,15,553
+Carbaryl,Marin,2025,1,0.1
+Carbaryl,Mendocino,2020,2,24.0
+Carbaryl,Mendocino,2022,1,20.0
+Carbaryl,Mendocino,2023,3,15.1
+Carbaryl,Mendocino,2024,1,1.0
+Carbaryl,Merced,2020,49,1608
+Carbaryl,Merced,2021,42,1436
+Carbaryl,Merced,2022,21,655
+Carbaryl,Merced,2023,56,2763
+Carbaryl,Merced,2024,41,2279
+Carbaryl,Merced,2025,76,3516
+Carbaryl,Modoc,2022,1,16.0
+Carbaryl,Modoc,2023,1,0.4
+Carbaryl,Monterey,2020,359,4756
+Carbaryl,Monterey,2021,318,4796
+Carbaryl,Monterey,2022,216,2328
+Carbaryl,Monterey,2023,169,2075
+Carbaryl,Monterey,2024,292,5392
+Carbaryl,Monterey,2025,129,1441
+Carbaryl,Napa,2020,1,7.6
+Carbaryl,Napa,2021,4,0.5
+Carbaryl,Napa,2022,3,0.6
+Carbaryl,Nevada,2024,1,0.0
+Carbaryl,Orange,2020,22,407
+Carbaryl,Orange,2021,14,56.9
+Carbaryl,Orange,2022,16,828
+Carbaryl,Orange,2023,10,866
+Carbaryl,Orange,2024,7,696
+Carbaryl,Orange,2025,9,100
+Carbaryl,Placer,2020,2,0.5
+Carbaryl,Placer,2022,3,19.0
+Carbaryl,Placer,2024,2,30.1
+Carbaryl,Riverside,2020,306,7590
+Carbaryl,Riverside,2021,324,4029
+Carbaryl,Riverside,2022,351,1357
+Carbaryl,Riverside,2023,319,1525
+Carbaryl,Riverside,2024,286,2528
+Carbaryl,Riverside,2025,259,118
+Carbaryl,Sacramento,2020,37,1104
+Carbaryl,Sacramento,2021,28,1759
+Carbaryl,Sacramento,2022,112,6166
+Carbaryl,Sacramento,2023,77,4616
+Carbaryl,Sacramento,2024,78,5700
+Carbaryl,Sacramento,2025,105,7573
+Carbaryl,San Benito,2020,101,898
+Carbaryl,San Benito,2021,30,244
+Carbaryl,San Benito,2022,60,413
+Carbaryl,San Benito,2023,6,41.7
+Carbaryl,San Benito,2024,17,128
+Carbaryl,San Benito,2025,6,129
+Carbaryl,San Bernardino,2020,47,23.5
+Carbaryl,San Bernardino,2021,49,16.1
+Carbaryl,San Bernardino,2022,62,65.2
+Carbaryl,San Bernardino,2023,32,113
+Carbaryl,San Bernardino,2024,6,168
+Carbaryl,San Bernardino,2025,5,25.5
+Carbaryl,San Diego,2020,150,1396
+Carbaryl,San Diego,2021,120,1480
+Carbaryl,San Diego,2022,117,1073
+Carbaryl,San Diego,2023,81,2683
+Carbaryl,San Diego,2024,42,3122
+Carbaryl,San Diego,2025,26,3734
+Carbaryl,San Francisco,2020,3,120
+Carbaryl,San Francisco,2021,1,158
+Carbaryl,San Francisco,2022,2,55.2
+Carbaryl,San Joaquin,2020,173,8886
+Carbaryl,San Joaquin,2021,179,6056
+Carbaryl,San Joaquin,2022,162,5212
+Carbaryl,San Joaquin,2023,181,6360
+Carbaryl,San Joaquin,2024,138,3756
+Carbaryl,San Joaquin,2025,133,4122
+Carbaryl,San Luis Obispo,2020,22,145
+Carbaryl,San Luis Obispo,2021,18,4.4
+Carbaryl,San Luis Obispo,2022,15,113
+Carbaryl,San Luis Obispo,2023,12,235
+Carbaryl,San Luis Obispo,2024,7,0.2
+Carbaryl,San Luis Obispo,2025,3,0.1
+Carbaryl,San Mateo,2020,3,276
+Carbaryl,San Mateo,2021,1,0.1
+Carbaryl,San Mateo,2022,2,70.3
+Carbaryl,San Mateo,2023,2,442
+Carbaryl,San Mateo,2024,2,0.8
+Carbaryl,San Mateo,2025,4,435
+Carbaryl,Santa Barbara,2020,71,891
+Carbaryl,Santa Barbara,2021,173,2060
+Carbaryl,Santa Barbara,2022,14,321
+Carbaryl,Santa Barbara,2023,30,606
+Carbaryl,Santa Barbara,2024,8,179
+Carbaryl,Santa Barbara,2025,16,105
+Carbaryl,Santa Clara,2020,34,83.0
+Carbaryl,Santa Clara,2021,4,50.7
+Carbaryl,Santa Clara,2022,2,4.0
+Carbaryl,Santa Clara,2023,2,230
+Carbaryl,Santa Clara,2024,6,162
+Carbaryl,Santa Cruz,2020,11,219
+Carbaryl,Santa Cruz,2021,10,196
+Carbaryl,Santa Cruz,2022,19,462
+Carbaryl,Santa Cruz,2023,9,300
+Carbaryl,Santa Cruz,2024,8,205
+Carbaryl,Santa Cruz,2025,10,226
+Carbaryl,Shasta,2020,22,508
+Carbaryl,Shasta,2021,18,462
+Carbaryl,Shasta,2022,3,10.6
+Carbaryl,Shasta,2023,2,120
+Carbaryl,Shasta,2024,6,28.6
+Carbaryl,Sierra,2021,1,0.0
+Carbaryl,Siskiyou,2020,14,189
+Carbaryl,Siskiyou,2021,26,390
+Carbaryl,Siskiyou,2022,16,227
+Carbaryl,Siskiyou,2023,22,589
+Carbaryl,Siskiyou,2024,14,314
+Carbaryl,Siskiyou,2025,33,628
+Carbaryl,Solano,2020,143,3929
+Carbaryl,Solano,2021,160,5593
+Carbaryl,Solano,2022,164,5279
+Carbaryl,Solano,2023,180,5845
+Carbaryl,Solano,2024,169,7313
+Carbaryl,Solano,2025,155,5928
+Carbaryl,Sonoma,2020,1,6.0
+Carbaryl,Sonoma,2021,1,6.0
+Carbaryl,Sonoma,2022,1,3.0
+Carbaryl,Sonoma,2023,2,3.0
+Carbaryl,Stanislaus,2020,17,450
+Carbaryl,Stanislaus,2021,32,1093
+Carbaryl,Stanislaus,2022,24,553
+Carbaryl,Stanislaus,2023,15,359
+Carbaryl,Stanislaus,2024,26,1010
+Carbaryl,Stanislaus,2025,24,639
+Carbaryl,Sutter,2020,34,1173
+Carbaryl,Sutter,2021,27,1540
+Carbaryl,Sutter,2022,26,1672
+Carbaryl,Sutter,2023,43,1458
+Carbaryl,Sutter,2024,32,918
+Carbaryl,Sutter,2025,63,2696
+Carbaryl,Tehama,2020,26,66.3
+Carbaryl,Tehama,2021,15,76.5
+Carbaryl,Tehama,2022,4,296
+Carbaryl,Tehama,2023,10,147
+Carbaryl,Tehama,2024,24,2741
+Carbaryl,Tehama,2025,11,202
+Carbaryl,Tulare,2020,105,6742
+Carbaryl,Tulare,2021,120,6590
+Carbaryl,Tulare,2022,15,369
+Carbaryl,Tulare,2023,45,891
+Carbaryl,Tulare,2024,32,861
+Carbaryl,Tulare,2025,43,1066
+Carbaryl,Ventura,2020,98,44.2
+Carbaryl,Ventura,2021,198,462
+Carbaryl,Ventura,2022,353,556
+Carbaryl,Ventura,2023,198,232
+Carbaryl,Ventura,2024,243,141
+Carbaryl,Ventura,2025,316,129
+Carbaryl,Yolo,2020,150,5893
+Carbaryl,Yolo,2021,217,9040
+Carbaryl,Yolo,2022,193,10607
+Carbaryl,Yolo,2023,272,8728
+Carbaryl,Yolo,2024,242,11211
+Carbaryl,Yolo,2025,223,8269
+Carbaryl,Yuba,2021,4,31.6
+Carbaryl,Yuba,2023,7,128
+Carbaryl,Yuba,2024,3,197
+Carbaryl,Yuba,2025,6,235

@@ -1,0 +1,335 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Sulfometuron-methyl,Alameda,2020,33,301
+Sulfometuron-methyl,Alameda,2021,34,318
+Sulfometuron-methyl,Alameda,2022,35,224
+Sulfometuron-methyl,Alameda,2023,34,407
+Sulfometuron-methyl,Alpine,2022,1,3.8
+Sulfometuron-methyl,Amador,2020,10,24.6
+Sulfometuron-methyl,Amador,2021,7,10.1
+Sulfometuron-methyl,Amador,2022,8,11.8
+Sulfometuron-methyl,Amador,2023,11,3.5
+Sulfometuron-methyl,Amador,2024,10,6.4
+Sulfometuron-methyl,Amador,2025,8,7.3
+Sulfometuron-methyl,Butte,2020,32,500
+Sulfometuron-methyl,Butte,2021,29,59.1
+Sulfometuron-methyl,Butte,2022,30,46.8
+Sulfometuron-methyl,Butte,2023,27,40.9
+Sulfometuron-methyl,Butte,2024,19,32.8
+Sulfometuron-methyl,Butte,2025,17,31.6
+Sulfometuron-methyl,Calaveras,2020,10,119
+Sulfometuron-methyl,Calaveras,2021,11,9.8
+Sulfometuron-methyl,Calaveras,2022,11,32.6
+Sulfometuron-methyl,Calaveras,2023,18,8.3
+Sulfometuron-methyl,Calaveras,2024,20,23.6
+Sulfometuron-methyl,Calaveras,2025,17,17.3
+Sulfometuron-methyl,Colusa,2020,8,8.7
+Sulfometuron-methyl,Colusa,2021,8,25.6
+Sulfometuron-methyl,Colusa,2022,8,12.7
+Sulfometuron-methyl,Colusa,2023,5,26.9
+Sulfometuron-methyl,Colusa,2024,3,4.9
+Sulfometuron-methyl,Colusa,2025,10,848
+Sulfometuron-methyl,Contra Costa,2020,34,122
+Sulfometuron-methyl,Contra Costa,2021,42,92.9
+Sulfometuron-methyl,Contra Costa,2022,37,131
+Sulfometuron-methyl,Contra Costa,2023,25,115
+Sulfometuron-methyl,Contra Costa,2024,26,395
+Sulfometuron-methyl,Contra Costa,2025,31,144
+Sulfometuron-methyl,Del Norte,2020,13,17.7
+Sulfometuron-methyl,Del Norte,2021,5,8.5
+Sulfometuron-methyl,Del Norte,2022,23,68.2
+Sulfometuron-methyl,Del Norte,2023,22,17.2
+Sulfometuron-methyl,Del Norte,2024,35,94.0
+Sulfometuron-methyl,Del Norte,2025,31,26.4
+Sulfometuron-methyl,El Dorado,2020,7,17.1
+Sulfometuron-methyl,El Dorado,2021,9,13.4
+Sulfometuron-methyl,El Dorado,2022,14,34.6
+Sulfometuron-methyl,El Dorado,2023,14,71.5
+Sulfometuron-methyl,El Dorado,2024,14,60.4
+Sulfometuron-methyl,El Dorado,2025,14,46.4
+Sulfometuron-methyl,Fresno,2020,33,579
+Sulfometuron-methyl,Fresno,2021,44,576
+Sulfometuron-methyl,Fresno,2022,30,298
+Sulfometuron-methyl,Fresno,2023,39,524
+Sulfometuron-methyl,Fresno,2024,43,476
+Sulfometuron-methyl,Fresno,2025,55,618
+Sulfometuron-methyl,Glenn,2020,5,17.4
+Sulfometuron-methyl,Glenn,2021,8,19.8
+Sulfometuron-methyl,Glenn,2022,7,6.1
+Sulfometuron-methyl,Glenn,2023,10,38.8
+Sulfometuron-methyl,Glenn,2024,4,2.5
+Sulfometuron-methyl,Glenn,2025,11,26.6
+Sulfometuron-methyl,Humboldt,2020,12,19.6
+Sulfometuron-methyl,Humboldt,2021,37,35.8
+Sulfometuron-methyl,Humboldt,2022,73,128
+Sulfometuron-methyl,Humboldt,2023,55,67.9
+Sulfometuron-methyl,Humboldt,2024,78,91.9
+Sulfometuron-methyl,Humboldt,2025,123,154
+Sulfometuron-methyl,Imperial,2020,9,429
+Sulfometuron-methyl,Imperial,2021,16,1376
+Sulfometuron-methyl,Imperial,2022,20,2075
+Sulfometuron-methyl,Imperial,2023,15,1364
+Sulfometuron-methyl,Imperial,2024,14,686
+Sulfometuron-methyl,Imperial,2025,26,1356
+Sulfometuron-methyl,Inyo,2020,8,10.9
+Sulfometuron-methyl,Inyo,2021,3,7.4
+Sulfometuron-methyl,Inyo,2022,8,7.7
+Sulfometuron-methyl,Inyo,2023,8,10.5
+Sulfometuron-methyl,Inyo,2024,3,1.6
+Sulfometuron-methyl,Inyo,2025,7,3.8
+Sulfometuron-methyl,Kern,2020,39,895
+Sulfometuron-methyl,Kern,2021,45,971
+Sulfometuron-methyl,Kern,2022,47,1387
+Sulfometuron-methyl,Kern,2023,55,2503
+Sulfometuron-methyl,Kern,2024,58,1958
+Sulfometuron-methyl,Kern,2025,50,1348
+Sulfometuron-methyl,Kings,2020,24,290
+Sulfometuron-methyl,Kings,2021,21,201
+Sulfometuron-methyl,Kings,2022,16,168
+Sulfometuron-methyl,Kings,2023,20,78.7
+Sulfometuron-methyl,Kings,2024,19,540
+Sulfometuron-methyl,Kings,2025,25,539
+Sulfometuron-methyl,Lake,2020,7,5.0
+Sulfometuron-methyl,Lake,2021,3,192
+Sulfometuron-methyl,Lake,2022,6,2.4
+Sulfometuron-methyl,Lake,2023,3,0.4
+Sulfometuron-methyl,Lake,2024,2,0.3
+Sulfometuron-methyl,Lake,2025,3,1.0
+Sulfometuron-methyl,Lassen,2020,4,14.5
+Sulfometuron-methyl,Lassen,2021,4,50.4
+Sulfometuron-methyl,Lassen,2022,5,57.1
+Sulfometuron-methyl,Lassen,2023,7,41.0
+Sulfometuron-methyl,Lassen,2024,4,3.1
+Sulfometuron-methyl,Lassen,2025,2,0.3
+Sulfometuron-methyl,Los Angeles,2020,94,882
+Sulfometuron-methyl,Los Angeles,2021,84,553
+Sulfometuron-methyl,Los Angeles,2022,94,888
+Sulfometuron-methyl,Los Angeles,2023,113,1575
+Sulfometuron-methyl,Los Angeles,2024,101,913
+Sulfometuron-methyl,Los Angeles,2025,121,2058
+Sulfometuron-methyl,Madera,2020,17,32.9
+Sulfometuron-methyl,Madera,2021,14,35.9
+Sulfometuron-methyl,Madera,2022,22,68.9
+Sulfometuron-methyl,Madera,2023,21,59.9
+Sulfometuron-methyl,Madera,2024,19,31.7
+Sulfometuron-methyl,Madera,2025,29,101
+Sulfometuron-methyl,Marin,2020,4,2.0
+Sulfometuron-methyl,Marin,2021,4,1.2
+Sulfometuron-methyl,Marin,2022,5,2.3
+Sulfometuron-methyl,Marin,2023,2,0.2
+Sulfometuron-methyl,Marin,2024,2,0.5
+Sulfometuron-methyl,Marin,2025,4,20.4
+Sulfometuron-methyl,Mariposa,2020,8,5.5
+Sulfometuron-methyl,Mariposa,2021,18,9.8
+Sulfometuron-methyl,Mariposa,2022,16,10.3
+Sulfometuron-methyl,Mariposa,2023,12,19.8
+Sulfometuron-methyl,Mariposa,2024,10,14.2
+Sulfometuron-methyl,Mariposa,2025,18,28.2
+Sulfometuron-methyl,Mendocino,2020,7,2.0
+Sulfometuron-methyl,Mendocino,2021,4,1.0
+Sulfometuron-methyl,Mendocino,2022,25,55.5
+Sulfometuron-methyl,Mendocino,2023,17,20.9
+Sulfometuron-methyl,Mendocino,2024,32,59.7
+Sulfometuron-methyl,Mendocino,2025,49,98.2
+Sulfometuron-methyl,Merced,2020,22,64.6
+Sulfometuron-methyl,Merced,2021,24,813
+Sulfometuron-methyl,Merced,2022,31,78.7
+Sulfometuron-methyl,Merced,2023,26,65.9
+Sulfometuron-methyl,Merced,2024,28,88.0
+Sulfometuron-methyl,Merced,2025,36,81.6
+Sulfometuron-methyl,Modoc,2020,6,32.0
+Sulfometuron-methyl,Modoc,2021,11,91.6
+Sulfometuron-methyl,Modoc,2022,12,73.7
+Sulfometuron-methyl,Modoc,2023,9,87.6
+Sulfometuron-methyl,Modoc,2024,11,95.3
+Sulfometuron-methyl,Modoc,2025,14,109
+Sulfometuron-methyl,Mono,2020,1,0.1
+Sulfometuron-methyl,Mono,2021,2,0.1
+Sulfometuron-methyl,Mono,2022,1,0.1
+Sulfometuron-methyl,Mono,2023,1,0.1
+Sulfometuron-methyl,Mono,2024,1,0.1
+Sulfometuron-methyl,Mono,2025,2,0.4
+Sulfometuron-methyl,Monterey,2020,18,107
+Sulfometuron-methyl,Monterey,2021,20,18.5
+Sulfometuron-methyl,Monterey,2022,14,43.3
+Sulfometuron-methyl,Monterey,2023,14,24.6
+Sulfometuron-methyl,Monterey,2024,18,63.3
+Sulfometuron-methyl,Monterey,2025,21,30.5
+Sulfometuron-methyl,Napa,2020,22,43.6
+Sulfometuron-methyl,Napa,2021,19,40.5
+Sulfometuron-methyl,Napa,2022,16,20.9
+Sulfometuron-methyl,Napa,2023,18,32.1
+Sulfometuron-methyl,Napa,2024,12,10.6
+Sulfometuron-methyl,Napa,2025,17,35.3
+Sulfometuron-methyl,Nevada,2020,2,1.1
+Sulfometuron-methyl,Nevada,2021,3,0.5
+Sulfometuron-methyl,Nevada,2022,3,0.6
+Sulfometuron-methyl,Nevada,2023,4,0.4
+Sulfometuron-methyl,Nevada,2024,4,0.6
+Sulfometuron-methyl,Nevada,2025,4,0.9
+Sulfometuron-methyl,Orange,2020,31,83.6
+Sulfometuron-methyl,Orange,2021,20,81.6
+Sulfometuron-methyl,Orange,2022,54,248
+Sulfometuron-methyl,Orange,2023,50,221
+Sulfometuron-methyl,Orange,2024,48,231
+Sulfometuron-methyl,Orange,2025,45,256
+Sulfometuron-methyl,Placer,2020,13,31.2
+Sulfometuron-methyl,Placer,2021,11,40.3
+Sulfometuron-methyl,Placer,2022,15,10.5
+Sulfometuron-methyl,Placer,2023,16,20.1
+Sulfometuron-methyl,Placer,2024,15,40.5
+Sulfometuron-methyl,Placer,2025,17,18.8
+Sulfometuron-methyl,Plumas,2020,9,17.4
+Sulfometuron-methyl,Plumas,2021,6,23.3
+Sulfometuron-methyl,Plumas,2022,7,43.7
+Sulfometuron-methyl,Plumas,2023,4,31.0
+Sulfometuron-methyl,Plumas,2024,4,3.3
+Sulfometuron-methyl,Riverside,2020,77,389
+Sulfometuron-methyl,Riverside,2021,57,567
+Sulfometuron-methyl,Riverside,2022,66,431
+Sulfometuron-methyl,Riverside,2023,83,490
+Sulfometuron-methyl,Riverside,2024,95,552
+Sulfometuron-methyl,Riverside,2025,90,499
+Sulfometuron-methyl,Sacramento,2020,28,127
+Sulfometuron-methyl,Sacramento,2021,36,383
+Sulfometuron-methyl,Sacramento,2022,18,191
+Sulfometuron-methyl,Sacramento,2023,30,148
+Sulfometuron-methyl,Sacramento,2024,23,193
+Sulfometuron-methyl,Sacramento,2025,32,224
+Sulfometuron-methyl,San Benito,2020,5,1.1
+Sulfometuron-methyl,San Benito,2021,4,4.1
+Sulfometuron-methyl,San Benito,2022,4,1.2
+Sulfometuron-methyl,San Benito,2023,4,1.5
+Sulfometuron-methyl,San Benito,2024,6,2.9
+Sulfometuron-methyl,San Benito,2025,7,1.9
+Sulfometuron-methyl,San Bernardino,2020,84,984
+Sulfometuron-methyl,San Bernardino,2021,76,1360
+Sulfometuron-methyl,San Bernardino,2022,93,1036
+Sulfometuron-methyl,San Bernardino,2023,101,899
+Sulfometuron-methyl,San Bernardino,2024,100,394
+Sulfometuron-methyl,San Bernardino,2025,108,1275
+Sulfometuron-methyl,San Diego,2020,37,79.1
+Sulfometuron-methyl,San Diego,2021,68,722
+Sulfometuron-methyl,San Diego,2022,78,694
+Sulfometuron-methyl,San Diego,2023,75,185
+Sulfometuron-methyl,San Diego,2024,67,394
+Sulfometuron-methyl,San Diego,2025,54,200
+Sulfometuron-methyl,San Francisco,2020,1,7.6
+Sulfometuron-methyl,San Francisco,2021,2,0.6
+Sulfometuron-methyl,San Francisco,2022,6,20.4
+Sulfometuron-methyl,San Francisco,2023,5,7.7
+Sulfometuron-methyl,San Francisco,2024,5,0.9
+Sulfometuron-methyl,San Francisco,2025,13,10.5
+Sulfometuron-methyl,San Joaquin,2020,46,138
+Sulfometuron-methyl,San Joaquin,2021,43,69.7
+Sulfometuron-methyl,San Joaquin,2022,44,148
+Sulfometuron-methyl,San Joaquin,2023,47,77.6
+Sulfometuron-methyl,San Joaquin,2024,39,47.9
+Sulfometuron-methyl,San Joaquin,2025,31,99.2
+Sulfometuron-methyl,San Luis Obispo,2020,11,10.1
+Sulfometuron-methyl,San Luis Obispo,2021,14,4.7
+Sulfometuron-methyl,San Luis Obispo,2022,14,2.9
+Sulfometuron-methyl,San Luis Obispo,2023,12,4.8
+Sulfometuron-methyl,San Luis Obispo,2024,14,3.9
+Sulfometuron-methyl,San Luis Obispo,2025,18,10.5
+Sulfometuron-methyl,San Mateo,2020,22,36.2
+Sulfometuron-methyl,San Mateo,2021,12,5.6
+Sulfometuron-methyl,San Mateo,2022,9,66.7
+Sulfometuron-methyl,San Mateo,2023,12,55.8
+Sulfometuron-methyl,San Mateo,2024,19,9.4
+Sulfometuron-methyl,San Mateo,2025,14,27.0
+Sulfometuron-methyl,Santa Barbara,2020,10,8.6
+Sulfometuron-methyl,Santa Barbara,2021,12,3.9
+Sulfometuron-methyl,Santa Barbara,2022,8,7.9
+Sulfometuron-methyl,Santa Barbara,2023,16,13.4
+Sulfometuron-methyl,Santa Barbara,2024,13,7.5
+Sulfometuron-methyl,Santa Barbara,2025,10,4.9
+Sulfometuron-methyl,Santa Clara,2020,14,30.6
+Sulfometuron-methyl,Santa Clara,2021,12,4.7
+Sulfometuron-methyl,Santa Clara,2022,23,104
+Sulfometuron-methyl,Santa Clara,2023,15,72.7
+Sulfometuron-methyl,Santa Clara,2024,9,11.5
+Sulfometuron-methyl,Santa Clara,2025,18,79.9
+Sulfometuron-methyl,Santa Cruz,2020,3,2.2
+Sulfometuron-methyl,Santa Cruz,2021,3,0.2
+Sulfometuron-methyl,Santa Cruz,2022,2,0.3
+Sulfometuron-methyl,Santa Cruz,2023,5,4.3
+Sulfometuron-methyl,Santa Cruz,2024,2,1.0
+Sulfometuron-methyl,Santa Cruz,2025,5,0.3
+Sulfometuron-methyl,Shasta,2020,20,36.6
+Sulfometuron-methyl,Shasta,2021,40,55.3
+Sulfometuron-methyl,Shasta,2022,32,55.7
+Sulfometuron-methyl,Shasta,2023,40,60.3
+Sulfometuron-methyl,Shasta,2024,28,51.5
+Sulfometuron-methyl,Shasta,2025,34,45.6
+Sulfometuron-methyl,Sierra,2023,1,7.7
+Sulfometuron-methyl,Siskiyou,2020,10,36.8
+Sulfometuron-methyl,Siskiyou,2021,7,32.8
+Sulfometuron-methyl,Siskiyou,2022,8,10.6
+Sulfometuron-methyl,Siskiyou,2023,6,32.3
+Sulfometuron-methyl,Siskiyou,2024,2,1.8
+Sulfometuron-methyl,Siskiyou,2025,8,62.0
+Sulfometuron-methyl,Solano,2020,32,88.2
+Sulfometuron-methyl,Solano,2021,36,118
+Sulfometuron-methyl,Solano,2022,36,97.0
+Sulfometuron-methyl,Solano,2023,31,74.4
+Sulfometuron-methyl,Solano,2024,31,83.2
+Sulfometuron-methyl,Solano,2025,49,235
+Sulfometuron-methyl,Sonoma,2020,7,2.5
+Sulfometuron-methyl,Sonoma,2021,4,1.9
+Sulfometuron-methyl,Sonoma,2022,12,19.4
+Sulfometuron-methyl,Sonoma,2023,5,4.3
+Sulfometuron-methyl,Sonoma,2024,7,2.0
+Sulfometuron-methyl,Sonoma,2025,8,57.1
+Sulfometuron-methyl,Stanislaus,2020,34,73.4
+Sulfometuron-methyl,Stanislaus,2021,36,76.2
+Sulfometuron-methyl,Stanislaus,2022,43,110
+Sulfometuron-methyl,Stanislaus,2023,29,91.4
+Sulfometuron-methyl,Stanislaus,2024,30,38.3
+Sulfometuron-methyl,Sutter,2020,12,27.2
+Sulfometuron-methyl,Sutter,2021,7,8.1
+Sulfometuron-methyl,Sutter,2022,13,13.8
+Sulfometuron-methyl,Sutter,2023,15,19.6
+Sulfometuron-methyl,Sutter,2024,8,51.8
+Sulfometuron-methyl,Sutter,2025,13,53.8
+Sulfometuron-methyl,Tehama,2020,15,19.6
+Sulfometuron-methyl,Tehama,2021,16,24.6
+Sulfometuron-methyl,Tehama,2022,15,15.7
+Sulfometuron-methyl,Tehama,2023,20,29.5
+Sulfometuron-methyl,Tehama,2024,13,22.2
+Sulfometuron-methyl,Tehama,2025,12,16.0
+Sulfometuron-methyl,Trinity,2020,3,0.3
+Sulfometuron-methyl,Trinity,2021,5,4.9
+Sulfometuron-methyl,Trinity,2022,6,5.5
+Sulfometuron-methyl,Trinity,2023,7,19.4
+Sulfometuron-methyl,Trinity,2024,29,79.7
+Sulfometuron-methyl,Trinity,2025,19,67.1
+Sulfometuron-methyl,Tulare,2020,36,259
+Sulfometuron-methyl,Tulare,2021,40,425
+Sulfometuron-methyl,Tulare,2022,37,223
+Sulfometuron-methyl,Tulare,2023,30,238
+Sulfometuron-methyl,Tulare,2024,30,163
+Sulfometuron-methyl,Tulare,2025,36,178
+Sulfometuron-methyl,Tuolumne,2020,58,115
+Sulfometuron-methyl,Tuolumne,2021,23,64.7
+Sulfometuron-methyl,Tuolumne,2022,16,56.0
+Sulfometuron-methyl,Tuolumne,2023,20,35.1
+Sulfometuron-methyl,Tuolumne,2024,28,74.5
+Sulfometuron-methyl,Tuolumne,2025,26,76.0
+Sulfometuron-methyl,Ventura,2020,25,42.7
+Sulfometuron-methyl,Ventura,2021,14,15.4
+Sulfometuron-methyl,Ventura,2022,28,47.1
+Sulfometuron-methyl,Ventura,2023,24,39.6
+Sulfometuron-methyl,Ventura,2024,25,17.0
+Sulfometuron-methyl,Ventura,2025,32,38.6
+Sulfometuron-methyl,Yolo,2020,16,29.0
+Sulfometuron-methyl,Yolo,2021,10,29.3
+Sulfometuron-methyl,Yolo,2022,10,11.8
+Sulfometuron-methyl,Yolo,2023,18,62.3
+Sulfometuron-methyl,Yolo,2024,15,27.9
+Sulfometuron-methyl,Yolo,2025,13,9616
+Sulfometuron-methyl,Yuba,2020,12,19.6
+Sulfometuron-methyl,Yuba,2021,10,9.6
+Sulfometuron-methyl,Yuba,2022,11,35.0
+Sulfometuron-methyl,Yuba,2023,9,8.0
+Sulfometuron-methyl,Yuba,2024,6,7.0
+Sulfometuron-methyl,Yuba,2025,10,24.1

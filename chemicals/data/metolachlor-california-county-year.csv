@@ -1,0 +1,198 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Metolachlor,Alameda,2021,1,286
+Metolachlor,Alameda,2023,3,239
+Metolachlor,Butte,2020,21,1276
+Metolachlor,Butte,2021,23,2985
+Metolachlor,Butte,2022,19,2272
+Metolachlor,Butte,2023,20,1709
+Metolachlor,Butte,2024,27,2479
+Metolachlor,Butte,2025,12,1179
+Metolachlor,Colusa,2020,240,24244
+Metolachlor,Colusa,2021,223,23533
+Metolachlor,Colusa,2022,256,34144
+Metolachlor,Colusa,2023,236,17785
+Metolachlor,Colusa,2024,220,18461
+Metolachlor,Colusa,2025,212,17098
+Metolachlor,Contra Costa,2020,125,5612
+Metolachlor,Contra Costa,2021,103,5092
+Metolachlor,Contra Costa,2022,165,8083
+Metolachlor,Contra Costa,2023,160,6699
+Metolachlor,Contra Costa,2024,134,6787
+Metolachlor,Contra Costa,2025,145,7393
+Metolachlor,El Dorado,2020,9,15.2
+Metolachlor,El Dorado,2021,8,5.8
+Metolachlor,El Dorado,2022,4,10.8
+Metolachlor,El Dorado,2023,1,2.0
+Metolachlor,El Dorado,2024,3,0.8
+Metolachlor,El Dorado,2025,1,0.2
+Metolachlor,Fresno,2020,476,61914
+Metolachlor,Fresno,2021,350,45770
+Metolachlor,Fresno,2022,337,41985
+Metolachlor,Fresno,2023,421,49010
+Metolachlor,Fresno,2024,413,44172
+Metolachlor,Fresno,2025,393,47076
+Metolachlor,Glenn,2020,48,4525
+Metolachlor,Glenn,2021,32,3041
+Metolachlor,Glenn,2022,25,2750
+Metolachlor,Glenn,2023,54,3720
+Metolachlor,Glenn,2024,48,4196
+Metolachlor,Glenn,2025,18,1443
+Metolachlor,Imperial,2020,38,1641
+Metolachlor,Imperial,2022,17,1223
+Metolachlor,Imperial,2023,35,3754
+Metolachlor,Imperial,2024,40,1771
+Metolachlor,Imperial,2025,35,1472
+Metolachlor,Kern,2020,205,20861
+Metolachlor,Kern,2021,176,17671
+Metolachlor,Kern,2022,200,22092
+Metolachlor,Kern,2023,267,25280
+Metolachlor,Kern,2024,250,22205
+Metolachlor,Kern,2025,250,22418
+Metolachlor,Kings,2020,90,9164
+Metolachlor,Kings,2021,58,5803
+Metolachlor,Kings,2022,157,23437
+Metolachlor,Kings,2023,114,17872
+Metolachlor,Kings,2024,171,25432
+Metolachlor,Kings,2025,151,21449
+Metolachlor,Los Angeles,2020,28,1235
+Metolachlor,Los Angeles,2021,21,1024
+Metolachlor,Los Angeles,2022,18,949
+Metolachlor,Los Angeles,2023,20,886
+Metolachlor,Los Angeles,2024,9,766
+Metolachlor,Los Angeles,2025,23,750
+Metolachlor,Madera,2020,34,2795
+Metolachlor,Madera,2021,22,1512
+Metolachlor,Madera,2022,30,3094
+Metolachlor,Madera,2023,58,4634
+Metolachlor,Madera,2024,63,5759
+Metolachlor,Madera,2025,57,6627
+Metolachlor,Merced,2020,521,36458
+Metolachlor,Merced,2021,565,36677
+Metolachlor,Merced,2022,543,37912
+Metolachlor,Merced,2023,521,39988
+Metolachlor,Merced,2024,508,40136
+Metolachlor,Merced,2025,506,41164
+Metolachlor,Modoc,2024,2,128
+Metolachlor,Modoc,2025,1,106
+Metolachlor,Monterey,2020,324,2730
+Metolachlor,Monterey,2021,302,2395
+Metolachlor,Monterey,2022,323,3044
+Metolachlor,Monterey,2023,455,4808
+Metolachlor,Monterey,2024,500,3130
+Metolachlor,Monterey,2025,515,2910
+Metolachlor,Orange,2021,5,7.2
+Metolachlor,Orange,2022,6,1.4
+Metolachlor,Orange,2023,9,6.0
+Metolachlor,Orange,2024,3,6.0
+Metolachlor,Orange,2025,2,0.2
+Metolachlor,Placer,2020,6,9.8
+Metolachlor,Placer,2021,5,2.4
+Metolachlor,Placer,2022,2,1.1
+Metolachlor,Placer,2025,1,0.4
+Metolachlor,Riverside,2020,11,1272
+Metolachlor,Riverside,2021,17,830
+Metolachlor,Riverside,2022,8,391
+Metolachlor,Riverside,2023,18,829
+Metolachlor,Riverside,2024,56,2556
+Metolachlor,Riverside,2025,85,4536
+Metolachlor,Sacramento,2020,141,6502
+Metolachlor,Sacramento,2021,180,9190
+Metolachlor,Sacramento,2022,250,11377
+Metolachlor,Sacramento,2023,246,14122
+Metolachlor,Sacramento,2024,113,6259
+Metolachlor,Sacramento,2025,164,8843
+Metolachlor,San Benito,2020,352,1265
+Metolachlor,San Benito,2021,264,1009
+Metolachlor,San Benito,2022,294,1610
+Metolachlor,San Benito,2023,265,1585
+Metolachlor,San Benito,2024,372,2009
+Metolachlor,San Benito,2025,430,2235
+Metolachlor,San Bernardino,2020,1,0.1
+Metolachlor,San Bernardino,2025,1,19.0
+Metolachlor,San Diego,2020,55,99.1
+Metolachlor,San Diego,2021,72,195
+Metolachlor,San Diego,2022,118,453
+Metolachlor,San Diego,2023,75,317
+Metolachlor,San Diego,2024,109,532
+Metolachlor,San Diego,2025,129,541
+Metolachlor,San Joaquin,2020,402,33511
+Metolachlor,San Joaquin,2021,386,31739
+Metolachlor,San Joaquin,2022,528,40066
+Metolachlor,San Joaquin,2023,479,36418
+Metolachlor,San Joaquin,2024,584,45214
+Metolachlor,San Joaquin,2025,480,30064
+Metolachlor,San Luis Obispo,2020,1,0.5
+Metolachlor,San Luis Obispo,2021,3,214
+Metolachlor,San Luis Obispo,2022,4,572
+Metolachlor,San Luis Obispo,2024,5,295
+Metolachlor,San Luis Obispo,2025,2,69.5
+Metolachlor,San Mateo,2021,1,0.5
+Metolachlor,San Mateo,2022,2,7.6
+Metolachlor,San Mateo,2023,2,11.9
+Metolachlor,San Mateo,2024,4,93.4
+Metolachlor,San Mateo,2025,3,6.3
+Metolachlor,Santa Barbara,2020,182,1131
+Metolachlor,Santa Barbara,2021,225,1594
+Metolachlor,Santa Barbara,2022,157,1644
+Metolachlor,Santa Barbara,2023,161,1132
+Metolachlor,Santa Barbara,2024,167,1570
+Metolachlor,Santa Barbara,2025,113,1230
+Metolachlor,Santa Clara,2020,109,1386
+Metolachlor,Santa Clara,2021,182,2050
+Metolachlor,Santa Clara,2022,110,1874
+Metolachlor,Santa Clara,2023,120,2190
+Metolachlor,Santa Clara,2024,158,2526
+Metolachlor,Santa Clara,2025,178,1981
+Metolachlor,Shasta,2021,3,74.3
+Metolachlor,Shasta,2022,3,57.0
+Metolachlor,Siskiyou,2020,1,75.7
+Metolachlor,Siskiyou,2021,1,72.9
+Metolachlor,Siskiyou,2022,1,75.7
+Metolachlor,Siskiyou,2023,2,130
+Metolachlor,Siskiyou,2024,1,76.0
+Metolachlor,Siskiyou,2025,1,76.2
+Metolachlor,Solano,2020,346,24729
+Metolachlor,Solano,2021,321,23063
+Metolachlor,Solano,2022,232,19903
+Metolachlor,Solano,2023,263,21808
+Metolachlor,Solano,2024,252,24729
+Metolachlor,Solano,2025,235,19569
+Metolachlor,Stanislaus,2020,449,22849
+Metolachlor,Stanislaus,2021,435,25590
+Metolachlor,Stanislaus,2022,420,28523
+Metolachlor,Stanislaus,2023,490,31774
+Metolachlor,Stanislaus,2024,578,32963
+Metolachlor,Stanislaus,2025,694,32253
+Metolachlor,Sutter,2020,174,17868
+Metolachlor,Sutter,2021,144,14162
+Metolachlor,Sutter,2022,164,27468
+Metolachlor,Sutter,2023,143,13621
+Metolachlor,Sutter,2024,116,12861
+Metolachlor,Sutter,2025,169,16798
+Metolachlor,Tehama,2020,10,592
+Metolachlor,Tehama,2024,2,159
+Metolachlor,Tehama,2025,7,540
+Metolachlor,Tulare,2020,68,3306
+Metolachlor,Tulare,2021,46,3969
+Metolachlor,Tulare,2022,59,4740
+Metolachlor,Tulare,2023,60,3134
+Metolachlor,Tulare,2024,69,4800
+Metolachlor,Tulare,2025,119,8768
+Metolachlor,Ventura,2020,204,5409
+Metolachlor,Ventura,2021,223,6714
+Metolachlor,Ventura,2022,213,6018
+Metolachlor,Ventura,2023,156,3763
+Metolachlor,Ventura,2024,269,5324
+Metolachlor,Ventura,2025,170,3144
+Metolachlor,Yolo,2020,510,51722
+Metolachlor,Yolo,2021,569,53542
+Metolachlor,Yolo,2022,532,48482
+Metolachlor,Yolo,2023,477,39860
+Metolachlor,Yolo,2024,518,47677
+Metolachlor,Yolo,2025,429,39286
+Metolachlor,Yuba,2020,3,18.6
+Metolachlor,Yuba,2021,10,660
+Metolachlor,Yuba,2022,1,1.0
+Metolachlor,Yuba,2023,12,538
+Metolachlor,Yuba,2024,14,2028
+Metolachlor,Yuba,2025,9,812

@@ -1,0 +1,276 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Myclobutanil,Alameda,2020,138,117
+Myclobutanil,Alameda,2021,132,57.1
+Myclobutanil,Alameda,2022,163,81.9
+Myclobutanil,Alameda,2023,223,111
+Myclobutanil,Alpine,2025,2,2.4
+Myclobutanil,Amador,2020,46,49.8
+Myclobutanil,Amador,2021,41,66.1
+Myclobutanil,Amador,2022,52,71.5
+Myclobutanil,Amador,2023,38,43.3
+Myclobutanil,Amador,2024,21,17.7
+Myclobutanil,Amador,2025,50,61.4
+Myclobutanil,Butte,2020,15,4.8
+Myclobutanil,Butte,2021,6,9.9
+Myclobutanil,Butte,2022,2,0.4
+Myclobutanil,Butte,2024,4,1.7
+Myclobutanil,Calaveras,2020,7,5.4
+Myclobutanil,Calaveras,2021,4,0.5
+Myclobutanil,Calaveras,2022,4,0.4
+Myclobutanil,Calaveras,2023,9,1.9
+Myclobutanil,Calaveras,2024,4,2.1
+Myclobutanil,Calaveras,2025,9,9.4
+Myclobutanil,Colusa,2020,1,0.4
+Myclobutanil,Colusa,2025,3,15.6
+Myclobutanil,Contra Costa,2020,139,133
+Myclobutanil,Contra Costa,2021,156,145
+Myclobutanil,Contra Costa,2022,177,171
+Myclobutanil,Contra Costa,2023,161,115
+Myclobutanil,Contra Costa,2024,128,80.7
+Myclobutanil,Contra Costa,2025,192,335
+Myclobutanil,El Dorado,2020,156,96.9
+Myclobutanil,El Dorado,2021,95,65.0
+Myclobutanil,El Dorado,2022,119,81.6
+Myclobutanil,El Dorado,2023,88,87.7
+Myclobutanil,El Dorado,2024,77,55.4
+Myclobutanil,El Dorado,2025,81,61.3
+Myclobutanil,Fresno,2020,1670,5369
+Myclobutanil,Fresno,2021,1501,4689
+Myclobutanil,Fresno,2022,1479,5110
+Myclobutanil,Fresno,2023,1262,4711
+Myclobutanil,Fresno,2024,1180,3849
+Myclobutanil,Fresno,2025,840,3013
+Myclobutanil,Glenn,2022,4,199
+Myclobutanil,Glenn,2025,1,0.9
+Myclobutanil,Humboldt,2020,6,3.3
+Myclobutanil,Humboldt,2021,7,3.0
+Myclobutanil,Humboldt,2022,8,4.3
+Myclobutanil,Humboldt,2023,20,6.6
+Myclobutanil,Humboldt,2024,3,2.3
+Myclobutanil,Humboldt,2025,4,2.3
+Myclobutanil,Imperial,2020,51,248
+Myclobutanil,Imperial,2021,59,254
+Myclobutanil,Imperial,2022,27,130
+Myclobutanil,Imperial,2023,31,149
+Myclobutanil,Imperial,2024,33,182
+Myclobutanil,Imperial,2025,43,234
+Myclobutanil,Kern,2020,798,4029
+Myclobutanil,Kern,2021,509,1894
+Myclobutanil,Kern,2022,492,1668
+Myclobutanil,Kern,2023,408,1658
+Myclobutanil,Kern,2024,318,1415
+Myclobutanil,Kern,2025,251,1146
+Myclobutanil,Kings,2020,188,3630
+Myclobutanil,Kings,2021,162,3942
+Myclobutanil,Kings,2022,156,2672
+Myclobutanil,Kings,2023,143,1675
+Myclobutanil,Kings,2024,136,462
+Myclobutanil,Kings,2025,55,154
+Myclobutanil,Lake,2020,188,617
+Myclobutanil,Lake,2021,153,483
+Myclobutanil,Lake,2022,114,396
+Myclobutanil,Lake,2023,187,665
+Myclobutanil,Lake,2024,114,225
+Myclobutanil,Lake,2025,88,300
+Myclobutanil,Lassen,2020,2,5.4
+Myclobutanil,Lassen,2021,2,12.0
+Myclobutanil,Lassen,2023,1,1.5
+Myclobutanil,Lassen,2024,5,17.8
+Myclobutanil,Lassen,2025,4,3.3
+Myclobutanil,Los Angeles,2020,182,71.2
+Myclobutanil,Los Angeles,2021,155,44.2
+Myclobutanil,Los Angeles,2022,142,52.5
+Myclobutanil,Los Angeles,2023,130,47.1
+Myclobutanil,Los Angeles,2024,180,51.3
+Myclobutanil,Los Angeles,2025,164,43.4
+Myclobutanil,Madera,2020,291,1721
+Myclobutanil,Madera,2021,357,2223
+Myclobutanil,Madera,2022,264,1352
+Myclobutanil,Madera,2023,204,1183
+Myclobutanil,Madera,2024,280,1383
+Myclobutanil,Madera,2025,139,689
+Myclobutanil,Marin,2020,17,2.0
+Myclobutanil,Marin,2021,14,1.3
+Myclobutanil,Marin,2022,17,1.9
+Myclobutanil,Marin,2023,11,1.8
+Myclobutanil,Marin,2024,17,1.8
+Myclobutanil,Marin,2025,7,3.0
+Myclobutanil,Mariposa,2020,2,0.4
+Myclobutanil,Mariposa,2021,2,0.2
+Myclobutanil,Mariposa,2022,1,0.2
+Myclobutanil,Mariposa,2023,1,0.2
+Myclobutanil,Mariposa,2024,1,0.2
+Myclobutanil,Mariposa,2025,1,0.2
+Myclobutanil,Mendocino,2020,97,243
+Myclobutanil,Mendocino,2021,79,208
+Myclobutanil,Mendocino,2022,61,171
+Myclobutanil,Mendocino,2023,57,167
+Myclobutanil,Mendocino,2024,73,267
+Myclobutanil,Mendocino,2025,99,369
+Myclobutanil,Merced,2020,210,969
+Myclobutanil,Merced,2021,116,448
+Myclobutanil,Merced,2022,81,339
+Myclobutanil,Merced,2023,155,646
+Myclobutanil,Merced,2024,115,647
+Myclobutanil,Merced,2025,93,299
+Myclobutanil,Monterey,2020,2754,4956
+Myclobutanil,Monterey,2021,3254,5422
+Myclobutanil,Monterey,2022,3290,5544
+Myclobutanil,Monterey,2023,3011,4996
+Myclobutanil,Monterey,2024,3085,4801
+Myclobutanil,Monterey,2025,3000,4204
+Myclobutanil,Napa,2020,540,544
+Myclobutanil,Napa,2021,382,546
+Myclobutanil,Napa,2022,310,528
+Myclobutanil,Napa,2023,304,464
+Myclobutanil,Napa,2024,214,379
+Myclobutanil,Napa,2025,170,257
+Myclobutanil,Nevada,2020,14,10.0
+Myclobutanil,Nevada,2021,7,2.0
+Myclobutanil,Nevada,2022,3,1.3
+Myclobutanil,Nevada,2023,8,1.0
+Myclobutanil,Nevada,2024,6,1.4
+Myclobutanil,Nevada,2025,7,3.3
+Myclobutanil,Orange,2020,95,64.9
+Myclobutanil,Orange,2021,75,24.9
+Myclobutanil,Orange,2022,69,18.0
+Myclobutanil,Orange,2023,91,28.8
+Myclobutanil,Orange,2024,102,42.6
+Myclobutanil,Orange,2025,89,34.2
+Myclobutanil,Placer,2020,14,4.5
+Myclobutanil,Placer,2021,26,33.1
+Myclobutanil,Placer,2022,31,39.7
+Myclobutanil,Placer,2023,24,21.0
+Myclobutanil,Placer,2024,33,61.3
+Myclobutanil,Placer,2025,19,38.0
+Myclobutanil,Riverside,2020,492,1100
+Myclobutanil,Riverside,2021,373,648
+Myclobutanil,Riverside,2022,215,287
+Myclobutanil,Riverside,2023,294,517
+Myclobutanil,Riverside,2024,288,422
+Myclobutanil,Riverside,2025,178,195
+Myclobutanil,Sacramento,2020,202,536
+Myclobutanil,Sacramento,2021,151,489
+Myclobutanil,Sacramento,2022,168,525
+Myclobutanil,Sacramento,2023,154,484
+Myclobutanil,Sacramento,2024,163,469
+Myclobutanil,Sacramento,2025,132,314
+Myclobutanil,San Benito,2020,24,168
+Myclobutanil,San Benito,2021,142,411
+Myclobutanil,San Benito,2022,25,200
+Myclobutanil,San Benito,2023,170,542
+Myclobutanil,San Benito,2024,54,268
+Myclobutanil,San Benito,2025,200,395
+Myclobutanil,San Bernardino,2020,21,12.6
+Myclobutanil,San Bernardino,2021,31,286
+Myclobutanil,San Bernardino,2022,30,20.4
+Myclobutanil,San Bernardino,2023,35,13.8
+Myclobutanil,San Bernardino,2024,25,250
+Myclobutanil,San Bernardino,2025,12,6.1
+Myclobutanil,San Diego,2020,1013,538
+Myclobutanil,San Diego,2021,1111,462
+Myclobutanil,San Diego,2022,962,452
+Myclobutanil,San Diego,2023,1143,463
+Myclobutanil,San Diego,2024,1444,364
+Myclobutanil,San Diego,2025,1126,321
+Myclobutanil,San Francisco,2020,1,0.0
+Myclobutanil,San Francisco,2021,1,0.0
+Myclobutanil,San Francisco,2023,1,0.0
+Myclobutanil,San Joaquin,2020,1253,4087
+Myclobutanil,San Joaquin,2021,937,2896
+Myclobutanil,San Joaquin,2022,962,3271
+Myclobutanil,San Joaquin,2023,875,2590
+Myclobutanil,San Joaquin,2024,761,2048
+Myclobutanil,San Joaquin,2025,691,1873
+Myclobutanil,San Luis Obispo,2020,608,2255
+Myclobutanil,San Luis Obispo,2021,734,2584
+Myclobutanil,San Luis Obispo,2022,579,1662
+Myclobutanil,San Luis Obispo,2023,687,1912
+Myclobutanil,San Luis Obispo,2024,710,1941
+Myclobutanil,San Luis Obispo,2025,495,1309
+Myclobutanil,San Mateo,2020,23,6.0
+Myclobutanil,San Mateo,2021,17,10.5
+Myclobutanil,San Mateo,2022,22,7.1
+Myclobutanil,San Mateo,2023,7,0.5
+Myclobutanil,San Mateo,2024,9,0.3
+Myclobutanil,San Mateo,2025,7,0.5
+Myclobutanil,Santa Barbara,2020,894,2074
+Myclobutanil,Santa Barbara,2021,851,2219
+Myclobutanil,Santa Barbara,2022,824,2406
+Myclobutanil,Santa Barbara,2023,889,2672
+Myclobutanil,Santa Barbara,2024,926,2487
+Myclobutanil,Santa Barbara,2025,611,1625
+Myclobutanil,Santa Clara,2020,121,119
+Myclobutanil,Santa Clara,2021,170,234
+Myclobutanil,Santa Clara,2022,162,152
+Myclobutanil,Santa Clara,2023,158,193
+Myclobutanil,Santa Clara,2024,111,156
+Myclobutanil,Santa Clara,2025,103,147
+Myclobutanil,Santa Cruz,2020,394,371
+Myclobutanil,Santa Cruz,2021,433,518
+Myclobutanil,Santa Cruz,2022,412,456
+Myclobutanil,Santa Cruz,2023,394,427
+Myclobutanil,Santa Cruz,2024,463,448
+Myclobutanil,Santa Cruz,2025,407,2335
+Myclobutanil,Shasta,2020,24,33.2
+Myclobutanil,Shasta,2021,25,26.4
+Myclobutanil,Shasta,2022,16,14.7
+Myclobutanil,Shasta,2023,13,12.4
+Myclobutanil,Shasta,2024,12,22.3
+Myclobutanil,Shasta,2025,10,11.7
+Myclobutanil,Siskiyou,2020,61,237
+Myclobutanil,Siskiyou,2021,70,225
+Myclobutanil,Siskiyou,2022,63,216
+Myclobutanil,Siskiyou,2023,65,211
+Myclobutanil,Siskiyou,2024,57,225
+Myclobutanil,Siskiyou,2025,84,281
+Myclobutanil,Solano,2020,64,51.9
+Myclobutanil,Solano,2021,51,43.6
+Myclobutanil,Solano,2022,41,32.4
+Myclobutanil,Solano,2023,54,69.1
+Myclobutanil,Solano,2024,59,42.7
+Myclobutanil,Solano,2025,63,64.4
+Myclobutanil,Sonoma,2020,515,818
+Myclobutanil,Sonoma,2021,400,769
+Myclobutanil,Sonoma,2022,342,513
+Myclobutanil,Sonoma,2023,374,683
+Myclobutanil,Sonoma,2024,358,424
+Myclobutanil,Sonoma,2025,289,411
+Myclobutanil,Stanislaus,2020,333,855
+Myclobutanil,Stanislaus,2021,318,654
+Myclobutanil,Stanislaus,2022,236,497
+Myclobutanil,Stanislaus,2023,259,593
+Myclobutanil,Stanislaus,2024,229,2269
+Myclobutanil,Stanislaus,2025,161,469
+Myclobutanil,Sutter,2020,36,39.3
+Myclobutanil,Sutter,2021,31,48.3
+Myclobutanil,Sutter,2022,20,15.0
+Myclobutanil,Sutter,2023,16,14.1
+Myclobutanil,Sutter,2024,10,5.2
+Myclobutanil,Sutter,2025,42,44.6
+Myclobutanil,Tehama,2020,14,5.6
+Myclobutanil,Tehama,2021,17,7.7
+Myclobutanil,Tehama,2022,12,25.5
+Myclobutanil,Tehama,2023,8,3.1
+Myclobutanil,Tehama,2024,6,6.1
+Myclobutanil,Tehama,2025,11,6.9
+Myclobutanil,Tulare,2020,1486,3931
+Myclobutanil,Tulare,2021,1283,3166
+Myclobutanil,Tulare,2022,1056,2439
+Myclobutanil,Tulare,2023,999,2204
+Myclobutanil,Tulare,2024,725,1723
+Myclobutanil,Tulare,2025,457,1249
+Myclobutanil,Ventura,2020,786,1966
+Myclobutanil,Ventura,2021,821,1751
+Myclobutanil,Ventura,2022,915,2020
+Myclobutanil,Ventura,2023,798,2058
+Myclobutanil,Ventura,2024,732,1600
+Myclobutanil,Ventura,2025,726,1703
+Myclobutanil,Yolo,2020,139,228
+Myclobutanil,Yolo,2021,220,686
+Myclobutanil,Yolo,2022,122,307
+Myclobutanil,Yolo,2023,80,206
+Myclobutanil,Yolo,2024,67,199
+Myclobutanil,Yolo,2025,53,222
+Myclobutanil,Yuba,2020,2,5.8
+Myclobutanil,Yuba,2023,4,15.1

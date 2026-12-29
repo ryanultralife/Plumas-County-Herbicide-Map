@@ -1,0 +1,330 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Pyriproxyfen,Alameda,2020,470,20.0
+Pyriproxyfen,Alameda,2021,546,15.4
+Pyriproxyfen,Alameda,2022,594,29.3
+Pyriproxyfen,Alameda,2023,615,136
+Pyriproxyfen,Alpine,2024,7,224
+Pyriproxyfen,Alpine,2025,4,0.0
+Pyriproxyfen,Amador,2020,17,0.6
+Pyriproxyfen,Amador,2021,19,0.0
+Pyriproxyfen,Amador,2022,36,0.2
+Pyriproxyfen,Amador,2023,52,0.9
+Pyriproxyfen,Amador,2024,52,4.4
+Pyriproxyfen,Amador,2025,103,3.6
+Pyriproxyfen,Butte,2020,262,644
+Pyriproxyfen,Butte,2021,179,304
+Pyriproxyfen,Butte,2022,257,724
+Pyriproxyfen,Butte,2023,240,338
+Pyriproxyfen,Butte,2024,344,257
+Pyriproxyfen,Butte,2025,339,191
+Pyriproxyfen,Calaveras,2020,10,0.1
+Pyriproxyfen,Calaveras,2021,25,0.0
+Pyriproxyfen,Calaveras,2022,36,0.5
+Pyriproxyfen,Calaveras,2023,34,2.7
+Pyriproxyfen,Calaveras,2024,28,1.5
+Pyriproxyfen,Calaveras,2025,55,3.9
+Pyriproxyfen,Colusa,2020,137,244
+Pyriproxyfen,Colusa,2021,47,111
+Pyriproxyfen,Colusa,2022,112,270
+Pyriproxyfen,Colusa,2023,47,68.5
+Pyriproxyfen,Colusa,2024,78,30.4
+Pyriproxyfen,Colusa,2025,155,142
+Pyriproxyfen,Contra Costa,2020,481,24.0
+Pyriproxyfen,Contra Costa,2021,522,42.3
+Pyriproxyfen,Contra Costa,2022,484,30.3
+Pyriproxyfen,Contra Costa,2023,586,244
+Pyriproxyfen,Contra Costa,2024,598,136
+Pyriproxyfen,Contra Costa,2025,860,210
+Pyriproxyfen,Del Norte,2020,12,0.0
+Pyriproxyfen,Del Norte,2021,15,0.1
+Pyriproxyfen,Del Norte,2022,3,0.0
+Pyriproxyfen,Del Norte,2023,10,0.0
+Pyriproxyfen,Del Norte,2024,21,0.1
+Pyriproxyfen,Del Norte,2025,18,0.1
+Pyriproxyfen,El Dorado,2020,44,0.1
+Pyriproxyfen,El Dorado,2021,56,1.5
+Pyriproxyfen,El Dorado,2022,105,1.9
+Pyriproxyfen,El Dorado,2023,143,1.0
+Pyriproxyfen,El Dorado,2024,210,4.2
+Pyriproxyfen,El Dorado,2025,270,8.8
+Pyriproxyfen,Fresno,2020,2290,4012
+Pyriproxyfen,Fresno,2021,2638,4466
+Pyriproxyfen,Fresno,2022,2051,3358
+Pyriproxyfen,Fresno,2023,2176,3604
+Pyriproxyfen,Fresno,2024,2215,3366
+Pyriproxyfen,Fresno,2025,2456,3232
+Pyriproxyfen,Glenn,2020,128,425
+Pyriproxyfen,Glenn,2021,154,401
+Pyriproxyfen,Glenn,2022,207,627
+Pyriproxyfen,Glenn,2023,95,129
+Pyriproxyfen,Glenn,2024,184,205
+Pyriproxyfen,Glenn,2025,142,256
+Pyriproxyfen,Humboldt,2020,46,0.4
+Pyriproxyfen,Humboldt,2021,60,0.5
+Pyriproxyfen,Humboldt,2022,69,1.0
+Pyriproxyfen,Humboldt,2023,61,2.0
+Pyriproxyfen,Humboldt,2024,48,7.1
+Pyriproxyfen,Humboldt,2025,56,3.3
+Pyriproxyfen,Imperial,2020,90,70.3
+Pyriproxyfen,Imperial,2021,82,42.1
+Pyriproxyfen,Imperial,2022,87,40.8
+Pyriproxyfen,Imperial,2023,45,7.5
+Pyriproxyfen,Imperial,2024,96,70.5
+Pyriproxyfen,Imperial,2025,111,61.6
+Pyriproxyfen,Inyo,2020,12,0.0
+Pyriproxyfen,Inyo,2021,8,0.0
+Pyriproxyfen,Inyo,2022,21,0.2
+Pyriproxyfen,Inyo,2023,6,2.1
+Pyriproxyfen,Inyo,2024,2,0.0
+Pyriproxyfen,Inyo,2025,9,0.0
+Pyriproxyfen,Kern,2020,1685,3394
+Pyriproxyfen,Kern,2021,1337,2543
+Pyriproxyfen,Kern,2022,1801,2824
+Pyriproxyfen,Kern,2023,1755,2228
+Pyriproxyfen,Kern,2024,1424,2528
+Pyriproxyfen,Kern,2025,1595,1896
+Pyriproxyfen,Kings,2020,448,1478
+Pyriproxyfen,Kings,2021,498,2384
+Pyriproxyfen,Kings,2022,476,2301
+Pyriproxyfen,Kings,2023,517,828
+Pyriproxyfen,Kings,2024,438,1178
+Pyriproxyfen,Kings,2025,616,1050
+Pyriproxyfen,Lake,2020,18,0.0
+Pyriproxyfen,Lake,2021,14,0.0
+Pyriproxyfen,Lake,2022,12,0.0
+Pyriproxyfen,Lake,2023,17,0.0
+Pyriproxyfen,Lake,2024,20,0.1
+Pyriproxyfen,Lake,2025,37,0.2
+Pyriproxyfen,Lassen,2020,16,0.0
+Pyriproxyfen,Lassen,2021,5,0.0
+Pyriproxyfen,Lassen,2022,4,9.2
+Pyriproxyfen,Lassen,2023,7,0.1
+Pyriproxyfen,Lassen,2024,12,0.7
+Pyriproxyfen,Lassen,2025,18,0.3
+Pyriproxyfen,Los Angeles,2020,2819,245
+Pyriproxyfen,Los Angeles,2021,3166,424
+Pyriproxyfen,Los Angeles,2022,3574,793
+Pyriproxyfen,Los Angeles,2023,4590,36003
+Pyriproxyfen,Los Angeles,2024,4008,6447
+Pyriproxyfen,Los Angeles,2025,5198,2743
+Pyriproxyfen,Madera,2020,702,851
+Pyriproxyfen,Madera,2021,663,959
+Pyriproxyfen,Madera,2022,613,575
+Pyriproxyfen,Madera,2023,730,603
+Pyriproxyfen,Madera,2024,875,1445
+Pyriproxyfen,Madera,2025,962,1440
+Pyriproxyfen,Marin,2020,164,2.6
+Pyriproxyfen,Marin,2021,165,2.0
+Pyriproxyfen,Marin,2022,199,5.4
+Pyriproxyfen,Marin,2023,213,5.5
+Pyriproxyfen,Marin,2024,247,8.0
+Pyriproxyfen,Marin,2025,298,65.9
+Pyriproxyfen,Mariposa,2020,4,0.0
+Pyriproxyfen,Mariposa,2021,8,0.1
+Pyriproxyfen,Mariposa,2022,10,0.1
+Pyriproxyfen,Mariposa,2023,33,4.5
+Pyriproxyfen,Mariposa,2024,36,1.1
+Pyriproxyfen,Mariposa,2025,45,0.3
+Pyriproxyfen,Mendocino,2020,35,4.6
+Pyriproxyfen,Mendocino,2021,35,0.1
+Pyriproxyfen,Mendocino,2022,30,0.1
+Pyriproxyfen,Mendocino,2023,55,0.2
+Pyriproxyfen,Mendocino,2024,47,0.4
+Pyriproxyfen,Mendocino,2025,64,0.4
+Pyriproxyfen,Merced,2020,605,780
+Pyriproxyfen,Merced,2021,584,796
+Pyriproxyfen,Merced,2022,562,593
+Pyriproxyfen,Merced,2023,572,490
+Pyriproxyfen,Merced,2024,560,571
+Pyriproxyfen,Merced,2025,790,484
+Pyriproxyfen,Modoc,2020,22,0.0
+Pyriproxyfen,Modoc,2023,2,0.0
+Pyriproxyfen,Modoc,2024,5,0.0
+Pyriproxyfen,Modoc,2025,9,0.0
+Pyriproxyfen,Mono,2020,11,0.0
+Pyriproxyfen,Mono,2021,9,0.0
+Pyriproxyfen,Mono,2022,6,0.0
+Pyriproxyfen,Mono,2024,5,0.1
+Pyriproxyfen,Mono,2025,5,0.0
+Pyriproxyfen,Monterey,2020,182,71.4
+Pyriproxyfen,Monterey,2021,198,32.8
+Pyriproxyfen,Monterey,2022,252,44.4
+Pyriproxyfen,Monterey,2023,169,44.3
+Pyriproxyfen,Monterey,2024,138,49.2
+Pyriproxyfen,Monterey,2025,199,11.6
+Pyriproxyfen,Napa,2020,98,0.8
+Pyriproxyfen,Napa,2021,99,2.1
+Pyriproxyfen,Napa,2022,110,0.9
+Pyriproxyfen,Napa,2023,158,5.9
+Pyriproxyfen,Napa,2024,202,18.9
+Pyriproxyfen,Napa,2025,287,48.3
+Pyriproxyfen,Nevada,2020,33,0.2
+Pyriproxyfen,Nevada,2021,31,0.1
+Pyriproxyfen,Nevada,2022,39,0.4
+Pyriproxyfen,Nevada,2023,58,0.7
+Pyriproxyfen,Nevada,2024,73,1.3
+Pyriproxyfen,Nevada,2025,93,4.0
+Pyriproxyfen,Orange,2020,1224,95.7
+Pyriproxyfen,Orange,2021,1295,245
+Pyriproxyfen,Orange,2022,1438,146
+Pyriproxyfen,Orange,2023,1918,324
+Pyriproxyfen,Orange,2024,1760,443
+Pyriproxyfen,Orange,2025,2430,2761
+Pyriproxyfen,Placer,2020,212,3.7
+Pyriproxyfen,Placer,2021,220,43.8
+Pyriproxyfen,Placer,2022,283,109
+Pyriproxyfen,Placer,2023,406,27.6
+Pyriproxyfen,Placer,2024,514,111
+Pyriproxyfen,Placer,2025,485,126
+Pyriproxyfen,Plumas,2020,6,0.0
+Pyriproxyfen,Plumas,2023,6,0.0
+Pyriproxyfen,Plumas,2024,11,0.2
+Pyriproxyfen,Riverside,2020,950,218
+Pyriproxyfen,Riverside,2021,948,303
+Pyriproxyfen,Riverside,2022,1145,362
+Pyriproxyfen,Riverside,2023,1490,378
+Pyriproxyfen,Riverside,2024,1474,543
+Pyriproxyfen,Riverside,2025,1882,614
+Pyriproxyfen,Sacramento,2020,521,25.9
+Pyriproxyfen,Sacramento,2021,550,43.6
+Pyriproxyfen,Sacramento,2022,629,120
+Pyriproxyfen,Sacramento,2023,674,69.4
+Pyriproxyfen,Sacramento,2024,667,592
+Pyriproxyfen,Sacramento,2025,963,85.7
+Pyriproxyfen,San Benito,2020,53,0.6
+Pyriproxyfen,San Benito,2021,58,1.1
+Pyriproxyfen,San Benito,2022,66,24.1
+Pyriproxyfen,San Benito,2023,57,20.3
+Pyriproxyfen,San Benito,2024,50,13.9
+Pyriproxyfen,San Benito,2025,80,13.7
+Pyriproxyfen,San Bernardino,2020,622,38.8
+Pyriproxyfen,San Bernardino,2021,716,55.9
+Pyriproxyfen,San Bernardino,2022,821,59.7
+Pyriproxyfen,San Bernardino,2023,1058,155
+Pyriproxyfen,San Bernardino,2024,959,247
+Pyriproxyfen,San Bernardino,2025,1284,136
+Pyriproxyfen,San Diego,2020,1145,232
+Pyriproxyfen,San Diego,2021,1299,186
+Pyriproxyfen,San Diego,2022,1481,214
+Pyriproxyfen,San Diego,2023,1655,545
+Pyriproxyfen,San Diego,2024,1617,1829
+Pyriproxyfen,San Diego,2025,2078,463
+Pyriproxyfen,San Francisco,2020,173,2.4
+Pyriproxyfen,San Francisco,2021,226,3.4
+Pyriproxyfen,San Francisco,2022,249,2.5
+Pyriproxyfen,San Francisco,2023,292,6.8
+Pyriproxyfen,San Francisco,2024,288,42.8
+Pyriproxyfen,San Francisco,2025,421,26.8
+Pyriproxyfen,San Joaquin,2020,714,955
+Pyriproxyfen,San Joaquin,2021,565,445
+Pyriproxyfen,San Joaquin,2022,576,380
+Pyriproxyfen,San Joaquin,2023,658,374
+Pyriproxyfen,San Joaquin,2024,773,4181
+Pyriproxyfen,San Joaquin,2025,1005,445
+Pyriproxyfen,San Luis Obispo,2020,235,148
+Pyriproxyfen,San Luis Obispo,2021,221,123
+Pyriproxyfen,San Luis Obispo,2022,298,96.3
+Pyriproxyfen,San Luis Obispo,2023,213,78.8
+Pyriproxyfen,San Luis Obispo,2024,205,50.9
+Pyriproxyfen,San Luis Obispo,2025,305,80.8
+Pyriproxyfen,San Mateo,2020,268,3.2
+Pyriproxyfen,San Mateo,2021,325,5.9
+Pyriproxyfen,San Mateo,2022,314,4.8
+Pyriproxyfen,San Mateo,2023,365,143
+Pyriproxyfen,San Mateo,2024,331,114
+Pyriproxyfen,San Mateo,2025,507,82.9
+Pyriproxyfen,Santa Barbara,2020,269,31.3
+Pyriproxyfen,Santa Barbara,2021,321,86.8
+Pyriproxyfen,Santa Barbara,2022,577,123
+Pyriproxyfen,Santa Barbara,2023,338,35.0
+Pyriproxyfen,Santa Barbara,2024,424,115
+Pyriproxyfen,Santa Barbara,2025,570,65.2
+Pyriproxyfen,Santa Clara,2020,452,10.6
+Pyriproxyfen,Santa Clara,2021,469,19.3
+Pyriproxyfen,Santa Clara,2022,572,54.2
+Pyriproxyfen,Santa Clara,2023,654,95.2
+Pyriproxyfen,Santa Clara,2024,692,110
+Pyriproxyfen,Santa Clara,2025,823,86.7
+Pyriproxyfen,Santa Cruz,2020,134,15.6
+Pyriproxyfen,Santa Cruz,2021,153,8.0
+Pyriproxyfen,Santa Cruz,2022,180,30.8
+Pyriproxyfen,Santa Cruz,2023,135,6.4
+Pyriproxyfen,Santa Cruz,2024,102,5.4
+Pyriproxyfen,Santa Cruz,2025,184,10.9
+Pyriproxyfen,Shasta,2020,85,0.6
+Pyriproxyfen,Shasta,2021,117,1.0
+Pyriproxyfen,Shasta,2022,129,3.3
+Pyriproxyfen,Shasta,2023,112,5.1
+Pyriproxyfen,Shasta,2024,102,2.2
+Pyriproxyfen,Shasta,2025,147,11.1
+Pyriproxyfen,Sierra,2023,2,0.0
+Pyriproxyfen,Sierra,2024,6,0.0
+Pyriproxyfen,Sierra,2025,2,0.0
+Pyriproxyfen,Siskiyou,2020,18,0.0
+Pyriproxyfen,Siskiyou,2021,22,0.0
+Pyriproxyfen,Siskiyou,2022,21,1.4
+Pyriproxyfen,Siskiyou,2023,15,0.0
+Pyriproxyfen,Siskiyou,2024,30,0.4
+Pyriproxyfen,Siskiyou,2025,24,0.8
+Pyriproxyfen,Solano,2020,199,63.6
+Pyriproxyfen,Solano,2021,201,22.7
+Pyriproxyfen,Solano,2022,231,49.0
+Pyriproxyfen,Solano,2023,280,4.8
+Pyriproxyfen,Solano,2024,271,14.1
+Pyriproxyfen,Solano,2025,451,49.3
+Pyriproxyfen,Sonoma,2020,137,2.5
+Pyriproxyfen,Sonoma,2021,130,2.7
+Pyriproxyfen,Sonoma,2022,164,3.0
+Pyriproxyfen,Sonoma,2023,192,13.0
+Pyriproxyfen,Sonoma,2024,216,11.0
+Pyriproxyfen,Sonoma,2025,267,40.2
+Pyriproxyfen,Stanislaus,2020,627,822
+Pyriproxyfen,Stanislaus,2021,633,532
+Pyriproxyfen,Stanislaus,2022,648,735
+Pyriproxyfen,Stanislaus,2023,704,581
+Pyriproxyfen,Stanislaus,2024,718,684
+Pyriproxyfen,Stanislaus,2025,668,735
+Pyriproxyfen,Sutter,2020,127,115
+Pyriproxyfen,Sutter,2021,154,248
+Pyriproxyfen,Sutter,2022,261,530
+Pyriproxyfen,Sutter,2023,163,95.1
+Pyriproxyfen,Sutter,2024,200,66.7
+Pyriproxyfen,Sutter,2025,283,118
+Pyriproxyfen,Tehama,2020,163,326
+Pyriproxyfen,Tehama,2021,192,338
+Pyriproxyfen,Tehama,2022,132,171
+Pyriproxyfen,Tehama,2023,149,168
+Pyriproxyfen,Tehama,2024,188,137
+Pyriproxyfen,Tehama,2025,215,238
+Pyriproxyfen,Trinity,2020,1,0.0
+Pyriproxyfen,Trinity,2022,2,0.0
+Pyriproxyfen,Tulare,2020,2841,4817
+Pyriproxyfen,Tulare,2021,3088,5121
+Pyriproxyfen,Tulare,2022,2834,4341
+Pyriproxyfen,Tulare,2023,2486,3457
+Pyriproxyfen,Tulare,2024,2624,3802
+Pyriproxyfen,Tulare,2025,2724,3437
+Pyriproxyfen,Tuolumne,2020,13,3.2
+Pyriproxyfen,Tuolumne,2021,7,0.0
+Pyriproxyfen,Tuolumne,2022,26,3.0
+Pyriproxyfen,Tuolumne,2023,33,0.2
+Pyriproxyfen,Tuolumne,2024,36,0.3
+Pyriproxyfen,Tuolumne,2025,40,0.5
+Pyriproxyfen,Ventura,2020,480,137
+Pyriproxyfen,Ventura,2021,467,132
+Pyriproxyfen,Ventura,2022,575,203
+Pyriproxyfen,Ventura,2023,638,185
+Pyriproxyfen,Ventura,2024,558,1672
+Pyriproxyfen,Ventura,2025,749,140
+Pyriproxyfen,Yolo,2020,285,84.3
+Pyriproxyfen,Yolo,2021,238,75.9
+Pyriproxyfen,Yolo,2022,226,56.8
+Pyriproxyfen,Yolo,2023,329,51.1
+Pyriproxyfen,Yolo,2024,407,89.4
+Pyriproxyfen,Yolo,2025,520,90.4
+Pyriproxyfen,Yuba,2020,79,50.4
+Pyriproxyfen,Yuba,2021,78,87.9
+Pyriproxyfen,Yuba,2022,167,306
+Pyriproxyfen,Yuba,2023,107,86.0
+Pyriproxyfen,Yuba,2024,188,70.5
+Pyriproxyfen,Yuba,2025,256,67.9

@@ -15,6 +15,8 @@
 export const config = { matcher: ['/'] };
 
 const BOT = /facebookexternalhit|Facebot|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|TelegramBot|Pinterestbot|redditbot|Embedly|Applebot|Googlebot|bingbot|DuckDuckBot|Mastodon|Bluesky|SkypeUriPreview|iMessage/i;
+// AI assistants fetch pages under names without "bot" in them when a person asks a question (ChatGPT-User, Claude-User).
+const AI_READER = /(?:ChatGPT|Claude|Perplexity|MistralAI|Cohere|DuckAssist|Gemini|Exa|Kagi|You)-?User|Google-(?:Extended|InspectionTool|Read-Aloud|NotebookLM|Agent|CloudVertexBot)|GoogleOther|Storebot|FeedFetcher|Meta-External(?:Agent|Fetcher)|anthropic-ai|cohere-ai|DuckAssist|ia_archiver|archive\.org/i;
 const CRAWLER = /bot|crawl|spider|slurp|facebookexternalhit|facebot|twitterbot|linkedinbot|embedly|preview|googlebot|bingbot|duckduckbot|applebot|yandex|baidu|semrush|ahrefs|dotbot|petalbot/i;
 
 const COOKIE = 'spraymap_state';
@@ -46,7 +48,7 @@ const TTL_MS = 60 * 60 * 1000;
 
 export function isCrawler(ua) {
   const s = String(ua || '');
-  return BOT.test(s) || CRAWLER.test(s);
+  return BOT.test(s) || CRAWLER.test(s) || AI_READER.test(s);
 }
 
 export function resolveState(value) {

@@ -1,0 +1,346 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Indoxacarb,Alameda,2020,1193,231
+Indoxacarb,Alameda,2021,1248,84.2
+Indoxacarb,Alameda,2022,1493,93.2
+Indoxacarb,Alameda,2023,1529,58.3
+Indoxacarb,Alpine,2020,11,0.0
+Indoxacarb,Alpine,2021,19,0.1
+Indoxacarb,Alpine,2022,13,0.2
+Indoxacarb,Alpine,2023,10,0.1
+Indoxacarb,Alpine,2024,3,0.0
+Indoxacarb,Alpine,2025,8,0.0
+Indoxacarb,Amador,2020,79,2.3
+Indoxacarb,Amador,2021,90,0.3
+Indoxacarb,Amador,2022,110,1.3
+Indoxacarb,Amador,2023,105,6.7
+Indoxacarb,Amador,2024,112,6.6
+Indoxacarb,Amador,2025,124,0.1
+Indoxacarb,Butte,2020,294,7.9
+Indoxacarb,Butte,2021,318,38.8
+Indoxacarb,Butte,2022,337,7.1
+Indoxacarb,Butte,2023,330,17.6
+Indoxacarb,Butte,2024,360,33.3
+Indoxacarb,Butte,2025,449,211
+Indoxacarb,Calaveras,2020,86,1.3
+Indoxacarb,Calaveras,2021,82,2.7
+Indoxacarb,Calaveras,2022,84,1.6
+Indoxacarb,Calaveras,2023,73,0.7
+Indoxacarb,Calaveras,2024,70,0.6
+Indoxacarb,Calaveras,2025,77,0.9
+Indoxacarb,Colusa,2020,245,666
+Indoxacarb,Colusa,2021,189,414
+Indoxacarb,Colusa,2022,107,181
+Indoxacarb,Colusa,2023,168,590
+Indoxacarb,Colusa,2024,236,874
+Indoxacarb,Colusa,2025,405,2071
+Indoxacarb,Contra Costa,2020,1092,28.3
+Indoxacarb,Contra Costa,2021,1174,94.6
+Indoxacarb,Contra Costa,2022,1228,38.3
+Indoxacarb,Contra Costa,2023,1374,43.3
+Indoxacarb,Contra Costa,2024,1453,130
+Indoxacarb,Contra Costa,2025,1450,43.5
+Indoxacarb,Del Norte,2020,39,0.8
+Indoxacarb,Del Norte,2021,53,0.1
+Indoxacarb,Del Norte,2022,38,0.0
+Indoxacarb,Del Norte,2023,45,0.0
+Indoxacarb,Del Norte,2024,44,0.0
+Indoxacarb,Del Norte,2025,44,0.0
+Indoxacarb,El Dorado,2020,313,2.2
+Indoxacarb,El Dorado,2021,273,10.0
+Indoxacarb,El Dorado,2022,429,15.5
+Indoxacarb,El Dorado,2023,380,1.2
+Indoxacarb,El Dorado,2024,430,1.3
+Indoxacarb,El Dorado,2025,508,6.9
+Indoxacarb,Fresno,2020,1880,4462
+Indoxacarb,Fresno,2021,1718,3061
+Indoxacarb,Fresno,2022,1611,3092
+Indoxacarb,Fresno,2023,1514,2409
+Indoxacarb,Fresno,2024,1738,3432
+Indoxacarb,Fresno,2025,1883,3330
+Indoxacarb,Glenn,2020,106,182
+Indoxacarb,Glenn,2021,108,61.6
+Indoxacarb,Glenn,2022,81,3.3
+Indoxacarb,Glenn,2023,113,90.2
+Indoxacarb,Glenn,2024,139,86.4
+Indoxacarb,Glenn,2025,193,1211
+Indoxacarb,Humboldt,2020,108,6.1
+Indoxacarb,Humboldt,2021,103,0.6
+Indoxacarb,Humboldt,2022,89,0.3
+Indoxacarb,Humboldt,2023,90,0.1
+Indoxacarb,Humboldt,2024,82,0.2
+Indoxacarb,Humboldt,2025,85,0.1
+Indoxacarb,Imperial,2020,1506,7367
+Indoxacarb,Imperial,2021,944,4284
+Indoxacarb,Imperial,2022,1121,5420
+Indoxacarb,Imperial,2023,1432,7430
+Indoxacarb,Imperial,2024,1608,9116
+Indoxacarb,Imperial,2025,1323,7222
+Indoxacarb,Inyo,2020,69,1.1
+Indoxacarb,Inyo,2021,88,0.9
+Indoxacarb,Inyo,2022,65,0.3
+Indoxacarb,Inyo,2023,51,0.5
+Indoxacarb,Inyo,2024,39,1.0
+Indoxacarb,Inyo,2025,30,0.5
+Indoxacarb,Kern,2020,562,236
+Indoxacarb,Kern,2021,610,126
+Indoxacarb,Kern,2022,689,787
+Indoxacarb,Kern,2023,787,1415
+Indoxacarb,Kern,2024,827,1415
+Indoxacarb,Kern,2025,883,1404
+Indoxacarb,Kings,2020,442,3000
+Indoxacarb,Kings,2021,361,1758
+Indoxacarb,Kings,2022,494,4473
+Indoxacarb,Kings,2023,465,3965
+Indoxacarb,Kings,2024,634,10950
+Indoxacarb,Kings,2025,425,2024
+Indoxacarb,Lake,2020,92,1.2
+Indoxacarb,Lake,2021,56,0.4
+Indoxacarb,Lake,2022,80,0.1
+Indoxacarb,Lake,2023,54,0.8
+Indoxacarb,Lake,2024,50,0.0
+Indoxacarb,Lake,2025,45,0.6
+Indoxacarb,Lassen,2020,48,37.8
+Indoxacarb,Lassen,2021,42,15.1
+Indoxacarb,Lassen,2022,24,5.2
+Indoxacarb,Lassen,2023,58,261
+Indoxacarb,Lassen,2024,70,139
+Indoxacarb,Lassen,2025,63,14.3
+Indoxacarb,Los Angeles,2020,5635,219
+Indoxacarb,Los Angeles,2021,5812,272
+Indoxacarb,Los Angeles,2022,6042,315
+Indoxacarb,Los Angeles,2023,6053,311
+Indoxacarb,Los Angeles,2024,6131,147
+Indoxacarb,Los Angeles,2025,6253,422
+Indoxacarb,Madera,2020,310,426
+Indoxacarb,Madera,2021,258,344
+Indoxacarb,Madera,2022,321,437
+Indoxacarb,Madera,2023,306,449
+Indoxacarb,Madera,2024,377,445
+Indoxacarb,Madera,2025,437,1045
+Indoxacarb,Marin,2020,386,3.5
+Indoxacarb,Marin,2021,387,2.4
+Indoxacarb,Marin,2022,463,2.6
+Indoxacarb,Marin,2023,469,3.1
+Indoxacarb,Marin,2024,617,4.4
+Indoxacarb,Marin,2025,571,1.7
+Indoxacarb,Mariposa,2020,56,0.1
+Indoxacarb,Mariposa,2021,52,0.1
+Indoxacarb,Mariposa,2022,31,0.0
+Indoxacarb,Mariposa,2023,41,0.1
+Indoxacarb,Mariposa,2024,22,0.0
+Indoxacarb,Mariposa,2025,32,0.0
+Indoxacarb,Mendocino,2020,136,4.0
+Indoxacarb,Mendocino,2021,113,4.7
+Indoxacarb,Mendocino,2022,146,4.4
+Indoxacarb,Mendocino,2023,107,0.1
+Indoxacarb,Mendocino,2024,125,0.1
+Indoxacarb,Mendocino,2025,110,1.7
+Indoxacarb,Merced,2020,723,2076
+Indoxacarb,Merced,2021,669,1930
+Indoxacarb,Merced,2022,651,1810
+Indoxacarb,Merced,2023,658,1917
+Indoxacarb,Merced,2024,750,2434
+Indoxacarb,Merced,2025,747,2501
+Indoxacarb,Modoc,2020,61,173
+Indoxacarb,Modoc,2021,26,71.1
+Indoxacarb,Modoc,2022,20,172
+Indoxacarb,Modoc,2023,21,72.9
+Indoxacarb,Modoc,2024,11,0.0
+Indoxacarb,Modoc,2025,16,31.0
+Indoxacarb,Mono,2020,49,0.9
+Indoxacarb,Mono,2021,62,1.3
+Indoxacarb,Mono,2022,33,0.2
+Indoxacarb,Mono,2023,38,0.2
+Indoxacarb,Mono,2024,29,0.2
+Indoxacarb,Mono,2025,17,0.2
+Indoxacarb,Monterey,2020,3431,1910
+Indoxacarb,Monterey,2021,3259,1744
+Indoxacarb,Monterey,2022,3448,1756
+Indoxacarb,Monterey,2023,3416,1898
+Indoxacarb,Monterey,2024,3924,2048
+Indoxacarb,Monterey,2025,3172,2188
+Indoxacarb,Napa,2020,310,6.9
+Indoxacarb,Napa,2021,360,5.3
+Indoxacarb,Napa,2022,418,3.3
+Indoxacarb,Napa,2023,397,3.9
+Indoxacarb,Napa,2024,450,7.4
+Indoxacarb,Napa,2025,478,6.9
+Indoxacarb,Nevada,2020,124,3.3
+Indoxacarb,Nevada,2021,143,1.5
+Indoxacarb,Nevada,2022,143,0.7
+Indoxacarb,Nevada,2023,124,1.1
+Indoxacarb,Nevada,2024,140,1.3
+Indoxacarb,Nevada,2025,171,2.9
+Indoxacarb,Orange,2020,2518,126
+Indoxacarb,Orange,2021,2374,77.6
+Indoxacarb,Orange,2022,2633,160
+Indoxacarb,Orange,2023,2585,83.2
+Indoxacarb,Orange,2024,2540,4430
+Indoxacarb,Orange,2025,2805,75.1
+Indoxacarb,Placer,2020,610,9.3
+Indoxacarb,Placer,2021,587,40.5
+Indoxacarb,Placer,2022,840,25.4
+Indoxacarb,Placer,2023,814,3.8
+Indoxacarb,Placer,2024,847,6.8
+Indoxacarb,Placer,2025,730,9.2
+Indoxacarb,Plumas,2020,48,1.3
+Indoxacarb,Plumas,2021,41,2.9
+Indoxacarb,Plumas,2022,33,4.4
+Indoxacarb,Plumas,2023,26,2.6
+Indoxacarb,Plumas,2024,47,0.4
+Indoxacarb,Riverside,2020,2865,2365
+Indoxacarb,Riverside,2021,2885,2318
+Indoxacarb,Riverside,2022,2583,1355
+Indoxacarb,Riverside,2023,3177,3352
+Indoxacarb,Riverside,2024,2936,2389
+Indoxacarb,Riverside,2025,2774,1224
+Indoxacarb,Sacramento,2020,1426,239
+Indoxacarb,Sacramento,2021,1319,178
+Indoxacarb,Sacramento,2022,1538,1212
+Indoxacarb,Sacramento,2023,1648,159
+Indoxacarb,Sacramento,2024,1773,139
+Indoxacarb,Sacramento,2025,1783,278
+Indoxacarb,San Benito,2020,370,126
+Indoxacarb,San Benito,2021,386,110
+Indoxacarb,San Benito,2022,393,98.2
+Indoxacarb,San Benito,2023,291,237
+Indoxacarb,San Benito,2024,320,147
+Indoxacarb,San Benito,2025,389,69.8
+Indoxacarb,San Bernardino,2020,1677,32.0
+Indoxacarb,San Bernardino,2021,1730,48.1
+Indoxacarb,San Bernardino,2022,1846,65.6
+Indoxacarb,San Bernardino,2023,1816,99.7
+Indoxacarb,San Bernardino,2024,1903,258
+Indoxacarb,San Bernardino,2025,1848,160
+Indoxacarb,San Diego,2020,1895,99.3
+Indoxacarb,San Diego,2021,2028,63.1
+Indoxacarb,San Diego,2022,2228,689
+Indoxacarb,San Diego,2023,2295,200
+Indoxacarb,San Diego,2024,2484,186
+Indoxacarb,San Diego,2025,2688,43.0
+Indoxacarb,San Francisco,2020,619,98.3
+Indoxacarb,San Francisco,2021,783,55.5
+Indoxacarb,San Francisco,2022,839,25.9
+Indoxacarb,San Francisco,2023,852,26.7
+Indoxacarb,San Francisco,2024,940,50.3
+Indoxacarb,San Francisco,2025,980,25.6
+Indoxacarb,San Joaquin,2020,859,647
+Indoxacarb,San Joaquin,2021,909,990
+Indoxacarb,San Joaquin,2022,1003,969
+Indoxacarb,San Joaquin,2023,1043,1359
+Indoxacarb,San Joaquin,2024,1324,1622
+Indoxacarb,San Joaquin,2025,1531,2565
+Indoxacarb,San Luis Obispo,2020,583,257
+Indoxacarb,San Luis Obispo,2021,851,390
+Indoxacarb,San Luis Obispo,2022,825,327
+Indoxacarb,San Luis Obispo,2023,700,226
+Indoxacarb,San Luis Obispo,2024,893,313
+Indoxacarb,San Luis Obispo,2025,1386,1005
+Indoxacarb,San Mateo,2020,803,133
+Indoxacarb,San Mateo,2021,875,102
+Indoxacarb,San Mateo,2022,974,81.0
+Indoxacarb,San Mateo,2023,1057,55.5
+Indoxacarb,San Mateo,2024,1036,28.9
+Indoxacarb,San Mateo,2025,1127,65.3
+Indoxacarb,Santa Barbara,2020,2051,1182
+Indoxacarb,Santa Barbara,2021,2074,1021
+Indoxacarb,Santa Barbara,2022,1961,884
+Indoxacarb,Santa Barbara,2023,1399,582
+Indoxacarb,Santa Barbara,2024,2222,1118
+Indoxacarb,Santa Barbara,2025,3206,2589
+Indoxacarb,Santa Clara,2020,1206,139
+Indoxacarb,Santa Clara,2021,1362,143
+Indoxacarb,Santa Clara,2022,1537,103
+Indoxacarb,Santa Clara,2023,1541,132
+Indoxacarb,Santa Clara,2024,1615,46.8
+Indoxacarb,Santa Clara,2025,1938,178
+Indoxacarb,Santa Cruz,2020,251,58.3
+Indoxacarb,Santa Cruz,2021,330,86.2
+Indoxacarb,Santa Cruz,2022,353,71.0
+Indoxacarb,Santa Cruz,2023,330,54.6
+Indoxacarb,Santa Cruz,2024,357,21.3
+Indoxacarb,Santa Cruz,2025,427,200
+Indoxacarb,Shasta,2020,259,14.0
+Indoxacarb,Shasta,2021,243,7.0
+Indoxacarb,Shasta,2022,210,2.8
+Indoxacarb,Shasta,2023,217,1.5
+Indoxacarb,Shasta,2024,251,2.3
+Indoxacarb,Shasta,2025,233,13.2
+Indoxacarb,Sierra,2020,14,0.0
+Indoxacarb,Sierra,2021,9,0.0
+Indoxacarb,Sierra,2022,10,0.0
+Indoxacarb,Sierra,2023,6,0.0
+Indoxacarb,Sierra,2024,6,0.0
+Indoxacarb,Sierra,2025,9,0.0
+Indoxacarb,Siskiyou,2020,244,638
+Indoxacarb,Siskiyou,2021,247,538
+Indoxacarb,Siskiyou,2022,200,496
+Indoxacarb,Siskiyou,2023,199,605
+Indoxacarb,Siskiyou,2024,183,489
+Indoxacarb,Siskiyou,2025,175,388
+Indoxacarb,Solano,2020,815,1095
+Indoxacarb,Solano,2021,861,1401
+Indoxacarb,Solano,2022,1006,1332
+Indoxacarb,Solano,2023,1010,1442
+Indoxacarb,Solano,2024,1061,1123
+Indoxacarb,Solano,2025,1200,1977
+Indoxacarb,Sonoma,2020,398,11.3
+Indoxacarb,Sonoma,2021,400,2.2
+Indoxacarb,Sonoma,2022,495,4.4
+Indoxacarb,Sonoma,2023,467,6.4
+Indoxacarb,Sonoma,2024,625,5.5
+Indoxacarb,Sonoma,2025,628,6.0
+Indoxacarb,Stanislaus,2020,962,1199
+Indoxacarb,Stanislaus,2021,836,383
+Indoxacarb,Stanislaus,2022,858,630
+Indoxacarb,Stanislaus,2023,1035,762
+Indoxacarb,Stanislaus,2024,1246,1133
+Indoxacarb,Stanislaus,2025,629,1532
+Indoxacarb,Sutter,2020,270,155
+Indoxacarb,Sutter,2021,290,176
+Indoxacarb,Sutter,2022,330,668
+Indoxacarb,Sutter,2023,362,367
+Indoxacarb,Sutter,2024,439,253
+Indoxacarb,Sutter,2025,468,166
+Indoxacarb,Tehama,2020,172,14.4
+Indoxacarb,Tehama,2021,169,9.0
+Indoxacarb,Tehama,2022,169,16.4
+Indoxacarb,Tehama,2023,170,9.5
+Indoxacarb,Tehama,2024,144,21.3
+Indoxacarb,Tehama,2025,170,136
+Indoxacarb,Trinity,2020,8,0.0
+Indoxacarb,Trinity,2021,20,0.0
+Indoxacarb,Trinity,2022,9,0.0
+Indoxacarb,Trinity,2023,5,0.0
+Indoxacarb,Trinity,2024,7,0.0
+Indoxacarb,Trinity,2025,4,0.0
+Indoxacarb,Tulare,2020,760,583
+Indoxacarb,Tulare,2021,748,500
+Indoxacarb,Tulare,2022,967,778
+Indoxacarb,Tulare,2023,911,738
+Indoxacarb,Tulare,2024,861,839
+Indoxacarb,Tulare,2025,1077,1238
+Indoxacarb,Tuolumne,2020,104,0.4
+Indoxacarb,Tuolumne,2021,87,1.1
+Indoxacarb,Tuolumne,2022,80,0.6
+Indoxacarb,Tuolumne,2023,66,0.0
+Indoxacarb,Tuolumne,2024,63,0.6
+Indoxacarb,Tuolumne,2025,77,0.6
+Indoxacarb,Ventura,2020,1629,701
+Indoxacarb,Ventura,2021,1479,580
+Indoxacarb,Ventura,2022,1437,627
+Indoxacarb,Ventura,2023,1208,532
+Indoxacarb,Ventura,2024,1321,676
+Indoxacarb,Ventura,2025,1739,1630
+Indoxacarb,Yolo,2020,739,1054
+Indoxacarb,Yolo,2021,739,1245
+Indoxacarb,Yolo,2022,725,1074
+Indoxacarb,Yolo,2023,693,1136
+Indoxacarb,Yolo,2024,818,900
+Indoxacarb,Yolo,2025,970,1433
+Indoxacarb,Yuba,2020,230,0.8
+Indoxacarb,Yuba,2021,237,0.6
+Indoxacarb,Yuba,2022,264,8.5
+Indoxacarb,Yuba,2023,259,11.9
+Indoxacarb,Yuba,2024,339,41.8
+Indoxacarb,Yuba,2025,416,3.0

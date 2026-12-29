@@ -1,0 +1,318 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Clopyralid,Alameda,2020,29,43.3
+Clopyralid,Alameda,2021,30,24.8
+Clopyralid,Alameda,2022,37,51.9
+Clopyralid,Alameda,2023,17,18.2
+Clopyralid,Alpine,2020,1,0.0
+Clopyralid,Alpine,2022,2,1.0
+Clopyralid,Alpine,2024,1,0.5
+Clopyralid,Alpine,2025,3,0.1
+Clopyralid,Amador,2020,13,175
+Clopyralid,Amador,2021,26,279
+Clopyralid,Amador,2022,19,84.0
+Clopyralid,Amador,2023,13,141
+Clopyralid,Amador,2024,25,247
+Clopyralid,Amador,2025,20,187
+Clopyralid,Butte,2020,24,132
+Clopyralid,Butte,2021,54,436
+Clopyralid,Butte,2022,41,708
+Clopyralid,Butte,2023,23,432
+Clopyralid,Butte,2024,14,187
+Clopyralid,Butte,2025,25,410
+Clopyralid,Calaveras,2020,29,517
+Clopyralid,Calaveras,2021,14,378
+Clopyralid,Calaveras,2022,16,77.8
+Clopyralid,Calaveras,2023,13,18.6
+Clopyralid,Calaveras,2024,13,288
+Clopyralid,Calaveras,2025,14,176
+Clopyralid,Colusa,2020,7,51.7
+Clopyralid,Contra Costa,2020,30,89.0
+Clopyralid,Contra Costa,2021,23,85.5
+Clopyralid,Contra Costa,2022,35,95.8
+Clopyralid,Contra Costa,2023,27,36.1
+Clopyralid,Contra Costa,2024,19,30.4
+Clopyralid,Contra Costa,2025,18,6.7
+Clopyralid,Del Norte,2020,10,33.8
+Clopyralid,Del Norte,2021,7,30.2
+Clopyralid,Del Norte,2022,22,38.9
+Clopyralid,Del Norte,2023,22,50.7
+Clopyralid,Del Norte,2024,50,152
+Clopyralid,Del Norte,2025,41,134
+Clopyralid,El Dorado,2020,454,5221
+Clopyralid,El Dorado,2021,460,3077
+Clopyralid,El Dorado,2022,45,121
+Clopyralid,El Dorado,2023,205,2170
+Clopyralid,El Dorado,2024,85,583
+Clopyralid,El Dorado,2025,121,1907
+Clopyralid,Fresno,2020,31,34.3
+Clopyralid,Fresno,2021,28,118
+Clopyralid,Fresno,2022,20,59.0
+Clopyralid,Fresno,2023,39,153
+Clopyralid,Fresno,2024,33,112
+Clopyralid,Fresno,2025,33,93.5
+Clopyralid,Glenn,2021,2,34.6
+Clopyralid,Glenn,2023,9,37.1
+Clopyralid,Glenn,2024,1,4.9
+Clopyralid,Glenn,2025,3,46.4
+Clopyralid,Humboldt,2020,17,93.4
+Clopyralid,Humboldt,2021,101,356
+Clopyralid,Humboldt,2022,77,269
+Clopyralid,Humboldt,2023,73,232
+Clopyralid,Humboldt,2024,116,379
+Clopyralid,Humboldt,2025,178,615
+Clopyralid,Imperial,2020,75,1225
+Clopyralid,Imperial,2021,82,1280
+Clopyralid,Imperial,2022,87,1136
+Clopyralid,Imperial,2023,150,2276
+Clopyralid,Imperial,2024,112,1990
+Clopyralid,Imperial,2025,56,893
+Clopyralid,Kern,2020,8,36.8
+Clopyralid,Kern,2021,16,105
+Clopyralid,Kern,2022,21,134
+Clopyralid,Kern,2023,15,46.1
+Clopyralid,Kern,2024,16,61.0
+Clopyralid,Kern,2025,13,109
+Clopyralid,Kings,2020,8,60.1
+Clopyralid,Kings,2021,4,29.2
+Clopyralid,Kings,2022,9,43.7
+Clopyralid,Kings,2023,7,32.4
+Clopyralid,Kings,2024,5,13.5
+Clopyralid,Kings,2025,7,10.1
+Clopyralid,Lake,2020,13,14.8
+Clopyralid,Lake,2021,3,1.0
+Clopyralid,Lake,2022,5,9.2
+Clopyralid,Lake,2023,5,0.7
+Clopyralid,Lake,2024,8,3.1
+Clopyralid,Lake,2025,3,0.9
+Clopyralid,Lassen,2020,13,63.5
+Clopyralid,Lassen,2021,20,94.4
+Clopyralid,Lassen,2022,18,107
+Clopyralid,Lassen,2023,25,92.6
+Clopyralid,Lassen,2024,29,160
+Clopyralid,Lassen,2025,88,1733
+Clopyralid,Los Angeles,2020,105,443
+Clopyralid,Los Angeles,2021,80,516
+Clopyralid,Los Angeles,2022,91,401
+Clopyralid,Los Angeles,2023,120,1154
+Clopyralid,Los Angeles,2024,100,890
+Clopyralid,Los Angeles,2025,93,845
+Clopyralid,Madera,2020,14,93.4
+Clopyralid,Madera,2021,14,77.6
+Clopyralid,Madera,2022,16,49.5
+Clopyralid,Madera,2023,10,22.3
+Clopyralid,Madera,2024,16,33.0
+Clopyralid,Madera,2025,28,4662
+Clopyralid,Marin,2020,18,63.8
+Clopyralid,Marin,2021,11,64.4
+Clopyralid,Marin,2022,25,139
+Clopyralid,Marin,2023,16,112
+Clopyralid,Marin,2024,22,96.6
+Clopyralid,Marin,2025,13,34.3
+Clopyralid,Mariposa,2020,2,17.8
+Clopyralid,Mariposa,2021,1,1.0
+Clopyralid,Mariposa,2022,6,2.8
+Clopyralid,Mariposa,2023,4,87.0
+Clopyralid,Mariposa,2024,4,68.0
+Clopyralid,Mariposa,2025,5,5.7
+Clopyralid,Mendocino,2020,11,20.6
+Clopyralid,Mendocino,2021,3,1.3
+Clopyralid,Mendocino,2022,14,136
+Clopyralid,Mendocino,2023,35,134
+Clopyralid,Mendocino,2024,18,94.3
+Clopyralid,Mendocino,2025,11,39.2
+Clopyralid,Merced,2020,9,23.6
+Clopyralid,Merced,2021,7,41.6
+Clopyralid,Merced,2022,14,37.9
+Clopyralid,Merced,2023,12,38.4
+Clopyralid,Merced,2024,15,96.6
+Clopyralid,Merced,2025,14,74.7
+Clopyralid,Modoc,2020,15,130
+Clopyralid,Modoc,2021,2,141
+Clopyralid,Modoc,2022,3,131
+Clopyralid,Modoc,2023,1,21.6
+Clopyralid,Modoc,2024,17,140
+Clopyralid,Modoc,2025,15,436
+Clopyralid,Monterey,2020,3,65.1
+Clopyralid,Monterey,2021,14,124
+Clopyralid,Monterey,2022,18,121
+Clopyralid,Monterey,2023,14,62.4
+Clopyralid,Monterey,2024,14,39.9
+Clopyralid,Monterey,2025,9,131
+Clopyralid,Napa,2020,9,83.5
+Clopyralid,Napa,2021,8,23.3
+Clopyralid,Napa,2022,2,494
+Clopyralid,Napa,2023,5,5.7
+Clopyralid,Napa,2024,4,51.4
+Clopyralid,Napa,2025,3,26.4
+Clopyralid,Nevada,2020,4,29.7
+Clopyralid,Nevada,2021,8,29.0
+Clopyralid,Nevada,2022,3,0.4
+Clopyralid,Nevada,2023,6,1.4
+Clopyralid,Nevada,2024,4,7.8
+Clopyralid,Nevada,2025,22,82.3
+Clopyralid,Orange,2020,45,195
+Clopyralid,Orange,2021,42,182
+Clopyralid,Orange,2022,39,210
+Clopyralid,Orange,2023,40,339
+Clopyralid,Orange,2024,46,105
+Clopyralid,Orange,2025,46,134
+Clopyralid,Placer,2020,32,208
+Clopyralid,Placer,2021,21,133
+Clopyralid,Placer,2022,18,37.4
+Clopyralid,Placer,2023,86,426
+Clopyralid,Placer,2024,30,84.0
+Clopyralid,Placer,2025,105,774
+Clopyralid,Plumas,2020,9,49.3
+Clopyralid,Plumas,2021,15,172
+Clopyralid,Plumas,2022,5,41.6
+Clopyralid,Plumas,2023,3,6.2
+Clopyralid,Plumas,2025,14,151
+Clopyralid,Riverside,2020,29,39.0
+Clopyralid,Riverside,2021,79,140
+Clopyralid,Riverside,2022,42,198
+Clopyralid,Riverside,2023,69,122
+Clopyralid,Riverside,2024,109,290
+Clopyralid,Riverside,2025,102,241
+Clopyralid,Sacramento,2020,19,88.0
+Clopyralid,Sacramento,2021,28,70.3
+Clopyralid,Sacramento,2022,28,50.8
+Clopyralid,Sacramento,2023,35,65.7
+Clopyralid,Sacramento,2024,29,14.7
+Clopyralid,Sacramento,2025,26,35.3
+Clopyralid,San Benito,2020,2,25.7
+Clopyralid,San Benito,2021,23,13.3
+Clopyralid,San Benito,2022,12,2.9
+Clopyralid,San Benito,2023,2,0.4
+Clopyralid,San Benito,2024,7,8.7
+Clopyralid,San Bernardino,2020,32,135
+Clopyralid,San Bernardino,2021,31,198
+Clopyralid,San Bernardino,2022,39,178
+Clopyralid,San Bernardino,2023,21,120
+Clopyralid,San Bernardino,2024,31,139
+Clopyralid,San Bernardino,2025,44,164
+Clopyralid,San Diego,2020,149,124
+Clopyralid,San Diego,2021,139,184
+Clopyralid,San Diego,2022,129,171
+Clopyralid,San Diego,2023,166,298
+Clopyralid,San Diego,2024,148,310
+Clopyralid,San Diego,2025,88,168
+Clopyralid,San Francisco,2020,26,51.7
+Clopyralid,San Francisco,2021,11,4.6
+Clopyralid,San Francisco,2022,16,53.8
+Clopyralid,San Francisco,2023,16,25.3
+Clopyralid,San Francisco,2024,14,30.3
+Clopyralid,San Francisco,2025,17,33.8
+Clopyralid,San Joaquin,2020,32,168
+Clopyralid,San Joaquin,2021,18,70.1
+Clopyralid,San Joaquin,2022,30,48.5
+Clopyralid,San Joaquin,2023,29,68.0
+Clopyralid,San Joaquin,2024,29,115
+Clopyralid,San Joaquin,2025,25,39.4
+Clopyralid,San Luis Obispo,2020,26,62.9
+Clopyralid,San Luis Obispo,2021,19,82.0
+Clopyralid,San Luis Obispo,2022,24,83.9
+Clopyralid,San Luis Obispo,2023,24,70.6
+Clopyralid,San Luis Obispo,2024,24,70.7
+Clopyralid,San Luis Obispo,2025,21,81.4
+Clopyralid,San Mateo,2020,32,56.3
+Clopyralid,San Mateo,2021,29,112
+Clopyralid,San Mateo,2022,19,35.6
+Clopyralid,San Mateo,2023,12,9.5
+Clopyralid,San Mateo,2024,14,19.3
+Clopyralid,San Mateo,2025,18,30.5
+Clopyralid,Santa Barbara,2020,12,44.0
+Clopyralid,Santa Barbara,2021,9,99.2
+Clopyralid,Santa Barbara,2022,10,58.2
+Clopyralid,Santa Barbara,2023,14,40.1
+Clopyralid,Santa Barbara,2024,15,47.7
+Clopyralid,Santa Barbara,2025,26,90.7
+Clopyralid,Santa Clara,2020,15,26.3
+Clopyralid,Santa Clara,2021,24,97.8
+Clopyralid,Santa Clara,2022,16,47.3
+Clopyralid,Santa Clara,2023,26,60.0
+Clopyralid,Santa Clara,2024,27,56.8
+Clopyralid,Santa Clara,2025,34,53.6
+Clopyralid,Santa Cruz,2020,11,9.4
+Clopyralid,Santa Cruz,2021,8,12.3
+Clopyralid,Santa Cruz,2022,2,0.3
+Clopyralid,Santa Cruz,2023,2,1.0
+Clopyralid,Santa Cruz,2024,2,1.0
+Clopyralid,Santa Cruz,2025,3,0.1
+Clopyralid,Shasta,2020,118,2680
+Clopyralid,Shasta,2021,124,1410
+Clopyralid,Shasta,2022,121,1166
+Clopyralid,Shasta,2023,109,760
+Clopyralid,Shasta,2024,60,532
+Clopyralid,Shasta,2025,136,900
+Clopyralid,Sierra,2020,2,5.9
+Clopyralid,Sierra,2025,15,57.3
+Clopyralid,Siskiyou,2020,35,498
+Clopyralid,Siskiyou,2021,15,13181
+Clopyralid,Siskiyou,2022,15,58.5
+Clopyralid,Siskiyou,2023,27,389
+Clopyralid,Siskiyou,2024,41,329
+Clopyralid,Siskiyou,2025,110,5051
+Clopyralid,Solano,2020,13,151
+Clopyralid,Solano,2021,18,97.3
+Clopyralid,Solano,2022,19,61.0
+Clopyralid,Solano,2023,19,61.3
+Clopyralid,Solano,2024,17,42.1
+Clopyralid,Solano,2025,20,59.9
+Clopyralid,Sonoma,2020,17,29.6
+Clopyralid,Sonoma,2021,25,1260
+Clopyralid,Sonoma,2022,22,98.8
+Clopyralid,Sonoma,2023,35,94.3
+Clopyralid,Sonoma,2024,15,10.7
+Clopyralid,Sonoma,2025,19,368
+Clopyralid,Stanislaus,2020,40,54.2
+Clopyralid,Stanislaus,2021,26,89.8
+Clopyralid,Stanislaus,2022,36,34.0
+Clopyralid,Stanislaus,2023,32,62.8
+Clopyralid,Stanislaus,2024,34,78.0
+Clopyralid,Sutter,2020,6,11.9
+Clopyralid,Sutter,2021,2,0.9
+Clopyralid,Sutter,2022,4,20.5
+Clopyralid,Sutter,2023,3,3.0
+Clopyralid,Sutter,2024,3,1.5
+Clopyralid,Sutter,2025,11,114
+Clopyralid,Tehama,2020,5,6.8
+Clopyralid,Tehama,2021,8,71.9
+Clopyralid,Tehama,2023,5,50.9
+Clopyralid,Tehama,2024,2,6.5
+Clopyralid,Tehama,2025,66,1257
+Clopyralid,Trinity,2020,37,1032
+Clopyralid,Trinity,2021,47,830
+Clopyralid,Trinity,2022,36,303
+Clopyralid,Trinity,2023,27,872
+Clopyralid,Trinity,2024,69,2086
+Clopyralid,Trinity,2025,42,336
+Clopyralid,Tulare,2020,35,188
+Clopyralid,Tulare,2021,9,115
+Clopyralid,Tulare,2022,8,34.5
+Clopyralid,Tulare,2023,12,76.2
+Clopyralid,Tulare,2024,14,187
+Clopyralid,Tulare,2025,14,245
+Clopyralid,Tuolumne,2020,5,23.6
+Clopyralid,Tuolumne,2021,13,191
+Clopyralid,Tuolumne,2022,10,37.9
+Clopyralid,Tuolumne,2023,16,42.6
+Clopyralid,Tuolumne,2024,15,70.5
+Clopyralid,Tuolumne,2025,22,84.9
+Clopyralid,Ventura,2020,21,122
+Clopyralid,Ventura,2021,24,89.4
+Clopyralid,Ventura,2022,44,125
+Clopyralid,Ventura,2023,66,192
+Clopyralid,Ventura,2024,92,115
+Clopyralid,Ventura,2025,235,169
+Clopyralid,Yolo,2020,76,205
+Clopyralid,Yolo,2021,46,73.7
+Clopyralid,Yolo,2022,40,101
+Clopyralid,Yolo,2023,35,212
+Clopyralid,Yolo,2024,35,146
+Clopyralid,Yolo,2025,65,230
+Clopyralid,Yuba,2020,3,9.3
+Clopyralid,Yuba,2021,4,18.5
+Clopyralid,Yuba,2022,7,251
+Clopyralid,Yuba,2023,2,1.6
+Clopyralid,Yuba,2024,5,2.9
+Clopyralid,Yuba,2025,8,18.5

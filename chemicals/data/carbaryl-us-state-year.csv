@@ -1,0 +1,311 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Carbaryl,Alabama,2013,1591,2420,12
+Carbaryl,Alabama,2014,3219,70243,3
+Carbaryl,Alabama,2015,18184,25569,3
+Carbaryl,Alabama,2016,18968,30894,3
+Carbaryl,Alabama,2017,970,1508,10
+Carbaryl,Alabama,2018,2260,2917,10
+Carbaryl,Alabama,2019,743,1290,19
+Carbaryl,Arizona,2013,3936,3648,0
+Carbaryl,Arizona,2014,1140,1236,0
+Carbaryl,Arizona,2015,790,2479,1
+Carbaryl,Arizona,2016,308,2749,0
+Carbaryl,Arizona,2017,21,437,2
+Carbaryl,Arizona,2018,468,742,0
+Carbaryl,Arizona,2019,0,196,13
+Carbaryl,Arkansas,2013,2627,2627,0
+Carbaryl,Arkansas,2014,44,44,0
+Carbaryl,Arkansas,2015,161,328,0
+Carbaryl,Arkansas,2016,262,3092,17
+Carbaryl,Arkansas,2017,3,429942,16
+Carbaryl,California,2013,104341,104341,0
+Carbaryl,California,2014,127497,127497,0
+Carbaryl,California,2015,153269,153269,0
+Carbaryl,California,2016,217905,217905,0
+Carbaryl,California,2017,101627,101627,0
+Carbaryl,California,2018,123588,123588,0
+Carbaryl,California,2019,108376,108376,0
+Carbaryl,Colorado,2013,284,284,0
+Carbaryl,Colorado,2014,663,663,0
+Carbaryl,Colorado,2015,6066,5832,0
+Carbaryl,Colorado,2018,1771,1771,0
+Carbaryl,Connecticut,2013,4199,5364,0
+Carbaryl,Connecticut,2014,400,407,0
+Carbaryl,Connecticut,2015,3388,4661,0
+Carbaryl,Connecticut,2016,14,678,0
+Carbaryl,Connecticut,2017,84,84,0
+Carbaryl,Connecticut,2018,11,1075,0
+Carbaryl,Connecticut,2019,491,870,0
+Carbaryl,Delaware,2013,27,27,0
+Carbaryl,Delaware,2015,1454,3045,1
+Carbaryl,Delaware,2016,69,69,0
+Carbaryl,Delaware,2017,0,0,0
+Carbaryl,Delaware,2018,6,6,0
+Carbaryl,Florida,2013,129100,130890,2
+Carbaryl,Florida,2014,19322,26659,33
+Carbaryl,Florida,2015,11751,56836,17
+Carbaryl,Florida,2016,12801,43190,18
+Carbaryl,Florida,2017,20991,59609,19
+Carbaryl,Florida,2018,24796,77709,15
+Carbaryl,Florida,2019,5393,27392,17
+Carbaryl,Georgia,2013,64831,166067,25
+Carbaryl,Georgia,2014,14324,42696,42
+Carbaryl,Georgia,2015,12250,84371,18
+Carbaryl,Georgia,2016,39484,133710,42
+Carbaryl,Georgia,2017,77341,243852,76
+Carbaryl,Georgia,2018,22780,57035,56
+Carbaryl,Georgia,2019,19200,57042,16
+Carbaryl,Idaho,2013,761,849,0
+Carbaryl,Idaho,2014,3276,4442,2
+Carbaryl,Idaho,2015,513,1380,1
+Carbaryl,Idaho,2016,358,426,0
+Carbaryl,Idaho,2017,419,419,0
+Carbaryl,Idaho,2018,559,559,0
+Carbaryl,Idaho,2019,538,538,0
+Carbaryl,Illinois,2013,4263,11521,0
+Carbaryl,Illinois,2014,5287,8836,0
+Carbaryl,Illinois,2015,5039,20572,0
+Carbaryl,Illinois,2016,5103,177717,31
+Carbaryl,Illinois,2017,7229,20130,16
+Carbaryl,Illinois,2018,2812,13411,9
+Carbaryl,Illinois,2019,1220,46377,25
+Carbaryl,Indiana,2013,2940,3364,0
+Carbaryl,Indiana,2014,5643,6065,1
+Carbaryl,Indiana,2015,5569,6014,0
+Carbaryl,Indiana,2016,8036,108612,2
+Carbaryl,Indiana,2017,1759,33487,1
+Carbaryl,Indiana,2018,3721,3744,1
+Carbaryl,Indiana,2019,1930,2971,3
+Carbaryl,Iowa,2013,7663,14493,0
+Carbaryl,Iowa,2014,491,493,0
+Carbaryl,Iowa,2015,8078,13391,0
+Carbaryl,Iowa,2016,45696,194296,4
+Carbaryl,Iowa,2017,1552,1552,0
+Carbaryl,Iowa,2018,1982,1982,0
+Carbaryl,Iowa,2019,1091,13682,6
+Carbaryl,Kansas,2013,1075,1756,0
+Carbaryl,Kansas,2014,1294,1304,0
+Carbaryl,Kansas,2015,48,1215,0
+Carbaryl,Kansas,2016,1779,1779,0
+Carbaryl,Kansas,2017,982,9200,19
+Carbaryl,Kansas,2018,352,137,0
+Carbaryl,Kansas,2019,369,369,0
+Carbaryl,Kentucky,2013,761,878,0
+Carbaryl,Kentucky,2014,2222,115617,0
+Carbaryl,Kentucky,2015,1459,1315,0
+Carbaryl,Kentucky,2016,1234,44994,1
+Carbaryl,Kentucky,2017,3310,55798,2
+Carbaryl,Kentucky,2018,442,565,14
+Carbaryl,Kentucky,2019,3062,3131,4
+Carbaryl,Louisiana,2013,1835,1835,0
+Carbaryl,Louisiana,2014,11,11,0
+Carbaryl,Louisiana,2015,146,324,0
+Carbaryl,Louisiana,2016,15,15,0
+Carbaryl,Louisiana,2017,1802,2673,10
+Carbaryl,Louisiana,2018,119,119,0
+Carbaryl,Maine,2013,2624,2269,0
+Carbaryl,Maine,2014,530,770,0
+Carbaryl,Maine,2015,871,871,0
+Carbaryl,Maine,2016,870,865,0
+Carbaryl,Maine,2017,463,632,0
+Carbaryl,Maine,2018,1632,23570,0
+Carbaryl,Maine,2019,1922,3624,0
+Carbaryl,Maryland,2013,1191,1556,0
+Carbaryl,Maryland,2014,756,1503,0
+Carbaryl,Maryland,2015,3734,3734,0
+Carbaryl,Maryland,2016,1022,1111,0
+Carbaryl,Maryland,2017,418,418,0
+Carbaryl,Maryland,2018,308,308,0
+Carbaryl,Maryland,2019,4757,4990,0
+Carbaryl,Massachusetts,2013,9793,9793,0
+Carbaryl,Massachusetts,2014,413,433,0
+Carbaryl,Massachusetts,2015,3704,5743,1
+Carbaryl,Massachusetts,2016,139,965,0
+Carbaryl,Massachusetts,2017,158,158,0
+Carbaryl,Massachusetts,2018,407,3040,1
+Carbaryl,Massachusetts,2019,925,1508,0
+Carbaryl,Michigan,2013,56714,68629,15
+Carbaryl,Michigan,2014,65498,74481,15
+Carbaryl,Michigan,2015,34186,59561,15
+Carbaryl,Michigan,2016,62271,84489,2
+Carbaryl,Michigan,2017,42499,60734,0
+Carbaryl,Michigan,2018,67547,69033,1
+Carbaryl,Michigan,2019,30910,36197,1
+Carbaryl,Minnesota,2013,1393,31047,2
+Carbaryl,Minnesota,2014,1093,1479,2
+Carbaryl,Minnesota,2015,27588,114144,1
+Carbaryl,Minnesota,2016,8399,163454,3
+Carbaryl,Minnesota,2017,3757,11158,0
+Carbaryl,Minnesota,2018,2748,36038,10
+Carbaryl,Minnesota,2019,728,31702,40
+Carbaryl,Mississippi,2013,2747,3319,18
+Carbaryl,Mississippi,2014,757,93534,17
+Carbaryl,Mississippi,2015,345,770,0
+Carbaryl,Mississippi,2016,1951,1951,0
+Carbaryl,Mississippi,2017,98105,129202,10
+Carbaryl,Mississippi,2018,869,869,0
+Carbaryl,Mississippi,2019,0,117,21
+Carbaryl,Missouri,2013,3535,6986,15
+Carbaryl,Missouri,2014,4342,9403,17
+Carbaryl,Missouri,2015,2763,2584,1
+Carbaryl,Missouri,2016,3449,64437,15
+Carbaryl,Missouri,2017,2540,2540,0
+Carbaryl,Missouri,2018,1489,1489,0
+Carbaryl,Missouri,2019,9000,22666,9
+Carbaryl,Montana,2013,302,302,0
+Carbaryl,Montana,2014,691,1019,14
+Carbaryl,Montana,2015,163,106,0
+Carbaryl,Montana,2018,3301,15760,22
+Carbaryl,Montana,2019,15278,31100,22
+Carbaryl,Nebraska,2013,27,128,7
+Carbaryl,Nebraska,2014,23,46,7
+Carbaryl,Nebraska,2015,453,474,2
+Carbaryl,Nebraska,2016,761,71702,7
+Carbaryl,Nebraska,2017,5776,38302,23
+Carbaryl,Nebraska,2018,1614,1830,6
+Carbaryl,Nebraska,2019,222,222,0
+Carbaryl,Nevada,2013,58,58,0
+Carbaryl,Nevada,2014,110,110,0
+Carbaryl,Nevada,2015,1292,1529,2
+Carbaryl,Nevada,2016,4,4,0
+Carbaryl,Nevada,2018,1,1,0
+Carbaryl,New Hampshire,2013,2390,2002,0
+Carbaryl,New Hampshire,2014,316,468,0
+Carbaryl,New Hampshire,2015,653,1047,0
+Carbaryl,New Hampshire,2016,637,634,0
+Carbaryl,New Hampshire,2017,257,352,0
+Carbaryl,New Hampshire,2018,650,650,0
+Carbaryl,New Hampshire,2019,961,953,0
+Carbaryl,New Jersey,2013,12150,14322,0
+Carbaryl,New Jersey,2014,579,1544,1
+Carbaryl,New Jersey,2015,1315,3065,1
+Carbaryl,New Jersey,2016,3543,5378,0
+Carbaryl,New Jersey,2017,342,1049,1
+Carbaryl,New Jersey,2018,5734,5826,0
+Carbaryl,New Jersey,2019,2307,2713,0
+Carbaryl,New Mexico,2013,16315,17374,8
+Carbaryl,New Mexico,2014,624,9734,15
+Carbaryl,New Mexico,2015,711,11515,14
+Carbaryl,New Mexico,2016,0,10541,14
+Carbaryl,New Mexico,2017,0,10546,14
+Carbaryl,New Mexico,2018,0,2802,11
+Carbaryl,New Mexico,2019,0,8997,11
+Carbaryl,New York,2013,109370,116560,0
+Carbaryl,New York,2014,34408,36202,0
+Carbaryl,New York,2015,61527,67672,5
+Carbaryl,New York,2016,62693,66945,0
+Carbaryl,New York,2017,45192,47178,22
+Carbaryl,New York,2018,40810,45516,1
+Carbaryl,New York,2019,67292,70027,10
+Carbaryl,North Carolina,2013,60228,125301,2
+Carbaryl,North Carolina,2014,29668,45269,10
+Carbaryl,North Carolina,2015,38199,49021,0
+Carbaryl,North Carolina,2016,8712,16846,4
+Carbaryl,North Carolina,2017,23963,27305,2
+Carbaryl,North Carolina,2018,24772,33803,8
+Carbaryl,North Carolina,2019,13399,13405,1
+Carbaryl,North Dakota,2013,0,21227,12
+Carbaryl,North Dakota,2019,3764,27129,34
+Carbaryl,Ohio,2013,7942,14225,8
+Carbaryl,Ohio,2014,1929,2994,27
+Carbaryl,Ohio,2015,3109,7936,21
+Carbaryl,Ohio,2016,38637,150965,0
+Carbaryl,Ohio,2017,16015,83918,12
+Carbaryl,Ohio,2018,6716,8016,1
+Carbaryl,Ohio,2019,7938,8800,8
+Carbaryl,Oklahoma,2013,13534,19374,10
+Carbaryl,Oklahoma,2014,10989,34804,33
+Carbaryl,Oklahoma,2015,1362,37291,33
+Carbaryl,Oklahoma,2016,31416,39106,27
+Carbaryl,Oklahoma,2017,3282,6010,34
+Carbaryl,Oklahoma,2018,3130,5065,33
+Carbaryl,Oklahoma,2019,5335,22545,32
+Carbaryl,Oregon,2013,17916,20977,0
+Carbaryl,Oregon,2014,23070,23070,0
+Carbaryl,Oregon,2015,1414,3369,0
+Carbaryl,Oregon,2016,2091,2339,0
+Carbaryl,Oregon,2017,5917,6116,0
+Carbaryl,Oregon,2018,3508,3508,0
+Carbaryl,Oregon,2019,1422,22070,7
+Carbaryl,Pennsylvania,2013,14535,18303,0
+Carbaryl,Pennsylvania,2014,9286,16840,0
+Carbaryl,Pennsylvania,2015,5844,11182,9
+Carbaryl,Pennsylvania,2016,22720,29416,4
+Carbaryl,Pennsylvania,2017,12997,14330,29
+Carbaryl,Pennsylvania,2018,4020,7746,1
+Carbaryl,Pennsylvania,2019,21308,26494,15
+Carbaryl,Rhode Island,2013,625,561,0
+Carbaryl,Rhode Island,2014,45,64,0
+Carbaryl,Rhode Island,2015,78,219,0
+Carbaryl,Rhode Island,2016,118,118,0
+Carbaryl,Rhode Island,2017,37,51,0
+Carbaryl,Rhode Island,2018,288,288,0
+Carbaryl,Rhode Island,2019,140,152,1
+Carbaryl,South Carolina,2013,7898,23837,0
+Carbaryl,South Carolina,2014,4093,8851,0
+Carbaryl,South Carolina,2015,7609,14134,0
+Carbaryl,South Carolina,2016,5985,6199,0
+Carbaryl,South Carolina,2017,4499,5777,7
+Carbaryl,South Carolina,2018,1361,2902,14
+Carbaryl,South Carolina,2019,650,807,18
+Carbaryl,South Dakota,2013,8116,33158,22
+Carbaryl,South Dakota,2014,18,21,0
+Carbaryl,South Dakota,2015,132,118,0
+Carbaryl,South Dakota,2016,159,59308,4
+Carbaryl,South Dakota,2017,13,13,0
+Carbaryl,South Dakota,2018,69,69,0
+Carbaryl,South Dakota,2019,18363,72988,14
+Carbaryl,Tennessee,2013,226,268,0
+Carbaryl,Tennessee,2014,297899,471579,6
+Carbaryl,Tennessee,2015,544,602,0
+Carbaryl,Tennessee,2016,3361,9115,1
+Carbaryl,Tennessee,2017,267,334,0
+Carbaryl,Tennessee,2018,75,261,32
+Carbaryl,Tennessee,2019,2119,2502,0
+Carbaryl,Texas,2013,67934,99622,47
+Carbaryl,Texas,2014,58722,69399,25
+Carbaryl,Texas,2015,147892,194680,46
+Carbaryl,Texas,2016,75936,91039,20
+Carbaryl,Texas,2017,33173,46090,56
+Carbaryl,Texas,2018,8927,90523,77
+Carbaryl,Texas,2019,2318,8901,94
+Carbaryl,Utah,2013,382,382,0
+Carbaryl,Utah,2014,2965,2965,0
+Carbaryl,Utah,2015,842,567,0
+Carbaryl,Vermont,2013,2789,2267,0
+Carbaryl,Vermont,2014,181,214,0
+Carbaryl,Vermont,2015,746,1124,0
+Carbaryl,Vermont,2016,1074,1074,0
+Carbaryl,Vermont,2017,423,578,0
+Carbaryl,Vermont,2018,823,823,0
+Carbaryl,Vermont,2019,1584,1446,0
+Carbaryl,Virginia,2013,11088,11369,17
+Carbaryl,Virginia,2014,12673,13998,17
+Carbaryl,Virginia,2015,12513,13076,0
+Carbaryl,Virginia,2016,1127,1933,18
+Carbaryl,Virginia,2017,6915,7589,21
+Carbaryl,Virginia,2018,459,952,22
+Carbaryl,Virginia,2019,54615,55942,0
+Carbaryl,Washington,2013,125591,126489,2
+Carbaryl,Washington,2014,268164,270743,2
+Carbaryl,Washington,2015,127393,128540,0
+Carbaryl,Washington,2016,89319,95807,0
+Carbaryl,Washington,2017,80139,83742,3
+Carbaryl,Washington,2018,112430,114560,1
+Carbaryl,Washington,2019,49709,56974,18
+Carbaryl,West Virginia,2013,1085,1085,0
+Carbaryl,West Virginia,2014,1072,2802,0
+Carbaryl,West Virginia,2015,3097,3097,0
+Carbaryl,West Virginia,2016,1222,1215,0
+Carbaryl,West Virginia,2017,1604,1669,0
+Carbaryl,West Virginia,2018,200,774,5
+Carbaryl,West Virginia,2019,11791,11790,0
+Carbaryl,Wisconsin,2013,2571,52139,8
+Carbaryl,Wisconsin,2014,19724,26040,8
+Carbaryl,Wisconsin,2015,5094,65598,0
+Carbaryl,Wisconsin,2016,34440,67796,8
+Carbaryl,Wisconsin,2017,1886,44602,2
+Carbaryl,Wisconsin,2018,13057,51545,8
+Carbaryl,Wisconsin,2019,3068,5083,0
+Carbaryl,Wyoming,2014,0,0,0
+Carbaryl,Wyoming,2018,0,4723,10

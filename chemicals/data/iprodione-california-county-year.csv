@@ -1,0 +1,280 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Iprodione,Alameda,2020,7,145
+Iprodione,Alameda,2021,12,171
+Iprodione,Alameda,2022,16,281
+Iprodione,Alameda,2023,6,81.9
+Iprodione,Amador,2020,1,5.0
+Iprodione,Amador,2022,1,7.5
+Iprodione,Amador,2023,1,15.4
+Iprodione,Butte,2020,1,30.4
+Iprodione,Butte,2021,7,23.4
+Iprodione,Butte,2022,3,20.1
+Iprodione,Butte,2023,4,67.0
+Iprodione,Butte,2024,6,60.8
+Iprodione,Butte,2025,2,6.6
+Iprodione,Calaveras,2020,1,25.8
+Iprodione,Calaveras,2021,2,37.4
+Iprodione,Colusa,2020,9,62.1
+Iprodione,Colusa,2021,2,12.0
+Iprodione,Colusa,2022,1,10.0
+Iprodione,Colusa,2025,1,10.0
+Iprodione,Contra Costa,2020,39,365
+Iprodione,Contra Costa,2021,29,376
+Iprodione,Contra Costa,2022,24,243
+Iprodione,Contra Costa,2023,20,195
+Iprodione,Contra Costa,2024,18,195
+Iprodione,Contra Costa,2025,15,177
+Iprodione,Del Norte,2020,201,599
+Iprodione,Del Norte,2021,86,214
+Iprodione,Del Norte,2022,142,238
+Iprodione,Del Norte,2023,94,262
+Iprodione,Del Norte,2024,158,354
+Iprodione,Del Norte,2025,92,223
+Iprodione,El Dorado,2020,8,66.5
+Iprodione,El Dorado,2021,3,38.3
+Iprodione,El Dorado,2022,4,213
+Iprodione,El Dorado,2023,6,338
+Iprodione,El Dorado,2024,6,182
+Iprodione,El Dorado,2025,1,5.0
+Iprodione,Fresno,2020,939,12403
+Iprodione,Fresno,2021,612,6066
+Iprodione,Fresno,2022,389,4863
+Iprodione,Fresno,2023,267,2732
+Iprodione,Fresno,2024,140,4696
+Iprodione,Fresno,2025,93,1958
+Iprodione,Humboldt,2020,362,317
+Iprodione,Humboldt,2021,320,436
+Iprodione,Humboldt,2022,131,179
+Iprodione,Humboldt,2023,141,202
+Iprodione,Humboldt,2024,74,97.1
+Iprodione,Humboldt,2025,21,37.9
+Iprodione,Imperial,2020,116,1933
+Iprodione,Imperial,2021,124,2173
+Iprodione,Imperial,2022,98,1851
+Iprodione,Imperial,2023,89,2830
+Iprodione,Imperial,2024,84,3510
+Iprodione,Imperial,2025,58,2238
+Iprodione,Kern,2020,170,4787
+Iprodione,Kern,2021,114,3600
+Iprodione,Kern,2022,49,1970
+Iprodione,Kern,2023,70,2810
+Iprodione,Kern,2024,162,7619
+Iprodione,Kern,2025,150,7136
+Iprodione,Kings,2020,84,1159
+Iprodione,Kings,2021,59,594
+Iprodione,Kings,2022,32,447
+Iprodione,Kings,2023,66,3229
+Iprodione,Kings,2024,49,2294
+Iprodione,Kings,2025,103,5749
+Iprodione,Lake,2020,3,15.1
+Iprodione,Lake,2021,8,34.1
+Iprodione,Lake,2022,3,16.6
+Iprodione,Lake,2023,2,10.1
+Iprodione,Lake,2024,2,10.1
+Iprodione,Lake,2025,3,15.3
+Iprodione,Lassen,2023,2,37.7
+Iprodione,Lassen,2024,1,45.6
+Iprodione,Lassen,2025,1,12.3
+Iprodione,Los Angeles,2020,177,2394
+Iprodione,Los Angeles,2021,147,1478
+Iprodione,Los Angeles,2022,108,994
+Iprodione,Los Angeles,2023,133,1046
+Iprodione,Los Angeles,2024,118,826
+Iprodione,Los Angeles,2025,113,937
+Iprodione,Madera,2020,26,548
+Iprodione,Madera,2021,28,645
+Iprodione,Madera,2022,7,71.8
+Iprodione,Madera,2023,6,40.1
+Iprodione,Madera,2024,4,61.1
+Iprodione,Madera,2025,6,84.8
+Iprodione,Marin,2020,10,52.6
+Iprodione,Marin,2021,12,153
+Iprodione,Marin,2022,9,83.8
+Iprodione,Marin,2023,7,82.0
+Iprodione,Marin,2024,10,122
+Iprodione,Marin,2025,7,74.6
+Iprodione,Mendocino,2022,1,2.4
+Iprodione,Mendocino,2023,1,3.2
+Iprodione,Mendocino,2024,1,5.3
+Iprodione,Merced,2020,101,1978
+Iprodione,Merced,2021,115,3001
+Iprodione,Merced,2022,19,208
+Iprodione,Merced,2023,34,1223
+Iprodione,Merced,2024,29,1285
+Iprodione,Merced,2025,80,2638
+Iprodione,Mono,2020,1,19.4
+Iprodione,Mono,2021,1,9.1
+Iprodione,Monterey,2020,859,4780
+Iprodione,Monterey,2021,567,2377
+Iprodione,Monterey,2022,521,2071
+Iprodione,Monterey,2023,462,1978
+Iprodione,Monterey,2024,655,2512
+Iprodione,Monterey,2025,691,2965
+Iprodione,Napa,2020,11,127
+Iprodione,Napa,2021,6,60.2
+Iprodione,Napa,2022,5,82.7
+Iprodione,Napa,2023,4,35.7
+Iprodione,Napa,2024,3,26.1
+Iprodione,Napa,2025,2,20.6
+Iprodione,Nevada,2020,1,2.0
+Iprodione,Nevada,2021,3,36.4
+Iprodione,Nevada,2022,2,28.5
+Iprodione,Nevada,2023,2,10.3
+Iprodione,Nevada,2024,5,46.8
+Iprodione,Nevada,2025,2,10.3
+Iprodione,Orange,2020,136,1106
+Iprodione,Orange,2021,91,1128
+Iprodione,Orange,2022,90,1141
+Iprodione,Orange,2023,105,1093
+Iprodione,Orange,2024,129,1071
+Iprodione,Orange,2025,110,630
+Iprodione,Placer,2020,7,34.4
+Iprodione,Placer,2021,6,41.2
+Iprodione,Placer,2022,7,141
+Iprodione,Placer,2023,10,87.1
+Iprodione,Placer,2024,11,185
+Iprodione,Placer,2025,9,218
+Iprodione,Plumas,2020,1,2.0
+Iprodione,Plumas,2021,2,22.7
+Iprodione,Plumas,2022,3,33.4
+Iprodione,Plumas,2023,2,45.5
+Iprodione,Plumas,2024,1,17.0
+Iprodione,Riverside,2020,612,1056
+Iprodione,Riverside,2021,292,872
+Iprodione,Riverside,2022,268,454
+Iprodione,Riverside,2023,314,619
+Iprodione,Riverside,2024,307,745
+Iprodione,Riverside,2025,265,702
+Iprodione,Sacramento,2020,50,653
+Iprodione,Sacramento,2021,33,313
+Iprodione,Sacramento,2022,49,305
+Iprodione,Sacramento,2023,23,96.7
+Iprodione,Sacramento,2024,29,99.3
+Iprodione,Sacramento,2025,22,35.7
+Iprodione,San Benito,2020,95,1010
+Iprodione,San Benito,2021,58,549
+Iprodione,San Benito,2022,37,258
+Iprodione,San Benito,2023,31,164
+Iprodione,San Benito,2024,52,522
+Iprodione,San Benito,2025,58,286
+Iprodione,San Bernardino,2020,10,81.0
+Iprodione,San Bernardino,2021,5,50.7
+Iprodione,San Bernardino,2022,10,72.0
+Iprodione,San Bernardino,2023,8,109
+Iprodione,San Bernardino,2024,9,72.4
+Iprodione,San Bernardino,2025,8,52.6
+Iprodione,San Diego,2020,1506,3342
+Iprodione,San Diego,2021,1466,3218
+Iprodione,San Diego,2022,1210,3201
+Iprodione,San Diego,2023,1186,2816
+Iprodione,San Diego,2024,1255,2785
+Iprodione,San Diego,2025,1056,3160
+Iprodione,San Francisco,2020,3,36.4
+Iprodione,San Francisco,2021,5,40.8
+Iprodione,San Francisco,2022,4,44.0
+Iprodione,San Francisco,2023,9,108
+Iprodione,San Francisco,2024,14,148
+Iprodione,San Francisco,2025,12,176
+Iprodione,San Joaquin,2020,705,10360
+Iprodione,San Joaquin,2021,512,7864
+Iprodione,San Joaquin,2022,140,2062
+Iprodione,San Joaquin,2023,114,1792
+Iprodione,San Joaquin,2024,128,1667
+Iprodione,San Joaquin,2025,172,2891
+Iprodione,San Luis Obispo,2020,271,483
+Iprodione,San Luis Obispo,2021,190,306
+Iprodione,San Luis Obispo,2022,92,201
+Iprodione,San Luis Obispo,2023,112,311
+Iprodione,San Luis Obispo,2024,173,485
+Iprodione,San Luis Obispo,2025,96,241
+Iprodione,San Mateo,2020,41,493
+Iprodione,San Mateo,2021,27,431
+Iprodione,San Mateo,2022,21,265
+Iprodione,San Mateo,2023,26,402
+Iprodione,San Mateo,2024,16,194
+Iprodione,San Mateo,2025,21,379
+Iprodione,Santa Barbara,2020,483,2550
+Iprodione,Santa Barbara,2021,312,1523
+Iprodione,Santa Barbara,2022,357,2368
+Iprodione,Santa Barbara,2023,487,2622
+Iprodione,Santa Barbara,2024,652,992
+Iprodione,Santa Barbara,2025,587,1269
+Iprodione,Santa Clara,2020,163,1512
+Iprodione,Santa Clara,2021,137,1253
+Iprodione,Santa Clara,2022,165,951
+Iprodione,Santa Clara,2023,127,427
+Iprodione,Santa Clara,2024,99,601
+Iprodione,Santa Clara,2025,92,563
+Iprodione,Santa Cruz,2020,422,935
+Iprodione,Santa Cruz,2021,436,545
+Iprodione,Santa Cruz,2022,436,575
+Iprodione,Santa Cruz,2023,549,605
+Iprodione,Santa Cruz,2024,514,370
+Iprodione,Santa Cruz,2025,392,388
+Iprodione,Shasta,2020,4,63.6
+Iprodione,Shasta,2021,3,69.4
+Iprodione,Shasta,2022,6,124
+Iprodione,Shasta,2023,3,90.5
+Iprodione,Shasta,2024,2,57.0
+Iprodione,Shasta,2025,7,102
+Iprodione,Siskiyou,2020,10,5614
+Iprodione,Siskiyou,2021,5,5580
+Iprodione,Siskiyou,2022,5,5805
+Iprodione,Siskiyou,2023,8,6086
+Iprodione,Siskiyou,2024,6,8577
+Iprodione,Siskiyou,2025,3,3342
+Iprodione,Solano,2020,22,94.2
+Iprodione,Solano,2021,24,80.1
+Iprodione,Solano,2022,25,91.2
+Iprodione,Solano,2023,15,107
+Iprodione,Solano,2024,13,59.6
+Iprodione,Solano,2025,6,82.8
+Iprodione,Sonoma,2020,21,152
+Iprodione,Sonoma,2021,27,173
+Iprodione,Sonoma,2022,24,237
+Iprodione,Sonoma,2023,24,210
+Iprodione,Sonoma,2024,10,141
+Iprodione,Sonoma,2025,21,157
+Iprodione,Stanislaus,2020,354,8165
+Iprodione,Stanislaus,2021,387,10003
+Iprodione,Stanislaus,2022,90,842
+Iprodione,Stanislaus,2023,108,2607
+Iprodione,Stanislaus,2024,147,4922
+Iprodione,Stanislaus,2025,205,7189
+Iprodione,Sutter,2020,41,36.1
+Iprodione,Sutter,2021,27,20.9
+Iprodione,Sutter,2022,19,23.4
+Iprodione,Sutter,2023,22,29.2
+Iprodione,Sutter,2024,22,54.7
+Iprodione,Sutter,2025,9,11.3
+Iprodione,Tehama,2020,10,38.7
+Iprodione,Tehama,2021,10,50.7
+Iprodione,Tehama,2022,11,114
+Iprodione,Tehama,2023,2,11.9
+Iprodione,Tehama,2024,7,127
+Iprodione,Tehama,2025,7,21.2
+Iprodione,Tulare,2020,851,5680
+Iprodione,Tulare,2021,773,5016
+Iprodione,Tulare,2022,219,1286
+Iprodione,Tulare,2023,182,1073
+Iprodione,Tulare,2024,66,644
+Iprodione,Tulare,2025,63,376
+Iprodione,Tuolumne,2024,1,5.1
+Iprodione,Tuolumne,2025,3,20.1
+Iprodione,Ventura,2020,510,2497
+Iprodione,Ventura,2021,356,1533
+Iprodione,Ventura,2022,409,2688
+Iprodione,Ventura,2023,377,2219
+Iprodione,Ventura,2024,226,1451
+Iprodione,Ventura,2025,149,1367
+Iprodione,Yolo,2021,3,8.8
+Iprodione,Yolo,2022,7,33.2
+Iprodione,Yolo,2023,5,36.4
+Iprodione,Yolo,2024,2,21.5
+Iprodione,Yolo,2025,16,272
+Iprodione,Yuba,2020,10,227
+Iprodione,Yuba,2021,4,69.0
+Iprodione,Yuba,2022,3,14.6
+Iprodione,Yuba,2023,6,180
+Iprodione,Yuba,2024,2,73.4
+Iprodione,Yuba,2025,2,69.4

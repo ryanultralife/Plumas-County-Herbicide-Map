@@ -1,0 +1,314 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Halosulfuron-methyl,Alabama,2013,31,34,12
+Halosulfuron-methyl,Alabama,2014,31,32,12
+Halosulfuron-methyl,Alabama,2015,2,444,41
+Halosulfuron-methyl,Alabama,2016,20,34,12
+Halosulfuron-methyl,Alabama,2017,10,10,0
+Halosulfuron-methyl,Alabama,2018,6,6,0
+Halosulfuron-methyl,Alabama,2019,17,27,12
+Halosulfuron-methyl,Arizona,2013,117,711,1
+Halosulfuron-methyl,Arizona,2014,1,62,3
+Halosulfuron-methyl,Arizona,2015,108,138,0
+Halosulfuron-methyl,Arizona,2016,16,311,1
+Halosulfuron-methyl,Arizona,2017,0,0,0
+Halosulfuron-methyl,Arizona,2018,4,55,9
+Halosulfuron-methyl,Arkansas,2013,15664,16342,12
+Halosulfuron-methyl,Arkansas,2014,13740,14448,3
+Halosulfuron-methyl,Arkansas,2015,14007,14070,1
+Halosulfuron-methyl,Arkansas,2016,19779,20010,0
+Halosulfuron-methyl,Arkansas,2017,14085,14152,4
+Halosulfuron-methyl,Arkansas,2018,15181,15306,8
+Halosulfuron-methyl,Arkansas,2019,15192,19901,2
+Halosulfuron-methyl,California,2013,2063,2063,0
+Halosulfuron-methyl,California,2014,1686,1686,0
+Halosulfuron-methyl,California,2015,1883,1883,0
+Halosulfuron-methyl,California,2016,2553,2553,0
+Halosulfuron-methyl,California,2017,4148,4148,0
+Halosulfuron-methyl,California,2018,7665,7665,0
+Halosulfuron-methyl,California,2019,7292,7292,0
+Halosulfuron-methyl,Colorado,2013,0,280,26
+Halosulfuron-methyl,Colorado,2014,0,892,26
+Halosulfuron-methyl,Colorado,2015,9,1853,21
+Halosulfuron-methyl,Colorado,2016,0,421,28
+Halosulfuron-methyl,Colorado,2017,0,742,26
+Halosulfuron-methyl,Colorado,2018,0,369,24
+Halosulfuron-methyl,Colorado,2019,0,7184,21
+Halosulfuron-methyl,Connecticut,2013,126,125,0
+Halosulfuron-methyl,Connecticut,2014,54,59,0
+Halosulfuron-methyl,Connecticut,2015,526,526,0
+Halosulfuron-methyl,Connecticut,2016,77,77,0
+Halosulfuron-methyl,Connecticut,2017,334,336,0
+Halosulfuron-methyl,Connecticut,2018,67,104,0
+Halosulfuron-methyl,Connecticut,2019,155,154,0
+Halosulfuron-methyl,Delaware,2013,163,175,0
+Halosulfuron-methyl,Delaware,2014,266,272,0
+Halosulfuron-methyl,Delaware,2015,215,223,0
+Halosulfuron-methyl,Delaware,2016,197,207,0
+Halosulfuron-methyl,Delaware,2017,201,201,0
+Halosulfuron-methyl,Delaware,2018,0,0,0
+Halosulfuron-methyl,Delaware,2019,2,2,0
+Halosulfuron-methyl,Florida,2013,518,564,1
+Halosulfuron-methyl,Florida,2014,761,871,0
+Halosulfuron-methyl,Florida,2015,1711,2663,0
+Halosulfuron-methyl,Florida,2016,1843,2036,0
+Halosulfuron-methyl,Florida,2017,482,653,0
+Halosulfuron-methyl,Florida,2018,409,761,18
+Halosulfuron-methyl,Florida,2019,947,1017,9
+Halosulfuron-methyl,Georgia,2013,398,1112,9
+Halosulfuron-methyl,Georgia,2014,36,56,1
+Halosulfuron-methyl,Georgia,2015,209,228,34
+Halosulfuron-methyl,Georgia,2016,1260,1306,21
+Halosulfuron-methyl,Georgia,2017,60,186,1
+Halosulfuron-methyl,Georgia,2018,166,433,5
+Halosulfuron-methyl,Georgia,2019,34,255,66
+Halosulfuron-methyl,Idaho,2015,0,22,10
+Halosulfuron-methyl,Idaho,2017,0,0,0
+Halosulfuron-methyl,Illinois,2013,2868,8571,13
+Halosulfuron-methyl,Illinois,2014,788,3008,40
+Halosulfuron-methyl,Illinois,2015,436,2974,22
+Halosulfuron-methyl,Illinois,2016,404,4380,36
+Halosulfuron-methyl,Illinois,2017,787,4787,31
+Halosulfuron-methyl,Illinois,2018,372,4355,14
+Halosulfuron-methyl,Illinois,2019,34,2310,19
+Halosulfuron-methyl,Indiana,2013,50,3655,9
+Halosulfuron-methyl,Indiana,2014,372,2752,12
+Halosulfuron-methyl,Indiana,2015,326,2108,23
+Halosulfuron-methyl,Indiana,2016,556,3825,19
+Halosulfuron-methyl,Indiana,2017,28,716,64
+Halosulfuron-methyl,Indiana,2018,76,2502,15
+Halosulfuron-methyl,Indiana,2019,26,75,51
+Halosulfuron-methyl,Iowa,2013,467,6655,33
+Halosulfuron-methyl,Iowa,2014,306,1700,33
+Halosulfuron-methyl,Iowa,2015,1032,5554,24
+Halosulfuron-methyl,Iowa,2016,7,4964,33
+Halosulfuron-methyl,Iowa,2017,321,1299,11
+Halosulfuron-methyl,Iowa,2018,1,6398,39
+Halosulfuron-methyl,Iowa,2019,22,19,0
+Halosulfuron-methyl,Kansas,2013,65,722,92
+Halosulfuron-methyl,Kansas,2014,475,6693,72
+Halosulfuron-methyl,Kansas,2015,206,2303,83
+Halosulfuron-methyl,Kansas,2016,492,2851,83
+Halosulfuron-methyl,Kansas,2017,71,3254,89
+Halosulfuron-methyl,Kansas,2018,0,2712,102
+Halosulfuron-methyl,Kansas,2019,330,4374,20
+Halosulfuron-methyl,Kentucky,2013,9,606,1
+Halosulfuron-methyl,Kentucky,2014,43,244,2
+Halosulfuron-methyl,Kentucky,2015,8,2794,6
+Halosulfuron-methyl,Kentucky,2016,398,1804,3
+Halosulfuron-methyl,Kentucky,2017,24,24,0
+Halosulfuron-methyl,Kentucky,2018,9,444,2
+Halosulfuron-methyl,Kentucky,2019,26,22,0
+Halosulfuron-methyl,Louisiana,2013,8059,8376,11
+Halosulfuron-methyl,Louisiana,2014,10212,10628,12
+Halosulfuron-methyl,Louisiana,2015,8325,8460,6
+Halosulfuron-methyl,Louisiana,2016,10797,12292,1
+Halosulfuron-methyl,Louisiana,2017,6160,6172,2
+Halosulfuron-methyl,Louisiana,2018,13508,13526,2
+Halosulfuron-methyl,Louisiana,2019,6603,12086,2
+Halosulfuron-methyl,Maine,2013,0,28,9
+Halosulfuron-methyl,Maine,2014,0,19,9
+Halosulfuron-methyl,Maine,2015,0,35,9
+Halosulfuron-methyl,Maine,2016,0,30,9
+Halosulfuron-methyl,Maine,2017,0,36,9
+Halosulfuron-methyl,Maine,2018,0,50,9
+Halosulfuron-methyl,Maine,2019,0,61,9
+Halosulfuron-methyl,Maryland,2013,126,481,0
+Halosulfuron-methyl,Maryland,2014,312,3018,0
+Halosulfuron-methyl,Maryland,2015,224,919,0
+Halosulfuron-methyl,Maryland,2016,15,228,0
+Halosulfuron-methyl,Maryland,2017,33,426,0
+Halosulfuron-methyl,Maryland,2018,4,468,0
+Halosulfuron-methyl,Maryland,2019,14,575,0
+Halosulfuron-methyl,Massachusetts,2013,146,145,0
+Halosulfuron-methyl,Massachusetts,2014,47,58,1
+Halosulfuron-methyl,Massachusetts,2015,332,332,0
+Halosulfuron-methyl,Massachusetts,2016,56,61,1
+Halosulfuron-methyl,Massachusetts,2017,217,219,0
+Halosulfuron-methyl,Massachusetts,2018,41,80,4
+Halosulfuron-methyl,Massachusetts,2019,149,148,0
+Halosulfuron-methyl,Michigan,2013,583,2213,0
+Halosulfuron-methyl,Michigan,2014,1362,2912,14
+Halosulfuron-methyl,Michigan,2015,1382,2090,14
+Halosulfuron-methyl,Michigan,2016,1373,2382,1
+Halosulfuron-methyl,Michigan,2017,860,3546,14
+Halosulfuron-methyl,Michigan,2018,988,2435,0
+Halosulfuron-methyl,Michigan,2019,201,2209,18
+Halosulfuron-methyl,Minnesota,2013,59,5176,13
+Halosulfuron-methyl,Minnesota,2014,24,2318,25
+Halosulfuron-methyl,Minnesota,2015,362,2261,14
+Halosulfuron-methyl,Minnesota,2016,61,164,24
+Halosulfuron-methyl,Minnesota,2017,105,2131,14
+Halosulfuron-methyl,Minnesota,2018,914,4832,4
+Halosulfuron-methyl,Minnesota,2019,423,3012,16
+Halosulfuron-methyl,Mississippi,2013,463,465,9
+Halosulfuron-methyl,Mississippi,2014,5510,6077,18
+Halosulfuron-methyl,Mississippi,2015,511,1857,15
+Halosulfuron-methyl,Mississippi,2016,41,689,26
+Halosulfuron-methyl,Mississippi,2017,791,887,5
+Halosulfuron-methyl,Mississippi,2018,158,1686,10
+Halosulfuron-methyl,Mississippi,2019,1946,7869,16
+Halosulfuron-methyl,Missouri,2013,831,3287,36
+Halosulfuron-methyl,Missouri,2014,1419,2372,42
+Halosulfuron-methyl,Missouri,2015,2251,3586,32
+Halosulfuron-methyl,Missouri,2016,2141,3200,23
+Halosulfuron-methyl,Missouri,2017,2932,3218,15
+Halosulfuron-methyl,Missouri,2018,876,2524,28
+Halosulfuron-methyl,Missouri,2019,1831,1880,7
+Halosulfuron-methyl,Nebraska,2013,560,3380,56
+Halosulfuron-methyl,Nebraska,2014,889,2030,50
+Halosulfuron-methyl,Nebraska,2015,942,3693,56
+Halosulfuron-methyl,Nebraska,2016,1271,3791,68
+Halosulfuron-methyl,Nebraska,2017,111,577,61
+Halosulfuron-methyl,Nebraska,2018,27,2106,61
+Halosulfuron-methyl,Nebraska,2019,1085,4092,27
+Halosulfuron-methyl,Nevada,2013,71,71,0
+Halosulfuron-methyl,Nevada,2014,0,0,0
+Halosulfuron-methyl,Nevada,2015,43,43,0
+Halosulfuron-methyl,Nevada,2016,1,1,0
+Halosulfuron-methyl,Nevada,2017,0,0,0
+Halosulfuron-methyl,Nevada,2018,7,7,0
+Halosulfuron-methyl,New Hampshire,2013,54,53,0
+Halosulfuron-methyl,New Hampshire,2014,28,27,0
+Halosulfuron-methyl,New Hampshire,2015,39,46,0
+Halosulfuron-methyl,New Hampshire,2016,33,33,0
+Halosulfuron-methyl,New Hampshire,2017,34,37,0
+Halosulfuron-methyl,New Hampshire,2018,33,45,0
+Halosulfuron-methyl,New Hampshire,2019,62,62,0
+Halosulfuron-methyl,New Jersey,2013,297,401,0
+Halosulfuron-methyl,New Jersey,2014,137,147,0
+Halosulfuron-methyl,New Jersey,2015,345,418,0
+Halosulfuron-methyl,New Jersey,2016,93,122,0
+Halosulfuron-methyl,New Jersey,2017,638,680,0
+Halosulfuron-methyl,New Jersey,2018,245,369,0
+Halosulfuron-methyl,New Jersey,2019,452,539,0
+Halosulfuron-methyl,New Mexico,2013,113,376,7
+Halosulfuron-methyl,New Mexico,2014,5,101,1
+Halosulfuron-methyl,New Mexico,2015,32,66,0
+Halosulfuron-methyl,New Mexico,2016,27,100,2
+Halosulfuron-methyl,New Mexico,2017,9,202,6
+Halosulfuron-methyl,New Mexico,2018,6,71,2
+Halosulfuron-methyl,New York,2013,2193,3831,0
+Halosulfuron-methyl,New York,2014,2374,2829,0
+Halosulfuron-methyl,New York,2015,3993,5117,6
+Halosulfuron-methyl,New York,2016,4729,5120,0
+Halosulfuron-methyl,New York,2017,3324,7528,0
+Halosulfuron-methyl,New York,2018,6348,7104,0
+Halosulfuron-methyl,New York,2019,3145,4530,0
+Halosulfuron-methyl,North Carolina,2013,202,261,0
+Halosulfuron-methyl,North Carolina,2014,310,390,0
+Halosulfuron-methyl,North Carolina,2015,55,177,25
+Halosulfuron-methyl,North Carolina,2016,297,491,24
+Halosulfuron-methyl,North Carolina,2017,195,408,22
+Halosulfuron-methyl,North Carolina,2018,106,138,1
+Halosulfuron-methyl,North Carolina,2019,115,203,19
+Halosulfuron-methyl,North Dakota,2013,1888,3792,29
+Halosulfuron-methyl,North Dakota,2014,5778,7029,22
+Halosulfuron-methyl,North Dakota,2015,5721,6378,20
+Halosulfuron-methyl,North Dakota,2016,1394,1597,20
+Halosulfuron-methyl,North Dakota,2017,208,1337,33
+Halosulfuron-methyl,North Dakota,2018,1355,2628,38
+Halosulfuron-methyl,North Dakota,2019,2124,5049,26
+Halosulfuron-methyl,Ohio,2013,49,2507,37
+Halosulfuron-methyl,Ohio,2014,31,1564,17
+Halosulfuron-methyl,Ohio,2015,33,2313,18
+Halosulfuron-methyl,Ohio,2016,37,1745,9
+Halosulfuron-methyl,Ohio,2017,74,907,20
+Halosulfuron-methyl,Ohio,2018,109,2269,4
+Halosulfuron-methyl,Ohio,2019,51,525,28
+Halosulfuron-methyl,Oklahoma,2013,77,207,36
+Halosulfuron-methyl,Oklahoma,2014,112,955,32
+Halosulfuron-methyl,Oklahoma,2015,40,241,34
+Halosulfuron-methyl,Oklahoma,2016,89,276,31
+Halosulfuron-methyl,Oklahoma,2017,6,435,38
+Halosulfuron-methyl,Oklahoma,2018,48,325,14
+Halosulfuron-methyl,Oregon,2013,45,45,0
+Halosulfuron-methyl,Oregon,2014,32,42,0
+Halosulfuron-methyl,Oregon,2015,164,1282,27
+Halosulfuron-methyl,Oregon,2016,80,83,0
+Halosulfuron-methyl,Oregon,2017,25,25,0
+Halosulfuron-methyl,Oregon,2018,43,45,2
+Halosulfuron-methyl,Oregon,2019,104,107,0
+Halosulfuron-methyl,Pennsylvania,2013,589,2992,1
+Halosulfuron-methyl,Pennsylvania,2014,514,9710,0
+Halosulfuron-methyl,Pennsylvania,2015,1211,3495,1
+Halosulfuron-methyl,Pennsylvania,2016,323,1361,0
+Halosulfuron-methyl,Pennsylvania,2017,162,3835,0
+Halosulfuron-methyl,Pennsylvania,2018,2100,7271,1
+Halosulfuron-methyl,Pennsylvania,2019,1722,5886,1
+Halosulfuron-methyl,Rhode Island,2013,11,11,0
+Halosulfuron-methyl,Rhode Island,2014,5,5,0
+Halosulfuron-methyl,Rhode Island,2015,6,7,0
+Halosulfuron-methyl,Rhode Island,2016,5,5,0
+Halosulfuron-methyl,Rhode Island,2017,5,5,0
+Halosulfuron-methyl,Rhode Island,2018,6,7,0
+Halosulfuron-methyl,Rhode Island,2019,12,11,0
+Halosulfuron-methyl,South Carolina,2013,46,154,7
+Halosulfuron-methyl,South Carolina,2014,0,15,16
+Halosulfuron-methyl,South Carolina,2015,6,43,24
+Halosulfuron-methyl,South Carolina,2016,22,127,16
+Halosulfuron-methyl,South Carolina,2017,0,21,10
+Halosulfuron-methyl,South Carolina,2018,13,13,0
+Halosulfuron-methyl,South Carolina,2019,2,21,22
+Halosulfuron-methyl,South Dakota,2013,71,1540,19
+Halosulfuron-methyl,South Dakota,2014,207,707,34
+Halosulfuron-methyl,South Dakota,2015,24,685,19
+Halosulfuron-methyl,South Dakota,2016,8,837,19
+Halosulfuron-methyl,South Dakota,2017,25,37,1
+Halosulfuron-methyl,South Dakota,2018,34,1051,19
+Halosulfuron-methyl,South Dakota,2019,151,134,0
+Halosulfuron-methyl,Tennessee,2013,7,302,42
+Halosulfuron-methyl,Tennessee,2014,12,232,5
+Halosulfuron-methyl,Tennessee,2015,10,1108,22
+Halosulfuron-methyl,Tennessee,2016,4,363,26
+Halosulfuron-methyl,Tennessee,2017,15,18,14
+Halosulfuron-methyl,Tennessee,2018,6,7,13
+Halosulfuron-methyl,Tennessee,2019,52,54,0
+Halosulfuron-methyl,Texas,2013,4773,6195,97
+Halosulfuron-methyl,Texas,2014,6255,11358,92
+Halosulfuron-methyl,Texas,2015,4389,5081,46
+Halosulfuron-methyl,Texas,2016,6070,7381,111
+Halosulfuron-methyl,Texas,2017,3033,7274,161
+Halosulfuron-methyl,Texas,2018,3480,4884,75
+Halosulfuron-methyl,Texas,2019,3301,3301,0
+Halosulfuron-methyl,Vermont,2013,267,264,0
+Halosulfuron-methyl,Vermont,2014,159,160,0
+Halosulfuron-methyl,Vermont,2015,170,170,0
+Halosulfuron-methyl,Vermont,2016,211,211,0
+Halosulfuron-methyl,Vermont,2017,231,235,0
+Halosulfuron-methyl,Vermont,2018,227,317,0
+Halosulfuron-methyl,Vermont,2019,406,400,0
+Halosulfuron-methyl,Virginia,2013,32,43,14
+Halosulfuron-methyl,Virginia,2014,22,27,0
+Halosulfuron-methyl,Virginia,2015,4,195,25
+Halosulfuron-methyl,Virginia,2016,9,17,20
+Halosulfuron-methyl,Virginia,2017,63,83,27
+Halosulfuron-methyl,Virginia,2018,17,29,33
+Halosulfuron-methyl,Virginia,2019,21,21,0
+Halosulfuron-methyl,Washington,2013,29,81,13
+Halosulfuron-methyl,Washington,2014,144,226,5
+Halosulfuron-methyl,Washington,2015,10,14,11
+Halosulfuron-methyl,Washington,2016,11,69,6
+Halosulfuron-methyl,Washington,2017,57,72,0
+Halosulfuron-methyl,Washington,2018,32,69,5
+Halosulfuron-methyl,Washington,2019,72,151,6
+Halosulfuron-methyl,West Virginia,2013,5,5,0
+Halosulfuron-methyl,West Virginia,2014,1149,1149,0
+Halosulfuron-methyl,West Virginia,2015,309,342,6
+Halosulfuron-methyl,West Virginia,2016,0,0,0
+Halosulfuron-methyl,West Virginia,2017,0,0,0
+Halosulfuron-methyl,West Virginia,2018,6,6,0
+Halosulfuron-methyl,West Virginia,2019,2,2,0
+Halosulfuron-methyl,Wisconsin,2013,1241,3475,1
+Halosulfuron-methyl,Wisconsin,2014,1069,1715,8
+Halosulfuron-methyl,Wisconsin,2015,1771,2729,1
+Halosulfuron-methyl,Wisconsin,2016,640,1669,1
+Halosulfuron-methyl,Wisconsin,2017,2186,6715,1
+Halosulfuron-methyl,Wisconsin,2018,1323,2775,1
+Halosulfuron-methyl,Wisconsin,2019,2048,5662,1
+Halosulfuron-methyl,Wyoming,2013,32,102,0
+Halosulfuron-methyl,Wyoming,2014,0,22,5
+Halosulfuron-methyl,Wyoming,2015,0,13,5
+Halosulfuron-methyl,Wyoming,2016,0,6,5
+Halosulfuron-methyl,Wyoming,2017,32,62,9
+Halosulfuron-methyl,Wyoming,2018,22,22,0
+Halosulfuron-methyl,Wyoming,2019,87,63,0

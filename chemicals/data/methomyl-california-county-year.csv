@@ -1,0 +1,175 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Methomyl,Alameda,2021,4,0.1
+Methomyl,Alameda,2022,5,0.0
+Methomyl,Alameda,2023,4,0.0
+Methomyl,Amador,2021,1,0.0
+Methomyl,Butte,2020,2,73.8
+Methomyl,Butte,2021,5,157
+Methomyl,Butte,2022,4,104
+Methomyl,Butte,2023,5,52.6
+Methomyl,Butte,2024,20,558
+Methomyl,Butte,2025,6,277
+Methomyl,Calaveras,2024,2,0.7
+Methomyl,Calaveras,2025,1,0.2
+Methomyl,Colusa,2020,75,1487
+Methomyl,Colusa,2021,62,1044
+Methomyl,Colusa,2022,22,556
+Methomyl,Colusa,2023,13,422
+Methomyl,Colusa,2024,21,454
+Methomyl,Colusa,2025,25,693
+Methomyl,Contra Costa,2020,471,4481
+Methomyl,Contra Costa,2021,314,3554
+Methomyl,Contra Costa,2022,224,1554
+Methomyl,Contra Costa,2023,195,1622
+Methomyl,Contra Costa,2024,238,2154
+Methomyl,Contra Costa,2025,191,2306
+Methomyl,Fresno,2020,2156,43494
+Methomyl,Fresno,2021,1537,34014
+Methomyl,Fresno,2022,939,20719
+Methomyl,Fresno,2023,1318,29947
+Methomyl,Fresno,2024,1219,30833
+Methomyl,Fresno,2025,1062,24415
+Methomyl,Glenn,2020,2,63.0
+Methomyl,Glenn,2021,5,201
+Methomyl,Glenn,2023,4,77.4
+Methomyl,Glenn,2024,3,41.3
+Methomyl,Glenn,2025,1,34.1
+Methomyl,Imperial,2020,1774,47862
+Methomyl,Imperial,2021,1421,37662
+Methomyl,Imperial,2022,1265,35820
+Methomyl,Imperial,2023,1192,33625
+Methomyl,Imperial,2024,1176,37488
+Methomyl,Imperial,2025,1074,30252
+Methomyl,Kern,2020,28,1060
+Methomyl,Kern,2021,46,1654
+Methomyl,Kern,2022,74,4668
+Methomyl,Kern,2023,74,1863
+Methomyl,Kern,2024,60,2792
+Methomyl,Kern,2025,55,1868
+Methomyl,Kings,2020,113,12260
+Methomyl,Kings,2021,54,4171
+Methomyl,Kings,2022,75,3500
+Methomyl,Kings,2023,82,4020
+Methomyl,Kings,2024,66,4576
+Methomyl,Kings,2025,93,5176
+Methomyl,Los Angeles,2020,2,0.0
+Methomyl,Los Angeles,2021,3,0.0
+Methomyl,Los Angeles,2022,14,0.1
+Methomyl,Los Angeles,2023,36,0.9
+Methomyl,Los Angeles,2024,30,0.6
+Methomyl,Los Angeles,2025,29,0.6
+Methomyl,Madera,2021,2,126
+Methomyl,Madera,2023,2,14.0
+Methomyl,Merced,2020,78,2238
+Methomyl,Merced,2021,60,2289
+Methomyl,Merced,2022,79,2547
+Methomyl,Merced,2023,70,2888
+Methomyl,Merced,2024,141,4752
+Methomyl,Merced,2025,209,4655
+Methomyl,Modoc,2020,1,3.1
+Methomyl,Monterey,2020,15618,117928
+Methomyl,Monterey,2021,16154,119809
+Methomyl,Monterey,2022,21044,149596
+Methomyl,Monterey,2023,13922,93153
+Methomyl,Monterey,2024,12651,88685
+Methomyl,Monterey,2025,13457,89951
+Methomyl,Orange,2020,5,0.0
+Methomyl,Orange,2021,6,0.0
+Methomyl,Orange,2022,1,0.0
+Methomyl,Orange,2023,8,0.2
+Methomyl,Orange,2024,2,0.1
+Methomyl,Orange,2025,1,0.0
+Methomyl,Placer,2020,14,41.9
+Methomyl,Riverside,2021,80,436
+Methomyl,Riverside,2023,4,0.6
+Methomyl,Riverside,2024,28,189
+Methomyl,Riverside,2025,32,384
+Methomyl,Sacramento,2020,16,160
+Methomyl,Sacramento,2021,38,195
+Methomyl,Sacramento,2022,24,43.2
+Methomyl,Sacramento,2023,6,28.8
+Methomyl,Sacramento,2024,4,19.8
+Methomyl,Sacramento,2025,1,0.0
+Methomyl,San Benito,2020,586,3325
+Methomyl,San Benito,2021,689,3408
+Methomyl,San Benito,2022,1019,5635
+Methomyl,San Benito,2023,893,5396
+Methomyl,San Benito,2024,426,2539
+Methomyl,San Benito,2025,450,3752
+Methomyl,San Bernardino,2020,3,0.1
+Methomyl,San Bernardino,2025,1,0.0
+Methomyl,San Diego,2021,11,192
+Methomyl,San Diego,2022,5,0.2
+Methomyl,San Diego,2023,14,0.7
+Methomyl,San Diego,2024,15,0.6
+Methomyl,San Diego,2025,26,0.6
+Methomyl,San Francisco,2023,2,0.0
+Methomyl,San Joaquin,2020,489,8054
+Methomyl,San Joaquin,2021,663,13127
+Methomyl,San Joaquin,2022,645,12145
+Methomyl,San Joaquin,2023,610,12876
+Methomyl,San Joaquin,2024,832,15302
+Methomyl,San Joaquin,2025,1003,17488
+Methomyl,San Luis Obispo,2020,363,1970
+Methomyl,San Luis Obispo,2021,87,590
+Methomyl,San Luis Obispo,2022,59,686
+Methomyl,San Luis Obispo,2023,78,632
+Methomyl,San Luis Obispo,2024,132,932
+Methomyl,San Luis Obispo,2025,110,849
+Methomyl,San Mateo,2025,10,77.4
+Methomyl,Santa Barbara,2020,1149,8657
+Methomyl,Santa Barbara,2021,548,4188
+Methomyl,Santa Barbara,2022,749,7305
+Methomyl,Santa Barbara,2023,545,4153
+Methomyl,Santa Barbara,2024,732,5993
+Methomyl,Santa Barbara,2025,593,5784
+Methomyl,Santa Clara,2020,118,802
+Methomyl,Santa Clara,2021,171,1098
+Methomyl,Santa Clara,2022,307,2179
+Methomyl,Santa Clara,2023,321,2140
+Methomyl,Santa Clara,2024,184,1017
+Methomyl,Santa Clara,2025,97,810
+Methomyl,Santa Cruz,2020,148,1354
+Methomyl,Santa Cruz,2021,360,2627
+Methomyl,Santa Cruz,2022,177,1237
+Methomyl,Santa Cruz,2023,105,650
+Methomyl,Santa Cruz,2024,117,916
+Methomyl,Santa Cruz,2025,92,702
+Methomyl,Shasta,2024,5,0.1
+Methomyl,Siskiyou,2023,2,49.3
+Methomyl,Siskiyou,2024,1,0.0
+Methomyl,Solano,2021,3,20.3
+Methomyl,Solano,2022,3,22.7
+Methomyl,Solano,2023,1,11.1
+Methomyl,Solano,2024,4,198
+Methomyl,Stanislaus,2020,196,526
+Methomyl,Stanislaus,2021,112,2032
+Methomyl,Stanislaus,2022,42,958
+Methomyl,Stanislaus,2023,3,86.4
+Methomyl,Stanislaus,2024,70,2372
+Methomyl,Stanislaus,2025,10,567
+Methomyl,Sutter,2020,2,99.0
+Methomyl,Sutter,2021,10,366
+Methomyl,Sutter,2024,7,545
+Methomyl,Sutter,2025,5,273
+Methomyl,Tehama,2021,2,51.3
+Methomyl,Tehama,2024,3,0.0
+Methomyl,Trinity,2024,2,0.0
+Methomyl,Tulare,2020,26,336
+Methomyl,Tulare,2021,39,762
+Methomyl,Tulare,2022,18,556
+Methomyl,Tulare,2023,39,790
+Methomyl,Tulare,2024,12,119
+Methomyl,Tulare,2025,9,124
+Methomyl,Ventura,2020,148,1507
+Methomyl,Ventura,2021,161,1174
+Methomyl,Ventura,2022,146,1264
+Methomyl,Ventura,2023,14,73.7
+Methomyl,Ventura,2024,50,736
+Methomyl,Ventura,2025,66,508
+Methomyl,Yolo,2020,35,318
+Methomyl,Yolo,2021,65,793
+Methomyl,Yolo,2022,65,853
+Methomyl,Yolo,2023,29,759
+Methomyl,Yolo,2024,18,137
+Methomyl,Yolo,2025,35,716

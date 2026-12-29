@@ -1,0 +1,346 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Bifenthrin,Alameda,2020,884,603
+Bifenthrin,Alameda,2021,966,1071
+Bifenthrin,Alameda,2022,949,755
+Bifenthrin,Alameda,2023,1039,1622
+Bifenthrin,Alpine,2020,28,1.8
+Bifenthrin,Alpine,2021,33,1.5
+Bifenthrin,Alpine,2022,43,3.5
+Bifenthrin,Alpine,2023,23,1.9
+Bifenthrin,Alpine,2024,21,3.1
+Bifenthrin,Alpine,2025,39,4.5
+Bifenthrin,Amador,2020,166,135
+Bifenthrin,Amador,2021,198,341
+Bifenthrin,Amador,2022,192,218
+Bifenthrin,Amador,2023,156,65.1
+Bifenthrin,Amador,2024,205,71.6
+Bifenthrin,Amador,2025,260,73.6
+Bifenthrin,Butte,2020,1244,7732
+Bifenthrin,Butte,2021,1311,7213
+Bifenthrin,Butte,2022,1137,6402
+Bifenthrin,Butte,2023,1097,6152
+Bifenthrin,Butte,2024,1192,6220
+Bifenthrin,Butte,2025,1439,7774
+Bifenthrin,Calaveras,2020,208,349
+Bifenthrin,Calaveras,2021,221,211
+Bifenthrin,Calaveras,2022,231,277
+Bifenthrin,Calaveras,2023,186,279
+Bifenthrin,Calaveras,2024,200,305
+Bifenthrin,Calaveras,2025,217,348
+Bifenthrin,Colusa,2020,1493,8994
+Bifenthrin,Colusa,2021,1288,9489
+Bifenthrin,Colusa,2022,1066,8438
+Bifenthrin,Colusa,2023,1362,8837
+Bifenthrin,Colusa,2024,1810,15345
+Bifenthrin,Colusa,2025,1680,13629
+Bifenthrin,Contra Costa,2020,1128,2924
+Bifenthrin,Contra Costa,2021,1082,5392
+Bifenthrin,Contra Costa,2022,1087,2597
+Bifenthrin,Contra Costa,2023,1136,2140
+Bifenthrin,Contra Costa,2024,1174,2219
+Bifenthrin,Contra Costa,2025,1289,2098
+Bifenthrin,Del Norte,2020,60,20.7
+Bifenthrin,Del Norte,2021,64,118
+Bifenthrin,Del Norte,2022,46,214
+Bifenthrin,Del Norte,2023,36,107
+Bifenthrin,Del Norte,2024,33,18.6
+Bifenthrin,Del Norte,2025,27,23.4
+Bifenthrin,El Dorado,2020,666,894
+Bifenthrin,El Dorado,2021,553,217
+Bifenthrin,El Dorado,2022,655,209
+Bifenthrin,El Dorado,2023,681,234
+Bifenthrin,El Dorado,2024,755,325
+Bifenthrin,El Dorado,2025,832,456
+Bifenthrin,Fresno,2020,5493,56175
+Bifenthrin,Fresno,2021,5591,58881
+Bifenthrin,Fresno,2022,4704,47455
+Bifenthrin,Fresno,2023,5816,59750
+Bifenthrin,Fresno,2024,6539,67887
+Bifenthrin,Fresno,2025,6947,73930
+Bifenthrin,Glenn,2020,958,8393
+Bifenthrin,Glenn,2021,899,7772
+Bifenthrin,Glenn,2022,707,4564
+Bifenthrin,Glenn,2023,1039,8906
+Bifenthrin,Glenn,2024,1177,10208
+Bifenthrin,Glenn,2025,1235,11019
+Bifenthrin,Humboldt,2020,87,139
+Bifenthrin,Humboldt,2021,90,555
+Bifenthrin,Humboldt,2022,68,1682
+Bifenthrin,Humboldt,2023,67,477
+Bifenthrin,Humboldt,2024,73,104
+Bifenthrin,Humboldt,2025,88,127
+Bifenthrin,Imperial,2020,651,1286
+Bifenthrin,Imperial,2021,641,1115
+Bifenthrin,Imperial,2022,574,1008
+Bifenthrin,Imperial,2023,519,983
+Bifenthrin,Imperial,2024,473,1225
+Bifenthrin,Imperial,2025,493,1250
+Bifenthrin,Inyo,2020,46,15.7
+Bifenthrin,Inyo,2021,41,17.1
+Bifenthrin,Inyo,2022,53,21.5
+Bifenthrin,Inyo,2023,38,441
+Bifenthrin,Inyo,2024,45,211
+Bifenthrin,Inyo,2025,34,45.3
+Bifenthrin,Kern,2020,3149,38424
+Bifenthrin,Kern,2021,3446,40347
+Bifenthrin,Kern,2022,3278,36372
+Bifenthrin,Kern,2023,3946,44266
+Bifenthrin,Kern,2024,4232,46688
+Bifenthrin,Kern,2025,5098,56547
+Bifenthrin,Kings,2020,1743,19562
+Bifenthrin,Kings,2021,1383,12283
+Bifenthrin,Kings,2022,1408,13578
+Bifenthrin,Kings,2023,1714,16089
+Bifenthrin,Kings,2024,1910,17494
+Bifenthrin,Kings,2025,1969,18991
+Bifenthrin,Lake,2020,104,137
+Bifenthrin,Lake,2021,95,124
+Bifenthrin,Lake,2022,94,84.2
+Bifenthrin,Lake,2023,109,1549
+Bifenthrin,Lake,2024,133,229
+Bifenthrin,Lake,2025,151,216
+Bifenthrin,Lassen,2020,39,2.2
+Bifenthrin,Lassen,2021,21,5.3
+Bifenthrin,Lassen,2022,7,0.1
+Bifenthrin,Lassen,2023,11,0.3
+Bifenthrin,Lassen,2024,21,3.3
+Bifenthrin,Lassen,2025,31,4.3
+Bifenthrin,Los Angeles,2020,7758,9154
+Bifenthrin,Los Angeles,2021,8061,8226
+Bifenthrin,Los Angeles,2022,8387,6124
+Bifenthrin,Los Angeles,2023,8863,30060
+Bifenthrin,Los Angeles,2024,8625,14736
+Bifenthrin,Los Angeles,2025,8927,8841
+Bifenthrin,Madera,2020,2192,18021
+Bifenthrin,Madera,2021,2264,20316
+Bifenthrin,Madera,2022,2375,21957
+Bifenthrin,Madera,2023,2481,19780
+Bifenthrin,Madera,2024,2934,26417
+Bifenthrin,Madera,2025,3282,27954
+Bifenthrin,Marin,2020,193,90.7
+Bifenthrin,Marin,2021,200,106
+Bifenthrin,Marin,2022,218,115
+Bifenthrin,Marin,2023,217,337
+Bifenthrin,Marin,2024,252,798
+Bifenthrin,Marin,2025,290,128
+Bifenthrin,Mariposa,2020,189,39.4
+Bifenthrin,Mariposa,2021,196,56.0
+Bifenthrin,Mariposa,2022,155,54.9
+Bifenthrin,Mariposa,2023,140,44.8
+Bifenthrin,Mariposa,2024,142,52.5
+Bifenthrin,Mariposa,2025,184,116
+Bifenthrin,Mendocino,2020,106,27.1
+Bifenthrin,Mendocino,2021,97,31.8
+Bifenthrin,Mendocino,2022,132,39.3
+Bifenthrin,Mendocino,2023,125,57.8
+Bifenthrin,Mendocino,2024,121,58.7
+Bifenthrin,Mendocino,2025,120,60.7
+Bifenthrin,Merced,2020,2014,12836
+Bifenthrin,Merced,2021,1935,11486
+Bifenthrin,Merced,2022,2043,13629
+Bifenthrin,Merced,2023,2188,13470
+Bifenthrin,Merced,2024,2556,17481
+Bifenthrin,Merced,2025,2909,20530
+Bifenthrin,Modoc,2020,23,34.5
+Bifenthrin,Modoc,2021,24,42.2
+Bifenthrin,Modoc,2022,8,6.1
+Bifenthrin,Modoc,2023,10,50.5
+Bifenthrin,Modoc,2024,20,54.9
+Bifenthrin,Modoc,2025,10,0.4
+Bifenthrin,Mono,2020,34,1.8
+Bifenthrin,Mono,2021,22,6.4
+Bifenthrin,Mono,2022,41,1.4
+Bifenthrin,Mono,2023,22,1.6
+Bifenthrin,Mono,2024,39,6.5
+Bifenthrin,Mono,2025,44,4.2
+Bifenthrin,Monterey,2020,3470,5017
+Bifenthrin,Monterey,2021,3614,4760
+Bifenthrin,Monterey,2022,3670,5558
+Bifenthrin,Monterey,2023,3128,4177
+Bifenthrin,Monterey,2024,3813,4628
+Bifenthrin,Monterey,2025,3181,3500
+Bifenthrin,Napa,2020,355,95.1
+Bifenthrin,Napa,2021,347,234
+Bifenthrin,Napa,2022,327,241
+Bifenthrin,Napa,2023,323,517
+Bifenthrin,Napa,2024,424,494
+Bifenthrin,Napa,2025,507,150
+Bifenthrin,Nevada,2020,187,414
+Bifenthrin,Nevada,2021,233,371
+Bifenthrin,Nevada,2022,270,221
+Bifenthrin,Nevada,2023,241,170
+Bifenthrin,Nevada,2024,263,202
+Bifenthrin,Nevada,2025,323,239
+Bifenthrin,Orange,2020,3683,2883
+Bifenthrin,Orange,2021,3774,2365
+Bifenthrin,Orange,2022,3926,4832
+Bifenthrin,Orange,2023,3967,8189
+Bifenthrin,Orange,2024,3898,6755
+Bifenthrin,Orange,2025,4264,4295
+Bifenthrin,Placer,2020,920,1616
+Bifenthrin,Placer,2021,811,1385
+Bifenthrin,Placer,2022,1062,1600
+Bifenthrin,Placer,2023,1119,1520
+Bifenthrin,Placer,2024,1219,1642
+Bifenthrin,Placer,2025,914,1694
+Bifenthrin,Plumas,2020,32,11.1
+Bifenthrin,Plumas,2021,36,13.1
+Bifenthrin,Plumas,2022,28,5.3
+Bifenthrin,Plumas,2023,24,2.4
+Bifenthrin,Plumas,2024,25,4.7
+Bifenthrin,Riverside,2020,5573,6046
+Bifenthrin,Riverside,2021,5866,4148
+Bifenthrin,Riverside,2022,5551,4566
+Bifenthrin,Riverside,2023,5817,4594
+Bifenthrin,Riverside,2024,6505,5608
+Bifenthrin,Riverside,2025,6800,6532
+Bifenthrin,Sacramento,2020,1638,14156
+Bifenthrin,Sacramento,2021,1749,7198
+Bifenthrin,Sacramento,2022,1809,21986
+Bifenthrin,Sacramento,2023,2023,6297
+Bifenthrin,Sacramento,2024,2004,3704
+Bifenthrin,Sacramento,2025,2050,4198
+Bifenthrin,San Benito,2020,386,492
+Bifenthrin,San Benito,2021,320,290
+Bifenthrin,San Benito,2022,208,190
+Bifenthrin,San Benito,2023,243,146
+Bifenthrin,San Benito,2024,344,187
+Bifenthrin,San Benito,2025,298,271
+Bifenthrin,San Bernardino,2020,3108,2338
+Bifenthrin,San Bernardino,2021,3375,2338
+Bifenthrin,San Bernardino,2022,3529,3610
+Bifenthrin,San Bernardino,2023,3798,3216
+Bifenthrin,San Bernardino,2024,3827,4448
+Bifenthrin,San Bernardino,2025,3989,2858
+Bifenthrin,San Diego,2020,4267,6126
+Bifenthrin,San Diego,2021,4553,4889
+Bifenthrin,San Diego,2022,4683,4993
+Bifenthrin,San Diego,2023,4592,5396
+Bifenthrin,San Diego,2024,4857,5403
+Bifenthrin,San Diego,2025,5248,4816
+Bifenthrin,San Francisco,2020,103,6.2
+Bifenthrin,San Francisco,2021,164,4.4
+Bifenthrin,San Francisco,2022,154,7.9
+Bifenthrin,San Francisco,2023,176,9.7
+Bifenthrin,San Francisco,2024,198,16.8
+Bifenthrin,San Francisco,2025,232,23.4
+Bifenthrin,San Joaquin,2020,2896,14968
+Bifenthrin,San Joaquin,2021,3077,145354
+Bifenthrin,San Joaquin,2022,2883,14056
+Bifenthrin,San Joaquin,2023,3156,15232
+Bifenthrin,San Joaquin,2024,3535,16828
+Bifenthrin,San Joaquin,2025,3815,19182
+Bifenthrin,San Luis Obispo,2020,1316,2049
+Bifenthrin,San Luis Obispo,2021,1384,1780
+Bifenthrin,San Luis Obispo,2022,942,1513
+Bifenthrin,San Luis Obispo,2023,899,1518
+Bifenthrin,San Luis Obispo,2024,871,1267
+Bifenthrin,San Luis Obispo,2025,972,5288
+Bifenthrin,San Mateo,2020,516,198
+Bifenthrin,San Mateo,2021,547,243
+Bifenthrin,San Mateo,2022,513,170
+Bifenthrin,San Mateo,2023,570,139
+Bifenthrin,San Mateo,2024,599,179
+Bifenthrin,San Mateo,2025,618,432
+Bifenthrin,Santa Barbara,2020,1480,3014
+Bifenthrin,Santa Barbara,2021,1522,2687
+Bifenthrin,Santa Barbara,2022,1469,2696
+Bifenthrin,Santa Barbara,2023,1435,2076
+Bifenthrin,Santa Barbara,2024,1688,2877
+Bifenthrin,Santa Barbara,2025,1823,2612
+Bifenthrin,Santa Clara,2020,1327,3311
+Bifenthrin,Santa Clara,2021,1539,1258
+Bifenthrin,Santa Clara,2022,1401,919
+Bifenthrin,Santa Clara,2023,1537,1248
+Bifenthrin,Santa Clara,2024,1553,1735
+Bifenthrin,Santa Clara,2025,1560,1418
+Bifenthrin,Santa Cruz,2020,589,527
+Bifenthrin,Santa Cruz,2021,557,457
+Bifenthrin,Santa Cruz,2022,604,605
+Bifenthrin,Santa Cruz,2023,549,427
+Bifenthrin,Santa Cruz,2024,647,608
+Bifenthrin,Santa Cruz,2025,605,542
+Bifenthrin,Shasta,2020,307,243
+Bifenthrin,Shasta,2021,290,230
+Bifenthrin,Shasta,2022,235,145
+Bifenthrin,Shasta,2023,239,134
+Bifenthrin,Shasta,2024,256,148
+Bifenthrin,Shasta,2025,260,67.0
+Bifenthrin,Sierra,2020,20,2.8
+Bifenthrin,Sierra,2021,18,3.0
+Bifenthrin,Sierra,2022,17,3.3
+Bifenthrin,Sierra,2023,16,1.9
+Bifenthrin,Sierra,2024,15,2.5
+Bifenthrin,Sierra,2025,23,5.7
+Bifenthrin,Siskiyou,2020,35,55.9
+Bifenthrin,Siskiyou,2021,36,68.5
+Bifenthrin,Siskiyou,2022,29,26.9
+Bifenthrin,Siskiyou,2023,38,57.7
+Bifenthrin,Siskiyou,2024,44,43.7
+Bifenthrin,Siskiyou,2025,29,27.6
+Bifenthrin,Solano,2020,1354,3672
+Bifenthrin,Solano,2021,1273,4594
+Bifenthrin,Solano,2022,1204,3333
+Bifenthrin,Solano,2023,1483,5114
+Bifenthrin,Solano,2024,1530,5555
+Bifenthrin,Solano,2025,1558,5422
+Bifenthrin,Sonoma,2020,351,302
+Bifenthrin,Sonoma,2021,295,496
+Bifenthrin,Sonoma,2022,303,443
+Bifenthrin,Sonoma,2023,309,3235
+Bifenthrin,Sonoma,2024,391,3942
+Bifenthrin,Sonoma,2025,430,140
+Bifenthrin,Stanislaus,2020,3585,16942
+Bifenthrin,Stanislaus,2021,3088,17513
+Bifenthrin,Stanislaus,2022,2671,29552
+Bifenthrin,Stanislaus,2023,2665,15096
+Bifenthrin,Stanislaus,2024,3075,18976
+Bifenthrin,Stanislaus,2025,2709,24212
+Bifenthrin,Sutter,2020,1090,4582
+Bifenthrin,Sutter,2021,985,3788
+Bifenthrin,Sutter,2022,1001,4930
+Bifenthrin,Sutter,2023,990,4446
+Bifenthrin,Sutter,2024,1107,4725
+Bifenthrin,Sutter,2025,1455,6645
+Bifenthrin,Tehama,2020,500,2342
+Bifenthrin,Tehama,2021,570,2964
+Bifenthrin,Tehama,2022,465,1853
+Bifenthrin,Tehama,2023,568,3166
+Bifenthrin,Tehama,2024,472,2789
+Bifenthrin,Tehama,2025,500,2198
+Bifenthrin,Trinity,2020,13,0.2
+Bifenthrin,Trinity,2021,9,0.1
+Bifenthrin,Trinity,2022,15,0.2
+Bifenthrin,Trinity,2023,11,0.2
+Bifenthrin,Trinity,2024,6,0.1
+Bifenthrin,Trinity,2025,16,0.3
+Bifenthrin,Tulare,2020,2362,16674
+Bifenthrin,Tulare,2021,2411,18931
+Bifenthrin,Tulare,2022,2476,19241
+Bifenthrin,Tulare,2023,2614,18940
+Bifenthrin,Tulare,2024,2889,20762
+Bifenthrin,Tulare,2025,3390,23688
+Bifenthrin,Tuolumne,2020,230,482
+Bifenthrin,Tuolumne,2021,220,378
+Bifenthrin,Tuolumne,2022,222,354
+Bifenthrin,Tuolumne,2023,226,362
+Bifenthrin,Tuolumne,2024,241,368
+Bifenthrin,Tuolumne,2025,225,357
+Bifenthrin,Ventura,2020,2009,2660
+Bifenthrin,Ventura,2021,2094,2430
+Bifenthrin,Ventura,2022,2347,2551
+Bifenthrin,Ventura,2023,2247,2560
+Bifenthrin,Ventura,2024,2321,2992
+Bifenthrin,Ventura,2025,2380,2646
+Bifenthrin,Yolo,2020,1601,5718
+Bifenthrin,Yolo,2021,1559,6661
+Bifenthrin,Yolo,2022,1528,6845
+Bifenthrin,Yolo,2023,1697,7859
+Bifenthrin,Yolo,2024,2040,9616
+Bifenthrin,Yolo,2025,2145,10888
+Bifenthrin,Yuba,2020,552,1411
+Bifenthrin,Yuba,2021,552,2116
+Bifenthrin,Yuba,2022,556,1659
+Bifenthrin,Yuba,2023,560,1288
+Bifenthrin,Yuba,2024,615,1107
+Bifenthrin,Yuba,2025,770,2507

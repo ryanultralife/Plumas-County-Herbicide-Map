@@ -1,0 +1,219 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Fenpropathrin,Alameda,2020,3,44.4
+Fenpropathrin,Alameda,2021,1,5.6
+Fenpropathrin,Alameda,2023,3,84.5
+Fenpropathrin,Butte,2020,4,27.1
+Fenpropathrin,Butte,2021,7,11.4
+Fenpropathrin,Butte,2022,12,25.5
+Fenpropathrin,Butte,2023,9,26.3
+Fenpropathrin,Butte,2024,15,31.5
+Fenpropathrin,Butte,2025,50,160
+Fenpropathrin,Colusa,2020,7,429
+Fenpropathrin,Colusa,2021,4,373
+Fenpropathrin,Colusa,2023,1,106
+Fenpropathrin,Colusa,2025,7,247
+Fenpropathrin,Contra Costa,2020,90,459
+Fenpropathrin,Contra Costa,2021,96,306
+Fenpropathrin,Contra Costa,2022,79,357
+Fenpropathrin,Contra Costa,2023,108,495
+Fenpropathrin,Contra Costa,2024,64,332
+Fenpropathrin,Contra Costa,2025,117,524
+Fenpropathrin,El Dorado,2021,4,8.2
+Fenpropathrin,El Dorado,2023,3,4.6
+Fenpropathrin,El Dorado,2024,2,5.3
+Fenpropathrin,El Dorado,2025,3,1.4
+Fenpropathrin,Fresno,2020,756,9785
+Fenpropathrin,Fresno,2021,735,9649
+Fenpropathrin,Fresno,2022,993,13628
+Fenpropathrin,Fresno,2023,960,14058
+Fenpropathrin,Fresno,2024,884,8473
+Fenpropathrin,Fresno,2025,1097,13014
+Fenpropathrin,Glenn,2020,32,135
+Fenpropathrin,Glenn,2021,26,147
+Fenpropathrin,Glenn,2022,15,79.9
+Fenpropathrin,Glenn,2023,23,344
+Fenpropathrin,Glenn,2024,39,576
+Fenpropathrin,Glenn,2025,135,750
+Fenpropathrin,Humboldt,2020,2,3.7
+Fenpropathrin,Humboldt,2021,2,3.4
+Fenpropathrin,Humboldt,2022,3,3.6
+Fenpropathrin,Humboldt,2023,2,2.8
+Fenpropathrin,Humboldt,2024,3,3.2
+Fenpropathrin,Humboldt,2025,3,3.7
+Fenpropathrin,Imperial,2020,178,2024
+Fenpropathrin,Imperial,2021,123,1306
+Fenpropathrin,Imperial,2022,61,864
+Fenpropathrin,Imperial,2023,123,1886
+Fenpropathrin,Imperial,2024,64,904
+Fenpropathrin,Imperial,2025,57,784
+Fenpropathrin,Kern,2020,315,5642
+Fenpropathrin,Kern,2021,319,4554
+Fenpropathrin,Kern,2022,339,4987
+Fenpropathrin,Kern,2023,334,4374
+Fenpropathrin,Kern,2024,195,2477
+Fenpropathrin,Kern,2025,201,3511
+Fenpropathrin,Kings,2020,74,619
+Fenpropathrin,Kings,2021,108,4122
+Fenpropathrin,Kings,2022,98,4586
+Fenpropathrin,Kings,2023,112,1503
+Fenpropathrin,Kings,2024,139,2306
+Fenpropathrin,Kings,2025,182,5806
+Fenpropathrin,Lake,2020,1,7.5
+Fenpropathrin,Lake,2021,1,1.6
+Fenpropathrin,Lake,2023,1,1.6
+Fenpropathrin,Lake,2025,3,21.5
+Fenpropathrin,Los Angeles,2020,62,16.2
+Fenpropathrin,Los Angeles,2021,61,15.3
+Fenpropathrin,Los Angeles,2022,75,39.2
+Fenpropathrin,Los Angeles,2023,145,40.3
+Fenpropathrin,Los Angeles,2024,122,56.0
+Fenpropathrin,Los Angeles,2025,89,21.2
+Fenpropathrin,Madera,2020,101,1546
+Fenpropathrin,Madera,2021,155,2915
+Fenpropathrin,Madera,2022,90,2147
+Fenpropathrin,Madera,2023,144,3022
+Fenpropathrin,Madera,2024,33,980
+Fenpropathrin,Madera,2025,66,2413
+Fenpropathrin,Mendocino,2020,1,7.8
+Fenpropathrin,Mendocino,2023,3,19.6
+Fenpropathrin,Mendocino,2025,1,9.8
+Fenpropathrin,Merced,2020,50,1150
+Fenpropathrin,Merced,2021,63,810
+Fenpropathrin,Merced,2022,36,361
+Fenpropathrin,Merced,2023,60,1389
+Fenpropathrin,Merced,2024,32,667
+Fenpropathrin,Merced,2025,49,570
+Fenpropathrin,Monterey,2020,237,1856
+Fenpropathrin,Monterey,2021,226,1041
+Fenpropathrin,Monterey,2022,284,2552
+Fenpropathrin,Monterey,2023,254,1412
+Fenpropathrin,Monterey,2024,287,1891
+Fenpropathrin,Monterey,2025,241,1261
+Fenpropathrin,Napa,2020,15,16.0
+Fenpropathrin,Napa,2021,18,117
+Fenpropathrin,Napa,2022,6,6.5
+Fenpropathrin,Napa,2023,3,2.4
+Fenpropathrin,Napa,2024,3,7.6
+Fenpropathrin,Napa,2025,3,2.8
+Fenpropathrin,Orange,2020,28,170
+Fenpropathrin,Orange,2021,38,256
+Fenpropathrin,Orange,2022,31,213
+Fenpropathrin,Orange,2023,32,186
+Fenpropathrin,Orange,2024,30,135
+Fenpropathrin,Orange,2025,16,55.0
+Fenpropathrin,Riverside,2020,425,2064
+Fenpropathrin,Riverside,2021,360,1594
+Fenpropathrin,Riverside,2022,393,1627
+Fenpropathrin,Riverside,2023,365,2139
+Fenpropathrin,Riverside,2024,251,1175
+Fenpropathrin,Riverside,2025,307,1119
+Fenpropathrin,Sacramento,2020,43,324
+Fenpropathrin,Sacramento,2021,51,332
+Fenpropathrin,Sacramento,2022,71,378
+Fenpropathrin,Sacramento,2023,77,368
+Fenpropathrin,Sacramento,2024,116,691
+Fenpropathrin,Sacramento,2025,80,476
+Fenpropathrin,San Benito,2020,12,70.8
+Fenpropathrin,San Benito,2021,24,265
+Fenpropathrin,San Benito,2022,21,176
+Fenpropathrin,San Benito,2023,37,200
+Fenpropathrin,San Benito,2024,24,245
+Fenpropathrin,San Benito,2025,20,252
+Fenpropathrin,San Bernardino,2020,177,252
+Fenpropathrin,San Bernardino,2021,105,196
+Fenpropathrin,San Bernardino,2022,83,187
+Fenpropathrin,San Bernardino,2023,71,159
+Fenpropathrin,San Bernardino,2024,119,190
+Fenpropathrin,San Bernardino,2025,116,216
+Fenpropathrin,San Diego,2020,579,998
+Fenpropathrin,San Diego,2021,404,657
+Fenpropathrin,San Diego,2022,457,788
+Fenpropathrin,San Diego,2023,435,1181
+Fenpropathrin,San Diego,2024,370,953
+Fenpropathrin,San Diego,2025,396,1018
+Fenpropathrin,San Joaquin,2020,644,4756
+Fenpropathrin,San Joaquin,2021,621,3990
+Fenpropathrin,San Joaquin,2022,431,3251
+Fenpropathrin,San Joaquin,2023,539,3685
+Fenpropathrin,San Joaquin,2024,581,4389
+Fenpropathrin,San Joaquin,2025,487,3969
+Fenpropathrin,San Luis Obispo,2020,126,1210
+Fenpropathrin,San Luis Obispo,2021,116,1017
+Fenpropathrin,San Luis Obispo,2022,94,712
+Fenpropathrin,San Luis Obispo,2023,115,894
+Fenpropathrin,San Luis Obispo,2024,107,1133
+Fenpropathrin,San Luis Obispo,2025,116,1256
+Fenpropathrin,Santa Barbara,2020,380,2911
+Fenpropathrin,Santa Barbara,2021,259,1967
+Fenpropathrin,Santa Barbara,2022,289,2408
+Fenpropathrin,Santa Barbara,2023,215,1821
+Fenpropathrin,Santa Barbara,2024,351,2950
+Fenpropathrin,Santa Barbara,2025,367,3155
+Fenpropathrin,Santa Clara,2020,46,207
+Fenpropathrin,Santa Clara,2021,93,464
+Fenpropathrin,Santa Clara,2022,84,179
+Fenpropathrin,Santa Clara,2023,99,247
+Fenpropathrin,Santa Clara,2024,107,409
+Fenpropathrin,Santa Clara,2025,82,258
+Fenpropathrin,Santa Cruz,2020,103,461
+Fenpropathrin,Santa Cruz,2021,48,212
+Fenpropathrin,Santa Cruz,2022,99,464
+Fenpropathrin,Santa Cruz,2023,84,554
+Fenpropathrin,Santa Cruz,2024,139,807
+Fenpropathrin,Santa Cruz,2025,160,675
+Fenpropathrin,Shasta,2021,2,5.3
+Fenpropathrin,Siskiyou,2020,7,91.0
+Fenpropathrin,Siskiyou,2022,2,6.4
+Fenpropathrin,Siskiyou,2025,1,0.6
+Fenpropathrin,Solano,2020,79,43.3
+Fenpropathrin,Solano,2021,71,34.0
+Fenpropathrin,Solano,2022,64,56.0
+Fenpropathrin,Solano,2023,33,27.4
+Fenpropathrin,Solano,2024,31,14.6
+Fenpropathrin,Solano,2025,38,18.5
+Fenpropathrin,Sonoma,2021,2,2.2
+Fenpropathrin,Sonoma,2022,4,7.3
+Fenpropathrin,Sonoma,2023,3,1.3
+Fenpropathrin,Sonoma,2024,6,40.5
+Fenpropathrin,Sonoma,2025,1,0.5
+Fenpropathrin,Stanislaus,2020,206,975
+Fenpropathrin,Stanislaus,2021,130,595
+Fenpropathrin,Stanislaus,2022,160,1046
+Fenpropathrin,Stanislaus,2023,144,875
+Fenpropathrin,Stanislaus,2024,190,1496
+Fenpropathrin,Stanislaus,2025,174,4201
+Fenpropathrin,Sutter,2020,28,126
+Fenpropathrin,Sutter,2021,12,29.5
+Fenpropathrin,Sutter,2022,21,52.1
+Fenpropathrin,Sutter,2023,25,133
+Fenpropathrin,Sutter,2024,19,94.4
+Fenpropathrin,Sutter,2025,16,43.9
+Fenpropathrin,Tehama,2020,26,206
+Fenpropathrin,Tehama,2021,27,398
+Fenpropathrin,Tehama,2022,2,3.1
+Fenpropathrin,Tehama,2023,10,105
+Fenpropathrin,Tehama,2024,35,785
+Fenpropathrin,Tehama,2025,273,1170
+Fenpropathrin,Tulare,2020,1512,10959
+Fenpropathrin,Tulare,2021,1402,10039
+Fenpropathrin,Tulare,2022,1248,9014
+Fenpropathrin,Tulare,2023,1236,9755
+Fenpropathrin,Tulare,2024,779,6309
+Fenpropathrin,Tulare,2025,992,7582
+Fenpropathrin,Ventura,2020,519,3046
+Fenpropathrin,Ventura,2021,456,2545
+Fenpropathrin,Ventura,2022,364,2060
+Fenpropathrin,Ventura,2023,339,1310
+Fenpropathrin,Ventura,2024,315,2042
+Fenpropathrin,Ventura,2025,308,1358
+Fenpropathrin,Yolo,2020,22,169
+Fenpropathrin,Yolo,2021,29,178
+Fenpropathrin,Yolo,2022,27,274
+Fenpropathrin,Yolo,2023,39,362
+Fenpropathrin,Yolo,2024,13,163
+Fenpropathrin,Yolo,2025,43,95.7
+Fenpropathrin,Yuba,2020,1,7.4
+Fenpropathrin,Yuba,2021,1,6.9
+Fenpropathrin,Yuba,2023,6,15.1
+Fenpropathrin,Yuba,2024,3,5.7
+Fenpropathrin,Yuba,2025,5,1.3

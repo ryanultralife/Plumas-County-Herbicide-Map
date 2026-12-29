@@ -1,0 +1,268 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Clopyralid,Alabama,2013,73,473,10
+Clopyralid,Alabama,2014,0,1004,26
+Clopyralid,Alabama,2015,0,513,26
+Clopyralid,Alabama,2016,0,931,67
+Clopyralid,Alabama,2017,2211,12442,51
+Clopyralid,Alabama,2018,0,2598,67
+Clopyralid,Arizona,2013,25,25,0
+Clopyralid,Arizona,2017,4,4,0
+Clopyralid,Arizona,2018,128,154,9
+Clopyralid,Arkansas,2013,6,2656,46
+Clopyralid,Arkansas,2016,0,4501,51
+Clopyralid,Arkansas,2017,30,9876,46
+Clopyralid,Arkansas,2018,97,2452,32
+Clopyralid,California,2013,1826,1826,0
+Clopyralid,California,2014,1263,1263,0
+Clopyralid,California,2015,1404,1404,0
+Clopyralid,California,2016,2045,2045,0
+Clopyralid,California,2017,1929,1929,0
+Clopyralid,California,2018,2810,2810,0
+Clopyralid,Colorado,2013,5146,11589,0
+Clopyralid,Colorado,2014,18118,26644,6
+Clopyralid,Colorado,2015,28131,44736,31
+Clopyralid,Colorado,2016,20492,30940,24
+Clopyralid,Colorado,2017,19680,35810,16
+Clopyralid,Colorado,2018,11338,24515,25
+Clopyralid,Connecticut,2013,9,9,0
+Clopyralid,Connecticut,2014,5,204,0
+Clopyralid,Connecticut,2015,11,11,0
+Clopyralid,Connecticut,2016,77,91,0
+Clopyralid,Connecticut,2017,0,261,8
+Clopyralid,Connecticut,2018,247,254,0
+Clopyralid,Delaware,2013,1,1,0
+Clopyralid,Delaware,2014,23,23,0
+Clopyralid,Delaware,2015,0,0,0
+Clopyralid,Delaware,2016,22,73,1
+Clopyralid,Delaware,2017,306,3455,2
+Clopyralid,Delaware,2018,74,298,2
+Clopyralid,Georgia,2013,0,123,11
+Clopyralid,Georgia,2014,0,287,22
+Clopyralid,Georgia,2015,13,118,11
+Clopyralid,Georgia,2016,0,409,133
+Clopyralid,Georgia,2017,0,5517,133
+Clopyralid,Georgia,2018,304,2490,100
+Clopyralid,Idaho,2013,12902,19167,10
+Clopyralid,Idaho,2014,19533,30023,10
+Clopyralid,Idaho,2015,22826,29172,4
+Clopyralid,Idaho,2016,16897,34117,3
+Clopyralid,Idaho,2017,14330,32097,0
+Clopyralid,Idaho,2018,16017,24359,12
+Clopyralid,Illinois,2013,69044,81559,0
+Clopyralid,Illinois,2014,72540,75501,0
+Clopyralid,Illinois,2015,77043,80461,0
+Clopyralid,Illinois,2016,51074,52876,0
+Clopyralid,Illinois,2017,140875,143700,0
+Clopyralid,Illinois,2018,123823,134080,12
+Clopyralid,Indiana,2013,71811,76586,0
+Clopyralid,Indiana,2014,64614,71912,10
+Clopyralid,Indiana,2015,47879,65043,18
+Clopyralid,Indiana,2016,47831,54192,18
+Clopyralid,Indiana,2017,72148,79521,10
+Clopyralid,Indiana,2018,72835,77187,10
+Clopyralid,Iowa,2013,190525,201602,11
+Clopyralid,Iowa,2014,178287,178542,0
+Clopyralid,Iowa,2015,215682,217492,0
+Clopyralid,Iowa,2016,227343,240756,11
+Clopyralid,Iowa,2017,288633,288633,0
+Clopyralid,Iowa,2018,269896,276934,0
+Clopyralid,Kansas,2013,2367,36402,66
+Clopyralid,Kansas,2014,46374,103312,52
+Clopyralid,Kansas,2015,15069,53929,41
+Clopyralid,Kansas,2016,12866,78188,64
+Clopyralid,Kansas,2017,47546,99050,47
+Clopyralid,Kansas,2018,25981,40350,47
+Clopyralid,Kentucky,2013,3917,8906,105
+Clopyralid,Kentucky,2014,3440,6431,77
+Clopyralid,Kentucky,2015,1301,3838,89
+Clopyralid,Kentucky,2016,3810,6278,101
+Clopyralid,Kentucky,2017,1672,5366,101
+Clopyralid,Kentucky,2018,305,12966,85
+Clopyralid,Louisiana,2013,861,5755,30
+Clopyralid,Louisiana,2014,0,284,7
+Clopyralid,Louisiana,2016,0,3135,38
+Clopyralid,Louisiana,2017,2,4840,30
+Clopyralid,Louisiana,2018,0,1018,7
+Clopyralid,Maine,2014,0,222,16
+Clopyralid,Maine,2016,91,108,0
+Clopyralid,Maine,2017,0,318,16
+Clopyralid,Maine,2018,300,309,0
+Clopyralid,Maryland,2013,17,52,0
+Clopyralid,Maryland,2014,122,1329,0
+Clopyralid,Maryland,2015,53,111,0
+Clopyralid,Maryland,2016,459,555,9
+Clopyralid,Maryland,2017,98,6662,14
+Clopyralid,Maryland,2018,6551,6551,0
+Clopyralid,Massachusetts,2013,12,12,0
+Clopyralid,Massachusetts,2014,2,114,0
+Clopyralid,Massachusetts,2015,14,14,0
+Clopyralid,Massachusetts,2016,46,54,0
+Clopyralid,Massachusetts,2017,0,160,10
+Clopyralid,Massachusetts,2018,150,155,0
+Clopyralid,Michigan,2013,21516,21715,17
+Clopyralid,Michigan,2014,21244,29262,14
+Clopyralid,Michigan,2015,38434,46507,0
+Clopyralid,Michigan,2016,16213,21284,7
+Clopyralid,Michigan,2017,23553,25915,19
+Clopyralid,Michigan,2018,18049,21028,22
+Clopyralid,Minnesota,2013,252762,258730,3
+Clopyralid,Minnesota,2014,255765,259623,5
+Clopyralid,Minnesota,2015,265499,275091,0
+Clopyralid,Minnesota,2016,299974,307853,0
+Clopyralid,Minnesota,2017,313102,320081,0
+Clopyralid,Minnesota,2018,284354,288073,6
+Clopyralid,Mississippi,2013,0,3061,58
+Clopyralid,Mississippi,2016,622,3450,72
+Clopyralid,Mississippi,2017,3156,11744,76
+Clopyralid,Mississippi,2018,704,1357,57
+Clopyralid,Missouri,2013,19948,34374,30
+Clopyralid,Missouri,2014,14579,31105,69
+Clopyralid,Missouri,2015,9154,26541,69
+Clopyralid,Missouri,2016,35226,41894,40
+Clopyralid,Missouri,2017,23327,31616,40
+Clopyralid,Missouri,2018,37373,62290,32
+Clopyralid,Montana,2013,20437,32684,1
+Clopyralid,Montana,2014,24108,31720,10
+Clopyralid,Montana,2015,32179,109469,1
+Clopyralid,Montana,2016,33727,44835,0
+Clopyralid,Montana,2017,12536,31316,0
+Clopyralid,Montana,2018,20962,29487,1
+Clopyralid,Nebraska,2013,66431,82534,0
+Clopyralid,Nebraska,2014,52625,60749,6
+Clopyralid,Nebraska,2015,65600,100016,14
+Clopyralid,Nebraska,2016,83795,90613,14
+Clopyralid,Nebraska,2017,103290,122249,14
+Clopyralid,Nebraska,2018,192720,221023,22
+Clopyralid,Nevada,2013,299,402,0
+Clopyralid,Nevada,2014,310,498,0
+Clopyralid,Nevada,2015,481,1069,4
+Clopyralid,Nevada,2016,644,654,0
+Clopyralid,Nevada,2017,686,769,0
+Clopyralid,Nevada,2018,2571,2685,0
+Clopyralid,New Hampshire,2014,0,85,10
+Clopyralid,New Hampshire,2016,33,39,0
+Clopyralid,New Hampshire,2017,0,113,10
+Clopyralid,New Hampshire,2018,107,110,0
+Clopyralid,New Jersey,2013,310,372,0
+Clopyralid,New Jersey,2014,167,783,0
+Clopyralid,New Jersey,2015,93,92,0
+Clopyralid,New Jersey,2016,215,294,2
+Clopyralid,New Jersey,2017,1206,1365,2
+Clopyralid,New Jersey,2018,614,614,0
+Clopyralid,New Mexico,2013,483,3753,0
+Clopyralid,New Mexico,2014,8238,12195,0
+Clopyralid,New Mexico,2015,2381,4334,7
+Clopyralid,New Mexico,2016,18698,20668,0
+Clopyralid,New Mexico,2017,3853,6107,0
+Clopyralid,New Mexico,2018,2232,2270,0
+Clopyralid,New York,2013,359,714,20
+Clopyralid,New York,2014,286,6350,2
+Clopyralid,New York,2015,1108,1195,6
+Clopyralid,New York,2016,763,4550,15
+Clopyralid,New York,2017,1039,11557,18
+Clopyralid,New York,2018,8647,14814,24
+Clopyralid,North Carolina,2013,0,179,25
+Clopyralid,North Carolina,2014,0,312,28
+Clopyralid,North Carolina,2015,0,254,46
+Clopyralid,North Carolina,2016,0,1226,100
+Clopyralid,North Carolina,2017,2318,18967,89
+Clopyralid,North Carolina,2018,901,8153,88
+Clopyralid,North Dakota,2013,322848,342601,0
+Clopyralid,North Dakota,2014,360644,370288,0
+Clopyralid,North Dakota,2015,377361,398807,0
+Clopyralid,North Dakota,2016,406506,428641,0
+Clopyralid,North Dakota,2017,341886,388975,0
+Clopyralid,North Dakota,2018,438293,466292,0
+Clopyralid,Ohio,2013,36503,54211,30
+Clopyralid,Ohio,2014,37587,43895,18
+Clopyralid,Ohio,2015,44924,56394,18
+Clopyralid,Ohio,2016,69045,74130,0
+Clopyralid,Ohio,2017,39257,49713,11
+Clopyralid,Ohio,2018,22701,34717,18
+Clopyralid,Oklahoma,2013,29,13313,66
+Clopyralid,Oklahoma,2014,1963,17499,63
+Clopyralid,Oklahoma,2015,1115,10362,57
+Clopyralid,Oklahoma,2016,711,27421,72
+Clopyralid,Oklahoma,2017,0,16439,77
+Clopyralid,Oklahoma,2018,1939,13357,64
+Clopyralid,Oregon,2013,185,14473,11
+Clopyralid,Oregon,2014,2092,35631,1
+Clopyralid,Oregon,2015,294,20754,14
+Clopyralid,Oregon,2016,2057,23625,8
+Clopyralid,Oregon,2017,1159,18558,19
+Clopyralid,Oregon,2018,6340,30703,12
+Clopyralid,Pennsylvania,2013,1132,5656,22
+Clopyralid,Pennsylvania,2014,1587,13617,8
+Clopyralid,Pennsylvania,2015,218,3745,8
+Clopyralid,Pennsylvania,2016,14856,17086,1
+Clopyralid,Pennsylvania,2017,6747,15261,8
+Clopyralid,Pennsylvania,2018,7168,10521,32
+Clopyralid,Rhode Island,2014,0,10,5
+Clopyralid,Rhode Island,2016,4,4,0
+Clopyralid,Rhode Island,2017,0,12,5
+Clopyralid,Rhode Island,2018,12,12,0
+Clopyralid,South Carolina,2014,104,217,12
+Clopyralid,South Carolina,2015,7,7,0
+Clopyralid,South Carolina,2016,0,397,36
+Clopyralid,South Carolina,2017,114,6250,31
+Clopyralid,South Carolina,2018,0,2618,36
+Clopyralid,South Dakota,2013,168928,185030,0
+Clopyralid,South Dakota,2014,148277,161012,0
+Clopyralid,South Dakota,2015,186544,245452,0
+Clopyralid,South Dakota,2016,183413,218896,0
+Clopyralid,South Dakota,2017,275552,288806,0
+Clopyralid,South Dakota,2018,208980,216776,0
+Clopyralid,Tennessee,2013,0,4815,95
+Clopyralid,Tennessee,2014,0,3360,95
+Clopyralid,Tennessee,2015,0,2213,95
+Clopyralid,Tennessee,2016,1405,4637,89
+Clopyralid,Tennessee,2017,0,5627,95
+Clopyralid,Tennessee,2018,0,5879,95
+Clopyralid,Texas,2013,38994,89955,105
+Clopyralid,Texas,2014,21967,57868,68
+Clopyralid,Texas,2015,27482,70485,128
+Clopyralid,Texas,2016,60324,96901,96
+Clopyralid,Texas,2017,3145,41360,173
+Clopyralid,Texas,2018,29960,51206,95
+Clopyralid,Utah,2013,514,1173,1
+Clopyralid,Utah,2014,305,4333,9
+Clopyralid,Utah,2015,191,3176,9
+Clopyralid,Utah,2016,3029,4741,8
+Clopyralid,Utah,2017,1714,3549,7
+Clopyralid,Utah,2018,3928,9935,8
+Clopyralid,Vermont,2013,7,7,0
+Clopyralid,Vermont,2014,1,661,0
+Clopyralid,Vermont,2015,7,7,0
+Clopyralid,Vermont,2016,258,304,0
+Clopyralid,Vermont,2017,0,881,14
+Clopyralid,Vermont,2018,831,855,0
+Clopyralid,Virginia,2013,553,1078,43
+Clopyralid,Virginia,2014,0,358,25
+Clopyralid,Virginia,2015,489,708,17
+Clopyralid,Virginia,2016,0,485,96
+Clopyralid,Virginia,2017,1371,5657,80
+Clopyralid,Virginia,2018,2669,5749,72
+Clopyralid,Washington,2013,15064,21124,3
+Clopyralid,Washington,2014,26442,50950,7
+Clopyralid,Washington,2015,16006,33518,25
+Clopyralid,Washington,2016,6947,22382,17
+Clopyralid,Washington,2017,15625,42568,19
+Clopyralid,Washington,2018,36938,61402,6
+Clopyralid,West Virginia,2013,78,566,0
+Clopyralid,West Virginia,2014,535,555,0
+Clopyralid,West Virginia,2015,434,449,0
+Clopyralid,West Virginia,2016,77,77,0
+Clopyralid,West Virginia,2017,375,1508,0
+Clopyralid,West Virginia,2018,1081,1081,0
+Clopyralid,Wisconsin,2013,38065,38191,0
+Clopyralid,Wisconsin,2014,36460,37658,1
+Clopyralid,Wisconsin,2015,28864,30809,2
+Clopyralid,Wisconsin,2016,53463,54136,2
+Clopyralid,Wisconsin,2017,46733,49993,10
+Clopyralid,Wisconsin,2018,54443,54950,0
+Clopyralid,Wyoming,2013,3434,4456,0
+Clopyralid,Wyoming,2014,1592,5374,4
+Clopyralid,Wyoming,2015,4887,24511,0
+Clopyralid,Wyoming,2016,9182,9971,1
+Clopyralid,Wyoming,2017,4360,7817,0
+Clopyralid,Wyoming,2018,3452,7455,0

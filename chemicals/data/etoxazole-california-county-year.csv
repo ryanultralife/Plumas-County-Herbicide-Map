@@ -1,0 +1,259 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Etoxazole,Alameda,2020,7,102
+Etoxazole,Alameda,2021,4,26.4
+Etoxazole,Alameda,2022,4,0.1
+Etoxazole,Alameda,2023,2,1.3
+Etoxazole,Amador,2020,54,80.7
+Etoxazole,Amador,2021,71,114
+Etoxazole,Amador,2022,93,137
+Etoxazole,Amador,2023,115,166
+Etoxazole,Amador,2024,52,94.3
+Etoxazole,Amador,2025,59,116
+Etoxazole,Butte,2020,64,372
+Etoxazole,Butte,2021,31,136
+Etoxazole,Butte,2022,37,234
+Etoxazole,Butte,2023,105,428
+Etoxazole,Butte,2024,136,772
+Etoxazole,Butte,2025,212,936
+Etoxazole,Calaveras,2020,10,6.9
+Etoxazole,Calaveras,2021,14,27.3
+Etoxazole,Calaveras,2022,8,19.1
+Etoxazole,Calaveras,2023,36,39.1
+Etoxazole,Calaveras,2024,30,42.6
+Etoxazole,Calaveras,2025,10,37.5
+Etoxazole,Colusa,2020,80,747
+Etoxazole,Colusa,2021,95,1198
+Etoxazole,Colusa,2022,26,46.9
+Etoxazole,Colusa,2023,71,917
+Etoxazole,Colusa,2024,117,572
+Etoxazole,Colusa,2025,191,1472
+Etoxazole,Contra Costa,2020,17,52.5
+Etoxazole,Contra Costa,2021,33,99.2
+Etoxazole,Contra Costa,2022,87,219
+Etoxazole,Contra Costa,2023,128,319
+Etoxazole,Contra Costa,2024,153,388
+Etoxazole,Contra Costa,2025,193,490
+Etoxazole,Del Norte,2021,7,0.2
+Etoxazole,Del Norte,2022,1,0.1
+Etoxazole,Del Norte,2024,2,0.0
+Etoxazole,El Dorado,2020,6,5.8
+Etoxazole,El Dorado,2021,38,43.5
+Etoxazole,El Dorado,2022,51,69.5
+Etoxazole,El Dorado,2023,37,55.7
+Etoxazole,El Dorado,2024,54,57.6
+Etoxazole,El Dorado,2025,11,14.0
+Etoxazole,Fresno,2020,2192,16365
+Etoxazole,Fresno,2021,2495,18253
+Etoxazole,Fresno,2022,2172,15089
+Etoxazole,Fresno,2023,2269,15476
+Etoxazole,Fresno,2024,2382,16281
+Etoxazole,Fresno,2025,2257,15886
+Etoxazole,Glenn,2020,37,207
+Etoxazole,Glenn,2021,84,926
+Etoxazole,Glenn,2022,93,1004
+Etoxazole,Glenn,2023,49,391
+Etoxazole,Glenn,2024,158,2078
+Etoxazole,Glenn,2025,170,1296
+Etoxazole,Kern,2020,766,8013
+Etoxazole,Kern,2021,612,6130
+Etoxazole,Kern,2022,431,4439
+Etoxazole,Kern,2023,975,8320
+Etoxazole,Kern,2024,1103,9765
+Etoxazole,Kern,2025,1144,10428
+Etoxazole,Kings,2020,496,2340
+Etoxazole,Kings,2021,488,2346
+Etoxazole,Kings,2022,426,2179
+Etoxazole,Kings,2023,576,3553
+Etoxazole,Kings,2024,754,5279
+Etoxazole,Kings,2025,512,3034
+Etoxazole,Lake,2020,8,45.0
+Etoxazole,Lake,2021,33,99.2
+Etoxazole,Lake,2022,17,59.0
+Etoxazole,Lake,2023,29,109
+Etoxazole,Lake,2024,44,173
+Etoxazole,Lake,2025,65,227
+Etoxazole,Lassen,2020,3,9.9
+Etoxazole,Lassen,2021,7,20.0
+Etoxazole,Lassen,2023,1,2.3
+Etoxazole,Lassen,2024,5,32.2
+Etoxazole,Lassen,2025,7,25.1
+Etoxazole,Los Angeles,2020,8,0.5
+Etoxazole,Los Angeles,2021,8,0.5
+Etoxazole,Los Angeles,2022,4,0.3
+Etoxazole,Los Angeles,2023,8,0.8
+Etoxazole,Los Angeles,2024,5,0.4
+Etoxazole,Los Angeles,2025,6,0.4
+Etoxazole,Madera,2020,1197,8773
+Etoxazole,Madera,2021,1121,8014
+Etoxazole,Madera,2022,1141,8055
+Etoxazole,Madera,2023,842,6259
+Etoxazole,Madera,2024,1232,8404
+Etoxazole,Madera,2025,986,6821
+Etoxazole,Mariposa,2020,1,0.3
+Etoxazole,Mendocino,2020,10,47.5
+Etoxazole,Mendocino,2021,25,134
+Etoxazole,Mendocino,2022,43,210
+Etoxazole,Mendocino,2023,33,131
+Etoxazole,Mendocino,2024,32,94.2
+Etoxazole,Mendocino,2025,25,78.4
+Etoxazole,Merced,2020,1060,7495
+Etoxazole,Merced,2021,1295,8774
+Etoxazole,Merced,2022,1279,8940
+Etoxazole,Merced,2023,1283,8455
+Etoxazole,Merced,2024,1318,8719
+Etoxazole,Merced,2025,1347,8167
+Etoxazole,Monterey,2020,414,1256
+Etoxazole,Monterey,2021,320,1294
+Etoxazole,Monterey,2022,293,894
+Etoxazole,Monterey,2023,362,1598
+Etoxazole,Monterey,2024,430,1274
+Etoxazole,Monterey,2025,473,1588
+Etoxazole,Napa,2020,26,40.5
+Etoxazole,Napa,2021,56,99.7
+Etoxazole,Napa,2022,31,59.4
+Etoxazole,Napa,2023,67,107
+Etoxazole,Napa,2024,45,104
+Etoxazole,Napa,2025,95,209
+Etoxazole,Nevada,2020,1,8.4
+Etoxazole,Nevada,2021,4,5.7
+Etoxazole,Nevada,2023,1,23.7
+Etoxazole,Orange,2020,4,0.4
+Etoxazole,Orange,2021,8,2.2
+Etoxazole,Orange,2022,9,1.9
+Etoxazole,Orange,2023,7,0.6
+Etoxazole,Orange,2024,1,0.0
+Etoxazole,Orange,2025,7,0.6
+Etoxazole,Placer,2021,3,0.1
+Etoxazole,Placer,2022,23,12.0
+Etoxazole,Placer,2023,6,0.7
+Etoxazole,Placer,2024,19,32.5
+Etoxazole,Placer,2025,20,126
+Etoxazole,Riverside,2020,43,17.7
+Etoxazole,Riverside,2021,67,7.3
+Etoxazole,Riverside,2022,39,13.1
+Etoxazole,Riverside,2023,25,9.7
+Etoxazole,Riverside,2024,27,1.4
+Etoxazole,Riverside,2025,31,1.3
+Etoxazole,Sacramento,2020,221,939
+Etoxazole,Sacramento,2021,188,743
+Etoxazole,Sacramento,2022,219,922
+Etoxazole,Sacramento,2023,82,601
+Etoxazole,Sacramento,2024,179,643
+Etoxazole,Sacramento,2025,198,758
+Etoxazole,San Benito,2020,23,132
+Etoxazole,San Benito,2021,21,112
+Etoxazole,San Benito,2022,19,50.5
+Etoxazole,San Benito,2023,4,13.3
+Etoxazole,San Benito,2024,4,7.0
+Etoxazole,San Benito,2025,20,29.4
+Etoxazole,San Bernardino,2020,19,91.3
+Etoxazole,San Bernardino,2021,5,22.3
+Etoxazole,San Bernardino,2023,2,0.1
+Etoxazole,San Diego,2020,260,67.4
+Etoxazole,San Diego,2021,256,21.8
+Etoxazole,San Diego,2022,303,111
+Etoxazole,San Diego,2023,325,51.5
+Etoxazole,San Diego,2024,241,80.0
+Etoxazole,San Diego,2025,168,78.1
+Etoxazole,San Francisco,2021,1,0.0
+Etoxazole,San Joaquin,2020,1126,5908
+Etoxazole,San Joaquin,2021,1719,7563
+Etoxazole,San Joaquin,2022,1152,5207
+Etoxazole,San Joaquin,2023,1366,8154
+Etoxazole,San Joaquin,2024,1758,9086
+Etoxazole,San Joaquin,2025,1923,9784
+Etoxazole,San Luis Obispo,2020,75,160
+Etoxazole,San Luis Obispo,2021,57,113
+Etoxazole,San Luis Obispo,2022,37,11.5
+Etoxazole,San Luis Obispo,2023,32,6.4
+Etoxazole,San Luis Obispo,2024,38,19.9
+Etoxazole,San Luis Obispo,2025,41,95.0
+Etoxazole,San Mateo,2020,15,1.1
+Etoxazole,San Mateo,2021,13,1.2
+Etoxazole,San Mateo,2022,11,0.3
+Etoxazole,San Mateo,2023,14,1.6
+Etoxazole,San Mateo,2024,29,2.5
+Etoxazole,San Mateo,2025,27,3.2
+Etoxazole,Santa Barbara,2020,39,90.6
+Etoxazole,Santa Barbara,2021,37,111
+Etoxazole,Santa Barbara,2022,38,41.8
+Etoxazole,Santa Barbara,2023,57,180
+Etoxazole,Santa Barbara,2024,44,93.6
+Etoxazole,Santa Barbara,2025,86,102
+Etoxazole,Santa Clara,2020,10,4.7
+Etoxazole,Santa Clara,2021,7,12.1
+Etoxazole,Santa Clara,2022,41,22.4
+Etoxazole,Santa Clara,2023,41,1.3
+Etoxazole,Santa Clara,2024,42,4.5
+Etoxazole,Santa Clara,2025,28,2.0
+Etoxazole,Santa Cruz,2020,95,86.3
+Etoxazole,Santa Cruz,2021,87,94.4
+Etoxazole,Santa Cruz,2022,118,132
+Etoxazole,Santa Cruz,2023,77,72.2
+Etoxazole,Santa Cruz,2024,108,67.4
+Etoxazole,Santa Cruz,2025,118,60.1
+Etoxazole,Shasta,2020,6,10.0
+Etoxazole,Shasta,2021,8,9.4
+Etoxazole,Shasta,2022,9,21.5
+Etoxazole,Shasta,2023,2,0.0
+Etoxazole,Shasta,2024,1,0.1
+Etoxazole,Shasta,2025,17,77.4
+Etoxazole,Siskiyou,2020,21,142
+Etoxazole,Siskiyou,2021,35,265
+Etoxazole,Siskiyou,2022,40,319
+Etoxazole,Siskiyou,2023,29,151
+Etoxazole,Siskiyou,2024,22,159
+Etoxazole,Siskiyou,2025,18,84.9
+Etoxazole,Solano,2020,59,394
+Etoxazole,Solano,2021,53,192
+Etoxazole,Solano,2022,51,153
+Etoxazole,Solano,2023,38,275
+Etoxazole,Solano,2024,48,210
+Etoxazole,Solano,2025,170,866
+Etoxazole,Sonoma,2020,37,69.2
+Etoxazole,Sonoma,2021,45,141
+Etoxazole,Sonoma,2022,27,58.6
+Etoxazole,Sonoma,2023,41,156
+Etoxazole,Sonoma,2024,19,43.9
+Etoxazole,Sonoma,2025,40,64.9
+Etoxazole,Stanislaus,2020,1441,7625
+Etoxazole,Stanislaus,2021,1795,9451
+Etoxazole,Stanislaus,2022,1894,10176
+Etoxazole,Stanislaus,2023,1698,10250
+Etoxazole,Stanislaus,2024,1739,10066
+Etoxazole,Stanislaus,2025,2044,12835
+Etoxazole,Sutter,2020,32,18.6
+Etoxazole,Sutter,2021,34,69.3
+Etoxazole,Sutter,2022,50,79.8
+Etoxazole,Sutter,2023,123,394
+Etoxazole,Sutter,2024,164,547
+Etoxazole,Sutter,2025,364,1279
+Etoxazole,Tehama,2020,20,86.8
+Etoxazole,Tehama,2021,47,462
+Etoxazole,Tehama,2022,43,388
+Etoxazole,Tehama,2023,17,178
+Etoxazole,Tehama,2024,30,224
+Etoxazole,Tehama,2025,87,588
+Etoxazole,Tulare,2020,1067,4108
+Etoxazole,Tulare,2021,1032,3621
+Etoxazole,Tulare,2022,867,3951
+Etoxazole,Tulare,2023,1465,7848
+Etoxazole,Tulare,2024,1119,7283
+Etoxazole,Tulare,2025,1179,6545
+Etoxazole,Ventura,2020,52,54.4
+Etoxazole,Ventura,2021,91,112
+Etoxazole,Ventura,2022,65,121
+Etoxazole,Ventura,2023,43,119
+Etoxazole,Ventura,2024,75,247
+Etoxazole,Ventura,2025,62,208
+Etoxazole,Yolo,2020,60,315
+Etoxazole,Yolo,2021,138,1040
+Etoxazole,Yolo,2022,67,315
+Etoxazole,Yolo,2023,145,776
+Etoxazole,Yolo,2024,124,758
+Etoxazole,Yolo,2025,255,1915
+Etoxazole,Yuba,2021,9,95.3
+Etoxazole,Yuba,2022,17,137
+Etoxazole,Yuba,2023,28,242
+Etoxazole,Yuba,2024,52,471
+Etoxazole,Yuba,2025,105,785

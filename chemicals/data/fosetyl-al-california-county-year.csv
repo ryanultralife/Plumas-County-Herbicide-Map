@@ -1,0 +1,245 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Fosetyl-Al,Alameda,2020,7,226
+Fosetyl-Al,Alameda,2021,7,181
+Fosetyl-Al,Alameda,2022,8,140
+Fosetyl-Al,Alameda,2023,8,154
+Fosetyl-Al,Butte,2020,15,26.4
+Fosetyl-Al,Butte,2021,3,15.0
+Fosetyl-Al,Butte,2022,1,16.2
+Fosetyl-Al,Calaveras,2022,2,49.5
+Fosetyl-Al,Calaveras,2023,2,24.9
+Fosetyl-Al,Calaveras,2025,2,51.6
+Fosetyl-Al,Contra Costa,2020,20,663
+Fosetyl-Al,Contra Costa,2021,11,527
+Fosetyl-Al,Contra Costa,2022,14,302
+Fosetyl-Al,Contra Costa,2023,12,442
+Fosetyl-Al,Contra Costa,2024,12,313
+Fosetyl-Al,Contra Costa,2025,8,192
+Fosetyl-Al,Del Norte,2020,3,2.9
+Fosetyl-Al,Del Norte,2021,2,1.0
+Fosetyl-Al,Del Norte,2023,1,1.5
+Fosetyl-Al,Del Norte,2024,2,2.3
+Fosetyl-Al,Del Norte,2025,2,1.8
+Fosetyl-Al,El Dorado,2020,5,85.6
+Fosetyl-Al,El Dorado,2021,5,76.9
+Fosetyl-Al,El Dorado,2022,3,44.0
+Fosetyl-Al,El Dorado,2023,5,84.4
+Fosetyl-Al,El Dorado,2024,3,70.4
+Fosetyl-Al,El Dorado,2025,1,17.6
+Fosetyl-Al,Fresno,2020,38,338
+Fosetyl-Al,Fresno,2021,75,7121
+Fosetyl-Al,Fresno,2022,108,10330
+Fosetyl-Al,Fresno,2023,65,1910
+Fosetyl-Al,Fresno,2024,181,14731
+Fosetyl-Al,Fresno,2025,122,9152
+Fosetyl-Al,Imperial,2020,32,2356
+Fosetyl-Al,Imperial,2021,25,1829
+Fosetyl-Al,Imperial,2022,6,468
+Fosetyl-Al,Imperial,2023,14,836
+Fosetyl-Al,Imperial,2024,37,1610
+Fosetyl-Al,Imperial,2025,16,874
+Fosetyl-Al,Kern,2020,26,992
+Fosetyl-Al,Kern,2021,26,2704
+Fosetyl-Al,Kern,2022,14,2333
+Fosetyl-Al,Kern,2023,20,2402
+Fosetyl-Al,Kern,2024,22,1897
+Fosetyl-Al,Kern,2025,19,1274
+Fosetyl-Al,Kings,2020,3,52.8
+Fosetyl-Al,Kings,2021,4,133
+Fosetyl-Al,Kings,2022,4,94.6
+Fosetyl-Al,Kings,2023,3,33.0
+Fosetyl-Al,Kings,2024,3,33.0
+Fosetyl-Al,Kings,2025,4,54.6
+Fosetyl-Al,Lake,2022,5,106
+Fosetyl-Al,Lake,2023,3,30.8
+Fosetyl-Al,Lassen,2020,9,304
+Fosetyl-Al,Lassen,2021,6,671
+Fosetyl-Al,Lassen,2022,8,221
+Fosetyl-Al,Lassen,2023,5,119
+Fosetyl-Al,Lassen,2024,8,985
+Fosetyl-Al,Lassen,2025,13,637
+Fosetyl-Al,Los Angeles,2020,88,1480
+Fosetyl-Al,Los Angeles,2021,61,1177
+Fosetyl-Al,Los Angeles,2022,66,1038
+Fosetyl-Al,Los Angeles,2023,48,690
+Fosetyl-Al,Los Angeles,2024,78,1050
+Fosetyl-Al,Los Angeles,2025,41,461
+Fosetyl-Al,Madera,2021,5,1091
+Fosetyl-Al,Marin,2020,4,1.1
+Fosetyl-Al,Marin,2021,1,0.2
+Fosetyl-Al,Marin,2022,2,0.5
+Fosetyl-Al,Marin,2023,2,70.4
+Fosetyl-Al,Marin,2024,2,45.6
+Fosetyl-Al,Marin,2025,1,17.6
+Fosetyl-Al,Mendocino,2020,1,56.0
+Fosetyl-Al,Mendocino,2024,1,64.0
+Fosetyl-Al,Merced,2020,35,422
+Fosetyl-Al,Merced,2021,42,1126
+Fosetyl-Al,Merced,2022,22,240
+Fosetyl-Al,Merced,2023,44,1561
+Fosetyl-Al,Merced,2024,47,1312
+Fosetyl-Al,Merced,2025,44,1572
+Fosetyl-Al,Monterey,2020,5072,123518
+Fosetyl-Al,Monterey,2021,4542,103318
+Fosetyl-Al,Monterey,2022,4459,100710
+Fosetyl-Al,Monterey,2023,3624,75090
+Fosetyl-Al,Monterey,2024,4380,95890
+Fosetyl-Al,Monterey,2025,2560,73524
+Fosetyl-Al,Napa,2020,1,1.0
+Fosetyl-Al,Napa,2021,3,241
+Fosetyl-Al,Napa,2022,1,1.0
+Fosetyl-Al,Napa,2023,1,0.1
+Fosetyl-Al,Napa,2025,1,1.6
+Fosetyl-Al,Nevada,2020,2,106
+Fosetyl-Al,Nevada,2022,1,19.8
+Fosetyl-Al,Nevada,2023,1,25.2
+Fosetyl-Al,Nevada,2024,3,66.0
+Fosetyl-Al,Orange,2020,43,473
+Fosetyl-Al,Orange,2021,57,624
+Fosetyl-Al,Orange,2022,52,873
+Fosetyl-Al,Orange,2023,52,43081
+Fosetyl-Al,Orange,2024,66,904
+Fosetyl-Al,Orange,2025,52,852
+Fosetyl-Al,Placer,2020,8,98.0
+Fosetyl-Al,Placer,2021,5,49.0
+Fosetyl-Al,Placer,2022,12,262
+Fosetyl-Al,Placer,2023,9,132
+Fosetyl-Al,Placer,2024,4,59.7
+Fosetyl-Al,Placer,2025,1,2.2
+Fosetyl-Al,Riverside,2020,155,1443
+Fosetyl-Al,Riverside,2021,181,830
+Fosetyl-Al,Riverside,2022,123,831
+Fosetyl-Al,Riverside,2023,127,729
+Fosetyl-Al,Riverside,2024,140,675
+Fosetyl-Al,Riverside,2025,178,549
+Fosetyl-Al,Sacramento,2020,18,172
+Fosetyl-Al,Sacramento,2021,15,120
+Fosetyl-Al,Sacramento,2022,14,109
+Fosetyl-Al,Sacramento,2023,11,75.7
+Fosetyl-Al,Sacramento,2024,8,66.7
+Fosetyl-Al,Sacramento,2025,12,81.2
+Fosetyl-Al,San Benito,2020,295,5820
+Fosetyl-Al,San Benito,2021,281,4718
+Fosetyl-Al,San Benito,2022,283,5069
+Fosetyl-Al,San Benito,2023,187,3747
+Fosetyl-Al,San Benito,2024,98,2224
+Fosetyl-Al,San Benito,2025,88,1462
+Fosetyl-Al,San Bernardino,2020,20,465
+Fosetyl-Al,San Bernardino,2021,12,286
+Fosetyl-Al,San Bernardino,2022,14,244
+Fosetyl-Al,San Bernardino,2023,8,175
+Fosetyl-Al,San Bernardino,2024,6,125
+Fosetyl-Al,San Bernardino,2025,10,128
+Fosetyl-Al,San Diego,2020,731,3166
+Fosetyl-Al,San Diego,2021,666,2670
+Fosetyl-Al,San Diego,2022,589,2734
+Fosetyl-Al,San Diego,2023,497,2179
+Fosetyl-Al,San Diego,2024,541,2431
+Fosetyl-Al,San Diego,2025,461,2284
+Fosetyl-Al,San Francisco,2020,1,1.6
+Fosetyl-Al,San Francisco,2021,4,35.9
+Fosetyl-Al,San Francisco,2022,11,192
+Fosetyl-Al,San Francisco,2023,11,189
+Fosetyl-Al,San Francisco,2024,15,246
+Fosetyl-Al,San Francisco,2025,15,335
+Fosetyl-Al,San Joaquin,2020,33,568
+Fosetyl-Al,San Joaquin,2021,66,529
+Fosetyl-Al,San Joaquin,2022,45,136
+Fosetyl-Al,San Joaquin,2023,65,407
+Fosetyl-Al,San Joaquin,2024,24,123
+Fosetyl-Al,San Joaquin,2025,49,114
+Fosetyl-Al,San Luis Obispo,2020,168,652
+Fosetyl-Al,San Luis Obispo,2021,100,234
+Fosetyl-Al,San Luis Obispo,2022,167,880
+Fosetyl-Al,San Luis Obispo,2023,188,2138
+Fosetyl-Al,San Luis Obispo,2024,170,2166
+Fosetyl-Al,San Luis Obispo,2025,107,1213
+Fosetyl-Al,San Mateo,2020,24,138
+Fosetyl-Al,San Mateo,2021,16,13.3
+Fosetyl-Al,San Mateo,2022,15,1.2
+Fosetyl-Al,San Mateo,2023,14,11.2
+Fosetyl-Al,San Mateo,2024,11,10.2
+Fosetyl-Al,San Mateo,2025,13,28.0
+Fosetyl-Al,Santa Barbara,2020,711,5697
+Fosetyl-Al,Santa Barbara,2021,530,2184
+Fosetyl-Al,Santa Barbara,2022,500,2398
+Fosetyl-Al,Santa Barbara,2023,530,2880
+Fosetyl-Al,Santa Barbara,2024,668,2938
+Fosetyl-Al,Santa Barbara,2025,435,2281
+Fosetyl-Al,Santa Clara,2020,167,1412
+Fosetyl-Al,Santa Clara,2021,193,1777
+Fosetyl-Al,Santa Clara,2022,149,1628
+Fosetyl-Al,Santa Clara,2023,145,1334
+Fosetyl-Al,Santa Clara,2024,159,845
+Fosetyl-Al,Santa Clara,2025,114,456
+Fosetyl-Al,Santa Cruz,2020,149,2252
+Fosetyl-Al,Santa Cruz,2021,180,5521
+Fosetyl-Al,Santa Cruz,2022,222,4923
+Fosetyl-Al,Santa Cruz,2023,101,1672
+Fosetyl-Al,Santa Cruz,2024,54,660
+Fosetyl-Al,Santa Cruz,2025,102,1660
+Fosetyl-Al,Shasta,2020,22,1013
+Fosetyl-Al,Shasta,2021,19,668
+Fosetyl-Al,Shasta,2022,19,942
+Fosetyl-Al,Shasta,2023,9,423
+Fosetyl-Al,Shasta,2024,8,458
+Fosetyl-Al,Shasta,2025,9,402
+Fosetyl-Al,Siskiyou,2020,1,48.0
+Fosetyl-Al,Siskiyou,2021,4,644
+Fosetyl-Al,Siskiyou,2022,9,895
+Fosetyl-Al,Siskiyou,2023,27,2114
+Fosetyl-Al,Siskiyou,2024,28,2128
+Fosetyl-Al,Siskiyou,2025,41,5912
+Fosetyl-Al,Solano,2020,17,150
+Fosetyl-Al,Solano,2021,26,173
+Fosetyl-Al,Solano,2022,31,175
+Fosetyl-Al,Solano,2023,19,218
+Fosetyl-Al,Solano,2024,24,205
+Fosetyl-Al,Solano,2025,23,130
+Fosetyl-Al,Sonoma,2020,7,9.3
+Fosetyl-Al,Sonoma,2021,13,38.6
+Fosetyl-Al,Sonoma,2022,10,33.6
+Fosetyl-Al,Sonoma,2023,7,29.6
+Fosetyl-Al,Sonoma,2024,8,37.3
+Fosetyl-Al,Sonoma,2025,7,22.9
+Fosetyl-Al,Stanislaus,2020,14,604
+Fosetyl-Al,Stanislaus,2021,7,16.8
+Fosetyl-Al,Stanislaus,2022,17,284
+Fosetyl-Al,Stanislaus,2023,8,321
+Fosetyl-Al,Stanislaus,2024,10,169
+Fosetyl-Al,Stanislaus,2025,8,229
+Fosetyl-Al,Sutter,2020,16,403
+Fosetyl-Al,Sutter,2021,7,63.2
+Fosetyl-Al,Sutter,2022,16,352
+Fosetyl-Al,Sutter,2023,14,339
+Fosetyl-Al,Sutter,2024,12,279
+Fosetyl-Al,Sutter,2025,11,232
+Fosetyl-Al,Tehama,2020,17,406
+Fosetyl-Al,Tehama,2021,23,488
+Fosetyl-Al,Tehama,2022,17,588
+Fosetyl-Al,Tehama,2023,24,742
+Fosetyl-Al,Tehama,2024,25,914
+Fosetyl-Al,Tehama,2025,23,672
+Fosetyl-Al,Tulare,2020,29,590
+Fosetyl-Al,Tulare,2021,10,283
+Fosetyl-Al,Tulare,2022,28,764
+Fosetyl-Al,Tulare,2023,39,1356
+Fosetyl-Al,Tulare,2024,23,625
+Fosetyl-Al,Tulare,2025,14,993
+Fosetyl-Al,Ventura,2020,179,1144
+Fosetyl-Al,Ventura,2021,131,703
+Fosetyl-Al,Ventura,2022,103,611
+Fosetyl-Al,Ventura,2023,177,992
+Fosetyl-Al,Ventura,2024,270,1877
+Fosetyl-Al,Ventura,2025,170,993
+Fosetyl-Al,Yolo,2020,5,20.3
+Fosetyl-Al,Yolo,2021,5,19.9
+Fosetyl-Al,Yolo,2022,6,135
+Fosetyl-Al,Yolo,2023,2,0.1
+Fosetyl-Al,Yolo,2024,2,0.2
+Fosetyl-Al,Yuba,2020,2,52.8
+Fosetyl-Al,Yuba,2021,5,421
+Fosetyl-Al,Yuba,2022,2,52.8
+Fosetyl-Al,Yuba,2023,1,17.6
+Fosetyl-Al,Yuba,2024,1,52.8
+Fosetyl-Al,Yuba,2025,3,59.7

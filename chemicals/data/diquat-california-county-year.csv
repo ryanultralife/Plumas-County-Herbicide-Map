@@ -1,0 +1,295 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Diquat,Alameda,2020,205,1761
+Diquat,Alameda,2021,173,951
+Diquat,Alameda,2022,164,1445
+Diquat,Alameda,2023,112,2027
+Diquat,Alpine,2022,2,18.6
+Diquat,Alpine,2023,1,5.8
+Diquat,Amador,2020,8,50.7
+Diquat,Amador,2021,12,85.7
+Diquat,Amador,2022,14,66.0
+Diquat,Amador,2023,5,21.2
+Diquat,Amador,2024,10,107
+Diquat,Amador,2025,4,21.5
+Diquat,Butte,2020,81,390
+Diquat,Butte,2021,73,669
+Diquat,Butte,2022,79,564
+Diquat,Butte,2023,86,596
+Diquat,Butte,2024,85,574
+Diquat,Butte,2025,54,379
+Diquat,Calaveras,2020,29,90.3
+Diquat,Calaveras,2021,34,100
+Diquat,Calaveras,2022,29,81.7
+Diquat,Calaveras,2023,14,57.4
+Diquat,Calaveras,2024,11,40.5
+Diquat,Calaveras,2025,6,15.3
+Diquat,Contra Costa,2020,202,3956
+Diquat,Contra Costa,2021,181,6098
+Diquat,Contra Costa,2022,140,6737
+Diquat,Contra Costa,2023,112,8375
+Diquat,Contra Costa,2024,121,11965
+Diquat,Contra Costa,2025,178,20023
+Diquat,Del Norte,2020,11,12.0
+Diquat,Del Norte,2021,21,138
+Diquat,Del Norte,2025,3,2.3
+Diquat,El Dorado,2020,63,2204
+Diquat,El Dorado,2021,83,625
+Diquat,El Dorado,2022,51,421
+Diquat,El Dorado,2023,39,358
+Diquat,El Dorado,2024,65,459
+Diquat,El Dorado,2025,61,473
+Diquat,Fresno,2020,241,5938
+Diquat,Fresno,2021,292,5780
+Diquat,Fresno,2022,260,3691
+Diquat,Fresno,2023,246,5202
+Diquat,Fresno,2024,263,4472
+Diquat,Fresno,2025,286,6622
+Diquat,Glenn,2020,2,23.3
+Diquat,Glenn,2021,6,97.0
+Diquat,Glenn,2023,1,1.9
+Diquat,Glenn,2024,2,9.6
+Diquat,Glenn,2025,1,0.8
+Diquat,Humboldt,2022,2,22.6
+Diquat,Imperial,2020,52,2250
+Diquat,Imperial,2021,44,2148
+Diquat,Imperial,2022,37,1529
+Diquat,Imperial,2023,79,3487
+Diquat,Imperial,2024,41,1547
+Diquat,Imperial,2025,53,2703
+Diquat,Kern,2020,265,12790
+Diquat,Kern,2021,207,4823
+Diquat,Kern,2022,216,6557
+Diquat,Kern,2023,226,6728
+Diquat,Kern,2024,213,7106
+Diquat,Kern,2025,159,19694
+Diquat,Kings,2020,57,1871
+Diquat,Kings,2021,56,1998
+Diquat,Kings,2022,68,1524
+Diquat,Kings,2023,52,718
+Diquat,Kings,2024,100,18222
+Diquat,Kings,2025,106,31275
+Diquat,Lake,2020,17,755
+Diquat,Lake,2021,7,420
+Diquat,Lake,2022,4,320
+Diquat,Lake,2023,9,225
+Diquat,Lake,2024,15,254
+Diquat,Lake,2025,6,209
+Diquat,Los Angeles,2020,652,5175
+Diquat,Los Angeles,2021,477,1951
+Diquat,Los Angeles,2022,452,3304
+Diquat,Los Angeles,2023,408,3581
+Diquat,Los Angeles,2024,320,2496
+Diquat,Los Angeles,2025,335,3185
+Diquat,Madera,2020,45,1488
+Diquat,Madera,2021,56,1953
+Diquat,Madera,2022,60,2402
+Diquat,Madera,2023,42,3493
+Diquat,Madera,2024,62,2859
+Diquat,Madera,2025,47,3354
+Diquat,Marin,2020,19,669
+Diquat,Marin,2021,21,162
+Diquat,Marin,2022,35,144
+Diquat,Marin,2023,21,1426
+Diquat,Marin,2024,20,1385
+Diquat,Marin,2025,21,1125
+Diquat,Mariposa,2020,3,10.6
+Diquat,Mariposa,2021,8,19.4
+Diquat,Mariposa,2022,1,0.1
+Diquat,Mariposa,2023,1,1.6
+Diquat,Mariposa,2025,4,7.5
+Diquat,Mendocino,2020,25,29.3
+Diquat,Mendocino,2021,3,2.8
+Diquat,Mendocino,2022,5,2.4
+Diquat,Mendocino,2023,7,4.2
+Diquat,Mendocino,2024,5,14.5
+Diquat,Mendocino,2025,7,44.5
+Diquat,Merced,2020,36,447
+Diquat,Merced,2021,40,207
+Diquat,Merced,2022,47,332
+Diquat,Merced,2023,39,552
+Diquat,Merced,2024,32,241
+Diquat,Merced,2025,123,3315
+Diquat,Modoc,2020,6,132
+Diquat,Modoc,2021,9,510
+Diquat,Modoc,2022,8,424
+Diquat,Modoc,2023,12,722
+Diquat,Modoc,2024,6,333
+Diquat,Modoc,2025,20,687
+Diquat,Monterey,2020,809,7677
+Diquat,Monterey,2021,589,6071
+Diquat,Monterey,2022,578,4810
+Diquat,Monterey,2023,921,8543
+Diquat,Monterey,2024,1247,12332
+Diquat,Monterey,2025,1256,10790
+Diquat,Napa,2020,34,156
+Diquat,Napa,2021,36,98.3
+Diquat,Napa,2022,28,156
+Diquat,Napa,2023,21,50.9
+Diquat,Napa,2024,32,276
+Diquat,Napa,2025,31,208
+Diquat,Nevada,2020,46,1520
+Diquat,Nevada,2021,39,1320
+Diquat,Nevada,2022,61,1516
+Diquat,Nevada,2023,61,640
+Diquat,Nevada,2024,23,1454
+Diquat,Nevada,2025,17,897
+Diquat,Orange,2020,286,2138
+Diquat,Orange,2021,238,3500
+Diquat,Orange,2022,234,1485
+Diquat,Orange,2023,254,2104
+Diquat,Orange,2024,251,2438
+Diquat,Orange,2025,259,2874
+Diquat,Placer,2020,149,1046
+Diquat,Placer,2021,155,903
+Diquat,Placer,2022,122,957
+Diquat,Placer,2023,97,813
+Diquat,Placer,2024,93,432
+Diquat,Placer,2025,162,992
+Diquat,Plumas,2020,3,50.4
+Diquat,Plumas,2021,4,28.0
+Diquat,Plumas,2022,5,35.5
+Diquat,Plumas,2023,4,18.8
+Diquat,Plumas,2024,1,1.4
+Diquat,Riverside,2020,955,13784
+Diquat,Riverside,2021,827,10906
+Diquat,Riverside,2022,767,7497
+Diquat,Riverside,2023,690,10183
+Diquat,Riverside,2024,770,10260
+Diquat,Riverside,2025,757,9802
+Diquat,Sacramento,2020,219,1376
+Diquat,Sacramento,2021,231,1946
+Diquat,Sacramento,2022,210,2160
+Diquat,Sacramento,2023,168,4832
+Diquat,Sacramento,2024,180,4387
+Diquat,Sacramento,2025,214,8530
+Diquat,San Benito,2020,22,106
+Diquat,San Benito,2021,16,53.2
+Diquat,San Benito,2022,14,72.3
+Diquat,San Benito,2023,41,488
+Diquat,San Benito,2024,65,406
+Diquat,San Benito,2025,50,360
+Diquat,San Bernardino,2020,254,3181
+Diquat,San Bernardino,2021,231,1876
+Diquat,San Bernardino,2022,227,2355
+Diquat,San Bernardino,2023,189,2735
+Diquat,San Bernardino,2024,203,2689
+Diquat,San Bernardino,2025,260,3073
+Diquat,San Diego,2020,1495,4245
+Diquat,San Diego,2021,1500,3842
+Diquat,San Diego,2022,1673,23070
+Diquat,San Diego,2023,1419,19809
+Diquat,San Diego,2024,1473,16210
+Diquat,San Diego,2025,1767,78018
+Diquat,San Francisco,2020,21,30.9
+Diquat,San Francisco,2021,12,1.2
+Diquat,San Francisco,2022,33,16.2
+Diquat,San Francisco,2023,11,3.2
+Diquat,San Francisco,2024,12,4.8
+Diquat,San Francisco,2025,11,3.4
+Diquat,San Joaquin,2020,239,3888
+Diquat,San Joaquin,2021,463,6479
+Diquat,San Joaquin,2022,636,6283
+Diquat,San Joaquin,2023,665,9842
+Diquat,San Joaquin,2024,684,8743
+Diquat,San Joaquin,2025,710,14278
+Diquat,San Luis Obispo,2020,137,1035
+Diquat,San Luis Obispo,2021,117,694
+Diquat,San Luis Obispo,2022,140,1168
+Diquat,San Luis Obispo,2023,97,1475
+Diquat,San Luis Obispo,2024,93,1303
+Diquat,San Luis Obispo,2025,98,1302
+Diquat,San Mateo,2020,112,2992
+Diquat,San Mateo,2021,104,3759
+Diquat,San Mateo,2022,83,4996
+Diquat,San Mateo,2023,60,913
+Diquat,San Mateo,2024,78,985
+Diquat,San Mateo,2025,88,644
+Diquat,Santa Barbara,2020,552,2380
+Diquat,Santa Barbara,2021,503,3107
+Diquat,Santa Barbara,2022,498,2181
+Diquat,Santa Barbara,2023,406,2286
+Diquat,Santa Barbara,2024,355,1995
+Diquat,Santa Barbara,2025,431,4435
+Diquat,Santa Clara,2020,294,1310
+Diquat,Santa Clara,2021,263,1278
+Diquat,Santa Clara,2022,259,1722
+Diquat,Santa Clara,2023,198,1561
+Diquat,Santa Clara,2024,171,1035
+Diquat,Santa Clara,2025,155,1353
+Diquat,Santa Cruz,2020,106,312
+Diquat,Santa Cruz,2021,192,381
+Diquat,Santa Cruz,2022,189,418
+Diquat,Santa Cruz,2023,166,435
+Diquat,Santa Cruz,2024,187,555
+Diquat,Santa Cruz,2025,170,446
+Diquat,Shasta,2020,31,19.1
+Diquat,Shasta,2021,33,33.8
+Diquat,Shasta,2022,45,75.5
+Diquat,Shasta,2023,18,11.9
+Diquat,Shasta,2024,9,10.5
+Diquat,Shasta,2025,21,38.1
+Diquat,Siskiyou,2020,19,81.5
+Diquat,Siskiyou,2021,8,352
+Diquat,Siskiyou,2022,36,884
+Diquat,Siskiyou,2023,107,300
+Diquat,Siskiyou,2024,76,194
+Diquat,Siskiyou,2025,111,291
+Diquat,Solano,2020,103,638
+Diquat,Solano,2021,85,530
+Diquat,Solano,2022,70,776
+Diquat,Solano,2023,69,764
+Diquat,Solano,2024,74,2653
+Diquat,Solano,2025,74,14313
+Diquat,Sonoma,2020,99,731
+Diquat,Sonoma,2021,80,654
+Diquat,Sonoma,2022,79,1121
+Diquat,Sonoma,2023,82,1017
+Diquat,Sonoma,2024,54,615
+Diquat,Sonoma,2025,59,594
+Diquat,Stanislaus,2020,117,658
+Diquat,Stanislaus,2021,84,576
+Diquat,Stanislaus,2022,81,871
+Diquat,Stanislaus,2023,91,622
+Diquat,Stanislaus,2024,54,418
+Diquat,Stanislaus,2025,3,22.3
+Diquat,Sutter,2020,7,7.6
+Diquat,Sutter,2021,19,27.6
+Diquat,Sutter,2022,6,25.3
+Diquat,Sutter,2023,5,3.1
+Diquat,Sutter,2024,11,27.8
+Diquat,Sutter,2025,11,12.0
+Diquat,Tehama,2020,50,1032
+Diquat,Tehama,2021,70,876
+Diquat,Tehama,2022,10,508
+Diquat,Tehama,2023,4,567
+Diquat,Tehama,2024,2,634
+Diquat,Tehama,2025,6,1943
+Diquat,Tulare,2020,1650,4734
+Diquat,Tulare,2021,1470,5054
+Diquat,Tulare,2022,1113,4586
+Diquat,Tulare,2023,801,8540
+Diquat,Tulare,2024,1238,7535
+Diquat,Tulare,2025,617,6617
+Diquat,Tuolumne,2020,9,10.5
+Diquat,Tuolumne,2021,7,2.2
+Diquat,Tuolumne,2022,6,27.2
+Diquat,Tuolumne,2023,3,4.8
+Diquat,Tuolumne,2024,4,1.8
+Diquat,Ventura,2020,496,2363
+Diquat,Ventura,2021,315,1657
+Diquat,Ventura,2022,456,3114
+Diquat,Ventura,2023,395,3179
+Diquat,Ventura,2024,320,3397
+Diquat,Ventura,2025,496,3753
+Diquat,Yolo,2020,62,412
+Diquat,Yolo,2021,106,684
+Diquat,Yolo,2022,43,357
+Diquat,Yolo,2023,48,343
+Diquat,Yolo,2024,52,448
+Diquat,Yolo,2025,100,4752
+Diquat,Yuba,2020,4,42.5
+Diquat,Yuba,2021,13,189
+Diquat,Yuba,2022,6,9.7
+Diquat,Yuba,2023,4,168
+Diquat,Yuba,2024,7,340
+Diquat,Yuba,2025,8,620

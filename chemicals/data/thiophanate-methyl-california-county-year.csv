@@ -1,0 +1,289 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Thiophanate-methyl,Alameda,2020,56,336
+Thiophanate-methyl,Alameda,2021,52,398
+Thiophanate-methyl,Alameda,2022,63,609
+Thiophanate-methyl,Alameda,2023,57,599
+Thiophanate-methyl,Amador,2020,2,5.9
+Thiophanate-methyl,Amador,2021,2,0.6
+Thiophanate-methyl,Amador,2022,2,2.4
+Thiophanate-methyl,Amador,2023,6,138
+Thiophanate-methyl,Amador,2025,3,2.8
+Thiophanate-methyl,Butte,2020,71,2410
+Thiophanate-methyl,Butte,2021,44,646
+Thiophanate-methyl,Butte,2022,54,1762
+Thiophanate-methyl,Butte,2023,130,3977
+Thiophanate-methyl,Butte,2024,130,2463
+Thiophanate-methyl,Butte,2025,220,7012
+Thiophanate-methyl,Calaveras,2020,3,1.5
+Thiophanate-methyl,Calaveras,2021,2,8.4
+Thiophanate-methyl,Calaveras,2022,2,21.0
+Thiophanate-methyl,Calaveras,2023,5,9.0
+Thiophanate-methyl,Calaveras,2024,3,45.1
+Thiophanate-methyl,Calaveras,2025,2,44.2
+Thiophanate-methyl,Colusa,2020,232,15190
+Thiophanate-methyl,Colusa,2021,150,13389
+Thiophanate-methyl,Colusa,2022,47,1634
+Thiophanate-methyl,Colusa,2023,303,16130
+Thiophanate-methyl,Colusa,2024,240,13355
+Thiophanate-methyl,Colusa,2025,319,14602
+Thiophanate-methyl,Contra Costa,2020,125,1854
+Thiophanate-methyl,Contra Costa,2021,116,1458
+Thiophanate-methyl,Contra Costa,2022,149,1447
+Thiophanate-methyl,Contra Costa,2023,150,1260
+Thiophanate-methyl,Contra Costa,2024,165,1551
+Thiophanate-methyl,Contra Costa,2025,165,1483
+Thiophanate-methyl,Del Norte,2020,40,57.0
+Thiophanate-methyl,Del Norte,2021,36,67.0
+Thiophanate-methyl,Del Norte,2022,32,54.9
+Thiophanate-methyl,Del Norte,2023,36,59.1
+Thiophanate-methyl,Del Norte,2024,42,54.6
+Thiophanate-methyl,Del Norte,2025,32,32.8
+Thiophanate-methyl,El Dorado,2020,21,101
+Thiophanate-methyl,El Dorado,2021,7,23.4
+Thiophanate-methyl,El Dorado,2022,5,44.0
+Thiophanate-methyl,El Dorado,2023,8,84.2
+Thiophanate-methyl,El Dorado,2024,8,324
+Thiophanate-methyl,El Dorado,2025,7,50.6
+Thiophanate-methyl,Fresno,2020,377,12113
+Thiophanate-methyl,Fresno,2021,227,5991
+Thiophanate-methyl,Fresno,2022,259,6033
+Thiophanate-methyl,Fresno,2023,320,9671
+Thiophanate-methyl,Fresno,2024,449,11714
+Thiophanate-methyl,Fresno,2025,496,13273
+Thiophanate-methyl,Glenn,2020,71,1694
+Thiophanate-methyl,Glenn,2021,65,1724
+Thiophanate-methyl,Glenn,2022,44,2274
+Thiophanate-methyl,Glenn,2023,164,6651
+Thiophanate-methyl,Glenn,2024,170,8528
+Thiophanate-methyl,Glenn,2025,247,10645
+Thiophanate-methyl,Humboldt,2020,17,5.3
+Thiophanate-methyl,Humboldt,2021,33,7.9
+Thiophanate-methyl,Humboldt,2022,54,14.6
+Thiophanate-methyl,Humboldt,2025,1,11.6
+Thiophanate-methyl,Imperial,2020,3,20.0
+Thiophanate-methyl,Imperial,2022,14,117
+Thiophanate-methyl,Imperial,2023,22,180
+Thiophanate-methyl,Imperial,2024,26,205
+Thiophanate-methyl,Imperial,2025,1,1.0
+Thiophanate-methyl,Kern,2020,97,4023
+Thiophanate-methyl,Kern,2021,82,2741
+Thiophanate-methyl,Kern,2022,80,2289
+Thiophanate-methyl,Kern,2023,69,2490
+Thiophanate-methyl,Kern,2024,106,3086
+Thiophanate-methyl,Kern,2025,212,6880
+Thiophanate-methyl,Kings,2020,71,1322
+Thiophanate-methyl,Kings,2021,102,2943
+Thiophanate-methyl,Kings,2022,73,1029
+Thiophanate-methyl,Kings,2023,136,2315
+Thiophanate-methyl,Kings,2024,126,2913
+Thiophanate-methyl,Kings,2025,72,1568
+Thiophanate-methyl,Lake,2020,49,1556
+Thiophanate-methyl,Lake,2021,72,2584
+Thiophanate-methyl,Lake,2022,59,1703
+Thiophanate-methyl,Lake,2023,72,2075
+Thiophanate-methyl,Lake,2024,43,927
+Thiophanate-methyl,Lake,2025,49,1023
+Thiophanate-methyl,Lassen,2023,5,9.8
+Thiophanate-methyl,Lassen,2024,3,11.9
+Thiophanate-methyl,Los Angeles,2020,325,5372
+Thiophanate-methyl,Los Angeles,2021,312,5811
+Thiophanate-methyl,Los Angeles,2022,278,5928
+Thiophanate-methyl,Los Angeles,2023,288,5973
+Thiophanate-methyl,Los Angeles,2024,328,7617
+Thiophanate-methyl,Los Angeles,2025,303,7145
+Thiophanate-methyl,Madera,2020,60,4408
+Thiophanate-methyl,Madera,2021,79,5000
+Thiophanate-methyl,Madera,2022,47,3736
+Thiophanate-methyl,Madera,2023,99,4867
+Thiophanate-methyl,Madera,2024,95,4359
+Thiophanate-methyl,Madera,2025,127,5949
+Thiophanate-methyl,Marin,2020,22,27.6
+Thiophanate-methyl,Marin,2021,8,23.2
+Thiophanate-methyl,Marin,2022,7,44.4
+Thiophanate-methyl,Marin,2023,8,16.7
+Thiophanate-methyl,Marin,2024,13,116
+Thiophanate-methyl,Marin,2025,18,87.3
+Thiophanate-methyl,Mariposa,2020,3,0.8
+Thiophanate-methyl,Mariposa,2022,3,0.7
+Thiophanate-methyl,Mendocino,2020,12,152
+Thiophanate-methyl,Mendocino,2021,13,208
+Thiophanate-methyl,Mendocino,2022,5,69.8
+Thiophanate-methyl,Mendocino,2023,3,92.1
+Thiophanate-methyl,Merced,2020,239,11991
+Thiophanate-methyl,Merced,2021,145,5293
+Thiophanate-methyl,Merced,2022,110,2965
+Thiophanate-methyl,Merced,2023,288,37243
+Thiophanate-methyl,Merced,2024,308,15688
+Thiophanate-methyl,Merced,2025,262,13830
+Thiophanate-methyl,Monterey,2020,1959,14628
+Thiophanate-methyl,Monterey,2021,1505,13000
+Thiophanate-methyl,Monterey,2022,1183,11554
+Thiophanate-methyl,Monterey,2023,815,9664
+Thiophanate-methyl,Monterey,2024,914,10507
+Thiophanate-methyl,Monterey,2025,1096,12536
+Thiophanate-methyl,Napa,2020,364,1525
+Thiophanate-methyl,Napa,2021,194,1360
+Thiophanate-methyl,Napa,2022,126,1723
+Thiophanate-methyl,Napa,2023,131,1144
+Thiophanate-methyl,Napa,2024,63,609
+Thiophanate-methyl,Napa,2025,29,395
+Thiophanate-methyl,Nevada,2020,1,0.2
+Thiophanate-methyl,Nevada,2021,4,10.1
+Thiophanate-methyl,Nevada,2022,3,0.4
+Thiophanate-methyl,Nevada,2023,2,0.7
+Thiophanate-methyl,Nevada,2024,3,0.1
+Thiophanate-methyl,Nevada,2025,7,21.1
+Thiophanate-methyl,Orange,2020,290,4654
+Thiophanate-methyl,Orange,2021,290,5909
+Thiophanate-methyl,Orange,2022,311,6810
+Thiophanate-methyl,Orange,2023,364,7249
+Thiophanate-methyl,Orange,2024,440,7996
+Thiophanate-methyl,Orange,2025,396,7805
+Thiophanate-methyl,Placer,2020,33,206
+Thiophanate-methyl,Placer,2021,39,238
+Thiophanate-methyl,Placer,2022,38,349
+Thiophanate-methyl,Placer,2023,52,1275
+Thiophanate-methyl,Placer,2024,43,1108
+Thiophanate-methyl,Placer,2025,33,368
+Thiophanate-methyl,Plumas,2020,6,71.0
+Thiophanate-methyl,Plumas,2021,4,37.8
+Thiophanate-methyl,Plumas,2023,2,31.4
+Thiophanate-methyl,Plumas,2024,3,47.7
+Thiophanate-methyl,Riverside,2020,397,1315
+Thiophanate-methyl,Riverside,2021,230,939
+Thiophanate-methyl,Riverside,2022,241,1204
+Thiophanate-methyl,Riverside,2023,245,1357
+Thiophanate-methyl,Riverside,2024,296,1091
+Thiophanate-methyl,Riverside,2025,317,1505
+Thiophanate-methyl,Sacramento,2020,145,2804
+Thiophanate-methyl,Sacramento,2021,128,2140
+Thiophanate-methyl,Sacramento,2022,114,1490
+Thiophanate-methyl,Sacramento,2023,122,2431
+Thiophanate-methyl,Sacramento,2024,118,1759
+Thiophanate-methyl,Sacramento,2025,120,2066
+Thiophanate-methyl,San Benito,2020,98,669
+Thiophanate-methyl,San Benito,2021,115,988
+Thiophanate-methyl,San Benito,2022,113,867
+Thiophanate-methyl,San Benito,2023,87,1044
+Thiophanate-methyl,San Benito,2024,106,753
+Thiophanate-methyl,San Benito,2025,100,803
+Thiophanate-methyl,San Bernardino,2020,180,642
+Thiophanate-methyl,San Bernardino,2021,234,515
+Thiophanate-methyl,San Bernardino,2022,264,930
+Thiophanate-methyl,San Bernardino,2023,249,450
+Thiophanate-methyl,San Bernardino,2024,256,547
+Thiophanate-methyl,San Bernardino,2025,187,365
+Thiophanate-methyl,San Diego,2020,1738,4845
+Thiophanate-methyl,San Diego,2021,1857,5214
+Thiophanate-methyl,San Diego,2022,1886,5178
+Thiophanate-methyl,San Diego,2023,1678,4604
+Thiophanate-methyl,San Diego,2024,1642,5328
+Thiophanate-methyl,San Diego,2025,1557,5552
+Thiophanate-methyl,San Francisco,2020,9,109
+Thiophanate-methyl,San Francisco,2021,10,633
+Thiophanate-methyl,San Francisco,2022,17,596
+Thiophanate-methyl,San Francisco,2023,13,452
+Thiophanate-methyl,San Francisco,2024,26,1525
+Thiophanate-methyl,San Francisco,2025,21,1761
+Thiophanate-methyl,San Joaquin,2020,489,9688
+Thiophanate-methyl,San Joaquin,2021,467,11528
+Thiophanate-methyl,San Joaquin,2022,540,7721
+Thiophanate-methyl,San Joaquin,2023,585,11956
+Thiophanate-methyl,San Joaquin,2024,740,17939
+Thiophanate-methyl,San Joaquin,2025,682,12820
+Thiophanate-methyl,San Luis Obispo,2020,267,5479
+Thiophanate-methyl,San Luis Obispo,2021,299,5878
+Thiophanate-methyl,San Luis Obispo,2022,326,6537
+Thiophanate-methyl,San Luis Obispo,2023,372,6886
+Thiophanate-methyl,San Luis Obispo,2024,487,5785
+Thiophanate-methyl,San Luis Obispo,2025,450,6252
+Thiophanate-methyl,San Mateo,2020,67,774
+Thiophanate-methyl,San Mateo,2021,110,839
+Thiophanate-methyl,San Mateo,2022,91,387
+Thiophanate-methyl,San Mateo,2023,70,572
+Thiophanate-methyl,San Mateo,2024,67,916
+Thiophanate-methyl,San Mateo,2025,76,1383
+Thiophanate-methyl,Santa Barbara,2020,588,6231
+Thiophanate-methyl,Santa Barbara,2021,636,6263
+Thiophanate-methyl,Santa Barbara,2022,665,6509
+Thiophanate-methyl,Santa Barbara,2023,1050,7349
+Thiophanate-methyl,Santa Barbara,2024,946,7763
+Thiophanate-methyl,Santa Barbara,2025,784,8552
+Thiophanate-methyl,Santa Clara,2020,465,2929
+Thiophanate-methyl,Santa Clara,2021,374,1750
+Thiophanate-methyl,Santa Clara,2022,265,1321
+Thiophanate-methyl,Santa Clara,2023,291,1743
+Thiophanate-methyl,Santa Clara,2024,350,2883
+Thiophanate-methyl,Santa Clara,2025,190,1836
+Thiophanate-methyl,Santa Cruz,2020,445,517
+Thiophanate-methyl,Santa Cruz,2021,439,488
+Thiophanate-methyl,Santa Cruz,2022,385,500
+Thiophanate-methyl,Santa Cruz,2023,309,282
+Thiophanate-methyl,Santa Cruz,2024,338,298
+Thiophanate-methyl,Santa Cruz,2025,253,594
+Thiophanate-methyl,Shasta,2020,33,187
+Thiophanate-methyl,Shasta,2021,21,876
+Thiophanate-methyl,Shasta,2022,13,89.8
+Thiophanate-methyl,Shasta,2023,5,8.4
+Thiophanate-methyl,Shasta,2024,17,180
+Thiophanate-methyl,Shasta,2025,12,16.0
+Thiophanate-methyl,Siskiyou,2020,26,677
+Thiophanate-methyl,Siskiyou,2021,26,708
+Thiophanate-methyl,Siskiyou,2022,47,932
+Thiophanate-methyl,Siskiyou,2023,24,730
+Thiophanate-methyl,Siskiyou,2024,21,638
+Thiophanate-methyl,Siskiyou,2025,15,418
+Thiophanate-methyl,Solano,2020,172,590
+Thiophanate-methyl,Solano,2021,246,583
+Thiophanate-methyl,Solano,2022,185,764
+Thiophanate-methyl,Solano,2023,162,1810
+Thiophanate-methyl,Solano,2024,155,1938
+Thiophanate-methyl,Solano,2025,145,2268
+Thiophanate-methyl,Sonoma,2020,266,1202
+Thiophanate-methyl,Sonoma,2021,153,898
+Thiophanate-methyl,Sonoma,2022,133,643
+Thiophanate-methyl,Sonoma,2023,119,1030
+Thiophanate-methyl,Sonoma,2024,138,1793
+Thiophanate-methyl,Sonoma,2025,138,824
+Thiophanate-methyl,Stanislaus,2020,523,18856
+Thiophanate-methyl,Stanislaus,2021,679,23783
+Thiophanate-methyl,Stanislaus,2022,383,11356
+Thiophanate-methyl,Stanislaus,2023,678,26481
+Thiophanate-methyl,Stanislaus,2024,781,35501
+Thiophanate-methyl,Stanislaus,2025,588,22181
+Thiophanate-methyl,Sutter,2020,77,837
+Thiophanate-methyl,Sutter,2021,130,657
+Thiophanate-methyl,Sutter,2022,106,845
+Thiophanate-methyl,Sutter,2023,186,1406
+Thiophanate-methyl,Sutter,2024,139,796
+Thiophanate-methyl,Sutter,2025,171,1825
+Thiophanate-methyl,Tehama,2020,55,2673
+Thiophanate-methyl,Tehama,2021,40,1243
+Thiophanate-methyl,Tehama,2022,51,2270
+Thiophanate-methyl,Tehama,2023,97,4853
+Thiophanate-methyl,Tehama,2024,112,5531
+Thiophanate-methyl,Tehama,2025,209,10127
+Thiophanate-methyl,Tulare,2020,275,3718
+Thiophanate-methyl,Tulare,2021,302,6978
+Thiophanate-methyl,Tulare,2022,341,3269
+Thiophanate-methyl,Tulare,2023,358,4254
+Thiophanate-methyl,Tulare,2024,472,7387
+Thiophanate-methyl,Tulare,2025,431,7112
+Thiophanate-methyl,Ventura,2020,317,2930
+Thiophanate-methyl,Ventura,2021,294,3392
+Thiophanate-methyl,Ventura,2022,307,2199
+Thiophanate-methyl,Ventura,2023,314,1564
+Thiophanate-methyl,Ventura,2024,425,2213
+Thiophanate-methyl,Ventura,2025,453,3228
+Thiophanate-methyl,Yolo,2020,204,8742
+Thiophanate-methyl,Yolo,2021,156,5876
+Thiophanate-methyl,Yolo,2022,86,3199
+Thiophanate-methyl,Yolo,2023,195,7342
+Thiophanate-methyl,Yolo,2024,285,13148
+Thiophanate-methyl,Yolo,2025,193,10144
+Thiophanate-methyl,Yuba,2020,13,540
+Thiophanate-methyl,Yuba,2021,2,49.0
+Thiophanate-methyl,Yuba,2022,7,164
+Thiophanate-methyl,Yuba,2023,7,330
+Thiophanate-methyl,Yuba,2024,6,270
+Thiophanate-methyl,Yuba,2025,14,557

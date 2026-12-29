@@ -1,0 +1,262 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Methoxyfenozide,Alameda,2020,77,337
+Methoxyfenozide,Alameda,2021,89,296
+Methoxyfenozide,Alameda,2022,30,43.0
+Methoxyfenozide,Alameda,2023,31,48.9
+Methoxyfenozide,Amador,2020,16,107
+Methoxyfenozide,Amador,2021,10,72.8
+Methoxyfenozide,Amador,2022,5,34.7
+Methoxyfenozide,Amador,2023,1,11.9
+Methoxyfenozide,Amador,2024,2,9.1
+Methoxyfenozide,Butte,2020,785,15815
+Methoxyfenozide,Butte,2021,394,7574
+Methoxyfenozide,Butte,2022,553,9573
+Methoxyfenozide,Butte,2023,369,7335
+Methoxyfenozide,Butte,2024,396,6727
+Methoxyfenozide,Butte,2025,817,12187
+Methoxyfenozide,Calaveras,2020,1,15.8
+Methoxyfenozide,Calaveras,2021,1,15.8
+Methoxyfenozide,Calaveras,2022,5,51.1
+Methoxyfenozide,Calaveras,2023,4,18.1
+Methoxyfenozide,Calaveras,2024,6,43.5
+Methoxyfenozide,Calaveras,2025,6,63.2
+Methoxyfenozide,Colusa,2020,844,16720
+Methoxyfenozide,Colusa,2021,511,11104
+Methoxyfenozide,Colusa,2022,613,7171
+Methoxyfenozide,Colusa,2023,916,22667
+Methoxyfenozide,Colusa,2024,1358,27707
+Methoxyfenozide,Colusa,2025,1144,26878
+Methoxyfenozide,Contra Costa,2020,118,866
+Methoxyfenozide,Contra Costa,2021,126,728
+Methoxyfenozide,Contra Costa,2022,163,862
+Methoxyfenozide,Contra Costa,2023,131,582
+Methoxyfenozide,Contra Costa,2024,155,984
+Methoxyfenozide,Contra Costa,2025,154,1152
+Methoxyfenozide,El Dorado,2020,41,58.1
+Methoxyfenozide,El Dorado,2021,30,49.5
+Methoxyfenozide,El Dorado,2022,27,45.8
+Methoxyfenozide,El Dorado,2023,40,54.1
+Methoxyfenozide,El Dorado,2024,5,10.0
+Methoxyfenozide,El Dorado,2025,9,4.2
+Methoxyfenozide,Fresno,2020,6574,133813
+Methoxyfenozide,Fresno,2021,5940,115667
+Methoxyfenozide,Fresno,2022,5954,114563
+Methoxyfenozide,Fresno,2023,6765,144087
+Methoxyfenozide,Fresno,2024,7343,140683
+Methoxyfenozide,Fresno,2025,7747,146537
+Methoxyfenozide,Glenn,2020,776,17527
+Methoxyfenozide,Glenn,2021,582,13204
+Methoxyfenozide,Glenn,2022,383,8459
+Methoxyfenozide,Glenn,2023,710,15665
+Methoxyfenozide,Glenn,2024,653,15978
+Methoxyfenozide,Glenn,2025,734,18448
+Methoxyfenozide,Humboldt,2024,2,3.4
+Methoxyfenozide,Humboldt,2025,2,4.0
+Methoxyfenozide,Imperial,2020,1972,14747
+Methoxyfenozide,Imperial,2021,1697,13169
+Methoxyfenozide,Imperial,2022,1559,11738
+Methoxyfenozide,Imperial,2023,1602,12262
+Methoxyfenozide,Imperial,2024,1605,14125
+Methoxyfenozide,Imperial,2025,1179,9373
+Methoxyfenozide,Kern,2020,2069,68862
+Methoxyfenozide,Kern,2021,2393,79110
+Methoxyfenozide,Kern,2022,2210,78272
+Methoxyfenozide,Kern,2023,2470,86763
+Methoxyfenozide,Kern,2024,2292,81502
+Methoxyfenozide,Kern,2025,2557,86636
+Methoxyfenozide,Kings,2020,1305,24128
+Methoxyfenozide,Kings,2021,1266,25646
+Methoxyfenozide,Kings,2022,1025,21492
+Methoxyfenozide,Kings,2023,1409,30736
+Methoxyfenozide,Kings,2024,1368,31358
+Methoxyfenozide,Kings,2025,1425,30938
+Methoxyfenozide,Lake,2020,71,465
+Methoxyfenozide,Lake,2021,66,352
+Methoxyfenozide,Lake,2022,43,323
+Methoxyfenozide,Lake,2023,40,388
+Methoxyfenozide,Lake,2024,61,559
+Methoxyfenozide,Lake,2025,41,232
+Methoxyfenozide,Lassen,2020,5,57.8
+Methoxyfenozide,Lassen,2022,6,145
+Methoxyfenozide,Los Angeles,2020,21,5.8
+Methoxyfenozide,Los Angeles,2021,16,4.2
+Methoxyfenozide,Los Angeles,2022,5,1.5
+Methoxyfenozide,Los Angeles,2025,26,28.1
+Methoxyfenozide,Madera,2020,2503,51186
+Methoxyfenozide,Madera,2021,2519,50306
+Methoxyfenozide,Madera,2022,2368,52591
+Methoxyfenozide,Madera,2023,2826,60148
+Methoxyfenozide,Madera,2024,2830,64178
+Methoxyfenozide,Madera,2025,2537,60244
+Methoxyfenozide,Mendocino,2020,10,106
+Methoxyfenozide,Mendocino,2021,23,175
+Methoxyfenozide,Mendocino,2022,17,119
+Methoxyfenozide,Mendocino,2023,11,116
+Methoxyfenozide,Mendocino,2024,12,154
+Methoxyfenozide,Mendocino,2025,16,174
+Methoxyfenozide,Merced,2020,2072,36220
+Methoxyfenozide,Merced,2021,1939,35965
+Methoxyfenozide,Merced,2022,1943,34838
+Methoxyfenozide,Merced,2023,1746,32578
+Methoxyfenozide,Merced,2024,2369,47152
+Methoxyfenozide,Merced,2025,2458,51621
+Methoxyfenozide,Modoc,2022,2,15.8
+Methoxyfenozide,Modoc,2024,1,7.1
+Methoxyfenozide,Monterey,2020,2662,7313
+Methoxyfenozide,Monterey,2021,2495,7170
+Methoxyfenozide,Monterey,2022,1913,7163
+Methoxyfenozide,Monterey,2023,2067,5596
+Methoxyfenozide,Monterey,2024,2329,5386
+Methoxyfenozide,Monterey,2025,2591,5321
+Methoxyfenozide,Napa,2020,21,106
+Methoxyfenozide,Napa,2021,3,7.0
+Methoxyfenozide,Napa,2022,7,2.1
+Methoxyfenozide,Napa,2023,13,81.3
+Methoxyfenozide,Napa,2024,37,218
+Methoxyfenozide,Napa,2025,15,43.1
+Methoxyfenozide,Nevada,2020,2,42.5
+Methoxyfenozide,Nevada,2024,1,46.1
+Methoxyfenozide,Nevada,2025,2,92.2
+Methoxyfenozide,Orange,2020,7,23.5
+Methoxyfenozide,Orange,2021,2,11.2
+Methoxyfenozide,Orange,2022,2,1.0
+Methoxyfenozide,Orange,2023,5,26.9
+Methoxyfenozide,Orange,2024,10,42.1
+Methoxyfenozide,Orange,2025,10,19.4
+Methoxyfenozide,Placer,2020,10,92.2
+Methoxyfenozide,Placer,2021,5,1.3
+Methoxyfenozide,Placer,2022,32,240
+Methoxyfenozide,Placer,2023,6,38.1
+Methoxyfenozide,Placer,2024,10,162
+Methoxyfenozide,Placer,2025,10,175
+Methoxyfenozide,Riverside,2020,839,3789
+Methoxyfenozide,Riverside,2021,826,3390
+Methoxyfenozide,Riverside,2022,645,2712
+Methoxyfenozide,Riverside,2023,594,2057
+Methoxyfenozide,Riverside,2024,1412,5869
+Methoxyfenozide,Riverside,2025,1485,6287
+Methoxyfenozide,Sacramento,2020,441,4803
+Methoxyfenozide,Sacramento,2021,533,4838
+Methoxyfenozide,Sacramento,2022,511,4232
+Methoxyfenozide,Sacramento,2023,539,5464
+Methoxyfenozide,Sacramento,2024,477,4376
+Methoxyfenozide,Sacramento,2025,429,3826
+Methoxyfenozide,San Benito,2020,157,297
+Methoxyfenozide,San Benito,2021,112,186
+Methoxyfenozide,San Benito,2022,58,80.8
+Methoxyfenozide,San Benito,2023,107,214
+Methoxyfenozide,San Benito,2024,170,242
+Methoxyfenozide,San Benito,2025,190,299
+Methoxyfenozide,San Bernardino,2020,216,23.0
+Methoxyfenozide,San Bernardino,2021,94,11.5
+Methoxyfenozide,San Bernardino,2022,173,24.7
+Methoxyfenozide,San Bernardino,2023,96,18.6
+Methoxyfenozide,San Bernardino,2024,151,27.8
+Methoxyfenozide,San Bernardino,2025,150,151
+Methoxyfenozide,San Diego,2020,16,25.2
+Methoxyfenozide,San Diego,2021,26,27.1
+Methoxyfenozide,San Diego,2022,30,28.3
+Methoxyfenozide,San Diego,2023,25,42.1
+Methoxyfenozide,San Diego,2024,71,42.7
+Methoxyfenozide,San Diego,2025,58,51.9
+Methoxyfenozide,San Joaquin,2020,3640,36367
+Methoxyfenozide,San Joaquin,2021,4276,40259
+Methoxyfenozide,San Joaquin,2022,3838,36331
+Methoxyfenozide,San Joaquin,2023,3826,42398
+Methoxyfenozide,San Joaquin,2024,3988,42826
+Methoxyfenozide,San Joaquin,2025,3746,42809
+Methoxyfenozide,San Luis Obispo,2020,214,1128
+Methoxyfenozide,San Luis Obispo,2021,218,870
+Methoxyfenozide,San Luis Obispo,2022,245,919
+Methoxyfenozide,San Luis Obispo,2023,473,1391
+Methoxyfenozide,San Luis Obispo,2024,378,1053
+Methoxyfenozide,San Luis Obispo,2025,418,1167
+Methoxyfenozide,San Mateo,2020,10,1.9
+Methoxyfenozide,San Mateo,2021,25,14.7
+Methoxyfenozide,San Mateo,2022,2,4.3
+Methoxyfenozide,San Mateo,2023,5,2.0
+Methoxyfenozide,San Mateo,2024,4,4.3
+Methoxyfenozide,San Mateo,2025,4,0.6
+Methoxyfenozide,Santa Barbara,2020,412,1607
+Methoxyfenozide,Santa Barbara,2021,426,1638
+Methoxyfenozide,Santa Barbara,2022,520,1950
+Methoxyfenozide,Santa Barbara,2023,702,2590
+Methoxyfenozide,Santa Barbara,2024,809,3259
+Methoxyfenozide,Santa Barbara,2025,837,2327
+Methoxyfenozide,Santa Clara,2020,125,247
+Methoxyfenozide,Santa Clara,2021,166,633
+Methoxyfenozide,Santa Clara,2022,198,505
+Methoxyfenozide,Santa Clara,2023,292,701
+Methoxyfenozide,Santa Clara,2024,287,590
+Methoxyfenozide,Santa Clara,2025,265,425
+Methoxyfenozide,Santa Cruz,2020,136,381
+Methoxyfenozide,Santa Cruz,2021,112,279
+Methoxyfenozide,Santa Cruz,2022,89,189
+Methoxyfenozide,Santa Cruz,2023,106,215
+Methoxyfenozide,Santa Cruz,2024,112,203
+Methoxyfenozide,Santa Cruz,2025,128,221
+Methoxyfenozide,Shasta,2020,2,8.3
+Methoxyfenozide,Shasta,2022,20,245
+Methoxyfenozide,Shasta,2023,1,3.1
+Methoxyfenozide,Shasta,2025,1,4.0
+Methoxyfenozide,Siskiyou,2020,14,120
+Methoxyfenozide,Siskiyou,2021,24,217
+Methoxyfenozide,Siskiyou,2022,40,581
+Methoxyfenozide,Siskiyou,2023,9,103
+Methoxyfenozide,Siskiyou,2024,38,484
+Methoxyfenozide,Siskiyou,2025,29,203
+Methoxyfenozide,Solano,2020,109,2161
+Methoxyfenozide,Solano,2021,141,2973
+Methoxyfenozide,Solano,2022,78,1372
+Methoxyfenozide,Solano,2023,207,4538
+Methoxyfenozide,Solano,2024,210,4576
+Methoxyfenozide,Solano,2025,224,5738
+Methoxyfenozide,Sonoma,2020,76,295
+Methoxyfenozide,Sonoma,2021,57,67.9
+Methoxyfenozide,Sonoma,2022,33,60.9
+Methoxyfenozide,Sonoma,2023,24,150
+Methoxyfenozide,Sonoma,2024,222,1169
+Methoxyfenozide,Sonoma,2025,28,68.1
+Methoxyfenozide,Stanislaus,2020,3997,50491
+Methoxyfenozide,Stanislaus,2021,3141,51996
+Methoxyfenozide,Stanislaus,2022,3066,48008
+Methoxyfenozide,Stanislaus,2023,3336,49871
+Methoxyfenozide,Stanislaus,2024,3598,53394
+Methoxyfenozide,Stanislaus,2025,4191,66182
+Methoxyfenozide,Sutter,2020,455,5754
+Methoxyfenozide,Sutter,2021,214,2530
+Methoxyfenozide,Sutter,2022,228,2281
+Methoxyfenozide,Sutter,2023,322,3832
+Methoxyfenozide,Sutter,2024,363,3860
+Methoxyfenozide,Sutter,2025,507,5601
+Methoxyfenozide,Tehama,2020,201,4242
+Methoxyfenozide,Tehama,2021,248,4266
+Methoxyfenozide,Tehama,2022,151,2484
+Methoxyfenozide,Tehama,2023,285,5664
+Methoxyfenozide,Tehama,2024,378,6450
+Methoxyfenozide,Tehama,2025,357,6392
+Methoxyfenozide,Tulare,2020,1782,30538
+Methoxyfenozide,Tulare,2021,1959,30708
+Methoxyfenozide,Tulare,2022,2049,32264
+Methoxyfenozide,Tulare,2023,2490,41868
+Methoxyfenozide,Tulare,2024,2345,40537
+Methoxyfenozide,Tulare,2025,2652,41322
+Methoxyfenozide,Tuolumne,2023,1,0.6
+Methoxyfenozide,Ventura,2020,1299,5017
+Methoxyfenozide,Ventura,2021,1211,4362
+Methoxyfenozide,Ventura,2022,1154,5150
+Methoxyfenozide,Ventura,2023,1191,4974
+Methoxyfenozide,Ventura,2024,1147,4417
+Methoxyfenozide,Ventura,2025,1259,4325
+Methoxyfenozide,Yolo,2020,560,8757
+Methoxyfenozide,Yolo,2021,627,9495
+Methoxyfenozide,Yolo,2022,382,5398
+Methoxyfenozide,Yolo,2023,666,10702
+Methoxyfenozide,Yolo,2024,716,12845
+Methoxyfenozide,Yolo,2025,698,12689
+Methoxyfenozide,Yuba,2020,144,2012
+Methoxyfenozide,Yuba,2021,47,652
+Methoxyfenozide,Yuba,2022,209,2411
+Methoxyfenozide,Yuba,2023,44,290
+Methoxyfenozide,Yuba,2024,168,1717
+Methoxyfenozide,Yuba,2025,244,3074

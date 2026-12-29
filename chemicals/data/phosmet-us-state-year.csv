@@ -1,0 +1,256 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Phosmet,Alabama,2013,10011,10020,0
+Phosmet,Alabama,2014,854,875,0
+Phosmet,Alabama,2015,3919,4057,0
+Phosmet,Alabama,2016,4310,4310,0
+Phosmet,Alabama,2017,3226,3241,0
+Phosmet,Alabama,2018,2038,2059,0
+Phosmet,Arizona,2013,912,912,0
+Phosmet,Arizona,2014,706,706,0
+Phosmet,Arizona,2015,26,26,0
+Phosmet,Arizona,2016,0,550,14
+Phosmet,Arizona,2017,60,60,0
+Phosmet,Arizona,2018,513,515,0
+Phosmet,Arkansas,2014,524,524,0
+Phosmet,Arkansas,2015,153,153,0
+Phosmet,California,2013,60791,60791,0
+Phosmet,California,2014,44272,44272,0
+Phosmet,California,2015,20895,20895,0
+Phosmet,California,2016,28899,28899,0
+Phosmet,California,2017,16461,16461,0
+Phosmet,California,2018,22589,22589,0
+Phosmet,Colorado,2013,0,1970,11
+Phosmet,Colorado,2014,0,364,11
+Phosmet,Colorado,2015,41,773,0
+Phosmet,Colorado,2017,491,491,0
+Phosmet,Connecticut,2013,25465,25419,0
+Phosmet,Connecticut,2014,2535,2587,0
+Phosmet,Connecticut,2015,8011,8011,0
+Phosmet,Connecticut,2016,1058,1427,0
+Phosmet,Connecticut,2017,7147,7147,0
+Phosmet,Connecticut,2018,37331,37331,0
+Phosmet,Delaware,2013,1,1,0
+Phosmet,Delaware,2014,0,0,0
+Phosmet,Delaware,2015,2,2,0
+Phosmet,Delaware,2016,2,2,0
+Phosmet,Delaware,2017,1,1,0
+Phosmet,Florida,2013,141873,142292,0
+Phosmet,Florida,2014,61233,61282,0
+Phosmet,Florida,2015,131393,131636,0
+Phosmet,Florida,2016,114229,117654,0
+Phosmet,Florida,2017,35904,35904,0
+Phosmet,Florida,2018,24662,33934,19
+Phosmet,Georgia,2013,127215,151570,41
+Phosmet,Georgia,2014,15011,15103,0
+Phosmet,Georgia,2015,90766,103089,14
+Phosmet,Georgia,2016,69200,69200,0
+Phosmet,Georgia,2017,56361,74042,25
+Phosmet,Georgia,2018,20070,29453,10
+Phosmet,Idaho,2013,22199,27049,1
+Phosmet,Idaho,2014,4512,5574,2
+Phosmet,Idaho,2015,8273,9869,0
+Phosmet,Idaho,2016,1663,1803,1
+Phosmet,Idaho,2017,2948,3297,1
+Phosmet,Illinois,2013,8230,8230,0
+Phosmet,Illinois,2014,12592,12592,0
+Phosmet,Illinois,2015,10617,10617,0
+Phosmet,Illinois,2016,472,1001,31
+Phosmet,Illinois,2018,4884,4884,0
+Phosmet,Indiana,2013,5538,5538,0
+Phosmet,Indiana,2014,7281,7281,0
+Phosmet,Indiana,2015,8871,8871,0
+Phosmet,Indiana,2016,573,573,0
+Phosmet,Indiana,2017,222,222,0
+Phosmet,Indiana,2018,3938,3938,0
+Phosmet,Iowa,2013,2645,2645,0
+Phosmet,Iowa,2014,3554,3554,0
+Phosmet,Iowa,2015,4624,4624,0
+Phosmet,Iowa,2016,0,1573,32
+Phosmet,Iowa,2018,1771,1771,0
+Phosmet,Kansas,2013,88,88,0
+Phosmet,Kansas,2014,209,209,0
+Phosmet,Kansas,2015,84,84,0
+Phosmet,Kansas,2016,3685,42787,28
+Phosmet,Kansas,2017,132,132,0
+Phosmet,Kansas,2018,170,170,0
+Phosmet,Kentucky,2013,3152,2714,0
+Phosmet,Kentucky,2014,5515,5557,0
+Phosmet,Kentucky,2015,4856,4767,0
+Phosmet,Kentucky,2016,1625,1625,0
+Phosmet,Kentucky,2017,1349,1447,0
+Phosmet,Kentucky,2018,1104,1243,0
+Phosmet,Louisiana,2014,154,154,0
+Phosmet,Louisiana,2015,17,17,0
+Phosmet,Maine,2013,9460,10076,0
+Phosmet,Maine,2014,5019,5024,0
+Phosmet,Maine,2015,4516,4586,0
+Phosmet,Maine,2016,2568,3023,0
+Phosmet,Maine,2017,2482,2482,0
+Phosmet,Maine,2018,3532,4729,0
+Phosmet,Maryland,2013,1874,1874,0
+Phosmet,Maryland,2014,1591,1591,0
+Phosmet,Maryland,2015,3178,3178,0
+Phosmet,Maryland,2016,1143,1143,0
+Phosmet,Maryland,2017,1323,1323,0
+Phosmet,Maryland,2018,1238,1238,0
+Phosmet,Massachusetts,2013,41896,41851,0
+Phosmet,Massachusetts,2014,4729,4780,0
+Phosmet,Massachusetts,2015,11988,11988,0
+Phosmet,Massachusetts,2016,5601,6007,0
+Phosmet,Massachusetts,2017,7714,7714,0
+Phosmet,Massachusetts,2018,45546,45546,0
+Phosmet,Michigan,2013,244513,254069,16
+Phosmet,Michigan,2014,203565,221286,16
+Phosmet,Michigan,2015,318008,320238,15
+Phosmet,Michigan,2016,212727,214253,15
+Phosmet,Michigan,2017,148223,150549,0
+Phosmet,Michigan,2018,141802,142886,0
+Phosmet,Minnesota,2013,8338,10914,0
+Phosmet,Minnesota,2014,12622,18073,0
+Phosmet,Minnesota,2015,14947,14947,0
+Phosmet,Minnesota,2016,1853,2084,0
+Phosmet,Minnesota,2017,2290,4113,0
+Phosmet,Minnesota,2018,7980,7342,0
+Phosmet,Mississippi,2013,395,395,0
+Phosmet,Mississippi,2014,30,30,0
+Phosmet,Mississippi,2015,616,616,0
+Phosmet,Mississippi,2016,280,280,0
+Phosmet,Mississippi,2017,142,142,0
+Phosmet,Mississippi,2018,279,279,0
+Phosmet,Missouri,2013,4189,4189,0
+Phosmet,Missouri,2014,6057,6057,0
+Phosmet,Missouri,2015,6533,6533,0
+Phosmet,Missouri,2016,0,5385,19
+Phosmet,Missouri,2018,2451,2451,0
+Phosmet,Montana,2013,0,1198,13
+Phosmet,Montana,2014,0,233,13
+Phosmet,Montana,2015,10,448,1
+Phosmet,Montana,2016,0,25,6
+Phosmet,Montana,2017,96,165,1
+Phosmet,Nebraska,2013,398,398,0
+Phosmet,Nebraska,2014,552,552,0
+Phosmet,Nebraska,2015,731,731,0
+Phosmet,Nebraska,2016,2,2,0
+Phosmet,Nebraska,2017,11,11,0
+Phosmet,Nebraska,2018,366,366,0
+Phosmet,Nevada,2013,175,183,2
+Phosmet,Nevada,2014,147,149,2
+Phosmet,Nevada,2015,7,14,0
+Phosmet,Nevada,2017,72,72,0
+Phosmet,Nevada,2018,55,55,0
+Phosmet,New Hampshire,2013,4585,4868,0
+Phosmet,New Hampshire,2014,2498,2511,0
+Phosmet,New Hampshire,2015,4185,4185,0
+Phosmet,New Hampshire,2016,1364,1675,0
+Phosmet,New Hampshire,2017,1462,1462,0
+Phosmet,New Hampshire,2018,2145,2810,0
+Phosmet,New Jersey,2013,3423,5747,0
+Phosmet,New Jersey,2014,14203,14203,0
+Phosmet,New Jersey,2015,10890,10890,0
+Phosmet,New Jersey,2016,7427,9154,0
+Phosmet,New Jersey,2017,7876,9468,0
+Phosmet,New Jersey,2018,13251,13251,0
+Phosmet,New Mexico,2013,54,2135,14
+Phosmet,New Mexico,2014,120,462,14
+Phosmet,New Mexico,2015,79,685,0
+Phosmet,New Mexico,2016,15,14365,5
+Phosmet,New Mexico,2017,355,355,0
+Phosmet,New Mexico,2018,45,45,0
+Phosmet,New York,2013,269267,271791,0
+Phosmet,New York,2014,54045,54567,1
+Phosmet,New York,2015,60679,70640,0
+Phosmet,New York,2016,32380,42366,7
+Phosmet,New York,2017,176747,178075,1
+Phosmet,New York,2018,238508,238508,0
+Phosmet,North Carolina,2013,14777,15766,3
+Phosmet,North Carolina,2014,4384,4422,1
+Phosmet,North Carolina,2015,13789,13814,1
+Phosmet,North Carolina,2016,10597,10597,0
+Phosmet,North Carolina,2017,8789,9331,0
+Phosmet,North Carolina,2018,6093,6979,0
+Phosmet,Ohio,2013,16467,16237,0
+Phosmet,Ohio,2014,34292,34437,0
+Phosmet,Ohio,2015,19567,20956,0
+Phosmet,Ohio,2016,10718,10718,0
+Phosmet,Ohio,2017,16813,17130,12
+Phosmet,Ohio,2018,15146,15247,0
+Phosmet,Oklahoma,2013,644,644,0
+Phosmet,Oklahoma,2014,1723,1723,0
+Phosmet,Oklahoma,2015,722,722,0
+Phosmet,Oklahoma,2016,225,29218,27
+Phosmet,Oklahoma,2017,988,988,0
+Phosmet,Oklahoma,2018,1020,1020,0
+Phosmet,Oregon,2013,10703,18553,1
+Phosmet,Oregon,2014,3164,10158,1
+Phosmet,Oregon,2015,12556,18137,5
+Phosmet,Oregon,2016,1164,2819,0
+Phosmet,Oregon,2017,2640,2640,0
+Phosmet,Oregon,2018,136,136,0
+Phosmet,Pennsylvania,2013,33008,38054,0
+Phosmet,Pennsylvania,2014,17669,20795,8
+Phosmet,Pennsylvania,2015,17377,19320,0
+Phosmet,Pennsylvania,2016,11502,45541,27
+Phosmet,Pennsylvania,2017,15919,21270,9
+Phosmet,Pennsylvania,2018,18846,22083,5
+Phosmet,Rhode Island,2013,772,817,0
+Phosmet,Rhode Island,2014,408,413,0
+Phosmet,Rhode Island,2015,405,411,0
+Phosmet,Rhode Island,2016,207,279,0
+Phosmet,Rhode Island,2017,254,254,0
+Phosmet,Rhode Island,2018,278,375,0
+Phosmet,South Carolina,2013,87608,108396,7
+Phosmet,South Carolina,2014,83527,111646,7
+Phosmet,South Carolina,2015,51403,65809,8
+Phosmet,South Carolina,2016,46816,64611,15
+Phosmet,South Carolina,2017,19200,26484,0
+Phosmet,South Carolina,2018,70015,76072,4
+Phosmet,South Dakota,2013,186,186,0
+Phosmet,South Dakota,2014,249,249,0
+Phosmet,South Dakota,2015,329,329,0
+Phosmet,South Dakota,2018,106,106,0
+Phosmet,Tennessee,2013,4128,3902,0
+Phosmet,Tennessee,2014,3424,3476,0
+Phosmet,Tennessee,2015,2547,2482,0
+Phosmet,Tennessee,2016,1682,1682,0
+Phosmet,Tennessee,2017,1566,1649,0
+Phosmet,Tennessee,2018,870,1004,0
+Phosmet,Texas,2013,5545,5545,0
+Phosmet,Texas,2014,11513,11513,0
+Phosmet,Texas,2015,1591,2502,59
+Phosmet,Texas,2016,22825,34047,15
+Phosmet,Texas,2017,5173,6724,39
+Phosmet,Texas,2018,10447,10447,0
+Phosmet,Utah,2013,0,2646,26
+Phosmet,Utah,2014,0,458,26
+Phosmet,Utah,2015,48,907,0
+Phosmet,Utah,2017,493,493,0
+Phosmet,Vermont,2013,6058,6452,0
+Phosmet,Vermont,2014,3158,3161,0
+Phosmet,Vermont,2015,4298,4298,0
+Phosmet,Vermont,2016,5827,5842,0
+Phosmet,Vermont,2017,888,888,0
+Phosmet,Vermont,2018,12851,12851,0
+Phosmet,Virginia,2013,19516,21901,1
+Phosmet,Virginia,2014,24515,26326,1
+Phosmet,Virginia,2015,16858,16893,1
+Phosmet,Virginia,2016,10961,10974,1
+Phosmet,Virginia,2017,18997,18997,0
+Phosmet,Virginia,2018,12446,12678,0
+Phosmet,Washington,2013,30814,71267,0
+Phosmet,Washington,2014,50406,82560,5
+Phosmet,Washington,2015,23661,29410,2
+Phosmet,Washington,2016,20691,21361,2
+Phosmet,Washington,2017,51825,58684,24
+Phosmet,Washington,2018,4538,7069,9
+Phosmet,West Virginia,2013,8173,12257,1
+Phosmet,West Virginia,2014,4785,20919,1
+Phosmet,West Virginia,2015,26263,25938,0
+Phosmet,West Virginia,2016,9360,9360,0
+Phosmet,West Virginia,2017,9614,9614,0
+Phosmet,West Virginia,2018,4089,4226,0
+Phosmet,Wisconsin,2013,25392,27232,2
+Phosmet,Wisconsin,2014,29185,31543,2
+Phosmet,Wisconsin,2015,23274,23274,0
+Phosmet,Wisconsin,2016,14567,19628,2
+Phosmet,Wisconsin,2017,7636,12343,0
+Phosmet,Wisconsin,2018,23314,25334,2

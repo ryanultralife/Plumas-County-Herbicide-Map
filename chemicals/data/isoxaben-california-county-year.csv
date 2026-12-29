@@ -1,0 +1,301 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Isoxaben,Alameda,2020,101,600
+Isoxaben,Alameda,2021,120,738
+Isoxaben,Alameda,2022,84,419
+Isoxaben,Alameda,2023,95,446
+Isoxaben,Alpine,2021,1,0.4
+Isoxaben,Amador,2020,13,5.8
+Isoxaben,Amador,2021,14,12.9
+Isoxaben,Amador,2022,10,10.0
+Isoxaben,Amador,2023,12,8.8
+Isoxaben,Amador,2024,10,12.7
+Isoxaben,Amador,2025,14,19.7
+Isoxaben,Butte,2020,50,185
+Isoxaben,Butte,2021,45,178
+Isoxaben,Butte,2022,27,865
+Isoxaben,Butte,2023,29,244
+Isoxaben,Butte,2024,23,136
+Isoxaben,Butte,2025,27,116
+Isoxaben,Calaveras,2020,22,37.9
+Isoxaben,Calaveras,2021,32,26.2
+Isoxaben,Calaveras,2022,24,32.9
+Isoxaben,Calaveras,2023,20,14.9
+Isoxaben,Calaveras,2024,30,4153
+Isoxaben,Calaveras,2025,25,232
+Isoxaben,Colusa,2020,6,98.4
+Isoxaben,Colusa,2021,11,178
+Isoxaben,Colusa,2023,2,2.5
+Isoxaben,Colusa,2024,3,1.3
+Isoxaben,Colusa,2025,4,62.5
+Isoxaben,Contra Costa,2020,103,766
+Isoxaben,Contra Costa,2021,90,594
+Isoxaben,Contra Costa,2022,64,222
+Isoxaben,Contra Costa,2023,51,561
+Isoxaben,Contra Costa,2024,75,262
+Isoxaben,Contra Costa,2025,57,439
+Isoxaben,El Dorado,2020,30,75.5
+Isoxaben,El Dorado,2021,26,61.0
+Isoxaben,El Dorado,2022,28,61.6
+Isoxaben,El Dorado,2023,13,14.1
+Isoxaben,El Dorado,2024,20,33.7
+Isoxaben,El Dorado,2025,20,52.2
+Isoxaben,Fresno,2020,198,3636
+Isoxaben,Fresno,2021,189,3267
+Isoxaben,Fresno,2022,239,5035
+Isoxaben,Fresno,2023,187,4318
+Isoxaben,Fresno,2024,104,2718
+Isoxaben,Fresno,2025,188,4128
+Isoxaben,Glenn,2020,2,8.4
+Isoxaben,Glenn,2021,5,25.7
+Isoxaben,Glenn,2022,3,18.2
+Isoxaben,Glenn,2023,1,6.2
+Isoxaben,Glenn,2024,4,55.3
+Isoxaben,Humboldt,2020,1,7.8
+Isoxaben,Humboldt,2022,1,1.0
+Isoxaben,Humboldt,2023,2,7.0
+Isoxaben,Humboldt,2024,1,0.3
+Isoxaben,Inyo,2021,1,2.8
+Isoxaben,Inyo,2022,3,7.1
+Isoxaben,Inyo,2023,3,3.2
+Isoxaben,Inyo,2024,1,0.9
+Isoxaben,Inyo,2025,1,0.9
+Isoxaben,Kern,2020,131,3342
+Isoxaben,Kern,2021,119,2717
+Isoxaben,Kern,2022,137,3079
+Isoxaben,Kern,2023,110,2281
+Isoxaben,Kern,2024,85,2813
+Isoxaben,Kern,2025,72,2641
+Isoxaben,Kings,2020,43,573
+Isoxaben,Kings,2021,28,603
+Isoxaben,Kings,2022,14,315
+Isoxaben,Kings,2023,27,219
+Isoxaben,Kings,2024,23,243
+Isoxaben,Kings,2025,24,333
+Isoxaben,Lake,2020,9,22.3
+Isoxaben,Lake,2021,2,9.5
+Isoxaben,Lake,2022,3,32.2
+Isoxaben,Lake,2023,7,38.9
+Isoxaben,Lake,2025,1,8.2
+Isoxaben,Lassen,2020,1,0.9
+Isoxaben,Lassen,2022,2,1.9
+Isoxaben,Lassen,2023,2,0.5
+Isoxaben,Lassen,2024,1,0.7
+Isoxaben,Lassen,2025,1,2.8
+Isoxaben,Los Angeles,2020,383,3455
+Isoxaben,Los Angeles,2021,270,2159
+Isoxaben,Los Angeles,2022,309,1547
+Isoxaben,Los Angeles,2023,132,3106
+Isoxaben,Los Angeles,2024,84,1057
+Isoxaben,Los Angeles,2025,99,1526
+Isoxaben,Madera,2020,26,237
+Isoxaben,Madera,2021,40,664
+Isoxaben,Madera,2022,64,1006
+Isoxaben,Madera,2023,30,245
+Isoxaben,Madera,2024,35,244
+Isoxaben,Madera,2025,19,104
+Isoxaben,Marin,2020,23,233
+Isoxaben,Marin,2021,19,129
+Isoxaben,Marin,2022,15,125
+Isoxaben,Marin,2023,11,132
+Isoxaben,Marin,2024,9,9.7
+Isoxaben,Marin,2025,11,10.4
+Isoxaben,Mariposa,2020,2,110
+Isoxaben,Mariposa,2022,4,11.2
+Isoxaben,Mariposa,2023,2,3.8
+Isoxaben,Mariposa,2024,2,1.4
+Isoxaben,Mariposa,2025,3,1.3
+Isoxaben,Mendocino,2020,18,33.1
+Isoxaben,Mendocino,2021,9,3.7
+Isoxaben,Mendocino,2022,5,35.2
+Isoxaben,Mendocino,2023,6,36.8
+Isoxaben,Mendocino,2024,8,29.6
+Isoxaben,Mendocino,2025,11,58.7
+Isoxaben,Merced,2020,63,600
+Isoxaben,Merced,2021,65,634
+Isoxaben,Merced,2022,50,261
+Isoxaben,Merced,2023,39,542
+Isoxaben,Merced,2024,43,1020
+Isoxaben,Merced,2025,34,1974
+Isoxaben,Modoc,2020,1,0.9
+Isoxaben,Modoc,2021,1,1.9
+Isoxaben,Modoc,2022,1,0.9
+Isoxaben,Modoc,2023,2,0.5
+Isoxaben,Modoc,2024,1,0.7
+Isoxaben,Modoc,2025,1,0.7
+Isoxaben,Monterey,2020,59,142
+Isoxaben,Monterey,2021,64,115
+Isoxaben,Monterey,2022,51,72.8
+Isoxaben,Monterey,2023,35,94.9
+Isoxaben,Monterey,2024,36,113
+Isoxaben,Monterey,2025,16,908
+Isoxaben,Napa,2020,49,217
+Isoxaben,Napa,2021,26,190
+Isoxaben,Napa,2022,19,112
+Isoxaben,Napa,2023,36,112
+Isoxaben,Napa,2024,20,26.5
+Isoxaben,Napa,2025,17,39.7
+Isoxaben,Nevada,2020,4,35.4
+Isoxaben,Nevada,2021,7,26.5
+Isoxaben,Nevada,2022,5,58.2
+Isoxaben,Nevada,2023,4,23.5
+Isoxaben,Nevada,2024,7,16.2
+Isoxaben,Nevada,2025,6,6.1
+Isoxaben,Orange,2020,140,1310
+Isoxaben,Orange,2021,105,910
+Isoxaben,Orange,2022,127,996
+Isoxaben,Orange,2023,132,1355
+Isoxaben,Orange,2024,104,627
+Isoxaben,Orange,2025,108,552
+Isoxaben,Placer,2020,85,398
+Isoxaben,Placer,2021,79,276
+Isoxaben,Placer,2022,75,244
+Isoxaben,Placer,2023,51,297
+Isoxaben,Placer,2024,66,201
+Isoxaben,Placer,2025,68,197
+Isoxaben,Plumas,2020,1,1.8
+Isoxaben,Riverside,2020,430,637
+Isoxaben,Riverside,2021,392,2191
+Isoxaben,Riverside,2022,379,366
+Isoxaben,Riverside,2023,220,406
+Isoxaben,Riverside,2024,182,298
+Isoxaben,Riverside,2025,163,277
+Isoxaben,Sacramento,2020,164,1461
+Isoxaben,Sacramento,2021,154,2090
+Isoxaben,Sacramento,2022,126,1168
+Isoxaben,Sacramento,2023,86,752
+Isoxaben,Sacramento,2024,94,805
+Isoxaben,Sacramento,2025,106,788
+Isoxaben,San Benito,2020,4,2.3
+Isoxaben,San Benito,2021,5,2.6
+Isoxaben,San Benito,2023,1,0.3
+Isoxaben,San Benito,2024,3,2.9
+Isoxaben,San Benito,2025,2,0.1
+Isoxaben,San Bernardino,2020,46,382
+Isoxaben,San Bernardino,2021,30,508
+Isoxaben,San Bernardino,2022,21,374
+Isoxaben,San Bernardino,2023,22,428
+Isoxaben,San Bernardino,2024,19,321
+Isoxaben,San Bernardino,2025,29,1023
+Isoxaben,San Diego,2020,1034,1757
+Isoxaben,San Diego,2021,952,2355
+Isoxaben,San Diego,2022,933,1472
+Isoxaben,San Diego,2023,518,1089
+Isoxaben,San Diego,2024,502,938
+Isoxaben,San Diego,2025,496,885
+Isoxaben,San Francisco,2020,18,38.9
+Isoxaben,San Francisco,2021,11,100
+Isoxaben,San Francisco,2022,12,49.5
+Isoxaben,San Francisco,2023,9,165
+Isoxaben,San Francisco,2024,3,0.7
+Isoxaben,San Francisco,2025,6,111
+Isoxaben,San Joaquin,2020,169,1532
+Isoxaben,San Joaquin,2021,125,960
+Isoxaben,San Joaquin,2022,121,926
+Isoxaben,San Joaquin,2023,99,1395
+Isoxaben,San Joaquin,2024,87,851
+Isoxaben,San Joaquin,2025,102,1593
+Isoxaben,San Luis Obispo,2020,38,75.7
+Isoxaben,San Luis Obispo,2021,60,146
+Isoxaben,San Luis Obispo,2022,57,86.1
+Isoxaben,San Luis Obispo,2023,76,272
+Isoxaben,San Luis Obispo,2024,50,148
+Isoxaben,San Luis Obispo,2025,42,145
+Isoxaben,San Mateo,2020,50,256
+Isoxaben,San Mateo,2021,55,364
+Isoxaben,San Mateo,2022,44,186
+Isoxaben,San Mateo,2023,45,195
+Isoxaben,San Mateo,2024,42,162
+Isoxaben,San Mateo,2025,47,111
+Isoxaben,Santa Barbara,2020,61,748
+Isoxaben,Santa Barbara,2021,66,751
+Isoxaben,Santa Barbara,2022,55,464
+Isoxaben,Santa Barbara,2023,24,307
+Isoxaben,Santa Barbara,2024,16,286
+Isoxaben,Santa Barbara,2025,27,337
+Isoxaben,Santa Clara,2020,100,943
+Isoxaben,Santa Clara,2021,136,1096
+Isoxaben,Santa Clara,2022,123,836
+Isoxaben,Santa Clara,2023,94,761
+Isoxaben,Santa Clara,2024,106,722
+Isoxaben,Santa Clara,2025,79,709
+Isoxaben,Santa Cruz,2020,29,32.8
+Isoxaben,Santa Cruz,2021,33,30.5
+Isoxaben,Santa Cruz,2022,43,15.2
+Isoxaben,Santa Cruz,2023,33,10.9
+Isoxaben,Santa Cruz,2024,29,13.1
+Isoxaben,Santa Cruz,2025,29,25.1
+Isoxaben,Shasta,2020,27,146
+Isoxaben,Shasta,2021,24,57.1
+Isoxaben,Shasta,2022,20,29.4
+Isoxaben,Shasta,2023,7,26.3
+Isoxaben,Shasta,2024,3,4.7
+Isoxaben,Shasta,2025,5,1.0
+Isoxaben,Sierra,2020,1,0.3
+Isoxaben,Sierra,2023,1,0.6
+Isoxaben,Sierra,2025,1,0.7
+Isoxaben,Siskiyou,2020,5,38.4
+Isoxaben,Siskiyou,2021,3,19.7
+Isoxaben,Siskiyou,2022,5,18.3
+Isoxaben,Siskiyou,2025,2,19.7
+Isoxaben,Solano,2020,100,588
+Isoxaben,Solano,2021,91,530
+Isoxaben,Solano,2022,87,538
+Isoxaben,Solano,2023,77,313
+Isoxaben,Solano,2024,66,432
+Isoxaben,Solano,2025,58,285
+Isoxaben,Sonoma,2020,43,484
+Isoxaben,Sonoma,2021,36,364
+Isoxaben,Sonoma,2022,43,507
+Isoxaben,Sonoma,2023,33,513
+Isoxaben,Sonoma,2024,31,451
+Isoxaben,Sonoma,2025,52,537
+Isoxaben,Stanislaus,2020,111,2039
+Isoxaben,Stanislaus,2021,102,1200
+Isoxaben,Stanislaus,2022,96,691
+Isoxaben,Stanislaus,2023,110,1003
+Isoxaben,Stanislaus,2024,88,624
+Isoxaben,Stanislaus,2025,30,158
+Isoxaben,Sutter,2020,25,133
+Isoxaben,Sutter,2021,41,164
+Isoxaben,Sutter,2022,17,133
+Isoxaben,Sutter,2023,19,97.1
+Isoxaben,Sutter,2024,19,54.9
+Isoxaben,Sutter,2025,20,34.4
+Isoxaben,Tehama,2020,13,165
+Isoxaben,Tehama,2021,10,140
+Isoxaben,Tehama,2022,4,10.4
+Isoxaben,Tehama,2023,2,6.0
+Isoxaben,Tehama,2024,1,0.0
+Isoxaben,Tehama,2025,10,30.3
+Isoxaben,Trinity,2020,2,1.2
+Isoxaben,Trinity,2023,1,0.7
+Isoxaben,Tulare,2020,1762,2212
+Isoxaben,Tulare,2021,766,1718
+Isoxaben,Tulare,2022,509,1037
+Isoxaben,Tulare,2023,319,1074
+Isoxaben,Tulare,2024,277,1300
+Isoxaben,Tulare,2025,283,1619
+Isoxaben,Tuolumne,2020,25,34.6
+Isoxaben,Tuolumne,2021,24,18.2
+Isoxaben,Tuolumne,2022,21,26.6
+Isoxaben,Tuolumne,2023,13,20.5
+Isoxaben,Tuolumne,2024,28,25.6
+Isoxaben,Tuolumne,2025,21,19.3
+Isoxaben,Ventura,2020,127,1162
+Isoxaben,Ventura,2021,132,963
+Isoxaben,Ventura,2022,83,706
+Isoxaben,Ventura,2023,123,1041
+Isoxaben,Ventura,2024,182,933
+Isoxaben,Ventura,2025,213,1087
+Isoxaben,Yolo,2020,41,291
+Isoxaben,Yolo,2021,37,239
+Isoxaben,Yolo,2022,24,274
+Isoxaben,Yolo,2023,20,168
+Isoxaben,Yolo,2024,11,90.4
+Isoxaben,Yolo,2025,17,9.6
+Isoxaben,Yuba,2020,68,396
+Isoxaben,Yuba,2021,11,76.4
+Isoxaben,Yuba,2022,4,41.2
+Isoxaben,Yuba,2023,8,68.7
+Isoxaben,Yuba,2024,6,25.1
+Isoxaben,Yuba,2025,7,13.2

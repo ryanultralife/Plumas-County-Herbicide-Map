@@ -1,0 +1,196 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Fluridone,Alameda,2020,6,4.5
+Fluridone,Alameda,2021,3,2.7
+Fluridone,Alameda,2022,1,0.5
+Fluridone,Alameda,2023,3,1.6
+Fluridone,Amador,2020,1,0.0
+Fluridone,Butte,2020,7,51.1
+Fluridone,Butte,2021,4,40.6
+Fluridone,Butte,2022,5,41.8
+Fluridone,Butte,2023,3,36.9
+Fluridone,Butte,2024,6,37.2
+Fluridone,Butte,2025,2,46.9
+Fluridone,Calaveras,2020,1,0.3
+Fluridone,Calaveras,2022,4,1.3
+Fluridone,Calaveras,2024,1,7.8
+Fluridone,Colusa,2021,1,0.3
+Fluridone,Colusa,2023,2,1.9
+Fluridone,Contra Costa,2020,18,2721
+Fluridone,Contra Costa,2021,15,609
+Fluridone,Contra Costa,2022,8,103
+Fluridone,Contra Costa,2023,7,122
+Fluridone,Contra Costa,2024,10,125
+Fluridone,Contra Costa,2025,5,32.3
+Fluridone,El Dorado,2020,3,5.3
+Fluridone,El Dorado,2021,2,8.6
+Fluridone,El Dorado,2022,9,11.8
+Fluridone,El Dorado,2023,8,20.1
+Fluridone,El Dorado,2024,7,18.7
+Fluridone,El Dorado,2025,7,32.8
+Fluridone,Fresno,2020,4,39.6
+Fluridone,Fresno,2021,3,19.3
+Fluridone,Fresno,2025,3,56.3
+Fluridone,Kern,2020,14,95.2
+Fluridone,Kern,2021,12,130
+Fluridone,Kern,2022,9,38.7
+Fluridone,Kern,2023,11,73.3
+Fluridone,Kern,2024,12,88.9
+Fluridone,Kern,2025,10,165
+Fluridone,Lake,2020,12,464
+Fluridone,Lake,2021,6,290
+Fluridone,Lake,2022,7,121
+Fluridone,Lake,2023,10,326
+Fluridone,Lake,2024,1,3.0
+Fluridone,Los Angeles,2020,2,28.0
+Fluridone,Los Angeles,2021,4,16.5
+Fluridone,Los Angeles,2022,5,7.8
+Fluridone,Los Angeles,2023,5,5.4
+Fluridone,Los Angeles,2024,6,49.1
+Fluridone,Los Angeles,2025,6,29.5
+Fluridone,Madera,2021,1,20.0
+Fluridone,Madera,2022,1,39.9
+Fluridone,Marin,2020,1,0.1
+Fluridone,Marin,2021,1,0.5
+Fluridone,Marin,2022,3,0.2
+Fluridone,Marin,2024,1,0.1
+Fluridone,Marin,2025,1,0.4
+Fluridone,Mariposa,2020,1,0.0
+Fluridone,Mendocino,2021,1,0.2
+Fluridone,Mendocino,2022,2,0.6
+Fluridone,Mendocino,2023,1,0.4
+Fluridone,Merced,2020,4,109
+Fluridone,Merced,2021,2,71.2
+Fluridone,Merced,2022,4,136
+Fluridone,Merced,2023,4,153
+Fluridone,Merced,2024,3,82.7
+Fluridone,Merced,2025,4,188
+Fluridone,Monterey,2020,1,2.0
+Fluridone,Monterey,2022,1,2.0
+Fluridone,Monterey,2023,1,0.1
+Fluridone,Monterey,2024,2,0.6
+Fluridone,Napa,2020,2,27.2
+Fluridone,Napa,2021,3,1.8
+Fluridone,Napa,2022,5,6.7
+Fluridone,Napa,2023,3,8.5
+Fluridone,Napa,2024,5,5.4
+Fluridone,Napa,2025,2,1.4
+Fluridone,Nevada,2020,13,25.4
+Fluridone,Nevada,2021,8,17.7
+Fluridone,Nevada,2022,6,20.4
+Fluridone,Nevada,2023,4,50.9
+Fluridone,Nevada,2024,8,82.5
+Fluridone,Nevada,2025,16,61.2
+Fluridone,Orange,2020,7,8.2
+Fluridone,Orange,2021,4,3.9
+Fluridone,Orange,2022,6,31.6
+Fluridone,Orange,2023,5,28.1
+Fluridone,Orange,2024,7,28.5
+Fluridone,Orange,2025,3,25.6
+Fluridone,Placer,2020,10,19.7
+Fluridone,Placer,2021,4,7.5
+Fluridone,Placer,2022,6,5.9
+Fluridone,Placer,2023,8,22.3
+Fluridone,Placer,2024,2,2.4
+Fluridone,Placer,2025,5,5.5
+Fluridone,Riverside,2020,4,17.0
+Fluridone,Riverside,2021,7,17.0
+Fluridone,Riverside,2022,12,34.9
+Fluridone,Riverside,2023,6,41.8
+Fluridone,Riverside,2024,6,26.5
+Fluridone,Riverside,2025,7,23.9
+Fluridone,Sacramento,2020,27,849
+Fluridone,Sacramento,2021,30,405
+Fluridone,Sacramento,2022,14,20.1
+Fluridone,Sacramento,2023,30,655
+Fluridone,Sacramento,2024,16,52.1
+Fluridone,Sacramento,2025,11,116
+Fluridone,San Bernardino,2020,1,2.0
+Fluridone,San Bernardino,2022,2,1.5
+Fluridone,San Bernardino,2023,1,0.5
+Fluridone,San Bernardino,2024,1,0.5
+Fluridone,San Bernardino,2025,2,4.7
+Fluridone,San Diego,2020,1,0.5
+Fluridone,San Diego,2021,2,0.5
+Fluridone,San Diego,2022,2,1.5
+Fluridone,San Diego,2023,1,0.8
+Fluridone,San Diego,2024,2,2.1
+Fluridone,San Diego,2025,1,1.0
+Fluridone,San Joaquin,2020,29,1445
+Fluridone,San Joaquin,2021,23,220
+Fluridone,San Joaquin,2022,20,135
+Fluridone,San Joaquin,2023,23,935
+Fluridone,San Joaquin,2024,12,118
+Fluridone,San Joaquin,2025,19,149
+Fluridone,San Luis Obispo,2020,2,0.3
+Fluridone,San Luis Obispo,2021,2,1.5
+Fluridone,San Luis Obispo,2022,3,2.0
+Fluridone,San Luis Obispo,2023,2,1.2
+Fluridone,San Luis Obispo,2024,5,1.7
+Fluridone,San Luis Obispo,2025,3,2.7
+Fluridone,San Mateo,2020,4,19.7
+Fluridone,San Mateo,2021,1,0.6
+Fluridone,San Mateo,2022,5,3.7
+Fluridone,San Mateo,2023,3,6.6
+Fluridone,San Mateo,2024,1,0.6
+Fluridone,San Mateo,2025,1,0.6
+Fluridone,Santa Barbara,2020,3,4.3
+Fluridone,Santa Barbara,2021,6,7.2
+Fluridone,Santa Barbara,2022,2,14.7
+Fluridone,Santa Barbara,2023,3,5.9
+Fluridone,Santa Barbara,2024,4,4.9
+Fluridone,Santa Barbara,2025,2,3.9
+Fluridone,Santa Clara,2020,4,11.6
+Fluridone,Santa Clara,2021,3,4.1
+Fluridone,Santa Clara,2022,3,7.8
+Fluridone,Santa Clara,2023,4,3.3
+Fluridone,Santa Clara,2024,6,8.7
+Fluridone,Santa Clara,2025,12,304
+Fluridone,Shasta,2020,1,11.8
+Fluridone,Shasta,2021,5,8.6
+Fluridone,Shasta,2022,2,14.0
+Fluridone,Shasta,2023,1,6.0
+Fluridone,Shasta,2024,2,14.5
+Fluridone,Siskiyou,2020,1,1.0
+Fluridone,Solano,2020,22,2574
+Fluridone,Solano,2021,12,1723
+Fluridone,Solano,2022,15,869
+Fluridone,Solano,2023,20,1576
+Fluridone,Solano,2024,6,9.1
+Fluridone,Solano,2025,9,17.5
+Fluridone,Sonoma,2020,10,10.0
+Fluridone,Sonoma,2021,6,17.9
+Fluridone,Sonoma,2022,5,13.4
+Fluridone,Sonoma,2023,7,21.0
+Fluridone,Sonoma,2024,2,1.8
+Fluridone,Sonoma,2025,3,25.3
+Fluridone,Stanislaus,2020,7,11.9
+Fluridone,Stanislaus,2021,4,12.4
+Fluridone,Stanislaus,2022,3,21.9
+Fluridone,Stanislaus,2023,2,16.1
+Fluridone,Stanislaus,2024,5,23.2
+Fluridone,Tehama,2021,1,10.0
+Fluridone,Tehama,2022,1,1.1
+Fluridone,Tehama,2023,2,16.0
+Fluridone,Tehama,2025,1,1.0
+Fluridone,Tulare,2021,1,0.2
+Fluridone,Tuolumne,2020,1,0.8
+Fluridone,Tuolumne,2021,3,2.8
+Fluridone,Tuolumne,2022,3,3.4
+Fluridone,Tuolumne,2023,1,3.9
+Fluridone,Tuolumne,2024,1,0.3
+Fluridone,Tuolumne,2025,1,0.4
+Fluridone,Ventura,2020,4,26.0
+Fluridone,Ventura,2024,1,26.0
+Fluridone,Ventura,2025,1,0.8
+Fluridone,Yolo,2020,15,2732
+Fluridone,Yolo,2021,10,726
+Fluridone,Yolo,2022,11,740
+Fluridone,Yolo,2023,16,606
+Fluridone,Yolo,2024,3,297
+Fluridone,Yolo,2025,3,28.2
+Fluridone,Yuba,2020,5,53.4
+Fluridone,Yuba,2021,5,26.5
+Fluridone,Yuba,2022,2,23.8
+Fluridone,Yuba,2023,4,17.4
+Fluridone,Yuba,2024,7,26.7
+Fluridone,Yuba,2025,35,70.2

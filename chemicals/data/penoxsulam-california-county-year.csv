@@ -1,0 +1,246 @@
+chemical,county,year,applications,pounds_active_ingredient_on_those_applications
+Penoxsulam,Alameda,2020,28,6.8
+Penoxsulam,Alameda,2021,27,7.2
+Penoxsulam,Alameda,2022,26,4.4
+Penoxsulam,Alameda,2023,18,2.6
+Penoxsulam,Amador,2020,7,1.9
+Penoxsulam,Amador,2021,9,0.5
+Penoxsulam,Amador,2022,10,0.6
+Penoxsulam,Butte,2020,283,652
+Penoxsulam,Butte,2021,223,396
+Penoxsulam,Butte,2022,225,412
+Penoxsulam,Butte,2023,112,358
+Penoxsulam,Butte,2024,24,53.2
+Penoxsulam,Butte,2025,53,138
+Penoxsulam,Calaveras,2020,9,1.7
+Penoxsulam,Calaveras,2021,18,5.8
+Penoxsulam,Calaveras,2022,7,2.8
+Penoxsulam,Calaveras,2023,1,0.3
+Penoxsulam,Calaveras,2024,1,0.4
+Penoxsulam,Calaveras,2025,1,0.2
+Penoxsulam,Colusa,2020,115,294
+Penoxsulam,Colusa,2021,87,256
+Penoxsulam,Colusa,2022,27,67.5
+Penoxsulam,Colusa,2023,131,309
+Penoxsulam,Colusa,2024,54,107
+Penoxsulam,Colusa,2025,48,101
+Penoxsulam,Contra Costa,2020,25,13.2
+Penoxsulam,Contra Costa,2021,28,29.8
+Penoxsulam,Contra Costa,2022,18,14.0
+Penoxsulam,Contra Costa,2023,5,1.5
+Penoxsulam,Contra Costa,2024,16,3.9
+Penoxsulam,Contra Costa,2025,8,1.1
+Penoxsulam,El Dorado,2020,4,0.5
+Penoxsulam,El Dorado,2021,2,0.0
+Penoxsulam,El Dorado,2022,1,0.1
+Penoxsulam,El Dorado,2023,1,0.0
+Penoxsulam,Fresno,2020,347,342
+Penoxsulam,Fresno,2021,300,258
+Penoxsulam,Fresno,2022,184,185
+Penoxsulam,Fresno,2023,5,1.7
+Penoxsulam,Fresno,2024,2,0.6
+Penoxsulam,Fresno,2025,9,21.7
+Penoxsulam,Glenn,2020,131,287
+Penoxsulam,Glenn,2021,56,125
+Penoxsulam,Glenn,2022,35,63.6
+Penoxsulam,Glenn,2023,135,328
+Penoxsulam,Glenn,2024,33,70.9
+Penoxsulam,Glenn,2025,40,62.5
+Penoxsulam,Humboldt,2020,4,0.7
+Penoxsulam,Humboldt,2021,3,1.9
+Penoxsulam,Humboldt,2022,5,1.9
+Penoxsulam,Humboldt,2023,2,0.8
+Penoxsulam,Humboldt,2024,6,1.5
+Penoxsulam,Humboldt,2025,2,0.7
+Penoxsulam,Kern,2020,205,274
+Penoxsulam,Kern,2021,172,221
+Penoxsulam,Kern,2022,185,248
+Penoxsulam,Kern,2023,14,45.7
+Penoxsulam,Kern,2024,25,61.6
+Penoxsulam,Kern,2025,14,68.6
+Penoxsulam,Kings,2020,64,49.5
+Penoxsulam,Kings,2021,72,58.5
+Penoxsulam,Kings,2022,80,79.3
+Penoxsulam,Kings,2024,1,3.3
+Penoxsulam,Kings,2025,3,7.7
+Penoxsulam,Lake,2020,4,9.2
+Penoxsulam,Lake,2021,1,0.0
+Penoxsulam,Los Angeles,2020,16,4.0
+Penoxsulam,Los Angeles,2021,20,12.5
+Penoxsulam,Los Angeles,2022,13,3.3
+Penoxsulam,Los Angeles,2023,13,1.1
+Penoxsulam,Los Angeles,2024,9,0.3
+Penoxsulam,Los Angeles,2025,13,2.1
+Penoxsulam,Madera,2020,275,298
+Penoxsulam,Madera,2021,212,219
+Penoxsulam,Madera,2022,160,113
+Penoxsulam,Madera,2023,2,1.3
+Penoxsulam,Madera,2024,4,2.8
+Penoxsulam,Madera,2025,3,3.2
+Penoxsulam,Marin,2020,5,0.7
+Penoxsulam,Marin,2021,3,0.7
+Penoxsulam,Marin,2022,3,0.2
+Penoxsulam,Marin,2023,8,1.7
+Penoxsulam,Marin,2024,3,0.8
+Penoxsulam,Marin,2025,6,1.5
+Penoxsulam,Merced,2020,136,152
+Penoxsulam,Merced,2021,59,126
+Penoxsulam,Merced,2022,87,145
+Penoxsulam,Merced,2023,5,45.8
+Penoxsulam,Merced,2024,19,132
+Penoxsulam,Merced,2025,20,161
+Penoxsulam,Monterey,2020,41,9.0
+Penoxsulam,Monterey,2021,32,6.7
+Penoxsulam,Monterey,2022,41,10.3
+Penoxsulam,Monterey,2023,30,4.1
+Penoxsulam,Monterey,2024,26,3.2
+Penoxsulam,Monterey,2025,20,3.1
+Penoxsulam,Napa,2020,8,4.9
+Penoxsulam,Napa,2021,10,2.9
+Penoxsulam,Napa,2022,8,2.2
+Penoxsulam,Napa,2023,6,3.4
+Penoxsulam,Napa,2024,14,3.5
+Penoxsulam,Napa,2025,9,42.1
+Penoxsulam,Nevada,2023,1,0.1
+Penoxsulam,Orange,2020,7,1.0
+Penoxsulam,Orange,2021,2,2.3
+Penoxsulam,Orange,2022,1,0.1
+Penoxsulam,Orange,2023,8,0.9
+Penoxsulam,Orange,2024,7,1.2
+Penoxsulam,Orange,2025,4,0.3
+Penoxsulam,Placer,2020,45,98.7
+Penoxsulam,Placer,2021,50,97.8
+Penoxsulam,Placer,2022,24,50.1
+Penoxsulam,Placer,2023,7,15.5
+Penoxsulam,Placer,2024,13,16.0
+Penoxsulam,Placer,2025,9,16.0
+Penoxsulam,Riverside,2020,8,5.8
+Penoxsulam,Riverside,2021,16,21.8
+Penoxsulam,Riverside,2022,27,31.8
+Penoxsulam,Riverside,2023,41,46.6
+Penoxsulam,Riverside,2024,55,371
+Penoxsulam,Riverside,2025,61,63.7
+Penoxsulam,Sacramento,2020,41,50.1
+Penoxsulam,Sacramento,2021,31,91.9
+Penoxsulam,Sacramento,2022,32,63.8
+Penoxsulam,Sacramento,2023,11,25.5
+Penoxsulam,Sacramento,2024,9,6.6
+Penoxsulam,Sacramento,2025,13,24.5
+Penoxsulam,San Benito,2020,6,1.7
+Penoxsulam,San Benito,2021,5,0.6
+Penoxsulam,San Benito,2022,1,0.1
+Penoxsulam,San Benito,2023,1,0.1
+Penoxsulam,San Benito,2024,2,37.6
+Penoxsulam,San Benito,2025,2,0.1
+Penoxsulam,San Bernardino,2020,15,22.7
+Penoxsulam,San Bernardino,2021,7,46.9
+Penoxsulam,San Bernardino,2022,12,45.7
+Penoxsulam,San Bernardino,2024,2,0.1
+Penoxsulam,San Bernardino,2025,3,0.1
+Penoxsulam,San Diego,2020,5,0.1
+Penoxsulam,San Diego,2021,3,0.1
+Penoxsulam,San Diego,2022,3,0.1
+Penoxsulam,San Diego,2023,6,0.3
+Penoxsulam,San Diego,2024,8,0.6
+Penoxsulam,San Diego,2025,6,3.8
+Penoxsulam,San Francisco,2020,19,1.8
+Penoxsulam,San Francisco,2021,12,0.2
+Penoxsulam,San Francisco,2022,19,1.6
+Penoxsulam,San Francisco,2023,11,1.0
+Penoxsulam,San Francisco,2024,14,1.6
+Penoxsulam,San Francisco,2025,15,4.6
+Penoxsulam,San Joaquin,2020,124,45.8
+Penoxsulam,San Joaquin,2021,104,66.4
+Penoxsulam,San Joaquin,2022,126,71.4
+Penoxsulam,San Joaquin,2023,8,8.7
+Penoxsulam,San Joaquin,2024,10,12.9
+Penoxsulam,San Joaquin,2025,10,22.9
+Penoxsulam,San Luis Obispo,2020,23,7.3
+Penoxsulam,San Luis Obispo,2021,21,5.9
+Penoxsulam,San Luis Obispo,2022,22,5.9
+Penoxsulam,San Luis Obispo,2023,14,2.1
+Penoxsulam,San Luis Obispo,2024,17,3.2
+Penoxsulam,San Luis Obispo,2025,9,0.9
+Penoxsulam,San Mateo,2020,33,5.3
+Penoxsulam,San Mateo,2021,28,7.8
+Penoxsulam,San Mateo,2022,28,6.4
+Penoxsulam,San Mateo,2023,25,3.7
+Penoxsulam,San Mateo,2024,17,2.4
+Penoxsulam,San Mateo,2025,28,6.2
+Penoxsulam,Santa Barbara,2020,8,12.8
+Penoxsulam,Santa Barbara,2021,6,1.7
+Penoxsulam,Santa Barbara,2022,9,4.2
+Penoxsulam,Santa Barbara,2023,3,0.9
+Penoxsulam,Santa Barbara,2024,7,2.2
+Penoxsulam,Santa Barbara,2025,17,3.6
+Penoxsulam,Santa Clara,2020,16,1.1
+Penoxsulam,Santa Clara,2021,18,4.0
+Penoxsulam,Santa Clara,2022,10,0.8
+Penoxsulam,Santa Clara,2023,10,34.0
+Penoxsulam,Santa Clara,2024,18,4.9
+Penoxsulam,Santa Clara,2025,23,3.8
+Penoxsulam,Santa Cruz,2020,6,5.0
+Penoxsulam,Santa Cruz,2021,5,2.8
+Penoxsulam,Santa Cruz,2022,13,5.2
+Penoxsulam,Santa Cruz,2023,4,1.2
+Penoxsulam,Santa Cruz,2024,5,2.8
+Penoxsulam,Santa Cruz,2025,5,2.4
+Penoxsulam,Shasta,2020,61,121
+Penoxsulam,Shasta,2021,67,124
+Penoxsulam,Shasta,2022,72,107
+Penoxsulam,Siskiyou,2020,14,10.7
+Penoxsulam,Siskiyou,2021,10,9.6
+Penoxsulam,Siskiyou,2022,18,14.7
+Penoxsulam,Solano,2020,50,51.1
+Penoxsulam,Solano,2021,38,34.3
+Penoxsulam,Solano,2022,37,49.8
+Penoxsulam,Solano,2023,9,7.2
+Penoxsulam,Solano,2024,12,5.2
+Penoxsulam,Solano,2025,14,10.5
+Penoxsulam,Sonoma,2020,23,2.9
+Penoxsulam,Sonoma,2021,16,3.2
+Penoxsulam,Sonoma,2022,12,55.7
+Penoxsulam,Sonoma,2023,10,1.5
+Penoxsulam,Sonoma,2024,16,0.7
+Penoxsulam,Sonoma,2025,19,2.8
+Penoxsulam,Stanislaus,2020,66,59.8
+Penoxsulam,Stanislaus,2021,69,187
+Penoxsulam,Stanislaus,2022,100,217
+Penoxsulam,Stanislaus,2023,17,152
+Penoxsulam,Stanislaus,2024,15,171
+Penoxsulam,Sutter,2020,328,810
+Penoxsulam,Sutter,2021,201,519
+Penoxsulam,Sutter,2022,166,426
+Penoxsulam,Sutter,2023,165,585
+Penoxsulam,Sutter,2024,91,357
+Penoxsulam,Sutter,2025,106,488
+Penoxsulam,Tehama,2020,28,23.0
+Penoxsulam,Tehama,2021,80,66.0
+Penoxsulam,Tehama,2022,31,20.1
+Penoxsulam,Tulare,2020,98,72.6
+Penoxsulam,Tulare,2021,117,89.9
+Penoxsulam,Tulare,2022,59,67.3
+Penoxsulam,Tulare,2023,4,0.4
+Penoxsulam,Tulare,2024,5,11.8
+Penoxsulam,Tulare,2025,9,33.3
+Penoxsulam,Tuolumne,2023,1,1.1
+Penoxsulam,Tuolumne,2024,3,2.8
+Penoxsulam,Tuolumne,2025,2,3.0
+Penoxsulam,Ventura,2020,16,145
+Penoxsulam,Ventura,2021,13,19.1
+Penoxsulam,Ventura,2022,11,22.6
+Penoxsulam,Ventura,2023,4,1.9
+Penoxsulam,Ventura,2024,2,0.4
+Penoxsulam,Ventura,2025,2,0.1
+Penoxsulam,Yolo,2020,131,229
+Penoxsulam,Yolo,2021,122,137
+Penoxsulam,Yolo,2022,46,109
+Penoxsulam,Yolo,2023,31,150
+Penoxsulam,Yolo,2024,13,32.3
+Penoxsulam,Yolo,2025,7,16.8
+Penoxsulam,Yuba,2020,142,281
+Penoxsulam,Yuba,2021,129,258
+Penoxsulam,Yuba,2022,120,203
+Penoxsulam,Yuba,2023,86,183
+Penoxsulam,Yuba,2024,87,178
+Penoxsulam,Yuba,2025,98,260

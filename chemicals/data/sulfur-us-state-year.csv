@@ -1,0 +1,249 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Sulfur,Alabama,2013,31751,36476,0
+Sulfur,Alabama,2014,13322,69672,0
+Sulfur,Alabama,2015,15732,55252,2
+Sulfur,Alabama,2016,54990,68471,12
+Sulfur,Alabama,2017,13479,125045,2
+Sulfur,Alabama,2018,52233,62157,6
+Sulfur,Arizona,2013,150575,162812,0
+Sulfur,Arizona,2014,211268,213712,0
+Sulfur,Arizona,2015,339892,361064,0
+Sulfur,Arizona,2016,165747,303998,0
+Sulfur,Arizona,2017,261789,263354,0
+Sulfur,Arizona,2018,296040,295911,0
+Sulfur,Arkansas,2017,0,767,5
+Sulfur,California,2013,47297768,47297768,0
+Sulfur,California,2014,49601131,49601131,0
+Sulfur,California,2015,50265980,50265980,0
+Sulfur,California,2016,48630892,48630892,0
+Sulfur,California,2017,46414782,46414782,0
+Sulfur,California,2018,48542406,48542406,0
+Sulfur,Colorado,2013,18187,18187,0
+Sulfur,Colorado,2014,26541,27130,10
+Sulfur,Colorado,2015,23324,23328,3
+Sulfur,Colorado,2016,10100,10100,0
+Sulfur,Colorado,2017,9321,9321,0
+Sulfur,Colorado,2018,7828,7828,0
+Sulfur,Connecticut,2013,21572,21620,0
+Sulfur,Connecticut,2014,7797,14647,0
+Sulfur,Connecticut,2015,12531,12531,0
+Sulfur,Connecticut,2016,10899,10515,0
+Sulfur,Connecticut,2017,2299,1254,0
+Sulfur,Connecticut,2018,9990,9990,0
+Sulfur,Delaware,2013,239,239,0
+Sulfur,Delaware,2014,3,3,0
+Sulfur,Delaware,2015,24,24,0
+Sulfur,Delaware,2016,8,8,0
+Sulfur,Delaware,2017,2,2,0
+Sulfur,Florida,2013,3245319,3249954,0
+Sulfur,Florida,2014,3774127,3924527,0
+Sulfur,Florida,2015,3978831,4104858,0
+Sulfur,Florida,2016,3971780,4054844,0
+Sulfur,Florida,2017,4656944,5471210,1
+Sulfur,Florida,2018,4395454,4550085,0
+Sulfur,Georgia,2013,229775,245641,18
+Sulfur,Georgia,2014,517564,627378,7
+Sulfur,Georgia,2015,448331,535011,14
+Sulfur,Georgia,2016,368198,472509,32
+Sulfur,Georgia,2017,185956,714935,22
+Sulfur,Georgia,2018,469151,666223,35
+Sulfur,Idaho,2013,69573,186106,2
+Sulfur,Idaho,2014,159559,334235,2
+Sulfur,Idaho,2015,42380,121948,2
+Sulfur,Idaho,2016,55428,167025,1
+Sulfur,Idaho,2017,52228,238767,1
+Sulfur,Idaho,2018,73989,116504,1
+Sulfur,Illinois,2013,55203,59401,21
+Sulfur,Illinois,2014,85186,85186,0
+Sulfur,Illinois,2016,173437,337994,31
+Sulfur,Indiana,2013,19532,19532,0
+Sulfur,Indiana,2014,5038,5038,0
+Sulfur,Indiana,2015,3256,3256,0
+Sulfur,Indiana,2016,1391,1391,0
+Sulfur,Indiana,2017,1508,1508,0
+Sulfur,Indiana,2018,2911,2911,0
+Sulfur,Iowa,2013,3415,3415,0
+Sulfur,Iowa,2014,103250,702724,87
+Sulfur,Iowa,2016,410444,981460,77
+Sulfur,Iowa,2017,0,95050,24
+Sulfur,Kansas,2015,0,248,51
+Sulfur,Kansas,2016,0,201,13
+Sulfur,Kansas,2017,0,200156,14
+Sulfur,Kentucky,2013,10649,10649,0
+Sulfur,Kentucky,2014,8703,12941,1
+Sulfur,Kentucky,2015,4400,5073,0
+Sulfur,Kentucky,2016,5146,5145,0
+Sulfur,Kentucky,2017,1626,1626,0
+Sulfur,Kentucky,2018,6154,6154,0
+Sulfur,Maine,2013,20426,20426,0
+Sulfur,Maine,2014,4548,15036,0
+Sulfur,Maine,2015,496,1122,0
+Sulfur,Maine,2016,5547,5685,0
+Sulfur,Maine,2017,157,83,0
+Sulfur,Maine,2018,682,682,0
+Sulfur,Maryland,2013,16261,16661,0
+Sulfur,Maryland,2014,8528,8654,0
+Sulfur,Maryland,2015,15950,17205,0
+Sulfur,Maryland,2016,10113,11742,0
+Sulfur,Maryland,2017,10161,10161,0
+Sulfur,Maryland,2018,15301,15301,0
+Sulfur,Massachusetts,2013,27531,27531,0
+Sulfur,Massachusetts,2014,10115,21855,0
+Sulfur,Massachusetts,2015,11218,11218,0
+Sulfur,Massachusetts,2016,16586,16163,0
+Sulfur,Massachusetts,2017,2558,1596,2
+Sulfur,Massachusetts,2018,11667,11667,0
+Sulfur,Michigan,2013,638501,664119,16
+Sulfur,Michigan,2014,291601,329014,5
+Sulfur,Michigan,2015,379591,398159,15
+Sulfur,Michigan,2016,531092,540540,15
+Sulfur,Michigan,2017,594660,596958,1
+Sulfur,Michigan,2018,433775,437617,2
+Sulfur,Minnesota,2013,14101,16667,9
+Sulfur,Minnesota,2014,1798,1798,0
+Sulfur,Minnesota,2015,660,660,0
+Sulfur,Minnesota,2016,1262,270031,29
+Sulfur,Minnesota,2017,627,627,0
+Sulfur,Minnesota,2018,5215,5215,0
+Sulfur,Mississippi,2013,1872,2093,0
+Sulfur,Mississippi,2014,1794,1794,0
+Sulfur,Mississippi,2015,3478,4674,0
+Sulfur,Mississippi,2016,1565,3019,3
+Sulfur,Mississippi,2017,8017,8803,1
+Sulfur,Mississippi,2018,5622,5622,0
+Sulfur,Missouri,2013,20942,20942,0
+Sulfur,Missouri,2014,21512,21512,0
+Sulfur,Missouri,2017,57214,130521,41
+Sulfur,Montana,2013,894,1451,4
+Sulfur,Montana,2014,1080,1080,0
+Sulfur,Montana,2015,576,671,4
+Sulfur,Montana,2016,1317,1317,0
+Sulfur,Montana,2017,811,811,0
+Sulfur,Montana,2018,0,8240,4
+Sulfur,Nebraska,2014,0,6244,20
+Sulfur,Nebraska,2015,0,9,7
+Sulfur,Nebraska,2016,0,170340,29
+Sulfur,Nebraska,2017,0,46863,26
+Sulfur,Nevada,2013,8083,8083,0
+Sulfur,Nevada,2014,5266,5266,0
+Sulfur,Nevada,2015,20771,20771,0
+Sulfur,Nevada,2016,8749,8749,0
+Sulfur,Nevada,2017,14377,14377,0
+Sulfur,Nevada,2018,6348,6348,0
+Sulfur,New Hampshire,2013,10824,10824,0
+Sulfur,New Hampshire,2014,3441,8594,0
+Sulfur,New Hampshire,2015,2791,3137,0
+Sulfur,New Hampshire,2016,4640,4550,0
+Sulfur,New Hampshire,2017,489,255,0
+Sulfur,New Hampshire,2018,2124,2124,0
+Sulfur,New Jersey,2013,381303,385155,1
+Sulfur,New Jersey,2014,13985,26630,0
+Sulfur,New Jersey,2015,82715,100546,1
+Sulfur,New Jersey,2016,28227,41216,0
+Sulfur,New Jersey,2017,3682,7289,13
+Sulfur,New Jersey,2018,82063,82063,0
+Sulfur,New Mexico,2013,11374,11374,0
+Sulfur,New Mexico,2014,16743,20902,0
+Sulfur,New Mexico,2015,14813,14822,6
+Sulfur,New Mexico,2016,6730,10709,14
+Sulfur,New Mexico,2017,5454,5454,0
+Sulfur,New Mexico,2018,6600,6600,0
+Sulfur,New York,2013,351162,359268,0
+Sulfur,New York,2014,171149,326573,0
+Sulfur,New York,2015,88184,107745,5
+Sulfur,New York,2016,97963,176109,1
+Sulfur,New York,2017,437832,570367,4
+Sulfur,New York,2018,126328,131036,2
+Sulfur,North Carolina,2013,80168,94987,2
+Sulfur,North Carolina,2014,387891,649802,4
+Sulfur,North Carolina,2015,107848,119507,13
+Sulfur,North Carolina,2016,16779,19029,11
+Sulfur,North Carolina,2017,83090,140249,15
+Sulfur,North Carolina,2018,25905,27215,5
+Sulfur,Ohio,2013,15602,40389,51
+Sulfur,Ohio,2014,14318,28332,35
+Sulfur,Ohio,2015,19042,21074,32
+Sulfur,Ohio,2016,8653,8652,0
+Sulfur,Ohio,2017,6891,335784,0
+Sulfur,Ohio,2018,23258,23258,0
+Sulfur,Oklahoma,2013,58,14025,11
+Sulfur,Oklahoma,2014,3270,5726,6
+Sulfur,Oklahoma,2015,256,22787,24
+Sulfur,Oklahoma,2016,631,9545,34
+Sulfur,Oklahoma,2017,20129,158299,37
+Sulfur,Oregon,2013,483332,519858,0
+Sulfur,Oregon,2014,655052,659791,0
+Sulfur,Oregon,2015,956071,1018791,0
+Sulfur,Oregon,2016,579805,581849,0
+Sulfur,Oregon,2017,691244,701353,0
+Sulfur,Oregon,2018,771379,787623,2
+Sulfur,Pennsylvania,2013,93618,224831,0
+Sulfur,Pennsylvania,2014,61896,172723,14
+Sulfur,Pennsylvania,2015,66556,88492,15
+Sulfur,Pennsylvania,2016,113736,328942,13
+Sulfur,Pennsylvania,2017,218648,721639,21
+Sulfur,Pennsylvania,2018,167964,169310,4
+Sulfur,Rhode Island,2013,1998,1998,0
+Sulfur,Rhode Island,2014,772,1599,0
+Sulfur,Rhode Island,2015,1099,1160,0
+Sulfur,Rhode Island,2016,1228,1188,0
+Sulfur,Rhode Island,2017,272,154,0
+Sulfur,South Carolina,2013,1013379,1048701,0
+Sulfur,South Carolina,2014,442119,442119,0
+Sulfur,South Carolina,2015,600810,618823,5
+Sulfur,South Carolina,2016,385207,579101,15
+Sulfur,South Carolina,2017,99654,237551,13
+Sulfur,South Carolina,2018,584215,705821,0
+Sulfur,South Dakota,2016,0,140754,19
+Sulfur,South Dakota,2017,33575,94276,25
+Sulfur,Tennessee,2013,9974,10389,0
+Sulfur,Tennessee,2014,18847,24968,17
+Sulfur,Tennessee,2015,8554,9379,0
+Sulfur,Tennessee,2016,4607,4606,0
+Sulfur,Tennessee,2017,1851,1851,0
+Sulfur,Tennessee,2018,7515,7515,0
+Sulfur,Texas,2013,195888,219445,67
+Sulfur,Texas,2014,336611,357883,73
+Sulfur,Texas,2015,232821,267005,68
+Sulfur,Texas,2016,15527,26095,85
+Sulfur,Texas,2017,0,340136,39
+Sulfur,Utah,2013,30795,30795,0
+Sulfur,Utah,2014,51970,51970,0
+Sulfur,Utah,2015,23006,23006,0
+Sulfur,Utah,2016,18434,18434,0
+Sulfur,Utah,2017,26527,26527,0
+Sulfur,Utah,2018,397,397,0
+Sulfur,Vermont,2013,13245,13245,0
+Sulfur,Vermont,2014,3366,10665,0
+Sulfur,Vermont,2015,7979,7985,0
+Sulfur,Vermont,2016,4568,4551,0
+Sulfur,Vermont,2017,76,40,0
+Sulfur,Vermont,2018,299,299,0
+Sulfur,Virginia,2013,57298,65901,4
+Sulfur,Virginia,2014,28089,37416,18
+Sulfur,Virginia,2015,31836,33577,1
+Sulfur,Virginia,2016,40488,54535,3
+Sulfur,Virginia,2017,29536,32135,1
+Sulfur,Virginia,2018,19783,19783,0
+Sulfur,Washington,2013,1561293,1751779,0
+Sulfur,Washington,2014,2778410,2947871,0
+Sulfur,Washington,2015,2438530,2480302,0
+Sulfur,Washington,2016,3536588,3563784,0
+Sulfur,Washington,2017,2124387,2306817,0
+Sulfur,Washington,2018,3902627,3946534,0
+Sulfur,West Virginia,2013,27753,27753,0
+Sulfur,West Virginia,2014,5631,23211,15
+Sulfur,West Virginia,2015,15886,18584,1
+Sulfur,West Virginia,2016,17469,17461,0
+Sulfur,West Virginia,2017,12839,12839,0
+Sulfur,West Virginia,2018,22047,22047,0
+Sulfur,Wisconsin,2013,26897,34901,9
+Sulfur,Wisconsin,2014,11424,13136,11
+Sulfur,Wisconsin,2015,9067,9649,11
+Sulfur,Wisconsin,2016,20335,85881,3
+Sulfur,Wisconsin,2017,6218,6667,11
+Sulfur,Wisconsin,2018,20043,23875,13
+Sulfur,Wyoming,2013,1,1,0
+Sulfur,Wyoming,2014,17,685,5
+Sulfur,Wyoming,2015,0,0,0
+Sulfur,Wyoming,2018,0,11537,4

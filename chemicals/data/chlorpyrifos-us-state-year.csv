@@ -1,0 +1,337 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Chlorpyrifos,Alabama,2013,23430,166510,0
+Chlorpyrifos,Alabama,2014,14192,121635,0
+Chlorpyrifos,Alabama,2015,8538,52901,0
+Chlorpyrifos,Alabama,2016,17370,74145,5
+Chlorpyrifos,Alabama,2017,20775,57206,16
+Chlorpyrifos,Alabama,2018,15699,172334,2
+Chlorpyrifos,Alabama,2019,8593,114556,20
+Chlorpyrifos,Arizona,2013,13875,18334,0
+Chlorpyrifos,Arizona,2014,18747,33085,0
+Chlorpyrifos,Arizona,2015,2349,31476,0
+Chlorpyrifos,Arizona,2016,24693,25696,0
+Chlorpyrifos,Arizona,2017,2650,44846,1
+Chlorpyrifos,Arizona,2018,57769,324132,0
+Chlorpyrifos,Arizona,2019,3014,25598,2
+Chlorpyrifos,Arkansas,2013,1522,2862,18
+Chlorpyrifos,Arkansas,2014,2620,5839,12
+Chlorpyrifos,Arkansas,2015,32952,80068,1
+Chlorpyrifos,Arkansas,2016,892,1809,1
+Chlorpyrifos,Arkansas,2017,3233,75006,30
+Chlorpyrifos,Arkansas,2018,6259,93164,18
+Chlorpyrifos,Arkansas,2019,636,47690,38
+Chlorpyrifos,California,2013,1455910,1455910,0
+Chlorpyrifos,California,2014,1304413,1304413,0
+Chlorpyrifos,California,2015,1104346,1104346,0
+Chlorpyrifos,California,2016,899594,899594,0
+Chlorpyrifos,California,2017,942387,942387,0
+Chlorpyrifos,California,2018,598745,598745,0
+Chlorpyrifos,California,2019,10826,10826,0
+Chlorpyrifos,Colorado,2013,88797,116566,6
+Chlorpyrifos,Colorado,2014,33113,90186,18
+Chlorpyrifos,Colorado,2015,105144,209778,9
+Chlorpyrifos,Colorado,2016,52882,95387,20
+Chlorpyrifos,Colorado,2017,139770,172006,5
+Chlorpyrifos,Colorado,2018,139022,178156,6
+Chlorpyrifos,Colorado,2019,77286,151195,13
+Chlorpyrifos,Connecticut,2013,5744,6322,0
+Chlorpyrifos,Connecticut,2014,1766,4606,0
+Chlorpyrifos,Connecticut,2015,2133,2652,0
+Chlorpyrifos,Connecticut,2016,973,5013,0
+Chlorpyrifos,Connecticut,2017,4297,4297,0
+Chlorpyrifos,Connecticut,2018,7530,7530,0
+Chlorpyrifos,Connecticut,2019,935,4315,0
+Chlorpyrifos,Delaware,2013,2248,42196,0
+Chlorpyrifos,Delaware,2014,2,32563,2
+Chlorpyrifos,Delaware,2015,31,7445,2
+Chlorpyrifos,Delaware,2016,9513,25678,1
+Chlorpyrifos,Delaware,2017,12,19738,2
+Chlorpyrifos,Delaware,2018,1312,17178,1
+Chlorpyrifos,Delaware,2019,24,20732,2
+Chlorpyrifos,Florida,2013,340364,369203,0
+Chlorpyrifos,Florida,2014,298344,316584,0
+Chlorpyrifos,Florida,2015,441965,492227,0
+Chlorpyrifos,Florida,2016,240918,260445,0
+Chlorpyrifos,Florida,2017,294847,309926,0
+Chlorpyrifos,Florida,2018,175931,207424,1
+Chlorpyrifos,Florida,2019,262392,350649,7
+Chlorpyrifos,Georgia,2013,347133,463672,0
+Chlorpyrifos,Georgia,2014,426112,490211,3
+Chlorpyrifos,Georgia,2015,183707,281718,9
+Chlorpyrifos,Georgia,2016,227307,309033,2
+Chlorpyrifos,Georgia,2017,157544,204694,10
+Chlorpyrifos,Georgia,2018,239862,289642,20
+Chlorpyrifos,Georgia,2019,179469,329774,35
+Chlorpyrifos,Idaho,2013,168561,190094,0
+Chlorpyrifos,Idaho,2014,103117,108195,0
+Chlorpyrifos,Idaho,2015,163007,182494,0
+Chlorpyrifos,Idaho,2016,179840,198151,0
+Chlorpyrifos,Idaho,2017,118383,121814,3
+Chlorpyrifos,Idaho,2018,118418,123784,2
+Chlorpyrifos,Idaho,2019,142689,147887,4
+Chlorpyrifos,Illinois,2013,231165,346522,0
+Chlorpyrifos,Illinois,2014,104278,1139414,2
+Chlorpyrifos,Illinois,2015,146096,342886,1
+Chlorpyrifos,Illinois,2016,135712,269608,4
+Chlorpyrifos,Illinois,2017,47006,245776,25
+Chlorpyrifos,Illinois,2018,130218,289584,15
+Chlorpyrifos,Illinois,2019,82823,403394,11
+Chlorpyrifos,Indiana,2013,276520,478734,0
+Chlorpyrifos,Indiana,2014,248996,652013,0
+Chlorpyrifos,Indiana,2015,232930,521959,0
+Chlorpyrifos,Indiana,2016,175791,477919,1
+Chlorpyrifos,Indiana,2017,29044,168786,0
+Chlorpyrifos,Indiana,2018,48005,203223,4
+Chlorpyrifos,Indiana,2019,24640,183224,6
+Chlorpyrifos,Iowa,2013,350927,535755,0
+Chlorpyrifos,Iowa,2014,189512,274958,1
+Chlorpyrifos,Iowa,2015,198324,376567,1
+Chlorpyrifos,Iowa,2016,250469,352685,10
+Chlorpyrifos,Iowa,2017,239421,355319,17
+Chlorpyrifos,Iowa,2018,226193,322553,4
+Chlorpyrifos,Iowa,2019,269539,411288,3
+Chlorpyrifos,Kansas,2013,99002,254253,1
+Chlorpyrifos,Kansas,2014,171151,373670,0
+Chlorpyrifos,Kansas,2015,400497,547432,0
+Chlorpyrifos,Kansas,2016,316588,398263,0
+Chlorpyrifos,Kansas,2017,442893,662157,0
+Chlorpyrifos,Kansas,2018,216779,451358,0
+Chlorpyrifos,Kansas,2019,607302,1023139,0
+Chlorpyrifos,Kentucky,2013,12088,95765,0
+Chlorpyrifos,Kentucky,2014,14152,218754,1
+Chlorpyrifos,Kentucky,2015,12871,110686,2
+Chlorpyrifos,Kentucky,2016,3983,106273,3
+Chlorpyrifos,Kentucky,2017,7130,100686,5
+Chlorpyrifos,Kentucky,2018,12328,84938,16
+Chlorpyrifos,Kentucky,2019,7588,46708,26
+Chlorpyrifos,Louisiana,2013,1023,18873,15
+Chlorpyrifos,Louisiana,2014,3155,3560,3
+Chlorpyrifos,Louisiana,2015,64708,64708,0
+Chlorpyrifos,Louisiana,2016,14338,14338,0
+Chlorpyrifos,Louisiana,2017,14012,50398,28
+Chlorpyrifos,Louisiana,2018,103,41521,26
+Chlorpyrifos,Louisiana,2019,7,33654,30
+Chlorpyrifos,Maine,2013,4939,4891,0
+Chlorpyrifos,Maine,2014,3850,6337,0
+Chlorpyrifos,Maine,2015,1974,2209,0
+Chlorpyrifos,Maine,2016,2370,7565,0
+Chlorpyrifos,Maine,2017,3062,3310,0
+Chlorpyrifos,Maine,2018,3430,3434,0
+Chlorpyrifos,Maine,2019,2078,6190,0
+Chlorpyrifos,Maryland,2013,5580,61010,0
+Chlorpyrifos,Maryland,2014,3231,77774,0
+Chlorpyrifos,Maryland,2015,3968,17593,0
+Chlorpyrifos,Maryland,2016,100688,170667,0
+Chlorpyrifos,Maryland,2017,8620,44751,0
+Chlorpyrifos,Maryland,2018,15035,35082,0
+Chlorpyrifos,Maryland,2019,5916,59095,3
+Chlorpyrifos,Massachusetts,2013,10504,10486,0
+Chlorpyrifos,Massachusetts,2014,2218,3824,0
+Chlorpyrifos,Massachusetts,2015,2971,3509,0
+Chlorpyrifos,Massachusetts,2016,2869,5263,0
+Chlorpyrifos,Massachusetts,2017,6201,6201,0
+Chlorpyrifos,Massachusetts,2018,10843,10843,0
+Chlorpyrifos,Massachusetts,2019,1574,3637,0
+Chlorpyrifos,Michigan,2013,224934,530984,1
+Chlorpyrifos,Michigan,2014,89507,269219,0
+Chlorpyrifos,Michigan,2015,97943,216464,0
+Chlorpyrifos,Michigan,2016,69953,200208,0
+Chlorpyrifos,Michigan,2017,41398,165553,0
+Chlorpyrifos,Michigan,2018,118909,183430,1
+Chlorpyrifos,Michigan,2019,31950,149021,1
+Chlorpyrifos,Minnesota,2013,530229,653677,0
+Chlorpyrifos,Minnesota,2014,466556,559091,0
+Chlorpyrifos,Minnesota,2015,438699,496832,0
+Chlorpyrifos,Minnesota,2016,368071,596821,0
+Chlorpyrifos,Minnesota,2017,770846,863560,0
+Chlorpyrifos,Minnesota,2018,772415,845532,1
+Chlorpyrifos,Minnesota,2019,184923,255236,2
+Chlorpyrifos,Mississippi,2013,8148,9803,32
+Chlorpyrifos,Mississippi,2014,1980,3925,3
+Chlorpyrifos,Mississippi,2015,17047,18613,4
+Chlorpyrifos,Mississippi,2016,1595,10255,18
+Chlorpyrifos,Mississippi,2017,13513,57109,33
+Chlorpyrifos,Mississippi,2018,35645,97569,24
+Chlorpyrifos,Mississippi,2019,23975,126666,48
+Chlorpyrifos,Missouri,2013,26083,113261,1
+Chlorpyrifos,Missouri,2014,12448,188111,0
+Chlorpyrifos,Missouri,2015,48499,291334,0
+Chlorpyrifos,Missouri,2016,22998,130147,2
+Chlorpyrifos,Missouri,2017,51347,214809,18
+Chlorpyrifos,Missouri,2018,41463,227193,32
+Chlorpyrifos,Missouri,2019,195706,471876,18
+Chlorpyrifos,Montana,2013,6984,172154,12
+Chlorpyrifos,Montana,2014,10659,299884,22
+Chlorpyrifos,Montana,2015,14385,226273,6
+Chlorpyrifos,Montana,2016,14360,120284,26
+Chlorpyrifos,Montana,2017,7903,137554,13
+Chlorpyrifos,Montana,2018,637,345091,27
+Chlorpyrifos,Montana,2019,2338,81938,28
+Chlorpyrifos,Nebraska,2013,81213,203532,22
+Chlorpyrifos,Nebraska,2014,25565,128050,23
+Chlorpyrifos,Nebraska,2015,82199,386540,33
+Chlorpyrifos,Nebraska,2016,84646,260864,32
+Chlorpyrifos,Nebraska,2017,115578,388392,25
+Chlorpyrifos,Nebraska,2018,165734,363202,13
+Chlorpyrifos,Nebraska,2019,159244,262691,23
+Chlorpyrifos,Nevada,2013,13132,15017,2
+Chlorpyrifos,Nevada,2014,24850,31206,2
+Chlorpyrifos,Nevada,2015,10784,10934,0
+Chlorpyrifos,Nevada,2016,2251,9209,5
+Chlorpyrifos,Nevada,2017,11081,11081,0
+Chlorpyrifos,Nevada,2018,11968,12084,0
+Chlorpyrifos,Nevada,2019,18691,18691,0
+Chlorpyrifos,New Hampshire,2013,2675,3142,0
+Chlorpyrifos,New Hampshire,2014,1750,2879,0
+Chlorpyrifos,New Hampshire,2015,916,1328,0
+Chlorpyrifos,New Hampshire,2016,543,2330,0
+Chlorpyrifos,New Hampshire,2017,3103,3241,0
+Chlorpyrifos,New Hampshire,2018,3384,3463,0
+Chlorpyrifos,New Hampshire,2019,1155,2678,0
+Chlorpyrifos,New Jersey,2013,18023,19230,0
+Chlorpyrifos,New Jersey,2014,4810,13410,0
+Chlorpyrifos,New Jersey,2015,4423,6453,1
+Chlorpyrifos,New Jersey,2016,7475,8076,0
+Chlorpyrifos,New Jersey,2017,10012,10012,0
+Chlorpyrifos,New Jersey,2018,16889,16889,0
+Chlorpyrifos,New Jersey,2019,4677,14958,0
+Chlorpyrifos,New Mexico,2013,20577,30575,1
+Chlorpyrifos,New Mexico,2014,19431,30715,1
+Chlorpyrifos,New Mexico,2015,126765,140768,1
+Chlorpyrifos,New Mexico,2016,9744,29244,2
+Chlorpyrifos,New Mexico,2017,35140,36874,0
+Chlorpyrifos,New Mexico,2018,15206,21217,0
+Chlorpyrifos,New Mexico,2019,15226,19206,0
+Chlorpyrifos,New York,2013,97327,146643,0
+Chlorpyrifos,New York,2014,70695,135764,1
+Chlorpyrifos,New York,2015,70450,95577,1
+Chlorpyrifos,New York,2016,48210,191194,1
+Chlorpyrifos,New York,2017,96344,105950,0
+Chlorpyrifos,New York,2018,95318,116532,0
+Chlorpyrifos,New York,2019,50686,189063,4
+Chlorpyrifos,North Carolina,2013,55662,342803,0
+Chlorpyrifos,North Carolina,2014,71216,306604,2
+Chlorpyrifos,North Carolina,2015,52190,91138,3
+Chlorpyrifos,North Carolina,2016,57164,143715,2
+Chlorpyrifos,North Carolina,2017,85341,212721,4
+Chlorpyrifos,North Carolina,2018,85779,154152,5
+Chlorpyrifos,North Carolina,2019,10293,182272,20
+Chlorpyrifos,North Dakota,2013,792705,1043749,0
+Chlorpyrifos,North Dakota,2014,913062,1112602,0
+Chlorpyrifos,North Dakota,2015,723344,929120,9
+Chlorpyrifos,North Dakota,2016,275888,456158,7
+Chlorpyrifos,North Dakota,2017,733000,896956,4
+Chlorpyrifos,North Dakota,2018,361328,833113,18
+Chlorpyrifos,North Dakota,2019,204060,434207,10
+Chlorpyrifos,Ohio,2013,73095,228049,0
+Chlorpyrifos,Ohio,2014,58566,260341,17
+Chlorpyrifos,Ohio,2015,61235,187428,12
+Chlorpyrifos,Ohio,2016,36539,170816,12
+Chlorpyrifos,Ohio,2017,104023,357293,11
+Chlorpyrifos,Ohio,2018,38272,152394,1
+Chlorpyrifos,Ohio,2019,34031,134672,12
+Chlorpyrifos,Oklahoma,2013,114354,130263,0
+Chlorpyrifos,Oklahoma,2014,122932,185768,0
+Chlorpyrifos,Oklahoma,2015,285181,380936,2
+Chlorpyrifos,Oklahoma,2016,160861,203599,0
+Chlorpyrifos,Oklahoma,2017,112934,234746,3
+Chlorpyrifos,Oklahoma,2018,159404,272614,12
+Chlorpyrifos,Oklahoma,2019,124781,217228,25
+Chlorpyrifos,Oregon,2013,94239,120489,0
+Chlorpyrifos,Oregon,2014,58495,84384,0
+Chlorpyrifos,Oregon,2015,75070,101121,0
+Chlorpyrifos,Oregon,2016,64106,78044,0
+Chlorpyrifos,Oregon,2017,86385,103247,0
+Chlorpyrifos,Oregon,2018,57147,70366,0
+Chlorpyrifos,Oregon,2019,92478,112092,0
+Chlorpyrifos,Pennsylvania,2013,90321,121360,0
+Chlorpyrifos,Pennsylvania,2014,48250,66637,7
+Chlorpyrifos,Pennsylvania,2015,41279,72080,0
+Chlorpyrifos,Pennsylvania,2016,66297,224202,7
+Chlorpyrifos,Pennsylvania,2017,88212,357362,7
+Chlorpyrifos,Pennsylvania,2018,79821,158151,0
+Chlorpyrifos,Pennsylvania,2019,45761,127604,7
+Chlorpyrifos,Rhode Island,2013,714,710,0
+Chlorpyrifos,Rhode Island,2014,361,455,0
+Chlorpyrifos,Rhode Island,2015,269,312,0
+Chlorpyrifos,Rhode Island,2016,214,439,0
+Chlorpyrifos,Rhode Island,2017,976,995,0
+Chlorpyrifos,Rhode Island,2018,1039,1039,0
+Chlorpyrifos,Rhode Island,2019,168,325,1
+Chlorpyrifos,South Carolina,2013,44479,194592,0
+Chlorpyrifos,South Carolina,2014,28125,114178,0
+Chlorpyrifos,South Carolina,2015,23697,43519,0
+Chlorpyrifos,South Carolina,2016,21011,67575,1
+Chlorpyrifos,South Carolina,2017,39470,109692,4
+Chlorpyrifos,South Carolina,2018,36516,78319,1
+Chlorpyrifos,South Carolina,2019,63398,125071,2
+Chlorpyrifos,South Dakota,2013,49520,257889,0
+Chlorpyrifos,South Dakota,2014,76770,301910,9
+Chlorpyrifos,South Dakota,2015,112248,283443,10
+Chlorpyrifos,South Dakota,2016,31816,227249,21
+Chlorpyrifos,South Dakota,2017,106453,393527,10
+Chlorpyrifos,South Dakota,2018,171275,612279,18
+Chlorpyrifos,South Dakota,2019,61850,265186,30
+Chlorpyrifos,Tennessee,2013,2407,34275,7
+Chlorpyrifos,Tennessee,2014,5131,34514,2
+Chlorpyrifos,Tennessee,2015,5068,16409,2
+Chlorpyrifos,Tennessee,2016,6029,36143,2
+Chlorpyrifos,Tennessee,2017,551,85558,33
+Chlorpyrifos,Tennessee,2018,2038,125013,6
+Chlorpyrifos,Tennessee,2019,8445,16286,21
+Chlorpyrifos,Texas,2013,248791,348696,4
+Chlorpyrifos,Texas,2014,324392,389608,13
+Chlorpyrifos,Texas,2015,170495,480883,36
+Chlorpyrifos,Texas,2016,209890,347046,4
+Chlorpyrifos,Texas,2017,199822,405455,6
+Chlorpyrifos,Texas,2018,222498,368592,21
+Chlorpyrifos,Texas,2019,71505,132373,32
+Chlorpyrifos,Utah,2013,34273,40067,1
+Chlorpyrifos,Utah,2014,41365,41439,0
+Chlorpyrifos,Utah,2015,33319,36981,0
+Chlorpyrifos,Utah,2016,34637,45974,1
+Chlorpyrifos,Utah,2017,32812,32812,0
+Chlorpyrifos,Utah,2018,89890,90306,0
+Chlorpyrifos,Utah,2019,49486,63987,0
+Chlorpyrifos,Vermont,2013,6390,6383,0
+Chlorpyrifos,Vermont,2014,2269,11568,0
+Chlorpyrifos,Vermont,2015,3038,3775,0
+Chlorpyrifos,Vermont,2016,1265,14785,0
+Chlorpyrifos,Vermont,2017,3581,3809,0
+Chlorpyrifos,Vermont,2018,3849,3849,0
+Chlorpyrifos,Vermont,2019,1913,13299,0
+Chlorpyrifos,Virginia,2013,37286,142535,0
+Chlorpyrifos,Virginia,2014,39741,136974,3
+Chlorpyrifos,Virginia,2015,34543,52199,3
+Chlorpyrifos,Virginia,2016,57930,104073,3
+Chlorpyrifos,Virginia,2017,47835,98346,4
+Chlorpyrifos,Virginia,2018,17081,61869,2
+Chlorpyrifos,Virginia,2019,27151,74496,18
+Chlorpyrifos,Washington,2013,278236,294686,0
+Chlorpyrifos,Washington,2014,264476,279947,0
+Chlorpyrifos,Washington,2015,285226,325255,0
+Chlorpyrifos,Washington,2016,248060,308428,0
+Chlorpyrifos,Washington,2017,241578,296706,2
+Chlorpyrifos,Washington,2018,227707,233527,0
+Chlorpyrifos,Washington,2019,316228,364368,0
+Chlorpyrifos,West Virginia,2013,8843,11897,0
+Chlorpyrifos,West Virginia,2014,19218,19144,0
+Chlorpyrifos,West Virginia,2015,13771,13699,0
+Chlorpyrifos,West Virginia,2016,10372,10597,0
+Chlorpyrifos,West Virginia,2017,5065,5204,0
+Chlorpyrifos,West Virginia,2018,11069,12004,0
+Chlorpyrifos,West Virginia,2019,9361,9922,0
+Chlorpyrifos,Wisconsin,2013,72690,144504,1
+Chlorpyrifos,Wisconsin,2014,29885,88042,9
+Chlorpyrifos,Wisconsin,2015,33828,88445,10
+Chlorpyrifos,Wisconsin,2016,45833,107368,3
+Chlorpyrifos,Wisconsin,2017,37016,178759,10
+Chlorpyrifos,Wisconsin,2018,15737,266111,10
+Chlorpyrifos,Wisconsin,2019,16724,85099,5
+Chlorpyrifos,Wyoming,2013,28336,64380,4
+Chlorpyrifos,Wyoming,2014,26600,43292,2
+Chlorpyrifos,Wyoming,2015,14101,35367,7
+Chlorpyrifos,Wyoming,2016,9343,21255,6
+Chlorpyrifos,Wyoming,2017,64667,101942,5
+Chlorpyrifos,Wyoming,2018,46604,102947,5
+Chlorpyrifos,Wyoming,2019,43126,78020,6

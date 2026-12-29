@@ -1,0 +1,337 @@
+chemical,state,year,usgs_farm_use_low_lb,usgs_farm_use_high_lb,counties_missing_a_low_estimate
+Imidacloprid,Alabama,2013,11109,18476,0
+Imidacloprid,Alabama,2014,17534,34209,0
+Imidacloprid,Alabama,2015,15109,27987,0
+Imidacloprid,Alabama,2016,18340,18882,0
+Imidacloprid,Alabama,2017,47391,51523,4
+Imidacloprid,Alabama,2018,23662,26319,16
+Imidacloprid,Alabama,2019,26324,38254,7
+Imidacloprid,Arizona,2013,35423,36348,0
+Imidacloprid,Arizona,2014,35003,36596,0
+Imidacloprid,Arizona,2015,33536,33578,0
+Imidacloprid,Arizona,2016,26375,31798,0
+Imidacloprid,Arizona,2017,33733,34193,0
+Imidacloprid,Arizona,2018,37721,38353,0
+Imidacloprid,Arizona,2019,36379,36585,0
+Imidacloprid,Arkansas,2013,35683,39909,3
+Imidacloprid,Arkansas,2014,19223,37483,12
+Imidacloprid,Arkansas,2015,8475,11911,16
+Imidacloprid,Arkansas,2016,2241,17938,44
+Imidacloprid,Arkansas,2017,9606,44854,30
+Imidacloprid,Arkansas,2018,2144,17973,20
+Imidacloprid,Arkansas,2019,5143,12535,23
+Imidacloprid,California,2013,287211,287211,0
+Imidacloprid,California,2014,297417,297417,0
+Imidacloprid,California,2015,331947,331947,0
+Imidacloprid,California,2016,346467,346467,0
+Imidacloprid,California,2017,490578,490578,0
+Imidacloprid,California,2018,405553,405553,0
+Imidacloprid,California,2019,482746,482746,0
+Imidacloprid,Colorado,2013,1264,6960,8
+Imidacloprid,Colorado,2014,1625,3266,0
+Imidacloprid,Colorado,2015,7029,13734,14
+Imidacloprid,Colorado,2016,1062,1272,2
+Imidacloprid,Colorado,2017,127,129,0
+Imidacloprid,Colorado,2018,1225,3211,10
+Imidacloprid,Colorado,2019,13686,13695,0
+Imidacloprid,Connecticut,2013,714,703,0
+Imidacloprid,Connecticut,2014,395,392,0
+Imidacloprid,Connecticut,2015,308,308,0
+Imidacloprid,Connecticut,2016,243,243,0
+Imidacloprid,Connecticut,2017,771,797,0
+Imidacloprid,Connecticut,2018,1074,1074,0
+Imidacloprid,Connecticut,2019,601,601,0
+Imidacloprid,Delaware,2013,1057,2972,0
+Imidacloprid,Delaware,2014,443,1085,0
+Imidacloprid,Delaware,2015,45,45,0
+Imidacloprid,Delaware,2016,54,54,0
+Imidacloprid,Delaware,2017,49,49,0
+Imidacloprid,Delaware,2018,46,46,0
+Imidacloprid,Delaware,2019,4,911,2
+Imidacloprid,Florida,2013,128914,136335,0
+Imidacloprid,Florida,2014,64265,67207,0
+Imidacloprid,Florida,2015,79241,84376,0
+Imidacloprid,Florida,2016,111348,116250,0
+Imidacloprid,Florida,2017,111033,122837,0
+Imidacloprid,Florida,2018,53796,61214,1
+Imidacloprid,Florida,2019,40293,49369,1
+Imidacloprid,Georgia,2013,31221,41693,0
+Imidacloprid,Georgia,2014,38914,69134,1
+Imidacloprid,Georgia,2015,50646,55385,0
+Imidacloprid,Georgia,2016,93383,94822,0
+Imidacloprid,Georgia,2017,65608,67251,21
+Imidacloprid,Georgia,2018,52059,68200,5
+Imidacloprid,Georgia,2019,87160,119314,19
+Imidacloprid,Idaho,2013,59511,61065,0
+Imidacloprid,Idaho,2014,68110,68433,0
+Imidacloprid,Idaho,2015,46447,46572,0
+Imidacloprid,Idaho,2016,37148,37196,0
+Imidacloprid,Idaho,2017,42708,42763,0
+Imidacloprid,Idaho,2018,29834,34100,1
+Imidacloprid,Idaho,2019,35734,37493,3
+Imidacloprid,Illinois,2013,173294,176068,0
+Imidacloprid,Illinois,2014,152506,188248,0
+Imidacloprid,Illinois,2015,11576,15207,3
+Imidacloprid,Illinois,2016,15442,18236,16
+Imidacloprid,Illinois,2017,24093,48871,15
+Imidacloprid,Illinois,2018,20675,27011,7
+Imidacloprid,Illinois,2019,14041,27223,36
+Imidacloprid,Indiana,2013,80023,82149,0
+Imidacloprid,Indiana,2014,141928,146887,0
+Imidacloprid,Indiana,2015,1837,6072,2
+Imidacloprid,Indiana,2016,2332,4903,7
+Imidacloprid,Indiana,2017,4786,15877,5
+Imidacloprid,Indiana,2018,3892,14974,8
+Imidacloprid,Indiana,2019,720,15206,20
+Imidacloprid,Iowa,2013,154325,155894,0
+Imidacloprid,Iowa,2014,117115,118870,0
+Imidacloprid,Iowa,2015,6102,10872,5
+Imidacloprid,Iowa,2016,4151,6973,7
+Imidacloprid,Iowa,2017,9919,23115,5
+Imidacloprid,Iowa,2018,4784,22619,23
+Imidacloprid,Iowa,2019,4167,19729,19
+Imidacloprid,Kansas,2013,56131,65883,0
+Imidacloprid,Kansas,2014,83489,103138,0
+Imidacloprid,Kansas,2015,853,4866,62
+Imidacloprid,Kansas,2016,2893,4878,23
+Imidacloprid,Kansas,2017,4781,7373,49
+Imidacloprid,Kansas,2018,9206,12302,53
+Imidacloprid,Kansas,2019,18293,24952,38
+Imidacloprid,Kentucky,2013,29056,31505,0
+Imidacloprid,Kentucky,2014,42181,68678,0
+Imidacloprid,Kentucky,2015,7164,8662,0
+Imidacloprid,Kentucky,2016,9493,9884,2
+Imidacloprid,Kentucky,2017,8266,14566,13
+Imidacloprid,Kentucky,2018,6391,9923,35
+Imidacloprid,Kentucky,2019,3891,9721,46
+Imidacloprid,Louisiana,2013,29617,33820,6
+Imidacloprid,Louisiana,2014,39487,45677,3
+Imidacloprid,Louisiana,2015,13763,17206,16
+Imidacloprid,Louisiana,2016,21535,22820,9
+Imidacloprid,Louisiana,2017,39444,53917,20
+Imidacloprid,Louisiana,2018,40103,40848,15
+Imidacloprid,Louisiana,2019,31193,32966,17
+Imidacloprid,Maine,2013,3982,3973,0
+Imidacloprid,Maine,2014,7059,7042,0
+Imidacloprid,Maine,2015,3899,3910,0
+Imidacloprid,Maine,2016,4040,4040,0
+Imidacloprid,Maine,2017,11551,11719,0
+Imidacloprid,Maine,2018,6136,6136,0
+Imidacloprid,Maine,2019,5560,5560,0
+Imidacloprid,Maryland,2013,7806,11439,0
+Imidacloprid,Maryland,2014,5052,7183,0
+Imidacloprid,Maryland,2015,439,426,0
+Imidacloprid,Maryland,2016,187,189,0
+Imidacloprid,Maryland,2017,548,546,0
+Imidacloprid,Maryland,2018,664,672,0
+Imidacloprid,Maryland,2019,495,2565,6
+Imidacloprid,Massachusetts,2013,1333,1317,0
+Imidacloprid,Massachusetts,2014,988,988,0
+Imidacloprid,Massachusetts,2015,556,556,0
+Imidacloprid,Massachusetts,2016,479,479,0
+Imidacloprid,Massachusetts,2017,1834,1883,0
+Imidacloprid,Massachusetts,2018,1790,1790,0
+Imidacloprid,Massachusetts,2019,1654,1654,0
+Imidacloprid,Michigan,2013,39338,43632,0
+Imidacloprid,Michigan,2014,30228,37568,0
+Imidacloprid,Michigan,2015,14530,18111,6
+Imidacloprid,Michigan,2016,14729,18803,0
+Imidacloprid,Michigan,2017,13832,19626,0
+Imidacloprid,Michigan,2018,20426,23846,1
+Imidacloprid,Michigan,2019,18438,21149,1
+Imidacloprid,Minnesota,2013,72971,75162,0
+Imidacloprid,Minnesota,2014,62156,72135,0
+Imidacloprid,Minnesota,2015,19385,21973,6
+Imidacloprid,Minnesota,2016,1632,8859,39
+Imidacloprid,Minnesota,2017,5191,11574,15
+Imidacloprid,Minnesota,2018,1122,11636,29
+Imidacloprid,Minnesota,2019,1678,13187,18
+Imidacloprid,Mississippi,2013,24211,27208,6
+Imidacloprid,Mississippi,2014,27842,36380,0
+Imidacloprid,Mississippi,2015,11103,19200,20
+Imidacloprid,Mississippi,2016,11154,22312,17
+Imidacloprid,Mississippi,2017,24517,52048,18
+Imidacloprid,Mississippi,2018,17794,38500,22
+Imidacloprid,Mississippi,2019,13192,24269,31
+Imidacloprid,Missouri,2013,50965,56184,5
+Imidacloprid,Missouri,2014,89247,117654,30
+Imidacloprid,Missouri,2015,9470,16828,27
+Imidacloprid,Missouri,2016,12100,15604,73
+Imidacloprid,Missouri,2017,7536,19792,93
+Imidacloprid,Missouri,2018,1549,6652,25
+Imidacloprid,Missouri,2019,16868,22121,25
+Imidacloprid,Montana,2013,38783,40340,2
+Imidacloprid,Montana,2014,19406,21228,1
+Imidacloprid,Montana,2015,1172,2256,25
+Imidacloprid,Montana,2016,229,351,25
+Imidacloprid,Montana,2017,72,86,15
+Imidacloprid,Montana,2018,263,2007,22
+Imidacloprid,Montana,2019,151,1195,18
+Imidacloprid,Nebraska,2013,37315,40437,0
+Imidacloprid,Nebraska,2014,85560,88108,6
+Imidacloprid,Nebraska,2015,10454,12241,23
+Imidacloprid,Nebraska,2016,3529,4194,9
+Imidacloprid,Nebraska,2017,1011,2146,48
+Imidacloprid,Nebraska,2018,2969,7104,59
+Imidacloprid,Nebraska,2019,5925,7880,37
+Imidacloprid,Nevada,2013,1417,1417,0
+Imidacloprid,Nevada,2014,1275,1275,0
+Imidacloprid,Nevada,2015,654,654,0
+Imidacloprid,Nevada,2016,575,575,0
+Imidacloprid,Nevada,2017,336,336,0
+Imidacloprid,Nevada,2018,45,45,0
+Imidacloprid,Nevada,2019,80,80,0
+Imidacloprid,New Hampshire,2013,203,199,0
+Imidacloprid,New Hampshire,2014,191,178,0
+Imidacloprid,New Hampshire,2015,128,133,0
+Imidacloprid,New Hampshire,2016,93,93,0
+Imidacloprid,New Hampshire,2017,251,271,0
+Imidacloprid,New Hampshire,2018,445,445,0
+Imidacloprid,New Hampshire,2019,401,401,0
+Imidacloprid,New Jersey,2013,1374,1931,0
+Imidacloprid,New Jersey,2014,2188,2659,0
+Imidacloprid,New Jersey,2015,842,1230,0
+Imidacloprid,New Jersey,2016,302,831,1
+Imidacloprid,New Jersey,2017,705,2079,1
+Imidacloprid,New Jersey,2018,947,2499,1
+Imidacloprid,New Jersey,2019,4340,4710,1
+Imidacloprid,New Mexico,2013,4036,4906,0
+Imidacloprid,New Mexico,2014,3549,4369,1
+Imidacloprid,New Mexico,2015,1582,5805,0
+Imidacloprid,New Mexico,2016,971,1042,1
+Imidacloprid,New Mexico,2017,345,384,2
+Imidacloprid,New Mexico,2018,1672,1723,1
+Imidacloprid,New Mexico,2019,1276,1276,0
+Imidacloprid,New York,2013,24074,27105,0
+Imidacloprid,New York,2014,19064,24903,0
+Imidacloprid,New York,2015,2093,2584,4
+Imidacloprid,New York,2016,3060,3391,0
+Imidacloprid,New York,2017,9500,13727,0
+Imidacloprid,New York,2018,7852,10659,0
+Imidacloprid,New York,2019,6809,14208,0
+Imidacloprid,North Carolina,2013,33315,44442,0
+Imidacloprid,North Carolina,2014,51415,61681,0
+Imidacloprid,North Carolina,2015,28077,29814,1
+Imidacloprid,North Carolina,2016,50856,54274,0
+Imidacloprid,North Carolina,2017,51927,54312,0
+Imidacloprid,North Carolina,2018,71328,79464,0
+Imidacloprid,North Carolina,2019,80685,93373,8
+Imidacloprid,North Dakota,2013,90872,94194,0
+Imidacloprid,North Dakota,2014,56010,73909,1
+Imidacloprid,North Dakota,2015,15322,30952,20
+Imidacloprid,North Dakota,2016,5615,5756,4
+Imidacloprid,North Dakota,2017,3597,9158,27
+Imidacloprid,North Dakota,2018,363,4085,37
+Imidacloprid,North Dakota,2019,2304,2304,0
+Imidacloprid,Ohio,2013,68921,71062,0
+Imidacloprid,Ohio,2014,70772,73628,1
+Imidacloprid,Ohio,2015,4343,12537,1
+Imidacloprid,Ohio,2016,1169,2504,0
+Imidacloprid,Ohio,2017,1469,6020,17
+Imidacloprid,Ohio,2018,5368,11134,18
+Imidacloprid,Ohio,2019,2370,13261,22
+Imidacloprid,Oklahoma,2013,57736,66082,1
+Imidacloprid,Oklahoma,2014,40397,43832,1
+Imidacloprid,Oklahoma,2015,3033,12999,29
+Imidacloprid,Oklahoma,2016,755,1385,37
+Imidacloprid,Oklahoma,2017,1556,3323,37
+Imidacloprid,Oklahoma,2018,2548,15045,28
+Imidacloprid,Oklahoma,2019,18982,26035,8
+Imidacloprid,Oregon,2013,10662,17184,0
+Imidacloprid,Oregon,2014,11576,14775,0
+Imidacloprid,Oregon,2015,8887,10152,1
+Imidacloprid,Oregon,2016,8581,9181,0
+Imidacloprid,Oregon,2017,5745,6736,0
+Imidacloprid,Oregon,2018,5944,8801,1
+Imidacloprid,Oregon,2019,12716,15082,1
+Imidacloprid,Pennsylvania,2013,6115,7713,0
+Imidacloprid,Pennsylvania,2014,15773,20049,0
+Imidacloprid,Pennsylvania,2015,4495,5100,0
+Imidacloprid,Pennsylvania,2016,3089,3919,0
+Imidacloprid,Pennsylvania,2017,5265,5802,0
+Imidacloprid,Pennsylvania,2018,6565,6884,0
+Imidacloprid,Pennsylvania,2019,5780,8662,0
+Imidacloprid,Rhode Island,2013,134,118,0
+Imidacloprid,Rhode Island,2014,103,101,0
+Imidacloprid,Rhode Island,2015,56,57,0
+Imidacloprid,Rhode Island,2016,48,48,0
+Imidacloprid,Rhode Island,2017,218,221,0
+Imidacloprid,Rhode Island,2018,144,144,0
+Imidacloprid,Rhode Island,2019,164,164,0
+Imidacloprid,South Carolina,2013,8081,11776,0
+Imidacloprid,South Carolina,2014,9295,14547,0
+Imidacloprid,South Carolina,2015,9391,12753,0
+Imidacloprid,South Carolina,2016,17382,20855,0
+Imidacloprid,South Carolina,2017,5949,9685,0
+Imidacloprid,South Carolina,2018,28424,39933,7
+Imidacloprid,South Carolina,2019,13082,40538,8
+Imidacloprid,South Dakota,2013,86305,90997,6
+Imidacloprid,South Dakota,2014,30534,33964,5
+Imidacloprid,South Dakota,2015,1019,5364,20
+Imidacloprid,South Dakota,2016,866,2000,10
+Imidacloprid,South Dakota,2017,684,1833,13
+Imidacloprid,South Dakota,2018,1140,2882,26
+Imidacloprid,South Dakota,2019,3,4003,6
+Imidacloprid,Tennessee,2013,13010,26210,1
+Imidacloprid,Tennessee,2014,24267,41863,4
+Imidacloprid,Tennessee,2015,6852,12603,12
+Imidacloprid,Tennessee,2016,3104,8895,13
+Imidacloprid,Tennessee,2017,25636,44681,7
+Imidacloprid,Tennessee,2018,5197,8286,9
+Imidacloprid,Tennessee,2019,2436,7404,27
+Imidacloprid,Texas,2013,113094,121306,5
+Imidacloprid,Texas,2014,137803,139940,5
+Imidacloprid,Texas,2015,44503,59753,14
+Imidacloprid,Texas,2016,23815,29739,42
+Imidacloprid,Texas,2017,52339,61169,45
+Imidacloprid,Texas,2018,45854,77135,38
+Imidacloprid,Texas,2019,63508,111306,67
+Imidacloprid,Utah,2013,1289,1340,0
+Imidacloprid,Utah,2014,910,923,0
+Imidacloprid,Utah,2015,399,410,0
+Imidacloprid,Utah,2016,138,141,0
+Imidacloprid,Utah,2017,44,44,0
+Imidacloprid,Utah,2018,35,35,0
+Imidacloprid,Utah,2019,39,39,0
+Imidacloprid,Vermont,2013,347,316,0
+Imidacloprid,Vermont,2014,462,444,0
+Imidacloprid,Vermont,2015,162,162,0
+Imidacloprid,Vermont,2016,75,75,0
+Imidacloprid,Vermont,2017,287,320,0
+Imidacloprid,Vermont,2018,500,500,0
+Imidacloprid,Vermont,2019,552,552,0
+Imidacloprid,Virginia,2013,13704,18875,4
+Imidacloprid,Virginia,2014,22058,28423,0
+Imidacloprid,Virginia,2015,10133,10168,0
+Imidacloprid,Virginia,2016,7038,7183,0
+Imidacloprid,Virginia,2017,9515,9626,0
+Imidacloprid,Virginia,2018,12235,12479,21
+Imidacloprid,Virginia,2019,11960,16640,54
+Imidacloprid,Washington,2013,37278,39549,0
+Imidacloprid,Washington,2014,39420,43839,0
+Imidacloprid,Washington,2015,45608,46358,0
+Imidacloprid,Washington,2016,26776,29890,0
+Imidacloprid,Washington,2017,17556,23022,2
+Imidacloprid,Washington,2018,16382,19201,0
+Imidacloprid,Washington,2019,11936,14180,0
+Imidacloprid,West Virginia,2013,455,782,0
+Imidacloprid,West Virginia,2014,804,1446,0
+Imidacloprid,West Virginia,2015,229,579,0
+Imidacloprid,West Virginia,2016,27,71,0
+Imidacloprid,West Virginia,2017,172,195,17
+Imidacloprid,West Virginia,2018,141,647,23
+Imidacloprid,West Virginia,2019,19,763,38
+Imidacloprid,Wisconsin,2013,18458,21403,0
+Imidacloprid,Wisconsin,2014,16611,21602,1
+Imidacloprid,Wisconsin,2015,4367,7235,0
+Imidacloprid,Wisconsin,2016,8054,10013,0
+Imidacloprid,Wisconsin,2017,4116,15140,0
+Imidacloprid,Wisconsin,2018,6299,11221,1
+Imidacloprid,Wisconsin,2019,12149,13632,1
+Imidacloprid,Wyoming,2013,648,586,0
+Imidacloprid,Wyoming,2014,659,667,0
+Imidacloprid,Wyoming,2015,106,106,0
+Imidacloprid,Wyoming,2016,8,8,0
+Imidacloprid,Wyoming,2017,0,0,0
+Imidacloprid,Wyoming,2018,0,0,0
+Imidacloprid,Wyoming,2019,0,0,0
