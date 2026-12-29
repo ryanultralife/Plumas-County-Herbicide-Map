@@ -1,16 +1,16 @@
 {
   "label": "Water test results, not spraying",
-  "loader_rows": 200333,
+  "loader_rows": 262231,
   "classification": {
-    "pesticide_sample_results": 194458,
+    "pesticide_sample_results": 256356,
     "qc": 3771,
     "surrogates_and_recoveries": 1590,
     "non_pesticide_analytes": 514
   },
   "shown": {
     "CA": {
-      "sites": 379,
-      "results": 13825
+      "sites": 1270,
+      "results": 75153
     },
     "IA": {
       "sites": 100,
@@ -33,8 +33,8 @@
       "results": 20913
     },
     "KS": {
-      "sites": 80,
-      "results": 30940
+      "sites": 79,
+      "results": 30929
     },
     "TN": {
       "sites": 107,
@@ -49,10 +49,13 @@
     "non_pesticide_analyte_on_map": 1229,
     "wastewater_or_septic": 458,
     "lab_extract_medium": 14,
-    "unit_mixup": 1,
-    "suspected_miscoded_nondetect": 1286,
+    "unit_mixup": 6,
+    "suspected_miscoded_nondetect": 1341,
+    "neighbor_state_agency_on_border": 11,
     "implausible_magnitude": 1,
     "unknown_medium": 97,
+    "unclear_sample_type": 301,
+    "placeholder_coordinates": 209,
     "no_coordinates": 52,
     "no_coordinates_CA": 52,
     "nid_impossible_latitude_held": 2,
@@ -72,9 +75,14 @@
     "ri_newport_wqp": 70,
     "ca_central_coast_ceden": 454,
     "ca_santa_monica_bay_wqp": 18,
-    "ks_statewide_wqp": 1287,
+    "ks_statewide_wqp": 1298,
     "tn_al_tennessee_basin_wqp": 1,
     "tx_houston_buffalo_bayou_wqp": 97,
+    "ca_r2_ceden": 11,
+    "ca_r4_ceden": 6,
+    "ca_r8_ceden": 43,
+    "ca_r9_ceden": 500,
+    "ca_r9_surf": 10,
     "cvrwqcb_pra279_passive": 10,
     "nid_aquatic_pesticide": 2,
     "ceden_plumas_pesticides": 6,
