@@ -37,7 +37,7 @@
     "gallons": 1079.15,
     "pounds": 27066.89,
     "applications": 2469.0,
-    "fertilizer_flag_rows": 4,
+    "fertilizer_flag_rows": 5,
     "agencies": {
       "NYC DEP": {
         "rows": 5,
@@ -70,7 +70,7 @@
     "gallons": 2989.74,
     "pounds": 24703.55,
     "applications": 2181.0,
-    "fertilizer_flag_rows": 4,
+    "fertilizer_flag_rows": 5,
     "agencies": {
       "NYC DEP": {
         "rows": 2,
@@ -97,7 +97,7 @@
     "gallons": 1287.8,
     "pounds": 25141.31,
     "applications": 3086.0,
-    "fertilizer_flag_rows": 5,
+    "fertilizer_flag_rows": 6,
     "agencies": {
       "NYC DEP": {
         "rows": 2,
@@ -151,7 +151,7 @@
     "gallons": 1562.6,
     "pounds": 63149.6,
     "applications": 3680.0,
-    "fertilizer_flag_rows": 5,
+    "fertilizer_flag_rows": 6,
     "agencies": {
       "NYC DEP": {
         "rows": 4,

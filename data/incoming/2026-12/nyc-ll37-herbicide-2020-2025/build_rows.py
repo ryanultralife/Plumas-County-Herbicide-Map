@@ -27,11 +27,39 @@ DILUTION = {
 }
 
 FERT_RULE = (
-    'Flagged when the printed product name contains "fertilizer" and the row is in the report herbicide section. '
-    'These are fertilizer-plus-herbicide products. Where the name states a herbicide concentration, it is below 1 percent '
-    '(0.08 to 0.43 percent; one Andersons fertilizer also lists 1.0 percent Ronstar beside 0.125 percent Dimension). '
-    'Products with a low percentage that do not say fertilizer are not flagged.'
+    'Flagged when the row is in the report herbicide section and either the printed product name contains "fertilizer", '
+    'or the EPA registration label shows the product is fertilizer-based. '
+    'Where a flagged name states a herbicide concentration, it is usually below 1 percent (0.08 to 0.43 percent); '
+    'one Andersons fertilizer lists 1.0 percent Ronstar beside 0.125 percent Dimension. '
+    'A low stated concentration alone is not enough to flag a product.'
 )
+
+AWARD_BASIS = (
+    'EPA registration 53883-172-57131 is listed as EC Grow "Award 18-0-5 w .37 Prodiamine" '
+    '(https://labelsds.com/view-product?product=6862). EC Grow describes AWARD Turf Fertilizer with Prodiamine '
+    'and lists a 0.37 percent load (https://ecgrowproturf.com/index.php/product/prodiamine/). '
+    'The same base registration, 53883-172, is the registration behind Choice Turf Premium Lawn Care Fertilizer with 0.37% Prodiamine.'
+)
+GREEN_BASIS = (
+    'EPA registration 62719-486-534 is a supplemental registration of 62719-486, Dimension 0.1% FG. '
+    'The EPA-accepted label for 62719-486 includes a guaranteed fertilizer analysis and says '
+    'the turf herbicide and fertilizer components in this product are not effective until activated by rainfall or irrigation '
+    '(https://www3.epa.gov/pesticides/chem_search/ppls/062719-00486-20241113.pdf).'
+)
+NAME_BASIS = 'The printed product name contains "fertilizer" and the row is in the report herbicide section.'
+CLEARCAST_NOTE = (
+    'Printed as 2,154.4 gallons and 116 applications. The same figure is printed in the 2022 citywide ten-most-frequent products table, '
+    'the Parks ten-most-frequent table, and the Parks complete product listing, and it is included in the printed citywide herbicide total of 2,990 gallons. '
+    'Other years of Parks Clearcast are 9.46 to 84.5 gallons. The 2022 report names imazamox among the active ingredients most frequently used, '
+    'but it does not explain this volume. The printed figure is kept and flagged as an unexplained outlier.'
+)
+HELENA_NOTE = 'Thiophanate-methyl is printed on this row in the Parks herbicide listing, between other herbicide products. It is kept as printed.'
+ALA_NOTE = 'Alachlor; Imazaquin is printed on this row in the 2025 Appendix 2 herbicide rows for DEP. It is kept as printed.'
+TRUNC_NOTE = 'The report prints this product name cut off at the end of the name field. The printed text is kept.'
+LABEL_FERTILIZER_EPA = {
+    '53883-172-57131': AWARD_BASIS,
+    '62719-486-534': GREEN_BASIS,
+}
 
 def clean_name(epa, product):
     epa = (epa or '').strip()
@@ -46,10 +74,25 @@ def clean_name(epa, product):
     product = product.replace('Non- Crop', 'Non-Crop')
     product = product.replace('GOOSE/CRABGRAS S', 'GOOSE/CRABGRASS')
     product = product.replace('PRE- EMERGENCE', 'PRE-EMERGENCE')
+    product = product.replace('BRUSH-B- GON', 'BRUSH-B-GON')
     return epa, product
 
-def fertilizer_flag(product):
-    return 'fertilizer' in (product or '').lower()
+def fertilizer_flag(product, epa=''):
+    return 'fertilizer' in (product or '').lower() or (epa or '') in LABEL_FERTILIZER_EPA
+
+def clean_ai(ai):
+    ai = ai or ''
+    ai = ai.replace(' responsible for the technical FDNY manages Table 22 summarizes', '')
+    ai = ai.replace(' ensures compliance City, provides a property records. by DCAS. pesticide products', '')
+    ai = ai.replace(' ensures compliance city, provides a property records. by DCAS. pesticide products', '')
+    ai = ai.replace('Glyphosate, 3 isopropylamine salt', 'Glyphosate, isopropylamine salt')
+    ai = ai.replace('Dicamba, 3 dimethylamine salt', 'Dicamba, dimethylamine salt')
+    ai = ai.replace('dimethylammoniu m', 'dimethylammonium')
+    ai = ai.replace('Aminocyclopyrachl or', 'Aminocyclopyrachlor')
+    ai = ai.replace('triisopropanolamin e', 'triisopropanolamine')
+    ai = ai.replace('monoethanolamin e', 'monoethanolamine')
+    ai = re.sub(r'- (?=[A-Za-z])', '-', ai)
+    return re.sub(r'\s+', ' ', ai).strip()
 
 rows_in = json.loads(EXTRACT.read_text())
 out = []
@@ -138,7 +181,8 @@ out.sort(key=lambda r: (r['year'], r['agency'], r['product'], r['epa_reg']))
 
 staged = []
 for i, r in enumerate(out, 1):
-    flag = fertilizer_flag(r['product'])
+    r['active_ingredients'] = clean_ai(r['active_ingredients'])
+    flag = fertilizer_flag(r['product'], r['epa_reg'])
     props = {
         'record_kind': 'unmapped_annual_total',
         'grain': 'agency_by_product_annual',
@@ -157,6 +201,16 @@ for i, r in enumerate(out, 1):
     }
     if flag:
         props['fertilizer_flag_rule'] = FERT_RULE
+        props['fertilizer_flag_basis'] = LABEL_FERTILIZER_EPA.get(r['epa_reg'], NAME_BASIS)
+    if r['year'] == 2022 and r['agency'] == 'NYC Parks' and r['product'].upper().startswith('CLEARCAST'):
+        props['quantity_review'] = 'unexplained_outlier'
+        props['quantity_review_note'] = CLEARCAST_NOTE
+    if r['epa_reg'] == '87373-4-5905':
+        props['ingredient_note'] = HELENA_NOTE
+    if r['epa_reg'] == '241-329' and 'Alachlor' in r['active_ingredients']:
+        props['ingredient_note'] = ALA_NOTE
+    if r['product'].endswith(('HERBICI', 'ORNAMENTA', 'CRABGRASS P', 'CONTROL (')):
+        props['product_name_note'] = TRUNC_NOTE
     if r['pdf_page'] != '':
         props['pdf_page'] = r['pdf_page']
     if r['epa_note']:
@@ -195,7 +249,7 @@ for r in out:
     a['gallons'] += r['gallons']
     a['pounds'] += r['pounds']
     a['applications'] += r['applications']
-    if fertilizer_flag(r['product']):
+    if fertilizer_flag(r['product'], r['epa_reg']):
         b['fert_rows'] += 1
 
 summary = {}
