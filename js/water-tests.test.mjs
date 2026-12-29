@@ -11,7 +11,7 @@ vm.runInContext(read('./water-tests.js'), context);
 vm.runInContext(read('./state-water-map.js'), context);
 const WaterTests = context.WaterTests;
 const StateWaterMap = context.StateWaterMap;
-const ca = JSON.parse(read('../data/water_tests/ca.geojson'));
+const ca = WaterTests.unpack(JSON.parse(read('../data/water_tests/ca.geojson')));
 const ia = JSON.parse(read('../data/water_tests/ia.geojson'));
 const ri = JSON.parse(read('../data/water_tests/ri.geojson'));
 const html = read('../index.html');
@@ -20,10 +20,10 @@ const rhode = read('../states/rhode-island/index.html');
 
 test('extracts are water test results, not spraying, with sites and results', () => {
   assert.equal(ca.metadata.record_type, 'water_pesticide_sample_results_not_applications');
-  assert.equal(ca.features.length, 379);
+  assert.equal(ca.features.length, 1270);
   assert.equal(ia.features.length, 100);
   assert.equal(ri.features.length, 86);
-  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 13825);
+  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 75153);
   assert.equal(ia.features.reduce((n, f) => n + f.properties.n, 0), 54134);
   const riResults = ri.features.reduce((n, f) => n + f.properties.n, 0);
   assert.equal(riResults, 2934);
@@ -213,4 +213,27 @@ test('new states have extracts, media labels and usable grouped popups', () => {
   assert.equal(WaterTests.mediaLabel('Spring water'), 'spring water');
   assert.equal(WaterTests.mediaLabel('Well water'), 'well water');
   assert.match(WaterTests.resultLine(['2024-01-01', 'Atrazine', 'estimated', '1.2', 'ug/L', 'Water']), /detected, estimated value/);
+});
+
+test('California drinking-water and trace popups read plainly', async () => {
+  const system = ca.features.find(f => f.properties.summary_note && f.properties.n_detected > 0);
+  const popup = WaterTests.popupHtml(system);
+  assert.match(popup, /center of this water system/);
+  assert.match(popup, /One result per chemical is shown for samples since January 2025/);
+  assert.match(popup, /untreated source water/);
+  assert.match(popup, /represents \d[\d,]* results?/);
+  const trace = ca.features.flatMap(f => f.properties.results).find(r => r[2] === 'estimated_detect' && r[3] == null);
+  const line = WaterTests.resultLine(trace);
+  assert.match(line, /detected below the reporting limit<\/b>, no amount given/);
+  assert.doesNotMatch(line, /null|undefined|<\/b> 0/);
+  assert.equal(WaterTests.mediaLabel('Untreated well water'), 'untreated well water');
+  assert.equal(WaterTests.mediaLabel('Runoff'), 'runoff sample');
+  context.fetch = () => Promise.resolve({ ok: true, json: () => Promise.resolve(JSON.parse(read('../data/water_tests/ca.geojson'))) });
+  const loaded = await WaterTests.load('CA');
+  assert.equal(typeof loaded.features[0].properties.results[0][1], 'string');
+  assert.match(WaterTests.popupHtml(loaded.features[0]), /California Department of Pesticide Regulation/);
+  const groups = WaterTests.groupFeatures(ca.features, WaterTests.clusterStep(6, ca.features.length));
+  assert.ok(groups.length < 200);
+  const biggest = groups.reduce((a, b) => (b.features.length > a.features.length ? b : a));
+  assert.ok(WaterTests.popupHtml(biggest.features).length < 600000);
 });
