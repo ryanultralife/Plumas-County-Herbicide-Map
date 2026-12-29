@@ -116,7 +116,10 @@ def nice_name(s):
 
 
 def year_cell(county, year, n):
-    return 'not in yet' if year in DATA['not_in_yet'].get(county, []) else num(n)
+    part = year in DATA['partly_in'].get(county, [])
+    if year in DATA['not_in_yet'].get(county, []) or (part and not n):
+        return 'not in yet'
+    return num(n) + (' so far' if part else '')
 
 
 def map_html(c):
@@ -226,8 +229,10 @@ def sec_ca(c, pounds=True):
         bits.append(f'{num(air)} applications were reported as made from the air and {num(me.get("ground", 0))} from the ground.' if air else f'None were reported as made from the air; {num(me.get("ground", 0))} were made from the ground.')
         if me.get('fumigation', 0) >= 50:
             bits.append(f'{num(me["fumigation"])} were reported as fumigations.')
+        if me.get('other', 0):
+            bits.append(f'{num(me["other"])} were reported as another method.')
         if me.get('not stated', 0):
-            bits.append(f'{num(me["not stated"])} do not say, mostly monthly reports from pest control businesses and agencies.' if me['not stated'] >= 1000 else f'{num(me["not stated"])} do not say.')
+            bits.append(f'{num(me["not stated"])} do not say.')
     if c.get('forestry', 0) >= 50:
         bits.append(f'{num(c["forestry"])} were reported on forest or timber sites.')
     if bits:
@@ -268,7 +273,7 @@ def sec_limits(ca=True):
         x += ('<li>Each application is counted once, under its heaviest active ingredient. An application that also held a smaller amount of this chemical is not in these counts.</li>'
               '<li>California requires reports for farm use and for hired applicators. Home and garden use by residents does not have to be reported.</li>'
               '<li>Alameda County stops at 2023 here. Its 2024 and 2025 reports are not in these counts yet.</li>'
-              '<li>2025 comes from records the state released on request in December 2026, before its own yearly release. Plumas and Stanislaus use their county\'s records for 2025, which can count slightly differently.</li>')
+              '<li>2025 comes from records the state released on request in December 2026, before its own yearly release. Stanislaus uses its county\'s own records for 2025, which can count slightly differently. Plumas also uses its county\'s records, and those cover mostly forestry herbicides so far.</li>')
     x += '<li>These pages count use. They say nothing about whether a use was safe, lawful or needed.</li></ul>'
     return x
 

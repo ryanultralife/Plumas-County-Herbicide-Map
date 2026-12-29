@@ -28,6 +28,15 @@ test('each page states the stored count, and its county table adds up to it', ()
   }
 });
 
+test('month and method tallies add up to the same count', () => {
+  const sum = (o) => Object.values(o || {}).reduce((a, b) => a + b, 0);
+  for (const s of slugs) {
+    const c = data.chemicals[s];
+    assert.equal(sum(c.months), total(c), s);
+    assert.equal(sum(c.methods), total(c), s);
+  }
+});
+
 test('the pages count use and make no health, safety or science claim', () => {
   const claim = /\b(cancer|carcinogen|toxic|poison|harmful|hazard|dangerous|risk|safe to|unsafe|banned|endocrine|neuro|parkinson|disease risk|illness|contaminat|retract|wol(?:f|ves))/i;
   for (const s of fresh) {

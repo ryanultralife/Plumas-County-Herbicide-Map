@@ -9,6 +9,8 @@ time from this file, so a visit or a crawl never touches the database.
 - `counties`: `{county: [applications by year, pounds by year]}`, years in the order of the top-level `years`.
 - Alameda County 2024 and 2025 are left out (`not_in_yet`). The county export for those years names ingredients
   and units differently, and holds about a sixth of the applications the state reports.
+- Plumas County 2025 (`partly_in`) comes from a county export that covers mostly forestry herbicides, so pages
+  show its 2025 numbers as "so far".
 - `usgs`: USGS county farm-use estimates summed to states, `{state: {year: [low, high, counties with no low]}}`.
   These are estimates and stay apart from the application counts.
 - `other_records`: agencies outside California whose records name the chemical. Names only, no counts, because
