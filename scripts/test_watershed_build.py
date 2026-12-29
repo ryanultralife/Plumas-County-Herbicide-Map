@@ -40,6 +40,36 @@ class ChemClassTest(unittest.TestCase):
         self.assertEqual(chem_class("MINERAL OIL"), "adjuvant")
         self.assertEqual(chem_class("CHLOROPICRIN"), "fumigant")
 
+    def test_ranking_list_includes_missed_herbicides_and_combines_salts(self):
+        from herbicide_rank import canonical_chemical, is_herbicide
+        for name in ("EPTC", "ENDOTHALL, DIPOTASSIUM SALT", "BROMOXYNIL OCTANOATE", "ACROLEIN", "CLOMAZONE", "PROMETRYN", "ORTHOSULFAMURON", "CYHALOFOP-BUTYL", "PENOXSULAM", "TEBUTHIURON", "BISPYRIBAC-SODIUM", "FLORPYRAUXIFEN-BENZYL", "MECOPROP-P", "MCPP-P, DMA SALT"):
+            self.assertTrue(is_herbicide(name), name)
+        self.assertFalse(is_herbicide("SULFUR"))
+        self.assertFalse(is_herbicide("MINERAL OIL"))
+        self.assertEqual(canonical_chemical("GLYPHOSATE, POTASSIUM SALT"), "Glyphosate and salts")
+        self.assertEqual(canonical_chemical("GLYPHOSATE, ISOPROPYLAMINE SALT"), "Glyphosate and salts")
+        self.assertEqual(canonical_chemical("DIGLYCOLAMINE SALT OF 3,6-DICHLORO-O-ANISIC ACID"), "Dicamba and salts")
+
+    def test_private_timber_names_are_grouped(self):
+        from timber_names import public_label
+        self.assertEqual(public_label("EMMET AND MARIANN JONES TRUST"), "Private landowners")
+        self.assertEqual(public_label("FRED & DIANE MASSETTI"), "Private landowners")
+        self.assertEqual(public_label("BEAR RIVER LLC C/O DANE LOWRY"), "BEAR RIVER LLC")
+        self.assertEqual(public_label("JANE DOE C/O JOHN DOE"), "Private landowners")
+        self.assertEqual(public_label("Private individual (withheld)"), "Private landowners")
+        self.assertEqual(public_label("SIERRA PACIFIC INDUSTRIES-STIRLING DIST."), "Sierra Pacific Industries")
+        self.assertEqual(public_label("COLLINS PINE COMPANY |"), "Collins Pine Company")
+        self.assertEqual(public_label("PACIFIC FOREST TRUST"), "PACIFIC FOREST TRUST")
+        self.assertEqual(public_label(""), "Unknown")
+
+    def test_outlier_rule_holds_extreme_timber_rate(self):
+        from pur_outliers import is_held_out, median_rates
+        observations = [("IMAZAPYR", 1.0, 2.0)] * 8
+        observations.append(("IMAZAPYR", 1966.8, 20.0))
+        medians = median_rates((name, lbs, acres) for name, lbs, acres in observations)
+        self.assertTrue(is_held_out("IMAZAPYR", 1966.8, 20.0, medians))
+        self.assertFalse(is_held_out("IMAZAPYR", 1.0, 2.0, medians))
+
 
 if __name__ == "__main__":
     unittest.main()

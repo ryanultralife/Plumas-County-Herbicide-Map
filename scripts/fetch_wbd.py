@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Download USGS WBD polygons used by the watershed layers.
 
-Writes simplified GeoJSON under /tmp by default. National HUC2/HUC4/HUC8
+Writes simplified GeoJSON under data/raw/wbd by default. National HUC2/HUC4/HUC8
 and California plus Oregon HUC12 are enough for the published map.
 """
 from __future__ import annotations
@@ -42,7 +42,7 @@ def collect(layer, where, fields, tolerance, page=400):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default="/tmp/spraymap-src/wbd")
+    ap.add_argument("--out", default=os.environ.get("SPRAYMAP_WBD_DIR") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "raw", "wbd"))
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
 

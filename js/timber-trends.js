@@ -1,6 +1,6 @@
 /* California timberland pesticide-use table.
-   Built from PUR site code 30000. Company names are only those the site
-   already publishes; everyone else is grouped as Unknown. */
+   Built from PUR site code 30000. Private individuals are grouped as
+   Private landowners. Operators with no published name are Unknown. */
 (function (root) {
   var cache = null;
 
@@ -39,6 +39,7 @@
       header.forEach(function (h, idx) { obj[h] = cols[idx]; });
       obj.pounds = +obj.pounds || 0;
       obj.applications = +obj.applications || 0;
+      obj.held_out_records = +obj.held_out_records || 0;
       obj.year = +obj.year || obj.year;
       return obj;
     });
@@ -120,20 +121,36 @@
     return lines.join('\n');
   }
 
+  function yearSummary(rows) {
+    var by = {};
+    rows.forEach(function (r) {
+      var rec = by[r.year] || { pounds: 0, applications: 0 };
+      rec.pounds += r.pounds;
+      rec.applications += r.applications;
+      by[r.year] = rec;
+    });
+    var years = Object.keys(by).sort();
+    if (!years.length) return '';
+    var html = '<table><thead><tr><th>Year</th><th>Pounds</th><th>Chemical uses</th></tr></thead><tbody>';
+    years.forEach(function (year) {
+      html += '<tr><td>' + esc(year) + '</td><td>' + Math.round(by[year].pounds).toLocaleString() + '</td><td>' + by[year].applications.toLocaleString() + '</td></tr>';
+    });
+    return html + '</tbody></table><p class="note">Each ingredient is listed on its own row, so a tank mix counts once under each chemical.</p>';
+  }
+
   function render(card, data, filters) {
     var rows = data.rows.filter(function (r) { return matches(r, filters); });
     rows.sort(function (a, b) { return b.pounds - a.pounds; });
     var shown = rows.slice(0, 250);
     var lbs = rows.reduce(function (s, r) { return s + r.pounds; }, 0);
-    var apps = rows.reduce(function (s, r) { return s + r.applications; }, 0);
     var summary = data.summary || {};
     var html = '<h2>California timberland pesticide use</h2>';
-    html += '<p class="sub">Annual PUR records with site code 30000, Forest, timberland. Placed by survey section into USGS watersheds.</p>';
-    html += '<p class="note">Unnamed operators are grouped as <b>Unknown</b>. ';
+    html += '<p class="sub">Annual PUR records with site code 30000, Forest, timberland. Placed by survey section into USGS watersheds. Years 2020–2025. 2025 was released on a records request and is not yet in the published annual archive.</p>';
+    html += '<p class="note">Private individuals, couples, family trusts, and care-of personal names are grouped as <b>Private landowners</b>. Operators with no published name are <b>Unknown</b>. ';
     if (summary.unknown_share_of_lbs != null) {
       html += 'Unknown operators account for ' + (Math.round(summary.unknown_share_of_lbs * 1000) / 10) + '% of timberland pounds in this table. ';
     }
-    html += 'Private individuals are not newly named here.</p>';
+    html += 'Each ingredient’s pounds are listed under that ingredient. Extreme records are held out of these totals and listed in <a href="data/timberland/flagged_records.json">flagged records</a>.</p>';
     html += '<div class="timber-filters" style="display:flex;flex-wrap:wrap;gap:8px;margin:8px 0">';
     html += select('timberCounty', 'County', unique(data.rows, 'county'), filters.county);
     html += select('timberYear', 'Year', unique(data.rows, 'year'), filters.year);
@@ -143,11 +160,14 @@
     html += '<button type="button" id="timberApply">Filter</button>';
     html += '<button type="button" id="timberDownload">Download CSV</button>';
     html += '</div>';
-    html += '<p>' + apps.toLocaleString() + ' applications · ' + Math.round(lbs).toLocaleString() + ' lb · ' + rows.length.toLocaleString() + ' rows';
+    html += '<h3>By year for this filter</h3>' + yearSummary(rows);
+    html += '<p>' + Math.round(lbs).toLocaleString() + ' lb · ' + rows.length.toLocaleString() + ' rows';
     html += ' · <a href="' + deepLink(filters) + '">Share this filter</a></p>';
-    html += '<div style="overflow:auto;max-height:420px"><table><thead><tr><th>Year</th><th>County</th><th>Company</th><th>Chemical</th><th>Watershed</th><th>Pounds</th><th>Applications</th></tr></thead><tbody>';
+    html += '<div style="overflow:auto;max-height:420px"><table><thead><tr><th>Year</th><th>County</th><th>Company</th><th>Chemical</th><th>Watershed</th><th>Pounds</th><th>Chemical uses</th></tr></thead><tbody>';
     shown.forEach(function (r) {
-      html += '<tr><td>' + esc(r.year) + '</td><td>' + esc(r.county) + '</td><td>' + esc(r.company) + '</td><td>' + esc(r.chemical) + '</td><td>' + esc(r.watershed) + '<br><span style="color:#666">' + esc(r.huc12) + '</span></td><td>' + (Math.round(r.pounds * 10) / 10).toLocaleString() + '</td><td>' + r.applications.toLocaleString() + '</td></tr>';
+      html += '<tr><td>' + esc(r.year) + '</td><td>' + esc(r.county) + '</td><td>' + esc(r.company) + '</td><td>' + esc(r.chemical) + '</td><td>' + esc(r.watershed) + '<br><span style="color:#666">' + esc(r.huc12) + '</span></td><td>' + (Math.round(r.pounds * 10) / 10).toLocaleString();
+      if (r.held_out_records) html += '<br><span style="color:#8a4b08;font-size:11px">Held-out extreme records in this county and year are excluded.</span>';
+      html += '</td><td>' + r.applications.toLocaleString() + '</td></tr>';
     });
     html += '</tbody></table></div>';
     if (rows.length > shown.length) html += '<p class="note">Showing the first 250 rows of this filter. Download the CSV for the full set.</p>';
@@ -206,6 +226,7 @@
     matches: matches,
     toCsv: toCsv,
     load: load,
-    mount: mount
+    mount: mount,
+    yearSummary: yearSummary
   };
 })(typeof window !== 'undefined' ? window : this);

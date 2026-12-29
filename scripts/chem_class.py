@@ -1,9 +1,8 @@
-"""Pesticide class from the site's existing chem_class rule.
+"""Pesticide class from the site's map colour rule.
 
-Mirrors supabase/chem_class.sql, which is the classifier behind the map colours.
-Herbicide rankings use class == 'herbicide'. Sulfur matches the fungicide rule,
-and petroleum/mineral oils match the adjuvant rule, so they stay out of the
-herbicide ranking.
+This is the shorter classifier used for map colours. Watershed rankings use
+the fuller herbicide list in herbicide_rank.py. Sulfur matches the fungicide
+rule, and petroleum/mineral oils match the adjuvant rule.
 """
 import re
 

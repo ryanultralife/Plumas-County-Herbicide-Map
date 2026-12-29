@@ -159,8 +159,8 @@ def rank_rows(units, key, names):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--raw", default="/tmp/spraymap-src/pur")
-    ap.add_argument("--wbd", default="/tmp/spraymap-src/wbd")
+    ap.add_argument("--raw", default=os.environ.get("SPRAYMAP_PUR_DIR") or os.path.join(ROOT, "data", "raw", "pur"))
+    ap.add_argument("--wbd", default=os.environ.get("SPRAYMAP_WBD_DIR") or os.path.join(ROOT, "data", "watersheds"))
     ap.add_argument("--year", type=int, default=YEAR)
     args = ap.parse_args()
 
@@ -276,7 +276,7 @@ def main():
         "placement": "Each PUR record is placed by COMTRS at the official CDPR PLSS centroid. The section is assigned to the HUC8 that contains that centroid.",
         "pounds": "Sum of lbs_chm_used for chem_code > 0. Adjuvant products (confid_sw = X) are excluded.",
         "herbicide_classification": {
-            "source": "SprayMap chem_class, the same active-ingredient rule used for map colours (supabase/chem_class.sql)",
+            "source": "SprayMap ranking herbicide list, fuller than the map colour rule",
             "rule": "An active ingredient is a herbicide when its CDPR chemical name matches the site herbicide pattern. Sulfur is classed as a fungicide. Petroleum and mineral oils are classed as adjuvants. Those high-pound groups therefore do not drive the herbicide ranking.",
         },
         "why_two_rankings": "Total pesticide pounds are dominated by sulfur, oils and fumigants. The herbicide ranking is the one to use when the question is which watersheds received the most herbicide.",

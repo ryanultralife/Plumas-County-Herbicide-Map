@@ -68,10 +68,57 @@
     }).addTo(group);
   }
 
+  function legendHtml(state) {
+    var html = '<div class="drinking-water-legend" style="background:#fff;padding:8px 10px;border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.25);font-size:12px;line-height:1.45;max-width:220px">';
+    html += '<b>Drinking-water sources</b><br>';
+    html += '<span style="display:inline-block;width:10px;height:10px;background:#2171b5;margin-right:6px"></span>Surface water<br>';
+    html += '<span style="display:inline-block;width:10px;height:10px;background:#238b45;margin-right:6px"></span>Groundwater<br>';
+    html += '<span style="display:inline-block;width:10px;height:10px;background:#969696;margin-right:6px"></span>Source not reported<br>';
+    if (String(state || 'CA').toUpperCase() === 'CA') {
+      html += '<span style="display:inline-block;width:10px;height:10px;background:#08519c;margin-right:6px"></span>Higher surface-water importance<br>';
+      html += '<span style="display:inline-block;width:10px;height:10px;background:#c6dbef;margin-right:6px"></span>Lower surface-water importance<br>';
+    }
+    html += '<span style="color:#666">Service areas, not intake locations.</span></div>';
+    return html;
+  }
+
+  function showLegend(map, state) {
+    if (!map || !root.L || !root.L.control) return;
+    hideLegend(map);
+    var narrow = map.getSize && map.getSize().x < 520;
+    var control = root.L.control({ position: narrow ? 'topleft' : 'bottomright' });
+    control.onAdd = function () { return root.L.DomUtil.create('div'); };
+    control.addTo(map);
+    var box = control.getContainer();
+    if (box) {
+      box.innerHTML = legendHtml(state);
+      var legend = box.querySelector('.drinking-water-legend');
+      if (legend) {
+        legend.style.marginTop = narrow ? '78px' : '0';
+        legend.style.marginBottom = narrow ? '0' : '88px';
+      }
+    }
+    map._drinkingWaterLegend = control;
+  }
+
+  function hideLegend(map) {
+    if (map && map._drinkingWaterLegend) {
+      map.removeControl(map._drinkingWaterLegend);
+      map._drinkingWaterLegend = null;
+    }
+  }
+
   function fill(group, map, state) {
     if (!group || !root.L) return Promise.resolve(group);
     group.clearLayers();
     var code = String(state || 'CA').toUpperCase();
+    showLegend(map, code);
+    if (map && !map._drinkingWaterLegendHook) {
+      map._drinkingWaterLegendHook = true;
+      map.on('overlayremove', function (e) {
+        if (e.layer === group) hideLegend(map);
+      });
+    }
     var jobs = [load(dataUrl(code, 'areas')).then(function (fc) { addGeo(map, group, fc, 'areas'); }).catch(function () {})];
     if (code === 'CA') {
       jobs.push(load(dataUrl('CA', 'f2f')).then(function (fc) { addGeo(map, group, fc, 'f2f'); }).catch(function () {}));
@@ -93,7 +140,13 @@
     try { layer = String(new URLSearchParams(root.location.search).get('layer') || '').toLowerCase(); } catch (e) {}
     if (layer === 'drinking-water') {
       setTimeout(function () {
-        try { map.addLayer(group); fill(group, map, 'CA'); } catch (e) {}
+        try {
+          map.addLayer(group);
+          fill(group, map, 'CA').then(function () {
+            map.invalidateSize();
+            map.fitBounds(californiaBounds(), { padding: [28, 28], maxZoom: 7, animate: false });
+          });
+        } catch (e) {}
       }, 400);
     }
     return group;
@@ -106,6 +159,8 @@
     load: load,
     fill: fill,
     popup: popup,
+    legendHtml: legendHtml,
+    hideLegend: hideLegend,
     californiaBounds: californiaBounds
   };
 })(typeof window !== 'undefined' ? window : this);

@@ -6,13 +6,15 @@
     2021,
     2022,
     2023,
-    2024
+    2024,
+    2025
   ],
-  "rows": 7760,
-  "applications": 57389,
-  "named_lbs": 1294979.74,
-  "unknown_lbs": 452606.17,
-  "unknown_applications": 12247,
-  "unknown_share_of_lbs": 0.259,
-  "note": "Company names come from the operator names the site already publishes. Unnamed operators, including private individuals whose names are not published, are grouped as Unknown."
+  "rows": 7916,
+  "named_lbs": 1666581.18,
+  "private_landowner_lbs": 10238.46,
+  "unknown_lbs": 568794.69,
+  "unknown_share_of_lbs": 0.2533,
+  "held_out_chemical_lines": 53,
+  "held_out_lbs": 37793.99,
+  "note": "Company names come from operator names the site already publishes. Private individuals, couples, family trusts, and care-of personal names are grouped as Private landowners. Operators with no published name are Unknown. Each ingredient's pounds are listed under that ingredient. Extreme records are held out and listed in flagged_records.json."
 }

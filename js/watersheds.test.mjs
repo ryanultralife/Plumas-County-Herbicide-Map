@@ -21,8 +21,14 @@ test('watershed deep links keep the huc and scale', () => {
   assert.equal(q.huc, '180102091006');
   assert.equal(q.scale, 'huc12');
   assert.equal(Watersheds.deepLink('180102091006', 'huc12'), '/?tab=map&layer=watersheds&scale=huc12&huc=180102091006');
-  assert.match(Watersheds.popupHtml({ name: 'Tectah Creek', huc: '180102091006', lbs: 12, applications: 3 }, 'huc12'), /Tectah Creek/);
-  assert.match(Watersheds.popupHtml({ name: 'Tectah Creek', huc: '180102091006', lbs: 12, applications: 3 }, 'huc12'), /County-level-only/);
+  const popup = Watersheds.popupHtml({ name: 'Tectah Creek', huc: '180102091006', lbs: 12, herb_lbs: 4, applications: 3, years: '2020-2025', held_out_lbs: 2 }, 'huc12');
+  assert.match(popup, /Tectah Creek/);
+  assert.match(popup, /Years covered: 2020-2025/);
+  assert.match(popup, /herbicide/);
+  assert.match(popup, /Held-out extreme timberland/);
+  assert.match(popup, /County-level-only/);
+  assert.equal(Watersheds.parseQuery('?tab=data&view=watersheds&region=1801').region, '1801');
+  assert.equal(Watersheds.rankingLink('1801'), '/?tab=data&view=watersheds&region=1801');
 });
 
 test('timber filters and Humboldt deep link', () => {
@@ -43,6 +49,8 @@ test('drinking-water overlay does not claim intake locations', () => {
   const htmlPopup = DrinkingWaterSources.popup({ properties: { name: 'Example Water', source: 'Groundwater', source_class: 'groundwater' } }, 'areas');
   assert.match(htmlPopup, /Exact intake locations are not public/);
   assert.doesNotMatch(htmlPopup, /phone|email|contact name/i);
+  assert.match(DrinkingWaterSources.legendHtml('CA'), /Surface water/);
+  assert.match(DrinkingWaterSources.legendHtml('CA'), /Groundwater/);
 });
 
 test('homepage loads the new modules and keeps the change small', () => {
@@ -62,7 +70,11 @@ test('published watershed files, once built, warn about coverage and omit county
     assert.equal(rankings.california_huc8_top10_herbicides.length, 10);
     assert.equal(rankings.california_huc8_top10_all_pesticides.length, 10);
     assert.match(rankings.ranking_deep_link, /view=watersheds/);
-    assert.match(rankings.herbicide_classification.source, /chem_class/);
+    assert.match(rankings.herbicide_classification.source, /herbicide list/);
+    assert.equal(rankings.year, 2025);
+    assert.equal(rankings.california_huc8_2024_herbicides.length, 10);
+    assert.ok(rankings.regions && rankings.regions.length > 0);
+    assert.match(rankings.coverage_warning, /Only California has comparable/);
     for (const row of rankings.california_huc8_top10_herbicides) {
       assert.ok(row.name && row.huc && row.main_county);
       assert.ok(row.pounds > 0 && row.applications > 0);

@@ -4,31 +4,34 @@ These files are precomputed so the public pages do not scan the live application
 
 ## Watershed pesticide totals
 
-California totals come from the official CDPR Pesticide Use Report archives for 2020–2024:
+California totals for 2020–2024 come from the official CDPR Pesticide Use Report archives:
 
 https://files.cdpr.ca.gov/pub/outgoing/pur_archives/
 
-2025 was requested, but it was not in that official archive when these files were built.
+2025 comes from the statewide CDPR Pesticide Use Report released on a public records request. That year is not yet in the published annual archive. The raw extract is not stored in this repository.
 
-Each record is placed by its COMTRS survey section at CDPR’s official PLSS centroid (`scraper/cdpr_plss_centroids.csv.gz`). The live map database is not used for these totals. Most stored California coordinates are still approximate, and a statewide coordinate repair is paused.
+Each record is placed by its survey section at CDPR’s official section centroid. The live map database is not used for these totals, because most stored California coordinates are still approximate.
 
-Pounds are the sum of `lbs_chm_used` for every ingredient with `chem_code > 0`. Product weight is not used as the pesticide amount. Adjuvant products, flagged `confid_sw = X` in the PUR product table, are left out of pesticide pounds. Their product pounds are kept separately on the timberland table.
+Pounds are the sum of active-ingredient pounds for every reported chemical. Product weight is not used as the pesticide amount. Adjuvant products are left out of pesticide pounds. Their product pounds are kept separately on the timberland table.
 
-A PLSS section is about one square mile and can cross a watershed line. The whole section is assigned to the USGS Watershed Boundary Dataset unit that contains the official section centroid. A section is flagged as straddling when sample points about 800 metres from the centroid fall in more than one HUC12.
+A survey section is about one square mile and can cross a watershed line. The whole section is assigned to the USGS Watershed Boundary Dataset unit that contains the official section centroid. A section is flagged as straddling when sample points about 800 metres from the centroid fall in more than one HUC12.
 
-Records with no COMTRS, no CDPR centroid, or a centroid outside the watershed layer are reported as unplaced. County-level-only records, including USGS county estimates, are left out of watershed totals.
+Records with no survey section, no CDPR centroid, or a centroid outside the watershed layer are reported as unplaced. County-level-only records are left out of watershed totals.
 
-Oregon mapped records in the public Oregon aggregate have application counts and acres, not pounds. They are listed separately. Other state pages that only publish county estimates or static maps are not rolled into watershed pound rankings.
-
-Coverage differs a lot between states. National rankings reflect what has been reported and collected.
+Oregon mapped records have application counts and acres, not pounds. They are listed separately. Other states do not have a comparable statewide pound census on this site. Only California has comparable pound data here. These rankings are not a national census.
 
 Shareable views:
 
 - Watershed map: `/?tab=map&layer=watersheds&huc=180102091006`
-- California HUC8 ranking: `/?tab=data&view=watersheds`
+- California ranking: `/?tab=data&view=watersheds`
+- Region ranking: `/?tab=data&view=watersheds&region=1802`
 - Rankings file: `data/watersheds/rankings.json`
 
-The rankings file lists the California HUC8 top 10 for the latest full year, 2024, two ways: herbicides only, and all pesticides. Herbicide class follows the site's `chem_class` rule. Sulfur is classed as a fungicide and petroleum/mineral oils as adjuvants, so those high-pound groups do not drive the herbicide ranking. Each ranked watershed includes name, HUC, main county, pounds, application count, top three chemicals and a deep link.
+The rankings file lists the California HUC8 top 10 for 2025, two ways: herbicides only, and all pesticides. It also keeps the 2024 HUC8 top 10, a HUC4 herbicide ranking, and the top HUC8 and HUC10 watersheds inside each region. Herbicide class follows the ranking herbicide list in `scripts/herbicide_rank.py`, which is fuller than the map colour rule. Sulfur is classed as a fungicide and petroleum/mineral oils as adjuvants, so those high-pound groups do not drive the herbicide ranking. Salts and esters of the same active ingredient are combined in the top-chemicals column. Each ranked watershed includes name, HUC, main county, pounds, application count, top three chemicals and a deep link.
+
+## Held-out timberland records
+
+Timberland records are held out when the treated area is at least 1 acre, the chemical amount is at least 50 lb, and the chemical’s pounds per acre are more than 50 times that chemical’s median timberland rate for 2020–2025. No corrected amount is guessed. Held-out pounds are removed from timberland and watershed totals and listed in `data/timberland/flagged_records.json`.
 
 ## Drinking-water sources
 
@@ -40,13 +43,13 @@ The water-test maps can show an optional overlay of published source information
 
 Exact intake locations are not public and are not shown. Private intakes, contact names, phones and emails are omitted. The overlay can be viewed across California, including the North Coast, even where no water-test sites are mapped yet.
 
-The Nature Conservancy 2012 California source-watershed layer was not included. The public ArcGIS item has an empty license field, so redistribution terms are not clear.
+The Nature Conservancy 2012 California source-watershed layer was not included. The public map item has an empty license field, so redistribution terms are not clear.
 
 Deep link for the California overlay: `/?tab=map&layer=drinking-water`
 
 ## Timberland trends
 
-`data/timberland/trends.csv` is annual California timberland pesticide use from PUR site code 30000, Forest, timberland. Company names come from the operator names the site already publishes. Unnamed operators, including private individuals whose names are not published, are grouped as Unknown. The summary reports how much of the pound total is unnamed.
+`data/timberland/trends.csv` is annual California timberland pesticide use from PUR site code 30000, Forest, timberland. Company names come from the operator names the site already publishes. Private individuals, couples, family trusts, and care-of personal names are grouped as Private landowners. Operators with no published name are Unknown. Each ingredient’s pounds are listed under that ingredient.
 
 Deep link, for example Humboldt: `/?tab=data&view=timber&county=Humboldt`
 
@@ -54,15 +57,15 @@ Deep link, for example Humboldt: `/?tab=data&view=timber&county=Humboldt`
 
 - Section assignment is not a field-level location.
 - Straddling sections are counted entirely in the centroid watershed.
-- 2025 California PUR is not in the official archive used here.
-- Other states do not have a comparable statewide pound census on this site.
+- 2025 California PUR is a records-request release, not yet the published annual archive.
+- Only California has comparable statewide pound data on this site.
 - Service-area boundaries can be unverified or, in the EPA national file, modelled.
 - Forests to Faucets is a national screening rank, not a local intake map.
 
-Rebuild:
+Rebuild, with the PUR archives and the 2025 compact extract outside the repository:
 
 ```
-python3 scripts/fetch_wbd.py
-python3 scripts/build_watersheds.py
+python3 scripts/fetch_wbd.py --out data/raw/wbd
+SPRAYMAP_PUR_DIR=data/raw/pur SPRAYMAP_WBD_DIR=data/raw/wbd SPRAYMAP_PUR2025_DIR=data/raw/pur2025 python3 scripts/build_watersheds.py
 python3 scripts/build_drinking_water_sources.py
 ```

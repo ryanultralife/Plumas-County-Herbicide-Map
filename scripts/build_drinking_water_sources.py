@@ -183,8 +183,8 @@ def f2f_ca(huc12_fc):
 
 
 def main():
-    raw = "/tmp/spraymap-src/water"
-    wbd = "/tmp/spraymap-src/wbd/huc12_ca.geojson"
+    raw = os.environ.get("SPRAYMAP_WATER_DIR") or os.path.join(ROOT, "data", "raw", "water")
+    wbd = os.environ.get("SPRAYMAP_HUC12_CA") or os.path.join(ROOT, "data", "watersheds", "huc12_ca.geojson")
     out_dir = os.path.join(ROOT, "data", "drinking_water")
     os.makedirs(out_dir, exist_ok=True)
 

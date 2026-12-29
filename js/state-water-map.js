@@ -127,6 +127,9 @@
             map.on('overlayadd', function (e) {
               if (e.layer === srcGroup) root.DrinkingWaterSources.fill(srcGroup, map, opts.state);
             });
+            map.on('overlayremove', function (e) {
+              if (e.layer === srcGroup && root.DrinkingWaterSources.hideLegend) root.DrinkingWaterSources.hideLegend(map);
+            });
             if (root.document && root.document.createElement) {
               var note = root.document.createElement('p');
               note.className = 'wt-sources-note';
