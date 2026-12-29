@@ -77,7 +77,7 @@ These are prepared, not submitted. They are partner-area gaps held in the Decemb
 | 52-oh-summit-county-portal.txt | Summit County (OH), Executive Office public records request | oh-summit-county-herbicide | Portal or form text prepared, not submitted |
 | 53-oh-twinsburg-city-portal.txt | City of Twinsburg (OH), Clerk of Council | oh-twinsburg-city-herbicide | Portal or form text prepared, not submitted |
 | 54-vt-essex-town-portal.txt | Town of Essex (VT), public records portal | vt-essex-town-herbicide | Portal or form text prepared, not submitted |
-| 55-or-benton-county-form.txt | Benton County (OR), County Counsel public records requests | or-benton-county-herbicide | Portal or form text prepared, not submitted |
+| 55-or-benton-county-form.txt | Benton County (OR), County Counsel public records requests | or-benton-county-herbicide | DO NOT FILE. Portal or form text prepared, not submitted |
 | 56-mi-allegan-county-road-commission-form.txt | Allegan County Road Commission (MI) | mi-allegan-county-road-commission-herbicide | Portal or form text prepared, not submitted |
 
 Portal and form texts: 8. Benton County, OR uses a required PDF form with no signature line. The county information page says a 100% deposit may be required for long-term requests; the request asks for a fee estimate first and does not agree to pay fees in advance. Allegan County Road Commission, MI uses an online service request form that requires a file upload, so the request body is meant to be attached.
