@@ -69,7 +69,8 @@
   function siteHtml(feature) {
     var p = (feature && feature.properties) ? feature.properties : (feature || {});
     var results = Array.isArray(p.results) ? p.results : [];
-    var detects = results.filter(function (r) { return r[2] === 'detect' || r[2] === 'estimated_detect'; });
+    var detects = results.filter(function (r) { return r[2] === 'detect' || r[2] === 'estimated_detect'; })
+      .sort(function (a, b) { return String(b[0] || '').localeCompare(String(a[0] || '')); });
     var zeros = results.filter(function (r) { return r[2] === 'reported_zero'; });
     var nondetects = results.filter(function (r) { return r[2] === 'non_detect'; });
     var html = '<div style="font-size:13px;line-height:1.45">';
@@ -105,6 +106,18 @@
         html += '<ul style="margin:4px 0 0 16px;padding:0;max-height:140px;overflow:auto">';
         nondetects.forEach(function (r) { html += '<li>' + resultLine(r) + '</li>'; });
         html += '</ul>';
+      } else {
+        var detectedNames = {};
+        detects.forEach(function (r) { detectedNames[r[1] || 'Analyte'] = 1; });
+        var names = [];
+        var seen = {};
+        nondetects.forEach(function (r) {
+          var name = r[1] || 'Analyte';
+          if (!seen[name] && !detectedNames[name]) { seen[name] = 1; names.push(name); }
+        });
+        if (names.length) {
+          html += '<div style="margin-top:4px">Pesticides not detected: ' + names.map(esc).join(', ') + '.</div>';
+        }
       }
     }
     if (present(p.location_note)) html += '<div style="margin-top:8px;color:#666">' + esc(p.location_note) + '</div>';
@@ -197,7 +210,9 @@
     var L = root.L;
     var data = group._wtData;
     if (!L || !data || !data.features) return group;
-    group.clearLayers();
+    var stale = [];
+    group.eachLayer(function (layer) { if (layer._wtMarker) stale.push(layer); });
+    stale.forEach(function (layer) { group.removeLayer(layer); });
     var zoom = map ? map.getZoom() : 10;
     var bounds = map ? map.getBounds().pad(0.35) : null;
     var groups = groupFeatures(data.features, clusterStep(zoom));
@@ -206,7 +221,7 @@
       var title = g.features.length > 1
         ? g.features.length + ' water test sites, not spraying'
         : 'Water test results, not spraying: ' + ((g.features[0].properties || {}).name || '');
-      L.marker([g.lat, g.lon], {
+      var marker = L.marker([g.lat, g.lon], {
         title: title,
         alt: title,
         icon: L.divIcon({
@@ -216,7 +231,9 @@
           iconAnchor: [11, 11],
           popupAnchor: [0, -10]
         })
-      }).bindPopup(function () { return popupHtml(g.features.length === 1 ? g.features[0] : g.features); }, popupOpts()).addTo(group);
+      }).bindPopup(function () { return popupHtml(g.features.length === 1 ? g.features[0] : g.features); }, popupOpts());
+      marker._wtMarker = true;
+      marker.addTo(group);
     });
     return group;
   }
@@ -243,7 +260,9 @@
           if (e.layer === group) {
             group._wtOff = true;
             group._wtPopupOpen = false;
-            group.clearLayers();
+            var gone = [];
+            group.eachLayer(function (layer) { if (layer._wtMarker) gone.push(layer); });
+            gone.forEach(function (layer) { group.removeLayer(layer); });
           }
         });
         map.on('popupclose', function () {

@@ -45,12 +45,11 @@ NON_PESTICIDE_GROUPS = {
     "other",
     "surrogate",
 }
-# WQP Organics/Pesticide harvests can include related organics that are not pesticides.
-NON_PESTICIDE_ANALYTES = {
-    "biphenyl",
-    "naphthalene",
-    "indeno[1,2,3-cd]pyrene",
-}
+NON_PESTICIDE_PATH = HERE / "non_pesticide_analytes.json"
+AGENCY_LABEL_PATH = HERE / "agency_labels.json"
+CEDEN_NAME_PATH = HERE / "ceden_station_names.json"
+STATES_PATH = ROOT / "data" / "water_tests" / "states.json"
+SUMMARY_PATH = HERE / "public_extract_summary.json"
 ALREADY_SHOWN_DATASETS = {
     # Same pesticide results already appear on the Plumas CEDEN layer.
     "ceden_plumas_pesticides",
@@ -88,11 +87,16 @@ SAILORS_RAVINE_2020 = {
     "source": "NID 2020 Aquatic Pesticide Monitoring Results, Sailors Ravine, facility 10472",
 }
 
-STATE_BOUNDS = {
-    "CA": (32.0, 42.5, -125.0, -114.0),
-    "IA": (40.3, 43.6, -96.7, -90.1),
-    "RI": (41.1, 42.1, -71.9, -71.1),
-}
+def load_state_bounds() -> dict[str, tuple[float, float, float, float]]:
+    data = json.loads(STATES_PATH.read_text(encoding="utf-8"))
+    bounds = {}
+    for code, info in data.items():
+        south, north, west, east = info["bounds"]
+        bounds[code] = (float(south), float(north), float(west), float(east))
+    return bounds
+
+
+STATE_BOUNDS = load_state_bounds()
 
 
 def repo_path(value: str) -> Path:
@@ -130,6 +134,72 @@ def classify(row: dict, replicate_lines: set[int]) -> str:
     return "sample"
 
 
+def normalize_analyte(name: str | None) -> str:
+    text = (name or "").lower()
+    text = text.replace(".alpha.", "alpha").replace(".beta.", "beta").replace(".delta.", "delta")
+    text = text.replace(".gamma.", "gamma")
+    return re.sub(r"[^a-z0-9]+", "", text)
+
+
+def load_non_pesticide_rules() -> dict:
+    return json.loads(NON_PESTICIDE_PATH.read_text(encoding="utf-8"))
+
+
+NON_PESTICIDE_RULES = load_non_pesticide_rules()
+
+
+def is_non_pesticide_analyte(name: str | None) -> bool:
+    key = normalize_analyte(name)
+    if not key:
+        return False
+    if key in set(NON_PESTICIDE_RULES.get("keep_even_if_matched") or []):
+        return False
+    if key in set(NON_PESTICIDE_RULES.get("normalized_exact") or []):
+        return True
+    return any(token in key for token in NON_PESTICIDE_RULES.get("normalized_contains") or [])
+
+
+def tidy_analyte(name: str | None) -> str:
+    text = re.sub(r"\s+", " ", (name or "").strip())
+    text = text.replace(".alpha.-", "alpha-").replace(".beta.-", "beta-").replace(".delta.-", "delta-")
+    text = text.replace(".gamma.-", "gamma-")
+    text = re.sub(r"\(\s+", "(", text)
+    text = re.sub(r"\s+\)", ")", text)
+    text = re.sub(r"\s+,", ",", text)
+    aliases = {
+        "2, 4-d": "2,4-D",
+        "dichlorophenoxyacetic acid, 2,4-": "2,4-D",
+        "dichlorophenoxybutyric acid, 2,4-": "2,4-DB",
+        "trichlorophenoxyacetic acid, 2,4,5-": "2,4,5-T",
+        "trichlorophenoxy)propionic acid, 2-(2,4,5-": "2,4,5-TP",
+        "dichloropropionic acid, 2,2-": "Dalapon",
+    }
+    return aliases.get(text.lower(), text)
+
+
+def negative_value(row: dict) -> bool:
+    for key in ("numeric_value", "result_reported"):
+        raw = row.get(key)
+        if raw in (None, ""):
+            continue
+        try:
+            if float(str(raw).replace(",", "")) < 0:
+                return True
+        except ValueError:
+            continue
+    return False
+
+
+def agency_label(code: str | None) -> str:
+    labels = json.loads(AGENCY_LABEL_PATH.read_text(encoding="utf-8"))
+    text = (code or "").strip()
+    if text in labels.get("labels", {}):
+        return labels["labels"][text]
+    if re.fullmatch(r"[A-Z0-9]{2,8}", text or ""):
+        return labels.get("fallback") or text
+    return text
+
+
 def parse_float(value) -> float | None:
     if value is None or value == "":
         return None
@@ -164,21 +234,41 @@ def nid_water_key(name: str | None) -> str:
     return re.sub(r"[^a-z0-9]+", " ", text).strip()
 
 
-def public_site_name(row: dict, chem_names: dict[str, str]) -> str:
+def looks_like_code(name: str) -> bool:
+    text = (name or "").strip()
+    if not text or " " in text:
+        return False
+    if re.fullmatch(r"[A-Z0-9]{3,8}", text):
+        return True
+    return bool(re.fullmatch(r"(NCA_RI|NCCA10)-[A-Z0-9-]+", text))
+
+
+def readable_site_name(name: str, station_id: str = "") -> str:
+    text = re.sub(r"\s+", " ", (name or "").strip())
+    code = text or station_id
+    if looks_like_code(code):
+        return "Monitoring site " + code
+    return text or "Monitoring site"
+
+
+def public_site_name(row: dict, chem_names: dict[str, str], ceden_names: dict[str, str]) -> str:
     dataset = row.get("dataset")
-    if dataset == "cvrwqcb_pra279_wy2526_chemistry":
-        code = row.get("station_id") or ""
-        return chem_names.get(code) or row.get("station_name") or code or "Monitoring site"
-    if dataset == "nid_aquatic_pesticide":
-        return row.get("station_name") or "Monitoring site"
-    name = (row.get("station_name") or "").strip()
-    if name:
-        return re.sub(r"\s+", " ", name)
     station_id = (row.get("station_id") or "").strip()
-    if station_id:
-        return station_id
-    agency = (row.get("agency") or "").strip()
-    return agency or "Monitoring site"
+    if dataset == "cvrwqcb_pra279_wy2526_chemistry":
+        pretty = chem_names.get(station_id) or ""
+        if pretty and not looks_like_code(pretty):
+            return pretty
+        if station_id in ceden_names:
+            return ceden_names[station_id]
+        return readable_site_name(pretty or row.get("station_name") or "", station_id)
+    if dataset == "nid_aquatic_pesticide":
+        return (row.get("station_name") or "Monitoring site").replace("'", "").replace("\u2019", "")
+    name = (row.get("station_name") or "").strip()
+    if name and name != station_id and not looks_like_code(name):
+        return re.sub(r"\s+", " ", name)
+    if station_id in ceden_names:
+        return ceden_names[station_id]
+    return readable_site_name(name, station_id)
 
 
 def pwsid_for(row: dict) -> str | None:
@@ -206,14 +296,18 @@ def load_pws_lookup(path: Path) -> dict:
 
 
 def looks_like_private_domestic_well(row: dict) -> bool:
-    """True only for a private household well, not a public-system or USGS monitoring well."""
+    """True for a private household well, not a public-system or USGS monitoring well."""
     blob = " ".join(
         str(row.get(k) or "")
         for k in ("station_name", "sample_type", "media", "station_id")
     ).lower()
     if "ri-ltw" in blob:
         return False
-    if "domestic" in blob and "well" in blob:
+    site_type = str(row.get("sample_type") or "").lower()
+    private_words = ("private", "household", "residential", "domestic")
+    if any(word in blob for word in private_words) and "well" in blob:
+        return True
+    if site_type == "well" and any(word in blob for word in private_words):
         return True
     return False
 
@@ -246,7 +340,7 @@ def compact_result(row: dict) -> list:
         value = reported
     return [
         row.get("sample_date") or "",
-        row.get("analyte") or "",
+        tidy_analyte(row.get("analyte")),
         status,
         value,
         row.get("unit") or "",
@@ -254,25 +348,26 @@ def compact_result(row: dict) -> list:
     ]
 
 
-def site_key(row: dict, lat: float, lon: float, name: str) -> tuple:
-    return (
-        row.get("state") or "",
-        row.get("dataset") or "",
-        row.get("station_id") or "",
-        name,
-        round(lat, 6),
-        round(lon, 6),
-    )
+def site_key(row: dict, lat: float, lon: float, name: str, pwsid: str | None) -> tuple:
+    state = row.get("state") or ""
+    if pwsid:
+        return (state, "pws", pwsid)
+    if row.get("dataset") == "nid_aquatic_pesticide":
+        return (state, "nid", row.get("station_id") or "")
+    # Same public name and coordinates are one site, including yearly EMAP ids.
+    return (state, name, round(lat, 5), round(lon, 5))
 
 
 def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
     replicate_lines = usgs_replicate_lines(replicate_path)
     chem_names = chemistry_site_names(chem_stations)
+    ceden_names = json.loads(CEDEN_NAME_PATH.read_text(encoding="utf-8")).get("names") or {}
     rows = load_all_rows()
 
     counts = Counter()
     left_off = Counter()
     left_off_by_source = Counter()
+    excluded_by_source = Counter()
     samples = []
     for row in rows:
         kind = classify(row, replicate_lines)
@@ -280,9 +375,13 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
         if kind != "sample":
             left_off[kind] += 1
             continue
-        analyte = (row.get("analyte") or "").strip().lower()
-        if analyte in NON_PESTICIDE_ANALYTES:
+        if is_non_pesticide_analyte(row.get("analyte")):
             left_off["non_pesticide_analyte_on_map"] += 1
+            excluded_by_source[row.get("dataset") or ""] += 1
+            left_off_by_source[row.get("dataset") or ""] += 1
+            continue
+        if negative_value(row):
+            left_off["negative_value"] += 1
             left_off_by_source[row.get("dataset") or ""] += 1
             continue
         samples.append(row)
@@ -375,25 +474,34 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             name_override = "Private domestic well"
             left_off["private_wells_coarsened"] += 1
 
-        name = name_override or public_site_name(row, chem_names)
-        key = site_key(row, lat, lon, name)
+        name = name_override or public_site_name(row, chem_names, ceden_names)
+        key = site_key(row, lat, lon, name, pwsid)
         site = sites.get(key)
         if site is None:
             site = {
                 "state": state,
                 "dataset": dataset,
-                "agency": row.get("agency") or "",
-                "station_id": pwsid or row.get("station_id") or "",
+                "datasets": set(),
+                "agency": agency_label(row.get("agency")),
+                "agencies": set(),
+                "station_id": "" if private_well else (pwsid or row.get("station_id") or ""),
                 "pwsid": pwsid or "",
                 "name": name,
                 "lat": lat,
                 "lon": lon,
                 "location_method": location_method,
-                "location_note": location_note,
+                "location_notes": [],
                 "media": set(),
                 "results": [],
             }
             sites[key] = site
+        site["datasets"].add(dataset)
+        if row.get("agency"):
+            site["agencies"].add(agency_label(row.get("agency")))
+        if location_note and location_note not in site["location_notes"]:
+            site["location_notes"].append(location_note)
+        if location_method == "nid_2020_same_site":
+            site["location_method"] = location_method
         if row.get("media"):
             site["media"].add(row["media"])
         site["results"].append(compact_result(row))
@@ -402,23 +510,29 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
 
     out_dir.mkdir(parents=True, exist_ok=True)
     files = {}
-    for state in ("CA", "IA", "RI"):
+    for state in STATE_BOUNDS:
         features = []
         state_sites = [s for s in sites.values() if s["state"] == state]
         state_sites.sort(key=lambda s: (s["name"], s["lat"], s["lon"]))
         for site in state_sites:
-            results = sorted(site["results"], key=lambda r: (r[0], r[1], r[2]))
+            results = sorted(site["results"], key=lambda r: (r[0], r[1], r[2]), reverse=True)
             detects = sum(1 for r in results if r[2] in {"detect", "estimated_detect"})
             nondetects = sum(1 for r in results if r[2] == "non_detect")
             dates = [r[0] for r in results if r[0]]
+            notes = site["location_notes"]
+            if len(notes) > 1:
+                location_note = " ".join(notes)
+            else:
+                location_note = notes[0] if notes else ""
+            agencies = sorted(a for a in site["agencies"] if a)
             features.append({
                 "type": "Feature",
                 "geometry": {"type": "Point", "coordinates": [round(site["lon"], 6), round(site["lat"], 6)]},
                 "properties": {
                     "name": site["name"],
-                    "agency": site["agency"],
+                    "agency": "; ".join(agencies) if agencies else site["agency"],
                     "station_id": site["station_id"],
-                "pwsid": site.get("pwsid") or "",
+                    "pwsid": site.get("pwsid") or "",
                     "dataset": site["dataset"],
                     "state": site["state"],
                     "media": sorted(site["media"]),
@@ -428,7 +542,7 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
                     "first": min(dates) if dates else "",
                     "last": max(dates) if dates else "",
                     "location_method": site["location_method"],
-                    "location_note": site["location_note"],
+                    "location_note": location_note,
                     "results": results,
                 },
             })
@@ -464,11 +578,13 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
         },
         "shown": {
             state: {"sites": len(sites_by_state[state]), "results": shown_by_state[state]}
-            for state in ("CA", "IA", "RI")
+            for state in STATE_BOUNDS
         },
         "left_off": dict(left_off),
         "left_off_by_source": dict(left_off_by_source),
+        "non_pesticide_excluded_by_source": dict(excluded_by_source),
         "non_pesticide_inside_45113": left_off.get("non_pesticide_analyte_on_map", 0),
+        "negative_values_excluded": left_off.get("negative_value", 0),
         "nid_placed_from_2020_report": placed_nid_from_2020,
         "already_shown_ceden_plumas": left_off["already_shown_on_plumas_map"],
         "sierra_valley_gmd": "excluded entirely; not in the loader and not in this extract",
@@ -486,7 +602,10 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             "data/ingest_log.json",
         ],
     }
-    (out_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    SUMMARY_PATH.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    stale = out_dir / "summary.json"
+    if stale.exists():
+        stale.unlink()
     return summary
 
 

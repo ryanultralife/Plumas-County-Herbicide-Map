@@ -21,7 +21,7 @@ OUT = ROOT / "data" / "water_tests"
 class PublicExtractTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.summary = json.loads((OUT / "summary.json").read_text(encoding="utf-8"))
+        cls.summary = json.loads((HERE / "public_extract_summary.json").read_text(encoding="utf-8"))
         cls.files = {
             state: json.loads((OUT / f"{state.lower()}.geojson").read_text(encoding="utf-8"))
             for state in ("CA", "IA", "RI")
@@ -121,6 +121,38 @@ class PublicExtractTests(unittest.TestCase):
         self.assertNotIn("water_tests", blob)
         self.assertNotIn("water_monitoring_results", blob)
 
+    def test_non_pesticides_negatives_and_one_site_per_system(self):
+        banned = (
+            "pcb", "aroclor", "phthalate", "adipate", "caffeine", "tcdd",
+            "dinitrotoluene", "anthracene", "chrysene", "pyrene", "fluoranthene",
+            "acenaphthylene", "naphthalene", "biphenyl", "sulfadimethoxine",
+        )
+        for data in self.files.values():
+            for feature in data["features"]:
+                for row in feature["properties"]["results"]:
+                    name = str(row[1]).lower()
+                    self.assertFalse(any(token in name for token in banned), name)
+                    if row[3] not in (None, ""):
+                        self.assertGreaterEqual(float(row[3]), 0)
+        ca = self.files["CA"]["features"]
+        pws = [f for f in ca if f["properties"].get("pwsid") == "CA3110010"]
+        self.assertEqual(len(pws), 1)
+        self.assertEqual(pws[0]["properties"]["n"], 5)
+        nid = [f for f in ca if f["properties"].get("station_id") == "10472"]
+        self.assertEqual(len(nid), 1)
+        self.assertIn("2020 report", nid[0]["properties"]["location_note"])
+        self.assertIn("Coordinates as reported", nid[0]["properties"]["location_note"])
+        agencies = {f["properties"]["agency"] for f in ca}
+        self.assertNotIn("PER", agencies)
+        self.assertNotIn("CLERC", agencies)
+        self.assertNotIn("PNSSNS", agencies)
+        names = {f["properties"]["name"] for f in ca}
+        self.assertIn("North Canyon Creek", names)
+        self.assertNotIn("NRTCN", names)
+        public_blob = json.dumps(self.files).lower() + (OUT / "README.md").read_text(encoding="utf-8").lower()
+        self.assertNotIn("staging.water_monitoring_results", public_blob)
+        self.assertNotIn("sierra valley", public_blob)
+
     def test_script_accepts_relative_paths(self):
         self.assertTrue((ROOT / "data/water-monitoring/build_public_extract.py").exists())
         summary = extract.build(
@@ -128,8 +160,10 @@ class PublicExtractTests(unittest.TestCase):
             HERE / "iowa_usgs_field_replicate_lines.json",
             ROOT / "data/incoming/2026-12/cvrwqcb-pra279-wy2526/cvrwqcb-pra279-wy2526-stations.csv",
         )
-        self.assertEqual(summary["shown"]["IA"]["results"], 38005)
-        self.assertGreater(summary["left_off"].get("non_pesticide_analyte_on_map", 0), 0)
+        self.assertEqual(summary["shown"]["IA"]["results"], 37494)
+        self.assertGreater(summary["left_off"].get("non_pesticide_analyte_on_map", 0), 66)
+        self.assertEqual(summary["negative_values_excluded"], 1)
+        self.assertFalse((OUT / "summary.json").exists())
 
 
 if __name__ == "__main__":

@@ -9,23 +9,24 @@
   },
   "shown": {
     "CA": {
-      "sites": 64,
-      "results": 3681
+      "sites": 50,
+      "results": 3032
     },
     "IA": {
       "sites": 84,
-      "results": 38005
+      "results": 37494
     },
     "RI": {
-      "sites": 104,
-      "results": 2938
+      "sites": 86,
+      "results": 2934
     }
   },
   "left_off": {
     "qc": 3771,
     "surrogate": 1590,
     "non_pesticide": 514,
-    "non_pesticide_analyte_on_map": 66,
+    "negative_value": 1,
+    "non_pesticide_analyte_on_map": 1229,
     "no_coordinates": 52,
     "no_coordinates_CA": 52,
     "nid_impossible_latitude_held": 2,
@@ -35,7 +36,14 @@
     "already_shown_on_plumas_water_systems": 363
   },
   "left_off_by_source": {
-    "ri_newport_wqp": 66,
+    "cvrwqcb_pra279_wy2526_chemistry": 1,
+    "eid_triennial_soc": 45,
+    "north_tahoe_pud_source_water": 5,
+    "pcwa_pesticide_herbicide": 10,
+    "stpud_well_soc": 588,
+    "iowa_dnr_surface_water": 507,
+    "iowa_usgs_river": 4,
+    "ri_newport_wqp": 70,
     "cvrwqcb_pra279_passive": 10,
     "nid_aquatic_pesticide": 2,
     "ceden_plumas_pesticides": 6,
@@ -43,7 +51,17 @@
     "napa_ncfcwcd_receiving_water": 42,
     "plumas_sdwis_pesticides": 319
   },
-  "non_pesticide_inside_45113": 66,
+  "non_pesticide_excluded_by_source": {
+    "eid_triennial_soc": 45,
+    "north_tahoe_pud_source_water": 5,
+    "pcwa_pesticide_herbicide": 10,
+    "stpud_well_soc": 588,
+    "iowa_dnr_surface_water": 507,
+    "iowa_usgs_river": 4,
+    "ri_newport_wqp": 70
+  },
+  "non_pesticide_inside_45113": 1229,
+  "negative_values_excluded": 1,
   "nid_placed_from_2020_report": 82,
   "already_shown_ceden_plumas": 6,
   "sierra_valley_gmd": "excluded entirely; not in the loader and not in this extract",

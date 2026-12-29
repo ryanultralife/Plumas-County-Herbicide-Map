@@ -5,8 +5,7 @@ applications. They are not added to spray totals, record counts, or
 `data/ingest_log.json`.
 
 The extract is built from the same files and parsing as
-`data/water-monitoring/load_water_monitoring.py`. It does not read
-`staging.water_monitoring_results`.
+`data/water-monitoring/load_water_monitoring.py`.
 
 Regenerate:
 
@@ -14,6 +13,6 @@ Regenerate:
 python3 data/water-monitoring/build_public_extract.py --out data/water_tests
 ```
 
-Lab QC, surrogates/recoveries, and non-pesticide analytes are left out.
-Sierra Valley GMD is excluded entirely. Non-detects stay not detected, never zero.
-Units stay as reported.
+Lab QC, surrogates/recoveries, non-pesticide analytes, and negative values are left out.
+Non-detects stay not detected, never zero. Units stay as reported.
+State bounds are in `states.json`.

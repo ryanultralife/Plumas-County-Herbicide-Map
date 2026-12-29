@@ -527,8 +527,8 @@ var DEEPLINK=(function(){
     var tab=(g('tab')||'').toLowerCase(); var ALIAS={science:'sci',sources:'raw',transparency:'ledger'};  /* 'forests'/'work' disabled while the tab is hidden */ tab=ALIAS[tab]||tab;
     if({home:1,map:1,data:1,sci:1,raw:1,ledger:1}[tab])out.tab=tab;
     if(g('donate')==='1'||(g('tab')||'').toLowerCase()==='donate')out.donate=true;
-    if((g('embed')||'')==='1'){out.embed=true;out.donate=false;document.documentElement.classList.add('embed');}
-    var layer=(g('layer')||'').toLowerCase(); if(layer){out.layer=layer; if(!out.tab) out.tab='map'; if(layer==='water-tests'&&!out.county&&!out.region){SCOPE.county=null;SCOPE.region=null;}}
+    if((g('embed')||'')==='1'){out.embed=true;out.donate=false;document.documentElement.classList.add('embed');}  /* embeds: no donate or sign-up prompt */
+    var layer=(g('layer')||'').toLowerCase(); if(layer==='water-tests'){out.layer=layer; if(!out.tab) out.tab='map'; if(!out.county&&!out.region){SCOPE.county=null;SCOPE.region=null;}}
     var ll=(g('ll')||'').split(','), z=parseInt(g('z'),10);
     if(ll.length===2&&isFinite(+ll[0])&&isFinite(+ll[1])){out.view={lat:+ll[0],lng:+ll[1],z:(z>=3&&z<=17)?z:10};}
     var meth=(g('method')||'').toLowerCase();
@@ -1418,10 +1418,12 @@ function buildMap(){
   function _esc(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
   function _jsonOnce(url){var c=null;return function(){if(c)return Promise.resolve(c);return fetch(url,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){c=j;return j;}).catch(function(){return null;});};}
   var loadCeden=_jsonOnce('data/water/ceden_plumas.json'), loadR5Wdr=_jsonOnce('data/water/r5_wdr_facilities.json');
-  reg('&#9678; Water Board sampling stations &mdash; CEDEN (Plumas)', function(g){
+  var waterTestsG=reg('&#9678; Water test results &mdash; pesticide samples, not spraying', function(g){
     loadCeden().then(function(d){
-      if(!d||!d.stations||!map.hasLayer(g)) return;
+      if(!map.hasLayer(g)) return;
       g.clearLayers();
+      if(window.WaterTests) WaterTests.fill(g, map, 'CA');
+      if(!d||!d.stations) return;
       function resLine(h){
         return _esc(h.analyte)+' ('+_esc(h.date)+'): <b>'+_esc(h.qual||h.detect_status)+'</b>'+(h.result==null?'':' '+h.result+' '+_esc(h.unit))+
           ((h.mdl||h.rl)?' <span style="color:#666">(MDL '+_esc(h.mdl||'-')+', RL '+_esc(h.rl||'-')+' '+_esc(h.unit)+')</span>':'')+
@@ -1446,6 +1448,7 @@ function buildMap(){
       });
     });
   }, true);
+  waterTestsG._keep=true;
   /* Wastewater permits (Central Valley Water Board, Region 5 PRA #633 FTP production, Oct 2026): the two
      permitted small wastewater plants whose monitoring files the Board produced. Located at the PLSS section(s)
      named in each Board Notice of Applicability (BLM CadNSDI centroids), so approximate to ~half a mile.
@@ -1583,14 +1586,8 @@ function buildMap(){
     var caltransG=reg(CaltransWorkOrders.LAYER_LABEL, function(g){ CaltransWorkOrders.fill(g, map); }, false);
     caltransG._keep=true;
   }
-  /* Water pesticide sample results from the public extract. Monitoring results, not spraying,
-     and never added to map totals. Same blue/orange rings as the Plumas water-test layers,
-     on by default. CEDEN Plumas pesticide results already shown on that layer are not repeated.
-     Data: data/water_tests/ca.geojson. A missing file leaves the layer empty. */
-  if(window.WaterTests){
-    var waterTestsG=reg(WaterTests.LAYER_LABEL, function(g){ WaterTests.fill(g, map, 'CA'); }, true);
-    waterTestsG._keep=true;
-  }
+  /* Statewide water pesticide sample results share the Plumas water-test toggle above.
+     Monitoring results, not spraying, and never added to map totals. */
   /* County layer: every California county shaded by how many of its records have no map point, so use that the
      dot map cannot place still shows. A click on a county (where no dot is hit) opens a panel with the county's
      sources, row counts, date ranges and amounts in the units each source reports. Amounts are never converted
@@ -1991,12 +1988,17 @@ function startVisitorGeo(){
     applyVisitorCenter(true);
   }).catch(function(){clearTimeout(timer);});
 }
+var _waterTestsFramed=false;
 function fitWaterTests(){
   if(!map||!window.WaterTests) return;
-  WaterTests.load('CA').then(function(d){
-    if(!d||!d.features||!d.features.length) return;
+  Promise.all([
+    WaterTests.load('CA'),
+    fetch('data/water/ceden_plumas.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;})
+  ]).then(function(pair){
+    var d=pair[0], ceden=pair[1];
     var lats=[], lons=[];
-    d.features.forEach(function(f){var c=f.geometry&&f.geometry.coordinates; if(c&&c.length>=2){lons.push(c[0]); lats.push(c[1]);}});
+    if(d&&d.features) d.features.forEach(function(f){var c=f.geometry&&f.geometry.coordinates; if(c&&c.length>=2){lons.push(c[0]); lats.push(c[1]);}});
+    if(ceden&&ceden.stations) ceden.stations.forEach(function(s){ if(s&&!s.draft&&isFinite(+s.lat)&&isFinite(+s.lon)){ lats.push(+s.lat); lons.push(+s.lon); } });
     if(!lats.length) return;
     _progView=true; setTimeout(function(){_progView=false;},400);
     map.fitBounds([[Math.min.apply(null,lats),Math.min.apply(null,lons)],[Math.max.apply(null,lats),Math.max.apply(null,lons)]],{padding:[28,28],maxZoom:9,animate:false});
@@ -2004,7 +2006,7 @@ function fitWaterTests(){
 }
 function fitScope(){
   if(!map) return;
-  if(DEEPLINK&&DEEPLINK.layer==='water-tests'&&!DEEPLINK.view){fitWaterTests(); return;}
+  if(!_waterTestsFramed&&DEEPLINK&&DEEPLINK.layer==='water-tests'&&!DEEPLINK.view&&!DEEPLINK.county&&!DEEPLINK.region){_waterTestsFramed=true; fitWaterTests(); return;}
   if(DEEPLINK&&DEEPLINK.view){var _v=DEEPLINK.view; DEEPLINK.view=null; _progView=true; setTimeout(function(){_progView=false;},400); map.setView([_v.lat,_v.lng],_v.z,{animate:false}); return;}
   var pl=SCOPE.place&&PLACE_BY[SCOPE.place];
   if(pl){_progView=true; setTimeout(function(){_progView=false;},400); map.setView([pl.lat,pl.lng],pl.z||11,{animate:false}); return;}
@@ -2180,7 +2182,7 @@ function show(v){ if(v==='work')v='map';  /* Working Forests tab hidden for now 
 initPlaceSearch();
 buildMap();
 /* Tab renderers live in later <script> blocks, so apply a linked tab only once the whole page has parsed. */
-(function(){ function applyDeepTab(){ if(DEEPLINK&&DEEPLINK.tab&&DEEPLINK.tab!=='map'){try{show(DEEPLINK.tab);}catch(e){}} else if(DEEPLINK&&(DEEPLINK.tab==='map'||DEEPLINK.layer)){try{show('map');}catch(e){}} else if(window._curTab==='home'&&window.initHome){initHome();} }
+(function(){ function applyDeepTab(){ if(DEEPLINK&&DEEPLINK.tab&&DEEPLINK.tab!=='map'){try{show(DEEPLINK.tab);}catch(e){}} else if(DEEPLINK&&DEEPLINK.layer==='water-tests'){try{show('map');}catch(e){}} else if(window._curTab==='home'&&window.initHome){initHome();} }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',applyDeepTab); else applyDeepTab(); })();
 if(typeof openSciHash==='function'){ window.addEventListener('hashchange', function(){ if(window._curTab==='sci') openSciHash(); }); }
 if(DEEPLINK&&DEEPLINK.donate){setTimeout(function(){try{window.openDonate&&window.openDonate();}catch(e){}},600);}

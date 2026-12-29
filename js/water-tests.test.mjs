@@ -20,13 +20,13 @@ const rhode = read('../states/rhode-island/index.html');
 
 test('extracts are water test results, not spraying, with sites and results', () => {
   assert.equal(ca.metadata.record_type, 'water_pesticide_sample_results_not_applications');
-  assert.equal(ca.features.length, 64);
+  assert.equal(ca.features.length, 50);
   assert.equal(ia.features.length, 84);
-  assert.equal(ri.features.length, 104);
-  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 3681);
-  assert.equal(ia.features.reduce((n, f) => n + f.properties.n, 0), 38005);
+  assert.equal(ri.features.length, 86);
+  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 3032);
+  assert.equal(ia.features.reduce((n, f) => n + f.properties.n, 0), 37494);
   const riResults = ri.features.reduce((n, f) => n + f.properties.n, 0);
-  assert.equal(riResults, 2938);
+  assert.equal(riResults, 2934);
   const riAnalytes = ri.features.flatMap(f => f.properties.results.map(r => String(r[1]).toLowerCase()));
   assert.equal(riAnalytes.includes('biphenyl'), false);
   assert.equal(riAnalytes.includes('naphthalene'), false);
@@ -72,14 +72,35 @@ test('low zoom groups nearby sites so thousands of results stay usable', () => {
 
 test('California map wires an on-by-default water-test layer and a layer link', () => {
   assert.match(html, /js\/water-tests\.js/);
-  assert.match(html, /WaterTests\.LAYER_LABEL/);
   assert.match(html, /waterTestsG\._keep=true/);
-  const layerCall = html.match(/reg\(WaterTests\.LAYER_LABEL[\s\S]{0,180}/);
-  assert.ok(layerCall, 'water-test layer is registered');
-  assert.match(layerCall[0], /,\s*true\)/);
-  assert.match(html, /layer=water-tests|out\.layer=layer/);
+  assert.match(html, /Water test results &mdash; pesticide samples, not spraying/);
+  assert.doesNotMatch(html, /CEDEN \(Plumas\)/);
+  assert.match(html, /WaterTests\.fill\(g, map, 'CA'\)/);
+  assert.match(html, /layer==='water-tests'/);
+  assert.match(html, /_waterTestsFramed/);
+  assert.match(html, /embeds: no donate or sign-up prompt/);
   assert.match(html, /fitWaterTests/);
-  assert.match(html, /Water test results/);
+  assert.match(html, /ceden_plumas\.json/);
+});
+
+test('large-site popups name the pesticides that were not detected, newest detections first', () => {
+  const site = ia.features.find(f => f.properties.n > 40 && f.properties.n_detected > 0);
+  assert.ok(site, 'Iowa has a site with more than 40 results');
+  const popup = WaterTests.popupHtml(site);
+  assert.match(popup, /Pesticides not detected:/);
+  const detected = new Set(site.properties.results.filter(r => r[2] === 'detect' || r[2] === 'estimated_detect').map(r => r[1]));
+  const listed = popup.split('Pesticides not detected:')[1].split('</div>')[0];
+  for (const name of detected) assert.equal(listed.includes(name), false, name);
+  const detects = site.properties.results.filter(r => r[2] === 'detect' || r[2] === 'estimated_detect');
+  const dates = detects.map(r => r[0]).sort();
+  const newest = WaterTests.resultLine([dates.at(-1), detects[0][1], 'detect', '1', 'ug/L', '']);
+  const oldest = WaterTests.resultLine([dates[0], detects[0][1], 'detect', '1', 'ug/L', '']);
+  const newestLabel = newest.slice(newest.indexOf('('), newest.indexOf(')') + 1);
+  const oldestLabel = oldest.slice(oldest.indexOf('('), oldest.indexOf(')') + 1);
+  if (dates[0] !== dates.at(-1)) {
+    assert.ok(popup.indexOf(newestLabel) >= 0);
+    assert.ok(popup.indexOf(newestLabel) < popup.indexOf(oldestLabel) || popup.indexOf(oldestLabel) < 0);
+  }
 });
 
 test('Iowa and Rhode Island pages have a reusable interactive map and layer link', () => {
