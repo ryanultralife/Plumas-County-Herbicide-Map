@@ -22,9 +22,11 @@ Not named: 5,735 IDs withheld (private individuals, family trusts or unclear nam
 
 Some of these operator IDs also appear in other PUR years (for example 6,244 mapped 2024 Sonoma rows), so `normalize_summary.json` undercounts coverage. `data/operator_coverage.json` was recounted from the database for the 49 affected counties, which also picks up mapped rows loaded in #366 and #367.
 
-Matching, privacy and the conflict rule are described in `normalize_ca4_operator_names.py` and `operator_privacy.py`. Only business, agency, farm and ranch names are published. Older rosters were not edited.
+Matching, privacy and the conflict rule are described in `normalize_ca4_operator_names.py` and `operator_privacy.py`. Only business, agency, farm and ranch names are published.
 
-`san-benito-roster-2020-2026.csv`: 313 public permits of 521. Each operator ID uses the name from the same permit year. Confidence: high for permit and operator as delivered, except the 10 permit-years that differ between the permit list and the commodity workbooks (the permit list is used).
+Privacy fix (2026-12-28): `operator_privacy.py` now drops a person-like prefix before ` - ` and a business name, and a trailing agent clause `BY` followed by a person-like name, without relying on the given-name list. Two names in `ca4-operator-names.csv` were corrected (operators 58255800060 and 06250600070), and the same two strings were corrected in the committed Yuba and Colusa roster, permit-site and notice-of-intent files. No other row in this batch changed. Named counts are unchanged, because both operators stay named.
+
+`san-benito-roster-2020-2026.csv`: 313 public permits of 521. Each operator ID uses the name from the same permit year. The roster file holds each permit's latest name and shouldn't be used to name earlier years. In this batch, all 663 San Benito-based IDs were named from the permit list for the same permit year; none used a later year's name. Confidence: high for permit and operator as delivered, except the 10 permit-years that differ between the permit list and the commodity workbooks (the permit list is used).
 
 San Benito source files (sha256):
 

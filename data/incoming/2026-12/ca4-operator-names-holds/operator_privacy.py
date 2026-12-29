@@ -329,6 +329,48 @@ def single_person_left(left, right):
     return is_biz(left) and not is_legal(left) and not INSTITUTION.search(left) and looks_personal(right)
 
 
+
+# Patterns that leave a person's name beside a business name. Neither depends on the
+# given-name list, so an unlisted given name is still removed.
+_WORD = r"[A-Z][A-Z'\-]*"
+_INITIAL = r"[A-Z]\.?"
+# "FIRST LAST", "FIRST M LAST", "FIRST M. LAST" or "LAST, FIRST [M]"
+PERSON_PREFIX = re.compile(r"^(?:" + _WORD + r"\s+(?:" + _INITIAL + r"\s+)?" + _WORD + r"|" + _WORD + r",\s*" + _WORD + r"(?:\s+" + _INITIAL + r")?)$")
+# "FIRST LAST", "FIRST M LAST", "FIRST M. LAST"
+PERSON_AGENT = re.compile(r"^" + _WORD + r"\s+(?:" + _INITIAL + r"\s+)?" + _WORD + r"$")
+NOT_PERSON = re.compile(r"(?<![A-Z])(TRUST|TRUSTEE|ESTATE|ET AL|DBA|THE|OF|AND|NORTH|SOUTH|EAST|WEST|CREEK|TREE|RIVER|VALLEY|RANCH|FARM)(?![A-Z])")
+
+
+def _plain_person(s, rx):
+    s = s.strip()
+    if not s or not rx.match(s) or is_firm(s) or AGENCY.search(s) or NOT_PERSON.search(s) or re.search(r"[\d&/]", s):
+        return False
+    return True
+
+
+def strip_person_prefix(n):
+    """'PERSON NAME - BUSINESS' -> 'BUSINESS' when the prefix is not itself a business."""
+    if " - " not in n:
+        return n
+    left, right = [x.strip() for x in n.split(" - ", 1)]
+    if " - " in right:
+        return n
+    if _plain_person(left, PERSON_PREFIX) and is_firm(right) and len(right.split()) >= 2:
+        return right
+    return n
+
+
+def strip_agent_clause(n):
+    """'BUSINESS BY PERSON NAME' -> 'BUSINESS'. A single word or a business after BY is kept."""
+    m = re.search(r"\s+BY\s+(.+)$", n)
+    if not m:
+        return n
+    left, right = n[:m.start()].strip(" ,-"), m.group(1).strip()
+    if left and is_firm(left) and _plain_person(right, PERSON_AGENT):
+        return left
+    return n
+
+
 def public_name(name):
     """Return the publishable name, or None when it should be withheld."""
     n = clean(name)
@@ -418,6 +460,7 @@ def public_name(name):
         if sep in n:
             n = cut_segments(n, sep)
     # "ABATTI FARMS INC, JOHN" style already handled; "FARM LLC - NAME" handled by segments.
+    n = strip_agent_clause(strip_person_prefix(n))
     n = REVIEWED_FIX.get(n, n).strip(" ,-")
     if not is_firm(n) or n in ORG_ONLY_TAIL or len(n) > 120 or re.search(r"\b(OF|THE|AND|FOR)$", n):
         return None
