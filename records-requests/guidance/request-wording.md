@@ -1,0 +1,31 @@
+# Records request wording guidance
+
+Use these as additions to future records requests where they fit, including the daily request run. They sharpen what we ask for, based on what released files turned out to contain. They do not narrow a request: keep the scope broad, covering all pesticide and herbicide use and application records the agency holds, for all operators, applicators and departments. Drafts already queued do not need to be rewritten.
+
+The refusals and referrals table is `records-requests/guidance/who-holds-what.csv`. Check it, the tracker, Sent and Drafts before preparing a request, so a referral that has already been followed is not repeated.
+
+## Additions
+
+1. **Ask for the location layer by name, not only "records of applications".** One county released field-boundary polygons keyed by permit number, site id and permit year, and most of its pesticide use report rows joined to a polygon on permit + site + year. Suggested wording: "Any GIS layer or shapefile of permitted field or site boundaries, with the permit number, site identification number and permit year for each polygon." Do not duplicate a permit-site request already queued for the same county.
+
+2. **Ask for the daily or per-road sheets behind monthly summaries.** Some agencies released herbicide treatment records that name the road and the from/to limits for each treatment day, while their monthly summary gives only monthly product totals. Road spray lists can give road name, road number, from/to cross streets and miles by date, and daily inspection reports can name roads. Suggested wording: "Daily or per-application treatment records, route sheets, or spray lists showing the road or site name, start and end limits, and date, for the same period as the monthly summary reports."
+
+3. **Ask for exports that include product and amount columns, and say electronic format.** Work-order reports can list chemical-control activity by route and location without product amounts. Suggested wording: "The underlying export or database extract, including product name, EPA registration number, quantity and unit for each work order or application, in CSV or Excel."
+
+4. **Ask for completion or application reports, not only notices.** Notices of intent describe planned use, and emergency notices and nonindustrial timber management plans may not appear in a timber harvest plan layer. Suggested wording: "Any post-application, completion or monitoring reports, and notices of intent, that identify the harvest document number (THP, emergency notice or NTMP), products, amounts and dates applied."
+
+5. **Ask for contractor logs and annual reports where a policy requires them.** Some agency IPM plans require contractors to keep a pest management logbook per location and to supply an annual report of the number of applications and the name and amount of each pesticide, or require pesticide-use records on a tracking form. Suggested wording: "Contractor application logbooks, monthly application records and annual pesticide-use reports required under the agency's IPM policy." Where the agency quotes a fee, the request stays fee-deferred.
+
+6. **Send county requests to the department that does the work.** Many refused requests went to clerk or board offices that said they do not hold the records, and several named the highway, road or parks department. For counties, address the request to the highway, road or public works department and the parks department, or ask the clerk to forward it to them.
+
+7. **For state agriculture departments that do not collect routine application records,** ask for what they do hold: licensed applicator or business lists, and complaint and investigation case summaries. Point to the agencies that apply pesticides, such as transportation departments, counties and cities.
+
+8. **Purchase orders and contracts are not application records.** Ask separately for application records, and treat purchase orders, contracts and quotes only as cost or product context.
+
+## Referrals
+
+When an agency says another department or agency holds the records, check whether that department has already been asked. If it has not, a request to the named department can be prepared, following the usual skip rules (in-state residency, ID, signature, sworn statement, New Jersey OPRA certification, prepayment, built-in fee agreement, in-person pickup only, required physical address, private companies). If the named department was already a recipient of the original request, no new request is needed; the existing row stays open for the normal follow-up.
+
+## Timing
+
+No new California requests on or after January 1, 2027.

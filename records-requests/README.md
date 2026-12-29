@@ -38,3 +38,7 @@ California map, their state page and `/states/`, with a short note on why their 
 - `note` is one neutral sentence ending "so they aren't on the map." No staff names, no quotes from mail, no motive.
 - `lat`/`lon` is the agency's home town (GeoNames), never a spray site.
 - Check with `node --test js/fee-pins.test.mjs`.
+
+## Request wording and referrals
+
+Before preparing records requests, see `records-requests/guidance/request-wording.md` for wording to add where it fits, keeping each request broad, and `records-requests/guidance/who-holds-what.csv` for what agencies said they hold or whom they referred us to.
