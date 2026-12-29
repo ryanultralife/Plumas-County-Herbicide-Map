@@ -12,7 +12,7 @@ Raw releases stay outside git.
 - `sources.py` reads the cleaned releases in the neighbouring folders into one line shape.
 - `normalize_ca2_mspur.py` writes `ca2-inserted-rows.csv`, `ca2-operator-names.csv` and `normalize_summary.json`.
 - `pur-line-matches.csv` lists each source line that matches a CDPR PUR line on permit or contractor, report month, registration number and quantity. Each CDPR line is used once per release.
-- `dpr-ai-rates.csv` holds the CDPR pounds of main active ingredient per unit of product. Five registration numbers written without a suffix use the suffixed CDPR registration named in `basis`.
+- `dpr-ai-rates.csv` holds the CDPR pounds of all active ingredients per unit of product. Multi-ingredient rates were scaled from the earlier main-ingredient rate by the PUR 2024 `PROD_CHEM` percents. Five registration numbers written without a suffix use the suffixed CDPR registration named in `basis`.
 - `contractor_use.sql` is the definition of the private contractor table only.
 - New cleaned inputs: `../kings-pw/kings-pw-mspur-2021-2026.csv` (163 lines), `../rcfcwcd/rcfcwcd-mspur-2020-2026.csv` (362 lines from 77 monthly report PDFs) and `../san-benito-cwd/sbcwd-completion-notice-2026-03-20.csv` (6 lines transcribed from a scanned contractor completion notice).
 
@@ -43,7 +43,7 @@ Raw releases stay outside git.
 
 - `app_id` is `source:YYYY-MM:document:line`, so a rerun produces the same ids.
 - Months are dated on the first of the month, as CDPR dates monthly summaries. The San Benito notice keeps its own date.
-- Pounds follow the statewide CDPR loads: the main active ingredient only. Adjuvants (150 rows) have no ingredient and no amount. Inert, zero-use, rejected and draft lines are dropped.
+- Pounds follow the statewide CDPR loads: the sum of every active ingredient, with the heaviest ingredient kept as the name. Adjuvants (150 rows) have no ingredient and no amount. Inert, zero-use, rejected and draft lines are dropped. Live totals are being restated; the loaded rows still carry the earlier main-ingredient pounds. CDPR overlap matching uses permit or contractor, month, registration number and product quantity, not pounds, so the pound-rule change does not change which lines match. `101563-168-AA` is absent from the PUR 2024 product file, so that rate stays at the earlier main-ingredient value.
 - Monthly summaries record no application method, so method is blank. The San Benito notice records Ground.
 - `reported_applications` and the product quantity are kept in the CSV only.
 - 20 operator names were added where the operator id had none; existing names were left as they were. The inserted ids are recorded privately so the load can be undone.

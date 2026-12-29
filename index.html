@@ -1309,7 +1309,7 @@ function mapCells(){
    out -> draw the busiest THIN_LIMIT sections (the big dots dominate visually anyway)
    and say so in the status pill. Popups stay per-cell exact — nothing is aggregated. */
 var THIN_LIMIT=6000, DRAW_NOTE='', _progView=false, _userMovedMap=false, _viewChosen=false, _geoApplied=false, _visitorGeo=null;
-/* Dot radius scales with the reported AMOUNT applied (pounds of active ingredient),
+/* Dot radius scales with the reported AMOUNT applied (PUR pounds are the sum of every active ingredient; the named ingredient is the heaviest),
    not the application count. sqrt keeps huge cells from swamping the map; a floor of
    3.5px keeps every location visible even when pounds are 0/unreported (e.g. federal
    records or non-pound units), so opening the map shows a dot for every product. */

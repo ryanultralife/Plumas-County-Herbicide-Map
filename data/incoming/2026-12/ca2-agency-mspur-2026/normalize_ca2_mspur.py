@@ -6,7 +6,7 @@ zero-use, rejected, draft and inert lines, skips every line that matches a
 CDPR PUR line (pur-line-matches.csv, matched on permit or contractor,
 month, registration number and product quantity), skips known overlaps with
 other releases, and converts product quantity to pounds of the main active
-ingredient with dpr-ai-rates.csv. Adjuvants keep a blank AI and amount, as in
+ingredient sum with dpr-ai-rates.csv. Adjuvants keep a blank AI and amount, as in
 the statewide PUR loads. No application method is recorded on the monthly
 summaries, so method stays blank there. These records have no usable site,
 so every row is unmapped-countywide.

@@ -86,15 +86,37 @@ MAY_2026_RATES = {
 
 
 def extract_non_inert_ai(row_dict):
-    """Return (active_ingredient, lbs) skipping INERT INGREDIENTS and matching DPR PUR."""
+    """Return (heaviest active ingredient, sum of AI pounds).
+
+    INERT INGREDIENTS is skipped. A known ingredient with no weight keeps its
+    name and returns a blank amount. Adjuvant products stay blank.
+    """
     prod = str(row_dict.get("Product") or "").strip().upper()
     if prod in PUR_ADJUVANTS:
         return None, None
+    best_name, best_lbs, total, known = None, None, 0.0, None
+    seen = set()
     for i in range(1, 16):
         name = str(row_dict.get(f"AI-{i} Chem Name") or "").strip()
-        lbs = row_dict.get(f"AI-{i} Pounds")
-        if name and name.upper() != "INERT INGREDIENTS":
-            return name.upper(), round(float(lbs or 0.0), 6)
+        if not name or name.upper() == "INERT INGREDIENTS":
+            continue
+        raw = row_dict.get(f"AI-{i} Pounds")
+        if known is None:
+            known = name.upper()
+        if raw in (None, ""):
+            continue
+        lbs = round(float(raw), 6)
+        key = (name.upper(), lbs)
+        if key in seen:
+            continue
+        seen.add(key)
+        total += lbs
+        if best_lbs is None or lbs > best_lbs:
+            best_name, best_lbs = name.upper(), lbs
+    if best_name:
+        return best_name, round(total, 6)
+    if known:
+        return known, None
     return None, None
 
 

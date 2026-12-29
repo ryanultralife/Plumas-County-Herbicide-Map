@@ -6,8 +6,9 @@ lbs_prd_used and prodno) plus lookup tables. Earlier archives shipped udcYY_NN.t
 active-ingredient grain. This rebuilds the same thing the statewide ingest
 (build/ingest_pur_statewide.py) produces from a udc file:
   lbs_chm_used = lbs_prd_used * prodchem_pct / 100   for each AI in PROD_CHEM (chem_code > 0)
-  keep the AI with the largest pounds (ties: first in PROD_CHEM order)
+  amount is the sum of those AI pounds; the named ingredient is the heaviest one
   products with no AI (adjuvants, chem_code <= 0) keep product_name, blank AI and amount.
+  Identical repeated PROD_CHEM lines count once.
 All other fields follow build/ingest_pur_statewide.py field-for-field:
   app_id pur:2024:{use_no}, source 'pur', owner = grower_id, activity = site_code,
   method = AER_GND_IND label, lat/lon = lib.plss_centroid (NULL when no section),
@@ -26,6 +27,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.d
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
 sys.path.insert(0, os.path.join(ROOT, "build"))
 import lib
+import pur_pounds
 from ingest_pur_statewide import COLS, county_maps, fmt_date, to_f
 csv.field_size_limit(10**9)
 RAW = os.path.join(ROOT, "data", "raw", "pur", "pur2024")
@@ -66,13 +68,9 @@ def main():
                 dup += 1; continue
             seen.add(use_no)
             lbs_prd = to_f(row.get("lbs_prd_used"))
-            ai, lbs = "", None
-            for code, pct in pc.get(row["prodno"].strip(), []):
-                v = (lbs_prd or 0.0) * pct / 100.0 if lbs_prd is not None else None
-                if lbs is None or (v or 0) > (lbs or 0):
-                    ai, lbs = chem.get(code, ""), v
-            if not ai:
-                lbs = None
+            ai, lbs = pur_pounds.product_ai_pounds(
+                lbs_prd,
+                [(code, chem.get(code, ""), pct) for code, pct in pc.get(row["prodno"].strip(), [])])
             lat, lon, _src = lib.plss_centroid(cc, row.get("base_ln_mer"), row.get("township"), row.get("tship_dir"),
                                            row.get("range"), row.get("range_dir"), row.get("section"))
             acres = to_f(row.get("acre_treated")) if (row.get("unit_treated") or "").strip().upper() == "A" else None

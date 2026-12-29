@@ -8,8 +8,8 @@ sheet row in the county's export.
 
 Rows follow the statewide CDPR PUR loads: owner is the 11-character permit id
 [county][yy][permit] when a permit is given (otherwise the operator's public
-business name), activity is the CDPR site code, amount is pounds of the main
-active ingredient from dpr-ai-rates.csv, adjuvants keep a blank active
+business name), activity is the CDPR site code, amount is the sum of active-
+ingredient pounds from dpr-ai-rates.csv, adjuvants keep a blank active
 ingredient and amount, acres only when the treated area is in acres, and the
 reported application method is kept.
 

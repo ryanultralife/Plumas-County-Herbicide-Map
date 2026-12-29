@@ -11,7 +11,9 @@ source='pur-cac-plumas' and app_id 'purcac:{document}:{comtrs}' so the whole
 batch is identifiable and reversible.
 
 Grain matches public.applications (one row per application event = one location +
-its primary herbicide's active-ingredient pounds):
+its primary product). The amount is the sum of that product's active-ingredient
+pounds, not the sum of every product on the event. The named ingredient is the
+heaviest ingredient of that product:
   app_id            = purcac:{Document#}:{COMTRS}
   owner             = 32{yy}{permit7}      (synthetic GROWER_ID; name upserted)
   product           = primary line's Product Name
@@ -24,9 +26,9 @@ its primary herbicide's active-ingredient pounds):
   method            = Appl. Method -> Aerial / Ground / Other (canonical labels)
 
 Pounds: the county export reports raw volume (gal/oz/lb), NOT DPR-computed
-pounds. build/_regmap.json gives, per EPA reg_no, the primary active ingredient
-and a lbs-of-AI-per-unit rate = sum(LBS_CHM_USED)/sum(AMT_PRD_USED) taken from
-the 2020-2024 DPR extract itself -> a grounded conversion, no fabrication.
+pounds. _regmap.json gives, per EPA reg_no, the heaviest active ingredient and
+a lbs-of-all-AI-per-unit rate learned from the 2020-2024 DPR extract. The stored
+primary-AI rate is scaled by the product's all-ingredient share.
 Adjuvants/surfactants (spray oils, MSO) carry no AI pounds and never determine a
 dot; when an event's only product is an adjuvant, active_ingredient is blank.
 
@@ -132,7 +134,7 @@ def lbs_per_unit(reg, unit_code):
     e = REG.get(reg)
     if not e or e.get("adjuvant") or not e.get("chemname"):
         return 0.0
-    rates = e.get("rates", {})
+    rates = e.get("all_ai_rates") or e.get("rates", {})
     if unit_code in rates:
         return rates[unit_code]
     # fall back through gallons for liquid units
@@ -206,6 +208,10 @@ def transform():
             ln['_ai'] = chemname(ln['reg_no'])
         herb = [ln for ln in lines if ln['_ai']]
         rep = max(herb, key=lambda x: x['_lbs']) if herb else max(lines, key=lambda x: (x['_lbs'], x['qty'] or 0))
+        # Keep the historical event grain: one row, the primary product only.
+        # Sum that product's ingredients through the all-AI rate. Do not add
+        # the other products on the same document and section.
+        event_lbs = rep['_lbs'] if rep['_lbs'] else None
         cent = CENT.get(comtrs)
         if not cent:
             miss_cent.add(comtrs)
@@ -221,7 +227,7 @@ def transform():
             "lat": cent[0], "lon": cent[1], "county": "Plumas",
             "land_type": land_type(rep['permitee']), "owner": owner,
             "product": rep['product'], "active_ingredient": rep['_ai'],
-            "amount": (rep['_lbs'] if rep['_lbs'] else None), "unit": "lbs",
+            "amount": event_lbs, "unit": "lbs",
             "acres": acres, "method": cac_method(lines), "activity": None, "project": None,
             "status": "completed", "url": "https://calpip.cdpr.ca.gov/",
             "pulled": "2026-07-22"})

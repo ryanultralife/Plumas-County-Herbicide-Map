@@ -7,13 +7,16 @@ PUR archive: https://files.cdpr.ca.gov/pub/outgoing/pur_archives/pur{YEAR}.zip
 Each ~150-260 MB; latest posted year is 2023. Run locally (large download).
 
 One output row per application (use_no). PUR emits one row per active ingredient;
-this keeps the AI with the largest lbs_chm_used and never substitutes product
-weight (lbs_prd_used). Adjuvant-only applications keep a blank AI and amount.
+pounds are the sum of lbs_chm_used. The named ingredient is the heaviest one.
+Product weight (lbs_prd_used) is never substituted. Adjuvant-only applications
+keep a blank AI and amount. Identical repeated ingredient lines count once.
 lat/lon come from lib.plss_centroid (CDPR CO_MTRS table; approximation flagged).
 """
 import sys, os, io, csv, zipfile, glob, time
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import lib
+import pur_pounds
+
 try:
     import requests
 except ImportError:
@@ -82,33 +85,40 @@ def _ai_lbs(row):
 
 
 def collapse_applications(ai_rows):
-    """Keep one row per use_no: largest-pounds AI; adjuvants blank.
+    """Keep one row per use_no: sum of AI pounds; heaviest AI name; adjuvants blank.
 
-    ai_rows are dicts with at least use_no. Ties keep the first row in file order.
+    Identical ingredient lines (same chem_code and pounds) count once.
     """
-    best = {}
-    adjuvant = {}
-    for i, row in enumerate(ai_rows):
+    groups = {}
+    order = []
+    names = {}
+    for row in ai_rows:
         use_no = _col(row, "use_no", "record_id")
         if not use_no:
             continue
+        if use_no not in groups:
+            groups[use_no] = [pur_pounds.ApplicationPounds(), row]
+            order.append(use_no)
         code = _chem_code(row)
         lbs = _ai_lbs(row)
-        if code is None or code <= 0 or lbs is None:
-            adjuvant.setdefault(use_no, (i, row))
-            continue
-        prev = best.get(use_no)
-        if prev is None or lbs > prev[0]:
-            best[use_no] = (lbs, i, row)
+        name = _col(row, "chemname", "chem_name") or ""
+        prev_best = groups[use_no][0].best_lbs
+        if groups[use_no][0].add(code, name, lbs) and (prev_best is None or lbs > prev_best):
+            groups[use_no][1] = row
+            names[use_no] = name
     out = []
-    for use_no, (_, _, row) in best.items():
-        out.append(row)
-    for use_no, (_, row) in adjuvant.items():
-        if use_no not in best:
-            blank = dict(row)
-            blank["chem_code"] = ""
-            blank["lbs_chm_used"] = ""
-            out.append(blank)
+    for use_no in order:
+        acc, row = groups[use_no]
+        ai, amount = acc.result()
+        rec = dict(row)
+        if not ai:
+            rec["chem_code"] = ""
+            rec["chemname"] = ""
+            rec["lbs_chm_used"] = ""
+        else:
+            rec["chemname"] = ai or names.get(use_no) or rec.get("chemname") or ""
+            rec["lbs_chm_used"] = "" if amount is None else amount
+        out.append(rec)
     return out
 
 
@@ -150,10 +160,14 @@ def pull(region_key, region):
             land = lib.classify(owner=owner, site=site) or "ag"
             code = _chem_code(row)
             lbs = _ai_lbs(row)
-            if code is None or code <= 0:
-                ai, amount = "", None
-            else:
-                ai, amount = chem.get(str(chemcd), chemcd), lbs
+            ai = (row.get("chemname") or "").strip()
+            if not ai and code not in (None, 0) and chemcd:
+                ai = chem.get(str(chemcd), chemcd) or ""
+            if pur_pounds.is_inert_name(ai):
+                ai = ""
+            amount = lbs if ai and lbs is not None else None
+            if not ai:
+                amount = None
             rows.append({
                 "app_id": f"pur:{year}:{_col(row,'use_no','record_id')}",
                 "source": "pur", "region": region_key,

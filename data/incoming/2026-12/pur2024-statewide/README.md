@@ -17,8 +17,9 @@ Skipped on purpose:
 ## Layout change in pur2024.zip
 Earlier archives ship `udc{yy}_{county}.txt` at active-ingredient grain. The 2024 archive ships
 `pur_data/PUR2024.txt` at product grain plus lookup tables. `normalize_pur2024.py` rebuilds the
-same row the earlier loads produced (one row per use_no, the AI with the most pounds):
-AI pounds = `lbs_prd_used * prodchem_pct / 100` for every `chem_code > 0` in PROD_CHEM, keep the max;
+same row the earlier loads produced (one row per use_no). The loader now sums every AI:
+AI pounds = `lbs_prd_used * prodchem_pct / 100` for every `chem_code > 0` in PROD_CHEM, then add them;
+the named ingredient is the heaviest one. The loaded rows still use the earlier largest-AI pounds.
 adjuvant-only products (no chem_code > 0) get a blank AI and amount, as before.
 Checked against the udc-format Stanislaus 2024 file: 142,229 of 142,229 pound values match and
 the county total is identical (5,294,353 lb); about 1,000 rows name a different AI where two AIs tie.
@@ -47,3 +48,6 @@ does not regenerate the staged CSV or touch the database.
    by 0.1 acre of float rounding; top-5 lists differ only in the order of tied entries), swap it in the
    same way as `build/backfill_pur_method.py --refresh-map`, refresh `juris_agg` and `app_samples`, regenerate `data/operator_coverage.json`.
 7. Drop `_ld_dict`, `_ld_sec`, `_ld_stage`, `_ld_fix`.
+
+## Pound rule
+Live totals are being restated. This release was loaded under the earlier largest-ingredient (or main-ingredient) pound rule. The committed rows and summaries were not regenerated. A later rerun of the loader uses the all-ingredient sum; the named ingredient stays the heaviest one.

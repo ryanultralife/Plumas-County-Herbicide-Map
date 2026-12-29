@@ -60,3 +60,6 @@ This release was loaded with `lib.comtrs_centroid`, the meridian approximation. 
 load is unchanged. `normalize_pur_udc.py` now calls `lib.plss_centroid` (CDPR CO_MTRS table,
 approximation only as a flagged fallback) so a later rerun places new files on true centroids.
 The already-loaded rows were not rewritten.
+
+## Pound rule
+Live totals are being restated. This release was loaded under the earlier largest-ingredient (or main-ingredient) pound rule. The committed rows and summaries were not regenerated. A later rerun of the loader uses the all-ingredient sum; the named ingredient stays the heaviest one.

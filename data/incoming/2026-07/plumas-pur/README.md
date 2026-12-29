@@ -39,9 +39,11 @@ Pine, Sierra Pacific, W.M. Beaty, USDA Plumas NF, Feather River College, ranches
   `CEN_LAT84/CEN_LONG84`); all 196 sections resolve. Cached in
   `_plumas_centroids.json` so the ingest reruns without the shapefile.
 - **Pounds** — the county export reports raw volume (gal/oz/lb), not DPR-computed
-  pounds. `_regmap.json` gives, per EPA reg_no, the primary active ingredient and
-  a **lbs-of-AI-per-unit rate = sum(LBS_CHM_USED)/sum(AMT_PRD_USED)** taken from
-  the 2020-2024 DPR extract's own numbers. Adjuvants/spray oils carry no AI and
+  pounds. `_regmap.json` gives, per EPA reg_no, the heaviest active ingredient and
+  an all-ingredient lbs-per-unit rate. The event row keeps its historical grain:
+  one document and section, the primary product only. The amount is that
+  product's ingredient sum, blank when the rate is missing, not zero. Other
+  products on the same event are not added in. Adjuvants/spray oils carry no AI and
   never determine a dot. Two reg_nos absent from 2020-2024 DPR are label-resolved
   in the build script (`HARDCODE`): TIDE HEXAZINONE 75 WDG → hexazinone; INAPRO H
   → adjuvant (only ever co-applied with a real herbicide, so never sets a class).
@@ -73,3 +75,6 @@ Aerial), 3 Other**; every event carried exactly one value. The database and the
 derived CSV here now carry those labels, and `build/ingest_plumas_cac_pur.py` reads the
 column on future runs (`cac_method`).
 
+
+## Pound rule
+Live totals are being restated. This release was loaded under the earlier largest-ingredient (or main-ingredient) pound rule. The committed rows and summaries were not regenerated. A later rerun of the loader uses the all-ingredient sum; the named ingredient stays the heaviest one.

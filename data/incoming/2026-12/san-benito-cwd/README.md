@@ -116,3 +116,6 @@ the only potentially new application data in the response. They are held because
 ## Reproduce
 
     python build/normalize_san_benito_cwd.py <folder with the nine response files>
+
+## Pound rule
+Live totals are being restated. This release was loaded under the earlier largest-ingredient (or main-ingredient) pound rule. The committed rows and summaries were not regenerated. A later rerun of the loader uses the all-ingredient sum; the named ingredient stays the heaviest one.
