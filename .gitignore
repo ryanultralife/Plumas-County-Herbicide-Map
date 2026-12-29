@@ -32,6 +32,9 @@ data/exports/
 __pycache__/
 *.pyc
 
+# Download cache for chemical-map rebuilds
+.chemmap-cache/
+
 # Supabase CLI local cache
 supabase/.temp/
 
