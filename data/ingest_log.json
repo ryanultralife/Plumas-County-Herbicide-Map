@@ -31,6 +31,242 @@
       "request_id": "mendocino-ag-sites"
     },
     {
+      "date": "2026-12-28",
+      "counties": [
+        "San Francisco",
+        "San Mateo",
+        "Alameda",
+        "Tuolumne",
+        "Stanislaus",
+        "San Joaquin"
+      ],
+      "kind": "applications",
+      "source": "San Francisco Environment Department IPM program (records reply, Dec 2026)",
+      "summary": "20,994 application rows from 2020-01-01 to 2026-12-11, loaded as cpra-sf-environment (#366): 15,193 mapped rows with 20,184.99 lb of active ingredient across six counties and 5,801 unmapped citywide or minor-site rows with 1,287.94 lb. 1,500 water department lines that overlap CDPR PUR were left out.",
+      "rows": 20994,
+      "request_id": "sf-environment-ipm"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Shasta"
+      ],
+      "kind": "applications",
+      "source": "Shasta County Department of Agriculture spray records for Public Works (records request #26-2510)",
+      "summary": "464 mapped spray-log application rows with 144.72 lb of active ingredient, 2020-01-29 to 2026-09-30, loaded as cpra-shasta-ag-dpw (#366).",
+      "rows": 464,
+      "request_id": "shasta-pw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Solano"
+      ],
+      "kind": "applications",
+      "source": "Solano County Public Works monthly pesticide reports and roadside logs (records reply, Dec 2026)",
+      "summary": "32 new 2026 rows with 3,237.32 lb of active ingredient, loaded as cpra-solano-pw (#367): 6 placed at road-corridor midpoints (150.62 lb) and 26 unmapped countywide. 195 existing 2020-2025 CDPR PUR rows were enriched, and 3 of them (302.39 lb) were placed at a corridor midpoint.",
+      "rows": 32,
+      "request_id": "solano-pw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Mendocino"
+      ],
+      "kind": "applications",
+      "source": "City of Ukiah wastewater treatment plant pesticide reports (PRA #26-261)",
+      "summary": "2 new January 2026 rows with 0.70 lb of active ingredient, loaded as cpra-ukiah and placed at the wastewater treatment plant (#367). 5 existing 2025 CDPR PUR rows (45.73 lb) were placed at the same facility.",
+      "rows": 2,
+      "request_id": "city-of-ukiah-pca"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Amador"
+      ],
+      "kind": "applications",
+      "source": "Amador County Transportation and Public Works pesticide use reports (records reply, Dec 2026)",
+      "summary": "8 2026 use rows with 1,024.13 lb of active ingredient, loaded as cpra-amador-pw. All are unmapped countywide rows, so the map totals are unchanged. 44 lines already recorded or duplicated were skipped.",
+      "rows": 8,
+      "request_id": "amador-pw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Kings"
+      ],
+      "kind": "applications",
+      "source": "Kings County Public Works pesticide use reports (records reply, Dec 2026)",
+      "summary": "27 2026 use rows with 335.74 lb of active ingredient, loaded as cpra-kings-pw. All are unmapped countywide rows, so the map totals are unchanged. 136 lines already recorded or duplicated were skipped.",
+      "rows": 27,
+      "request_id": "kings-pw-herbicide"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Sacramento"
+      ],
+      "kind": "applications",
+      "source": "Sacramento County Department of Transportation pesticide use reports (records reply, Dec 2026)",
+      "summary": "60 2026 use rows with 4,888.04 lb of active ingredient, loaded as cpra-sac-dot. All are unmapped countywide rows, so the map totals are unchanged. 331 lines already recorded or duplicated were skipped.",
+      "rows": 60,
+      "request_id": "sac-dot-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "San Diego"
+      ],
+      "kind": "applications",
+      "source": "County of San Diego Department of Public Works (Roadside Vegetation Management Program) pesticide use reports (records reply, Dec 2026)",
+      "summary": "51 2026 use rows with 4,327.97 lb of active ingredient, loaded as cpra-sd-dpw. All are unmapped countywide rows, so the map totals are unchanged. 313 lines already recorded or duplicated were skipped.",
+      "rows": 51,
+      "request_id": "sd-dpw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Shasta"
+      ],
+      "kind": "applications",
+      "source": "Shasta County Department of Public Works pesticide use reports (records reply, Dec 2026)",
+      "summary": "42 2026 use rows with 595.79 lb of active ingredient, loaded as cpra-shasta-ag and cpra-shasta-redding-spray. All are unmapped countywide rows, so the map totals are unchanged. 302 lines already recorded or duplicated were skipped.",
+      "rows": 42,
+      "request_id": "shasta-pw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Santa Clara"
+      ],
+      "kind": "applications",
+      "source": "Midpeninsula Regional Open Space District pesticide use reports (records reply, Dec 2026)",
+      "summary": "5 2026 use rows with 33.35 lb of active ingredient, loaded as cpra-midpen. All are unmapped countywide rows, so the map totals are unchanged. 6 lines already recorded or duplicated were skipped.",
+      "rows": 5,
+      "request_id": "midpen-herbicide"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Sacramento"
+      ],
+      "kind": "applications",
+      "source": "Sacramento County Department of Water Resources pesticide use reports (records reply, Dec 2026)",
+      "summary": "39 2026 use rows with 534.33 lb of active ingredient, loaded as cpra-sac-dwr. All are unmapped countywide rows, so the map totals are unchanged. 148 lines already recorded or duplicated were skipped.",
+      "rows": 39,
+      "request_id": "sac-dwr-drainage"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Butte"
+      ],
+      "kind": "applications",
+      "source": "Butte County Public Works pesticide use reports (records reply, Dec 2026)",
+      "summary": "9 2026 use rows with 1,483.93 lb of active ingredient, loaded as cpra-butte-pw. All are unmapped countywide rows, so the map totals are unchanged. 98 lines already recorded or duplicated were skipped.",
+      "rows": 9,
+      "request_id": "butte-pw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Glenn"
+      ],
+      "kind": "applications",
+      "source": "Glenn County Public Works Agency pesticide use reports (records reply, Dec 2026)",
+      "summary": "20 2026 use rows with 1,730.80 lb of active ingredient, loaded as cpra-glenn-pw. All are unmapped countywide rows, so the map totals are unchanged. 68 lines already recorded or duplicated were skipped.",
+      "rows": 20,
+      "request_id": "glenn-pw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Mariposa"
+      ],
+      "kind": "applications",
+      "source": "Mariposa County Department of Public Works pesticide use reports (records reply, Dec 2026)",
+      "summary": "16 2026 use rows with 985.97 lb of active ingredient, loaded as cpra-mariposa-pw. All are unmapped countywide rows, so the map totals are unchanged.",
+      "rows": 16,
+      "request_id": "mariposa-pw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Butte"
+      ],
+      "kind": "applications",
+      "source": "Town of Paradise pesticide use reports (records reply, Dec 2026)",
+      "summary": "7 2026 use rows with 1,010.91 lb of active ingredient, loaded as cpra-paradise-pw. All are unmapped countywide rows, so the map totals are unchanged.",
+      "rows": 7,
+      "request_id": "paradise-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Riverside"
+      ],
+      "kind": "applications",
+      "source": "Riverside County Flood Control and Water Conservation District pesticide use reports (records reply, Dec 2026)",
+      "summary": "17 2026 use rows with 4,698.27 lb of active ingredient, loaded as cpra-rcfcwcd. All are unmapped countywide rows, so the map totals are unchanged. 345 lines already recorded or duplicated were skipped.",
+      "rows": 17,
+      "request_id": "rcfcwcd-herbicide"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "San Joaquin"
+      ],
+      "kind": "applications",
+      "source": "San Joaquin County Department of Public Works pesticide use reports (records reply, Dec 2026)",
+      "summary": "15 2021 and 2026 use rows with 0.0031 lb of active ingredient, loaded as cpra-sj-pw. All are unmapped countywide rows, so the map totals are unchanged. 67 lines already recorded or duplicated were skipped.",
+      "rows": 15,
+      "request_id": "sj-pw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Stanislaus"
+      ],
+      "kind": "applications",
+      "source": "Stanislaus County Department of Public Works pesticide use reports (records reply, Dec 2026)",
+      "summary": "111 2025 and 2026 use rows with 8,637.73 lb of active ingredient, loaded as cpra-stanislaus-pw. All are unmapped countywide rows, so the map totals are unchanged. 172 lines already recorded or duplicated were skipped.",
+      "rows": 111,
+      "request_id": "stanislaus-pw-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Yuba"
+      ],
+      "kind": "applications",
+      "source": "Yuba Water Agency pesticide use reports (records reply, Dec 2026)",
+      "summary": "19 2026 use rows with 727.48 lb of active ingredient, loaded as cpra-yuba-water. All are unmapped countywide rows, so the map totals are unchanged. 28 lines already recorded or duplicated were skipped.",
+      "rows": 19,
+      "request_id": "yuba-water-herbicide"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Yolo"
+      ],
+      "kind": "applications",
+      "source": "Yolo County Department of Agriculture (roadside weed control) pesticide use reports (records reply, Dec 2026)",
+      "summary": "35 2020-2022 use rows with 3,880.11 lb of active ingredient, loaded as cpra-yolo-ag. All are unmapped countywide rows, so the map totals are unchanged. 36 lines already recorded or duplicated were skipped.",
+      "rows": 35,
+      "request_id": "yolo-ag-roadside"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "San Benito"
+      ],
+      "kind": "applications",
+      "source": "San Benito County Water District pesticide use reports (records reply, Dec 2026)",
+      "summary": "5 2026 use rows with 73.15 lb of active ingredient, loaded as cpra-sbcwd. All are unmapped countywide rows, so the map totals are unchanged.",
+      "rows": 5,
+      "request_id": "sbcwd-canal-herbicide"
+    },
+    {
       "date": "2026-12-27",
       "counties": [
         "San Mateo",
