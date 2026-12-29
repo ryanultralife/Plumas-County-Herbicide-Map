@@ -19,15 +19,15 @@ The chemical maps use USGS county estimates of farm use through 2019, and Califo
 
 - `kind`: `sales`, `reported_use`, or `survey`.
 - `basis`: `active ingredient` or `product`.
-- `value_status`: `reported`, `publishable_estimate`, `not_publishable`, `less_than_0.01_lb`, `suspect`, `suspect_county_label`, `does_not_match_later_statewide_revision`, or `not_comparable_across_years`.
+- `value_status`: `reported`, `publishable_estimate`, `not_publishable`, `less_than_0.01_lb`, `suspect`, `suspect_county_label`, `does_not_match_later_statewide_revision`, or `archive_disagrees_with_dec_report`.
 - `include_in_chemical_total`: `yes` means the row may be added to other `yes` rows for the same state, kind, year, and geography, as pounds of active ingredient as reported, not acid equivalent. `no` means leave the row out of that total.
 - Blank amount means the value was not published. It is not zero.
 
 Salt and ester forms are kept under the name the source printed. They are not converted to acid equivalent.
 
-Summing rule: forms of the same chemical may be summed within the same state, kind, year, and geography, as pounds of active ingredient as reported, not acid equivalent. Do not add a source grouping to its parts when both are present. Maryland "All Glyphosate" and "All 2;4-D" are groupings; the separate forms of those two chemicals are not listed beside them, so the grouping is the figure for that chemical. Do not sum statewide rows with county rows. Do not sum rows from different kinds. Leave rows with `include_in_chemical_total` = `no` out of chemical totals. That includes product quantities, mixtures, values below the reporting precision, withheld values, suspect values, Minnesota FORMULATING sales, and the Vermont 2021 county rows that do not match the later statewide revision.
+Summing rule: forms of the same chemical may be summed within the same state, kind, year, and geography, as pounds of active ingredient as reported, not acid equivalent. Do not add a source grouping to its parts when both are present. Maryland "All Glyphosate" and "All 2;4-D" are groupings; the separate forms of those two chemicals are not listed beside them, so the grouping is the figure for that chemical. Do not sum statewide rows with county rows. Do not sum rows from different kinds. Leave rows with `include_in_chemical_total` = `no` out of chemical totals. That includes product quantities, mixtures, values below the reporting precision, withheld values, suspect values, Minnesota FORMULATING sales, the Vermont 2021 county rows that do not match the later statewide revision, and the archived New York 2022 county rows.
 
-County outlier rule, applied to every state: a county row is flagged when its amount is at least 5,000 pounds and at least 10 times the median of the same state, kind, county, ingredient name, treatment type, and unit in the other available years. A county row that appears in only one year is not flagged by this rule. Flagged rows are marked suspect and kept out of totals. Statewide rows are not screened by this rule, because a statewide change from year to year can be a real change in sales or use. The Maryland 2020 second Caroline block stays out of totals because of the county label, not because of this rule.
+County outlier rule, applied to every state: forms of the same chemical are summed for each county, kind, and year, so a switch between forms is not flagged. That county chemical total is flagged when it is at least 5,000 pounds and at least 10 times the median of the same county, kind, and chemical in the other available years. The contributing rows are flagged, marked suspect, and kept out of totals. A county chemical total that appears in only one year is not flagged by this rule. Statewide rows are not screened by this rule. New York 2022 county rows are not used in this comparison, because those archived files disagree with the DEC 2022 annual report. The Maryland 2020 second Caroline block stays out of totals because of the county label, not because of this rule. New York amounts are rounded to 2 decimal places.
 
 ## Hawaii
 
@@ -63,50 +63,37 @@ The survey prints 1,007,251 pounds of active ingredient for all pesticides and 4
 
 ## New York
 
-Sales to private applicators, and commercial applicator applications, by county and active ingredient, 2020-2022, from the archived Cornell Pesticide Sales and Use Reporting yearly downloads. Pounds of active ingredient.
+Sales to private applicators, and commercial applicator applications, by county and active ingredient, 2020-2021, from the archived Cornell Pesticide Sales and Use Reporting yearly downloads. Pounds of active ingredient. New York amounts are rounded to 2 decimal places.
 
-- Sales: 2,187 rows, including 11 rows whose county is printed as unreported, invalid, or irregular.
-- Reported use: 3,128 rows, including 48 unassigned county rows.
+Ingredients are matched by EPA PC code, not by the printed name.
 
-County rows sum to the statewide files for each target ingredient.
+- 030001, printed as Dichloropheoxyacetic acid, is 2,4-D acid and is included.
+- 030010, printed as D, ALKANOLAMINE SALT, is in the 2,4-D code range and is included. The printed name is truncated.
+- 051505, printed as D, CHOLINE SALT, is 2,4-D choline salt.
+- 103607 and 103613 are the diammonium and potassium salts of glyphosate, printed under glycine names.
+- 030090 is pyraflufen-ethyl and is not included. 2,4-DB and dichlorprop codes are not included.
+- 030006 is BLAD and is not included.
 
-County labels printed as Unreported County, Invalid County, or Irregular County are kept unassigned.
+The archived 2022 county files disagree materially with the DEC 2022 annual report (https://dec.ny.gov/sites/default/files/2023-12/prl2022.pdf). In the archive, 2022 glyphosate sales under code 417300 are 40,767 pounds, against 681,638 pounds in DEC Table 8. Archived 2022 commercial applications of code 417300 are 20,905 pounds, against 383,540 pounds in DEC Table 6. Products 524-549, 524-659, and 62719-649 are absent from the 2022 sales product file. The archived 2022 statewide active-ingredient totals are also lower than the report: sales 5,669,417 pounds against 6,362,728, and commercial applications 7,709,662 pounds against 10,233,452. All 1,716 archived 2022 New York county and unassigned rows are kept and left out of totals.
 
-Salt and ester forms are kept separate. 2,4-DB and dichlorprop forms are not included.
+The DEC 2022 statewide top-ten rows are used instead, the same way as 2023 and 2024:
 
-A name search of the 2020-2022 ingredient files found three names that do not contain the chemical name used in the first pass. They are now included:
+- Sales: Glyphosate 681,638; isopropylamine salt of glyphosate 469,190; atrazine 453,518.
+- Reported use: Glyphosate 383,540; isopropylamine salt of glyphosate 234,453; atrazine 390,712.
 
-- GLYCINE, N-(PHOSPHONOMETHYL)- POTASSIUM SALT, the potassium salt of glyphosate.
-- GLYCINE, N-(PHOSPHONOMETHYL)-, DIAMMONIUM SALT, the diammonium salt of glyphosate.
-- D, CHOLINE SALT, ingredient code 051505, the EPA code for 2,4-D choline salt.
+A chemical missing from a top-ten list is not zero.
 
-Other searched names were not missed forms of these eight chemicals. PYRIDINECARBOXYLIC ACID, 3,6-DICHLORO-, POTASSIUM SALT is clopyralid. Dicamba choline salt is listed separately and was not present in the county files. 2,4-DB and dichlorprop forms are not included.
+The 2023 and 2024 rows named Glyphosate use ingredient code 417300. Individual glyphosate forms shifted between codes across years, so a single form is not compared by itself. The annual glyphosate total sums the forms that are listed. Those rows are annual totals and are not marked as not comparable.
 
-GLYPHOSATE, DIMETHYLAMMONIUM SALT is present in 2020 and 2021 and is absent from the 2022 source files. That absence is in the source, not a missed name. The potassium salt is present in 2022, but much smaller: about 3,739 pounds sold and 117 pounds applied, against hundreds of thousands of pounds in 2020 and 2021.
+County outlier rule flags on the summed chemical, all kept out of totals:
 
-After adding the missed forms, glyphosate pounds, county and unassigned rows together, are:
+- Oswego County, 2021, reported use, triclopyr, county total 140,794.88 pounds, against 725.09 pounds in 2020.
+- Oswego County, 2021, reported use, glyphosate, county total 46,201.34 pounds, against 3,680.41 pounds in 2020.
+- Jefferson County, 2021, reported use, triclopyr, county total 10,473.39 pounds, against 110.32 pounds in 2020.
+- Prince George's County, Maryland, 2022, survey, 2,4-D, 10,166 pounds.
+- Windham County, Vermont, 2024, reported use, triclopyr, county total 5,968.81 pounds.
 
-- Sales: 2020 1,381,118; 2021 1,188,396; 2022 450,565.
-- Reported use: 2020 735,540; 2021 800,353; 2022 227,179.
-
-The 2023 and 2024 top-ten rows named Glyphosate use ingredient code 417300, the same code as plain GLYPHOSATE in 2020-2022. Those plain-glyphosate amounts are 681,048 and 716,396 pounds sold, and 448,041 and 521,794 pounds applied, against about 21,000 to 72,000 pounds of plain glyphosate in 2020-2022. County files for 2023 and 2024 were not available, so it cannot be checked whether salt forms were reported under code 417300. The four 2023-2024 Glyphosate rows are marked not comparable across years. Do not compare the New York glyphosate series across 2022-2024.
-
-County outlier rule flags, all kept out of totals:
-
-- Oswego County, 2021, reported use, triclopyr choline, 138,564 pounds, against 648 pounds in 2020.
-- Monroe County, 2022, reported use, butoxyethyl 2,4-dichlorophenoxyacetate, 96,206 pounds, against 305 pounds in 2020 and 555 pounds in 2021.
-- Monroe County, 2022, reported use, butoxyethyl triclopyr, 46,207 pounds.
-- Oswego County, 2021, reported use, glyphosate isopropylammonium, 43,422 pounds.
-- Dutchess County, 2020, reported use, 2-ethylhexyl ester of 2,4-D, 11,926 pounds.
-- Orleans County, 2021, sales, dicamba, 8,862 pounds.
-- Columbia County, 2021, sales, potassium salt of glyphosate, 8,177 pounds.
-- Dutchess County, 2021, sales, potassium salt of glyphosate, 7,042 pounds.
-- Westchester County, 2020, reported use, triethylamine triclopyr, 6,778 pounds.
-- Chemung County, 2021, reported use, triisopropanolamine 2,4-D, 6,073 pounds.
-- Oneida County, 2020, sales, 2-ethylhexyl ester of 2,4-D, 5,940 pounds.
-- Prince George's County, Maryland, 2022, survey, All 2;4-D, 10,166 pounds.
-
-2023 and 2024 county-by-ingredient files were not available. The live reporting site did not respond, and the archived 2023 and 2024 yearly downloads were not available. The DEC annual reports for 2023 and 2024 give statewide top-ten lists only. Twelve statewide rows from those lists are included for glyphosate, the isopropylamine salt of glyphosate, and atrazine, split between sales and commercial applications. A chemical missing from a top-ten list is not zero.
+2023 and 2024 county-by-ingredient files were not available. The live reporting site did not respond, and the archived 2023 and 2024 yearly downloads were not available. The DEC annual reports for 2023 and 2024 give statewide top-ten lists only. Twelve statewide rows from those lists are included for glyphosate, the isopropylamine salt of glyphosate, and atrazine, split between sales and commercial applications.
 
 ## Vermont
 
