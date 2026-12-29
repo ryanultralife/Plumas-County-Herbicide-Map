@@ -136,6 +136,36 @@ def label_one(name):
     return text
 
 
+def operator_key(name):
+    """Match key for obvious company spelling, suffix, and case variants."""
+    text = public_label(name)
+    if text in ("", "Unknown", "Private landowners"):
+        return text or "Unknown"
+    upper = text.upper().replace("&", " AND ")
+    upper = upper.replace("GRREEN DIAMOND", "GREEN DIAMOND")
+    upper = re.sub(r"[^A-Z0-9 ]+", " ", upper)
+    upper = re.sub(r"\s+", " ", upper).strip()
+    upper = re.sub(r"^(CA|CALIFORNIA)\s+", "", upper)
+    upper = re.sub(r"\bCALIF\b", "CALIFORNIA", upper)
+    upper = re.sub(r"\bCO\b", "COMPANY", upper)
+    upper = re.sub(r"\bCORP\b", "CORPORATION", upper)
+    upper = re.sub(r"\bINC\b", "INCORPORATED", upper)
+    return upper
+
+
+def display_operator(name):
+    """Published operator label used on the plan popup."""
+    text = public_label(name)
+    if not text or text == "Unknown":
+        return "Operator not identified"
+    if text == "Private landowners":
+        return "Private landowners"
+    merged = {label for _, label in MERGES}
+    if text in merged:
+        return text
+    return operator_key(text)
+
+
 def public_label(name):
     parts = split_owners(name)
     if not parts:

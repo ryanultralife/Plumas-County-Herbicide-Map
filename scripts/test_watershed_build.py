@@ -81,6 +81,13 @@ class ChemClassTest(unittest.TestCase):
         self.assertEqual(public_label("DOE FAMILY TIMBER LLC"), "Private landowners")
         self.assertEqual(public_label("DOE FAMILY LP"), "Private landowners")
         self.assertEqual(public_label(""), "Unknown")
+        from timber_names import display_operator, operator_key
+        self.assertEqual(operator_key("Redwood Timber Co"), operator_key("REDWOOD TIMBER COMPANY"))
+        self.assertEqual(operator_key("Hearst Forests LLC"), operator_key("HEARST FORESTS, LLC"))
+        self.assertEqual(operator_key("Grreen Diamond Resource Co"), operator_key("Green Diamond Resource Company"))
+        self.assertEqual(operator_key("CA Jackson Demonstration State Forest"), operator_key("JACKSON DEMONSTRATION STATE FOREST"))
+        self.assertEqual(display_operator(""), "Operator not identified")
+        self.assertEqual(display_operator("JANE DOE"), "Private landowners")
 
     def test_outlier_rule_holds_extreme_timber_rate(self):
         from pur_outliers import is_held_out, median_rates

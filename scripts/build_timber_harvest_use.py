@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Attach overlapping timberland pesticide use to CAL FIRE harvest plans.
 
-A plan is joined to CDPR survey sections whose BLM section polygons intersect
-the plan boundary. Use is timberland site 30000, from the plan approval year
-or 2020, whichever is later, through 2025. The same timberland outlier hold-out
-is applied. Use reports have no plan number, so the join is overlap only.
+A plan is joined to CDPR survey sections whose BLM section polygons overlap
+the plan boundary. Edge-only slivers are dropped. Use is timberland site 30000,
+from the approval date or 2020-01-01, whichever is later, through 2025. The
+same timberland outlier hold-out is applied. Use reports have no plan number,
+so the join is overlap only.
 
-Plan geometry is written by county so a phone does not load the statewide file.
-Use details are written one file per plan and loaded when a plan is opened.
-Raw PUR and PLSS downloads stay outside the repository.
+Plan geometry is read from the committed county files. PUR archives and PLSS
+section geometry are passed in; they are not stored in this repository.
 """
 from __future__ import annotations
 
@@ -25,13 +25,14 @@ from datetime import datetime
 
 from shapely.geometry import shape
 from shapely.strtree import STRtree
+from shapely.validation import make_valid
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
 from build_watersheds import fetch_operator_names, load_lookups, usable_comtrs
 from geo_util import esri_rings_to_geom, geom_to_geojson, query_arcgis, simplify_geom, write_json
-from timber_names import public_label
+from timber_names import display_operator, operator_key, public_label
 
 SECTION_URL = (
     "https://gis.blm.gov/caarcgis/rest/services/lands/BLM_CA_CADNSDI/FeatureServer/2"
@@ -202,26 +203,90 @@ def owner_keys(label):
     for part in str(label or "").split(";"):
         text = part.strip()
         if text and text not in ("Private landowners", "Unknown"):
-            keys.add(text)
+            keys.add(operator_key(text))
     return keys
+
+
+def clean_geom(geom):
+    if geom is None or geom.is_empty:
+        return None
+    if not geom.is_valid:
+        geom = geom.buffer(0)
+    if geom is None or geom.is_empty:
+        return None
+    return geom
+
+
+def overlap_acres(plan_geom, section_geom):
+    plan_geom = clean_geom(plan_geom)
+    section_geom = clean_geom(section_geom)
+    if plan_geom is None or section_geom is None:
+        return 0.0
+    try:
+        if not plan_geom.intersects(section_geom):
+            return 0.0
+        piece = plan_geom.intersection(section_geom)
+    except Exception:
+        return 0.0
+    if piece.is_empty:
+        return 0.0
+    lat = plan_geom.centroid.y
+    meters = piece.area * 111320.0 * 111320.0 * max(0.2, abs(__import__("math").cos(__import__("math").radians(lat))))
+    return meters / 4046.8564224
+
+
+def kept_sections(plan_geom, plan_acres, candidates):
+    """Drop edge slivers, but always keep the largest overlap."""
+    if not candidates:
+        return []
+    threshold = min(1.0, max(plan_acres, 0.0) * 0.01)
+    ranked = sorted(candidates, key=lambda item: -item[1])
+    kept = [ranked[0][0]]
+    for key, acres in ranked[1:]:
+        if acres >= threshold:
+            kept.append(key)
+    return kept
+
+
+def load_plan_features(plan_dir):
+    features = []
+    for path in sorted(glob.glob(os.path.join(plan_dir, "*.geojson"))):
+        features.extend(json.load(open(path)).get("features") or [])
+    return features
+
+
+def window_start(approved):
+    if approved and approved >= "2020-01-01":
+        return approved
+    return "2020-01-01"
+
+
+def window_label(approved):
+    start = window_start(approved)
+    if start == "2020-01-01":
+        if approved and approved < "2020-01-01":
+            return "This plan was approved before 2020. Use reported from Jan 1, 2020 through 2025."
+        return "Use reported from Jan 1, 2020 through 2025."
+    day = datetime.strptime(start, "%Y-%m-%d")
+    return "Use reported from %s through 2025." % day.strftime("%b %-d, %Y")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--plans", default=os.path.join(ROOT, "data", "timber_harvest", "plans.geojson"))
-    ap.add_argument("--pur", default="/tmp/spraymap-src/pur")
-    ap.add_argument("--detail", default="/tmp/spraymap-src/pur2025/detail.csv.gz")
-    ap.add_argument("--sections", default="/tmp/spraymap-src/plss/sections.json")
+    ap.add_argument("--plans", default=os.path.join(ROOT, "data", "timber_harvest", "plans"))
+    ap.add_argument("--pur", required=True, help="Folder of CDPR PUR archives, with pur2020 through pur2024")
+    ap.add_argument("--detail", required=True, help="2025 timberland detail.csv.gz")
+    ap.add_argument("--sections", required=True, help="Cached BLM section geometry JSON")
     ap.add_argument("--out", default=os.path.join(ROOT, "data", "timber_harvest"))
     args = ap.parse_args()
 
-    plans = json.load(open(args.plans))
+    plans = {"features": load_plan_features(args.plans)}
     sections = load_sections(args.sections)
     geoms = []
     keys = []
     for item in sections:
-        geom = shape(item["geometry"])
-        if geom.is_empty:
+        geom = clean_geom(shape(item["geometry"]))
+        if geom is None:
             continue
         geoms.append(geom)
         keys.append(item["key"])
@@ -229,12 +294,20 @@ def main():
 
     plan_sections = {}
     for feat in plans["features"]:
-        geom = shape(feat["geometry"])
-        hits = set()
+        geom = clean_geom(shape(feat["geometry"]))
+        if geom is None:
+            plan_sections[feat["properties"]["plan"]] = []
+            continue
+        best = {}
         for idx in tree.query(geom):
-            if geoms[int(idx)].intersects(geom):
-                hits.add(keys[int(idx)])
-        plan_sections[feat["properties"]["plan"]] = hits
+            acres = overlap_acres(geom, geoms[int(idx)])
+            if acres <= 0:
+                continue
+            key = keys[int(idx)]
+            if acres > best.get(key, 0):
+                best[key] = acres
+        plan_acres = float((feat.get("properties") or {}).get("acres") or 0)
+        plan_sections[feat["properties"]["plan"]] = kept_sections(geom, plan_acres, list(best.items()))
     print("plans with sections", sum(1 for v in plan_sections.values() if v), flush=True)
 
     apps = load_timber_apps(args.pur, args.detail, held_keys())
@@ -257,54 +330,53 @@ def main():
         props = feat["properties"]
         plan = props["plan"]
         approved = props.get("approved") or ""
-        try:
-            start = max(DATA_START, int(str(approved)[:4]))
-        except ValueError:
-            start = DATA_START
+        start = window_start(approved)
         owners = owner_keys(props.get("timber_owner"))
         rows = []
         seen = set()
         for key in plan_sections.get(plan) or []:
             for rec in by_section.get(key) or []:
-                if rec["year"] < start or rec["year"] > DATA_END:
+                day = rec["date"] or ("%d-01-01" % rec["year"])
+                if day < start or rec["year"] > DATA_END:
                     continue
                 mark = (rec["year"], rec["use"])
                 if mark in seen:
                     continue
                 seen.add(mark)
-                operator = public_label(names.get(rec["grower"]) or "")
-                if owners and operator in owners:
-                    group = "same"
-                elif operator in ("", "Unknown"):
-                    group = "unknown"
-                else:
-                    group = "other"
+                raw_name = names.get(rec["grower"]) or ""
+                operator = display_operator(raw_name)
                 product = ", ".join(sorted(rec["products"])) or "Not reported"
                 rows.append({
                     "date": rec["date"] or str(rec["year"]),
                     "product": product,
                     "pounds": round(rec["lbs"], 2),
-                    "operator": group,
+                    "operator": operator,
+                    "matches_owner": bool(owners and operator_key(raw_name) in owners),
                 })
         rows.sort(key=lambda row: (row["date"], row["product"]))
-        same = [row for row in rows if row["operator"] == "same"]
-        other = [row for row in rows if row["operator"] != "same"]
+        by_operator = {}
+        for row in rows:
+            item = by_operator.get(row["operator"])
+            if item is None:
+                item = {"name": row["operator"], "records": 0, "pounds": 0.0, "matches_owner": row["matches_owner"]}
+                by_operator[row["operator"]] = item
+            item["records"] += 1
+            item["pounds"] += row["pounds"]
+            item["matches_owner"] = item["matches_owner"] or row["matches_owner"]
+        operators = sorted(by_operator.values(), key=lambda item: (-item["pounds"], item["name"]))
+        for item in operators:
+            item["pounds"] = round(item["pounds"], 2)
         products = defaultdict(float)
         for row in rows:
             products[row["product"]] += row["pounds"]
         top = sorted(products.items(), key=lambda item: (-item[1], item[0]))[:3]
         summary = {
             "plan": plan,
-            "data_starts": DATA_START,
-            "from_year": start,
-            "approved_before_data": bool(approved and approved < "2020-01-01"),
+            "window": window_label(approved),
             "sections": len(plan_sections.get(plan) or []),
             "records": len(rows),
             "pounds": round(sum(row["pounds"] for row in rows), 2),
-            "same_company_records": len(same),
-            "same_company_pounds": round(sum(row["pounds"] for row in same), 2),
-            "other_operator_records": len(other),
-            "other_operator_pounds": round(sum(row["pounds"] for row in other), 2),
+            "operators": operators,
             "top_products": [{"product": name, "pounds": round(lbs, 2)} for name, lbs in top],
             "rows": rows,
         }
@@ -312,28 +384,23 @@ def main():
             with_use += 1
         county = props.get("county") or "UNK"
         county_use[county][plan] = summary
-        counties[county].append(feat)
         bounds = shape(feat["geometry"]).bounds
         index[plan] = {
             "county": county,
             "bbox": [round(bounds[0], 4), round(bounds[1], 4), round(bounds[2], 4), round(bounds[3], 4)],
         }
 
-    for county, feats in counties.items():
-        write_json(os.path.join(county_dir, county + ".geojson"), {
-            "type": "FeatureCollection",
-            "features": feats,
-        })
-        write_json(os.path.join(use_dir, county + ".json"), county_use[county])
+    for county, summaries in county_use.items():
+        write_json(os.path.join(use_dir, county + ".json"), summaries)
     write_json(os.path.join(args.out, "index.json"), {
         "source": "CAL FIRE Forest Practice GIS timber harvest plans, joined to CDPR timberland use by overlapping survey sections",
         "years": [DATA_START, DATA_END],
         "plans": len(index),
         "plans_with_use": with_use,
-        "counties": sorted(counties),
+        "counties": sorted(county_use),
         "index": index,
-    }, compact=False)
-    print("plans", len(index), "with use", with_use, "counties", len(counties), flush=True)
+    })
+    print("plans", len(index), "with use", with_use, "counties", len(county_use), flush=True)
 
 
 if __name__ == "__main__":

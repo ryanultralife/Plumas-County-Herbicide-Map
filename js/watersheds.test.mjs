@@ -68,13 +68,18 @@ test('timber harvest deep link and popup name the plan fields', () => {
   assert.match(popup, /not a confirmed pesticide application/);
   const withUse = TimberHarvest.popupHtml(
     { plan: '1-25-00105-HUM', units: 'A', timber_owner: 'Green Diamond Resource Company', status: 'Approved', approved: '2025-09-15', acres: 175.94 },
-    { records: 2, pounds: 12.5, same_company_records: 1, same_company_pounds: 10, other_operator_records: 1, other_operator_pounds: 2.5, from_year: 2025, approved_before_data: false, top_products: [{ product: 'Example product', pounds: 10 }], rows: [{ date: '2025-06-01', product: 'Example product', pounds: 10, operator: 'same' }] }
+    { records: 2, pounds: 12.5, sections: 3, window: 'Use reported from Sep 15, 2025 through 2025.', operators: [{ name: 'Green Diamond Resource Company', records: 2, pounds: 12.5, matches_owner: true }], top_products: [{ product: 'Example product', pounds: 10 }], rows: [{ date: '2025-10-01', product: 'Example product', pounds: 10, operator: 'Green Diamond Resource Company' }] }
   );
   assert.match(withUse, /Use reports carry no plan number/);
   assert.match(withUse, /about a square mile/);
   assert.match(withUse, /several nearby plans/);
-  assert.match(withUse, /Same company/);
+  assert.match(withUse, /matches the plan owner/);
+  assert.match(withUse, /3 survey sections/);
+  assert.match(withUse, /Use reported from Sep 15, 2025 through 2025/);
   assert.match(withUse, /Show product and date list/);
+  assert.doesNotMatch(withUse, /Other operators/);
+  assert.match(TimberHarvest.popupHtml({ plan: '1-25-00105-HUM' }, { failed: true }), /could not be loaded/);
+  assert.doesNotMatch(TimberHarvest.popupHtml({ plan: '1-25-00105-HUM' }, { records: 0, sections: 2, window: 'Use reported from Jan 1, 2020 through 2025.' }), /Operators:/);
 });
 
 test('numeric watershed names get a readable label', () => {

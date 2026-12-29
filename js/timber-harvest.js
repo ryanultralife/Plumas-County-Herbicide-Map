@@ -51,32 +51,34 @@
 
   function useHtml(use) {
     if (!use) return '<div style="margin-top:8px">Loading overlapping timberland use…</div>';
+    if (use.failed) return '<div style="margin-top:8px">Overlapping timberland use could not be loaded.</div>';
     var html = '<div style="margin-top:8px"><b>Timberland use in overlapping sections</b><br>';
-    if (use.approved_before_data) {
-      html += 'This plan was approved before 2020. The use data here starts in 2020.<br>';
-    } else {
-      html += 'Use from ' + esc(use.from_year) + ' through 2025.<br>';
+    html += esc(use.sections || 0) + ' survey sections overlap this plan.<br>';
+    html += esc(use.window || 'Use reported from 2020 through 2025.') + '<br>';
+    if (!use.records) {
+      html += 'No timberland use records were found in those sections for this window.';
+      html += '</div>';
+      return html;
     }
     html += esc(use.records) + ' records, ' + pounds(use.pounds) + ' lb active ingredient.<br>';
-    html += 'Same company: ' + esc(use.same_company_records) + ' records, ' + pounds(use.same_company_pounds) + ' lb. ';
-    html += 'Other operators: ' + esc(use.other_operator_records) + ' records, ' + pounds(use.other_operator_pounds) + ' lb.<br>';
+    if (use.operators && use.operators.length) {
+      html += 'Operators:<br>';
+      use.operators.forEach(function (row) {
+        html += esc(row.name) + (row.matches_owner ? ' (matches the plan owner)' : '') + ': ' + esc(row.records) + ' records, ' + pounds(row.pounds) + ' lb<br>';
+      });
+    }
     if (use.top_products && use.top_products.length) {
       html += 'Top products: ' + use.top_products.map(function (row) {
         return esc(row.product) + ' (' + pounds(row.pounds) + ' lb)';
       }).join('; ') + '.<br>';
     }
-    if (use.rows && use.rows.length) {
-      html += '<details style="margin-top:6px"><summary>Show product and date list</summary>';
-      html += '<div style="max-height:180px;overflow:auto;margin-top:4px">';
-      html += '<table style="width:100%;border-collapse:collapse;font-size:12px"><thead><tr><th align="left">Date</th><th align="left">Product</th><th align="right">lb</th><th align="left">Operator</th></tr></thead><tbody>';
-      use.rows.forEach(function (row) {
-        var who = row.operator === 'same' ? 'Same company' : (row.operator === 'unknown' ? 'Unknown' : 'Other operator');
-        html += '<tr><td>' + esc(row.date) + '</td><td>' + esc(row.product) + '</td><td align="right">' + pounds(row.pounds) + '</td><td>' + who + '</td></tr>';
-      });
-      html += '</tbody></table></div></details>';
-    } else {
-      html += '<div style="margin-top:6px">No timberland use records were found in the overlapping sections for these years.</div>';
-    }
+    html += '<details style="margin-top:6px"><summary>Show product and date list</summary>';
+    html += '<div style="max-height:180px;overflow:auto;margin-top:4px">';
+    html += '<table style="width:100%;border-collapse:collapse;font-size:12px"><thead><tr><th align="left">Date</th><th align="left">Product</th><th align="right">lb</th><th align="left">Operator</th></tr></thead><tbody>';
+    (use.rows || []).forEach(function (row) {
+      html += '<tr><td>' + esc(row.date) + '</td><td>' + esc(row.product) + '</td><td align="right">' + pounds(row.pounds) + '</td><td>' + esc(row.operator || 'Operator not identified') + '</td></tr>';
+    });
+    html += '</tbody></table></div></details>';
     html += '</div>';
     return html;
   }
@@ -100,7 +102,7 @@
 
   function loadIndex() {
     if (indexCache) return Promise.resolve(indexCache);
-    return fetch(INDEX_URL, { cache: 'force-cache' }).then(function (r) {
+    return fetch(INDEX_URL).then(function (r) {
       if (!r.ok) throw new Error(INDEX_URL);
       return r.json();
     }).then(function (j) { indexCache = j; return j; });
@@ -108,7 +110,7 @@
 
   function loadCounty(county) {
     if (countyCache[county]) return Promise.resolve(countyCache[county]);
-    return fetch('data/timber_harvest/plans/' + encodeURIComponent(county) + '.geojson', { cache: 'force-cache' }).then(function (r) {
+    return fetch('data/timber_harvest/plans/' + encodeURIComponent(county) + '.geojson').then(function (r) {
       if (!r.ok) throw new Error(county);
       return r.json();
     }).then(function (j) { countyCache[county] = j; return j; });
@@ -119,14 +121,14 @@
     if (useCache[key]) return Promise.resolve(useCache[key]);
     var pending = useCache[county + ':file'];
     if (!pending) {
-      pending = fetch('data/timber_harvest/use/' + encodeURIComponent(county) + '.json', { cache: 'force-cache' }).then(function (r) {
+      pending = fetch('data/timber_harvest/use/' + encodeURIComponent(county) + '.json').then(function (r) {
         if (!r.ok) throw new Error(county);
         return r.json();
       });
       useCache[county + ':file'] = pending;
     }
     return pending.then(function (all) {
-      var use = all[plan] || null;
+      var use = all[plan] || { failed: true };
       useCache[key] = use;
       return use;
     });
@@ -170,7 +172,7 @@
           loadUse(county, p.plan).then(function (use) {
             ev.popup.setContent(popupHtml(p, use));
           }).catch(function () {
-            ev.popup.setContent(popupHtml(p, { records: 0, pounds: 0, same_company_records: 0, same_company_pounds: 0, other_operator_records: 0, other_operator_pounds: 0, rows: [], from_year: 2020 }));
+            ev.popup.setContent(popupHtml(p, { failed: true }));
           });
         });
         if (want && normalizePlan(p.plan) === want) chosen = lyr;
@@ -179,32 +181,59 @@
     return chosen;
   }
 
-  function fill(group, map, plan) {
+  var framedPlan = '';
+  var loadedCounties = {};
+
+  function setZoomHint(map, on) {
+    var id = 'thpZoomHint';
+    var el = document.getElementById(id);
+    if (!on) {
+      if (el) el.style.display = 'none';
+      return;
+    }
+    if (!el) {
+      el = document.createElement('div');
+      el.id = id;
+      el.textContent = 'Zoom in to see timber harvest plans';
+      el.style.cssText = 'position:absolute;left:50%;bottom:78px;transform:translateX(-50%);z-index:650;background:#fff;border:1px solid #6b4f2a;border-radius:4px;padding:4px 8px;font:12px Arial,sans-serif;color:#333;pointer-events:none';
+      map.getContainer().appendChild(el);
+    }
+    el.style.display = 'block';
+  }
+
+  function fill(group, map, plan, fit) {
     if (!group || !map) return Promise.resolve(group);
-    var query = parseQuery(root.location && root.location.search);
-    var want = normalizePlan(plan || query.plan);
+    var want = normalizePlan(plan || '');
     return loadIndex().then(function (index) {
       if (map && !map.hasLayer(group)) return group;
+      var zoomedOut = map.getZoom() < 8 && !(fit && want);
+      setZoomHint(map, map.hasLayer(group) && map.getZoom() < 8);
       var counties;
-      if (want && index.index[want]) counties = [index.index[want].county];
-      else if (map.getZoom() < 8) counties = [];
+      if (fit && want && index.index[want]) counties = [index.index[want].county];
+      else if (zoomedOut) counties = [];
       else counties = countiesInView(index, map);
       counties.sort();
-      var signature = counties.join(',') + '|' + want;
-      if (signature === drawn && group.getLayers().length) return group;
-      drawn = signature;
+      if (zoomedOut) {
+        group.clearLayers();
+        loadedCounties = {};
+        drawn = '';
+        return group;
+      }
+      var missing = counties.filter(function (county) { return !loadedCounties[county]; });
+      if (!missing.length && (!fit || framedPlan === want)) return group;
       var seq = ++fillSeq;
-      group.clearLayers();
       var chosen = null;
-      return Promise.all(counties.map(function (county) {
+      return Promise.all(missing.map(function (county) {
         return loadCounty(county).then(function (fc) {
           if (seq !== fillSeq || !map.hasLayer(group)) return;
-          var hit = drawCounty(group, map, county, fc, want);
+          loadedCounties[county] = true;
+          var hit = drawCounty(group, map, county, fc, fit ? want : '');
           if (hit) chosen = hit;
         });
       })).then(function () {
         if (seq !== fillSeq) return group;
-        if (chosen && chosen.getBounds) {
+        if (fit && chosen && chosen.getBounds && framedPlan !== want) {
+          framedPlan = want;
           map.fitBounds(chosen.getBounds(), { padding: [28, 28], maxZoom: 13, animate: false });
           chosen.openPopup();
         }
@@ -221,14 +250,15 @@
     var timer = null;
     map.on('moveend', function () {
       if (!map.hasLayer(group)) return;
-      var current = parseQuery(root.location && root.location.search);
-      if (current.plan) return;
       clearTimeout(timer);
       timer = setTimeout(function () { fill(group, map); }, 200);
     });
+    map.on('overlayremove', function (ev) {
+      if (ev.layer === group) setZoomHint(map, false);
+    });
     if (query.layer) {
       setTimeout(function () {
-        try { map.addLayer(group); fill(group, map, query.plan); } catch (e) {}
+        try { map.addLayer(group); fill(group, map, query.plan, true); } catch (e) {}
       }, 400);
     }
     return group;
