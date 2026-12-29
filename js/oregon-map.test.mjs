@@ -102,9 +102,17 @@ test('popup and stats helpers escape text and skip missing fields', () => {
   assert.equal(aerial.records, 4);
   assert.equal(aerial.aerial, 4);
   assert.equal(aerial.acres, 100);
-  assert.equal(Map.formatStats({ records: 12, aerial: 4, acres: 150 }), '12 records · 4 planned aerial work areas · 150 acres');
+  assert.equal(Map.formatStats({ records: 12, aerial: 4, acres: 150 }), '12 mapped work areas and treatments · 4 planned aerial work areas · 150 acres');
   assert.equal(Map.formatStats({ records: 12, aerial: 4, acres: 150 }, 'ferns'), '12 planned work areas · 4 aerial · 150 acres');
   assert.equal(Map.formatStats({ records: 4, aerial: 4, acres: 150 }, 'aerial'), '4 planned aerial work areas');
+  assert.equal(
+    Map.formatStats({ records: 77423, aerial: 11593, acres: 150 }, 'ferns', { notifications_mapped: 32112, aerial_notifications_mapped: 1738 }),
+    '32,112 notifications · 77,423 planned work areas in view · 11,593 aerial · 150 acres'
+  );
+  assert.equal(
+    Map.formatStats({ records: 11593, aerial: 11593, acres: 150 }, 'aerial', { notifications_mapped: 32112, aerial_notifications_mapped: 1738 }),
+    '1,738 aerial notifications · 11,593 planned aerial work areas in view'
+  );
 });
 
 test('embed snippet reflects the current Oregon view', () => {
@@ -135,6 +143,9 @@ test('Oregon page wires the live map, switcher, and preserved metadata', () => {
   assert.match(html, /vendor\/leaflet\/leaflet\.js/);
   assert.match(html, /vendor\/leaflet\/leaflet\.css/);
   assert.match(html, /oregon_map_agg/);
+  assert.match(html, /oregon_count_totals/);
+  assert.match(html, /32,112 notifications/);
+  assert.doesNotMatch(html, /the map counts each work area as a record/);
   assert.match(html, /L\.canvas\(/);
   assert.match(html, /9\.34M lbs/);
   assert.match(html, /Sources: USGS PNSP/);

@@ -1,0 +1,20 @@
+name: Application counts
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Counting tests
+        run: node --test js/oregon-map.test.mjs scripts/check_application_counts.test.mjs
+      - name: Published counting rules
+        run: node scripts/check_application_counts.mjs
+      - name: Live database totals
+        run: node scripts/check_application_counts.mjs --live

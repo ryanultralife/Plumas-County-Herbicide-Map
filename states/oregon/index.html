@@ -131,7 +131,7 @@ html.embed #embedCredit{display:block}
 <div class="top3"><h2>Top counties by glyphosate (2013–2019)</h2><ol><li><span>Umatilla County</span><span>1.95M lbs</span></li><li><span>Morrow County</span><span>1.52M lbs</span></li><li><span>Sherman County</span><span>1.27M lbs</span></li></ol></div>
 <div class="actions"><a class="btn primary" href="/?state=ca">Explore the live SprayMap map</a><a class="btn secondary" href="https://x.com/SprayMap">Follow @SprayMap on X</a><a class="btn secondary" href="/states/">See all state maps</a></div>
 <p class="sources">Sources: USGS PNSP (2013–2019) | OR ODF FERNS Forestry Notifications of planned operations (2014–2026) | USFS FACTS (FY2020–2027) | BLM | Verified public records via spraymapca.org</p>
-<p class="note">USGS figures are estimated agricultural glyphosate use by county (high estimate), summed 2013–2019. Other counts are public records of treatments, notices or applications from the agencies named. ODF FERNS records are notifications of planned forest operations filed before the work, not confirmed applications. One notification can cover many work areas, and the map counts each work area as a record. It shows 77,423 of the 79,098 work areas we hold; 1,675 from 2020–2026 have no coordinates and are not drawn. For 9,218 work areas the helicopter status is unknown, and they are not counted as aerial.</p>
+<p class="note">USGS figures are estimated agricultural glyphosate use by county (high estimate), summed 2013–2019. Other counts are public records of treatments, notices or applications from the agencies named. ODF FERNS records are notifications of planned forest operations filed before the work, not confirmed applications. Count notifications by distinct notification number, never by work area, map section or cell. One notification can cover many work areas. The map draws 77,423 of the 79,098 work areas we hold; 1,675 from 2020–2026 have no coordinates and are not drawn. For 9,218 work areas the helicopter status is unknown, and they are not counted as aerial.</p>
 </aside></div>
 <div data-farm-use="OR"></div>
 <footer>SprayMap maps public herbicide and pesticide records. <a href="/?state=ca">Explore the live map</a> &middot; <a href="/states/">All state maps</a> &middot; <a href="/partners/">Partners</a> &middot; <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
@@ -145,6 +145,7 @@ var CELLS_URL=SB_URL+'/rest/v1/oregon_map_agg?select=lat,lon,src,n,aerial_n,acre
 var OM=window.OregonMap;
 var Q=OM.parseQuery(location.search);
 var CELLS=[];
+var TOTALS=null;
 var map=null;
 var layerGroup=null;
 var canvas=null;
@@ -198,7 +199,9 @@ function visibleCells(){
 
 function updateStats(){
   if(!CELLS.length){setStatus('Loading Oregon records…'); return;}
-  setStatus(OM.formatStats(OM.summarize(visibleCells(), state.layer), state.layer));
+  var visible=visibleCells();
+  var totals=TOTALS?{notifications_mapped:TOTALS.notifications_mapped, aerial_notifications_mapped:TOTALS.aerial_notifications_mapped}:null;
+  setStatus(OM.formatStats(OM.summarize(visible, state.layer), state.layer, totals));
 }
 
 function syncButtons(){
@@ -304,8 +307,12 @@ function boot(){
   syncButtons();
   if(!window.L){ setStatus('Map library failed to load'); return; }
   buildMap();
-  pagedFetch(CELLS_URL).then(function(rows){
-    CELLS=rows||[];
+  Promise.all([
+    pagedFetch(CELLS_URL),
+    fetch(SB_URL+'/rest/v1/rpc/oregon_count_totals',{method:'POST',headers:{apikey:SB_KEY,Authorization:'Bearer '+SB_KEY,'Content-Type':'application/json'},body:'{}'}).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return null;})
+  ]).then(function(pair){
+    CELLS=pair[0]||[];
+    TOTALS=pair[1];
     drawCells();
     syncUrl();
   }).catch(function(){
