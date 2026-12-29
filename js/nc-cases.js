@@ -1,8 +1,8 @@
 /* Closed NCDA&CS pesticide cases on the North Carolina state page.
  *
  * <div data-nc-cases></div> is filled from /data/nc/pesticide_cases.json.
- * These are closed cases (investigations and citizen inquiries). They are not
- * confirmed misuse and they are not counted as applications.
+ * These are closed cases (investigations and citizen inquiries). A case doesn't
+ * necessarily mean a violation was found. They are not counted as applications.
  */
 (function (root) {
   'use strict';
@@ -120,7 +120,7 @@
       '<p>These are closed NCDA&amp;CS cases from ' + years[0] + '\u2013' + years[1] +
       '. Of the ' + num(t.total_cases) + ' cases, ' + num(t.investigations) +
       ' are investigations and ' + num(t.citizen_inquiries) +
-      ' are citizen inquiries. They are not confirmed misuse, and they are not counted as applications.</p>' +
+      ' are citizen inquiries. A case doesn\'t necessarily mean a violation was found. They are not counted as applications.</p>' +
       totalsList(t) +
       table(d) +
       '<p class="ncnote">Herbicide cases are cases whose classification lists herbicide; they are part of the total, not extra cases. ' +

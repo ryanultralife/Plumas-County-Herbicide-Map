@@ -24,13 +24,15 @@ test('statewide totals match the closed-case file', () => {
   assert.match(html, /\$203,704/);
 });
 
-test('calls them cases, not confirmed misuse or applications', () => {
+test('calls them cases, and says a case does not necessarily mean a violation', () => {
   const html = Nc.html(d);
   assert.match(html, /closed NCDA&amp;CS cases from 2019–2026/);
   assert.match(html, /437 are investigations and 642 are citizen inquiries/);
-  assert.match(html, /not confirmed misuse/);
+  assert.match(html, /A case doesn't necessarily mean a violation was found/);
   assert.match(html, /not counted as applications/);
+  assert.doesNotMatch(html, /not confirmed misuse|confirmed misuse/i);
   assert.doesNotMatch(html, /misuse cases|pesticide misuse|investigations of misuse/i);
+  assert.doesNotMatch(html, /not confirmed misuse and not applications/);
 });
 
 test('county table keeps Multiple counties and County not reported at the bottom', () => {
