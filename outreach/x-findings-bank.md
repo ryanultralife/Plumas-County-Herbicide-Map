@@ -10,6 +10,9 @@
 - Stay inside the source. If a source says EPA concluded "not likely to be carcinogenic," say that. Give a counterpoint only with its own source, such as IARC or the Ninth Circuit.
 - Do not name individuals as dishonest or assign motives. Describe what the documents say.
 - Every quote below was checked against the source document. Page numbers are the page numbers printed on the source page unless marked "PDF p."
+- Starting Dec 29, 2026, @SprayMap also makes three standalone posts a day from this bank, not only replies. Use one finding per post.
+- For a standalone post, state the finding in plain words, name the source, and stay under 260 characters. Findings from F41 onward include a "Question it raises" line. That line is a question the fact supports, not a claim. Use it when it fits, and do not turn it into an accusation.
+- The same rules apply to standalone posts: stay inside the source, do not assign motives, and do not use wording listed under "Wording to avoid."
 
 Topic tags: water/surface water, cancer/IARC, cancer/EPA, ecological/amphibians and fish, ecological/plants and drift, data gaps / registrant studies, history of the safety data, inerts/surfactants (POEA), drift, forestry/roadside use, reference dose, court/regulatory history, other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), alternatives.
 
@@ -31,6 +34,17 @@ Topic tags: water/surface water, cancer/IARC, cancer/EPA, ecological/amphibians 
 | ATZ-ID | EPA, *Atrazine Interim Registration Review Decision*, Case 0062, Sept 2020, docket EPA-HQ-OPP-2013-0266-1605 | https://www.regulations.gov/document/EPA-HQ-OPP-2013-0266-1605 |
 | PQ-ID | EPA, *Paraquat Dichloride Interim Registration Review Decision*, Case 0262, July 2021, docket EPA-HQ-OPP-2011-0855-0307 | https://www.regulations.gov/document/EPA-HQ-OPP-2011-0855-0307 |
 | EPRI | EPRI, *Ecological and Wildlife Risk Assessment of Chemical Use in Vegetation Management on Electric Utility Rights-of-Way*, 1009445, December 2004 | https://www.epri.com/research/products/1009445 |
+| BLM-24D | Bureau of Land Management, *2,4-dichlorophenoxyacetic Acid (2,4-D) Ecological Risk Assessment*, Final, March 2014 | https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf |
+| IARC-113 | IARC Monographs Volume 113, *DDT, Lindane, and 2,4-D*, 2018 | https://www.inchem.org/documents/iarc/iarcmono/v113iarc.pdf |
+| DIC-2020 | EPA, *Memorandum Supporting Decision to Approve Registration for the Uses of Dicamba on Dicamba Tolerant Cotton and Soybean*, Oct 27, 2020 | https://www.epa.gov/sites/default/files/2020-10/documents/dicamba-decision_10-27-2020.pdf |
+| ATZ-2024 | EPA, *Updated Mitigation Proposal for the Atrazine Interim Registration Review Decision*, December 2024 | https://www.epa.gov/system/files/documents/2024-12/updated-mitigation-proposal-for-the-atrazine-interim-registration-review-decision.pdf |
+| ATZ-2024UPD | EPA, *EPA Announces Update to Atrazine*, July 8, 2024 | https://www.epa.gov/pesticides/epa-announces-update-atrazine |
+| DREXEL-2016 | Drexel Chemical Company comment on EPA's draft ecological risk assessment for atrazine, Oct 4, 2016, docket EPA-HQ-OPP-2015-0794-0078 | https://downloads.regulations.gov/EPA-HQ-OPP-2015-0794-0078/attachment_1.pdf |
+| PQ-VAP | EPA, *Paraquat: Review of the Volatilization Potential of Paraquat from Field Uses*, Oct 30, 2025, docket EPA-HQ-OPP-2011-0855-0554 | https://www.regulations.gov/document/EPA-HQ-OPP-2011-0855-0554 |
+| TRI-SERA | USDA Forest Service, *Triclopyr: Human Health and Ecological Risk Assessment*, SERA TR-052-25-03c, Corrected Final Report, 2011, corrections July 9, 2016 | https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Triclopyr_TR-052-25-03b.pdf |
+| IMA-SERA | USDA Forest Service, *Imazapyr: Human Health and Ecological Risk Assessment*, SERA TR-052-29-03a, Final Report, Dec 16, 2011 | https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Imazapyr_TR-052-29-03a.pdf |
+| HEX-SERA | USDA Forest Service, *Hexazinone: Human Health and Ecological Risk Assessment*, SERA TR 05-43-20-03d, Final Report, Oct 25, 2005 | https://www.fs.usda.gov/foresthealth/pesticide/pdfs/102505_hexazinone_ra.pdf |
+| HEX-APPG | EPA, *Hexazinone: Papers that Were Accepted for ECOTOX*, Appendix G, red-legged frog effects literature | https://www3.epa.gov/pesticides/endanger/litstatus/effects/redleg-frog/hexazinone/appendix-g.pdf |
 
 ## Findings
 
@@ -314,6 +328,474 @@ Topic tags: water/surface water, cancer/IARC, cancer/EPA, ecological/amphibians 
 - **Tags:** inerts/surfactants (POEA), ecological/amphibians and fish, water/surface water
 - **Confidence:** High. Direct quote.
 
+## New findings for standalone posts (F41 onward)
+
+Each entry below adds a **Question it raises** line. The question is one the cited fact supports. It is not itself a finding, and it should not be rewritten as an accusation.
+
+### F41. 2,4-D: BLM could not quantify risks from the granular product applied to the bottom of water bodies
+- **Reply-ready:** BLM's 2014 2,4-D assessment says risks from the granular product Navigate, applied to the bottom of water bodies at up to 38 lb/acre, "could not be quantitatively evaluated."
+- **Source text:** "Risks due to the aquatic application of the granular formulation of 2,4-D (Navigate®) could not be quantitatively evaluated in the ERA." It adds that the product "may pose risks to aquatic receptors once it is applied to the water." (BLM-24D, printed p. ES-5). Navigate is applied at "typical and maximum application rates of 19 and 38 lbs. a.e./ac, respectively" (BLM-24D, printed p. 2-6).
+- **URL:** https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), water/surface water, data gaps / registrant studies
+- **Confidence:** High. Direct quotes. BLM disclosed the gap itself; do not say it hid the product. The assessment does not say the risk is high, only that it was not quantified.
+- **Question it raises:** If the highest 2,4-D rate in BLM's own table was never modeled, what do we know about risk to life at the bottom of treated ponds?
+
+### F42. 2,4-D: BLM's fish and stonefly toxicity values trace to tests of 2,4-DB, a different herbicide
+- **Reply-ready:** BLM's 2014 2,4-D assessment gives fish and stonefly toxicity values that its own text attributes to tests of "2,4-DB acid," a different herbicide.
+- **Source text:** "These core studies found that 50% mortality occurred after 96 hours of exposure to concentrations of 100% 2,4-DB as low as 1.8 mg a.e./L (USEPA 2010; MRID 40094602)" (BLM-24D, printed p. 3-6). Also: "The lowest LC50 value reported for 2,4-D acid or a salt product was 13 ppm a.e. (13 mg a.e./L) for 2,4-DB acid after 96 hours of testing with the stonefly" (BLM-24D, printed p. 3-7). Table 3-1 lists 1.8 mg a.e./L (rainbow trout) and 13 mg a.e./L (stonefly) as the acute TRVs for "2,4-D acid and salts" (BLM-24D, Table 3-1).
+- **URL:** https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), data gaps / registrant studies, ecological/amphibians and fish
+- **Confidence:** Medium-high. Direct quotes. The text names 2,4-DB, but the underlying EPA study record (MRID 40094602) was not checked here, so this may be a labeling error in BLM's text rather than a wrong study. Do not say the values were swapped on purpose.
+- **Question it raises:** Were the fish and invertebrate toxicity values in BLM's 2,4-D assessment measured on 2,4-D, or on 2,4-DB?
+
+### F43. 2,4-D: EPA's incident database listed 342 ecological incident reports naming 2,4-D
+- **Reply-ready:** BLM's 2,4-D assessment: EPA's incident database listed 342 ecological incident reports involving 2,4-D; 141 rated "probable" and 13 "highly probable."
+- **Source text:** "A total of 342 EIIS incident reports involved the acid form of 2,4-D (the most frequently used form)." The probability that 2,4-D caused the damage was "'unrelated' in one incident, 'unlikely' in 11 incidents, 'possible' in 176 incidents, 'probable' in 141 incidents, and 'highly probable' in 13 incidents." Of the 13 highly probable incidents, "four incidents involved registered use," two intentional misuse, three accidental misuse, and four had no legality code (BLM-24D, printed p. 2-6).
+- **URL:** https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/plants and drift
+- **Confidence:** High. Direct quotes. Many reports were rated only "possible," and the reports span decades of use. Do not present all 342 as confirmed 2,4-D damage.
+- **Question it raises:** What do decades of reported 2,4-D damage incidents tell us that modeled risk estimates don't?
+
+### F44. 2,4-D: BLM's own model put tank-mix surfactants above a chronic aquatic toxicity level
+- **Reply-ready:** BLM's 2,4-D assessment predicted tank-mix surfactants at 0.345 to 0.69 mg/L in ponds, above the 0.1 mg/L chronic toxicity level it cites, yet said adjuvants "may not add significant uncertainty."
+- **Source text:** "the maximum predicted concentration of the adjuvant compound would be 0.345 to 0.69 mg/L. These values are greater than the chronic toxicity value for nonionic surfactants (0.1 mg/L)" followed by "This evaluation indicates that adjuvants may not add significant uncertainty to the level of risk predicted for the active ingredient. However, more specific modeling and toxicity data would be necessary to define the level of uncertainty." (BLM-24D, printed p. 7-5).
+- **URL:** https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), inerts/surfactants (POEA), water/surface water
+- **Confidence:** High. Direct quotes. The modeled adjuvant was a generic compound at a fixed 1 lb/acre in a sandy, high-rainfall test watershed, not a specific product.
+- **Question it raises:** If BLM's own numbers put added surfactants above a chronic toxicity level, why conclude they may not add uncertainty?
+
+### F45. 2,4-D: BLM's summary rated runoff "no risk" by majority, while noting risks in some cases
+- **Reply-ready:** BLM's 2,4-D summary says runoff posed "no risks to any receptor," based on the majority of results, but notes risks to protected plants and pond life "under certain conditions."
+- **Source text:** "The ERA predicted no risks to any receptor as a result of surface runoff of 2,4-D acid/salts or esters... Although the overall conclusion for this scenario is no risk, based on the majority of the RQ results, it should be noted that the ERA predict risks to RTE plants, aquatic invertebrates in a pond, and aquatic plants in a pond, under certain conditions" (BLM-24D, printed p. 8-2). Earlier: "The reported risk level is based on the risk level of the majority of the RQs for each exposure scenario... As a result, risk may be higher than the reported risk category for some scenarios" (BLM-24D, printed p. 8-1).
+- **URL:** https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/plants and drift, water/surface water
+- **Confidence:** High. Direct quotes. BLM explained the majority rule and pointed readers to the detailed tables, so describe the method rather than calling it concealment.
+- **Question it raises:** When a summary reports the majority result, who checks the scenarios where risk was higher?
+
+### F46. 2,4-D: BLM modeled windblown soil carrying 2,4-D far enough to put protected plants at risk miles away
+- **Reply-ready:** BLM's 2,4-D assessment predicted minimal risk to protected plants from windblown soil up to 10 km (6.2 miles) away in the Medford, Oregon watershed.
+- **Source text:** "Minimal risks from wind erosion were predicted for non-target terrestrial plants at a distance of up to 1.5 kilometers (km; 0.9 miles) from the application area in all watersheds and up to 10 km (6.2 miles) for RTE species based on conditions in Medford, Oregon." (BLM-24D, printed p. ES-4).
+- **URL:** https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift, ecological/plants and drift
+- **Confidence:** High. Direct quote. BLM calls these risks "minimal," and they applied only in certain watersheds.
+- **Question it raises:** How far should buffers and notices reach when windblown soil can carry a herbicide miles from the treated area?
+
+### F47. 2,4-D: BLM found most off-site drift results above its level of concern for protected plants
+- **Reply-ready:** BLM's 2,4-D assessment: 98% of off-site drift results for protected (rare, threatened, endangered) plant evaluations were above the plant level of concern.
+- **Source text:** "The majority of the RQs calculated for non-target terrestrial plants affected by off-site drift to soil based on all application rates were above the plant LOC of 1 (98% exceed for RTE species evaluations and 89% exceed for typical species evaluations...) Maximum RQs ranged up to 484" (BLM-24D, printed p. 4-11).
+- **URL:** https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift, ecological/plants and drift
+- **Confidence:** High. Direct quote. These are modeled scenarios across distances and application methods, not field measurements.
+- **Question it raises:** If most modeled drift scenarios put protected plants over the level of concern, are current drift buffers enough?
+
+### F48. 2,4-D: BLM used the American robin as the stand-in for adult listed amphibians
+- **Reply-ready:** BLM's 2,4-D assessment used the American robin as the stand-in for adult listed amphibians, while its uncertainty table says dermal exposure "may occur" for amphibians.
+- **Source text:** Table 6-6 lists "American robin" as the adult-stage surrogate for listed amphibians including the California red-legged frog, Wyoming toad, and Oregon spotted frog (BLM-24D, Table 6-6, printed p. 6-16). Table 7-1: "The dermal exposure pathway is generally considered insignificant due to natural barriers found in fur and feathers of most ecological receptors. However, under certain conditions (e.g., for amphibians), these exposure pathways may occur." (BLM-24D, Table 7-1, printed p. 7-11).
+- **URL:** https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/amphibians and fish
+- **Confidence:** Medium-high. Direct quotes. Larval amphibians were represented by fish (bluegill sunfish, rainbow trout). The assessment does not quantify how much the bird surrogate changes amphibian risk.
+- **Question it raises:** Does a bird's diet and skin tell us what a frog absorbs through its skin?
+
+### F49. 2,4-D: BLM's drift buffers reach 3,000 feet, beyond the 900 feet its model covered
+- **Reply-ready:** BLM's 2,4-D buffer table goes out to 3,000 feet, beyond the 900 feet modeled, and notes typical rates sometimes got larger buffers than maximum rates.
+- **Source text:** Table ES-1 lists 3,000 ft for plane over forest at the maximum rate. Note 4: "Due to the uncertainties associated with extrapolating buffers beyond the largest modeled distance (900 ft), in some cases, a slightly larger buffer distance was estimated for the typical application rate than for the maximum application rate." (BLM-24D, Table ES-1, printed pp. ES-5 to ES-6).
+- **URL:** https://www.blm.gov/sites/blm.gov/files/BLM_ERA_24D_Final%20%283-28-14%29%20%281%29.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift
+- **Confidence:** High. Direct quote. BLM disclosed the extrapolation and chose the larger buffer in those cases.
+- **Question it raises:** How reliable are buffer distances that extend well past the distances the drift model actually covered?
+
+### F50. 2,4-D: IARC classified 2,4-D as possibly carcinogenic to humans (Group 2B)
+- **Reply-ready:** IARC classified 2,4-D as "possibly carcinogenic to humans (Group 2B)": inadequate evidence in humans, limited evidence in animals.
+- **Source text:** "There is inadequate evidence in humans for the carcinogenicity of 2,4-dichlorophenoxyacetic acid (2,4-D)" and "There is limited evidence in experimental animals for the carcinogenicity of 2,4-dichlorophenoxyacetic acid (2,4-D)". "2,4-Dichlorophenoxyacetic acid (2,4-D) is possibly carcinogenic to humans (Group 2B)" (IARC-113, printed p. 480).
+- **URL:** https://www.inchem.org/documents/iarc/iarcmono/v113iarc.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), cancer/IARC
+- **Confidence:** High. Direct quotes. State IARC's classification as IARC's.
+- **Question it raises:** Why do IARC and EPA describe the cancer evidence on 2,4-D differently?
+
+### F51. 2,4-D: the WHO drinking-water guideline is 0.03 mg/L; the US enforceable limit is 0.07 mg/L
+- **Reply-ready:** IARC notes the WHO drinking-water guideline for 2,4-D is 0.03 mg/L, while the US EPA enforceable limit is 0.07 mg/L.
+- **Source text:** "The WHO Guidelines for Drinking-water Quality assign a value of 0.03 mg/L for 2,4-D (WHO, 2011)." "the EPA has set an enforceable regulation, called a 'maximum contaminant level', at 0.07 mg/L (70 µg/L or ppb) (EPA, 2005)." (IARC-113, printed pp. 399-400).
+- **URL:** https://www.inchem.org/documents/iarc/iarcmono/v113iarc.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), water/surface water
+- **Confidence:** High. Direct quotes. The two values come from different methods and dates; IARC reports both without comparing them.
+- **Question it raises:** Why is the US enforceable limit for 2,4-D in drinking water more than twice the WHO guideline value?
+
+### F52. 2,4-D: found in house dust in most homes sampled in US studies
+- **Reply-ready:** IARC's tables: US studies found 2,4-D in house dust in 95% to 98% of sampled homes.
+- **Source text:** Table 1.5, residential dust: "2,4-D was detected in 98% of homes" (277 case and 306 control homes); "2,4-D was detected in > 92% of homes" (333 control homes); "2,4-D detected in 95% of homes" (112 homes) (IARC-113, Table 1.5, printed p. 392).
+- **URL:** https://www.inchem.org/documents/iarc/iarcmono/v113iarc.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift
+- **Confidence:** High. Direct quotes from the table. Detection does not mean a harmful dose, and the studies sampled homes in specific US areas.
+- **Question it raises:** How does 2,4-D end up in house dust in nearly every home sampled, and is anyone measuring what that means for children?
+
+### F53. 2,4-D: one rat study found a rising trend in brain tumors; a later study did not
+- **Reply-ready:** IARC: one rat feeding study found "a significant positive trend" in brain astrocytomas in males; a second study at higher doses found no increase.
+- **Source text:** "In one study in rats, oral administration (feeding) of 2,4-D resulted in a significant positive trend in the incidence of astrocytoma of the brain in males. In a second feeding study using higher doses, the incidence and trend in the incidence of astrocytoma of the brain was not increased." (IARC-113, printed p. 478). Table 3.2 lists males 1/60, 0/60, 0/60, 2/58, 6/60, "P = 0.0026, trend" (EPA 1997), and the later study 0/50, 0/50, 0/50, 1/50, "NS" (Charles et al. 1996a) (IARC-113, Table 3.2, printed p. 436).
+- **URL:** https://www.inchem.org/documents/iarc/iarcmono/v113iarc.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), cancer/IARC
+- **Confidence:** High. Direct quotes. Always give both studies together. IARC rated the animal evidence "limited."
+- **Question it raises:** When two long-term rat studies disagree on brain tumors, what would settle it?
+
+### F54. 2,4-D: IARC found strong evidence that 2,4-D induces oxidative stress
+- **Reply-ready:** IARC: "The evidence that 2,4-D induces oxidative stress that can operate in human is strong."
+- **Source text:** "The evidence that 2,4-D induces oxidative stress that can operate in human is strong. In human erythrocytes, 2,4-D induces oxidative stress in vitro." (IARC-113, printed p. 479).
+- **URL:** https://www.inchem.org/documents/iarc/iarcmono/v113iarc.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), cancer/IARC
+- **Confidence:** High. Direct quote. Oxidative stress is one of IARC's key characteristics of carcinogens; it is not itself a finding that 2,4-D causes cancer.
+- **Question it raises:** If 2,4-D causes oxidative stress in human cells in the lab, how is that weighed in its cancer classification?
+
+### F55. Dicamba: EPA scientists said they felt constrained or muted during the 2018 registration
+- **Reply-ready:** EPA's Inspector General: scientists in three pesticide divisions "all described feeling constrained or muted in sharing their scientific integrity concerns" during the 2018 dicamba registration.
+- **Source text:** "scientists from the OPP's Registration Division, EFED, and BEAD all described feeling constrained or muted in sharing their scientific integrity concerns with senior management during the dicamba registration process." (OIG, printed p. 9).
+- **URL:** https://www.epaoig.gov/reports/evaluation/epa-deviated-typical-procedures-its-2018-dicamba-pesticide-registration-decision
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), history of the safety data
+- **Confidence:** High. Direct quote. This reports what interviewed scientists described; do not add claims about who pressured whom.
+- **Question it raises:** If agency scientists felt they couldn't raise concerns, how confident can the public be in that decision's science?
+
+### F56. Dicamba: some EPA scientists did not sign off on documents they drafted for the 2018 decision
+- **Reply-ready:** EPA's Inspector General: some scientists "did not sign off on final documents they drafted" for the 2018 dicamba decision because of revisions by senior managers.
+- **Source text:** "We also found that some scientists did not sign off on final documents they drafted for the registration decision due to revisions made by OCSPP senior managers. We reviewed final documents for the 2016 and 2020 dicamba registration decisions and noted that the scientists had signed off on those documents." (OIG, printed p. 9).
+- **URL:** https://www.epaoig.gov/reports/evaluation/epa-deviated-typical-procedures-its-2018-dicamba-pesticide-registration-decision
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), history of the safety data
+- **Confidence:** High. Direct quote.
+- **Question it raises:** Should a scientific document count as the scientists' work if its authors declined to sign it?
+
+### F57. Dicamba: senior managers chose plant height, not visible injury, to measure dicamba damage
+- **Reply-ready:** EPA's Inspector General: senior management chose plant height to measure dicamba's effect on plants, instead of the visible injury scientists recommended, which "changed the division's scientific conclusions."
+- **Source text:** "OCSPP senior management and policy makers decided to use plant height as the standard measure of dicamba effect on plants. This varied from the EPA scientists' recommended approach to use visual signs of plant injury... This direction by senior management changed the division's scientific conclusions." (OIG, printed pp. 9-10).
+- **URL:** https://www.epaoig.gov/reports/evaluation/epa-deviated-typical-procedures-its-2018-dicamba-pesticide-registration-decision
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift, history of the safety data
+- **Confidence:** High. Direct quote, as reported by one scientist to the OIG. The report does not quantify how much the conclusions changed.
+- **Question it raises:** Does measuring plant height instead of visible injury change how much dicamba damage gets counted?
+
+### F58. Dicamba: senior management directed staff to use registrants' damage data instead of EPA division data
+- **Reply-ready:** EPA's Inspector General: senior management directed staff to use registrants' data on dicamba damage instead of EPA division data; division scientists said their data would have addressed the court's concerns.
+- **Source text:** "OCSPP senior management provided direction to use registrants' data for reported dicamba damages instead of OPP divisional data sources. In its ruling to vacate the dicamba registrations, the Ninth Circuit Court found the dicamba damages to be substantially understated. Divisional scientists told us their original source data would have addressed the court's concerns." (OIG, printed p. 10).
+- **URL:** https://www.epaoig.gov/reports/evaluation/epa-deviated-typical-procedures-its-2018-dicamba-pesticide-registration-decision
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift, court/regulatory history
+- **Confidence:** High. Direct quote. The last sentence is what division scientists told the OIG.
+- **Question it raises:** Whose count of dicamba damage reports should a registration decision rely on?
+
+### F59. Dicamba: an outline from the assistant administrator's office removed sections of a benefits analysis
+- **Reply-ready:** EPA's Inspector General: after senior management review, scientists got an outline from the assistant administrator's office that "removed several sections" of their benefits and impact analysis.
+- **Source text:** "after OCSPP senior management review, scientists were provided with an outline from the assistant administrator's office for rewriting their benefits and impact analysis document. The outline removed several sections of the original document which the scientists said were relevant based on the analysis they completed." (OIG, printed p. 10).
+- **URL:** https://www.epaoig.gov/reports/evaluation/epa-deviated-typical-procedures-its-2018-dicamba-pesticide-registration-decision
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), history of the safety data
+- **Confidence:** High. Direct quote. The report does not list which sections were removed.
+- **Question it raises:** What was in the sections removed from EPA's dicamba benefits analysis?
+
+### F60. Dicamba: the Ninth Circuit found EPA "substantially understated" some risks and failed to acknowledge others
+- **Reply-ready:** The Ninth Circuit, as quoted by EPA's Inspector General: EPA "substantially understated risks that it acknowledged and failed entirely to acknowledge other risks."
+- **Source text:** "The Ninth Circuit Court of Appeals stated that the 'EPA substantially understated risks that it acknowledged and failed entirely to acknowledge other risks.'" The court also noted EPA "refused to estimate the amount of dicamba damage, characterizing such damage as 'potential' and 'alleged,' when record evidence showed that dicamba had caused substantial and undisputed damage." (OIG, printed p. 5).
+- **URL:** https://www.epaoig.gov/reports/evaluation/epa-deviated-typical-procedures-its-2018-dicamba-pesticide-registration-decision
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), court/regulatory history, drift
+- **Confidence:** High. Direct quotes of the court, as reproduced in the OIG report. The ruling concerned the 2018 registrations.
+- **Question it raises:** What changed in how dicamba damage is counted after a court found the risks understated?
+
+### F61. Dicamba: EPA's 2020 decision memo recorded over 2,700 crop damage cases in 2017
+- **Reply-ready:** EPA's 2020 dicamba decision memo: in 2017, "over 2,700 official cases of crop damage" were reported to states, estimated at over 3.6 million acres of soybeans.
+- **Source text:** "In 2017, over 2,700 official cases of crop damage were reported to state departments of agriculture, estimated to be over 3.6 million acres of soybeans (nearly 4% of a total 90.2 million acres planted in 2017 according to USDA)." The memo adds: "There was a lack of scientific consensus regarding the exact cause of these dicamba reported incidents." (DIC-2020, p. 7).
+- **URL:** https://www.epa.gov/sites/default/files/2020-10/documents/dicamba-decision_10-27-2020.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift, ecological/plants and drift
+- **Confidence:** High. Direct quotes. Include the memo's note that causes were disputed, including possible misuse of older formulations.
+- **Question it raises:** After millions of acres of reported damage, what evidence shows later dicamba rules fixed the problem?
+
+### F62. Dicamba: reported incidents kept rising through 2019, EPA's 2020 memo shows
+- **Reply-ready:** EPA's 2020 dicamba memo: EPA's incident system had 1,400 dicamba incidents in 2017, 2,600 in 2018, and nearly 3,000 in 2019.
+- **Source text:** "According to EPA's Incident Data System, there were 1,400 incidents reported in 2017, 2,600 reported in 2018 and nearly 3,000 reported to EPA in 2019. Although, reports have continued to increase nationally, there is variability in numbers of reports from individual. Some states (e.g., Kentucky, Missouri, Minnesota, Ohio) have seen a decrease." (DIC-2020, p. 9).
+- **URL:** https://www.epa.gov/sites/default/files/2020-10/documents/dicamba-decision_10-27-2020.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift
+- **Confidence:** High. Direct quotes. Incident reports depend on reporting rates, and some states saw decreases. EPA approved over-the-top dicamba again in February 2026, limited to the 2026 and 2027 growing seasons, with new restrictions.
+- **Question it raises:** If incident reports kept rising after the 2018 label changes, what would show the 2026 restrictions work?
+
+### F63. Dicamba: most incidents happened on days above 75 °F, and EPA tied volatility to temperature
+- **Reply-ready:** EPA's 2020 dicamba memo: "over 94% and 82% of the incidents occurred at temperatures above 75 °F and 80 °F, respectively."
+- **Source text:** "EPA compared the maximum temperature data on the day of each reported incident and determined that over 94% and 82% of the incidents occurred at temperatures above 75 oF and 80 oF, respectively." (DIC-2020, p. 14).
+- **URL:** https://www.epa.gov/sites/default/files/2020-10/documents/dicamba-decision_10-27-2020.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift
+- **Confidence:** High. Direct quote. This is the temperature on the day of each reported incident, not proof that temperature caused each one.
+- **Question it raises:** If most dicamba incidents happened on hot days, why did the 2020 labels use calendar cutoff dates instead of temperature limits?
+
+### F64. Dicamba: EPA's own analysis showed its cutoff dates worked very differently by state
+- **Reply-ready:** EPA's 2020 dicamba memo: before the June 30 soybean cutoff, temperatures in Texas would be below 80 °F only 12% of the time, versus 89% in Minnesota.
+- **Source text:** "the soybean cut-off of June 30th would mean that application temperatures will be below 80 oF between 12% (Texas) to 89% (Minnesota) of the time" and "The cotton cut-off of July 30th would mean that application temperatures will be below 80 oF, between 8% (Florida) to 66% (Virginia) of the time". "EPA notes that this analysis did not consider the impact of the mandatory VRA (pH buffering adjuvant) combined with the cut-off date." (DIC-2020, p. 14).
+- **URL:** https://www.epa.gov/sites/default/files/2020-10/documents/dicamba-decision_10-27-2020.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift
+- **Confidence:** High. Direct quotes. Include EPA's note that the analysis left out volatility reduction agents. The February 2026 labels added temperature-based limits.
+- **Question it raises:** Does one national cutoff date protect southern and northern states equally?
+
+### F65. Dicamba: EPA held no formal public comment period before its 2020 over-the-top registrations
+- **Reply-ready:** EPA's 2020 dicamba memo: "again in 2020 EPA did not provide a formal public comment opportunity," though it received over 120 unsolicited comments.
+- **Source text:** "Similar to the 2018 registration actions where EPA did not provide a formal public comment period, again in 2020 EPA did not provide a formal public comment opportunity, but the Agency did receive over 120 unsolicited comments from stakeholders. EPA considered the content of these submissions." The same footnote says "FIFRA does not require EPA to provide a public comment opportunity for a proposed decision to register a pesticide." (DIC-2020, p. 7, footnote 6).
+- **URL:** https://www.epa.gov/sites/default/files/2020-10/documents/dicamba-decision_10-27-2020.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), court/regulatory history
+- **Confidence:** High. Direct quotes. EPA noted it was not legally required to hold a comment period.
+- **Question it raises:** Should registrations that follow a court vacatur get a formal public comment period?
+
+### F66. Dicamba: EPA says the breakdown product DCSA can be more toxic to mammals over the long term
+- **Reply-ready:** EPA's 2020 dicamba memo: the breakdown product DCSA "may be substantially more toxic on a chronic basis to terrestrial organisms, specifically mammals."
+- **Source text:** "DCSA is persistent, accounting for > 60% of the applied dicamba after a year in an anaerobic laboratory-based environment." "DCSA is less toxic or equally toxic as the parent for aquatic organisms on an acute basis but may be substantially more toxic on a chronic basis to terrestrial organisms, specifically mammals." Chronic dietary RQs for mammals on treated soybean fields: "dicamba-based RQs up to 0.79 and DCSA degradate-based RQs up to 3.3 compared to a LOC of 1" (DIC-2020, p. 12).
+- **URL:** https://www.epa.gov/sites/default/files/2020-10/documents/dicamba-decision_10-27-2020.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/plants and drift
+- **Confidence:** High. Direct quotes. The >60% figure is from an anaerobic lab setting; the memo says DCSA "is not persistent when formed under aerobic conditions."
+- **Question it raises:** Are dicamba's breakdown products followed as closely as dicamba itself?
+
+### F67. Atrazine: EPA later said its 2020 choice of 15 µg/L "was not adequately supported by science"
+- **Reply-ready:** EPA's 2024 atrazine proposal: on remand, EPA reevaluated its 2020 choice of 15 µg/L and concluded "this portion of the previous decision was not adequately supported by science."
+- **Source text:** "During the partial remand, EPA reevaluated the policy decision to use 15 μg/L as the level of regulation for aquatic plant communities in the ID rather than the scientifically derived CE-LOC of 3.4 μg/L. The reevaluation concluded that this portion of the previous decision was not adequately supported by science" (ATZ-2024, p. 2).
+- **URL:** https://www.epa.gov/system/files/documents/2024-12/updated-mitigation-proposal-for-the-atrazine-interim-registration-review-decision.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), water/surface water, court/regulatory history
+- **Confidence:** High. Direct quote. See F37 for the 2020 decision itself. EPA later set 9.7 µg/L (F68).
+- **Question it raises:** If a level of concern was set by a policy decision, how many water bodies were judged safe under it?
+
+### F68. Atrazine: EPA's aquatic plant level of concern moved from 3.4 to 15, back to 3.4, then to 9.7 µg/L
+- **Reply-ready:** EPA's atrazine aquatic plant level of concern went from 3.4 µg/L (2016) to 15 (2020), back to 3.4 (2022 proposal), then to 9.7 (2024).
+- **Source text:** "In its 2016 atrazine ecological risk assessment, EPA determined that the scientifically derived level of atrazine, measured as a 60-day average, that negatively impacted the aquatic environment was 3.4 µg/L." In September 2020 "EPA set a less protective level for atrazine at 15 µg/L that was based on a policy decision rather than a scientific one." "EPA has recalculated the level of concern for atrazine as 9.7 µg/L as a 60-day average." (ATZ-2024UPD, July 8, 2024). The 2022 proposal "reconfirmed the 3.4 μg/L" level (ATZ-2024, p. 2).
+- **URL:** https://www.epa.gov/pesticides/epa-announces-update-atrazine
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), water/surface water, court/regulatory history
+- **Confidence:** High. Direct quotes. EPA says the 9.7 µg/L value followed an August 2023 Scientific Advisory Panel review. As of EPA's atrazine page updated Sept 29, 2026, the December 2024 mitigation proposal is the latest step listed.
+- **Question it raises:** When the line between safe and unsafe moves this many times, which value should communities rely on?
+
+### F69. Atrazine: EPA says the primary health effect is hormonal, with effects that can appear later in life
+- **Reply-ready:** EPA's 2020 atrazine decision describes hormonal effects tied to the LH surge, and says early-life exposures "may lead to effects later in life."
+- **Source text:** "Disruptive hormonal effects related to LH surge are different for different age groups and sexes, and the downstream adverse effects vary considerably. Exposures during early life may lead to effects later in life including delays in sexual maturation, inflammation of the prostate, effects related to development of the genitalia, and/or irregular menstrual cycles." (ATZ-ID, p. 12).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2013-0266-1605
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), reference dose
+- **Confidence:** High. Direct quote. This describes the endpoint EPA used, not a measured effect in exposed people.
+- **Question it raises:** If early-life exposure can lead to effects later in life, do seasonal spikes in drinking water get enough weight?
+
+### F70. Atrazine: EPA found a risk of concern for toddlers on turf treated at the maximum spray rate
+- **Reply-ready:** EPA's 2020 atrazine decision: for children 1 to under 2 on turf sprayed at 2.0 lb/acre, the margin of exposure was 28, below the level of concern of 30.
+- **Source text:** "For formulations applied as sprays to residential turf, the combined (dermal + incidental oral) MOE for children 1 to < 2 years old is 28 (LOC = 30) at the currently labeled maximum application rate of 2.0 lb ai/A." At 1.0 lb ai/A the MOE was 57, "and therefore not of concern" (ATZ-ID, p. 13).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2013-0266-1605
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), reference dose
+- **Confidence:** High. Direct quote. The margin was just below the level of concern, and not of concern at the lower rate. This is the 2020 assessment; check current labels before saying the higher rate is still allowed.
+- **Question it raises:** Are residential atrazine labels now limited to the rate EPA found not of concern for toddlers?
+
+### F71. Atrazine: some worker scenarios stayed above EPA's risk level even with maximum protection
+- **Reply-ready:** EPA's 2020 atrazine decision: some worker scenarios stayed below the target margin of 30 even with the highest protective equipment, including handgun spraying of macadamia nuts (MOE 3.8).
+- **Source text:** "The scenarios for which potential occupational risks of concern remain (i.e., MOEs remain below the LOC of 30) assuming the highest possible level of PPE and/or engineering controls include" ... "mixing, loading and applying dry flowable/water dispersible granule, liquid and water soluble packets formulations using mechanically pressurized handguns to macadamia nuts (MOE = 3.8 with double layer, gloves and PF 10 respirator...)" (ATZ-ID, p. 16).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2013-0266-1605
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), reference dose
+- **Confidence:** High. Direct quote. EPA says the assessment used maximum registered rates and generic handler data.
+- **Question it raises:** What protects workers in jobs where even maximum protective equipment leaves the risk above EPA's level of concern?
+
+### F72. Atrazine: EPA ended required drinking-water monitoring, noting a peak of 227 ppb
+- **Reply-ready:** EPA's 2020 atrazine decision ended required drinking-water monitoring, noting most samples were below 1 ppb and the highest ever measured was 227 ppb.
+- **Source text:** "EPA is discontinuing the requirement for atrazine drinking water monitoring (the AMP)." "The vast majority of atrazine samples from the AMP show concentrations below 1 ppb, while the highest atrazine concentration ever measured was 227 ppb, which is well below the triazine DWLOC of 580 ppb." (ATZ-ID, p. 36).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2013-0266-1605
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), water/surface water
+- **Confidence:** High. Direct quote. EPA compared the peak with its drinking-water level of concern of 580 ppb and kept stream monitoring (AEEMP).
+- **Question it raises:** If peaks reached 227 ppb, is an annual average the right way to judge atrazine in drinking water?
+
+### F73. Atrazine: EPA counted 916 ecological incidents since 1970
+- **Reply-ready:** EPA's 2020 atrazine decision: 916 ecological incidents since 1970, mostly damage to land plants, plus 421 aggregate incident reports.
+- **Source text:** "Since the registration of atrazine in 1970 there have been 916 incidents, mostly involving damage to terrestrial plants. However, 48 involved aquatic animals and 20 involved terrestrial animals. There were 25 incidents associated with aquatic or terrestrial animal kills." "In addition, 421 aggregate incidents have been reported to the Agency through IDS with dates ranging from 1995 to 2020." (ATZ-ID, p. 25).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2013-0266-1605
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/plants and drift
+- **Confidence:** High. Direct quote. Incident counts do not establish cause in each case.
+- **Question it raises:** What do 50 years of reported atrazine incidents show about damage beyond the treated field?
+
+### F74. Atrazine: EPA's weight-of-evidence review found "potential risk to amphibians"
+- **Reply-ready:** EPA's 2020 atrazine decision: its weight-of-evidence analysis "concluded that there is potential risk to amphibians."
+- **Source text:** "The WoE analysis concluded that there is potential risk to amphibians because there is significant overlap of multiple effects endpoints and the EECs estimated with the modeling, as well as surface water monitoring results. Due to the variability in the reported amphibian endpoints, establishment of a definitive, quantitative RQ values were not calculated." (ATZ-ID, p. 23).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2013-0266-1605
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/amphibians and fish
+- **Confidence:** High. Direct quote.
+- **Question it raises:** If EPA sees potential risk to amphibians but no numeric risk value, how is that risk managed?
+
+### F75. Atrazine: EPA agreed its watershed model had used averaged instead of total rainfall
+- **Reply-ready:** EPA's 2024 atrazine proposal: "EPA agrees that this was an error in that the WARP-MP modeling from 2016 included averaged rainfall instead of total rainfall in May and June."
+- **Source text:** "EPA Response: Regarding the WARP-MP precipitation input parameter, EPA agrees that this was an error in that the WARP-MP modeling from 2016 included averaged rainfall instead of total rainfall in May and June. EPA has updated the WARP-MP modeling to correct this error" (ATZ-2024, p. 32).
+- **URL:** https://www.epa.gov/system/files/documents/2024-12/updated-mitigation-proposal-for-the-atrazine-interim-registration-review-decision.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), water/surface water, data gaps / registrant studies
+- **Confidence:** High. Direct quote. EPA corrected the error.
+- **Question it raises:** How many watershed maps were drawn with the rainfall input that EPA later corrected?
+
+### F76. Atrazine: a registrant asked EPA to exclude all studies by one researcher
+- **Reply-ready:** A 2016 docket comment from a registrant said atrazine studies by Tyrone Hayes "should have been automatically excluded from any EPA risk assessment."
+- **Source text:** "any atrazine studies conducted under Dr. Hayes' oversight should have been automatically excluded from any EPA risk assessment based upon the controversy surrounding him and his studies." (DREXEL-2016, p. 2).
+- **URL:** https://downloads.regulations.gov/EPA-HQ-OPP-2015-0794-0078/attachment_1.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), history of the safety data
+- **Confidence:** High. Direct quote of a public comment by Drexel Chemical Company. It is the commenter's request, not an EPA decision. Do not characterize the researcher's work or the commenter's motives.
+- **Question it raises:** Should studies be excluded from a risk assessment because of controversy around the researcher, rather than on their methods?
+
+### F77. Paraquat: EPA says it is highly acutely toxic when inhaled or ingested
+- **Reply-ready:** EPA's paraquat interim decision: "Paraquat is highly acutely toxic when inhaled or ingested."
+- **Source text:** "Paraquat is highly acutely toxic when inhaled or ingested and the Agency found that the acute health effects reported are consistent across the incident databases." (PQ-ID, p. 15).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2011-0855-0307
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), reference dose
+- **Confidence:** High. Direct quote. Paraquat remains registered. Do not extend this statement about acute toxicity into a claim about long-term disease.
+- **Question it raises:** What keeps a herbicide that EPA calls highly acutely toxic when inhaled or ingested away from the people who handle it and live nearby?
+
+### F78. Paraquat: EPA describes accidental deaths after paraquat was illegally put in beverage containers
+- **Reply-ready:** EPA's paraquat decision: users have illegally transferred paraquat into beverage containers, "leading to incidents of accidental ingestion that often resulted in death."
+- **Source text:** "Although paraquat is an RUP, there is a history of users illegally transferring paraquat into beverage containers, leading to incidents of accidental ingestion that often resulted in death." (PQ-ID, p. 5).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2011-0855-0307
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), reference dose
+- **Confidence:** High. Direct quote. EPA describes the transfers as illegal. RUP means restricted use pesticide.
+- **Question it raises:** Have the packaging and labeling rules stopped paraquat from being poured into drink containers?
+
+### F79. Paraquat: EPA found risks of concern for adults and young children up to 150 feet from the field edge
+- **Reply-ready:** EPA's paraquat decision: risks of concern for adults and children 1 to under 2 "from indirect exposure to paraquat from the field edge up to 150 feet."
+- **Source text:** "There are risks of concern for adults (dermal) and children 1 to <2 years old (combined dermal and incidental oral) from indirect exposure to paraquat from the field edge up to 150 feet." (PQ-ID, p. 12).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2011-0855-0307
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift
+- **Confidence:** High. Direct quote. These are dermal and incidental oral exposures from spray drift, not a vapor finding. The estimates assume screening-level droplet sizes.
+- **Question it raises:** Are yards, paths, and homes within 150 feet of paraquat applications protected from drift?
+
+### F80. Paraquat: in 2025 EPA said new data leave greater uncertainty about whether paraquat volatilizes
+- **Reply-ready:** EPA's October 2025 paraquat memo: there is "greater uncertainty regarding the potential for paraquat to volatilize than previously considered."
+- **Source text:** "Upon review of the new data, HED determined that there is greater uncertainty regarding the potential for paraquat to volatilize than previously considered." (PQ-VAP, PDF p. 4). The memo notes California air monitoring "found no detectable levels of paraquat in the air of communities near agricultural application sites," while a screening analysis "estimates an increased potential for volatilization from residues on foliage based on the new vapor pressure study." (PQ-VAP, PDF pp. 10-11).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2011-0855-0554
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), drift, data gaps / registrant studies
+- **Confidence:** High. Direct quotes. EPA did not conclude that paraquat vapor poses a risk; it recommended more data. EPA's paraquat page, updated Nov 3, 2026, still describes this November 2025 release as the latest step on volatilization.
+- **Question it raises:** If EPA now sees greater uncertainty about paraquat turning into vapor, what will settle it, and when?
+
+### F81. Triclopyr: the Forest Service found upper-bound worker exposures above its level of concern
+- **Reply-ready:** Forest Service triclopyr assessment: at upper-bound worker exposures, hazard quotients were 1.6 to 3 for the amine salt and 6 to 12 for the ester, above the level of concern of 1.
+- **Source text:** "At the upper bounds of the estimated exposures for all application methods, the HQs for both triclopyr TEA (HQs = 1.6 to 3) and triclopyr BEE formulations (HQs = 6 to 12) exceed the level of concern (HQ=1), based on the chronic RfD." (TRI-SERA, printed p. xviii).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Triclopyr_TR-052-25-03b.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), reference dose
+- **Confidence:** High. Direct quote. These are upper-bound estimates at 1 lb a.e./acre, not measured worker exposures. The same summary says central estimates for the amine salt do not exceed the level of concern.
+- **Question it raises:** What protects workers when upper-bound triclopyr exposures run several times the level of concern?
+
+### F82. Triclopyr: a young woman eating contaminated vegetation had an upper-bound hazard quotient of 27
+- **Reply-ready:** Forest Service triclopyr assessment: for a young woman eating contaminated vegetation, the upper-bound hazard quotient is 27 for acute exposure and 6 for longer-term exposure.
+- **Source text:** "For a young woman consuming contaminated vegetation, the upper bound HQ is 27 for acute exposures and 6 for longer-term exposures." The summary adds that developmental effects were "observed, however, only at doses that cause frank signs of maternal toxicity," and that "overt and severe toxicity would not be associated with any of the upper bound HQs and this diminishes concern for reproductive effects in humans." (TRI-SERA, printed p. xviii).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Triclopyr_TR-052-25-03b.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), reference dose
+- **Confidence:** High. Direct quotes. Include the assessment's own caveat. This is a modeled contaminated-vegetation scenario, not a typical diet.
+- **Question it raises:** How often does the contaminated-vegetation scenario happen, and who is most likely to be exposed?
+
+### F83. Triclopyr ester: the Forest Service said acute effects on sensitive fish or invertebrates are possible above about 1.5 to 3 lb/acre
+- **Reply-ready:** Forest Service triclopyr assessment: ester applications above about 1.5 to 3 lb/acre "could be associated with acute effects in sensitive species of fish or invertebrates" if drift or runoff is substantial.
+- **Source text:** "Applications of triclopyr BEE in excess of about 1.5 to 3 lbs a.e./acre could be associated with acute effects in sensitive species of fish or invertebrates, in cases of substantial drift or off-site transport of triclopyr via runoff." (TRI-SERA, printed p. xviii).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Triclopyr_TR-052-25-03b.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/amphibians and fish, water/surface water
+- **Confidence:** High. Direct quote. The statement is conditional on substantial drift or runoff.
+- **Question it raises:** When triclopyr ester is used near streams, how is substantial drift or runoff kept from happening?
+
+### F84. Triclopyr: its breakdown product TCP is more toxic than triclopyr to some aquatic organisms
+- **Reply-ready:** Forest Service triclopyr assessment: the metabolite TCP "is more toxic than triclopyr is to some aquatic organisms."
+- **Source text:** "While there is little indication that 3,5,6-trichloro-2-pyridinol poses a substantial risk to humans (Section 3.1.15.1), this metabolite is more toxic than triclopyr is to some aquatic organisms" (TRI-SERA, printed p. 4).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Triclopyr_TR-052-25-03b.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/amphibians and fish, water/surface water
+- **Confidence:** High. Direct quote. The same sentence says there is little indication of substantial risk to humans.
+- **Question it raises:** Are triclopyr's breakdown products followed in water as closely as triclopyr itself?
+
+### F85. Triclopyr: longer-term amphibian risk from the ester, and TCP risk to amphibians, were not assessed for lack of data
+- **Reply-ready:** Forest Service triclopyr assessment: longer-term amphibian risk from the ester was not formally assessed "because of the lack of adequate chronic toxicity studies," and TCP risks to amphibians were not assessed for lack of data.
+- **Source text:** "A formal quantitative risk characterization for longer-term exposures of amphibians to triclopyr BEE is not developed because of the lack of adequate chronic toxicity studies on amphibians. Given the very low longer-term concentrations of triclopyr BEE in surface water, however, the lack of chronic toxicity data on triclopyr BEE in amphibians is not a major limitation in the risk characterization." (TRI-SERA, printed p. 140). "Risks associated with the potential impact of TCP on amphibians are not assessed because of the lack of data on the toxicity of TCP to amphibians." (TRI-SERA, printed p. 141).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Triclopyr_TR-052-25-03b.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/amphibians and fish, data gaps / registrant studies
+- **Confidence:** High. Direct quotes. Include the assessment's statement that it did not see the missing chronic data as a major limitation.
+- **Question it raises:** If longer-term effects on amphibians were not measured, how sure can an assessment be that they are small?
+
+### F86. Triclopyr: EPA no longer provided full copies of registrant studies, and a registrant supplied 77
+- **Reply-ready:** Forest Service triclopyr assessment: EPA "no longer provides full copies of registrant studies" for outside risk assessments, and Dow AgroSciences "kindly provided 77."
+- **Source text:** "The U.S. EPA/OPP no longer provides full copies of registrant studies for risk assessments conducted in support of activities outside of U.S. EPA/OPP." And: "Dow AgroSciences kindly provided 77" studies (TRI-SERA, printed p. 1).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Triclopyr_TR-052-25-03b.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), data gaps / registrant studies
+- **Confidence:** High. Direct quotes. The assessment says the studies were provided. Do not say studies were withheld.
+- **Question it raises:** Can the public review the full studies behind a risk assessment if EPA no longer supplies copies outside its own office?
+
+### F87. Imazapyr: toxicity data were available only for one formulation, Arsenal
+- **Reply-ready:** Forest Service imazapyr assessment: "Toxicity data, however, are available only on Arsenal," one formulation, though the assessment covers other salt formulations.
+- **Source text:** "There are numerous formulations of imazapyr. Toxicity data, however, are available only on Arsenal, a formulation supplied by BASF, because toxicity data are available on this formulation. Nonetheless, these human health and ecological risk assessments encompass all formulations of the isopropylamine salt of imazapyr registered for forestry or other related applications" (IMA-SERA, printed p. xii).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Imazapyr_TR-052-29-03a.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), data gaps / registrant studies
+- **Confidence:** High. Direct quote. The assessment says it still covers the other isopropylamine salt formulations.
+- **Question it raises:** If toxicity data existed only for one imazapyr formulation, how well do the conclusions fit the others?
+
+### F88. Imazapyr: the Forest Service called the lack of amphibian toxicity data a notable limitation
+- **Reply-ready:** Forest Service imazapyr assessment: "A notable limitation in the hazard identification of imazapyr is the lack of data regarding toxicity to terrestrial-phase or aquatic-phase amphibians."
+- **Source text:** "A notable limitation in the hazard identification of imazapyr is the lack of data regarding toxicity to terrestrial-phase or aquatic-phase amphibians." (IMA-SERA, printed p. 54).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Imazapyr_TR-052-29-03a.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/amphibians and fish, data gaps / registrant studies
+- **Confidence:** High. Direct quote.
+- **Question it raises:** How is risk to frogs judged when the assessment calls the lack of amphibian data a notable limitation?
+
+### F89. Imazapyr: the Forest Service found no monitoring data on imazapyr in surface water
+- **Reply-ready:** Forest Service imazapyr assessment: "Monitoring data regarding imazapyr concentrations in surface water were not identified in the literature," and the lack of monitoring data "adds uncertainty."
+- **Source text:** "Monitoring data regarding imazapyr concentrations in surface water were not identified in the literature." (IMA-SERA, printed p. 42). "While the Gleams-Driver estimates are reasonably consistent with U.S. EPA/OPP modeling (Section 3.2.3.4.4), the lack of monitoring data adds uncertainty to this risk assessment." (IMA-SERA, printed p. 43).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Imazapyr_TR-052-29-03a.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), water/surface water, data gaps / registrant studies
+- **Confidence:** High. Direct quotes. This describes the literature reviewed for the 2011 assessment, not all monitoring since.
+- **Question it raises:** Without monitoring data, how do we know how much imazapyr reaches streams after treatment?
+
+### F90. Imazapyr: EPRI reports Eurasian watermilfoil was highly sensitive to imazapyr
+- **Reply-ready:** EPRI's rights-of-way assessment: Eurasian watermilfoil "was highly sensitive to imazapyr," with effect levels "well below the expected environmental concentration."
+- **Source text:** "M. sibricum was highly sensitive to imazapyr" and "All IC25 and IC50 values were well below the expected environmental concentration" (EPRI, printed p. 2-51). The species name is printed as "M. sibricum."
+- **URL:** https://www.epri.com/research/products/1009445
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/plants and drift, water/surface water
+- **Confidence:** High. Direct quotes. This is one laboratory study of one aquatic plant, reported by EPRI.
+- **Question it raises:** What happens to sensitive aquatic plants when imazapyr moves off a treated right-of-way into water?
+
+### F91. Hexazinone: the Forest Service estimated a much higher dose from vegetation after liquid than granular use
+- **Reply-ready:** Forest Service hexazinone assessment: longer-term dose from eating contaminated vegetation was about 0.006 mg/kg/day for granular formulations and about 0.16 mg/kg/day for the liquid.
+- **Source text:** "For granular formulations, the longer-term consumption of contaminated vegetation leads to a similar estimated dose, about 0.006 mg/kg/day. For the liquid formulation, however, the estimated dose is much greater, about 0.16 mg/kg/day." The summary says that where the public might eat contaminated vegetation, "the use of granular formulations of hexazinone should be given preference to the use of liquid formulations." (HEX-SERA, printed pp. xv and xii).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/102505_hexazinone_ra.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), reference dose
+- **Confidence:** High. Direct quotes. The difference is attributed to how much of each formulation lands on vegetation.
+- **Question it raises:** Where people might eat berries or plants from treated areas, is the liquid hexazinone formulation the one being used?
+
+### F92. Hexazinone: the Forest Service said damage to aquatic vegetation could be substantial
+- **Reply-ready:** Forest Service hexazinone assessment: depending on local conditions and nearby streams or ponds, "damage to aquatic vegetation is also plausible and could be substantial."
+- **Source text:** "Depending on local conditions and the proximity of streams or ponds to hexazinone applications, damage to aquatic vegetation is also plausible and could be substantial." (HEX-SERA, printed p. xii).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/102505_hexazinone_ra.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/plants and drift, water/surface water
+- **Confidence:** High. Direct quote. The same summary says effects on nontarget vegetation should be minor if applications are done properly.
+- **Question it raises:** How close to streams and ponds is hexazinone applied, and who checks the aquatic plants afterward?
+
+### F93. Hexazinone: the Forest Service said amphibian risk characterization was severely limited by missing data
+- **Reply-ready:** Forest Service hexazinone assessment: "The risk characterization for amphibians is severely limited by the lack of data on the toxicity of hexazinone to amphibians."
+- **Source text:** "The risk characterization for amphibians is severely limited by the lack of data on the toxicity of hexazinone to amphibians (Section 4.1.3.2)." (HEX-SERA, printed p. 4-30).
+- **URL:** https://www.fs.usda.gov/foresthealth/pesticide/pdfs/102505_hexazinone_ra.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/amphibians and fish, data gaps / registrant studies
+- **Confidence:** High. Direct quote.
+- **Question it raises:** What data would be needed before hexazinone's risk to amphibians can be characterized?
+
+### F94. Hexazinone: a frog embryo and tadpole study was listed as acceptable for ECOTOX but not for OPP
+- **Reply-ready:** EPA's hexazinone literature appendix lists Berrill et al. (1994), on frog embryos and tadpoles, as "Acceptable for ECOTOX but not OPP," with rejection code "NO ENDPOINT(HXZ)."
+- **Source text:** Section heading: "Acceptable for ECOTOX but not OPP". Entry: "Berrill, M., Bertram, S., McGillivray, L., Kolohon, M., and Pauli, B. (1994). Effects of Low Concentrations of Forest-Use Pesticides on Frog Embryos and Tadpoles." "Rejection Code: NO ENDPOINT(HXZ)." (HEX-APPG, PDF p. 9).
+- **URL:** https://www3.epa.gov/pesticides/endanger/litstatus/effects/redleg-frog/hexazinone/appendix-g.pdf
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), ecological/amphibians and fish, data gaps / registrant studies
+- **Confidence:** Medium-high. Direct labels. The code means the review found no usable endpoint for hexazinone. It does not show the study was excluded improperly. Do not say studies were discarded to lower the hazard.
+- **Question it raises:** When an amphibian study is acceptable for one EPA database but not for the pesticide office's review, what does the review leave out?
+
+### F95. Picloram: EPRI said picloram has the greatest potential for environmental risk because it can reach groundwater
+- **Reply-ready:** EPRI's rights-of-way assessment: "Picloram has the greatest potential to cause environmental risk because of its persistence and mobility in soil, leading to potential groundwater contamination."
+- **Source text:** "Picloram has the greatest potential to cause environmental risk because of its persistence and mobility in soil, leading to potential groundwater contamination." (EPRI, printed p. vi).
+- **URL:** https://www.epri.com/research/products/1009445
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), water/surface water
+- **Confidence:** High. Direct quote. This is EPRI's comparison among the herbicides in that rights-of-way assessment.
+- **Question it raises:** Where picloram is used on rights-of-way, is groundwater being tested for it?
+
+### F96. Mineral oil and triclopyr ester: EPRI found significant spill risk in a pond, then said there are no ponds on these rights-of-way
+- **Reply-ready:** EPRI: a spill of mineral oil or triclopyr ester into a pond has "significant risk," with quotients of 17.4 and 2.57, "However, there are no ponds on these rights-of-way."
+- **Source text:** "There is significant risk of adverse effects if mineral oil or triclopyr ester (Garlon®4) is spilled into a pond, with Q values of 17.4 and 2.57 respectively. However, there are no ponds on these rights-of-way so this risk is not present and no mitigation is required." (EPRI, printed p. 2-115).
+- **URL:** https://www.epri.com/research/products/1009445
+- **Tags:** other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), water/surface water, forestry/roadside use
+- **Confidence:** High. Direct quote. Quote the sentence as written. Do not call it false. The report elsewhere advises care around water.
+- **Question it raises:** Do utility rights-of-way ever cross or border ponds, and if so, does this spill scenario apply there?
+
+### F97. Glyphosate: EPRI reported a tadpole study and, on the same page, said amphibian toxicity had not been reported
+- **Reply-ready:** EPRI reports a tadpole study of a glyphosate formulation, then says on the same page that glyphosate toxicity to amphibians "has not been reported in the literature."
+- **Source text:** The page reports Lajmanovich et al. (2003): tadpoles exposed to a glyphosate formulation, "the 96-h LC50 was 2.64," with larval deformities. Later on the same page: "The toxicity of glyphosate or glyphosate-formulations to amphibians has not been reported in the literature." (EPRI, printed p. 2-37).
+- **URL:** https://www.epri.com/research/products/1009445
+- **Tags:** glyphosate, ecological/amphibians and fish
+- **Confidence:** High. Direct quotes from the same printed page. Describe the inconsistency; do not assign a reason for it.
+- **Question it raises:** If a tadpole study was already cited on the page, why does the page say amphibian toxicity had not been reported?
+
+### F98. Glyphosate: EPRI lists Williams et al. (2000) among the principal sources for its review
+- **Reply-ready:** EPRI lists Williams et al. (2000) among "the principal sources for the information in this report" on glyphosate.
+- **Source text:** "The principal sources for the information in this report are SERA (2003a), USEPA (1993), USDA Forest Service (1989 and 1997), Geisy et al. (2000), and Williams et al. (2000)." (EPRI, printed p. 2-26). Williams et al. (2000) is the review later retracted (see RETRACT).
+- **URL:** https://www.epri.com/research/products/1009445
+- **Tags:** glyphosate, history of the safety data
+- **Confidence:** High. Direct quote. Williams is one of several listed sources. Do not say it was the only source, or that EPRI called it "the latter two."
+- **Question it raises:** How much did a later-retracted review shape the glyphosate discussion in this rights-of-way assessment?
+
 ## Wording to avoid
 
 These were checked against the sources during the review and do not hold up:
@@ -323,6 +805,15 @@ These were checked against the sources during the review and do not hold up:
 - That EPA's cancer conclusion rests on Greim et al. (2015). EPA says it stopped relying on it for animal cancer data (F14).
 - That the 2025 retraction shows glyphosate causes cancer. The notice takes no position on that debate (F09).
 - That the Forest Service's aquatic safety factor is arbitrary. The assessment argues it in both directions and keeps it for a stated reason.
+- That the Ninth Circuit remanded the paraquat case and found EPA's dismissal of the Parkinson's evidence unsupported. In the paraquat review litigation, the court denied EPA's request for a voluntary remand on April 28, 2025, and held the case in abeyance. That order is not a ruling on the merits.
+- That EPRI said Williams et al. were "the latter two" principal sources. EPRI lists several principal sources, including Williams et al. (2000) (F98).
+- That EPA's 2020 dicamba decision bypassed endangered-species consultation. The decision record describes informal consultation, with Fish and Wildlife Service concurrence on Oct 22, 2020.
+- That imazapyr leaking from roots causes delayed death of nearby trees. The Forest Service imazapyr assessment says there are no field reports of such allelopathy, that about 3% was exuded in liquid culture, and that this may not have a practical impact.
+- That the hexazinone literature screening discarded 83% of studies to underestimate hazards. Studies were set aside for stated reasons, including fate, review type, and methods, and a missing endpoint is not proof of improper exclusion (F94).
+- That BLM concealed the risks of the granular 2,4-D product Navigate. BLM disclosed that those risks could not be quantitatively evaluated (F41).
+- That EPRI's statement "there are no ponds on these rights-of-way" is factually untenable. Quote the sentence and do not assert that ponds are present (F96).
+- That BLM's table of a 23,000 figure describes 23,000 aquatic organisms. The table sits under an aquatic heading but does not name the organisms.
+- Any wording that assigns political motives, concealment, or dishonesty to an agency or a company. Describe what the documents say.
 
 ## Tag list
 
