@@ -1,0 +1,7 @@
+line,product_as_written,rate_as_written,quantity_as_written,unit_as_written,to_control,amount_in_totals,flag
+1,Terraview,3 OZ/AC,117.03,gallons,Roadside,no,"TerraVue is a dry granule, so a quantity in gallons is not a usable product amount"
+2,Freelexx,32 OZ/AC,149.40,gallons,Roadside,yes,
+3,Premier 90,8 OZ/AC,106.70,gallons,Roadside & Brush,no,"Premier 90 is a nonionic surfactant, not a herbicide"
+4,Method 240,12 OZ/AC,7.99,gallons,Brush,yes,
+5,Vastlan,2 QT/AC,42.60,gallons,Brush,yes,
+6,MSM 60,1 OZ/AC,85.2,gallons,Brush,no,"MSM 60 is a dry product, so a quantity in gallons is not a usable product amount"

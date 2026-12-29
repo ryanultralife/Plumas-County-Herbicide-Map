@@ -1,0 +1,30 @@
+{
+  "tracker_id": "la-st-tammany-parish-herbicide",
+  "service_reports": 77,
+  "product_lines": 79,
+  "product_lines_by_product": {
+    "ALPINE WSG INSECTICIDE": 52,
+    "PATROL": 20,
+    "PHANTOM TERMITICIDE - INSECTICIDE": 5,
+    "INTICE THIQUID ANT BAIT": 1,
+    "INTICE 10 PERIMETER BAIT": 1
+  },
+  "reports_by_facility": {
+    "Koop Campus Building B": 11,
+    "Koop Campus Building C": 11,
+    "Public Defenders Office": 11,
+    "Justice Center Complex B Parking": 11,
+    "Safe Haven Training Center": 11,
+    "Safe Haven Quads A, B, C, D, E and G": 11,
+    "Koop Campus Building A": 11
+  },
+  "date_min": "2026-02-04",
+  "date_max": "2026-12-21",
+  "same_facility_same_day_reports": 0,
+  "service_charges_usd": "6435.00",
+  "staging_source_id": 181,
+  "staging_source_key": "la_st_tammany_parish_structural_pest_control_2026",
+  "loaded_to_staging": true,
+  "staged_rows": 77,
+  "mapped_rows": 0
+}

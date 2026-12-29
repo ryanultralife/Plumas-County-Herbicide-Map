@@ -1,0 +1,19 @@
+record_id,source_file,page,application_date,site,contractor,start_time,end_time,acres,acres_in_totals,targets,flags,extraction
+brownmn_2025_p01,Brown Co Application Records_2025.pdf,1,2025-06-16,Brown County drainage ditches,L & M Road Services Inc.,09:45,14:30,13.5,yes,,,transcribed
+brownmn_2025_p02,Brown Co Application Records_2025.pdf,2,2025-06-16,Brown County drainage ditches,L & M Road Services Inc.,10:30,14:15,13.5,yes,,amount is more than 32 oz/acre on 13.5 acres,transcribed
+brownmn_2025_p03,Brown Co Application Records_2025.pdf,3,2025-06-17,Brown County drainage ditches,L & M Road Services Inc.,06:15,19:15,36.5,yes,,,transcribed
+brownmn_2025_p04,Brown Co Application Records_2025.pdf,4,2025-06-17,Brown County drainage ditches,L & M Road Services Inc.,06:30,,30,yes,,amount has no unit; end time struck out,transcribed
+brownmn_2025_p05,Brown Co Application Records_2025.pdf,5,2025-06-18,Brown County drainage ditches,L & M Road Services Inc.,06:15,17:45,,no,,amount has no unit; CD 4 acres overwritten; 12 acres written beside each product,transcribed
+brownmn_2025_p06,Brown Co Application Records_2025.pdf,6,2025-06-18,Brown County drainage ditches,L & M Road Services Inc.,06:00,18:45,30.5,yes,,,transcribed
+brownmn_2025_p07,Brown Co Application Records_2025.pdf,7,2025-06-19,Brown County drainage ditches,L & M Road Services Inc.,06:00,17:00,32.5,yes,,,transcribed
+brownmn_2025_p08,Brown Co Application Records_2025.pdf,8,2025-06-20,Brown County drainage ditches,L & M Road Services Inc.,06:15,10:15,7,yes,,,transcribed
+brownmn_2025_p09,Brown Co Application Records_2025.pdf,9,2025-06-23,Brown County drainage ditches,L & M Road Services Inc.,09:00,19:00,22.5,yes,,,transcribed
+brownmn_2025_p10,Brown Co Application Records_2025.pdf,10,2025-06-24,Brown County drainage ditches,L & M Road Services Inc.,06:45,11:30,6,yes,,,transcribed
+brownmn_2025_p11,Brown Co Application Records_2025.pdf,11,2025-06-24,Brown County drainage ditches,L & M Road Services Inc.,06:15,13:00,20.5,yes,,,transcribed
+brownmn_2025_p12,Brown Co Application Records_2025.pdf,12,2025-06-25,Brown County drainage ditches,L & M Road Services Inc.,11:00,13:00,5,yes,,,transcribed
+brownmn_2025_p13,Brown Co Application Records_2025.pdf,13,2025-06-25,Brown County drainage ditches,L & M Road Services Inc.,10:15,13:00,11.5,yes,,,transcribed
+brownmn_2025_p14,Brown Co Application Records_2025.pdf,14,2025-06-26,Brown County drainage ditches,L & M Road Services Inc.,17:00,20:00,12.5,yes,,,transcribed
+brownmn_2025_p15,Brown Co Application Records_2025.pdf,15,2025-06-27,Brown County drainage ditches,L & M Road Services Inc.,06:00,14:00,32,yes,,,transcribed
+brownmn_mound_creek_2025-09-15,Mound Creek Park_App Record.pdf,1,2025-09-15,Mound Creek County Park,L & M Road Services Inc.,12:00,16:00,8,yes,Canada thistle; leafy spurge; brush,,transcribed
+brownmn_mound_creek_2026-06-08,6.9.26 Mound Creek Spray Records.pdf,1,2026-06-08,Mound Creek Park,,11:19,13:41,30.81,yes,,day 1; contractor not named,transcribed
+brownmn_mound_creek_2026-06-09,6.9.26 Mound Creek Spray Records.pdf,1,2026-06-09,Mound Creek Park,,06:22,09:38,52.79,yes,,day 2; contractor not named,transcribed

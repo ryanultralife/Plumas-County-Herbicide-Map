@@ -1,0 +1,54 @@
+{
+  "tracker_id": "il-will-county-forest-preserve-herbicide",
+  "input_sha256": {
+    "InvasiveSpeciesControl_PLY.zip": "5da8a9509355051dbca8424e0c814e77ba82353180f22a320518a890db9964a7",
+    "InvasiveSpeciesControl_PLY_2026.zip": "0462a551838ab81a07c22a5aa01bcb0d337c0d574fd8783c66a4a7a22f6afcdb",
+    "InvasiveSpeciesControl_PTS.zip": "dae77fb89d270b79d6f696b9f7f841c63ac62a7cab2957dbe5d78892d710aa13",
+    "InvasiveSpeciesControl_PTS_2026.zip": "3e076f6cf07f7b3998ba14c33d08be41bc7ec28d8a7ce1ed0626ab8736b7fbb3"
+  },
+  "features": {
+    "InvasiveSpeciesControl_PLY": 10305,
+    "InvasiveSpeciesControl_PLY_2026": 1545,
+    "InvasiveSpeciesControl_PTS": 5767,
+    "InvasiveSpeciesControl_PTS_2026": 2614
+  },
+  "source26_rows": 6361,
+  "source26_rows_matched": 6346,
+  "source26_match_basis": {
+    "same centroid": 6297,
+    "same centroid, herbicide changed": 13,
+    "inside merged polygon": 35,
+    "duplicate of a matched source 26 row": 1
+  },
+  "polygons_already_in_source26": 6317,
+  "excluded": {
+    "mechanical or no herbicide": 736,
+    "duplicate feature": 82,
+    "no herbicide named": 108,
+    "note says no herbicide applied yet": 1,
+    "in progress with no amount": 1,
+    "point inside same-day polygon with same herbicide": 1096,
+    "point note refers to a polygon's totals": 14,
+    "same-day polygon note says it includes the points": 19
+  },
+  "staging_source_id": 178,
+  "staging_source_key": "il_fpdwc_invasive_species_control_foia_2020_2026",
+  "loaded_to_staging": true,
+  "illinois_page_changed": true,
+  "illinois_state_local_records": 19244,
+  "staged_rows": 11857,
+  "staged_by_feature": {
+    "polygon": 4889,
+    "point": 6968
+  },
+  "staged_by_year": {
+    "2020": 2149,
+    "2021": 1895,
+    "2022": 2717,
+    "2023": 1029,
+    "2024": 596,
+    "2025": 1332,
+    "2026": 2139
+  },
+  "mapped_rows": 11856
+}

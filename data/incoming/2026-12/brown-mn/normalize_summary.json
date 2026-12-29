@@ -1,0 +1,29 @@
+{
+  "tracker_id": "mn-brown-county-weed-program-herbicide",
+  "files": {
+    "Brown Co Application Records_2025.pdf": {
+      "pages": 15,
+      "sha256": "3cb61e19a1f31025ad023e6e895a3e593bec3fa9054c41bdc31782412fa3fe07"
+    },
+    "Mound Creek Park_App Record.pdf": {
+      "pages": 1,
+      "sha256": "a2f6b2ab6ad6fe9d19d4aeb51e4b819b020569a0dbf733ad7e2489e9c103d8c3"
+    },
+    "6.9.26 Mound Creek Spray Records.pdf": {
+      "pages": 1,
+      "sha256": "367ad9ec663f0624b5705ccd244e9e833cf6f9fe7b03c43fc74bf55528aa194b"
+    }
+  },
+  "records": 18,
+  "ditch_forms": 15,
+  "park_records": 3,
+  "ditch_entries": 40,
+  "product_lines": 37,
+  "weather_readings": 69,
+  "acres_in_totals": "365.1",
+  "staging_source_id": 179,
+  "staging_source_key": "mn_brown_county_spray_records_2025_2026",
+  "loaded_to_staging": true,
+  "staged_rows": 18,
+  "mapped_rows": 0
+}
