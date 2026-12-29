@@ -16,8 +16,8 @@ test('committed partners.json lists only consented organizations with required f
   const data = JSON.parse(fs.readFileSync(path.join(repo, 'data', 'partners.json'), 'utf8'));
   assert.equal(Array.isArray(data), true);
   const listed = Partners.listedPartners(data);
-  assert.equal(listed.length, 2);
-  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe');
+  assert.equal(listed.length, 4);
+  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe,poison-free-malibu,epic');
   for (const entry of data) {
     assert.equal(typeof entry.listed, 'boolean', entry.slug || entry.name || 'entry');
     if (entry.listed) {
@@ -41,6 +41,19 @@ test('committed partners.json lists only consented organizations with required f
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'protect-tahoe-thumb.png')), true);
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'protect-tahoe-on-dark.png')), true);
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'protect-tahoe-thumb-on-dark.png')), true);
+  assert.equal(listed[2].url, 'https://poisonfreemalibu.org/');
+  assert.equal(listed[2].logo, '/images/partners/poison-free-malibu.png');
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'poison-free-malibu.png')), true);
+  assert.equal(listed[3].url, 'https://www.wildcalifornia.org/');
+  assert.equal(listed[3].logo, '/images/partners/epic.png');
+  assert.equal(listed[3].logo_dark, '/images/partners/epic-on-dark.png');
+  assert.equal(listed[3].thumbnail, '/images/partners/epic-thumb.png');
+  assert.equal(listed[3].thumbnail_dark, '/images/partners/epic-thumb-on-dark.png');
+  assert.equal(listed[3].map_url, 'https://www.spraymapca.org/?county=Humboldt');
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'epic.png')), true);
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'epic-on-dark.png')), true);
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'epic-thumb.png')), true);
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'epic-thumb-on-dark.png')), true);
 });
 
 test('listedPartners keeps only consented http(s) entries', () => {
