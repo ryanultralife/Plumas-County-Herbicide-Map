@@ -1,13 +1,13 @@
 {
   "date": "2026-12-29",
   "target": 200,
-  "emails_sent": 80,
-  "replies_sent": 58,
-  "portals_filed": 21,
+  "emails_sent": 115,
+  "replies_sent": 97,
+  "portals_filed": 24,
   "partner_emails": 24,
   "limit_hit": false,
   "limit_message": "",
-  "note": "Counts for 2026-12-29 (Pacific Time) through the second late-morning run. emails_sent counts only new outbound emails toward the 200 target: 56 records requests and referrals plus 24 partner emails. replies_sent (58) are answers, follow-ups, refiles and clarification questions on existing requests and are outside the 200; this includes 13 clarification questions and 2 follow-ups that supplied a missing map image to partner outreach. portals_filed is the 21 portal filings recorded in the late-morning run; no earlier portal filings were found for today. No Gmail sending-limit message. No bounces from today's sends were found as of about 10:50 AM PT.",
-  "records_emails": 56,
+  "note": "Counts for 2026-12-29 (Pacific Time) through the 2:16 PM PT run. emails_sent counts only new outbound emails toward the 200 target: 91 records requests and referrals plus 24 partner emails. replies_sent (97) are answers, follow-ups, refiles and clarification questions on existing requests and are outside the 200. The 2:16 PM PT run sent 35 new records requests and 10 replies, including 8 source-question and clarification messages. That run stopped sending when its Gmail connector call limit for the run was reached; Gmail itself did not report a sending limit. portals_filed is 24: 21 from the late-morning run plus Nevada County, Kootenai County and Sherburne County. No bounces from today's sends were found in the checks during the afternoon run; a final bounce check was not possible after the connector call limit.",
+  "records_emails": 91,
   "bounced_emails": 0
 }
