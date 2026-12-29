@@ -991,7 +991,7 @@
       "received": "2026-12-28",
       "outcome": "Loaded 2026-12-28: 4,435 use rows (59,210.61 lb AI) into public.applications as cpra-nevada-ag (data/incoming/2026-12/ca1-county-ag-2026/). 433 mapped and 4,002 unmapped countywide. 8,872 earlier lines are already in CDPR PUR; 9 Caltrans lines covered by the District 3 work orders were skipped; 16 production-ag lines that repeat permit use report lines were loaded once. Five CalAgPermits workbooks retrieved 2026-12-28. Includes the 10 2026 Nevada County lines of Yuba Water Agency left out of yuba-water-herbicide. Notices of intent and permit conditions are not counted. 3 Rocklin Pest Control carbon dioxide lines reported in liters are kept with a blank amount. Expanded release loaded 2026-12-29 (data/incoming/2026-12/nevada-ag-2026-12-29/): 6 more 2026 rows (95.90 lb AI) as cpra-nevada-ag-2026-12-29, unmapped countywide. 15,794 of the 2020-2023 lines are already in CDPR PUR. 27 late-filed 2020-2023 rows (20.62 lb AI) and one product correction are held in staging.pending_applications until the statewide repair is finished. 12 notices of intent are planned use in staging.planned_use.",
       "effect": "4,435 new use rows (59,210.61 lb AI): 433 mapped, 4,002 unmapped; expanded release adds 6 unmapped 2026 rows (95.90 lb AI), with 27 late-filed rows (20.62 lb AI) staged",
-      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. Asks for application-level PUR 2024 to present and Truckee-area notices of intent. Copy: records-requests/outbox/2026-12-01-tahoe/03-nevada-county-ag-commissioner.txt. 10-day follow-up due 2026-12-11. Separate from the earlier operator-name request (row nevada), which is ingested. [sweep 2026-12-11] No acknowledgement or reply found in the spraymapca mailbox as of 2026-12-11. 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-11-sweep/01-nevada-ag-pur-2024-followup.txt). [sweep 2026-12-11 follow-up] 10-day follow-up sent 2026-12-11 (about 8:38 AM PT) by email from the spraymapca inbox, in the same thread as the December 1 request. Next follow-up 2026-12-21 if there is still no acknowledgement or determination. [sweep 2026-12-14 midday] 2026-12-14 (about 10:38 AM PT): the County replied by email that it cannot find our email with a request date of December 1, even after checking its spam filter, and could only find the request from 9/23. It asked that requests be submitted through its online request forms (GovQA Public Records Center) and said it will gather the information and upload the data once the request is received. Status sent -> awaiting_us: the request needs to be refiled on the County's online form. [tracker 2026-12-14] 2026-12-14: because the County could not find our December 1 email, the request was refiled on the Nevada County Public Records Center (GovQA), Community Development Agency Records form, Ag Commission Records. The Records Center confirmed receipt on 2026-12-14 (about 12:50 PM PT) and assigned reference C008653-121426. Status awaiting_us -> sent. Next follow-up 2026-12-28. [intake 2026-12-15 midday] 2026-12-15 (about 11:39 AM PT): the Agricultural Commissioner's office replied by email that it did not receive the December 1 request, has now entered it into its system, and will respond by 2026-12-24; it noted our other request under C008653-121426 is being processed. About 11:40 AM PT the Records Center also logged the refiled text as a second reference, C008660-121526 (received 2026-12-11 per the portal), routed through Community Development Agency Records. No records produced yet. Status sent -> acknowledged. Next follow-up 2026-12-24. [sweep 2026-12-17 midday] 2026-12-17 (about 10:00 AM PT): the Nevada County Records Center emailed that the requested Excel file was attached and marked request C008653-121426 complete, and invited clarifying information if the scope was misunderstood. The email carried no attachment and no download link; its only link is the Records Center sign-in for monitoring the request. No file received, so status stays acknowledged. 2026-12-17 (about 12:33 PM PT): replied in the Records Center thread from the spraymapca inbox saying the attachment did not come through and asking the County to resend the file or post it to the Records Center. Copy: records-requests/outbox/2026-12-17-midday/01-nevada-ag-pur-2024-missing-attachment.txt. [intake 2026-12-18 am] 2026-12-17 (about 5:18 PM PT): the Nevada County Records Center replied in the C008653-121426 thread that it verified the files are attached and available and public facing, similar to the September request, and asked us to try again; it suggested that software used to track requests may not be navigating the portal satisfactorily. The email carried no attachment; its only link is the Records Center sign-in. No file received, so status stays acknowledged. Retrieval from the Records Center is still pending. [portal retrieval 2026-12-18] Checked 2026-12-18 (about 9:30 AM PT): no newer Nevada County reply in the spraymapca mailbox since the 2026-12-17 (about 5:18 PM PT) message. The Records Center request link redirects to the GovQA sign-in page, and the public records summary page is not open to anonymous visitors. File still not received; retrieval needs the requester sign-in. [data 2026-12-28] Five workbooks retrieved from C008653-121426 and loaded. Status acknowledged -> ingested. The separate drafted row ca-nevada-ag-pesticide-use-roster is unchanged. [march 2026-12-29 late morning, part 2] Clarification question sent by email from spraymapca on 2026-12-29 (10:43 AM PT): Three 2026 CO2 (7173-313) lines in liters plus ERR CTY lines. Gmail message 1a2c31cf397ebbd4, thread 1a286ba8d1112a1c, draft r5610322770758808023. Status stays ingested. [tracker 2026-12-29] midday sweep 2026-12-29: Agency marked request C008653-121426 complete and said an Excel file is available in the GovQA portal; this file has not yet been retrieved. Status stays ingested for the earlier files; the new Excel file remains to be retrieved. [data 2026-12-29] Three expanded workbooks covering 2020-2026 were retrieved from C008653-121426 and compared with the December 17 files. New lines were loaded or staged. The carbon dioxide lines are unchanged and no reply to the clarification was found, so those amounts stay blank. The release covers the 2020-2023 use reports and monthly summaries also requested under ca-nevada-ag-pesticide-use-roster (C008728-122926). Status stays ingested."
+      "notes": "Sent by email 2026-12-01 (11:10 PM PT) from the spraymapca inbox. Asks for application-level PUR 2024 to present and Truckee-area notices of intent. Copy: records-requests/outbox/2026-12-01-tahoe/03-nevada-county-ag-commissioner.txt. 10-day follow-up due 2026-12-11. Separate from the earlier operator-name request (row nevada), which is ingested. [sweep 2026-12-11] No acknowledgement or reply found in the spraymapca mailbox as of 2026-12-11. 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-11-sweep/01-nevada-ag-pur-2024-followup.txt). [sweep 2026-12-11 follow-up] 10-day follow-up sent 2026-12-11 (about 8:38 AM PT) by email from the spraymapca inbox, in the same thread as the December 1 request. Next follow-up 2026-12-21 if there is still no acknowledgement or determination. [sweep 2026-12-14 midday] 2026-12-14 (about 10:38 AM PT): the County replied by email that it cannot find our email with a request date of December 1, even after checking its spam filter, and could only find the request from 9/23. It asked that requests be submitted through its online request forms (GovQA Public Records Center) and said it will gather the information and upload the data once the request is received. Status sent -> awaiting_us: the request needs to be refiled on the County's online form. [tracker 2026-12-14] 2026-12-14: because the County could not find our December 1 email, the request was refiled on the Nevada County Public Records Center (GovQA), Community Development Agency Records form, Ag Commission Records. The Records Center confirmed receipt on 2026-12-14 (about 12:50 PM PT) and assigned reference C008653-121426. Status awaiting_us -> sent. Next follow-up 2026-12-28. [intake 2026-12-15 midday] 2026-12-15 (about 11:39 AM PT): the Agricultural Commissioner's office replied by email that it did not receive the December 1 request, has now entered it into its system, and will respond by 2026-12-24; it noted our other request under C008653-121426 is being processed. About 11:40 AM PT the Records Center also logged the refiled text as a second reference, C008660-121526 (received 2026-12-11 per the portal), routed through Community Development Agency Records. No records produced yet. Status sent -> acknowledged. Next follow-up 2026-12-24. [sweep 2026-12-17 midday] 2026-12-17 (about 10:00 AM PT): the Nevada County Records Center emailed that the requested Excel file was attached and marked request C008653-121426 complete, and invited clarifying information if the scope was misunderstood. The email carried no attachment and no download link; its only link is the Records Center sign-in for monitoring the request. No file received, so status stays acknowledged. 2026-12-17 (about 12:33 PM PT): replied in the Records Center thread from the spraymapca inbox saying the attachment did not come through and asking the County to resend the file or post it to the Records Center. Copy: records-requests/outbox/2026-12-17-midday/01-nevada-ag-pur-2024-missing-attachment.txt. [intake 2026-12-18 am] 2026-12-17 (about 5:18 PM PT): the Nevada County Records Center replied in the C008653-121426 thread that it verified the files are attached and available and public facing, similar to the September request, and asked us to try again; it suggested that software used to track requests may not be navigating the portal satisfactorily. The email carried no attachment; its only link is the Records Center sign-in. No file received, so status stays acknowledged. Retrieval from the Records Center is still pending. [portal retrieval 2026-12-18] Checked 2026-12-18 (about 9:30 AM PT): no newer Nevada County reply in the spraymapca mailbox since the 2026-12-17 (about 5:18 PM PT) message. The Records Center request link redirects to the GovQA sign-in page, and the public records summary page is not open to anonymous visitors. File still not received; retrieval needs the requester sign-in. [data 2026-12-28] Five workbooks retrieved from C008653-121426 and loaded. Status acknowledged -> ingested. The separate drafted row ca-nevada-ag-pesticide-use-roster is unchanged. [march 2026-12-29 late morning, part 2] Clarification question sent by email from spraymapca on 2026-12-29 (10:43 AM PT): Three 2026 CO2 (7173-313) lines in liters plus ERR CTY lines. Gmail message 1a2c31cf397ebbd4, thread 1a286ba8d1112a1c, draft r5610322770758808023. Status stays ingested. [tracker 2026-12-29] midday sweep 2026-12-29: Agency marked request C008653-121426 complete and said an Excel file is available in the GovQA portal; this file has not yet been retrieved. Status stays ingested for the earlier files; the new Excel file remains to be retrieved. [data 2026-12-29] Three expanded workbooks covering 2020-2026 were retrieved from C008653-121426 and compared with the December 17 files. New lines were loaded or staged. The carbon dioxide lines are unchanged and no reply to the clarification was found, so those amounts stay blank. The release covers the 2020-2023 use reports and monthly summaries also requested under ca-nevada-ag-pesticide-use-roster (C008728-122926). Status stays ingested. [march 2026-12-29 2 PM] Source clarification question sent by email from spraymapca on 2026-12-29 (2:27 PM PT): Nevada County 2020-2023 site coding, high monthly amounts and late 2020 reports. Gmail message 1a2c3ea2b0e37c16, thread 1a2c35a3adfcf3b6. Status stays ingested."
     },
     {
       "id": "ntpud-source-water",
@@ -1537,7 +1537,7 @@
       "received": "2026-12-15",
       "outcome": "Normalized in data/incoming/2026-12/caltrans-d11/ (4,129 IMMS daily work-order rows, 4,097 distinct work orders, 2020-2026: San Diego 3,445, Imperial 684). Not loaded into public.applications: the IMMS Work Order report carries no product or quantity columns, so these are work-order activity rows rather than applications, and 2020-2025 Caltrans use in San Diego and Imperial is already reported in CDPR PUR monthly rights-of-way summaries. Follow-up needed for material-issue or chemical-usage records with product and amount (like Districts 3 and 12).",
       "effect": "Pending display: 4,073 San Diego and Imperial work orders in data/caltrans/work_orders.geojson. Work-order activity, not applications; no change to application totals",
-      "notes": "Filed 2026-12-04 on the Caltrans Public Records Center. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/15-caltrans-d11-portal.txt. Official channel: https://caltrans.mycusthelp.com/ — name \"Caltrans District 11\" in the request. Caltrans asked (2026-09-14) for filings through its Public Records Center. Same channel and layout as the District 6, 10 and 12 requests (tracker rows caltrans-d6, caltrans-d10, caltrans-d12). One District 11 request covers all of its counties. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 11 chemical usage of 24,109 lb active ingredient on 5,866 acres. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up prepared portal-ready, not submitted: post as a message on the Caltrans Public Records Center (GovQA) request R056706-120426 (records-requests/outbox/2026-12-14-followups/17-caltrans-d11-followup.txt). [tracker 2026-12-13] 10-day follow-up NOT yet sent: the Caltrans Public Records Center (GovQA) showed \"Page Temporarily Unavailable\" on 2026-12-13; retry posting as a message on the existing request. (records-requests/outbox/2026-12-14-followups/17-caltrans-d11-followup.txt) [sweep 2026-12-14 midday] 2026-12-14 (about 9:29 AM PT): Caltrans replied through the Public Records Center on R056706-120426 asking for clarification, but the clarification text asks about billboard permits, pending permit applications and billboard metadata or GIS files, which are not part of our herbicide request. It asks for a written reply within ten business days or the request may be closed. Status sent -> awaiting_us: check whether this notice concerns our request before replying. [tracker 2026-12-14] 2026-12-14: the clarification request received about 9:29 AM PT appears to be boilerplate from another requester's file: it asks about billboard permits, pending permit applications and billboard metadata or GIS files, none of which our herbicide request asks for. 2026-12-14 (about 12:48 PM PT): a clarification reply restating the herbicide request for District 11 roadside and right-of-way records in San Diego and Imperial counties, and noting that the billboard text appears to belong to a different request, was sent by email reply from the spraymapca inbox in the Records Center thread for R056706-120426. The ten-business-day clarification deadline (about 2026-12-29) is now met. The prepared 10-day follow-up (records-requests/outbox/2026-12-14-followups/17-caltrans-d11-followup.txt) is superseded by this reply and should not be sent. Status awaiting_us -> sent. Next follow-up 2026-12-24 if there is still no determination. [sweep 2026-12-15 evening] 2026-12-15 (about 1:22 PM PT): Caltrans District 11 replied in the Records Center thread for R056706-120426 that it has located the records responsive to the December 4 request and that they are available in the Public Records Center after login. Status sent -> delivered (available in the Records Center; retrieval pending). Thank-you drafted, not sent. [tracker 2026-12-15 evening] Thank-you sent 2026-12-15 at about 5:17 PM PT by email from the spraymapca inbox, as a reply in the existing thread (Gmail message 1a27c6cca6ad4924). Status unchanged. [tracker 2026-12-15 evening] Retrieved 2026-12-15 about 5:19 PM PT from the Caltrans Public Records Center: two PDFs, a 160-page IMMS daily work report for District 11 (activities C21040 and E12040) and the 1990 CDFA-Caltrans agreement. The portal lists the request as completed. Raw files are held outside git and are not yet normalized or loaded. 2026-12-28: Follow-up for chemical-usage or pesticide application records drafted as an in-thread reply in the Records Center thread for R056706-120426, for review before the 2026-12-29 run; not sent. Gmail draft r6042305434665054729. Cites the Chemical Usage Reports from District 3 (R056711-120426) and District 12 (R056701-120426). Copy: records-requests/outbox/2026-12-29-caltrans-d11/01-caltrans-d11-followup.txt. Status unchanged. [data 2026-12-28] 4,104 placed District 11 rows were merged into 4,073 work orders (multi-day work orders keep all dates) and loaded to staging.caltrans_work_orders. 15 carry a no-spray flag."
+      "notes": "Filed 2026-12-04 on the Caltrans Public Records Center. Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w1/15-caltrans-d11-portal.txt. Official channel: https://caltrans.mycusthelp.com/ — name \"Caltrans District 11\" in the request. Caltrans asked (2026-09-14) for filings through its Public Records Center. Same channel and layout as the District 6, 10 and 12 requests (tracker rows caltrans-d6, caltrans-d10, caltrans-d12). One District 11 request covers all of its counties. Caltrans Storm Water Annual Report FY 2017-18 Appendix E Table E-3 lists District 11 chemical usage of 24,109 lb active ingredient on 5,866 acres. Not submitted. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up prepared portal-ready, not submitted: post as a message on the Caltrans Public Records Center (GovQA) request R056706-120426 (records-requests/outbox/2026-12-14-followups/17-caltrans-d11-followup.txt). [tracker 2026-12-13] 10-day follow-up NOT yet sent: the Caltrans Public Records Center (GovQA) showed \"Page Temporarily Unavailable\" on 2026-12-13; retry posting as a message on the existing request. (records-requests/outbox/2026-12-14-followups/17-caltrans-d11-followup.txt) [sweep 2026-12-14 midday] 2026-12-14 (about 9:29 AM PT): Caltrans replied through the Public Records Center on R056706-120426 asking for clarification, but the clarification text asks about billboard permits, pending permit applications and billboard metadata or GIS files, which are not part of our herbicide request. It asks for a written reply within ten business days or the request may be closed. Status sent -> awaiting_us: check whether this notice concerns our request before replying. [tracker 2026-12-14] 2026-12-14: the clarification request received about 9:29 AM PT appears to be boilerplate from another requester's file: it asks about billboard permits, pending permit applications and billboard metadata or GIS files, none of which our herbicide request asks for. 2026-12-14 (about 12:48 PM PT): a clarification reply restating the herbicide request for District 11 roadside and right-of-way records in San Diego and Imperial counties, and noting that the billboard text appears to belong to a different request, was sent by email reply from the spraymapca inbox in the Records Center thread for R056706-120426. The ten-business-day clarification deadline (about 2026-12-29) is now met. The prepared 10-day follow-up (records-requests/outbox/2026-12-14-followups/17-caltrans-d11-followup.txt) is superseded by this reply and should not be sent. Status awaiting_us -> sent. Next follow-up 2026-12-24 if there is still no determination. [sweep 2026-12-15 evening] 2026-12-15 (about 1:22 PM PT): Caltrans District 11 replied in the Records Center thread for R056706-120426 that it has located the records responsive to the December 4 request and that they are available in the Public Records Center after login. Status sent -> delivered (available in the Records Center; retrieval pending). Thank-you drafted, not sent. [tracker 2026-12-15 evening] Thank-you sent 2026-12-15 at about 5:17 PM PT by email from the spraymapca inbox, as a reply in the existing thread (Gmail message 1a27c6cca6ad4924). Status unchanged. [tracker 2026-12-15 evening] Retrieved 2026-12-15 about 5:19 PM PT from the Caltrans Public Records Center: two PDFs, a 160-page IMMS daily work report for District 11 (activities C21040 and E12040) and the 1990 CDFA-Caltrans agreement. The portal lists the request as completed. Raw files are held outside git and are not yet normalized or loaded. 2026-12-28: Follow-up for chemical-usage or pesticide application records drafted as an in-thread reply in the Records Center thread for R056706-120426, for review before the 2026-12-29 run; not sent. Gmail draft r6042305434665054729. Cites the Chemical Usage Reports from District 3 (R056711-120426) and District 12 (R056701-120426). Copy: records-requests/outbox/2026-12-29-caltrans-d11/01-caltrans-d11-followup.txt. Status unchanged. [data 2026-12-28] 4,104 placed District 11 rows were merged into 4,073 work orders (multi-day work orders keep all dates) and loaded to staging.caltrans_work_orders. 15 carry a no-spray flag. [march 2026-12-29 2 PM] Source clarification question sent by email from spraymapca on 2026-12-29 (2:26 PM PT): Ask for chemical-usage records with product and amount, R056706-120426. Gmail message 1a2c3e9d37ab7437, thread 1a27b95726e0a271. Status stays delivered."
     },
     {
       "id": "ocwd-herbicide",
@@ -2167,7 +2167,7 @@
       "received": "2026-12-24",
       "outcome": "Released 2026-12-24 by email: non-production agriculture monthly summary use reports 2020-2026 (9,843 lines, no site or quantity columns), operator ID and restricted material permit sites 2020-2027 (5,371 rows), notices of intent 2020-2026 (1,760 rows), and 46 redacted 2026 restricted material permit PDFs. Normalized, not loaded: data/incoming/2026-12/san-mateo-ag/.",
       "effect": "6,668 PUR rows placed; 1,217 San Mateo 2026 monthly lines loaded (959 mapped, 258 unmapped); operator names for 440 IDs",
-      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349943534a14). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-5093119256896718737. Channel: San Mateo County has no countywide records portal; the Agriculture/Weights & Measures contact page lists the department inbox (https://www.smcgov.org/agwm/contact-us). Copy: records-requests/outbox/2026-12-04-statewide-w3/03-san-mateo-ag-sites.txt. Not a duplicate: No earlier request to this office in the tracker or the spraymapca mailbox. San Mateo's mapped share is 24.1% and its named share is 0%, so this one request asks for both names and sites. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-14] 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-14-followups/44-san-mateo-ag-sites-followup.txt). Draft ID r2451628504211236743. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [sweep 2026-12-15 evening] 2026-12-15 (about 3:33 PM PT): San Mateo County Agriculture/Weights & Measures replied that the December 4 request had been forwarded for response, that the original email had not been received so the response was delayed, that the request seeks disclosable public records, and that the Department expects to make them available on or before December 24. No records yet. Status sent -> acknowledged. No reply needed. [tracker 2026-12-24] 2026-12-24: records received by email (4 items). Status acknowledged -> delivered. Monthly summary lines for 2020-2025 duplicate CDPR PUR rows already on the map, mostly without coordinates; the permit-site sections can place them. Not loaded. [intake 2026-12-24] Loaded via PR #335 (5c1103c): 6,668 existing unmapped 2020-2025 PUR rows placed at permit-site section centroids and 959 deduplicated 2026 monthly lines loaded; CELLS_KEY v27. Status delivered -> ingested. [sweep 2026-12-25 morning] Thank-you for the December 24 email release drafted as an unsent in-thread Gmail draft, not sent. Held for December 26 with the other thank-yous. Copy: records-requests/outbox/2026-12-25-morning/01-san-mateo-ag-sites-thank-you.txt. Status stays ingested. [sent 2026-12-25] Thank-you sent 2026-12-25 (about 9:55 AM PT); confirmed in the Sent folder. Status unchanged. [load 2026-12-27] Operator names loaded from the privacy-scrubbed roster: 440 operator IDs named, 31,663 of 33,160 mapped applications now show a named operator. Individual operators stay withheld. Status stays ingested. [data 2026-12-28] 258 more 2026 monthly lines on four permits with several sections loaded unmapped countywide, amounts blank. 8 exact repeats left out."
+      "notes": "Filed/Sent 2026-12-04 via email from spraymapca (ref Gmail message 1a24349943534a14). Follow-up 2026-12-14 if no 10-day determination. Drafted as Gmail draft in the spraymapca inbox, draft ID r-5093119256896718737. Channel: San Mateo County has no countywide records portal; the Agriculture/Weights & Measures contact page lists the department inbox (https://www.smcgov.org/agwm/contact-us). Copy: records-requests/outbox/2026-12-04-statewide-w3/03-san-mateo-ag-sites.txt. Not a duplicate: No earlier request to this office in the tracker or the spraymapca mailbox. San Mateo's mapped share is 24.1% and its named share is 0%, so this one request asks for both names and sites. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after sending. [sweep 2026-12-14] 10-day follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-14-followups/44-san-mateo-ag-sites-followup.txt). Draft ID r2451628504211236743. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [sweep 2026-12-15 evening] 2026-12-15 (about 3:33 PM PT): San Mateo County Agriculture/Weights & Measures replied that the December 4 request had been forwarded for response, that the original email had not been received so the response was delayed, that the request seeks disclosable public records, and that the Department expects to make them available on or before December 24. No records yet. Status sent -> acknowledged. No reply needed. [tracker 2026-12-24] 2026-12-24: records received by email (4 items). Status acknowledged -> delivered. Monthly summary lines for 2020-2025 duplicate CDPR PUR rows already on the map, mostly without coordinates; the permit-site sections can place them. Not loaded. [intake 2026-12-24] Loaded via PR #335 (5c1103c): 6,668 existing unmapped 2020-2025 PUR rows placed at permit-site section centroids and 959 deduplicated 2026 monthly lines loaded; CELLS_KEY v27. Status delivered -> ingested. [sweep 2026-12-25 morning] Thank-you for the December 24 email release drafted as an unsent in-thread Gmail draft, not sent. Held for December 26 with the other thank-yous. Copy: records-requests/outbox/2026-12-25-morning/01-san-mateo-ag-sites-thank-you.txt. Status stays ingested. [sent 2026-12-25] Thank-you sent 2026-12-25 (about 9:55 AM PT); confirmed in the Sent folder. Status unchanged. [load 2026-12-27] Operator names loaded from the privacy-scrubbed roster: 440 operator IDs named, 31,663 of 33,160 mapped applications now show a named operator. Individual operators stay withheld. Status stays ingested. [data 2026-12-28] 258 more 2026 monthly lines on four permits with several sections loaded unmapped countywide, amounts blank. 8 exact repeats left out. [march 2026-12-29 2 PM] Source clarification question sent by email from spraymapca on 2026-12-29 (2:26 PM PT): Repeated lines and missing site, quantity and unit columns in non-production agriculture monthly summary reports. Gmail message 1a2c3e9ec23bdd26, thread 1a243422b8234de0. Status stays ingested."
     },
     {
       "id": "san-mateo-pw-roadside",
@@ -4015,7 +4015,7 @@
       "received": "2026-12-29",
       "outcome": "Loaded 2026-12-29: 19 January and February 2026 parks monthly use rows (173.64 lb AI) into public.applications as cpra-redding-parks, unmapped because no site is given (data/incoming/2026-12/merced-redding-2026-12-29/). 420 2020-2025 lines for permit 4500005 match CDPR PUR line for line and 76 March-November 2026 lines match the earlier cpra-redding-reu load. 114 PCA recommendations are kept as planned use. 26 of 506 spray-log pages were transcribed in a pilot; the rest remain a transcription backlog.",
       "effect": "19 new 2026 countywide rows (173.64 lb AI), unmapped; spray-log transcription backlog remains open (480 pages)",
-      "notes": "[cities-wave-2 2026-12-18] New CPRA request drafted, not sent. Official channel: JustFOIA portal. The City of Redding Public Records page (https://www.cityofredding.gov/government/transparency/public_records.php) says the City uses JustFOIA to submit Public Records requests and links \"Make a Public Records Request\" to https://cityofredding.justfoia.com/publicportal/home/newrequest. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-ca-cities-wave-2/22-city-of-redding-pca-portal.txt. No earlier request to the City of Redding for municipal parks, public works, streets or drainage was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope note: this request covers the City's parks, public works, streets and drainage records and is separate from reu-row-herbicide, which covered only Redding Electric Utility. Consolidated request covering parks, public works, street/roadside, and water/drainage pesticide and herbicide use. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Shasta County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 18, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-18-ca-cities-wave-2/README.md. [portal 2026-12-23] Submitted 2026-12-23 via official portal (JustFOIA portal), ref PRR-2026-802; requester details given. The form required acknowledging terms that confirm the City 10-day CPRA response timeline. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: Agency marked the request complete and made response documentation available on its portal. Status sent -> delivered. [data 2026-12-29] 19 January-February 2026 monthly lines loaded to public.applications. 114 PCA recommendations in staging.planned_use, the IPM statement in staging.ipm_policies and data/reference/ipm_alternatives.md, and 214 pilot spray-log rows in staging.spray_log_detail as location detail outside totals. 480 spray-log pages (280 handwritten forms, 198 typed emails, 2 typed spreadsheet pages) are still untranscribed. Status delivered -> ingested."
+      "notes": "[cities-wave-2 2026-12-18] New CPRA request drafted, not sent. Official channel: JustFOIA portal. The City of Redding Public Records page (https://www.cityofredding.gov/government/transparency/public_records.php) says the City uses JustFOIA to submit Public Records requests and links \"Make a Public Records Request\" to https://cityofredding.justfoia.com/publicportal/home/newrequest. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-ca-cities-wave-2/22-city-of-redding-pca-portal.txt. No earlier request to the City of Redding for municipal parks, public works, streets or drainage was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope note: this request covers the City's parks, public works, streets and drainage records and is separate from reu-row-herbicide, which covered only Redding Electric Utility. Consolidated request covering parks, public works, street/roadside, and water/drainage pesticide and herbicide use. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Shasta County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 18, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-18-ca-cities-wave-2/README.md. [portal 2026-12-23] Submitted 2026-12-23 via official portal (JustFOIA portal), ref PRR-2026-802; requester details given. The form required acknowledging terms that confirm the City 10-day CPRA response timeline. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: Agency marked the request complete and made response documentation available on its portal. Status sent -> delivered. [data 2026-12-29] 19 January-February 2026 monthly lines loaded to public.applications. 114 PCA recommendations in staging.planned_use, the IPM statement in staging.ipm_policies and data/reference/ipm_alternatives.md, and 214 pilot spray-log rows in staging.spray_log_detail as location detail outside totals. 480 spray-log pages (280 handwritten forms, 198 typed emails, 2 typed spreadsheet pages) are still untranscribed. Status delivered -> ingested. [march 2026-12-29 2 PM] Source clarification question sent by email from spraymapca on 2026-12-29 (2:27 PM PT): August 2022 duplicate Ranger Pro and Merit 2F reports. Gmail message 1a2c3ea06af8ad19, thread 1a2c2979c21eea40. Status stays ingested."
     },
     {
       "id": "city-of-san-mateo-pca",
@@ -4057,7 +4057,7 @@
       "received": "2026-12-29",
       "outcome": "Reviewed 2026-12-29: 302 completed pesticide work orders (2020-2026) with no product quantities are kept as work-order records (data/incoming/2026-12/merced-redding-2026-12-29/). The Allied Weed Control file is a 2026-2028 services agreement with 179 contract-scope locations and 62 fee lines. The 2023 IPM policy is summarized. No monthly use reports or PCA recommendations were in the release.",
       "effect": "No application rows. 302 completed pesticide work orders kept outside totals; 179 contract-scope locations as planned use; 65 reference cost figures; IPM policy summary. No change to application totals",
-      "notes": "[cities-wave-2 2026-12-18] New CPRA request drafted and sent by email. Official channel: email to City Clerk's Office. The City of Merced Public Records Request page (https://www.cityofmerced.gov/government/public-records-request) says to direct all records requests to the City Clerk's Office by mail, fax, e-mail, telephone, or in person, and lists the City Clerk's Office email, alongside the JustFOIA portal. Sent 2026-12-18 (about 11:58 AM PT) by email from the spraymapca inbox (Gmail draft r7206904110511064646). Copy: records-requests/outbox/2026-12-18-ca-cities-wave-2/25-city-of-merced-pca.txt. No earlier request to this City was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Consolidated request covering parks, public works, street/roadside, and water/drainage pesticide and herbicide use. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Merced County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 18, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-18-ca-cities-wave-2/README.md. [sweep 2026-12-18 late] 2026-12-18 (about 2:04 PM PT): confirmation PRR-2026-1043. Status sent -> acknowledged. [sweep 2026-12-29] 2026-12-29: Agency marked the request complete and made response documentation available on its portal. Status acknowledged -> delivered. [data 2026-12-29] 302 completed work orders in staging.city_work_orders (103 AS400 street-tree, 14 AS400 park, 185 Tyler), with citywide location only. 179 contract-scope locations in staging.planned_use, 65 cost figures in staging.contract_costs and data/reference/contract_costs.json, and the IPM policy in staging.ipm_policies and data/reference/ipm_alternatives.md. Status stays delivered."
+      "notes": "[cities-wave-2 2026-12-18] New CPRA request drafted and sent by email. Official channel: email to City Clerk's Office. The City of Merced Public Records Request page (https://www.cityofmerced.gov/government/public-records-request) says to direct all records requests to the City Clerk's Office by mail, fax, e-mail, telephone, or in person, and lists the City Clerk's Office email, alongside the JustFOIA portal. Sent 2026-12-18 (about 11:58 AM PT) by email from the spraymapca inbox (Gmail draft r7206904110511064646). Copy: records-requests/outbox/2026-12-18-ca-cities-wave-2/25-city-of-merced-pca.txt. No earlier request to this City was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Consolidated request covering parks, public works, street/roadside, and water/drainage pesticide and herbicide use. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Merced County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the City must retain them and in any case December 18, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15): public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (FAC 12003; 3 CCR 6556) and kept one year (FAC 12004). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-18-ca-cities-wave-2/README.md. [sweep 2026-12-18 late] 2026-12-18 (about 2:04 PM PT): confirmation PRR-2026-1043. Status sent -> acknowledged. [sweep 2026-12-29] 2026-12-29: Agency marked the request complete and made response documentation available on its portal. Status acknowledged -> delivered. [data 2026-12-29] 302 completed work orders in staging.city_work_orders (103 AS400 street-tree, 14 AS400 park, 185 Tyler), with citywide location only. 179 contract-scope locations in staging.planned_use, 65 cost figures in staging.contract_costs and data/reference/contract_costs.json, and the IPM policy in staging.ipm_policies and data/reference/ipm_alternatives.md. Status stays delivered. [march 2026-12-29 2 PM] Source clarification question sent by email from spraymapca on 2026-12-29 (2:27 PM PT): Missing product amounts and monthly use reports in Merced pesticide work orders. Gmail message 1a2c3e9fb58728df, thread 1a2c292cf0c1ce4c. Status stays delivered."
     },
     {
       "id": "ndot-roadside",
@@ -7319,7 +7319,7 @@
       "received": "2026-12-29",
       "outcome": "Loaded 2026-12-29: 30 January-September 2026 Parks monthly use rows (770.54 lb AI) into public.applications as cpra-moreno-valley-parks, unmapped because no site is given (data/incoming/2026-12/moreno-valley-2026-12-29/). 131 2020-2025 Parks lines for permit 3318090 match CDPR PUR. 190 Greentech Landscape countywide lines are kept as contractor reference. 33 January-September 2026 Mariposa Landscapes use-log rows (345.51 lb AI) are in public.applications as cpra-moreno-valley-mariposa, unmapped, to be replaced when 2026 CDPR PUR arrives; the 99 Mariposa lines for 2023-2025 stay reference.",
       "effect": "30 new 2026 Parks countywide rows (770.54 lb AI) and 33 new 2026 Mariposa Landscapes rows (345.51 lb AI), unmapped; 49 contract-scope entries, 13 cost figures and 3 policy summaries outside totals; transcription backlog remains open (887 Parks application records)",
-      "notes": "[nationwide-wave-3 2026-12-18] New CA public records request drafted, not sent. Official channel: Email (cityclerk@moval.org), verified on https://www.moval.org/departments/city-clerk/public-records.html. Unsent Gmail draft saved (Gmail draft ID r-5944973058111261427). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/005-ca-city-of-moreno-valley-herbicide.txt. Law cited: California Public Records Act (Cal. Gov. Code § 7920.000 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street/drainage pesticide and herbicide application logs, IPM policy, contracts and PCA recommendations, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency confirmed receipt. Status sent -> acknowledged. 2026-12-21 Laserfiche portal confirmation; 10-day CPRA determination window. [tracker 2026-12-29] midday sweep 2026-12-29: City completed request PRA1221-162 and linked responsive documents on its Laserfiche portal; linked documents not yet retrieved. Status acknowledged -> delivered. [data 2026-12-29] All released portal files were reviewed. 30 Parks 2026 lines loaded to public.applications. Greentech and Mariposa contractor lines are in staging.contractor_use, 49 contract-scope entries in staging.planned_use, 13 cost figures in staging.contract_costs and data/reference/contract_costs.json, and 3 policy summaries in staging.ipm_policies and data/reference/ipm_alternatives.md. 887 handwritten Parks application records are untranscribed. Status delivered -> ingested. [data 2026-12-29] The 33 2026 Mariposa Landscapes lines were loaded to public.applications and their staging.contractor_use records linked to them."
+      "notes": "[nationwide-wave-3 2026-12-18] New CA public records request drafted, not sent. Official channel: Email (cityclerk@moval.org), verified on https://www.moval.org/departments/city-clerk/public-records.html. Unsent Gmail draft saved (Gmail draft ID r-5944973058111261427). Copy: records-requests/outbox/2026-12-18-nationwide-wave-3/005-ca-city-of-moreno-valley-herbicide.txt. Law cited: California Public Records Act (Cal. Gov. Code § 7920.000 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Parks, public works, street/drainage pesticide and herbicide application logs, IPM policy, contracts and PCA recommendations, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 8:45 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency confirmed receipt. Status sent -> acknowledged. 2026-12-21 Laserfiche portal confirmation; 10-day CPRA determination window. [tracker 2026-12-29] midday sweep 2026-12-29: City completed request PRA1221-162 and linked responsive documents on its Laserfiche portal; linked documents not yet retrieved. Status acknowledged -> delivered. [data 2026-12-29] All released portal files were reviewed. 30 Parks 2026 lines loaded to public.applications. Greentech and Mariposa contractor lines are in staging.contractor_use, 49 contract-scope entries in staging.planned_use, 13 cost figures in staging.contract_costs and data/reference/contract_costs.json, and 3 policy summaries in staging.ipm_policies and data/reference/ipm_alternatives.md. 887 handwritten Parks application records are untranscribed. Status delivered -> ingested. [data 2026-12-29] The 33 2026 Mariposa Landscapes lines were loaded to public.applications and their staging.contractor_use records linked to them. [march 2026-12-29 2 PM] Source clarification question sent by email from spraymapca on 2026-12-29 (2:27 PM PT): Moreno Valley Greentech report scope and Fusilade, July and Cheetah Pro discrepancies. Gmail message 1a2c3ea1ecf296fe, thread 1a28c2eacffcc403. Status stays ingested."
     },
     {
       "id": "ca-city-of-rancho-cucamonga-herbicide",
@@ -11421,7 +11421,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-7 2026-12-19] New KS public records request drafted, not sent. Unsent Gmail draft ID: r-8832695860837002608 (Label_2 / Records Requests). Official channel: Email (cclerk@topeka.org), verified on https://s3.amazonaws.com/cot-wp-uploads/wp-content/uploads/cityclerk/KORARequestForm.pdf. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/002-ks-topeka-city-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:16 AM PT): City of Topeka said it received the request, forwarded it to the proper departments, and will respond within three business days. Status sent -> acknowledged. [sweep 2026-12-22 catch-up] 2026-12-21 (about 11:04 AM PT): the City asked for name and address before processing. Contact-info decision pending; not answered. Status acknowledged -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged."
+      "notes": "[nationwide-wave-7 2026-12-19] New KS public records request drafted, not sent. Unsent Gmail draft ID: r-8832695860837002608 (Label_2 / Records Requests). Official channel: Email (cclerk@topeka.org), verified on https://s3.amazonaws.com/cot-wp-uploads/wp-content/uploads/cityclerk/KORARequestForm.pdf. Copy: records-requests/outbox/2026-12-19-nationwide-wave-7/002-ks-topeka-city-herbicide.txt. Law cited: Kansas Open Records Act (KORA, K.S.A. 45-215 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 8:52-8:54 AM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-21 morning] 2026-12-21 (about 7:16 AM PT): City of Topeka said it received the request, forwarded it to the proper departments, and will respond within three business days. Status sent -> acknowledged. [sweep 2026-12-22 catch-up] 2026-12-21 (about 11:04 AM PT): the City asked for name and address before processing. Contact-info decision pending; not answered. Status acknowledged -> awaiting_us. [tracker 2026-12-22] 2026-12-22: requester details given. Status awaiting_us -> acknowledged. [march 2026-12-29 2 PM] fee_deferred: City sent some readily available records and estimated 250 to 400 hours at $25 per hour for additional records. No payment agreed. Status unchanged."
     },
     {
       "id": "ks-emporia-city-herbicide",
@@ -18323,7 +18323,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Portal-ready copy prepared, not submitted. Official channel: Online form (ODEQ Central Records Request Form). The ODEQ Central Records page (https://oklahoma.gov/deq/about/asd/records.html) links the Central Records Request Form and lists in-person and phone options; no generic records email was found. The form fields are first name, last name, phone, email, subject, request text and attachments, with no captcha or account. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/09-ok-deq-aquatic-pesticide-permits-portal.txt. Law cited: Oklahoma Open Records Act (51 O.S. § 24A.1 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: OPDES pesticide general permit notices of intent, annual reports, treatment records and inspection records for aquatic and mosquito pesticide applications, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24] Submitted through the ODEQ Central Records Request Form on 2026-12-24. No reference number was given, and no confirmation email was found. Status drafted -> sent. [intake 2026-12-28] 2026-12-28 7:10 AM PT: Oklahoma DEQ searches OPDES records by facility name or permit/facility number and asks for this information. Status sent -> awaiting_us. [cleanup 2026-12-29] Unsent reply draft r1545892710956486913 registered for review (Label_2 / Records Requests). Not sent. [sweep 2026-12-29] 2026-12-28: Agency asked for a facility name or permit number to search OPDES records. Status stays awaiting_us. [reconcile 2026-12-29] Reply sent from spraymapca on 2026-12-29 (8:37-8:38 AM PT), confirmed in the Sent folder: reply asking for all OPDES pesticide records without a facility name. Gmail message 1a2c2a9baab695b6. Earlier unsent reply draft r1545892710956486913 is still in Drafts and is listed in records-requests/outbox/2026-12-29-cleanup/README.md; it duplicates this sent reply. Do not send it. Draft left in place. Status stays awaiting_us. [tracker 2026-12-29] midday sweep 2026-12-29: DEQ said it is not required to create a record or format that does not exist and that the requested list does not exist. Reply sent in the same thread. Clarification asked for copies of existing files in their current form. Status awaiting_us -> acknowledged."
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Portal-ready copy prepared, not submitted. Official channel: Online form (ODEQ Central Records Request Form). The ODEQ Central Records page (https://oklahoma.gov/deq/about/asd/records.html) links the Central Records Request Form and lists in-person and phone options; no generic records email was found. The form fields are first name, last name, phone, email, subject, request text and attachments, with no captcha or account. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/09-ok-deq-aquatic-pesticide-permits-portal.txt. Law cited: Oklahoma Open Records Act (51 O.S. § 24A.1 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: OPDES pesticide general permit notices of intent, annual reports, treatment records and inspection records for aquatic and mosquito pesticide applications, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-24] Submitted through the ODEQ Central Records Request Form on 2026-12-24. No reference number was given, and no confirmation email was found. Status drafted -> sent. [intake 2026-12-28] 2026-12-28 7:10 AM PT: Oklahoma DEQ searches OPDES records by facility name or permit/facility number and asks for this information. Status sent -> awaiting_us. [cleanup 2026-12-29] Unsent reply draft r1545892710956486913 registered for review (Label_2 / Records Requests). Not sent. [sweep 2026-12-29] 2026-12-28: Agency asked for a facility name or permit number to search OPDES records. Status stays awaiting_us. [reconcile 2026-12-29] Reply sent from spraymapca on 2026-12-29 (8:37-8:38 AM PT), confirmed in the Sent folder: reply asking for all OPDES pesticide records without a facility name. Gmail message 1a2c2a9baab695b6. Earlier unsent reply draft r1545892710956486913 is still in Drafts and is listed in records-requests/outbox/2026-12-29-cleanup/README.md; it duplicates this sent reply. Do not send it. Draft left in place. Status stays awaiting_us. [tracker 2026-12-29] midday sweep 2026-12-29: DEQ said it is not required to create a record or format that does not exist and that the requested list does not exist. Reply sent in the same thread. Clarification asked for copies of existing files in their current form. Status awaiting_us -> acknowledged. [march 2026-12-29 2 PM] DEQ said the pesticide general permit is under the Oklahoma Department of Agriculture, Food, and Forestry and DEQ does not have the requested records. Status unchanged."
     },
     {
       "id": "ok-cherokee-county-herbicide",
@@ -18337,7 +18337,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r6187375887937862484. Official channel: Email (Cherokee County (OK) County Clerk). The Cherokee County Clerk page (https://cherokee.okcounties.org/offices/county-clerk) lists the County Clerk as custodian of records and gives a contact email, which is an individual staff address, so it is written here as [official agency records email]. The county open records request form PDF did not render any text when checked. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/10-ok-cherokee-county-herbicide.txt. Law cited: Oklahoma Open Records Act (51 O.S. § 24A.1 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: County roadsides, rights-of-way, weed control, drainage channels and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent check 2026-12-24] Sent by email from spraymapca on 2026-12-24 about 9:03 AM PT; verified in the Sent folder. Status drafted -> sent."
+      "notes": "[aoi-tn-la-ilr 2026-12-24] New request drafted, not sent. Unsent Gmail draft ID: r6187375887937862484. Official channel: Email (Cherokee County (OK) County Clerk). The Cherokee County Clerk page (https://cherokee.okcounties.org/offices/county-clerk) lists the County Clerk as custodian of records and gives a contact email, which is an individual staff address, so it is written here as [official agency records email]. The county open records request form PDF did not render any text when checked. Copy: records-requests/outbox/2026-12-24-aoi-tn-la-ilr/10-ok-cherokee-county-herbicide.txt. Law cited: Oklahoma Open Records Act (51 O.S. § 24A.1 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. Scope: County roadsides, rights-of-way, weed control, drainage channels and county facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent check 2026-12-24] Sent by email from spraymapca on 2026-12-24 about 9:03 AM PT; verified in the Sent folder. Status drafted -> sent. [march 2026-12-29 2 PM] Reply sent by email from spraymapca on 2026-12-29 (2:26 PM PT): asked the Clerk to forward the request to the County Commissioners Districts or provide their office contacts. Gmail message 1a2c3e9c89d8e563, thread 1a2a90125ad1f238. Status stays sent."
     },
     {
       "id": "ok-adair-county-herbicide",
@@ -18925,7 +18925,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[march 2026-12-24 late morning] New request sent by email from spraymapca on 2026-12-24. Recipient verified on https://www.oglecountyil.gov/county/transparency/freedom_of_information_act_(foia).php. One request covering roads, parks, water and public golf courses. Requester details given only where the agency asked for them. [tracker 2026-12-29] midday sweep 2026-12-29: County Clerk said it does not hold the documents and suggested the Highway Department; asked whether the Clerk can forward the request. Status sent -> acknowledged."
+      "notes": "[march 2026-12-24 late morning] New request sent by email from spraymapca on 2026-12-24. Recipient verified on https://www.oglecountyil.gov/county/transparency/freedom_of_information_act_(foia).php. One request covering roads, parks, water and public golf courses. Requester details given only where the agency asked for them. [tracker 2026-12-29] midday sweep 2026-12-29: County Clerk said it does not hold the documents and suggested the Highway Department; asked whether the Clerk can forward the request. Status sent -> acknowledged. [march 2026-12-29 2 PM] Ogle County Clerk directed the request to the Highway Department. Status unchanged."
     },
     {
       "id": "il-stark-county-il-herbicide-2026-12-24",
@@ -22719,7 +22719,7 @@
       "received": "2026-12-29",
       "outcome": "Staged 2026-12-29 as source 185: 22 contractor spray-log rows (4 brush, 18 ditch), unmapped. Season product totals are stored once. Source 180, the 2026 annual summary of the same work, is backed up and marked superseded by source 185. Logs give TerraVue as 117.03 pounds and MSM60 as 85.2 oz, which answers the earlier gallon-unit question. Iowa page unchanged.",
       "effect": "22 Hancock County contractor spray-log rows staged unmapped",
-      "notes": "[area-gaps 2026-12-28] New request drafted, not sent. Unsent Gmail draft saved (Gmail draft ID r-2477925538523478921; Label_2 / Records Requests). Address or portal verified on the agency's own website. Copy: records-requests/outbox/2026-12-28-area-gaps/33-ia-hancock-county-roadside-herbicide.txt. Scope: herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and any GIS of treated areas, January 1, 2020 to present. Electronic copies preferred; fee notice requested before charges exceed $25. No earlier request to this agency was found in this tracker or the spraymapca mailbox. [march 2026-12-28 evening] Sent by email from spraymapca on 2026-12-28 (6:31 PM PT); Gmail message 1a2bfa3a5ea4b619, draft r-2477925538523478921. Requester details given. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: Released annual weed control report; agency said a contractor does roadside spraying and it keeps no spray logs. Status sent -> delivered. [reconcile 2026-12-29] Reply sent from spraymapca on 2026-12-29 (8:37-8:38 AM PT), confirmed in the Sent folder: thank-you for the weed control report. Gmail message 1a2c2aa6c796ef7d. Status stays delivered. [ingest 2026-12-29] Loaded in data/incoming/2026-12/hancock-ia/ as ia_hancock_county_weed_commissioner_annual_2026 (source 180). State page unchanged because the row is unmapped. Status delivered -> ingested. [march 2026-12-29 late morning, part 2] Clarification question sent by email from spraymapca on 2026-12-29 (10:43 AM PT): TerraVue and MSM 60 listed in gallons in the 2026 Weed Commissioner's Report. Gmail message 1a2c31d129d6d09d, thread 1a2bf59159c0af64. Status stays ingested. [tracker 2026-12-29] midday sweep 2026-12-29: County Engineer emailed two contractor spray logs, for road brush control and ditch spraying. Asked what the 12% tank-mix figure for MSM60 in the brush log means. Status ingested -> delivered. [ingest 2026-12-29] Loaded contractor brush and ditch spray logs as ia_hancock_county_contractor_spray_logs_2026 (source 185). Status delivered -> ingested. [review 2026-12-29] Season totals moved off the log rows. Source 180 backed up in staging._undo_hancock_source180_20261229 and marked superseded by source 185. Units corrected from the logs. Premier 90 annual 106.70 gallons equals 7.1 gallons plus 99.6 quarts added as if both were gallons; not previously asked."
+      "notes": "[area-gaps 2026-12-28] New request drafted, not sent. Unsent Gmail draft saved (Gmail draft ID r-2477925538523478921; Label_2 / Records Requests). Address or portal verified on the agency's own website. Copy: records-requests/outbox/2026-12-28-area-gaps/33-ia-hancock-county-roadside-herbicide.txt. Scope: herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and any GIS of treated areas, January 1, 2020 to present. Electronic copies preferred; fee notice requested before charges exceed $25. No earlier request to this agency was found in this tracker or the spraymapca mailbox. [march 2026-12-28 evening] Sent by email from spraymapca on 2026-12-28 (6:31 PM PT); Gmail message 1a2bfa3a5ea4b619, draft r-2477925538523478921. Requester details given. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: Released annual weed control report; agency said a contractor does roadside spraying and it keeps no spray logs. Status sent -> delivered. [reconcile 2026-12-29] Reply sent from spraymapca on 2026-12-29 (8:37-8:38 AM PT), confirmed in the Sent folder: thank-you for the weed control report. Gmail message 1a2c2aa6c796ef7d. Status stays delivered. [ingest 2026-12-29] Loaded in data/incoming/2026-12/hancock-ia/ as ia_hancock_county_weed_commissioner_annual_2026 (source 180). State page unchanged because the row is unmapped. Status delivered -> ingested. [march 2026-12-29 late morning, part 2] Clarification question sent by email from spraymapca on 2026-12-29 (10:43 AM PT): TerraVue and MSM 60 listed in gallons in the 2026 Weed Commissioner's Report. Gmail message 1a2c31d129d6d09d, thread 1a2bf59159c0af64. Status stays ingested. [tracker 2026-12-29] midday sweep 2026-12-29: County Engineer emailed two contractor spray logs, for road brush control and ditch spraying. Asked what the 12% tank-mix figure for MSM60 in the brush log means. Status ingested -> delivered. [ingest 2026-12-29] Loaded contractor brush and ditch spray logs as ia_hancock_county_contractor_spray_logs_2026 (source 185). Status delivered -> ingested. [review 2026-12-29] Season totals moved off the log rows. Source 180 backed up in staging._undo_hancock_source180_20261229 and marked superseded by source 185. Units corrected from the logs. Premier 90 annual 106.70 gallons equals 7.1 gallons plus 99.6 quarts added as if both were gallons; not previously asked. [march 2026-12-29 2 PM] Source clarification question sent by email from spraymapca on 2026-12-29 (2:27 PM PT): Premier 90 annual total of 106.70 gallons appears to add quarts as gallons. Gmail message 1a2c3ea14fa4894a, thread 1a2bf59159c0af64. Status stays ingested."
     },
     {
       "id": "ia-winnebago-county-roadside-herbicide",
@@ -22733,7 +22733,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps 2026-12-28] New request drafted, not sent. Unsent Gmail draft saved (Gmail draft ID r-6197637088837009822; Label_2 / Records Requests). Address or portal verified on the agency's own website. Copy: records-requests/outbox/2026-12-28-area-gaps/34-ia-winnebago-county-roadside-herbicide.txt. Scope: herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and any GIS of treated areas, January 1, 2020 to present. Electronic copies preferred; fee notice requested before charges exceed $25. No earlier request to this agency was found in this tracker or the spraymapca mailbox. [march 2026-12-28 evening] Sent by email from spraymapca on 2026-12-28 (6:31 PM PT); Gmail message 1a2bfa39cf0f5501, draft r-6197637088837009822. Requester details given. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: closed-no-records: Road Department said no such records exist. Status sent -> refused. [tracker 2026-12-29] midday sweep 2026-12-29: Asked the Road Department to forward the request to other county departments that may hold records. Status stays refused."
+      "notes": "[area-gaps 2026-12-28] New request drafted, not sent. Unsent Gmail draft saved (Gmail draft ID r-6197637088837009822; Label_2 / Records Requests). Address or portal verified on the agency's own website. Copy: records-requests/outbox/2026-12-28-area-gaps/34-ia-winnebago-county-roadside-herbicide.txt. Scope: herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and any GIS of treated areas, January 1, 2020 to present. Electronic copies preferred; fee notice requested before charges exceed $25. No earlier request to this agency was found in this tracker or the spraymapca mailbox. [march 2026-12-28 evening] Sent by email from spraymapca on 2026-12-28 (6:31 PM PT); Gmail message 1a2bfa39cf0f5501, draft r-6197637088837009822. Requester details given. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: closed-no-records: Road Department said no such records exist. Status sent -> refused. [tracker 2026-12-29] midday sweep 2026-12-29: Asked the Road Department to forward the request to other county departments that may hold records. Status stays refused. [march 2026-12-29 2 PM] Reply sent by email from spraymapca on 2026-12-29 (2:26 PM PT): restated the requested records after the agency asked what the request was. Gmail message 1a2c3e9c1c73d701, thread 1a2bf591bda7547e. Status stays refused."
     },
     {
       "id": "ny-nysdoh-pesticide-herbicide-foil",
@@ -24063,7 +24063,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[catch-up 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:54 PM PT); Gmail message 1a2bfb82a0dd7a10. Address source: https://www.txcourts.gov/media/1460591/2025-county-clerk-offices.pdf. One row added. Status -> sent. [tracker 2026-12-29] midday sweep 2026-12-29: County Clerk said it could not find records associated with the request; asked about other county departments. Status sent -> acknowledged."
+      "notes": "[catch-up 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:54 PM PT); Gmail message 1a2bfb82a0dd7a10. Address source: https://www.txcourts.gov/media/1460591/2025-county-clerk-offices.pdf. One row added. Status -> sent. [tracker 2026-12-29] midday sweep 2026-12-29: County Clerk said it could not find records associated with the request; asked about other county departments. Status sent -> acknowledged. [march 2026-12-29 2 PM] Cooke County Clerk referred the request to the Texas A&M AgriLife Extension office. Status unchanged."
     },
     {
       "id": "ks-jewell-county-weed-herbicide",
@@ -25305,11 +25305,11 @@
       "channel": "Email",
       "ref": null,
       "sent": "2026-12-29",
-      "status": "awaiting_us",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r-4359603768659426985). Copy: records-requests/outbox/2026-12-29-pge/29-ca-san-luis-obispo-ag-pesticide-use-roster.txt. Omitted or limited to avoid overlap: roster obtained or still pending from an earlier request. Earlier tracker rows: san-luis-obispo. California request; send before January 1, 2027. [march 2026-12-29 late morning] Sent by email from spraymapca on 2026-12-29 (10:25 AM PT); Gmail message 1a2c30d1d13e777d, thread 1a2bffd6daa56d63, draft r-4359603768659426985. Status drafted -> sent. [tracker 2026-12-29] midday sweep 2026-12-29: Agricultural Commissioner asked that the request be submitted on its department form. Status sent -> awaiting_us."
+      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r-4359603768659426985). Copy: records-requests/outbox/2026-12-29-pge/29-ca-san-luis-obispo-ag-pesticide-use-roster.txt. Omitted or limited to avoid overlap: roster obtained or still pending from an earlier request. Earlier tracker rows: san-luis-obispo. California request; send before January 1, 2027. [march 2026-12-29 late morning] Sent by email from spraymapca on 2026-12-29 (10:25 AM PT); Gmail message 1a2c30d1d13e777d, thread 1a2bffd6daa56d63, draft r-4359603768659426985. Status drafted -> sent. [tracker 2026-12-29] midday sweep 2026-12-29: Agricultural Commissioner asked that the request be submitted on its department form. Status sent -> awaiting_us. [march 2026-12-29 2 PM] Source clarification question sent by email from spraymapca on 2026-12-29 (2:26 PM PT): San Luis Obispo County Agricultural Commissioner: completed Request for Public Information form, attached. Gmail message 1a2c3e9e124d0e45, thread 1a2bffd6daa56d63. Status awaiting_us -> sent."
     },
     {
       "id": "ca-san-mateo-ag-pesticide-use-roster",
@@ -25990,12 +25990,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r2182967958965866977, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/01-ca-sf-bay-rwqcb-r2-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r2182967958965866977, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/01-ca-sf-bay-rwqcb-r2-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e669739bc90, thread 1a2c31240bbe4891, draft r2182967958965866977. Status drafted -> sent."
     },
     {
       "id": "ca-los-angeles-rwqcb-r4-water-testing",
@@ -26004,12 +26004,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-2425597956114166183, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/02-ca-los-angeles-rwqcb-r4-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-2425597956114166183, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/02-ca-los-angeles-rwqcb-r4-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e67370c4e57, thread 1a2c312479f7a22c, draft r-2425597956114166183. Status drafted -> sent. [march 2026-12-29 2 PM] Agency confirmed receipt of the electronic submission. Status sent -> acknowledged."
     },
     {
       "id": "ca-colorado-river-rwqcb-r7-water-testing",
@@ -26018,12 +26018,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r8267178279916002712, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/03-ca-colorado-river-rwqcb-r7-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r8267178279916002712, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/03-ca-colorado-river-rwqcb-r7-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e67b4d9e3ea, thread 1a2c3124c62a2b90, draft r8267178279916002712. Status drafted -> sent."
     },
     {
       "id": "ca-santa-ana-rwqcb-r8-water-testing",
@@ -26032,12 +26032,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r3137840760033939597, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/04-ca-santa-ana-rwqcb-r8-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r3137840760033939597, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/04-ca-santa-ana-rwqcb-r8-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e682ad0aa30, thread 1a2c312535ec5fbf, draft r3137840760033939597. Status drafted -> sent. [march 2026-12-29 2 PM] Agency confirmed it received the file review request. Status sent -> acknowledged."
     },
     {
       "id": "ca-san-diego-rwqcb-r9-water-testing",
@@ -26046,12 +26046,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-799257861479481338, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/05-ca-san-diego-rwqcb-r9-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-799257861479481338, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/05-ca-san-diego-rwqcb-r9-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e6895f230f5, thread 1a2c3125801d582e, draft r-799257861479481338. Status drafted -> sent. [march 2026-12-29 2 PM] Agency confirmed receipt of the records request. Status sent -> acknowledged."
     },
     {
       "id": "ca-dwr-state-water-project-water-testing",
@@ -26060,12 +26060,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r5941974802903556324, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/06-ca-dwr-state-water-project-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r5941974802903556324, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/06-ca-dwr-state-water-project-water-testing.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e69012c0d1b, thread 1a2c3125e52b191c, draft r5941974802903556324. Status drafted -> sent."
     },
     {
       "id": "ca-ebmud-water-testing",
@@ -26102,12 +26102,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-4505275237577689464, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/09-mi-great-lakes-water-authority-water-testing.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-4505275237577689464, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/09-mi-great-lakes-water-authority-water-testing.txt. No earlier request to this agency was found in the tracker. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e698fb525fe, thread 1a2c31264a84ba94, draft r-4505275237577689464. Status drafted -> sent."
     },
     {
       "id": "or-eweb-water-testing",
@@ -26116,12 +26116,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r8213366891784338136, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/10-or-eweb-water-testing.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r8213366891784338136, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/10-or-eweb-water-testing.txt. No earlier request to this agency was found in the tracker. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e6a2d52ad05, thread 1a2c3126b9390563, draft r8213366891784338136. Status drafted -> sent."
     },
     {
       "id": "or-clean-water-services-water-testing",
@@ -26144,12 +26144,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-2085389869213420981, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/12-nc-deq-water-testing.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-2085389869213420981, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/12-nc-deq-water-testing.txt. No earlier request to this agency was found in the tracker. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e6a879dc3b9, thread 1a2c312700d63d23, draft r-2085389869213420981. Status drafted -> sent."
     },
     {
       "id": "ne-dwee-water-testing",
@@ -26186,12 +26186,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r2992508172342442628, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/15-mn-coon-creek-watershed-district-water-testing.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r2992508172342442628, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/15-mn-coon-creek-watershed-district-water-testing.txt. No earlier request to this agency was found in the tracker. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e6b770c30d6, thread 1a2c31276c53524b, draft r2992508172342442628. Status drafted -> sent."
     },
     {
       "id": "mn-prior-lake-spring-lake-watershed-district-water-testing",
@@ -26200,12 +26200,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r4768788502630002261, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/16-mn-prior-lake-spring-lake-watershed-district-water-testing.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r4768788502630002261, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/16-mn-prior-lake-spring-lake-watershed-district-water-testing.txt. No earlier request to this agency was found in the tracker. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e6c5eab94db, thread 1a2c3127daa1585d, draft r4768788502630002261. Status drafted -> sent."
     },
     {
       "id": "mn-comfort-lake-forest-lake-watershed-district-water-testing",
@@ -26214,12 +26214,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-3411098803496921480, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/17-mn-comfort-lake-forest-lake-watershed-district-water-testing.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r-3411098803496921480, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/17-mn-comfort-lake-forest-lake-watershed-district-water-testing.txt. No earlier request to this agency was found in the tracker. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e6cd0a7306e, thread 1a2c31283bb3622e, draft r-3411098803496921480. Status drafted -> sent."
     },
     {
       "id": "mn-three-rivers-park-district-water-testing",
@@ -26228,12 +26228,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r7134668005798434935, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/18-mn-three-rivers-park-district-water-testing.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r7134668005798434935, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/18-mn-three-rivers-park-district-water-testing.txt. No earlier request to this agency was found in the tracker. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e6d2d4fd372, thread 1a2c3128929727a5, draft r7134668005798434935. Status drafted -> sent."
     },
     {
       "id": "mn-riley-purgatory-bluff-creek-watershed-district-water-testing",
@@ -26242,12 +26242,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r6220077815286362835, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/19-mn-riley-purgatory-bluff-creek-watershed-district-water-testing.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Unsent Gmail draft r6220077815286362835, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-water-tests/19-mn-riley-purgatory-bluff-creek-watershed-district-water-testing.txt. No earlier request to this agency was found in the tracker. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:23 PM PT); Gmail message 1a2c3e6db086cbf7, thread 1a2c3128ed4dd566, draft r6220077815286362835. Status drafted -> sent."
     },
     {
       "id": "mn-brown-county-highway-herbicide",
@@ -27082,12 +27082,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-2248932649155371284, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/01-ia-grundy-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-2248932649155371284, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/01-ia-grundy-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3ea5f0dfd965, thread 1a2c3a869a0ff2e0, draft r-2248932649155371284. Status drafted -> sent."
     },
     {
       "id": "ia-muscatine-county-engineer-herbicide",
@@ -27096,12 +27096,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-7327086036283584333, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/02-ia-muscatine-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-7327086036283584333, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/02-ia-muscatine-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3ea677193afd, thread 1a2c3a86ed2d7560, draft r-7327086036283584333. Status drafted -> sent."
     },
     {
       "id": "ia-mahaska-county-auditor-herbicide",
@@ -27110,12 +27110,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-8078241951775553495, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/03-ia-mahaska-county-auditor.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-8078241951775553495, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/03-ia-mahaska-county-auditor.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3ea730d67cba, thread 1a2c3a874ef0ecee, draft r-8078241951775553495. Status drafted -> sent."
     },
     {
       "id": "ia-wapello-county-engineer-herbicide",
@@ -27124,12 +27124,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r523965598555729509, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/04-ia-wapello-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r523965598555729509, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/04-ia-wapello-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3ea7b5f71bb7, thread 1a2c3a8cbfbdcb55, draft r523965598555729509. Status drafted -> sent."
     },
     {
       "id": "ia-monona-county-engineer-herbicide",
@@ -27138,12 +27138,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-5828288354308000439, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/05-ia-monona-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-5828288354308000439, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/05-ia-monona-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3ea824b20c1b, thread 1a2c3a8d14d8f2d1, draft r-5828288354308000439. Status drafted -> sent."
     },
     {
       "id": "ia-audubon-county-engineer-herbicide",
@@ -27152,12 +27152,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-1258465813842128573, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/06-ia-audubon-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-1258465813842128573, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/06-ia-audubon-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3ea8a5ac8e57, thread 1a2c3a8d8c720cc7, draft r-1258465813842128573. Status drafted -> sent."
     },
     {
       "id": "ia-appanoose-county-engineer-herbicide",
@@ -27166,12 +27166,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r8393901886008645936, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/07-ia-appanoose-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r8393901886008645936, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/07-ia-appanoose-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3ea9237c1eca, thread 1a2c3a8dfd90450e, draft r8393901886008645936. Status drafted -> sent."
     },
     {
       "id": "ia-taylor-county-engineer-herbicide",
@@ -27180,12 +27180,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-6745392288664595575, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/08-ia-taylor-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-6745392288664595575, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/08-ia-taylor-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3ea9cfd56168, thread 1a2c3a8e6b95eb98, draft r-6745392288664595575. Status drafted -> sent."
     },
     {
       "id": "ia-fayette-county-engineer-herbicide",
@@ -27194,12 +27194,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-3309161808401998619, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/09-ia-fayette-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-3309161808401998619, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/09-ia-fayette-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3eaa58317e74, thread 1a2c3a8ef50822b2, draft r-3309161808401998619. Status drafted -> sent."
     },
     {
       "id": "ia-delaware-county-engineer-herbicide",
@@ -27208,12 +27208,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r4618844194599705010, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/10-ia-delaware-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r4618844194599705010, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/10-ia-delaware-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3eaac52b7710, thread 1a2c3a8f4bd0a44d, draft r4618844194599705010. Status drafted -> sent."
     },
     {
       "id": "ia-cedar-county-engineer-herbicide",
@@ -27222,12 +27222,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r4755642683941257246, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/11-ia-cedar-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r4755642683941257246, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/11-ia-cedar-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3eab78f2fec4, thread 1a2c3a8fc4472933, draft r4755642683941257246. Status drafted -> sent."
     },
     {
       "id": "ia-washington-county-engineer-herbicide",
@@ -27236,12 +27236,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r3844382430293587963, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/12-ia-washington-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r3844382430293587963, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/12-ia-washington-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3eac08fc03d4, thread 1a2c3a9056d94422, draft r3844382430293587963. Status drafted -> sent."
     },
     {
       "id": "ne-burt-county-highway-herbicide",
@@ -27250,12 +27250,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-3044614233875782981, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/13-ne-burt-county-highway.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-3044614233875782981, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/13-ne-burt-county-highway.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3eac9af17b20, thread 1a2c3a90d48fb9f3, draft r-3044614233875782981. Status drafted -> sent."
     },
     {
       "id": "ne-kearney-county-highway-herbicide",
@@ -27264,12 +27264,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-195793191723816298, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/14-ne-kearney-county-highway.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-195793191723816298, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/14-ne-kearney-county-highway.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3ead1b6f0f43, thread 1a2c3a9133961623, draft r-195793191723816298. Status drafted -> sent."
     },
     {
       "id": "ne-nuckolls-county-highway-herbicide",
@@ -27278,12 +27278,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r6509418407811517772, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/15-ne-nuckolls-county-highway.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r6509418407811517772, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/15-ne-nuckolls-county-highway.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:27 PM PT); Gmail message 1a2c3eadaf497684, thread 1a2c3a91a5cea551, draft r6509418407811517772. Status drafted -> sent."
     },
     {
       "id": "ne-harlan-county-highway-herbicide",
@@ -27292,12 +27292,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r6680009550056486033, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/16-ne-harlan-county-highway.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r6680009550056486033, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/16-ne-harlan-county-highway.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:28 PM PT); Gmail message 1a2c3eae381bab2d, thread 1a2c3a923c6b6437, draft r6680009550056486033. Status drafted -> sent."
     },
     {
       "id": "ne-gosper-county-highway-herbicide",
@@ -27306,12 +27306,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-3100383111261225451, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/17-ne-gosper-county-highway.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-3100383111261225451, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/17-ne-gosper-county-highway.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:28 PM PT); Gmail message 1a2c3eaeb88eb299, thread 1a2c3a92ac5e748b, draft r-3100383111261225451. Status drafted -> sent."
     },
     {
       "id": "ne-seward-county-highway-herbicide",
@@ -27320,12 +27320,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r826217245173789801, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/18-ne-seward-county-highway.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r826217245173789801, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/18-ne-seward-county-highway.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:28 PM PT); Gmail message 1a2c3eaf71c083cc, thread 1a2c3a93a15f8ef1, draft r826217245173789801. Status drafted -> sent."
     },
     {
       "id": "oh-columbiana-county-engineer-herbicide",
@@ -27334,12 +27334,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r6912215731066096164, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/19-oh-columbiana-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r6912215731066096164, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/19-oh-columbiana-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:28 PM PT); Gmail message 1a2c3eafefa4dabf, thread 1a2c3a9409d0072b, draft r6912215731066096164. Status drafted -> sent."
     },
     {
       "id": "oh-tuscarawas-county-engineer-herbicide",
@@ -27348,12 +27348,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-8613754637555319835, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/20-oh-tuscarawas-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-8613754637555319835, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/20-oh-tuscarawas-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:28 PM PT); Gmail message 1a2c3eb09e0a09e2, thread 1a2c3a9496ea38b2, draft r-8613754637555319835. Status drafted -> sent."
     },
     {
       "id": "oh-holmes-county-engineer-herbicide",
@@ -27362,12 +27362,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r8613217892476447857, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/21-oh-holmes-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon batch 2] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r8613217892476447857, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon/21-oh-holmes-county-engineer.txt. [march 2026-12-29 2 PM] Sent by email from spraymapca on 2026-12-29 (2:28 PM PT); Gmail message 1a2c3eb13b3f0bb4, thread 1a2c3a95006b93a8, draft r8613217892476447857. Status drafted -> sent."
     },
     {
       "id": "oh-clinton-county-engineer-herbicide",
@@ -27843,7 +27843,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/55-or-benton-county-form.txt. [2026-12-29 afternoon top-up] Converted to an unsent Gmail draft r4654462187372237872, labeled Records Requests, to the County Counsel public records email printed on the county form. The completed county form and an additional sheet are attached to the Gmail draft only. Copy: records-requests/outbox/2026-12-29-afternoon-2/01-or-benton-county-email.txt. The earlier form text is SUPERSEDED: records-requests/outbox/2026-12-29-afternoon/55-or-benton-county-form.txt."
+      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/55-or-benton-county-form.txt. [2026-12-29 afternoon top-up] Converted to an unsent Gmail draft r4654462187372237872, labeled Records Requests, to the County Counsel public records email printed on the county form. The completed county form and an additional sheet are attached to the Gmail draft only. Copy: records-requests/outbox/2026-12-29-afternoon-2/01-or-benton-county-email.txt. The earlier form text is SUPERSEDED: records-requests/outbox/2026-12-29-afternoon/55-or-benton-county-form.txt. [march 2026-12-29 2 PM] Draft r4654462187372237872 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "mi-allegan-county-road-commission-herbicide",
@@ -27871,7 +27871,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r1619421682657432180, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/02-ia-clayton-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r1619421682657432180, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/02-ia-clayton-county-engineer.txt. [march 2026-12-29 2 PM] Draft r1619421682657432180 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "ia-boone-county-engineer-herbicide",
@@ -27885,7 +27885,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r1423163137488207974, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/03-ia-boone-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r1423163137488207974, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/03-ia-boone-county-engineer.txt. [march 2026-12-29 2 PM] Draft r1423163137488207974 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "ia-butler-county-engineer-herbicide",
@@ -27899,7 +27899,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r8682182610687145319, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/04-ia-butler-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r8682182610687145319, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/04-ia-butler-county-engineer.txt. [march 2026-12-29 2 PM] Draft r8682182610687145319 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "ia-jones-county-engineer-herbicide",
@@ -27913,7 +27913,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r365330612884882114, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/05-ia-jones-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r365330612884882114, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/05-ia-jones-county-engineer.txt. [march 2026-12-29 2 PM] Draft r365330612884882114 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "ia-bremer-county-engineer-herbicide",
@@ -27927,7 +27927,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r4776976104206158813, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/06-ia-bremer-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r4776976104206158813, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/06-ia-bremer-county-engineer.txt. [march 2026-12-29 2 PM] Draft r4776976104206158813 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "ia-marshall-county-engineer-herbicide",
@@ -27941,7 +27941,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r-3899167681059752390, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/07-ia-marshall-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r-3899167681059752390, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/07-ia-marshall-county-engineer.txt. [march 2026-12-29 2 PM] Draft r-3899167681059752390 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "ia-jackson-county-engineer-herbicide",
@@ -27955,7 +27955,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r6735574835844954868, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/08-ia-jackson-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r6735574835844954868, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/08-ia-jackson-county-engineer.txt. [march 2026-12-29 2 PM] Draft r6735574835844954868 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "in-wayne-county-highway-herbicide",
@@ -27969,7 +27969,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r-1336730133600051316, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/09-in-wayne-county-highway.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r-1336730133600051316, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/09-in-wayne-county-highway.txt. [march 2026-12-29 2 PM] Draft r-1336730133600051316 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "oh-stark-county-engineer-herbicide",
@@ -27983,7 +27983,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r757772650122836528, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/10-oh-stark-county-engineer.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r757772650122836528, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/10-oh-stark-county-engineer.txt. [march 2026-12-29 2 PM] Draft r757772650122836528 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "ne-middle-republican-nrd-herbicide",
@@ -27997,7 +27997,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r-2838035881935935278, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/11-ne-middle-republican-nrd.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r-2838035881935935278, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/11-ne-middle-republican-nrd.txt. [march 2026-12-29 2 PM] Draft r-2838035881935935278 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "mo-public-service-commission-herbicide",
@@ -28011,7 +28011,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r-220002017736805339, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/12-mo-public-service-commission.txt."
+      "notes": "[2026-12-29 afternoon top-up] New request prepared, not sent. Unsent Gmail draft r-220002017736805339, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-afternoon-2/12-mo-public-service-commission.txt. [march 2026-12-29 2 PM] Draft r-220002017736805339 not sent: the body contains a google.com/url redirect. Status stays drafted."
     },
     {
       "id": "mo-columbia-water-and-light-herbicide",
