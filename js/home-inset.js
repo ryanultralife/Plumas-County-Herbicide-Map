@@ -69,23 +69,58 @@
   function captions() {
     return {
       spray: function (n) {
-        return 'The ' + fmt(n) + ' most-sprayed map sections statewide, by pounds reported.';
+        return 'The ' + fmt(n) + ' most-sprayed map sections in California.';
       },
       waterCa: function (sites, results) {
-        return fmt(sites) + ' California water-test sites, ' + fmt(results) +
-          ' monitoring results. Water tests are monitoring results, not spraying.';
+        return fmt(sites) + ' California water-test sites, ' + fmt(results) + ' results. Not spraying.';
       },
       planned: function (n) {
-        return fmt(n) + ' planned forest herbicide plans from timber notices. Plans, not confirmed spraying.';
+        return fmt(n) + ' forest herbicide plans from timber notices. Not confirmed spraying.';
       },
       caltrans: function (n) {
-        return fmt(n) + ' Caltrans roadside chemical-control crew work orders around San Diego. Work orders, not confirmed spraying.';
+        return fmt(n) + ' Caltrans roadside work orders in San Diego County. Not confirmed spraying.';
       },
       waterUs: function (states, sites) {
-        return fmt(states) + ' states with water-test data, ' + fmt(sites) +
-          ' monitoring sites. Monitoring results, not spraying.';
+        return fmt(sites) + ' water-test sites in ' + fmt(states) + ' states. Not spraying.';
       }
     };
+  }
+
+  function clusterPreviewPoints(points, step) {
+    var groups = {};
+    (points || []).forEach(function (pt) {
+      var lon = +pt[0], lat = +pt[1];
+      if (!isFinite(lat) || !isFinite(lon)) return;
+      var key = step
+        ? (Math.round(lat / step) * step).toFixed(3) + ',' + (Math.round(lon / step) * step).toFixed(3)
+        : lon.toFixed(5) + ',' + lat.toFixed(5);
+      if (!groups[key]) groups[key] = { lat: 0, lon: 0, n: 0, detected: 0 };
+      groups[key].lat += lat;
+      groups[key].lon += lon;
+      groups[key].n += 1;
+      if (+pt[2] > 0) groups[key].detected = 1;
+    });
+    return Object.keys(groups).map(function (key) {
+      var g = groups[key];
+      return { lat: g.lat / g.n, lon: g.lon / g.n, n: g.n, detected: g.detected };
+    });
+  }
+
+  function drawWaterMarkers(group, clusters, renderer) {
+    var L = root.L;
+    clusters.forEach(function (c) {
+      var detected = !!c.detected;
+      var radius = c.n > 1 ? 6 : (detected ? 4.5 : 3.5);
+      L.circleMarker([c.lat, c.lon], {
+        renderer: renderer,
+        radius: radius,
+        color: detected ? '#e65100' : '#1e63c7',
+        weight: 1.8,
+        fillColor: '#fff',
+        fillOpacity: 0.92,
+        interactive: false
+      }).addTo(group);
+    });
   }
 
   function hrefFor(id) {
@@ -165,7 +200,12 @@
   function frame(view, animate) {
     var map = state.map;
     if (!map || !view || !view.bounds) return;
-    var opts = { padding: [22, 22], maxZoom: view.maxZoom || 10, animate: !!animate };
+    var opts = {
+      paddingTopLeft: [28, 40],
+      paddingBottomRight: [28, 28],
+      maxZoom: view.maxZoom || 10,
+      animate: !!animate
+    };
     if (animate && map.flyToBounds) map.flyToBounds(view.bounds, opts);
     else map.fitBounds(view.bounds, opts);
   }
@@ -262,23 +302,14 @@
     var ca = preview && preview.states && preview.states.CA;
     if (!ca || !ca.points || !ca.points.length) return null;
     var group = L.layerGroup();
-    ca.points.forEach(function (pt) {
-      var detected = +pt[2] > 0;
-      L.circleMarker([pt[1], pt[0]], {
-        radius: detected ? 5 : 4,
-        color: detected ? '#e65100' : '#1e63c7',
-        weight: 2,
-        fillColor: '#fff',
-        fillOpacity: 0.9,
-        interactive: false
-      }).addTo(group);
-    });
+    var renderer = L.canvas({ padding: 0.2 });
+    drawWaterMarkers(group, clusterPreviewPoints(ca.points, 0.16), renderer);
     var pts = ca.points.map(function (pt) { return [pt[1], pt[0]]; });
     return {
       id: 'water-ca',
       group: group,
       bounds: boundsOf(pts),
-      maxZoom: 9,
+      maxZoom: 7,
       caption: captions().waterCa(ca.sites || pts.length, ca.results || 0),
       href: hrefFor('water-ca')
     };
@@ -345,22 +376,18 @@
     var states = previewStates(preview);
     if (!states.length) return null;
     var group = L.layerGroup();
+    var renderer = L.canvas({ padding: 0.2 });
     var pts = [];
     var sites = 0;
+    var allPoints = [];
     states.forEach(function (st) {
       sites += st.sites;
       st.points.forEach(function (pt) {
         pts.push([pt[1], pt[0]]);
-        L.circleMarker([pt[1], pt[0]], {
-          radius: 3.5,
-          color: +pt[2] > 0 ? '#e65100' : '#1e63c7',
-          weight: 1.5,
-          fillColor: '#fff',
-          fillOpacity: 0.9,
-          interactive: false
-        }).addTo(group);
+        allPoints.push(pt);
       });
     });
+    drawWaterMarkers(group, clusterPreviewPoints(allPoints, 0.45), renderer);
     return {
       id: 'water-us',
       group: group,
@@ -514,6 +541,7 @@
     sanDiegoRoadside: sanDiegoRoadside,
     previewStates: previewStates,
     featurePoints: featurePoints,
+    clusterPreviewPoints: clusterPreviewPoints,
     PREVIEW_URL: PREVIEW_URL,
     VIEW_ORDER: VIEW_ORDER
   };

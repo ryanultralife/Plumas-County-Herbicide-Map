@@ -49,20 +49,28 @@ test('captions use real counts and keep plans, work orders, and water tests out 
   const us = cap.waterUs(states.length, sites);
 
   assert.match(spray, /3,000 most-sprayed/);
-  assert.match(spray, /pounds reported/);
   assert.match(water, new RegExp(preview.states.CA.sites.toLocaleString('en-US')));
-  assert.match(water, /monitoring results/);
-  assert.match(water, /not spraying/);
-  assert.match(plannedCap, /planned forest herbicide plans/);
-  assert.match(plannedCap, /Plans, not confirmed spraying/);
+  assert.match(water, /results/);
+  assert.match(water, /Not spraying/);
+  assert.doesNotMatch(water, /monitoring results/);
+  assert.match(plannedCap, /forest herbicide plans/);
+  assert.doesNotMatch(plannedCap, /planned forest herbicide plans/);
+  assert.match(plannedCap, /Not confirmed spraying/);
   assert.doesNotMatch(plannedCap, /most-sprayed|pounds reported/);
-  assert.match(calCap, /crew work orders/);
-  assert.match(calCap, /Work orders, not confirmed spraying/);
-  assert.doesNotMatch(calCap, /most-sprayed|pounds reported/);
-  assert.match(us, /states with water-test data/);
-  assert.match(us, /Monitoring results, not spraying/);
+  assert.match(calCap, /work orders/);
+  assert.match(calCap, /San Diego County/);
+  assert.match(calCap, /Not confirmed spraying/);
+  assert.doesNotMatch(calCap, /most-sprayed|pounds reported|locations/);
+  assert.equal(roadside.length, caltrans.features.filter(f => f.properties.county === 'San Diego' && f.properties.activity === 'C21040').length);
+  assert.ok(roadside.every(f => f.properties.county !== 'Imperial'));
+  assert.match(us, /water-test sites in/);
+  assert.match(us, /Not spraying/);
+  assert.doesNotMatch(us, /Monitoring results/);
   assert.ok(roadside.length > 0);
   assert.ok(states.length >= 1);
+  assert.equal(preview.states.CA.sites, 1270);
+  assert.equal(preview.states.CA.results, 75153);
+  assert.equal(sites, 1836);
 });
 
 test('regional framing comes from the view data', () => {
@@ -70,6 +78,10 @@ test('regional framing comes from the view data', () => {
   const caBounds = HomeInset.boundsOf(caPts);
   assert.ok(caBounds[0][0] < caBounds[1][0]);
   assert.ok(caBounds[0][1] < caBounds[1][1]);
+  assert.ok(caBounds[1][0] > 41);
+  const clustered = HomeInset.clusterPreviewPoints(preview.states.CA.points, 0.16);
+  assert.ok(clustered.length < preview.states.CA.points.length);
+  assert.ok(clustered.length > 20);
   const plannedBounds = HomeInset.boundsOf(HomeInset.featurePoints(planned.features));
   assert.ok(plannedBounds);
   const sd = HomeInset.sanDiegoRoadside(caltrans.features);
