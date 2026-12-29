@@ -1,7 +1,7 @@
 {
  "metadata": {
   "label": "Contract, purchase or budget figure only; not evidence of spraying.",
-  "figure_count": 213,
+  "figure_count": 214,
   "basis_note": "Each figure has its own basis and unit. Do not add figures from different bases, and do not add overlapping figures such as a table total and its line items."
  },
  "groups": [
@@ -3155,6 +3155,21 @@
      "unit": "per invoice",
      "scope": "pest_control_service",
      "source": "City of Ukiah PRA #26-261 Hunters Services invoice 399810"
+    },
+    {
+     "cost_id": "rutland-invoice-2026-07-21",
+     "request_id": "vt-rutland-city-herbicide",
+     "agency": "City of Rutland",
+     "state": "VT",
+     "document": "Sedge & Soil LLC invoice",
+     "date_or_term": "2026-07-21",
+     "vendor": "Sedge & Soil LLC",
+     "cost_item": "Herbicide concentrate - 41% glyphosate; 1 unit",
+     "amount_usd": 39.99,
+     "unit": "per invoice",
+     "scope": "materials for knotweed treatment",
+     "source": "data/incoming/2026-12/midday-releases-2026-12-29/rutland-vt-purchase-reference.csv",
+     "note": "Purchase of one unit of 41% glyphosate concentrate. Not an application."
     }
    ]
   }
