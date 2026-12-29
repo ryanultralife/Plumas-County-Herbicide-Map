@@ -32,9 +32,13 @@ No new California requests on or after January 1, 2027.
 
 ## Follow-up checks
 
-Before drafting a follow-up on an unanswered request, check all of the following. If any check fails, do not draft the follow-up.
+Before drafting a routine follow-up on an unanswered request, check all of the following. If any check fails, do not draft the follow-up.
 
-1. **Count the wait from our latest sent message in the thread.** If we wrote again in the thread after the original request, the 10-day wait starts from that later message, not from the original send date.
+1. **Wait at least 10 business days from our latest sent message in the thread, or longer if the state's deadline is longer.** Count business days only, excluding weekends and legal holidays. If we wrote again in the thread after the original request, the wait starts from that later message, not from the original send date. If the state's statutory response deadline is longer than 10 business days, wait until that deadline has passed. Texas's 10 business days (Tex. Gov't Code § 552.221(d)) is treated as its deadline.
 2. **Skip states whose records law is limited to in-state residents or citizens.** A follow-up is not drafted where the law limits access to residents or citizens of that state.
-3. **Wait until the state's statutory response deadline has passed.** Count business days, and exclude weekends and legal holidays. Where the law sets no fixed number of days (for example, "promptly", "as soon as practicable" or "in a timely manner"), use the project's 10-day wait, and note the statute if the timing could reasonably be read differently.
-4. **Confirm the agency has not replied, including in a separate thread.** Search the mailbox since the request was sent by the agency's email domain and by the agency's name, and check portal notification senders (for example NextRequest, JustFOIA and GovQA) and the spam folder, before treating the request as unanswered.
+3. **Confirm the agency has not replied, including in a separate thread.** Search the mailbox since the request was sent by the agency's email domain and by the agency's name, and check portal notification senders (for example NextRequest, JustFOIA and GovQA) and the spam folder, before treating the request as unanswered.
+4. **Cap routine follow-ups at about 40 per day, oldest first.** Routine follow-ups on unanswered requests are limited to about 40 a day, taking the oldest requests first. Answers to agencies that wrote to us are not capped.
+
+## Thank-you checks
+
+Before preparing any thank-you, whether an email or portal text, check Sent and the tracker to make sure we have not already written to that agency about the same release. If we have, do not prepare another thank-you.
