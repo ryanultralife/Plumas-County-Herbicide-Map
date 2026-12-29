@@ -58,3 +58,43 @@ test('county lookup helper matches Travis', () => {
   );
   assert.equal(hit.fips, '48453');
 });
+
+test('newer-records line uses program years and ranks chemical and farm-use requests first', () => {
+  const src = fs.readFileSync(path.join(root, 'js/chemical-map.js'), 'utf8');
+  const sandbox = { window: {}, document: { readyState: 'complete', getElementById: () => null, addEventListener: () => {} } };
+  sandbox.window = sandbox;
+  vm.runInNewContext(src, sandbox);
+  const requests = JSON.parse(fs.readFileSync(path.join(root, 'data/records_requests.json'), 'utf8')).requests;
+  const az = requests.find((r) => r.id === 'az-azda-form-1080-farm-use');
+  const ct = requests.find((r) => r.id === 'ct-deep-farm-use-2013-2019');
+  assert.equal(sandbox.ChemicalMap.covers2020(az), false);
+  assert.equal(sandbox.ChemicalMap.covers2020(ct), false);
+  assert.equal(sandbox.ChemicalMap.covers2020({
+    program: 'Statewide pesticide records, 2020-present',
+    notes: 'Asked in 2026 about 2013-2019'
+  }), true);
+
+  const azLine = sandbox.ChemicalMap.newerRecordsLine(requests, 'AZ', 'atrazine');
+  assert.doesNotMatch(azLine, /Arizona Department of Agriculture/);
+  assert.match(azLine, /^SprayMap has asked these agencies for newer pesticide records: /);
+
+  const ctLine = sandbox.ChemicalMap.newerRecordsLine(requests, 'CT', 'atrazine');
+  assert.doesNotMatch(ctLine, /Connecticut Department of Energy and Environmental Protection/);
+
+  const txLine = sandbox.ChemicalMap.newerRecordsLine(requests, 'TX', 'atrazine');
+  assert.match(txLine, /^SprayMap has asked these agencies for newer pesticide records: /);
+  assert.match(txLine, /Texas Department of Agriculture \(TDA\) \(December 2026\)/);
+  assert.doesNotMatch(txLine, /City of Austin|Coastal Water Authority/);
+  assert.doesNotMatch(txLine, /seeking newer records and has asked/);
+
+  const ranked = sandbox.ChemicalMap.newerRecordsLine([
+    { status: 'sent', sent: '2026-12-01', county: 'Travis County, TX', agency: 'Travis County', program: 'County herbicide logs, 2020-present' },
+    { status: 'sent', sent: '2026-12-02', county: 'Statewide, TX', agency: 'Texas Department of Agriculture', program: 'Applicator records, 2020-present' },
+    { status: 'sent', sent: '2026-12-03', county: 'Statewide, TX', agency: 'Texas pesticide sales office', program: 'Pesticide sales reports, 2020-present' },
+    { status: 'sent', sent: '2026-12-04', county: 'Statewide, TX', agency: 'Texas atrazine desk', program: 'Atrazine farm-use records, 2020-present' }
+  ], 'TX', 'atrazine');
+  assert.equal(
+    ranked,
+    'SprayMap has asked these agencies for newer pesticide records: Texas atrazine desk (December 2026); Texas pesticide sales office (December 2026); Texas Department of Agriculture (December 2026).'
+  );
+});
