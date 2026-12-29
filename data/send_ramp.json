@@ -1,11 +1,10 @@
 {
-  "date": "2026-12-24",
-  "floor": 100,
-  "floor_note": "Current floor before the Dec 26 ramp, which starts at 150.",
-  "emails_sent": 66,
-  "portals_filed": 73,
-  "requests_total_today": 139,
+  "date": "2026-12-28",
+  "target": 200,
+  "emails_sent": 194,
+  "portals_filed": 9,
+  "partner_emails": 18,
   "limit_hit": false,
   "limit_message": "",
-  "note": "Evening run filed 16 portal requests and sent no records emails. No Gmail sending-limit message was confirmed. Partner outreach was already above the 24 floor earlier on Dec 24; this run sent no partner emails."
+  "note": "Catch-up sent 115 records emails and 18 partner emails after the evening run's 61. The 194 is 61 plus those 133 logged sends; Sent was last recounted at 176, before the 18 partner sends, and was not recounted afterward because the Gmail connector tool-call limit was reached. No Gmail sending-limit message. Partner emails are 18 of the 24 minimum. Known bounces so far: Iowa State, Dodge Soil and Water Conservation District, and Boone County IL. Bounce check after the catch-up sends was not completed."
 }
