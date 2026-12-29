@@ -2,13 +2,13 @@
 
 Tracker id: ndep.
 
-The earlier permit index from PGP.xlsx is kept. This pass catalogues the 43 scanned permit files (310 pages) and transcribes annual product totals that were checked against the page images.
+The earlier permit index from PGP.xlsx is kept. This pass catalogues the 43 scanned permit files (310 pages) and transcribes annual product totals and the 2024 PGP-91 treatment log. Values were checked against the page images. Units are as printed. Nothing illegible was filled in, and no value was estimated.
 
 ## What was transcribed
 
-`ndep-annual-use.csv` has 128 product lines from annual reports. Each value was checked against the page image. Units are as printed. Illegible values were not filled in; none of the annual-total cells used here were illegible. One amount, Altosid Pellet WSP 16 on the 2025 PGP-91 report, page 4, has no unit printed, and the unit is left blank.
+`ndep-annual-use.csv` has 187 product lines. 128 were already transcribed from the annual reports. 59 more are the PGP-75, PGP-81 and PGP-83 tables printed in the same Humboldt-Toiyabe forest summaries as PGP-82.
 
-These are annual summaries, not dated applications. They are stored as 11 unmapped Nevada summaries, one per permittee and reporting year, in staging source 176, `nv_ndep_pgp_annual_use_summaries`. They have no coordinates, so the Nevada page and map are unchanged.
+These annual lines are stored as 17 unmapped summaries, one per permit and reporting year, in staging source 176, `nv_ndep_pgp_annual_use_summaries`.
 
 | Permit | Reporting year | Document | Page | Product lines |
 |---|---|---|---:|---:|
@@ -23,8 +23,70 @@ These are annual summaries, not dated applications. They are stored as 11 unmapp
 | PGP-93, Douglas County Mosquito Abatement District | 2012 | NPDES Report, first year of treating, received February 4, 2013 | 1 | 9 |
 | PGP-82, Carson and Bridgeport Ranger Districts | 2014 | Humboldt-Toiyabe National Forest 2014 Annual National Pesticide Discharge Permit Summary | 2 | 9 |
 | PGP-82, Carson and Bridgeport Ranger Districts | 2012 | Humboldt-Toiyabe National Forest 2012 Annual National Pesticide Discharge Permit Summary | 3 | 9 |
+| PGP-81, Austin/Tonopah and Ely Ranger Districts | 2014 | same 2014 forest summary | 2 | 8 |
+| PGP-83, Spring Mountain NRA | 2014 | same 2014 forest summary | 3 | 10 |
+| PGP-75, Mt City, Jarbidge, Ruby and Santa Rosa Ranger Districts | 2014 | same 2014 forest summary | 3 | 12 |
+| PGP-81, Austin/Tonopah and Ely Ranger Districts | 2012 | same 2012 forest summary | 3 | 8 |
+| PGP-83, Spring Mountain NRA | 2012 | same 2012 forest summary | 3-4 | 9 |
+| PGP-75, Mt City, Jarbidge, Ruby and Santa Rosa Ranger Districts | 2012 | same 2012 forest summary | 4 | 12 |
 
-Forest Service amounts are the printed "Total AI Applied" or "Estimated Total AI Applied". The unit is not printed, so none is assigned. Acres are "total acres within 100 ft intercept of noxious weeds and streams". Only the PGP-82 Carson and Bridgeport rows are transcribed. The same forest summaries also print PGP-75, PGP-81 and PGP-83, which are other districts.
+Forest Service amounts are the printed "Total AI Applied" or "Estimated Total AI Applied". The unit is not printed, so none is assigned. Acres are "total acres within 100 ft intercept of noxious weeds and streams". PGP-75, PGP-81 and PGP-83 are Nevada districts. They are stored as Nevada.
+
+### 2024 PGP-91 treatment log
+
+`ndep-pgp91-2024-treatment-log.csv` has the 40 Appendix B records in the Annual Report for 2024, pages 9-12. Record numbers run from 1 to 40 with no gap. Dates run from April 24, 2024 to September 26, 2024. Coordinates are as printed, to 6 decimal places, and fall in the Reno-Sparks area of Washoe County (latitude 39.196191 to 39.901273, longitude -119.985176 to -119.685494).
+
+Summed by product and method, the log matches the 2024 annual table for every granular product line:
+
+| Product | Method | Log lbs | Annual table |
+|---|---|---:|---:|
+| Altosid P35 | Agras T40 UAS | 493 | 493 lbs |
+| Altosid P35 | Backpack Blower | 20 | 20 lbs |
+| Altosid P35 | Rotary Aircraft | 3760 | 3760 lbs |
+| Altosid P35 | Rubber Gloves | 5 | 5 lbs |
+| Altosid Pellet | Rubber Gloves | 1 | 1 lbs |
+| Duplex-G | Agras T40 UAS | 942.9 | 942.9 lbs |
+| Duplex-G | Backpack Blower | 6.5 | 6.5 lbs |
+| Duplex-G | Rotary Aircraft | 2800 | 2800 lbs |
+| Duplex-G | Rubber Gloves | 6.25 | 6.25 lbs |
+| Metalarv | Backpack Blower | 60 | 60 lbs |
+| Vectolex FG | Agras T40 UAS | 73 | 73 lbs |
+| Vectolex FG | Backpack Blower | 12 | 12 lbs |
+| Vectolex FG | Rotary Aircraft | 1200 | 1200 lbs |
+| Vectolex FG | Rubber Gloves | 21 | 21 lbs |
+| VectoMax FG | Agras T40 UAS | 336 | 336 lbs |
+| VectoMax FG | Rotary Aircraft | 1840 | 1840 lbs |
+
+The log does not list the tablet lines on the annual table: 4-Star Briquet 25 Tablets, Altosid XR Briquet 649 Tablets, and Natular XRT 8 Tablets. Record 7 is Altosid XR, formulation Granule, 0.25 lbs, not those briquets. The narrative on page 3 says the treated waters are listed in Appendix B, and that an additional 680 storm drains were treated and are represented in the annual table. Because the log is not complete against the annual table, it does not replace the 2024 annual summary. The 40 dated rows are stored as detail, with `counts_toward_totals` set to no, so the log and the summary are not both counted.
+
+The same 2024 file also binds a 2023 Appendix B log, pages 14-28. That year was not requested and is not transcribed.
+
+Applicator names and location text, including street addresses, are not committed. Coordinates are kept at the printed 6 decimal places, the same precision used by earlier mosquito loads.
+
+### Other logs
+
+- The 2025 Appendix B log, records 1-479, pages 10-57, is readable, but it was not transcribed as dated rows in this pass. It was read for the discrepancy questions. Coordinates on the first page are printed to 3 decimal places. Many location cells are street addresses, which would be dropped.
+- The 2022 Appendix B log is readable. It was read for the rotary comparison and was not transcribed as dated rows.
+- The 2021 log (PGP-91_04) has dates and coordinates. It was not transcribed. The 2021 annual report does not include the product-total table, so there is no annual summary to reconcile it against.
+- The 2019 appendix was not transcribed.
+- The 2020 Douglas County Mosquito Abatement chemical-use detail appendix lists site names, dates, products, amounts and acres, and no coordinates. It stays on the annual summary. It does confirm the one Altosid Briquette XR 150 application: 150.0000 briquet and 30.42795 acres on April 24, 2020.
+
+## Suspect values kept out of totals
+
+The as-written value is preserved. Nothing was estimated or swapped.
+
+- Douglas County Mosquito Abatement, first treatment year, received February 4, 2013: season acres printed as 26,110. Stored once in `group_acres_as_written`, and not used in totals.
+- PGP-82 2014, page 2: Plateau Estimated Total AI Applied 18.5 and acres 0.0821. Both kept as written and not used in totals. Telar XP on the next line prints acres 18.5.
+- PGP-82 2014, page 2: Weedar-64 AI printed as 0 while acres are 39.0. The 0 is kept as written and not used in totals.
+- Douglas County Mosquito Abatement Annual Report 2020: 150 XR briquets on 30.42795 acres in one application. The detail appendix repeats both figures. The acres are kept as written and not used in totals.
+- Douglas County season 2014: Altosid XRG granuels 569 ea. Kept as written and not used in totals. The same product is in lbs in 2012 and 2013.
+- The 2025 annual table lists VectoMax FG 336 lbs by Agras T40 UAS and 1840 lbs by Rotary Aircraft. Those amounts are kept as written and not used in totals. See the questions below.
+
+Repeated season or aerial acres are stored once in `group_acres_as_written`, on the first line of the group, rather than on every product line. That applies to the Douglas season acres for 2012, 2013 and 2014, the 2022 season total 10797.07, the 2022 aerial adulticide acres 5450, and the 2020 aerial adulticide acres 5000.
+
+## Build
+
+`build_ndep_staged_rows.py` reads the two committed CSVs and writes `ndep-staged-rows.csv`. That file is the set of staging records: 17 annual summaries and 40 dated 2024 log rows.
 
 ## Catalogue
 
@@ -40,35 +102,38 @@ Notices of intent, the pesticide discharge management plan, and correspondence a
 
 Existing Nevada records were not replaced.
 
-- Washoe County roads work orders (source 168) and parks usage summaries (source 169) are vegetation and parks pesticide use, not the Vector-Borne Diseases Program mosquito reports in PGP-91. They are different programs. The PGP-91 summaries are annual totals, so they are not stacked as mapped applications.
-- Douglas County weeds herbicide treatments (source 36) are 2026 noxious-weed treatments. The mosquito abatement reports are a different program. Douglas County told us the county itself does not use herbicide; the weeds layer is a separate release and was left as is.
-- USFS FACTS chemical treatments in Nevada are FY2020-FY2027. The PGP-82 summaries transcribed here are 2012 and 2014, so the years do not overlap that FACTS load. Later forest annual reports are not in this set.
+- Washoe County roads work orders (source 168) and parks usage summaries (source 169) are vegetation and parks pesticide use, not the Vector-Borne Diseases Program mosquito reports in PGP-91.
+- Douglas County weeds herbicide treatments (source 36) are 2026 noxious-weed treatments, a different program from mosquito abatement.
+- USFS FACTS chemical treatments in Nevada are FY2020-FY2027. The forest summaries here are 2012 and 2014, so the years do not overlap that FACTS load.
+
+## California
+
+The 2012 treatment maps in the Humboldt-Toiyabe National Forest 2012 Annual Report, and the 2014 Carson Ranger District treatment maps, draw the California-Nevada state boundary. The red treatment marks on those maps are on the Nevada side. District boundaries extend toward California, but the mapped treatment marks do not cross the state line. No California rows were added.
 
 ## Not transcribed
 
-- Appendix B treatment logs in the PGP-91 annual reports for 2025 (records 1-479, pages 10-57), 2024 and 2022, and the 2019 appendix.
-- The 2021 PGP-91 treatment log (PGP-91_04, 45 pages). The 2021 annual report (PGP-91_05) does not include the product-total table.
-- The 2020 Douglas County Mosquito Abatement chemical-use detail appendix.
-- Treatment maps.
+- Dated rows from the 2025, 2022, 2021 and 2019 PGP-91 logs, and the 2023 log bound into the 2024 report.
+- The 2020 Douglas detail appendix, which has no coordinates.
+- Treatment maps, beyond the state-line check above.
 - Cover letters for later Douglas mosquito annual reports (2025, 2023, 2019, 2017, 2016, 2015) and the 2014 Washoe cover letters, which have no product amounts in the file.
 - The undated PGP-93 best-practices plan is not among the 43 files.
-
-Appendix logs include applicator names and street locations. Those fields are not committed.
 
 ## Questions for the source
 
 Tracker id: ndep.
 
-1. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 2 and page 3, prints "Permit Number: PGP-19" and "Site Permit Number PGP-19". The appendix pages print PGP-91. The same PGP-19 label is on the Annual Report for 2024, dated December 31, 2024, page 2; the Annual Report for 2022, dated December 31, 2022, page 2; and the Annual Report for 2019, dated December 31, 2019, page 2. Is PGP-19 a separate site number, or is it meant to be PGP-91?
-2. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 4, Section C.2.3.3.4, lists VectoMax FG, EPA Reg. No. 73049-429, Agras T40 UAS, 336 lbs, and Rotary Aircraft, 1840 lbs. Page 7, Appendix A, Figures 1 and 2, says "No UAS treatments were conducted in 2025." Were any UAS applications made in 2025?
-3. The PGP-91 Annual Report for 2024, dated December 31, 2024, page 4, lists the same VectoMax FG amounts: 336 lbs by Agras T40 UAS and 1840 lbs by Rotary Aircraft. Are those the 2024 amounts?
-4. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 3, and the Annual Report for 2024, dated December 31, 2024, page 3, both say an additional 680 storm drains were treated in that year. Is 680 correct for both years?
-5. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 4, lists Altosid Pellet WSP, EPA Reg. No. 2724-448, Rubber Gloves, amount 16, with no unit. What unit applies to that 16?
-6. The file named "PGP-84 Discharge Monitoring Report 2021-02-17" contains the Douglas County Mosquito Abatement District Annual Report 2020, dated January 21, 2021. The permit index lists PGP-84 as Douglas County Weed Control, and PGP-93 as Douglas County Mosquito Abatement. Was this 2020 report filed under PGP-84, or is it the PGP-93 report?
-7. The Douglas County Mosquito Abatement District Annual Report 2020, page 6, Air Applications: Larvicide, lists Altosid XRG Ultra with EPA Reg. No. 73049-20. Which EPA registration number belongs on that line?
-8. The Douglas County Mosquito Abatement NPDES Report received February 4, 2013, for the first year of treating, says "Larvaciding: Total acres treated were 26,110". The second-year report received January 24, 2014, says 482.87 acres, and the NPDES Report for Season 2014, dated January 22, 2015, says 481 acres. Is 26,110 acres correct for the first year?
-9. The Humboldt-Toiyabe National Forest 2014 Annual National Pesticide Discharge Permit Summary, PGP-82 Carson and Bridgeport table, page 2, prints Plateau as Estimated Total AI Applied 18.5 and acres 0.0821. Were those two Plateau values entered in the opposite columns?
-10. The Humboldt-Toiyabe National Forest 2012 Annual National Pesticide Discharge Permit Summary, PGP-82 table, page 3, prints Milestone VM acres as ".5749". Is a digit missing before the decimal point?
+1. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 2 and page 3, prints "Permit Number: PGP-19" and "Site Permit Number PGP-19". The appendix pages print PGP-91. The same PGP-19 label is on the Annual Report for 2024, December 31, 2024, page 2; the Annual Report for 2022, December 31, 2022, page 2; and the Annual Report for 2019, December 31, 2019, page 2. Is PGP-19 a separate site number, or is it meant to be PGP-91?
+2. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 4, lists VectoMax FG, EPA Reg. No. 73049-429, Agras T40 UAS, 336 lbs, and Rotary Aircraft, 1840 lbs. Page 7 says "No UAS treatments were conducted in 2025." The 2025 Appendix B log, pages 10-57, shows Rubber Gloves and Backpack Blower, and no UAS, rotary aircraft, or VectoMax FG. The 2024 Appendix B log, pages 11-12, records VectoMax FG 1840 lbs by Rotary Aircraft on August 28, 2024, and 336 lbs by Agras T40 UAS on September 5, 2024. Were the 2025 VectoMax FG lines copied from 2024?
+3. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 3, and the Annual Report for 2024, dated December 31, 2024, page 3, both say an additional 680 storm drains were treated in that year. The 2025 Appendix B log labels most of its rows stormdrain, on the order of 440 rows, not 680. Is 680 a count of drains, and is it correct for both years?
+4. The file named "PGP-84 Discharge Monitoring Report 2021-02-17" contains the Douglas County Mosquito Abatement District Annual Report 2020, dated January 21, 2021. The evaluation form on page 1 of that file is marked PGP-84 in the corner, and the permit number field is NVG870001. The permit index lists PGP-84 as Douglas County Weed Control and PGP-93 as Douglas County Mosquito Abatement. Was this 2020 mosquito report filed under PGP-84, or is it the PGP-93 report?
+5. The Douglas County Mosquito Abatement NPDES Report received February 4, 2013, for the first year of treating, says "Larvaciding: Total acres treated were 26,110". The next two season reports say 482.87 acres and 481 acres. Is 26,110 acres correct for the first year?
+6. The Humboldt-Toiyabe National Forest 2014 Annual National Pesticide Discharge Permit Summary, PGP-82 Carson and Bridgeport table, page 2, prints Plateau as Estimated Total AI Applied 18.5 and acres 0.0821. Telar XP on the next line prints acres 18.5. Were the Plateau values entered in the opposite columns?
+7. Please send the PGP-91 treatment logs for 2025, 2022, 2021 and 2019, and the 2020 Douglas County Mosquito Abatement chemical-use detail, in spreadsheet form. The scanned logs are hard to transcribe reliably from the page images, and a spreadsheet would keep the dates, products, amounts and coordinates.
+8. Please send the report bodies that are missing where the file is only a cover letter or form: Douglas County Mosquito Abatement annual reports for 2025, 2023, 2019, 2017, 2016 and 2015; Washoe County Health District 2014 cover letters; and the Humboldt-Toiyabe 2016 annual report, whose transmittal is dated August 7, 2017. The likely explanation is that the report itself was filed separately from the cover letter.
+
+The 2024 log supports the 2024 annual VectoMax FG amounts, so that earlier question is settled. The 2025 log records Altosid WSP as Tablet, quantities 1 and 15, which sum to the annual 16, so the missing unit is a tablet count. The 2022 log records Altosid P35 by Rotary Aircraft as 560, 640, 400 and 1200 lbs, which sum to 2800, matching the 2022 annual table. The 2024 log records Altosid P35 by Rotary Aircraft as 3760 lbs and Duplex-G by Rotary Aircraft as 2800 lbs, matching the 2024 annual table. The cross-year swap is not supported for those confirmed figures. The 2022 Duplex-G rotary rows print small Lbs values and do not sum to the annual 3760, so that one annual figure is not confirmed by the log.
+
+"Metulfuron" is printed that way on the forest tables, including the 2014 PGP-83 Telar XP line. It is the source spelling, not a transcription change.
 
 ## Earlier permit index
 
