@@ -1,0 +1,78 @@
+service_report,service_date,facility,city,service_type,time_in,time_out,service_charge_usd,product_lines,sha256
+295462519,2026-02-04,Koop Campus Building B,Mandeville,PC Standard - Monthly,10:02,10:22,75.00,1,981a4161206ad10530420396cb87f3323407754e81a617502109bbf7b8f77346
+296745510,2026-02-04,Koop Campus Building C,Mandeville,PC Standard - Monthly,09:35,09:58,75.00,1,afdf7c9a2a07e2ac49fc954e5498f8213872b292ca029d8524f1ff77570a3d0d
+295462350,2026-02-06,Public Defenders Office,Covington,PC Standard - Monthly,09:57,10:12,45.00,1,1a12dd50817c1f4872521e32d28b0754938540701fbb162c660be9cea09c6d58
+295462398,2026-02-06,Justice Center Complex B Parking,Covington,PC Standard - Monthly,10:16,11:01,145.00,1,b44fd248496a936aa89161abb785968bcef28b0ad6e9bfd46fa0e5adb15b8a29
+295461454,2026-02-12,Safe Haven Training Center,Mandeville,PC Standard - Monthly,09:54,10:09,45.00,1,f223107fb6ededc25556daa441e641b579f6cb94b209439d4a393fb8679f8453
+295462257,2026-02-12,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,09:32,09:54,125.00,1,77cb0dbde8b406f981b0a9945244bd5fc5bc196a57532a77111e4dad8bedf8bc
+295462556,2026-02-20,Koop Campus Building A,Mandeville,PC Standard - Monthly,15:21,15:42,75.00,1,94a255fab05e92ffddc513ac707f719f587e28f46cc68773ae71776eafd09fc9
+296745437,2026-03-06,Koop Campus Building A,Mandeville,PC Standard - Monthly,13:09,13:25,75.00,1,f94bb3ef38459e39c8380df1b92d17838345159c820de54ad8f98d8a41a87de1
+296961455,2026-03-06,Koop Campus Building B,Mandeville,PC Standard - Monthly,13:08,13:45,75.00,1,ef5609e5859f9d6b389d81c1867b2a8b9d7a1aea36bc83be86008d0b19b05ebe
+296961471,2026-03-06,Koop Campus Building C,Mandeville,PC Standard - Monthly,12:48,13:08,75.00,1,31eae816c243cd3c4cd8e280f884a246d7de82c00adf5103a8530e2c88dbbe83
+296744940,2026-03-17,Justice Center Complex B Parking,Covington,PC Standard - Monthly,13:07,13:34,145.00,1,3a1fcbed96ff2cd03c8514bdb4eb2446fc54762671a6d7b4d832a0d040468512
+296745107,2026-03-17,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,08:55,09:33,125.00,1,4a4cf4f8dd6ee412d27186cfacda845a0a0f0e9af92b1bc91d46a7e296891c73
+296745244,2026-03-17,Safe Haven Training Center,Mandeville,PC Standard - Monthly,09:34,09:49,45.00,1,43ba3b08204f1d4b9403d83e8ff229695053b86412ffaf2b08da47ba319d940c
+296745545,2026-03-17,Public Defenders Office,Covington,PC Standard - Monthly,13:38,14:03,45.00,1,210216d12c2bfb222950d76034b92745dacae485b8724a39a161c1a6b88b0b45
+296744941,2026-04-16,Justice Center Complex B Parking,Covington,PC Standard - Monthly,09:48,10:51,145.00,1,09a570036d094ac64300ca7c148fd9eb2533e6f972f2ed73548037f07dd4569d
+296745108,2026-04-16,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,08:31,09:33,125.00,1,95be37f0bfc01bc5e4362f6a397f0b18e7ddbe58049731a4b768f0ad5ba04d35
+296745245,2026-04-16,Safe Haven Training Center,Mandeville,PC Standard - Monthly,09:33,09:53,45.00,1,2f4db82d8d88d9a2de2201bcd4a5de64de7ebd68987341277a16b86fbe2c3d7d
+296745438,2026-04-16,Koop Campus Building A,Mandeville,PC Standard - Monthly,11:57,12:11,75.00,1,6ba143c8dd4c9920614492a2920c282e635ba18f76bae863fe84537d09a6790d
+297034669,2026-04-16,Koop Campus Building B,Mandeville,PC Standard - Monthly,11:38,11:56,75.00,1,1277ed488589e9fda747788fe1a8100a569765996836feab480e53bf90d4e3ba
+297034728,2026-04-16,Koop Campus Building C,Mandeville,PC Standard - Monthly,11:22,11:37,75.00,1,8a4d522d93c99d6d49c919f8e64d56ab5f670c4c321d62d2d6189a834109452e
+296745546,2026-04-23,Public Defenders Office,Covington,PC Standard - Monthly,12:03,12:37,45.00,1,6e5f4bad94958f36ec60ccca121b43667da7a627204405c54cf2b7d3bee71daa
+296745109,2026-05-12,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,11:26,12:16,125.00,1,3e2c2974c7bc0755a48b56cf42f24b6b9866667e22bb98c3ff00d7e16a742e2b
+296745246,2026-05-12,Safe Haven Training Center,Mandeville,PC Standard - Monthly,11:09,11:25,45.00,1,19743829a85076b942dc8746aba66dc567697464146ec9b8620712f1dfd15475
+296744943,2026-05-14,Justice Center Complex B Parking,Covington,PC Standard - Monthly,15:39,16:12,145.00,1,a09a8c9a3c5961435f246906ca030b077e84b93bdaff2f4d29b21dfdba723edd
+296745547,2026-05-14,Public Defenders Office,Covington,PC Standard - Monthly,11:16,11:46,45.00,1,f354ca29b29251065a7003e09a3f0b488d3e7dbc7d9b4e24e7363e38d4b4dfdc
+296745439,2026-05-21,Koop Campus Building A,Mandeville,PC Standard - Monthly,12:36,12:48,75.00,1,5dea2e2f1836fb693c684c069e8c0c743f3d4a877b0989c7e0e710ba7cc38744
+297034670,2026-05-21,Koop Campus Building B,Mandeville,PC Standard - Monthly,12:17,12:36,75.00,2,12e53582817c2d695e7f46587ad37aa864cbabb545d1a40afdc55fe91fe2aa51
+297034729,2026-05-21,Koop Campus Building C,Mandeville,PC Standard - Monthly,11:40,12:10,75.00,1,5d7cda8f7dcadc6a286aabdd3bbf3df5ffe0c97bd53e398cf0b76ec89c6f31e5
+297033325,2026-06-10,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,12:27,13:19,125.00,1,52d6d058e4c853af6ac3361157c7f60b77408f1c109c65054c755533b7bee3ae
+297033425,2026-06-10,Safe Haven Training Center,Mandeville,PC Standard - Monthly,12:17,12:27,45.00,1,f43546fa6042801bd896fc03c2bc1173f957d03631115deabd9abd8038fe8db0
+296745478,2026-06-11,Koop Campus Building B,Mandeville,PC Standard - Monthly,13:47,14:08,75.00,1,97f31fcbb4ec8cfcdfd700af86f349aca2fe0a08c9334d828e20f692d3f5e07a
+296745511,2026-06-11,Koop Campus Building C,Mandeville,PC Standard - Monthly,13:31,13:46,75.00,1,82172649bf762679c8f99e1721bb2ba39799db0c61617c8356d39aa0d2e7815c
+297031658,2026-06-11,Koop Campus Building A,Mandeville,PC Standard - Monthly,14:08,14:35,75.00,1,8d272aa5f6a8671b3a151b1cda7d10b079539ec09a220838c25ea893d07792e9
+297033294,2026-06-11,Justice Center Complex B Parking,Covington,PC Standard - Monthly,11:14,11:45,145.00,1,af72c594137c5401c2cb8d1aa20ac3565a1c1f5299669cf9c5efc58f127b24c1
+297033635,2026-06-11,Public Defenders Office,Covington,PC Standard - Monthly,10:22,10:44,45.00,1,cfebe2ae2919aadba97bbe81502e703b0f9f9ce01c5cf3a19e4f5d84b5665d20
+297031698,2026-07-13,Koop Campus Building B,Mandeville,PC Standard - Monthly,14:17,14:29,75.00,1,42c1e60ed2b9a594155cee69373ddceb4d53d31ae09a14446620851b94cfe27e
+297031881,2026-07-13,Koop Campus Building C,Mandeville,PC Standard - Monthly,14:29,14:48,75.00,1,db610afb5adc2b49f0c0094d43ac900484f4d730cb972db9d3000d2724797fb8
+298794827,2026-07-13,Koop Campus Building A,Mandeville,PC Standard - Monthly,14:48,15:05,75.00,1,e5c319e71cb513da8d5ffa112f94271f6f07a92e317ebcfaad85e640b1d365b6
+298794826,2026-07-16,Justice Center Complex B Parking,Covington,PC Standard - Monthly,16:11,16:33,145.00,1,342e083e1f50db171e8a2b901c141daf82662b7c76ee8bf02598047e03ae2d98
+298794819,2026-07-22,Safe Haven Training Center,Mandeville,PC Standard - Monthly,12:16,12:28,45.00,1,448e21e7b192daaed3f5c2cbdd510b6c6b1a3441d888ea85412959029779faf1
+298794823,2026-07-22,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,12:28,13:23,125.00,1,670fff4b3d7582108fe7f7901e96bbd44f2561b2538aa7fa363381ea20e534c4
+298794825,2026-07-23,Public Defenders Office,Covington,PC Standard - Monthly,11:03,11:23,45.00,1,7b74c3c5ce14e9399c34b589ea824451f1db8389d3e25a500c90dc7f4fe6b04a
+300493768,2026-08-13,Safe Haven Training Center,Mandeville,PC Standard - Monthly,09:30,09:40,45.00,1,6f80eef230115873bcd2272f54826f54854f025f9676219200de485d84f132da
+300493773,2026-08-13,Public Defenders Office,Covington,PC Standard - Monthly,08:37,08:57,45.00,1,85d8f09f70e93ddf90cac83c655497844fef1eeedf4dd91fb8bb466d2fb9e138
+300493774,2026-08-18,Justice Center Complex B Parking,Covington,PC Standard - Monthly,11:45,12:20,145.00,1,f3a5f33ca3169c0aac122274bc8f1954046260a9ccbeb570db3bcc444a610d29
+297034658,2026-08-20,Koop Campus Building B,Mandeville,PC Standard - Monthly,14:41,15:05,75.00,1,6c5fff56fa3960ea74f569d9a042e75566d2dabefd40553ae6784eeed927ab3f
+297034708,2026-08-20,Koop Campus Building C,Mandeville,PC Standard - Monthly,13:33,13:54,75.00,1,7dcb5ad928c156ca92a293593223ed175ca10f029ddb32934ec34e2c6981ced4
+300493775,2026-08-20,Koop Campus Building A,Mandeville,PC Standard - Monthly,15:11,15:48,75.00,1,c1ec7dc25cb7b4284567d43b9704f71a2f0ab814b3fb730d724b26450d8bb0cb
+300493771,2026-08-26,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,08:47,09:23,125.00,1,ff77269fed8b0cae8e8439dfc344f5dd2831a3a4aa6b3d511511b6b094831c53
+302078281,2026-09-17,Safe Haven Training Center,Mandeville,PC Standard - Monthly,09:25,09:46,45.00,1,0225a947ef170019b5436ccef424b4f1799d4797fc93d44ce8dc5809575b3777
+302078285,2026-09-17,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,09:59,11:10,125.00,1,074d5b0f8bbe3fab6b5ccd8682d5a39b6c0916fa4b9bcfc11d2d398bcf2408bc
+302078289,2026-09-17,Koop Campus Building C,Mandeville,PC Standard - Monthly,11:27,11:47,75.00,1,789920b60c5bffe3a6458fe87fafb44a80badf2059f6d7495ee556c289cf199d
+302078290,2026-09-23,Koop Campus Building B,Mandeville,PC Standard - Monthly,12:24,12:52,75.00,1,9795d4fc06381295385c0764c3dc2622bd8edf277445123767fe4228b19801d4
+302078291,2026-09-23,Koop Campus Building A,Mandeville,PC Standard - Monthly,12:58,13:20,75.00,1,d2d9beb2ebca9b27cf47f77883d4d0bbaf4237874e89d3cd540e67315de3c445
+302078287,2026-09-24,Public Defenders Office,Covington,PC Standard - Monthly,11:29,11:45,45.00,1,45e5bdb1ad088ae5f7b7ef53601e4a5a2a8554a27a36f7224a1f7bcb5bbf0206
+302078288,2026-09-24,Justice Center Complex B Parking,Covington,PC Standard - Monthly,12:41,13:10,145.00,1,c180e607a0e58b724b993706c09190c775bc322bff616448b3d91f11db3a0520
+304468242,2026-10-15,Safe Haven Training Center,Mandeville,PC Standard - Monthly,12:48,13:08,45.00,1,bf55b1d9334dd4daeeb77131a3d881f15beeb3c9b328e9ab9c3fbc7a5c298db8
+304468246,2026-10-15,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,14:43,15:36,125.00,1,0ce9cfacf8c8de7db9183378cf6eb615ef0d1a70f1298bc0118f770f211297d8
+304468248,2026-10-15,Public Defenders Office,Covington,PC Standard - Monthly,11:58,12:20,45.00,1,a3a976db589f5f9aae243487cebe4e72c383af240daf61a59c9bd07db0b303d2
+304468249,2026-10-15,Justice Center Complex B Parking,Covington,PC Standard - Monthly,11:23,11:54,145.00,1,31e703ff42b6763759e9149abe94bc0c02a96d5a6ae511e1eca21df858faf8d3
+304468250,2026-10-15,Koop Campus Building C,Mandeville,PC Standard - Monthly,11:58,12:19,75.00,1,f7eaf9ddb72da9ad0c2b3f42b290205fff430163fda50a5140fadec008f6e7d0
+304468251,2026-10-15,Koop Campus Building B,Mandeville,PC Standard - Monthly,11:34,12:05,75.00,1,4ae07330930184fc94542d78d79242073d2a8c08333012ac02f66e8c4027ebb0
+304468252,2026-10-15,Koop Campus Building A,Mandeville,PC Standard - Monthly,11:12,11:34,75.00,1,65beb7eb59ff3cc90660beeb55c01ea9e9a7bf0f4e79c7fa4febd2c24adc1137
+305093427,2026-11-09,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,09:01,10:11,125.00,1,140ce837d2bab95caf0c020b5c097a760866ef2fad434e594e23f085b6cfbaf9
+305093429,2026-11-12,Public Defenders Office,Covington,PC Standard - Monthly,10:24,10:52,45.00,2,40c52b65eb47f7c4d73c2b0ef8f3a0334375d11df663b34635a4899cce8b47f3
+305093431,2026-11-12,Koop Campus Building C,Mandeville,PC Standard - Monthly,07:50,08:13,75.00,1,ad6745672c093c1726849a53a814a6950534da342c9572a396886c4b8026ec74
+305093432,2026-11-12,Koop Campus Building B,Mandeville,PC Standard - Monthly,08:14,08:45,75.00,1,e6b03860d3b7612d94e7dd732b8602f2773fffa0746577fbc3bf75b436ce4d04
+305093433,2026-11-12,Koop Campus Building A,Mandeville,PC Standard - Monthly,08:49,09:10,75.00,1,c7143cb98ed67e76ffa5e93aa202203cb799a25c04ff3987682ff86ca6ea977b
+305093430,2026-11-19,Justice Center Complex B Parking,Covington,PC Standard - Monthly,08:34,09:06,145.00,1,37177638def0f0b0735da5891b20a80f2c58b0e815d8366c1bf466f807164f14
+305093423,2026-11-23,Safe Haven Training Center,Mandeville,PC Standard - Monthly,12:31,13:12,45.00,1,f3284f0dc98aa5977359e2ee1575669052b316a7d36ca8eff5cf3fbc8e5653aa
+306679905,2026-12-17,Safe Haven Training Center,Mandeville,PC Standard - Monthly,15:23,15:44,45.00,1,85e9b4099990fa0a095511786058974aa53a0ef4a99c306ffe269da4a11156a9
+306679911,2026-12-17,Public Defenders Office,Covington,PC Standard - Monthly,09:29,09:56,45.00,1,c10743ad5fd667fc66f3246ab288c00484f678a35ac73f31f44291ed33931d45
+306679912,2026-12-17,Justice Center Complex B Parking,Covington,PC Standard - Monthly,09:56,10:26,145.00,1,795367451239a87261813aa088e831a1a9e30ee071e2e874396e4f1dbc6f9dfe
+306679913,2026-12-17,Koop Campus Building C,Mandeville,PC Standard - Monthly,10:02,10:23,75.00,1,f75a05f4c62ccf150d8b61f0f7d19d299ccaaa4ccec20f753353d4a3d528bd92
+306679914,2026-12-17,Koop Campus Building B,Mandeville,PC Standard - Monthly,09:38,10:02,75.00,1,44c898515bb2f6e3d90e0a30257bd581465fb9077b204fb75409ad8984512227
+306679915,2026-12-17,Koop Campus Building A,Mandeville,PC Standard - Monthly,09:12,09:33,75.00,1,bc67fb76d4b5c6854006de9ce1ba36e40a984328416ab9f5499c2d4ae50fb1b7
+306679909,2026-12-21,"Safe Haven Quads A, B, C, D, E and G",Mandeville,PC Standard - Monthly,12:31,13:19,125.00,1,40e643dc06b9f2123954d59ca3f32363bac33bf98e690d8ebeefebbc4c73f451
