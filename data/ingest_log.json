@@ -31,6 +31,28 @@
       "request_id": "city-of-redding-pca"
     },
     {
+      "date": "2026-12-29",
+      "counties": [
+        "Nevada"
+      ],
+      "kind": "applications",
+      "source": "Nevada County Agricultural Commissioner expanded pesticide use reports (C008653-121426)",
+      "summary": "6 more 2026 use rows with 95.90 lb of active ingredient, loaded as cpra-nevada-ag-2026-12-29. All are unmapped countywide rows, so the map totals are unchanged. 15,794 lines from 2020-2023 already in CDPR PUR were skipped, and 27 late-filed rows are staged for a later load.",
+      "rows": 6,
+      "request_id": "nevada-ag-pur-2024"
+    },
+    {
+      "date": "2026-12-29",
+      "counties": [
+        "Riverside"
+      ],
+      "kind": "applications",
+      "source": "Mariposa Landscapes use log for the City of Moreno Valley (PRA1221-162)",
+      "summary": "33 2026 use-log rows with 345.51 lb of active ingredient, loaded as cpra-moreno-valley-mariposa. All are unmapped countywide rows, so the map totals are unchanged. They will be replaced when 2026 CDPR PUR arrives.",
+      "rows": 33,
+      "request_id": "ca-city-of-moreno-valley-herbicide"
+    },
+    {
       "date": "2026-12-28",
       "counties": [
         "San Diego"

@@ -16,8 +16,8 @@ monthly summary load cpra-rcfcwcd. Monthly summaries name no site, so every
 row is unmapped-countywide.
 
 The Mariposa Landscapes use log is a customer log inside the contractor's
-countywide reporting. Its pounds are written to mariposa-line-pounds.csv for
-reference and are not inserted.
+countywide reporting. Its pounds are written to mariposa-line-pounds.csv.
+normalize_mariposa_2026.py builds the 2026 application rows from them.
 
 Usage: python3 normalize_moreno_valley.py
 """
