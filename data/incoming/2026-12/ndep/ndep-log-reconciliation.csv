@@ -1,0 +1,55 @@
+annual_record_id,reporting_year,product,application_method,annual_amount,unit,log_amount,summary_amount,status
+ndep_pgp91_2025_01,2025,4-Star Briquet,Rubber Gloves,128,Tablets,85,43,"partly covered by log rows, remainder kept in summary"
+ndep_pgp91_2025_02,2025,Altosid P35,Backpack Blower,63,lbs,63,0,replaced by log rows
+ndep_pgp91_2025_03,2025,Altosid P35,Rubber Gloves,8.45,lbs,8.45,0,replaced by log rows
+ndep_pgp91_2025_04,2025,Altosid Pellet,Rubber Gloves,4,lbs,4,0,replaced by log rows
+ndep_pgp91_2025_05,2025,Altosid Pellet WSP,Rubber Gloves,16,,16,0,replaced by log rows
+ndep_pgp91_2025_06,2025,Natular XRT,Rubber Gloves,4018,Tablets,386,3632,"partly covered by log rows, remainder kept in summary"
+ndep_pgp91_2025_07,2025,Vectolex FG,Rubber Gloves,4,lbs,4,0,replaced by log rows
+ndep_pgp91_2025_08,2025,VectoMax FG,Agras T40 UAS,336,lbs,0,336,"suspect annual line, kept out of totals"
+ndep_pgp91_2025_09,2025,VectoMax FG,Rotary Aircraft,1840,lbs,0,1840,"suspect annual line, kept out of totals"
+ndep_pgp91_2024_01,2024,4-Star Briquet,Rubber Gloves,25,Tablets,0,25,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2024_02,2024,Altosid P35,Agras T40 UAS,493,lbs,493,0,replaced by log rows
+ndep_pgp91_2024_03,2024,Altosid P35,Backpack Blower,20,lbs,20,0,replaced by log rows
+ndep_pgp91_2024_04,2024,Altosid P35,Rotary Aircraft,3760,lbs,3760,0,replaced by log rows
+ndep_pgp91_2024_05,2024,Altosid P35,Rubber Gloves,5,lbs,5,0,replaced by log rows
+ndep_pgp91_2024_06,2024,Altosid Pellet,Rubber Gloves,1,lbs,1,0,replaced by log rows
+ndep_pgp91_2024_07,2024,Altosid XR Briquet,Rubber Gloves,649,Tablets,0,649,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2024_08,2024,Duplex-G,Agras T40 UAS,942.9,lbs,942.9,0,replaced by log rows
+ndep_pgp91_2024_09,2024,Duplex-G,Backpack Blower,6.5,lbs,6.5,0,replaced by log rows
+ndep_pgp91_2024_10,2024,Duplex-G,Rotary Aircraft,2800,lbs,2800,0,replaced by log rows
+ndep_pgp91_2024_11,2024,Duplex-G,Rubber Gloves,6.25,lbs,6.25,0,replaced by log rows
+ndep_pgp91_2024_12,2024,Metalarv,Backpack Blower,60,lbs,60,0,replaced by log rows
+ndep_pgp91_2024_13,2024,Natular XRT,Rubber Gloves,8,Tablets,0,8,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2024_14,2024,Vectolex FG,Agras T40 UAS,73,lbs,73,0,replaced by log rows
+ndep_pgp91_2024_15,2024,Vectolex FG,Backpack Blower,12,lbs,12,0,replaced by log rows
+ndep_pgp91_2024_16,2024,Vectolex FG,Rotary Aircraft,1200,lbs,1200,0,replaced by log rows
+ndep_pgp91_2024_17,2024,Vectolex FG,Rubber Gloves,21,lbs,21,0,replaced by log rows
+ndep_pgp91_2024_18,2024,VectoMax FG,Agras T40 UAS,336,lbs,336,0,replaced by log rows
+ndep_pgp91_2024_19,2024,VectoMax FG,Rotary Aircraft,1840,lbs,1840,0,replaced by log rows
+ndep_pgp91_2022_01,2022,4-Star Briquet,Rubber Gloves,2043,Briquets,0,2043,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_02,2022,Altosid P35,Backpack Blower,24.2,Pounds,0,24.2,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_03,2022,Altosid P35,Rotary Aircraft,2800,Pounds,2800,0,replaced by log rows
+ndep_pgp91_2022_04,2022,Altosid P35,Rubber Gloves,30.67,Pounds,0,30.67,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_05,2022,Altosid Pellet,Rubber Gloves,0.25,pounds,0,0.25,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_06,2022,Altosid Pellet WSP,Rubber Gloves,417,Packets,0,417,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_07,2022,Altosid XR Briquet,Rubber Gloves,1634,Briquets,0,1634,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_08,2022,Duplex-G,Rotary Aircraft,3760,Pounds,0,3760,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_09,2022,Duplex-G,Rubber Gloves,2.05,Pounds,0,2.05,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_10,2022,Natular XRT,Rubber Gloves,2,Briquets,0,2,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_11,2022,Vectolex FG,Rotary Aircraft,6720,Pounds,0,6720,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_12,2022,Vectolex FG,Rubber Gloves,18.05,Pounds,0,18.05,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2022_13,2022,VectoMax FG,Rotary Aircraft,3200,Pounds,0,3200,"not covered by usable log amounts, kept in summary"
+ndep_pgp91_2019_01,2019,Agnique MMF-G,Rubber Gloves,0.3,lbs.,0.3,0,replaced by log rows
+ndep_pgp91_2019_02,2019,Altosid Briquette,Rubber Gloves,245,Briquettes,245,0,replaced by log rows
+ndep_pgp91_2019_03,2019,Altosid P-35,Rotary Aircraft,7680,lbs,7680,0,replaced by log rows
+ndep_pgp91_2019_04,2019,Altosid Pellet WSP,Rubber Gloves,5,Packets,5,0,replaced by log rows
+ndep_pgp91_2019_05,2019,Altosid XR Ingot,Rubber Gloves,85,Ingots,80,5,"partly covered by log rows, remainder kept in summary"
+ndep_pgp91_2019_06,2019,Anvil 2 + 2 ULV,ULV Fogger,20.6,Gallons,20.6162,0,replaced by log rows
+ndep_pgp91_2019_07,2019,MetaLarv S-PT,Rubber Gloves,0.75,lbs.,0.75,0,replaced by log rows
+ndep_pgp91_2019_08,2019,MetaLarv S-PT,Rotary Aircraft,2560.0,lbs.,2560,0,replaced by log rows
+ndep_pgp91_2019_09,2019,Pyronyl 525,ULV Fogger,5.27,Gallons,5.4688,0,replaced by log rows
+ndep_pgp91_2019_10,2019,Vectolex FG,Rubber Gloves,35.7,lbs,35.73,0,replaced by log rows
+ndep_pgp91_2019_11,2019,Vectolex FG,Rotary Aircraft,15440.0,lbs,15440,0,replaced by log rows
+ndep_pgp91_2019_12,2019,Vectolex FG,Powered Backpack Sprayer,82.0,lbs,82,0,replaced by log rows
+ndep_pgp91_2019_13,2019,Zenivex E20,Hand Fogger,0.08,Gallons,0.0781,0,replaced by log rows

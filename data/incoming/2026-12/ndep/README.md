@@ -2,13 +2,20 @@
 
 Tracker id: ndep.
 
-The earlier permit index from PGP.xlsx is kept. This pass catalogues the 43 scanned permit files (310 pages) and transcribes annual product totals and the 2024 PGP-91 treatment log. Values were checked against the page images. Units are as printed. Nothing illegible was filled in, and no value was estimated.
+The earlier permit index from PGP.xlsx is kept. This load catalogues the 43 scanned permit files (310 pages), transcribes the annual product totals, and transcribes every PGP-91 Washoe County mosquito treatment log. Values were checked against the page images. Units are as printed. No value was estimated.
 
-## What was transcribed
+## Staged records
 
-`ndep-annual-use.csv` has 187 product lines. 128 were already transcribed from the annual reports. 59 more are the PGP-75, PGP-81 and PGP-83 tables printed in the same Humboldt-Toiyabe forest summaries as PGP-82.
+Staging source 176, `nv_ndep_pgp_annual_use_summaries`, holds 1,115 rows:
 
-These annual lines are stored as 17 unmapped summaries, one per permit and reporting year, in staging source 176, `nv_ndep_pgp_annual_use_summaries`.
+- 1,098 dated PGP-91 treatment log applications, 1,093 of them mapped.
+- 17 unmapped annual use summaries, one per permit and reporting year.
+
+The Nevada page and `states/maps/nv.png` now show 2,690 state and local records: the earlier 1,592 plus these 1,098 applications. The annual summaries are not added to that count.
+
+## Annual use
+
+`ndep-annual-use.csv` has 187 product lines from the annual reports, including the PGP-75, PGP-81 and PGP-83 tables printed in the same Humboldt-Toiyabe forest summaries as PGP-82.
 
 | Permit | Reporting year | Document | Page | Product lines |
 |---|---|---|---:|---:|
@@ -32,46 +39,64 @@ These annual lines are stored as 17 unmapped summaries, one per permit and repor
 
 Forest Service amounts are the printed "Total AI Applied" or "Estimated Total AI Applied". The unit is not printed, so none is assigned. Acres are "total acres within 100 ft intercept of noxious weeds and streams". PGP-75, PGP-81 and PGP-83 are Nevada districts. They are stored as Nevada.
 
-### 2024 PGP-91 treatment log
+## PGP-91 treatment logs
 
-`ndep-pgp91-2024-treatment-log.csv` has the 40 Appendix B records in the Annual Report for 2024, pages 9-12. Record numbers run from 1 to 40 with no gap. Dates run from April 24, 2024 to September 26, 2024. Coordinates are as printed, to 6 decimal places, and fall in the Reno-Sparks area of Washoe County (latitude 39.196191 to 39.901273, longitude -119.985176 to -119.685494).
+`ndep-pgp91-treatment-logs.csv` has one row per log record.
 
-Summed by product and method, the log matches the 2024 annual table for every granular product line:
+| Year | File | Pages | Rows | Dates | Mapped |
+|---|---|---|---:|---|---:|
+| 2019 | PGP-91_06 | 9-28 | 70 | 2019-05-01 to 2019-09-13 | 65 |
+| 2021 | PGP-91_04 | 2-45 | 261 | 2021-04-23 to 2021-09-17 | 261 |
+| 2022 | PGP-91_03 | 9-29 | 159 | 2022-05-03 to 2022-09-21 | 159 |
+| 2023 | PGP-91_02 | 14-28 | 89 | 2023-04-19 to 2023-10-17 | 89 |
+| 2024 | PGP-91_02 | 9-12 | 40 | 2024-04-24 to 2024-09-26 | 40 |
+| 2025 | PGP-91_01 | 10-57 | 479 | 2025-06-25 to 2025-10-29 | 479 |
 
-| Product | Method | Log lbs | Annual table |
-|---|---|---:|---:|
-| Altosid P35 | Agras T40 UAS | 493 | 493 lbs |
-| Altosid P35 | Backpack Blower | 20 | 20 lbs |
-| Altosid P35 | Rotary Aircraft | 3760 | 3760 lbs |
-| Altosid P35 | Rubber Gloves | 5 | 5 lbs |
-| Altosid Pellet | Rubber Gloves | 1 | 1 lbs |
-| Duplex-G | Agras T40 UAS | 942.9 | 942.9 lbs |
-| Duplex-G | Backpack Blower | 6.5 | 6.5 lbs |
-| Duplex-G | Rotary Aircraft | 2800 | 2800 lbs |
-| Duplex-G | Rubber Gloves | 6.25 | 6.25 lbs |
-| Metalarv | Backpack Blower | 60 | 60 lbs |
-| Vectolex FG | Agras T40 UAS | 73 | 73 lbs |
-| Vectolex FG | Backpack Blower | 12 | 12 lbs |
-| Vectolex FG | Rotary Aircraft | 1200 | 1200 lbs |
-| Vectolex FG | Rubber Gloves | 21 | 21 lbs |
-| VectoMax FG | Agras T40 UAS | 336 | 336 lbs |
-| VectoMax FG | Rotary Aircraft | 1840 | 1840 lbs |
+Each log is split across two to five pages joined by record number. Record numbers run without gaps. In 2022, Record No. 6 is printed twice for two different dates and places, so 159 rows are numbered 1-158; both are kept.
 
-The log does not list the tablet lines on the annual table: 4-Star Briquet 25 Tablets, Altosid XR Briquet 649 Tablets, and Natular XRT 8 Tablets. Record 7 is Altosid XR, formulation Granule, 0.25 lbs, not those briquets. The narrative on page 3 says the treated waters are listed in Appendix B, and that an additional 680 storm drains were treated and are represented in the annual table. Because the log is not complete against the annual table, it does not replace the 2024 annual summary. The 40 dated rows are stored as detail, with `counts_toward_totals` set to no, so the log and the summary are not both counted.
+The 2023 log is bound into the 2024 annual report. Its page headers read "2023 General National Pollution Dischard Elimination System NDEP Permit Number: PGP-91", and every date is in 2023. There is no 2023 annual table.
 
-The same 2024 file also binds a 2023 Appendix B log, pages 14-28. That year was not requested and is not transcribed.
+### Method
 
-Applicator names and location text, including street addresses, are not committed. Coordinates are kept at the printed 6 decimal places, the same precision used by earlier mosquito loads.
+Pages were rotated and deskewed, grid lines were removed, and each table was read twice with tesseract: once as a whole page and once by column. Disagreements and cells whose digit count or decimal point did not match the image were read by eye. Rows from every year were spot-checked against the page images, with more checks in 2021 and 2023, which have no annual table. No value was illegible.
 
-### Other logs
+### Fields
 
-- The 2025 Appendix B log, records 1-479, pages 10-57, is readable, but it was not transcribed as dated rows in this pass. It was read for the discrepancy questions. Coordinates on the first page are printed to 3 decimal places. Many location cells are street addresses, which would be dropped.
-- The 2022 Appendix B log is readable. It was read for the rotary comparison and was not transcribed as dated rows.
-- The 2021 log (PGP-91_04) has dates and coordinates. It was not transcribed. The 2021 annual report does not include the product-total table, so there is no annual summary to reconcile it against.
-- The 2019 appendix was not transcribed.
-- The 2020 Douglas County Mosquito Abatement chemical-use detail appendix lists site names, dates, products, amounts and acres, and no coordinates. It stays on the annual summary. It does confirm the one Altosid Briquette XR 150 application: 150.0000 briquet and 30.42795 acres on April 24, 2020.
+- `product` uses one name per EPA registration number. The logs print "4-Start Briquet"; it is stored as 4-Star Briquet, the name on the annual tables. Three 2021 Agnique MMFG rows print EPA number 853263-30; they are stored as 53263-30 with a note.
+- `application_method` follows the annual table wording: Gloves is Rubber Gloves, Helicopter Service is Rotary Aircraft, the truck foggers are ULV Fogger and the hand foggers are Hand Fogger.
+- `amount_as_written` and `amount_column` give the printed value and its column. Where the log names no unit for a quantity, the unit is `count`. 2019 fogging rows use Total gal. Fourteen 2021 rows also print 1 in Qty Applied beside a pounds or fluid ounce amount; the measured amount is used.
+- `water_type` is the printed water or area category.
+- Coordinates are kept as printed, up to 6 decimal places, the precision of the other mosquito loads in staging. 2025 longitudes are printed to at most 3 decimals.
+- `county` comes from the coordinates on Census 2023 county boundaries. All rows are in Washoe County. Two rows near latitude 40.44 are in northern Washoe County.
+- Applicator names, location text, addresses and comments are not committed.
 
-## Suspect values kept out of totals
+### Reconciliation with the annual tables
+
+`ndep-log-reconciliation.csv` compares each PGP-91 annual line with the log sum for the same product and method.
+
+- 2019: 11 of 13 lines match, three of them within rounding. Altosid XR Ingot is 80 in the log and 85 on the annual table; the other 5 stay in the summary. Pyronyl 525 is 5.4688 gallons in the log (700 oz) and 5.27 on the annual table; the log rows are used.
+- 2022: only Altosid P35 by Rotary Aircraft, 2800 lbs, matches. See below.
+- 2024: all 16 granular lines match. The three tablet lines are not in the log and stay in the summary.
+- 2025: the five granular and packet lines match exactly. 4-Star Briquet is 85 of 128 tablets and Natular XRT is 386 of 4,018; the remainders stay in the summary. The report says additional storm drains are included in the annual table. The two VectoMax FG lines stay out of totals.
+- 2021 and 2023 have no annual table.
+
+A log row replaces the matching annual line. A line the log does not cover, or the part it does not cover, stays in that year's reduced unmapped summary. No amount is counted twice.
+
+### 2022 amounts
+
+The 2022 Lbs column does not line up with the other columns. Rotary aircraft rows of 46 to 308 acres show 1.25 lbs or less, and ground rows under 2 acres show 720 to 1,600 lbs. The ground values 800, 800 and 1,600 equal the VectoMax FG rotary total of 3,200, and 720 plus the four following rotary values equals the Vectolex FG rotary total of 6,720. The Duplex-G rotary total of 3,760 lbs is plausible for the five Duplex-G flights (790 acres), but the log has no matching large values for the four July 14 flights. The log's pounds add up to 13,592.35 against 16,555.22 on the annual table. Seventeen "Tablet or Fish" rows also name granular products.
+
+The four Altosid P35 rotary rows that match the annual table keep their amounts. The other 155 rows are staged as dated, located applications with the printed amount kept in `raw_props` and left out of totals, and the remaining 2022 annual lines stay in the summary.
+
+### Other log values left out of totals
+
+- 2025: 330 tablet rows print AcresTreat of 0.15 to 25, nearly all storm drains. Those acres are left blank and kept as written.
+- 2025 Record No. 51: Vectolex FG printed as Tablet with Quantity 1. The amount is left out of totals.
+- 2021 Record No. 125, 128 and 134 and 2023 Record No. 61 print 0 in every amount column. The amount is blank.
+- 2019 Record No. 2, 16, 35 and 54 repeat the latitude digits in the longitude, and Record No. 53 falls in Carson City while the log says Reno. These five rows are staged unmapped in Washoe County, with the printed coordinates in `raw_props`.
+- 2021 Record No. 8-12 repeat the places, products and amounts of Record No. 3-7 later the same day. They are kept as separate numbered records.
+
+## Suspect annual values kept out of totals
 
 The as-written value is preserved. Nothing was estimated or swapped.
 
@@ -80,13 +105,15 @@ The as-written value is preserved. Nothing was estimated or swapped.
 - PGP-82 2014, page 2: Weedar-64 AI printed as 0 while acres are 39.0. The 0 is kept as written and not used in totals.
 - Douglas County Mosquito Abatement Annual Report 2020: 150 XR briquets on 30.42795 acres in one application. The detail appendix repeats both figures. The acres are kept as written and not used in totals.
 - Douglas County season 2014: Altosid XRG granuels 569 ea. Kept as written and not used in totals. The same product is in lbs in 2012 and 2013.
-- The 2025 annual table lists VectoMax FG 336 lbs by Agras T40 UAS and 1840 lbs by Rotary Aircraft. Those amounts are kept as written and not used in totals. See the questions below.
+- The 2025 annual table lists VectoMax FG 336 lbs by Agras T40 UAS and 1840 lbs by Rotary Aircraft. Those amounts are kept as written and not used in totals.
 
 Repeated season or aerial acres are stored once in `group_acres_as_written`, on the first line of the group, rather than on every product line. That applies to the Douglas season acres for 2012, 2013 and 2014, the 2022 season total 10797.07, the 2022 aerial adulticide acres 5450, and the 2020 aerial adulticide acres 5000.
 
 ## Build
 
-`build_ndep_staged_rows.py` reads the two committed CSVs and writes `ndep-staged-rows.csv`. That file is the set of staging records: 17 annual summaries and 40 dated 2024 log rows.
+- `build_ndep_staged_rows.py` reads `ndep-annual-use.csv` and `ndep-pgp91-treatment-logs.csv` and writes `ndep-staged-rows.csv` and `ndep-log-reconciliation.csv`.
+- `build_ndep_catalogue.py` writes `ndep-file-catalogue.csv` from the scanned files.
+- `render_nv_map.py` renders `states/maps/nv.png`. It needs `shp_poly.py`, `counties_cb/` (Census cb_2023_us_county_20m), `glyph_nv.json`, `pts_sr_NV.json` and `pts_usfs_NV.json`.
 
 ## Catalogue
 
@@ -112,38 +139,29 @@ The 2012 treatment maps in the Humboldt-Toiyabe National Forest 2012 Annual Repo
 
 ## Not transcribed
 
-- Dated rows from the 2025, 2022, 2021 and 2019 PGP-91 logs, and the 2023 log bound into the 2024 report.
-- The 2020 Douglas detail appendix, which has no coordinates.
+- The 2020 Douglas County Mosquito Abatement chemical-use detail appendix lists site names, dates, products, amounts and acres, and no coordinates. It stays summarized in the 2020 annual summary.
 - Treatment maps, beyond the state-line check above.
-- Cover letters for later Douglas mosquito annual reports (2025, 2023, 2019, 2017, 2016, 2015) and the 2014 Washoe cover letters, which have no product amounts in the file.
+- Cover letters that have no product amounts in the file.
 - The undated PGP-93 best-practices plan is not among the 43 files.
 
 ## Questions for the source
 
-Tracker id: ndep.
+Tracker id: ndep. Page numbers are the page of the scanned file.
 
-1. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 2 and page 3, prints "Permit Number: PGP-19" and "Site Permit Number PGP-19". The appendix pages print PGP-91. The same PGP-19 label is on the Annual Report for 2024, December 31, 2024, page 2; the Annual Report for 2022, December 31, 2022, page 2; and the Annual Report for 2019, December 31, 2019, page 2. Is PGP-19 a separate site number, or is it meant to be PGP-91?
-2. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 4, lists VectoMax FG, EPA Reg. No. 73049-429, Agras T40 UAS, 336 lbs, and Rotary Aircraft, 1840 lbs. Page 7 says "No UAS treatments were conducted in 2025." The 2025 Appendix B log, pages 10-57, shows Rubber Gloves and Backpack Blower, and no UAS, rotary aircraft, or VectoMax FG. The 2024 Appendix B log, pages 11-12, records VectoMax FG 1840 lbs by Rotary Aircraft on August 28, 2024, and 336 lbs by Agras T40 UAS on September 5, 2024. Were the 2025 VectoMax FG lines copied from 2024?
-3. The PGP-91 Annual Report for 2025, dated December 31, 2025, page 3, and the Annual Report for 2024, dated December 31, 2024, page 3, both say an additional 680 storm drains were treated in that year. The 2025 Appendix B log labels most of its rows stormdrain, on the order of 440 rows, not 680. Is 680 a count of drains, and is it correct for both years?
-4. The file named "PGP-84 Discharge Monitoring Report 2021-02-17" contains the Douglas County Mosquito Abatement District Annual Report 2020, dated January 21, 2021. The evaluation form on page 1 of that file is marked PGP-84 in the corner, and the permit number field is NVG870001. The permit index lists PGP-84 as Douglas County Weed Control and PGP-93 as Douglas County Mosquito Abatement. Was this 2020 mosquito report filed under PGP-84, or is it the PGP-93 report?
-5. The Douglas County Mosquito Abatement NPDES Report received February 4, 2013, for the first year of treating, says "Larvaciding: Total acres treated were 26,110". The next two season reports say 482.87 acres and 481 acres. Is 26,110 acres correct for the first year?
-6. The Humboldt-Toiyabe National Forest 2014 Annual National Pesticide Discharge Permit Summary, PGP-82 Carson and Bridgeport table, page 2, prints Plateau as Estimated Total AI Applied 18.5 and acres 0.0821. Telar XP on the next line prints acres 18.5. Were the Plateau values entered in the opposite columns?
-7. Please send the PGP-91 treatment logs for 2025, 2022, 2021 and 2019, and the 2020 Douglas County Mosquito Abatement chemical-use detail, in spreadsheet form. The scanned logs are hard to transcribe reliably from the page images, and a spreadsheet would keep the dates, products, amounts and coordinates.
-8. Please send the report bodies that are missing where the file is only a cover letter or form: Douglas County Mosquito Abatement annual reports for 2025, 2023, 2019, 2017, 2016 and 2015; Washoe County Health District 2014 cover letters; and the Humboldt-Toiyabe 2016 annual report, whose transmittal is dated August 7, 2017. The likely explanation is that the report itself was filed separately from the cover letter.
-
-The 2024 log supports the 2024 annual VectoMax FG amounts, so that earlier question is settled. The 2025 log records Altosid WSP as Tablet, quantities 1 and 15, which sum to the annual 16, so the missing unit is a tablet count. The 2022 log records Altosid P35 by Rotary Aircraft as 560, 640, 400 and 1200 lbs, which sum to 2800, matching the 2022 annual table. The 2024 log records Altosid P35 by Rotary Aircraft as 3760 lbs and Duplex-G by Rotary Aircraft as 2800 lbs, matching the 2024 annual table. The cross-year swap is not supported for those confirmed figures. The 2022 Duplex-G rotary rows print small Lbs values and do not sum to the annual 3760, so that one annual figure is not confirmed by the log.
-
-"Metulfuron" is printed that way on the forest tables, including the 2014 PGP-83 Telar XP line. It is the source spelling, not a transcription change.
-
-## Earlier permit index
-
-# Nevada Division of Environmental Protection (NDEP) — Tahoe-Area Pesticide General Permits (2026-12-17)
-
-**Status: Not loaded.** Permit index only; no chemical names, application records, poundages, acreages, or coordinates are present in this release.
-
-## Source
-- `PGP.xlsx` (10,554 bytes, SHA-256 `5b2166853d1e1a51296f649a8ce25f32190c178f5a224da4e5b90b8211aef7f4`), delivered 2026-12-17 as NDEP's response listing 4 approved Pesticide General Permits that may be in the Tahoe Basin (`GerPermitsRpt`, print date 2026-12-16; `Sheet1` empty). Raw workbook is not committed.
-- Full permit documents are hosted in NDEP's interactive OnBase Public Access web application (`https://ndep-onbase.nv.gov/`, document type `NDEP - BWPC - Pesticide General Permit`, searched by permit number) and were **not retrieved** in this pass.
+1. PGP-91 Annual Report for 2025, dated December 31, 2025 (file "Annual Report 2026-01-05"), page 4, Section C.2.3.3.4. The table lists Product Name VectoMax FG, EPA Reg. No. 73049-429, with Application Method Agras T40 UAS and Amount Applied 336 lbs, and Rotary Aircraft with 1840 lbs. Page 7 says no UAS treatments were conducted in 2025, and the 2025 Appendix B log on pages 10-57 has no VectoMax FG, UAS or rotary aircraft rows. The same two amounts are in the 2024 Appendix B log (file "Annual Report 2024-12-31", page 12, Record No. 38 and 39). Were these two lines carried over from the 2024 report by mistake?
+2. Same 2025 report, page 4. Amount Applied for Natular XRT (8329-84) is 4018 Tablets and for 4-Star Briquet (83362-3) is 128 Tablets. The Quantity column of the 2025 Appendix B log, pages 10-57, adds up to 386 and 85. Page 3 says an additional 680 storm drains were treated in 2025 and are included in Section C.2.3.3.4. Is the difference of 3,632 Natular XRT tablets the amount used in those 680 drains, and is 4018 correct?
+3. Same 2025 Appendix B log, pages 11-57, column AcresTreat. 330 tablet rows, nearly all with WaterType stormdrain, print 0.15, 0.25, 1, 2 or 25 for one to three tablets. On most 4-Star Briquet rows AcresTreat equals Quantity (for example Record No. 2-6 on page 11). Record No. 399 on page 49 prints 25. Does AcresTreat hold treated acres on these rows, or another measure such as a tablet count or a default value?
+4. PGP-91 Annual Report for 2022, dated December 31, 2022 (file "Annual Report 2022-12-30"), Appendix B, pages 9-29. The Lbs column appears shifted against the Product and Equipment columns. On page 13, Record No. 28-31 are Rotary Aircraft treatments of 122 to 298 acres with Lbs of 0.25 to 1.25, while Record No. 37-40 are Rubber Gloves treatments under 2 acres with Lbs of 800, 800, 1600 and 800. On page 25, Record No. 144 (Backpack Blower) has 720 and Record No. 149 (Rotary Aircraft, 94 acres) has 0.05. The four Duplex-G Rotary Aircraft rows on page 22 (Record No. 100-103, July 14, 2022) have Lbs of 1 or less. The page 6 annual table gives Duplex-G Rotary Aircraft 3760 Pounds, VectoMax FG Rotary Aircraft 3200 Pounds and Vectolex FG Rotary Aircraft 6720 Pounds. Is the page 6 table the correct 2022 total, and is there a corrected Appendix B?
+5. Same 2022 Appendix B, pages 10-28. 17 rows with Formulation "Tablet or Fish" and a Quantity list Product Altosid P35 or Vectolex FG, which are granules (for example both rows numbered Record No. 6 on page 10). Were these rows a tablet or briquet product? Record No. 6 is also printed twice on pages 9 and 10; are both rows separate treatments?
+6. PGP-91 Annual Report for 2019, dated December 31, 2019 (file "Annual Report 2020-04-03"), appendix. Record No. 2, 16, 35 and 54 (pages 10, 15 and 20) print Latitude 39.660943 and Longitude -119.660943. The longitude appears to repeat the latitude digits. Record No. 53 (page 20) prints Latitude 39.119355, which falls in Carson City, while the Muni column on page 19 says Reno. Are corrected coordinates available for these rows?
+7. PGP-93 Douglas County Mosquito Abatement NPDES Report received February 4, 2013 (file "Compliance Report 2013-02-04"), page 1, line "Larvaciding: Total acres treated were 26,110". The 2013 and 2014 reports give 482.87 and 481 acres. Is 26,110 the correct larvicide acreage for 2012, or does it include another area or unit?
+8. Humboldt-Toiyabe National Forest 2014 Annual National Pesticide Discharge Permit Summary (PGP-82 file "Annual Sampling 2014-07-08"), page 2, PGP-82 table. Plateau (241-365) has Estimated Total AI Applied 18.5 and Total acres within 100ft intercept of noxious weeds and streams 0.0821. The next row, Telar XP, has 18.5 acres, and Plateau in the PGP-81 table on the same page has AI 0.04751. Were the Plateau values entered in the wrong columns? On the same table, Weedar-64 (71368-1) has Estimated Total AI Applied 0 with 39.0 acres. What was the Weedar-64 amount?
+9. The following files contain only a cover letter or part of an annual report. Please send the missing report pages if they are on file. The likely explanation is that the report body was filed separately from the cover letter.
+   - PGP-93, Douglas County Mosquito Abatement District: 2025 annual report (cover letter dated February 19, 2026), 2023 (February 18, 2024), 2019 (January 21, 2020), 2017 (January 22, 2018), 2016 (January 19, 2017) and 2015 (January 18, 2016).
+   - PGP-91, Washoe County Health District: 2014 annual report (cover letter dated January 13, 2015) and the annual report with cover letter dated January 13, 2014.
+   - PGP-91, 2021 annual report (cover letter dated December 31, 2021): the Section C.2.3.3.4 product-total table is missing between pages 2 and 3.
+   - PGP-91, 2023: the 2023 treatment log is bound into the 2024 annual report (file "Annual Report 2024-12-31", pages 14-28), but there is no 2023 annual report.
+   - PGP-82, Humboldt-Toiyabe National Forest: 2016 annual report with maps, enclosed with the transmittal received August 7, 2017 (file "Discharge Monitoring Report 2017-08-07"). The transmittal says treatment maps for PGP-75 and PGP-81 were included.
 
 ## California Scope Assessment
 SprayMap California covers California's 58 counties; Nevada-only permits (including Washoe County, NV and Douglas County, NV) are out of scope for California map loads.
