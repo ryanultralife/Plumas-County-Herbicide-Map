@@ -40,11 +40,11 @@ PR #421 was already merged before the rework could be added to it. This folder i
 | 24-pa-downingtown-borough.txt | Borough of Downingtown (PA), Open Records Officer | pa-downingtown-borough-herbicide | Unsent Gmail draft r1497950935529997474 |
 | 25-pa-kennett-square-borough.txt | Borough of Kennett Square (PA), Open Records Officer | pa-kennett-square-borough-herbicide | Unsent Gmail draft r3710241345769842751 |
 | 26-id-clearwater-county-road.txt | Clearwater County Road and Bridge Department (ID) | id-clearwater-county-road-herbicide | Unsent Gmail draft r-1535117195966505372 |
-| 27-ny-delaware-county-dpw.txt | Delaware County Department of Public Works (NY) | ny-delaware-county-dpw-herbicide | Unsent Gmail draft r1312825645212477978 |
-| 28-nh-epping-town.txt | Town of Epping (NH), Town Clerk | nh-epping-town-herbicide | Unsent Gmail draft r-2783215886355194688 |
+| 27-ny-delaware-county-dpw.txt | Delaware County (NY), FOIL Officer | ny-delaware-county-dpw-herbicide | Unsent Gmail draft r1312825645212477978 |
+| 28-nh-epping-town.txt | Town of Epping (NH), Town Administrator | nh-epping-town-herbicide | Unsent Gmail draft r-2783215886355194688 |
 | 29-wi-middleton-city.txt | City of Middleton Public Works Department (WI) | wi-middleton-city-herbicide | Unsent Gmail draft r-3851282265469444761 |
 | 30-ga-lowndes-county.txt | Lowndes County (GA), County Clerk | ga-lowndes-county-herbicide | Unsent Gmail draft r-7851673172205572640 |
-| 31-ga-carroll-county.txt | Carroll County (GA), Open Records, Sheriff's Office | ga-carroll-county-herbicide | Unsent Gmail draft r-7104093349779638121 |
+| 31-ga-carroll-county.txt | Carroll County (GA), County Clerk, Open Records | ga-carroll-county-herbicide | Unsent Gmail draft r-7104093349779638121 |
 | 32-ga-henry-county.txt | Henry County (GA), Open Records Officer | ga-henry-county-herbicide | Unsent Gmail draft r7312570461585593104 |
 | 33-nc-craven-county.txt | Craven County (NC), Public Information Officer | nc-craven-county-herbicide | Unsent Gmail draft r-3686626023095521311 |
 | 34-nc-harnett-county.txt | Harnett County (NC), Legal Department public records | nc-harnett-county-herbicide | Unsent Gmail draft r-4971573841487744034 |
@@ -82,12 +82,28 @@ Texas fillers kept only where the county publishes an email route for public inf
 
 Downingtown and Kennett Square drafts carry a completed Right-to-Know form as a Gmail attachment only. The forms are not stored in this folder.
 
+## Recipient routing audit, 2026-12-29
+
+The 36 items added in the rework and the 5 kept Texas items were checked against each agency's own public records page. The source page for each is in the WHY EMAIL line of its file.
+
+Retargeted, still unsent:
+
+| File | Change | Reason |
+|---|---|---|
+| 27-ny-delaware-county-dpw.txt | Department of Public Works commissioner address to the county FOIL email | The county Freedom of Information Law document list says records can be requested by email to the county FOIL email. |
+| 28-nh-epping-town.txt | Town Clerk office email to the Town Administrator office email | The town Right-to-Know Policy says the Town Administrator coordinates Right-to-Know requests and encourages requests to the Town Administrator. |
+| 31-ga-carroll-county.txt | Sheriff's Office records inbox to the county open records email of the County Clerk | The county Open Records Request page says the County Clerk's office handles public records requests for Board of Commissioners records and lists the county open records email. The Sheriff's Office page is for sheriff records. The county asks for the requestor's name and contact information, so the Gmail draft now includes the requester name and mailing address, without the phone. |
+
+No item was dropped. The other audited items stay on the route their agency publishes: designated records, clerk or public information emails where the agency names one, or the department that keeps the records where the agency names no separate records email and email to that department is allowed. None of the kept routes is a police, sheriff, court or elections inbox.
+
+Downingtown: the fee-notification amount on the attached standard form is set to $0. Kennett Square: the attached borough form was corrected so the Email and electronic-copies boxes are marked, the date is 12/29/2026, and the records description no longer overlaps the form text. It has no requester signature line and no fee agreement.
+
 ## Named items not drafted
 
 | Item | Reason |
 |---|---|
 | Framingham, MA | The Records Access Officer directory lists phone and fax and links to the online public records request page. No email channel confirmed. Held as portal. |
-| Delaware County, NY | Drafted in the rework to the Department of Public Works address published in the official 2026 county directory. |
+| Delaware County, NY | Drafted in the rework. A routing audit retargeted it from the Department of Public Works commissioner address to the county FOIL email published in the county Freedom of Information Law document list. |
 | Downingtown, PA | Drafted in the rework. The borough says the uniform Right-to-Know form may be submitted electronically. The completed form is attached to the Gmail draft. |
 | Kennett Square, PA | Drafted in the rework. The borough policy allows the borough form or the state form by email to the Open Records Officer. The completed borough form is attached to the Gmail draft. |
 | Middleton, WI | Drafted in the rework to the Public Works Department address published on the city Public Works page. |
@@ -95,7 +111,7 @@ Downingtown and Kennett Square drafts carry a completed Right-to-Know form as a 
 | Powell County, MT | The clerk page returned not found, and no county records email was verified. Held. |
 | Latah County, ID | The auditor public records form includes a signature acknowledgment, and the contacts page lists phones, not an email. Held. |
 | Clearwater County, ID | Drafted in the rework to the Road and Bridge address published in the county employee directory. The address is in the Gmail draft only. |
-| Epping, NH | Drafted in the rework to the Town Clerk office email published on the Town Clerk page. |
+| Epping, NH | Drafted in the rework. A routing audit retargeted it from the Town Clerk office email to the Town Administrator office email given in the town Right-to-Know Policy, which says the Town Administrator coordinates Right-to-Know requests. |
 | Vail, CO | The public records page points to a records portal and does not list a records email. Portal text was not prepared. |
 | Avon, CO | The public documents page says a public records request is still needed, and no records email was found. |
 | Town of Eagle, CO | The town says requests should be delivered to the Town Clerk on the Town of Eagle Public Information Request form. Not emailed around that form. |

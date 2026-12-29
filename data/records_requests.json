@@ -26583,7 +26583,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r1497950935529997474, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/24-pa-downingtown-borough.txt."
+      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r1497950935529997474, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/24-pa-downingtown-borough.txt. [2026-12-29 routing audit] Fee-notification amount on the attached standard form set to $0. Still an unsent draft."
     },
     {
       "id": "pa-kennett-square-borough-herbicide",
@@ -26597,7 +26597,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r3710241345769842751, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/25-pa-kennett-square-borough.txt."
+      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r3710241345769842751, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/25-pa-kennett-square-borough.txt. [2026-12-29 routing audit] Attached borough form corrected: Email and electronic-copies boxes marked, dated 12/29/2026. Still an unsent draft."
     },
     {
       "id": "id-clearwater-county-road-herbicide",
@@ -26615,7 +26615,7 @@
     },
     {
       "id": "ny-delaware-county-dpw-herbicide",
-      "agency": "Delaware County Department of Public Works (NY)",
+      "agency": "Delaware County (NY), FOIL Officer",
       "county": "Delaware County, NY",
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
@@ -26625,11 +26625,11 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r1312825645212477978, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/27-ny-delaware-county-dpw.txt."
+      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r1312825645212477978, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/27-ny-delaware-county-dpw.txt. [2026-12-29 routing audit] Retargeted to the county FOIL email published in the county Freedom of Information Law document list. Still an unsent draft."
     },
     {
       "id": "nh-epping-town-herbicide",
-      "agency": "Town of Epping (NH), Town Clerk",
+      "agency": "Town of Epping (NH), Town Administrator",
       "county": "Rockingham County, NH",
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
@@ -26639,7 +26639,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-2783215886355194688, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/28-nh-epping-town.txt."
+      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-2783215886355194688, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/28-nh-epping-town.txt. [2026-12-29 routing audit] Retargeted to the Town Administrator office email given in the town Right-to-Know Policy. Still an unsent draft."
     },
     {
       "id": "wi-middleton-city-herbicide",
@@ -26671,7 +26671,7 @@
     },
     {
       "id": "ga-carroll-county-herbicide",
-      "agency": "Carroll County (GA), Open Records, Sheriff's Office",
+      "agency": "Carroll County (GA), County Clerk, Open Records",
       "county": "Carroll County, GA",
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
@@ -26681,7 +26681,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-7104093349779638121, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/31-ga-carroll-county.txt."
+      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-7104093349779638121, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/31-ga-carroll-county.txt. [2026-12-29 routing audit] Retargeted from the Sheriff's Office records inbox to the county open records email listed on the county Open Records Request page. Requester name and mailing address added in the Gmail draft because the county asks for them. Still an unsent draft."
     },
     {
       "id": "ga-henry-county-herbicide",
