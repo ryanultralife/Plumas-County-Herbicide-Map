@@ -5163,7 +5163,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-100 2026-12-18] New Florida public records request drafted, not sent. Official channel: MyCustHelp portal https://fdacs.mycusthelp.com/WEBAPP/_rs/supporthome.aspx. The FDACS Public Records Requests page (https://www.fdacs.gov/Contact-Us/Public-Records-Requests) links to the FDACS Public Records Center at https://fdacs.mycusthelp.com/WEBAPP/_rs/supporthome.aspx, which loads as the Florida Department of Agriculture and Consumer Services Public Records Center. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/057-fl-fdacs-pesticide-records-portal.txt. Law cited: Florida Public Records Act, Fla. Stat. Ch. 119. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide inspection, enforcement and applicator records, right-of-way and public agency herbicide applications, database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-100 2026-12-18] New Florida public records request drafted, not sent. Official channel: MyCustHelp portal https://fdacs.mycusthelp.com/WEBAPP/_rs/supporthome.aspx. The FDACS Public Records Requests page (https://www.fdacs.gov/Contact-Us/Public-Records-Requests) links to the FDACS Public Records Center at https://fdacs.mycusthelp.com/WEBAPP/_rs/supporthome.aspx, which loads as the Florida Department of Agriculture and Consumer Services Public Records Center. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-nationwide-100/057-fl-fdacs-pesticide-records-portal.txt. Law cited: Florida Public Records Act, Fla. Stat. Ch. 119. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide inspection, enforcement and applicator records, right-of-way and public agency herbicide applications, database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [area-gaps evening 2026-12-28] Re-checked: the FDACS Public Records Requests page still points to the Public Records Center portal and lists no public records email. The portal request page offers \"Submit Anonymously\" for a first online request, so an account is not required, but it says FDACS cannot communicate directly with an anonymous requester. Portal text re-prepared, not submitted: records-requests/outbox/2026-12-28-evening/01-fl-fdacs-pesticide-records-portal.txt. Status stays drafted."
     },
     {
       "id": "fl-fdot-roadside",
@@ -17777,7 +17777,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sweep 2026-12-23 evening] New CPRA request drafted, not sent. Unsent Gmail draft ID: r2230966259863952237. Official channel: email. The City of Carlsbad City Records page (https://www.carlsbadca.gov/?navid=6900) describes requesting records and lists the City Clerk office email as the contact. carlsbadca.gov has working MX records (checked 2026-12-23). Copy: records-requests/outbox/2026-12-23-evening/01-city-of-carlsbad-pca.txt. No earlier request to this City was found in this tracker or in the current spraymapca Drafts list. One of the seven larger cities left for a later run by California cities wave 3. Consolidated request covering City streets, parks, water and utilities, and any golf courses operated by the City. Batch notes: records-requests/outbox/2026-12-23-evening/README.md. [march 2026-12-23 evening] Sent by email from spraymapca on 2026-12-23 about 6:20 PM PT (Gmail message 1a2a5dd1d296bca9). Draft r2230966259863952237. 2026-12-24: Acknowledged (ref R006976-122426)."
+      "notes": "[sweep 2026-12-23 evening] New CPRA request drafted, not sent. Unsent Gmail draft ID: r2230966259863952237. Official channel: email. The City of Carlsbad City Records page (https://www.carlsbadca.gov/?navid=6900) describes requesting records and lists the City Clerk office email as the contact. carlsbadca.gov has working MX records (checked 2026-12-23). Copy: records-requests/outbox/2026-12-23-evening/01-city-of-carlsbad-pca.txt. No earlier request to this City was found in this tracker or in the current spraymapca Drafts list. One of the seven larger cities left for a later run by California cities wave 3. Consolidated request covering City streets, parks, water and utilities, and any golf courses operated by the City. Batch notes: records-requests/outbox/2026-12-23-evening/README.md. [march 2026-12-23 evening] Sent by email from spraymapca on 2026-12-23 about 6:20 PM PT (Gmail message 1a2a5dd1d296bca9). Draft r2230966259863952237. 2026-12-24: Acknowledged (ref R006976-122426). [area-gaps evening 2026-12-28] Carlsbad Municipal Water District: no separate request drafted. This request is one consolidated request covering City streets, parks, water and utilities, and the City Utilities pages describe the district as the City water and wastewater provider."
     },
     {
       "id": "il-champaign-county-admin-herbicide",
@@ -19289,7 +19289,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sweep 2026-12-24 afternoon] New CPRA request drafted, not submitted. Official channel: GovQA portal (https://encinitasca.mycusthelp.com/WEBAPP/_rs/SupportHome.aspx). The City of Encinitas Public Records Requests address (https://www.encinitasca.gov/government/government-transparency/public-records-requests) opens the City of Encinitas Public Records Center, the City's GovQA portal, which offers \"Submit Public Records Request\". Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-afternoon/16-city-of-encinitas-pca-portal.txt. No earlier request to this City was found in this tracker, the records-requests letter files, or the spraymapca Sent and Drafts folders, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the San Diego County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-afternoon/README.md. [portal 2026-12-24 afternoon] Not filed: login required, no guest option. Status stays drafted. [portal queue 2026-12-24] Not filed 2026-12-24: portal account required; queued for Dec 26 portal batch. Status stays drafted."
+      "notes": "[sweep 2026-12-24 afternoon] New CPRA request drafted, not submitted. Official channel: GovQA portal (https://encinitasca.mycusthelp.com/WEBAPP/_rs/SupportHome.aspx). The City of Encinitas Public Records Requests address (https://www.encinitasca.gov/government/government-transparency/public-records-requests) opens the City of Encinitas Public Records Center, the City's GovQA portal, which offers \"Submit Public Records Request\". Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-afternoon/16-city-of-encinitas-pca-portal.txt. No earlier request to this City was found in this tracker, the records-requests letter files, or the spraymapca Sent and Drafts folders, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the San Diego County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-afternoon/README.md. [portal 2026-12-24 afternoon] Not filed: login required, no guest option. Status stays drafted. [portal queue 2026-12-24] Not filed 2026-12-24: portal account required; queued for Dec 26 portal batch. Status stays drafted. [area-gaps evening 2026-12-28] The City Clerk page (https://ci.encinitas.ca.us/government/departments/city-clerk) lists the City Clerk's Office email and says the City Clerk responds to public records requests, so the same request was drafted by email instead of the portal that needs an account. encinitasca.gov has working MX records (checked 2026-12-28). Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r8546637531877271269). Copy: records-requests/outbox/2026-12-28-evening/10-city-of-encinitas-pca.txt. Status stays drafted."
     },
     {
       "id": "wy-sheridan-county-weed-pest-herbicide",
@@ -22958,6 +22958,118 @@
       "outcome": null,
       "effect": null,
       "notes": "[area-gaps 2026-12-28] Hold: no records office email address could be verified on the district website. Status drafted."
+    },
+    {
+      "id": "fl-hendry-county-herbicide",
+      "agency": "Hendry County (FL), public records contact",
+      "county": "Hendry County, FL",
+      "program": "Roadside, parks and aquatic weed control herbicide and pesticide application records, IPM or vegetation policy, contracts and treatment-area GIS, 2020-present",
+      "channel": "Email (county public records contact)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[area-gaps evening 2026-12-28] New Florida public records request drafted, not sent. Official channel: email to the public records contact listed on the county Public Records Requests page (https://www.hendryfla.net/public_information/public_records_request.php). hendryfla.net has working MX records (checked 2026-12-28). Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r-1434529583394367862). Copy: records-requests/outbox/2026-12-28-evening/02-fl-hendry-county-herbicide.txt. Law cited: Florida Public Records Act (Fla. Stat. Ch. 119). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: roadside, parks and aquatic weed control herbicide and pesticide application records, IPM or vegetation policy, contracts and treatment-area GIS, January 1, 2020 to present. Public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+    },
+    {
+      "id": "fl-desoto-county-fl-herbicide",
+      "agency": "DeSoto County (FL), Board of County Commissioners, public records contact",
+      "county": "DeSoto County, FL",
+      "program": "Roadside, parks and aquatic weed control herbicide and pesticide application records, IPM or vegetation policy, contracts and treatment-area GIS, 2020-present",
+      "channel": "Email (county public records contact)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[area-gaps evening 2026-12-28] New Florida public records request drafted, not sent. Official channel: email to the public records contact listed on the county Make a Public Records Request page (https://www.desotobocc.com/273/Make-a-Public-Records-Request). desotobocc.com has working MX records (checked 2026-12-28). Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r7094779106473833348). Copy: records-requests/outbox/2026-12-28-evening/03-fl-desoto-county-fl-herbicide.txt. Not a duplicate of ms-desoto-county-herbicide (DeSoto County, Mississippi). Law cited: Florida Public Records Act (Fla. Stat. Ch. 119). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: roadside, parks and aquatic weed control herbicide and pesticide application records, IPM or vegetation policy, contracts and treatment-area GIS, January 1, 2020 to present. Public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+    },
+    {
+      "id": "fl-highlands-county-herbicide",
+      "agency": "Highlands County (FL), Records Management Liaison Officer",
+      "county": "Highlands County, FL",
+      "program": "Roadside, parks and aquatic weed control herbicide and pesticide application records, IPM or vegetation policy, contracts and treatment-area GIS, 2020-present",
+      "channel": "JustFOIA portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[area-gaps evening 2026-12-28] New Florida public records request drafted, not submitted. Official channel: JustFOIA portal https://highlandsfl.justfoia.com/publicportal/home/newrequest, linked from the county Request a Public Record page (https://www.highlandsfl.gov/departments/county_attorney/request_a_public_record.php), which lists no public records email. Portal-ready text prepared, not submitted. The portal form requirements were not inspected field by field; if submitting requires an account, terms, a signature, ID, payment or a human check, stop and note it. Copy: records-requests/outbox/2026-12-28-evening/04-fl-highlands-county-herbicide-portal.txt. Law cited: Florida Public Records Act (Fla. Stat. Ch. 119). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: roadside, parks and aquatic weed control herbicide and pesticide application records, IPM or vegetation policy, contracts and treatment-area GIS, January 1, 2020 to present. Public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+    },
+    {
+      "id": "fl-fwc-invasive-plant-management-herbicide",
+      "agency": "Florida Fish and Wildlife Conservation Commission (FWC), Invasive Plant Management Section",
+      "county": "Statewide, FL",
+      "program": "Aquatic and upland invasive plant herbicide treatment records, yearly summaries, program policy, contracts and treatment-area GIS, 2020-present",
+      "channel": "JustFOIA portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[area-gaps evening 2026-12-28] New Florida public records request drafted, not submitted. Custodian check: the FWC Invasive Plant Management Section page (https://myfwc.com/wildlifehabitats/habitat/invasive-plants/) says the section is the lead agency in Florida responsible for coordinating and funding the statewide programs controlling invasive aquatic and upland plants on public conservation lands and waterways, so FWC holds these records rather than FL DEP. Official channel: JustFOIA portal https://myfwc.justfoia.com/publicportal/home/newrequest, linked from the FWC Public Records Requests page (https://myfwc.com/contact/public-records-requests/), which lists no email. Portal-ready text prepared, not submitted. The portal form requirements were not inspected field by field; if submitting requires an account, terms, a signature, ID, payment or a human check, stop and note it. Copy: records-requests/outbox/2026-12-28-evening/05-fl-fwc-invasive-plant-management-herbicide-portal.txt. Law cited: Florida Public Records Act (Fla. Stat. Ch. 119). No earlier request to this agency was found in this tracker or the spraymapca mailbox."
+    },
+    {
+      "id": "ca-cpuc-utility-vegetation-herbicide",
+      "agency": "California Public Utilities Commission (CPUC), Public Records",
+      "county": "Statewide, CA",
+      "program": "Herbicide and pesticide use in PG&E vegetation management reported in utility wildfire mitigation filings, inspections and audits, 2020-present",
+      "channel": "Email (CPUC public records email)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[area-gaps evening 2026-12-28] New CPRA request drafted, not sent. Official channel: email to the public records address listed on the CPUC Public Records Act Requests page (https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/public-records-act-requests), which also links the CPUC NextRequest portal. cpuc.ca.gov has working MX records (checked 2026-12-28). Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r3237240350017661847). Copy: records-requests/outbox/2026-12-28-evening/06-ca-cpuc-utility-vegetation-herbicide.txt. PG&E itself was not asked because it is investor-owned. Law cited: California Public Records Act (Gov. Code section 7920.000 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox."
+    },
+    {
+      "id": "ca-oeis-utility-vegetation-herbicide",
+      "agency": "Office of Energy Infrastructure Safety (OEIS), Public Records",
+      "county": "Statewide, CA",
+      "program": "Herbicide and pesticide use in PG&E vegetation management reported in wildfire mitigation plan filings, inspections and audits, 2020-present",
+      "channel": "Email (Office public records email)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[area-gaps evening 2026-12-28] New CPRA request drafted, not sent. Official channel: email to the public records address listed on the Office Public Records Act page (https://energysafety.ca.gov/who-we-are/legal-division/pra/). The domain has working MX records (checked 2026-12-28). Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r-3708870565829040907). Copy: records-requests/outbox/2026-12-28-evening/07-ca-oeis-utility-vegetation-herbicide.txt. PG&E itself was not asked because it is investor-owned. Law cited: California Public Records Act (Gov. Code section 7920.000 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox."
+    },
+    {
+      "id": "carlsbad-usd-herbicide",
+      "agency": "Carlsbad Unified School District, Public Records",
+      "county": "San Diego",
+      "program": "School campus, athletic field and grounds herbicide and pesticide application records, Healthy Schools Act records, IPM plan, monthly use reports, contracts and treatment-area GIS, 2020-present",
+      "channel": "Email (District public records email)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[area-gaps evening 2026-12-28] New CPRA request drafted, not sent. Official channel: email. The District Public Records Requests page (https://carlsbadusd.net/cpra) says all records requests should be submitted by email to the District public records address or mailed to the District Office. carlsbadusd.net has working MX records (checked 2026-12-28). Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r-5840543359508120753). Copy: records-requests/outbox/2026-12-28-evening/08-carlsbad-usd-herbicide.txt. Law cited: California Public Records Act (Gov. Code section 7920.000 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox."
+    },
+    {
+      "id": "sd-county-parks-herbicide",
+      "agency": "County of San Diego Department of Parks and Recreation",
+      "county": "San Diego",
+      "program": "County park, preserve, open space and trail herbicide and pesticide application records, monthly use reports, IPM policy, contracts and treatment-area GIS, 2020-present",
+      "channel": "NextRequest portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[area-gaps evening 2026-12-28] New CPRA request drafted, not submitted. Official channel: county NextRequest portal https://pra.sandiegocounty.gov/requests/new, Department: Parks and Recreation, linked from the county public records page (https://www.sandiegocounty.gov/content/sdc/cob/public-records.html). The Parks pages list only general park and marketing emails. Coverage check: sd-ag-sites (#26-7881) asked Agriculture, Weights & Measures for permit sites, and sd-dpw-roadside (#26-7882) asked for roadside records only, so county park records were not requested before. Portal-ready text prepared, not submitted. The portal form requirements were not inspected field by field; if submitting requires an account, terms, a signature, ID, payment or a human check, stop and note it. Copy: records-requests/outbox/2026-12-28-evening/09-sd-county-parks-herbicide-portal.txt. Law cited: California Public Records Act (Gov. Code section 7920.000 et seq.)."
     }
   ]
 }
