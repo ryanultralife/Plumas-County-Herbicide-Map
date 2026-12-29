@@ -1,0 +1,78 @@
+# Broad pesticide-use records requests, prepared for 2026-12-29
+
+Prepared, not sent and not submitted. Nothing in this folder has been sent or filed. Gmail drafts are unsent and labeled Records Requests.
+
+Requests to California agencies should go out before January 1, 2027. These requests ask for all operators and applicators and include rights-of-way and utility work. Each one omits record types already received, still pending, or published.
+
+Requester mailing address or phone, if a portal asks, is supplied separately: requester details given.
+
+## Drafts and portal texts
+
+| File | Agency | Tracker row | Where it is |
+|---|---|---|---|
+| 01-ca-alameda-ag-pesticide-use-roster-portal.txt | Alameda County Agricultural Commissioner | ca-alameda-ag-pesticide-use-roster | Portal text: https://alamedacountyca.nextrequest.com/requests/new |
+| 02-ca-amador-ag-pesticide-use-roster.txt | Amador County Agricultural Commissioner | ca-amador-ag-pesticide-use-roster | Unsent Gmail draft r8325420721763977274 |
+| 03-ca-butte-ag-pesticide-use-roster.txt | Butte County Agricultural Commissioner | ca-butte-ag-pesticide-use-roster | Unsent Gmail draft r-6148355410359514122 |
+| 04-ca-calaveras-ag-pesticide-use-roster.txt | Calaveras County Agricultural Commissioner | ca-calaveras-ag-pesticide-use-roster | Unsent Gmail draft r8717599081491367573 |
+| 05-ca-colusa-ag-pesticide-use-roster-portal.txt | Colusa County Agricultural Commissioner | ca-colusa-ag-pesticide-use-roster | Portal text: https://countyofcolusaca.nextrequest.com/requests/new |
+| 06-ca-contra-costa-ag-pesticide-use-roster.txt | Contra Costa County Agricultural Commissioner | ca-contra-costa-ag-pesticide-use-roster | Unsent Gmail draft r-126716425387906951 |
+| 07-ca-el-dorado-alpine-ag-pesticide-use-roster.txt | El Dorado County Agricultural Commissioner (serving El Dorado and Alpine Counties) | ca-el-dorado-alpine-ag-pesticide-use-roster | Unsent Gmail draft r-47357851134161851 |
+| 08-ca-fresno-ag-pesticide-use-roster-portal.txt | Fresno County Agricultural Commissioner | ca-fresno-ag-pesticide-use-roster | Portal text: https://fresnocountyca.nextrequest.com/ |
+| 09-ca-glenn-ag-pesticide-use-roster.txt | Glenn County Agricultural Commissioner | ca-glenn-ag-pesticide-use-roster | Unsent Gmail draft r2750666083104559282 |
+| 10-ca-humboldt-ag-pesticide-use-roster-portal.txt | Humboldt County Agricultural Commissioner | ca-humboldt-ag-pesticide-use-roster | Portal text: https://humboldtgov.nextrequest.com/requests/new |
+| 11-ca-kern-ag-pesticide-use-roster.txt | Kern County Agricultural Commissioner | ca-kern-ag-pesticide-use-roster | Unsent Gmail draft r-9131463774613604554 |
+| 12-ca-lake-ag-pesticide-use-roster.txt | Lake County Agricultural Commissioner | ca-lake-ag-pesticide-use-roster | Unsent Gmail draft r-8157709887946742711 |
+| 13-ca-lassen-ag-pesticide-use-roster.txt | Lassen County Agricultural Commissioner | ca-lassen-ag-pesticide-use-roster | Unsent Gmail draft r-6205448951330676827 |
+| 14-ca-madera-ag-pesticide-use-roster.txt | Madera County Agricultural Commissioner | ca-madera-ag-pesticide-use-roster | Unsent Gmail draft r2036791503494876145 |
+| 15-ca-marin-ag-pesticide-use-roster.txt | Marin County Agricultural Commissioner | ca-marin-ag-pesticide-use-roster | Unsent Gmail draft r-6134015879674008292 |
+| 16-ca-mariposa-ag-pesticide-use-roster-portal.txt | Mariposa County Agricultural Commissioner | ca-mariposa-ag-pesticide-use-roster | Portal text: https://mariposacounty.nextrequest.com/requests/new |
+| 17-ca-mendocino-ag-pesticide-use-roster-portal.txt | Mendocino County Agricultural Commissioner | ca-mendocino-ag-pesticide-use-roster | Portal text: https://mendocinocounty.nextrequest.com/requests/new |
+| 18-ca-merced-ag-pesticide-use-roster.txt | Merced County Agricultural Commissioner | ca-merced-ag-pesticide-use-roster | Unsent Gmail draft r-3379264548303218987 |
+| 19-ca-monterey-ag-pesticide-use-roster.txt | Monterey County Agricultural Commissioner | ca-monterey-ag-pesticide-use-roster | Unsent Gmail draft r2945959736388518104 |
+| 20-ca-napa-ag-pesticide-use-roster.txt | Napa County Agricultural Commissioner | ca-napa-ag-pesticide-use-roster | Unsent Gmail draft r-5336260408264662967 |
+| 21-ca-nevada-ag-pesticide-use-roster-portal.txt | Nevada County Agricultural Commissioner | ca-nevada-ag-pesticide-use-roster | Portal text: https://nevadacountyca.govqa.us/WEBAPP/_rs/SupportHome.aspx |
+| 22-ca-placer-ag-pesticide-use-roster.txt | Placer County Agricultural Commissioner | ca-placer-ag-pesticide-use-roster | Unsent Gmail draft r-8070911313860428755 |
+| 23-ca-plumas-sierra-ag-pesticide-use-roster.txt | Plumas-Sierra Counties Department of Agriculture | ca-plumas-sierra-ag-pesticide-use-roster | Unsent Gmail draft r4170403734614004476 |
+| 24-ca-sacramento-ag-pesticide-use-roster-portal.txt | Sacramento County Agricultural Commissioner | ca-sacramento-ag-pesticide-use-roster | Portal text: https://saccounty.nextrequest.com/ |
+| 25-ca-san-benito-ag-pesticide-use-roster-portal.txt | San Benito County Agricultural Commissioner | ca-san-benito-ag-pesticide-use-roster | Portal text: https://sanbenitocounty-ca.nextrequest.com/requests/new |
+| 26-ca-san-bernardino-ag-pesticide-use-roster.txt | San Bernardino County Agricultural Commissioner | ca-san-bernardino-ag-pesticide-use-roster | Unsent Gmail draft r2255460290140905537 |
+| 27-ca-san-francisco-ag-pesticide-use-roster-portal.txt | San Francisco Department of Public Health, Agriculture, Pesticide Use Enforcement, Weights & Measures | ca-san-francisco-ag-pesticide-use-roster | Portal text: https://sanfrancisco.nextrequest.com/requests/new |
+| 28-ca-san-joaquin-ag-pesticide-use-roster.txt | San Joaquin County Agricultural Commissioner | ca-san-joaquin-ag-pesticide-use-roster | Unsent Gmail draft r-1286206016034126673 |
+| 29-ca-san-luis-obispo-ag-pesticide-use-roster.txt | San Luis Obispo County Agricultural Commissioner | ca-san-luis-obispo-ag-pesticide-use-roster | Unsent Gmail draft r-4359603768659426985 |
+| 30-ca-san-mateo-ag-pesticide-use-roster.txt | San Mateo County Agricultural Commissioner | ca-san-mateo-ag-pesticide-use-roster | Unsent Gmail draft r2809707052065922646 |
+| 31-ca-santa-barbara-ag-pesticide-use-roster-portal.txt | Santa Barbara County Agricultural Commissioner | ca-santa-barbara-ag-pesticide-use-roster | Portal text: https://santabarbaracountyca.govqa.us/ |
+| 32-ca-santa-clara-ag-pesticide-use-roster.txt | Santa Clara County Agricultural Commissioner | ca-santa-clara-ag-pesticide-use-roster | Unsent Gmail draft r-6583298700251805631 |
+| 33-ca-santa-cruz-ag-pesticide-use-roster-portal.txt | Santa Cruz County Agricultural Commissioner | ca-santa-cruz-ag-pesticide-use-roster | Portal text: https://santacruzcounty-ca.nextrequest.com/ |
+| 34-ca-shasta-ag-pesticide-use-roster-portal.txt | Shasta County Agricultural Commissioner | ca-shasta-ag-pesticide-use-roster | Portal text: https://shastacountyca.nextrequest.com/requests/new |
+| 35-ca-sonoma-ag-pesticide-use-roster-portal.txt | Sonoma County Agricultural Commissioner | ca-sonoma-ag-pesticide-use-roster | Portal text: https://sonomacountyca.nextrequest.com/ |
+| 36-ca-stanislaus-ag-pesticide-use-roster.txt | Stanislaus County Agricultural Commissioner | ca-stanislaus-ag-pesticide-use-roster | Unsent Gmail draft r4868855726625732227 |
+| 37-ca-sutter-ag-pesticide-use-roster-portal.txt | Sutter County Agricultural Commissioner | ca-sutter-ag-pesticide-use-roster | Portal text: https://suttercountyca.nextrequest.com/requests/new |
+| 38-ca-tehama-ag-pesticide-use-roster.txt | Tehama County Agricultural Commissioner | ca-tehama-ag-pesticide-use-roster | Unsent Gmail draft r3257790328737136282 |
+| 39-ca-trinity-ag-pesticide-use-roster.txt | Trinity County Agricultural Commissioner | ca-trinity-ag-pesticide-use-roster | Unsent Gmail draft r-8819556989419370945 |
+| 40-ca-tulare-ag-pesticide-use-roster-portal.txt | Tulare County Agricultural Commissioner | ca-tulare-ag-pesticide-use-roster | Portal text: https://countyoftulareca.nextrequest.com/ |
+| 41-ca-tuolumne-ag-pesticide-use-roster.txt | Tuolumne County Agricultural Commissioner | ca-tuolumne-ag-pesticide-use-roster | Unsent Gmail draft r-7579940977773630674 |
+| 42-ca-yolo-ag-pesticide-use-roster.txt | Yolo County Agricultural Commissioner | ca-yolo-ag-pesticide-use-roster | Unsent Gmail draft r5219114810522757031 |
+| 43-ca-yuba-ag-pesticide-use-roster-portal.txt | Yuba County Agricultural Commissioner | ca-yuba-ag-pesticide-use-roster | Portal text: https://yubacountyca.nextrequest.com/requests/new |
+| 44-ca-dpr-statewide-operator-crosswalk-use-portal.txt | CA Dept of Pesticide Regulation (DPR) | ca-dpr-statewide-operator-crosswalk-use | Portal text: https://cdprca.nextrequest.com/ |
+| 45-us-ferc-ca-hydro-vegetation-herbicide.txt | Federal Energy Regulatory Commission (FERC) | us-ferc-ca-hydro-vegetation-herbicide | Unsent Gmail draft r4116641004135260454 |
+| 46-ca-cpuc-utility-vegetation-herbicide-widening.txt | California Public Utilities Commission (CPUC), Public Records | ca-cpuc-utility-vegetation-herbicide | Unsent Gmail draft r9169820425466833459 (in-thread reply) |
+| 47-ca-oeis-utility-vegetation-herbicide-widening.txt | Office of Energy Infrastructure Safety (OEIS), Public Records | ca-oeis-utility-vegetation-herbicide | Unsent Gmail draft r4502804877473911773 (in-thread reply) |
+
+## Combined offices and coverage
+
+- El Dorado County Agricultural Commissioner also serves Alpine County; one letter covers both.
+- Plumas-Sierra Counties Department of Agriculture serves Plumas and Sierra Counties; one letter covers both.
+- Monterey, Fresno, Tulare, San Joaquin, Merced and Napa Counties are included for the monthly summary export. On December 4, 2026 they were left out of a separate permit-site request because most operator names or locations were already available; that did not cover the monthly summary export.
+- All 47 counties in this batch, including Merced and Napa, appear on PG&E's service-area page (https://www.pge.com/en/featured/pge-service-area.html). Some are served only in part.
+
+## Skipped
+
+| Agency | Existing tracker row | Reason |
+|---|---|---|
+| Kings County Department of Agriculture / Measurement Standards | kings | Requires an e-signature and date on its public information request form. |
+| Solano County Department of Agriculture | solano-ag-sites | Requires its own Public Records Request Form, which has a signature line. |
+| PG&E | none | Investor-owned utility; it was not contacted. |
+
+## FERC fees
+
+The FERC request asks for a fee waiver and states that no fees are agreed to. FERC's fee page says that if a request does not state a maximum amount, FERC assumes willingness to pay up to $25, so the letter makes the absence of any fee commitment explicit. Under 18 CFR 388.108(a)(5), a request is generally not deemed received while a fee waiver question is unresolved, unless the requester agrees in writing to pay some or all fees pending that decision.
