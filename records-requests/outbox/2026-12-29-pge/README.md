@@ -75,10 +75,10 @@ Requester mailing address or phone, if a portal asks, is supplied separately: re
 
 ## Revisions of 2026-12-28
 
-- FERC: the fee-waiver request was removed. The letter asks for release of what the free allowance covers first and an estimate before any further work, with no fee commitment.
+- FERC: the letter requests a fee waiver for all requested records. If the waiver is denied, it asks for release of what the free allowance covers and an estimate before any further work, with no fee commitment.
 - Santa Cruz: excludes the records released under #26-1481; the monthly summary item now covers only January 2020 through June 2022 and December 2026 to the present.
 - Nevada: the wording now reflects that the records under C008653-121426 were received.
 
 ## FERC fees
 
-Under 18 CFR 388.109(b)(2)(iii), requesters in the all-other category receive the first two hours of search time and the first 100 pages free of charge. FERC's fee page says that if a request does not state a maximum amount, FERC assumes willingness to pay up to $25, so the letter states a maximum of $0. Under 18 CFR 388.108(a)(5), a request is generally not deemed received while a fee-waiver issue is unresolved unless the requester agrees to pay some fees.
+Under 18 CFR 388.109(b)(2)(iii), requesters in the all-other category receive the first two hours of search time and the first 100 pages free of charge. FERC's fee page says that if a request does not state a maximum amount, FERC assumes willingness to pay up to $25, so the letter states a maximum of $0. Under 18 CFR 388.108(a)(5), a request is generally not deemed received while a fee-waiver issue is unresolved unless the requester agrees to pay some fees. The waiver request is retained because 18 CFR 388.109(c)(4) requires it to accompany the initial request.
