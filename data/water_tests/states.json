@@ -2,7 +2,9 @@
   "CA": {
     "name": "California",
     "bounds": [32.0, 42.5, -125.0, -114.0],
-    "map": {"lat": 38.6, "lon": -121.4, "z": 7}
+    "map": {"lat": 37.3, "lon": -120.3, "z": 6},
+    "coverage": "Covers selected areas of California, not the whole state: Plumas County, the Sierra foothills and Lake Tahoe, parts of the Sacramento Valley, the lower Klamath River area, the Central Coast, the San Francisco Bay Area and Southern California. Most results are from 2018 onward, with some older results. Bay Area and Southern California drinking-water system results start in January 2025.",
+    "attribution": "Sources include the California Department of Pesticide Regulation surface water database, the State Water Resources Control Board (California Environmental Data Exchange Network, drinking water results and water system service areas), the U.S. Geological Survey, the U.S. Environmental Protection Agency, the National Park Service and local water agencies."
   },
   "IA": {
     "name": "Iowa",

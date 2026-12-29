@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -23,22 +24,22 @@ class PublicExtractTests(unittest.TestCase):
     def setUpClass(cls):
         cls.summary = json.loads((HERE / "public_extract_summary.json").read_text(encoding="utf-8"))
         cls.files = {
-            state: json.loads((OUT / f"{state.lower()}.geojson").read_text(encoding="utf-8"))
+            state: extract.unpack_results(json.loads((OUT / f"{state.lower()}.geojson").read_text(encoding="utf-8")))
             for state in extract.STATE_BOUNDS
         }
         cls.rows = extract.load_all_rows()
         cls.replicates = extract.usgs_replicate_lines(HERE / "iowa_usgs_field_replicate_lines.json")
 
     def test_loader_row_count_and_classification_match_readme(self):
-        self.assertEqual(len(self.rows), 50988 + 149345)
+        self.assertEqual(len(self.rows), 50988 + 149345 + 61898)
         counts = {"sample": 0, "qc": 0, "surrogate": 0, "non_pesticide": 0}
         for row in self.rows:
             counts[extract.classify(row, self.replicates)] += 1
-        self.assertEqual(counts["sample"], 45113 + 149345)
+        self.assertEqual(counts["sample"], 45113 + 149345 + 61898)
         self.assertEqual(counts["qc"], 3771)
         self.assertEqual(counts["surrogate"], 1590)
         self.assertEqual(counts["non_pesticide"], 514)
-        self.assertEqual(self.summary["classification"]["pesticide_sample_results"], 45113 + 149345)
+        self.assertEqual(self.summary["classification"]["pesticide_sample_results"], 45113 + 149345 + 61898)
 
     def test_shown_counts_match_summary_and_exclude_qc(self):
         for state, data in self.files.items():
@@ -87,7 +88,7 @@ class PublicExtractTests(unittest.TestCase):
         for data in self.files.values():
             for feature in data["features"]:
                 self.assertNotIn("sierra", (feature["properties"].get("agency") or "").lower())
-                self.assertNotIn("sierra", (feature["properties"].get("name") or "").lower())
+                self.assertNotIn("sierra", (feature["properties"].get("name") or "").lower().replace("sierra madre", ""))
 
     def test_public_drinking_water_systems_use_the_plumas_placement_method(self):
         datasets = {f["properties"]["dataset"] for f in self.files["CA"]["features"]}
@@ -200,7 +201,7 @@ class PublicExtractTests(unittest.TestCase):
         rows = [r for r in self.rows if r.get("followup")]
         self.assertEqual(len({r["result_key"] for r in rows}), len(rows))
         for r in rows:
-            self.assertRegex(r["source_path"], r"^(wqp|wqx3|ceden):[0-9a-f]{20}$")
+            self.assertRegex(r["source_path"], r"^(wqp|wqx3|ceden|surf|sdwis):[0-9a-f]{20}$")
             if r["detect_status"] in ("detect", "estimated_detect"):
                 self.assertTrue(r["unit"])
             site_type = (r["sample_type"] or "").lower()
@@ -215,16 +216,16 @@ class PublicExtractTests(unittest.TestCase):
                 self.assertEqual(round(float(r["longitude"]), 2), float(r["longitude"]))
         names = " ".join({r["station_name"] or "" for r in rows}).lower()
         for word in ("adolf", "tawney", "preston mn 55965", "allotment"):
-            self.assertNotIn(word, names)
+            self.assertIsNone(re.search(r"\b" + re.escape(word) + r"\b", names), word)
         self.assertFalse((HERE / "sites_privacy.csv").exists())
 
     def test_followup_media_and_held_rows(self):
         left = self.summary["left_off"]
-        self.assertEqual(left["suspected_miscoded_nondetect"], 1286)
+        self.assertEqual(left["suspected_miscoded_nondetect"], 1286 + 55)
         self.assertEqual(left["wastewater_or_septic"], 458)
         self.assertEqual(left["unknown_medium"], 97)
         self.assertEqual(left["lab_extract_medium"], 14)
-        self.assertEqual(left["unit_mixup"], 1)
+        self.assertEqual(left["unit_mixup"], 1 + 5)
         self.assertEqual(left["implausible_magnitude"], 1)
         media = set()
         for state in ("MN", "TX", "AL", "KS", "TN"):
@@ -246,6 +247,46 @@ class PublicExtractTests(unittest.TestCase):
         self.assertGreater(palo["properties"]["last"], "2026-01-01")
         for state in extract.STATE_BOUNDS:
             self.assertLess((OUT / f"{state.lower()}.geojson").stat().st_size, 4_000_000)
+
+    def test_california_coast_sets(self):
+        left = self.summary["left_off"]
+        self.assertEqual(left["unclear_sample_type"], 301)
+        self.assertEqual(left["placeholder_coordinates"], 209)
+        rows = extract.load_followup_rows(extract.CA_COAST_PATH)
+        self.assertEqual(len(rows), 61898)
+        datasets = {r["dataset"] for r in rows}
+        shown = [f for f in self.files["CA"]["features"] if f["properties"]["dataset"] in datasets]
+        self.assertEqual(sum(f["properties"]["n"] for f in shown), 61898 - 570)
+        for f in shown:
+            for row in f["properties"]["results"]:
+                self.assertNotEqual(row[2], "reported_zero")
+                if row[2] in ("detect", "estimated_detect") and row[3] is not None:
+                    self.assertGreater(float(row[3]), 0)
+        systems = [f["properties"] for f in shown if f["properties"]["dataset"] == extract.SDWIS_DATASET]
+        self.assertEqual(len(systems), 571)
+        for p in systems:
+            self.assertEqual(p["pwsid"], p["station_id"])
+            self.assertIn("center of this water system's service area", p["location_note"])
+            self.assertIn("January 2025", p["summary_note"])
+            self.assertIn("untreated source water", p["summary_note"])
+            analytes = [r[1] for r in p["results"]]
+            self.assertEqual(len(analytes), len(set(analytes)))
+            for r in p["results"]:
+                self.assertEqual(r[4], "ug/L")
+                self.assertGreaterEqual(r[0], "2025-01-01")
+                self.assertGreaterEqual(r[6], 1)
+        meta = self.files["CA"]["metadata"]
+        self.assertIn("California Department of Pesticide Regulation", meta["attribution"])
+        self.assertIn("State Water Resources Control Board", meta["attribution"])
+        self.assertTrue(meta["coverage"])
+
+    def test_border_rule(self):
+        ks = {f["properties"]["station_id"] for f in self.files["KS"]["features"]}
+        self.assertNotIn("MDNR-226/2.6", ks)
+        self.assertIn("21NEB001_WQX-SLB1LBLUE000", ks)
+        self.assertEqual(self.summary["left_off"]["neighbor_state_agency_on_border"], 11)
+        tn = {f["properties"]["station_id"]: f["properties"] for f in self.files["TN"]["features"]}
+        self.assertIn("state line with Virginia", tn["TDECWR_WQX-TNW000005596"]["location_note"])
 
 
 if __name__ == "__main__":

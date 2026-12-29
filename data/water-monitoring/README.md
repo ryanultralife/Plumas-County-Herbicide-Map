@@ -133,6 +133,53 @@ These rows stay in the file with `hold=` in `qa_note` and are not shown.
 
 Private wells and wells of unknown use (181 wells) are rounded to 2 decimal degrees, named "Groundwater well", and given opaque station and sample ids. Known monitoring wells in the Minnesota County Well Index keep their coordinates and are labeled by number. Site names that could identify a person were replaced with neutral labels. Free-text descriptions and comments are not stored.
 
+## Bay Area and Southern California sets
+
+`ca_coast_monitoring_results.csv.gz` holds 61,898 pesticide sample results from California. `normalize_ca_coast_monitoring.py` downloads and normalizes them, `ca_coast_sources.json` lists the extra CEDEN analytes, the drinking-water analyte names and the water systems shown under a neutral name, and `ca_coast_monitoring_stats.json` has the counts for each set.
+
+Sources: the CEDEN chemistry export of 2026-12-15 (https://data.ca.gov/dataset/surface-water-chemistry-results), the Department of Pesticide Regulation SURF Excel files released in May 2026 (https://www.cdpr.ca.gov/environmental-monitoring/surface-water/), the State Water Board drinking-water results SDWIS4 and SDWIS5 (https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/EDTlibrary.html), and the State Water Board drinking-water system service-area boundaries. These sources are public domain or carry no restrictions on public use.
+
+| Dataset | Sites shown | Rows | Rows shown | Dates |
+|---|---:|---:|---:|---|
+| ca_r2_ceden | 31 | 643 | 632 | 2020-07-15 to 2025-07-22 |
+| ca_r2_surf | 9 | 6,178 | 6,178 | 2020-01-16 to 2024-08-01 |
+| ca_r4_ceden | 47 | 13,619 | 13,613 | 2020-03-16 to 2025-06-03 |
+| ca_r4_surf | 10 | 5,446 | 5,446 | 2020-03-11 to 2024-08-14 |
+| ca_r8_ceden | 27 | 832 | 789 | 2020-06-09 to 2026-06-04 |
+| ca_r8_surf | 5 | 9,823 | 9,823 | 2020-01-06 to 2025-08-19 |
+| ca_r9_ceden | 166 | 7,502 | 7,002 | 2020-02-04 to 2025-12-23 |
+| ca_r9_surf | 13 | 8,323 | 8,313 | 2020-03-10 to 2024-08-13 |
+| ca_dpr_study172_surf | 13 | 148 | 148 | 1999-05-01 to 2000-04-27 |
+| ca_bay_socal_sdwis | 571 | 9,384 | 9,384 | 2025-01-03 to 2026-11-19 |
+
+Surface water and sediment cover 2020-01-01 onward inside Regional Water Board regions 2, 4, 8 and 9, plus CEDEN stations whose codes belong to those regions. CEDEN uses the follow-up pesticide list plus 73 more pesticides and breakdown products. SURF contributes DPR, USGS and USEPA rows only. DPR study 172 is SURF study code 468 in the current 1950-2009 file.
+
+Drinking water covers active community water systems and active facilities in the nine Bay Area counties and Los Angeles, Orange, Ventura, San Diego, Riverside and San Bernardino counties, from 2025-01-01. It includes 41 analytes: herbicides and their breakdown products, plus the fumigants DBCP and ethylene dibromide. One result per system and analyte is kept: the highest detection, otherwise the latest non-detect. `results_in_window` in `qa_note` records how many results it stands for. Each system is placed at the center of its mapped service area. All values are in ug/L. Of the 44 detections, 38 come from untreated wells or source-water intakes, 4 from monitoring sites, and 2 from points where treatment is not stated.
+
+### Handling
+
+- SURF stores non-detects as 0 and marks trace detections with the trace flag `t` and a stored 0. The SURF About document does not define either. Matching SURF's CEDEN copies to CEDEN and its USGS rows to the Water Quality Portal confirms both readings. Trace detections are `estimated_detect` with no value.
+- 70 Calleguas Creek total-chlordane sums of 0, which the source describes as sums of detected data only, are non-detects.
+- CEDEN runoff samples are labeled as runoff.
+- Units stay as reported. SURF reports water and sediment in ppb; matched SURF and CEDEN values agree after converting ng/L to ppb.
+- Excluded: 5,417 CEDEN QC rows, 137 rejected CEDEN records, 5 unreported CEDEN results and 82 SURF non-pesticide results, including dissolved copper.
+- 84,978 SURF rows copied from CEDEN were skipped. About 63,800 of them are not in the current CEDEN export, mostly Orange, Ventura and Riverside County stormwater monitoring, and are left out. 9 results already in `ca_santa_monica_bay_wqp` were removed. 22 DPR results share a place, day and analyte with CEDEN but have different values, so both are kept.
+- 23 community water systems with no mapped service area, mostly wholesale suppliers, are left out.
+- 27 small community water systems whose names may identify a person or a short residential street are shown as "Small community water system, <County> County". Free-text comments, lab names and sampling-point names are not stored.
+
+### Held off the map
+
+| Reason | Rows |
+|---|---:|
+| Sample type not recorded or unknown | 301 |
+| Placeholder coordinates at 33, -117 for six San Diego area sites | 209 |
+| Suspected miscoded non-detects: 43 Southern California Bight 2023 sediment zeros, 11 San Mateo County 2022 water results stored as 0, and 1 detection below its detection limit | 55 |
+| Ethion detections in ng/L with reporting limits that look like ug/L | 5 |
+
+## Sites on a state line
+
+Each site stays with the state that contains its coordinates. Within 150 m of another state's boundary, a site sampled by that neighboring state's agency is left off the map, and a site sampled by the state's own agency stays with a note that it is near the state line. This leaves off one Missouri Department of Natural Resources fish-tissue site on the Missouri River (11 results) and adds the note to one Tennessee site on the South Fork Holston River. Fish tissue remains in scope, as it is in the Rhode Island, California, Tennessee and Alabama extracts.
+
 ## Load
 
 ```

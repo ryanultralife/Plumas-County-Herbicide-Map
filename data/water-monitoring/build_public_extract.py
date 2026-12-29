@@ -52,6 +52,38 @@ CEDEN_NAME_PATH = HERE / "ceden_station_names.json"
 STATES_PATH = ROOT / "data" / "water_tests" / "states.json"
 SUMMARY_PATH = HERE / "public_extract_summary.json"
 FOLLOWUP_PATH = HERE / "followup_monitoring_results.csv.gz"
+CA_COAST_PATH = HERE / "ca_coast_monitoring_results.csv.gz"
+SDWIS_DATASET = "ca_bay_socal_sdwis"
+SDWIS_NOTE = (
+    "Approximate system location: the center of this water system's service area, "
+    "not the well, intake or treatment plant."
+)
+SDWIS_SUMMARY = (
+    "One result per chemical is shown for samples since January 2025: the highest detection, "
+    "or the latest non-detect if none was detected. Most of these samples are untreated source water "
+    "taken before treatment, so they do not describe tap water."
+)
+# State agencies that sample across a state line, and the state each belongs to.
+STATE_AGENCIES = {
+    "Missouri Department of Natural Resources": "MO",
+    "Nebraska Department of Environment and Energy": "NE",
+    "Tennessee Department of Environment and Conservation": "TN",
+    "Alabama Department of Environmental Management": "AL",
+    "Kansas Department of Health and Environment": "KS",
+    "Iowa DNR": "IA",
+    "Minnesota Department of Agriculture": "MN",
+    "Minnesota Pollution Control Agency": "MN",
+    "Texas Commission on Environmental Quality": "TX",
+}
+# Sites within 150 m of another state's boundary, measured against the
+# U.S. Census Bureau TIGER/Line 2023 state boundaries.
+NEAR_BORDER_SITES = {
+    "MDNR-226/2.6": "MO",
+    "TDECWR_WQX-TNW000005596": "VA",
+}
+BORDER_NAMES = {"MO": "Missouri", "VA": "Virginia"}
+PACKED_STATES = {"CA"}
+PACKED_COLUMNS = (0, 1, 2, 4, 5)
 ALREADY_SHOWN_DATASETS = {
     # Same pesticide results already appear on the Plumas CEDEN layer.
     "ceden_plumas_pesticides",
@@ -100,6 +132,7 @@ def load_state_bounds() -> dict[str, tuple[float, float, float, float]]:
 
 STATE_BOUNDS = load_state_bounds()
 PREVIEW_NAME = "preview.json"
+STATE_INFO = json.loads(STATES_PATH.read_text(encoding="utf-8"))
 
 
 def write_preview(out_dir: Path, collections: dict) -> dict:
@@ -168,7 +201,56 @@ def load_all_rows() -> list[dict]:
     for load in loader.LOADERS:
         rows.extend(load())
     rows.extend(load_followup_rows())
+    rows.extend(load_followup_rows(CA_COAST_PATH))
     return rows
+
+
+def border_rule(row: dict) -> str | None:
+    """Decide what to do with a site close to a land border with another state.
+
+    Every site stays with the state that contains its coordinates. A site within
+    150 m of another state's boundary is left off when the agency that sampled it belongs to
+    the neighboring state. A site sampled by the state's own agency stays and says
+    that it is near the state line.
+    """
+    if not row.get("followup"):
+        return None
+    neighbor = NEAR_BORDER_SITES.get(row.get("station_id") or "")
+    if not neighbor:
+        return None
+    home = STATE_AGENCIES.get(agency_label(row.get("agency")))
+    if home and home != row.get("state"):
+        return "drop"
+    if home == row.get("state"):
+        return "note"
+    return None
+
+
+def pack_results(features: list[dict]) -> dict:
+    """Replace repeated text in result rows with indexes into shared tables."""
+    tables = {c: {} for c in PACKED_COLUMNS}
+    for feature in features:
+        packed = []
+        for row in feature["properties"]["results"]:
+            out = list(row)
+            for c in PACKED_COLUMNS:
+                table = tables[c]
+                out[c] = table.setdefault(row[c], len(table))
+            packed.append(out)
+        feature["properties"]["results"] = packed
+    return {str(c): list(tables[c]) for c in PACKED_COLUMNS}
+
+
+def unpack_results(collection: dict) -> dict:
+    tables = collection.get("metadata", {}).pop("result_tables", None)
+    if not tables:
+        return collection
+    cols = [(int(c), t) for c, t in tables.items()]
+    for feature in collection["features"]:
+        for row in feature["properties"]["results"]:
+            for c, table in cols:
+                row[c] = table[row[c]]
+    return collection
 
 
 def hold_reason(row: dict) -> str | None:
@@ -415,7 +497,7 @@ def compact_result(row: dict) -> list:
         value = reported
     if status == "detect" and row.get("followup") and "source_estimated" in (row.get("qa_note") or ""):
         status = "estimated"
-    return [
+    out = [
         row.get("sample_date") or "",
         tidy_analyte(row.get("analyte")),
         status,
@@ -423,6 +505,10 @@ def compact_result(row: dict) -> list:
         row.get("unit") or "",
         row.get("media") or "",
     ]
+    if row.get("dataset") == SDWIS_DATASET:
+        m = re.search(r"results_in_window=(\d+)", row.get("qa_note") or "")
+        out.append(int(m.group(1)) if m else 1)
+    return out
 
 
 def site_key(row: dict, lat: float, lon: float, name: str, pwsid: str | None) -> tuple:
@@ -458,6 +544,8 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             left_off_by_source[row.get("dataset") or ""] += 1
             continue
         held = hold_reason(row)
+        if not held and border_rule(row) == "drop":
+            held = "neighbor_state_agency_on_border"
         if held:
             left_off[held] += 1
             left_off_by_source[row.get("dataset") or ""] += 1
@@ -491,6 +579,15 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
         location_note = "Coordinates as reported by the source."
         name_override = None
         pwsid = pwsid_for(row) if dataset in DRINKING_WATER_DATASETS else None
+        if dataset == SDWIS_DATASET:
+            pwsid = row.get("station_id")
+            location_method = "service_area_centroid"
+            location_note = SDWIS_NOTE
+        if border_rule(row) == "note":
+            neighbor = BORDER_NAMES[NEAR_BORDER_SITES[row["station_id"]]]
+            location_note = (
+                f"Coordinates as reported by the source. This site is just inside the state line with {neighbor}."
+            )
         if pwsid and pwsid in plumas_pwsids:
             left_off["already_shown_on_plumas_water_systems"] += 1
             left_off_by_source[dataset] += 1
@@ -647,6 +744,8 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
                     "results": results,
                 },
             })
+            if site["dataset"] == SDWIS_DATASET:
+                features[-1]["properties"]["summary_note"] = SDWIS_SUMMARY
         collection = {
             "type": "FeatureCollection",
             "metadata": {
@@ -664,6 +763,12 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             },
             "features": features,
         }
+        info = STATE_INFO.get(state) or {}
+        for field in ("coverage", "attribution"):
+            if info.get(field):
+                collection["metadata"][field] = info[field]
+        if state in PACKED_STATES:
+            collection["metadata"]["result_tables"] = pack_results(features)
         path = out_dir / f"{state.lower()}.geojson"
         path.write_text(json.dumps(collection, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8")
         files[state] = str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path)
