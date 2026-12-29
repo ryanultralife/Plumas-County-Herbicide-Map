@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "about": "One row per data load that changed what the public site shows, newest first. Feeds the 'new data' bubble on the map (index.html loadIngestLog). Append with build/log_ingest.py after every load; 'date' is the day the data went live on the site. Numbers come from the load itself or the records-request tracker, never estimates. Started 2026-09-23 with that week's loads only; earlier loads are in git history and data/records_requests.json.",
   "kinds": {
     "applications": "New pesticide-use rows on the map",
@@ -8,6 +8,28 @@
     "fix": "A correction or filled-in field on rows already on the map"
   },
   "loads": [
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "San Diego"
+      ],
+      "kind": "applications",
+      "source": "North County Transit District (PRR 2026-3267)",
+      "summary": "75 2026 NCTD Ranger Pro rows (49.2 lb AI glyphosate): 9 Santa Fe Depot day-dated logs and 66 DPR-PML-060 station-month summaries (185 reported applications). 69 rows placed at 17 public NCTD Coaster/Sprinter transit station centroids (+17 cells, +46.5 lb mapped); 6 rows kept unmapped. 2022-2025 rows (188 nonzero) skipped to avoid double-counting San Diego CDPR PUR contractor summaries.",
+      "rows": 75,
+      "request_id": "nctd-row-herbicide"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Mendocino"
+      ],
+      "kind": "fix",
+      "source": "Mendocino County Agricultural Commissioner (NextRequest #26-3178)",
+      "summary": "Placed 470 existing unmapped Mendocino CDPR PUR rows (12,011.3 lb, 2020-2025) using BLM PLSS section centroids from permit-site records (+15 map cells: 335 approx-permit-site-section, 135 low-permit-reference-section), and filled 85 unnamed Mendocino operator IDs (6,417 existing PUR rows; mapped operator coverage 88.3% -> 99.1%). Map now shows 20,035,524 mapped rows in 43,913 cells, 952,065,073 lb.",
+      "rows": 470,
+      "request_id": "mendocino-ag-sites"
+    },
     {
       "date": "2026-12-27",
       "counties": [
