@@ -1,0 +1,14 @@
+{
+  "new_application_rows": 0,
+  "contractor_lbs_ai_within_pur": 0.096494,
+  "counts": {
+    "mspur_lines": 7,
+    "in_pur:permit_month_reg_qty": 5,
+    "in_cpra_ukiah": 2,
+    "contractor_lines": 9,
+    "contractor:contractor_month_reg_within_monthly_total": 4,
+    "contractor:contractor_month_reg_qty_product_name_differs": 1,
+    "contractor:no_pur_line_unregistered_product": 3,
+    "contractor:contractor_month_reg_qty": 1
+  }
+}

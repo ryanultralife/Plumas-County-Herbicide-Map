@@ -68,3 +68,28 @@ Source: City of Redding records release PRR-2026-802, "IPM Policy", a one-paragr
 
 - The Parks Division states that it uses the UC IPM strategic plan as its integrated pest management plan and links to https://ipm.ucanr.edu/strategic-plan/.
 - The statement names no banned product and no specific alternative.
+
+## City of Ukiah, California: Integrated Pest Management Policy (revised May 7, 2003)
+
+Source: City of Ukiah records release PRA #26-261, Attachment C of the 2023 Hunters Services pest control agreement 2324-110, 13-page PDF. SprayMap records request `city-of-ukiah-pca`. Checked from text recognized on the scanned pages.
+
+- The policy's procedures apply to all City departments, and the 2023 pest control contract requires the contractor to follow it (pp. 8, 11).
+- Goals include reducing pesticide use when appropriate, given the limits of organic or manual methods, and keeping pesticide use reports (p. 11).
+- Applications need prior supervisor authorization, and chemical controls must be justified and approved (pp. 11-12).
+- Park areas treated with herbicide are posted 24 hours before and after application. Only certified applicators apply pesticides, and each department keeps application records for two years (p. 12).
+- Mechanical weed control named: discs, weed mowers, string trimmers, hoes and hand pulling (p. 12).
+- Cultural and biological methods named: adjusting irrigation and turf mowing height, supporting beneficial organisms, biological or non-chemical pesticides, site-suited and resistant plants, replacing problem plants, mulching and screening (p. 12).
+- Chemical weed abatement considers natural or organic alternatives and least-toxic pesticides (p. 13). No product is banned.
+
+## City of Ukiah, California: Resolution 2022-44, Eliminate Pesticide Use (June 15, 2022)
+
+Source: City of Ukiah records release PRA #26-261, Resolution 2022-44 endorsing the declaration of a climate emergency, 6-page PDF. SprayMap records request `city-of-ukiah-pca`.
+
+- Exhibit A states that the City "will continue to keep its parks 100% free of pesticides and use only approved organic materials for pest control, and reuse all mulch generated from those parks" (p. 6).
+
+## City of Ukiah, California: Tree Management Guidelines (April 19, 2023)
+
+Source: City of Ukiah records release PRA #26-261, Resolution 2023-19 updating the Tree Management Guidelines, 12-page PDF. SprayMap records request `city-of-ukiah-pca`.
+
+- For diseased or infested plants that put trees at risk, action may include removal and destruction of affected materials, pesticide treatments or alternative cultural practices (p. 5).
+- "The use of pesticides is discouraged" (p. 6). Both sections refer to the City's integrated pest management policy.

@@ -1,0 +1,10 @@
+document,line,service_date,product,reg_no,product_qty,product_unit,active_ingredient,lbs_ai,pur_app_id,match_basis
+249109,1,2020-02-11,UP-CYDE PRO 2.0 EC TERMITICIDE/INSECTICIDE,70506-19-AA,1.5,OZ,CYPERMETHRIN,0.0231,pur:2020:1066093,contractor_month_reg_within_monthly_total
+276947,1,2021-05-12,UP-CYDE PRO 2.0 EC TERMITICIDE/INSECTICIDE,70506-19-AA,1.5,OZ,CYPERMETHRIN,0.0231,pur:2021:1614170,contractor_month_reg_within_monthly_total
+296224,1,2022-02-07,UP-CYDE PRO 2.0 EC TERMITICIDE/INSECTICIDE,70506-19-AA,2,OZ,CYPERMETHRIN,0.0308,pur:2022:388057,contractor_month_reg_within_monthly_total
+328767,1,2023-07-13,ESSENTRIA IC PRO,96048-1,2,OZ,,,pur:2023:3178802,contractor_month_reg_qty_product_name_differs
+343034,1,2024-02-15,ESSENTRIA IC3 LIQUID INSECTICIDE,,2,OZ,,,,no_pur_line_unregistered_product
+343114,1,2024-02-15,ESSENTRIA IC3 LIQUID INSECTICIDE,,2,OZ,,,,no_pur_line_unregistered_product
+357107,1,2024-08-13,ESSENTRIA IC PRO,,6,OZ,,,,no_pur_line_unregistered_product
+357107,2,2024-08-13,ALPINE WSG,499-561-ZA,10,GR,DINOTEFURAN,0.008819,pur:2024:3047400,contractor_month_reg_qty
+382214,1,2025-09-09,BIFEN I/T INSECTICIDE/TERMITICIDE,53883-118-AA,2,OZ,BIFENTHRIN,0.010675,pur:2025:3448504,contractor_month_reg_within_monthly_total
