@@ -1,0 +1,47 @@
+{
+  "source": "cpra-sf-environment",
+  "agency": "San Francisco Environment Department (city IPM program)",
+  "date_range": "2020-01-01 to 2026-12-11",
+  "raw_rows": 43610,
+  "excluded_inert_rows": 21116,
+  "excluded_pen_op_puc_2020_2025_pur_overlap": 1500,
+  "normalized_rows": 20994,
+  "loaded_rows": 20994,
+  "mapped_rows": 15193,
+  "mapped_lbs_ai": 20184.99,
+  "unmapped_rows": 5801,
+  "unmapped_lbs_ai": 1287.94,
+  "loc_quality": {
+    "approx-facility-centroid": 14097,
+    "low-watershed-centroid": 711,
+    "low-corridor-midpoint": 385,
+    "unmapped-minor-site": 3829,
+    "unmapped-citywide": 1972
+  },
+  "mapped_by_county": {
+    "San Francisco": {
+      "rows": 10788,
+      "lbs_ai": 13574.98
+    },
+    "San Mateo": {
+      "rows": 3025,
+      "lbs_ai": 2526.7
+    },
+    "Alameda": {
+      "rows": 679,
+      "lbs_ai": 2288.03
+    },
+    "Tuolumne": {
+      "rows": 433,
+      "lbs_ai": 1221.69
+    },
+    "Stanislaus": {
+      "rows": 180,
+      "lbs_ai": 365.58
+    },
+    "San Joaquin": {
+      "rows": 88,
+      "lbs_ai": 208.01
+    }
+  }
+}
