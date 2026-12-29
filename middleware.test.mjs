@@ -83,6 +83,12 @@ test('California deep links are not geo-redirected', () => {
   }));
   assert.equal(deep.action, 'stay');
   assert.equal(deep.reason, 'deep-link');
+  const layer = mod.decideHomeRoute(req('https://www.spraymapca.org/?tab=map&layer=planned-use', {
+    'x-vercel-ip-country': 'US',
+    'x-vercel-ip-country-region': 'FL',
+  }));
+  assert.equal(layer.action, 'stay');
+  assert.equal(layer.reason, 'deep-link');
 });
 
 test('crawlers stay on / even when geo points at another state', async () => {

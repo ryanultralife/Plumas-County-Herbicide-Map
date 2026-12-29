@@ -50,7 +50,7 @@
     if (link.county) return true;
     if (link.region) return true;
     if (link.place) return true;
-    if (link.layer === 'water-tests') return true;
+    if (link.layer === 'water-tests' || link.layer === 'planned-use' || link.layer === 'caltrans') return true;
     var view = link.view;
     if (view && isFinite(+view.lat) && isFinite(+view.lng)) return true;
     return false;

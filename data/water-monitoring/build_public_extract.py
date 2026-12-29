@@ -131,7 +131,50 @@ def load_state_bounds() -> dict[str, tuple[float, float, float, float]]:
 
 
 STATE_BOUNDS = load_state_bounds()
+PREVIEW_NAME = "preview.json"
 STATE_INFO = json.loads(STATES_PATH.read_text(encoding="utf-8"))
+
+
+def write_preview(out_dir: Path, collections: dict) -> dict:
+    """Write a homepage-sized extract: site points and counts, no sample rows."""
+    states_meta = json.loads(STATES_PATH.read_text(encoding="utf-8"))
+    states = {}
+    for code, collection in collections.items():
+        features = collection.get("features") or []
+        points = []
+        lats = []
+        lons = []
+        results = 0
+        for feature in features:
+            coords = ((feature.get("geometry") or {}).get("coordinates")) or []
+            if len(coords) < 2:
+                continue
+            lon = round(float(coords[0]), 5)
+            lat = round(float(coords[1]), 5)
+            props = feature.get("properties") or {}
+            detected = 1 if int(props.get("n_detected") or 0) > 0 else 0
+            points.append([lon, lat, detected])
+            lats.append(lat)
+            lons.append(lon)
+            results += int(props.get("n") or 0)
+        if not points:
+            continue
+        info = states_meta.get(code) or {}
+        states[code] = {
+            "name": info.get("name") or code,
+            "sites": len(points),
+            "results": results,
+            "bounds": [min(lats), max(lats), min(lons), max(lons)],
+            "points": points,
+        }
+    preview = {
+        "label": "Water test results, not spraying",
+        "record_type": "water_pesticide_sample_preview_not_applications",
+        "states": states,
+    }
+    path = out_dir / PREVIEW_NAME
+    path.write_text(json.dumps(preview, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8")
+    return preview
 
 
 def repo_path(value: str) -> Path:
@@ -664,6 +707,7 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
 
     out_dir.mkdir(parents=True, exist_ok=True)
     files = {}
+    collections = {}
     for state in STATE_BOUNDS:
         features = []
         state_sites = [s for s in sites.values() if s["state"] == state]
@@ -728,6 +772,9 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
         path = out_dir / f"{state.lower()}.geojson"
         path.write_text(json.dumps(collection, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8")
         files[state] = str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path)
+        collections[state] = collection
+
+    write_preview(out_dir, collections)
 
     summary = {
         "label": "Water test results, not spraying",
