@@ -85,10 +85,19 @@
     return 'rgb(' + r + ',' + g + ',' + b + ')';
   }
 
+  function displayName(props, scale) {
+    var huc = (props && (props.huc || props.huc12 || props.huc10 || props.huc8 || props.huc4 || props.huc2)) || '';
+    var name = String((props && props.name) || '').trim();
+    if (name && !/^\d+$/.test(name)) return name;
+    var parent = (props && (props.parent_name || props.parent)) || '';
+    if (parent && !/^\d+$/.test(String(parent))) return 'Unnamed watershed in ' + parent;
+    return 'Unnamed watershed ' + huc;
+  }
+
   function popupHtml(props, scale) {
     var huc = props.huc || props.huc12 || props.huc10 || props.huc8 || props.huc4 || props.huc2 || '';
     var html = '<div style="font-size:13px;line-height:1.45">';
-    html += '<b>' + esc(props.name || huc) + '</b><br>';
+    html += '<b>' + esc(displayName(props, scale)) + '</b><br>';
     html += '<span style="color:#666">' + esc(scale.toUpperCase()) + ' ' + esc(huc) + '</span><br>';
     if (props.years) html += '<span style="color:#666">Years covered: ' + esc(props.years) + '</span><br>';
     html += '<br><b>' + fmt(props.lbs) + ' lb</b> pesticide active ingredient<br>';
@@ -224,7 +233,7 @@
   function rankTable(rows, scale) {
     var html = '<table><thead><tr><th>#</th><th>Watershed</th><th>Main county</th><th>Pounds</th><th>Applications</th><th>Top chemicals</th></tr></thead><tbody>';
     (rows || []).forEach(function (row) {
-      html += '<tr><td>' + row.rank + '</td><td><a href="' + esc(row.deep_link || deepLink(row.huc, scale)) + '">' + esc(row.name) + '</a><br><span style="color:#666">' + esc(row.huc) + '</span></td><td>' + esc(row.main_county || '') + '</td><td>' + fmt(row.pounds != null ? row.pounds : row.lbs) + '</td><td>' + fmt(row.applications) + '</td><td style="text-align:left">' + chemText(row.top_chemicals) + '</td></tr>';
+      html += '<tr><td>' + row.rank + '</td><td><a href="' + esc(row.deep_link || deepLink(row.huc, scale)) + '">' + esc(displayName(row, scale)) + '</a><br><span style="color:#666">' + esc(row.huc) + '</span></td><td>' + esc(row.main_county || '') + '</td><td>' + fmt(row.pounds != null ? row.pounds : row.lbs) + '</td><td>' + fmt(row.applications) + '</td><td style="text-align:left">' + chemText(row.top_chemicals) + '</td></tr>';
     });
     return html + '</tbody></table>';
   }
@@ -320,6 +329,7 @@
     deepLink: deepLink,
     rankingLink: rankingLink,
     popupHtml: popupHtml,
+    displayName: displayName,
     dataUrl: dataUrl,
     fill: fill,
     mountData: mountData,

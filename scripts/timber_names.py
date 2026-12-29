@@ -16,7 +16,8 @@ ORG = re.compile(
     r"LEAGUE|CLUB|CONFERENCE|RANCH|FARMS?|FARM|MANAGEMENT|ENGINEERING|"
     r"REFORESTATION|SAWMILLS?|MINES|PRODUCTS|DEVELOPMENT|VINEYARDS|"
     r"EDISON|FUND|PARTNERS|NURSERY|DEMONSTRATION|CO\.|LTD|LP|LLP|"
-    r"GROUP|RESOURCES?|LAND|TREE|WATERSHED|GROVE)\b",
+    r"GROUP|RESOURCES?|LAND|TREE|WATERSHED|GROVE|GLOBAL|LOGGING|AGENCY|"
+    r"TREELAND|WATER)\b",
     re.I,
 )
 
@@ -37,6 +38,8 @@ MERGES = (
     (re.compile(r"INGERSOLL TIMBER", re.I), "Ingersoll Timber Enterprises"),
     (re.compile(r"HUMBOLDT REDWOOD", re.I), "Humboldt Redwood Company"),
     (re.compile(r"GREEN DIAMOND", re.I), "Green Diamond Resource Company"),
+    (re.compile(r"CAMPBELL GLOBAL", re.I), "Campbell Global"),
+    (re.compile(r"\b(USFS|USDA|U\.S\. FOREST SERVICE|US FOREST SERVICE|NATIONAL FOREST)\b", re.I), "USDA Forest Service"),
 )
 
 
@@ -66,7 +69,7 @@ def is_private(name):
         return False
     if "&" in text or re.search(r"\bAND\b", upper):
         return True
-    if "," in text:
+    if "," in text and not ORG.search(text):
         return True
     parts = [p for p in re.split(r"\s+", text) if p]
     if 1 <= len(parts) <= 4 and all(re.fullmatch(r"[A-Za-z.'-]+", p) for p in parts):

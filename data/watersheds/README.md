@@ -33,6 +33,16 @@ The rankings file lists the California HUC8 top 10 for 2025, two ways: herbicide
 
 Timberland records are held out when the treated area is at least 1 acre, the chemical amount is at least 50 lb, and the chemical’s pounds per acre are more than 50 times that chemical’s median timberland rate for 2020–2025. No corrected amount is guessed. Held-out pounds are removed from timberland and watershed totals and listed in `data/timberland/flagged_records.json`.
 
+The flagged file lists 53 timberland chemical lines. `coverage.json` counts 48 held-out timberland lines because 5 of those 2024 Placer records have no survey section, so they were never placed in a watershed total. Their pounds are still listed in the flagged file and kept out of the timberland table.
+
+A separate rule holds out a non-timberland herbicide record when the treated area is at least 1 acre, the chemical amount is at least 10,000 lb, the rate is at least 100 lb/acre, and the rate is more than 500 times the median rate for that herbicide on the same site code. In 2020–2024 that rule holds out one 2024 Kern County cherry record. It is listed in the same flagged file and is not part of the timberland line counts.
+
+## Timber harvest plans
+
+`data/timber_harvest/plans.geojson` is a simplified layer of CAL FIRE timber harvest plan boundaries from the public Timber Harvesting Plans view. Each plan lists plan number, units, timber owner, status, approval date, and acres. Private timber-owner names are grouped as Private landowners. These are plan areas, not confirmed spraying.
+
+Deep link: `/?tab=map&layer=timber-harvest&plan=1-25-00105-HUM`
+
 ## Drinking-water sources
 
 The water-test maps can show an optional overlay of published source information:
@@ -49,7 +59,7 @@ Deep link for the California overlay: `/?tab=map&layer=drinking-water`
 
 ## Timberland trends
 
-`data/timberland/trends.csv` is annual California timberland pesticide use from PUR site code 30000, Forest, timberland. Company names come from the operator names the site already publishes. Private individuals, couples, family trusts, and care-of personal names are grouped as Private landowners. Operators with no published name are Unknown. Each ingredient’s pounds are listed under that ingredient.
+`data/timberland/trends.csv` is annual California timberland pesticide use from PUR site code 30000, Forest, timberland. Company names come from the operator names the site already publishes. Private individuals, couples, family trusts, and care-of personal names are grouped as Private landowners. Operators with no published name are Unknown. Forest Service district labels are merged as USDA Forest Service. Each ingredient’s pounds are listed under that ingredient.
 
 Deep link, for example Humboldt: `/?tab=data&view=timber&county=Humboldt`
 

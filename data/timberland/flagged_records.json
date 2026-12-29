@@ -742,8 +742,25 @@
       "pounds": 2729.29,
       "lb_per_acre": 41.353,
       "chemical_median_lb_per_acre": 0.2472
+    },
+    {
+      "year": 2024,
+      "use_no": "2024",
+      "county": "Kern",
+      "date": "02-JAN-2024",
+      "product": "GOAL 2XL HERBICIDE",
+      "amount": "37894",
+      "unit": "GA",
+      "acres": 30.5,
+      "chemical": "OXYFLUORFEN",
+      "pounds": 88693.31,
+      "lb_per_acre": 2907.977,
+      "chemical_median_lb_per_acre": 0.5016,
+      "site": "cherry, site code 5002",
+      "rule": "non-timber herbicide extreme rate"
     }
   ],
-  "chemical_lines": 53,
-  "pounds": 37793.99
+  "chemical_lines": 54,
+  "pounds": 126487.3,
+  "non_timber_rule": "A non-timberland herbicide record is held out when the treated area is at least 1 acre, the chemical amount is at least 10,000 lb, the rate is at least 100 lb/acre, and the rate is more than 500 times the median rate for that herbicide on the same site code. In 2020-2024 this rule holds out one Kern County cherry record."
 }
