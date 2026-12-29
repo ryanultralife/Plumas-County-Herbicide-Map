@@ -14,20 +14,17 @@ A refile is a request already sent where the agency asked for it to be resubmitt
 | 2 | cambridge-ma-city-herbicide | City of Cambridge (MA), Public Records Access Officer | City Public Records Portal (GovQA) | https://www.cambridgema.gov/publicrecords | b2-02-ma-cambridge-city-portal.txt |
 | 3 | indianapolis-in-city-herbicide | City of Indianapolis and Marion County (IN) | City records portal (GovQA) | https://indy.mycusthelp.com/WEBAPP/_rs/SupportHome.aspx | b2-03-in-indianapolis-city-portal.txt |
 | 4 | ok-edmond-city-herbicide | City of Edmond (OK), Office of the City Clerk | City open records portal (JustFOIA) | https://edmondok.justfoia.com/publicportal/home/newrequest | b2-04-ok-edmond-city-portal.txt |
-| 5 | in-lafayette-city-herbicide | City of Lafayette (IN), Office of the City Clerk | City NextRequest portal | https://cityoflafayettein.nextrequest.com/ | b2-05-in-lafayette-city-portal.txt |
-| 6 | ok-shawnee-city-herbicide | City of Shawnee (OK), Office of the City Clerk | City NextRequest portal | https://shawneeok.nextrequest.com/ | b2-06-ok-shawnee-city-portal.txt |
-| 7 | oh-columbus-dpu-water-herbicide | City of Columbus (OH), Department of Public Utilities | City NextRequest portal | https://cityofcolumbusoh.nextrequest.com/ | b2-07-oh-columbus-dpu-portal.txt |
-| 8 | nc-durham-county-herbicide | Durham County (NC), Public Information Office | County NextRequest portal | https://durhamcountync.nextrequest.com/requests/new | b2-08-nc-durham-county-portal.txt |
-| 9 | or-metro-parks-herbicide | Metro (OR), Public Records Office | Metro GovQA portal | https://oregonmetro.govqa.us/WEBAPP/_rs/supporthome.aspx | b2-09-or-metro-parks-portal.txt |
-| 10 | or-medford-city-herbicide | City of Medford (OR), City Recorder's Office | City GovQA portal | https://medfordor.govqa.us/WEBAPP/_rs/SupportHome.aspx | b2-10-or-medford-city-portal.txt |
-| 11 | co-grand-junction-city-herbicide | City of Grand Junction (CO), City Clerk / CORA Office | City CORA request portal (JustFOIA) | https://cityofgrandjunctionco.justfoia.com/publicportal/home/newrequest | b2-11-co-grand-junction-city-portal.txt |
-| 12 | id-post-falls-city-herbicide | City of Post Falls (ID), City Clerk's Office | City NextRequest portal | https://cityofpostfallsid.nextrequest.com/ | b2-12-id-post-falls-city-portal.txt |
-| 13 | nh-merrimack-town-herbicide | Town of Merrimack (NH), Office of the Town Manager | Email reply in thread, completed Right to Know form attached | Unsent Gmail draft r4127857957052168742 | b2-13-nh-merrimack-town-form-email.txt |
-| 14 | ok-bartlesville-city-herbicide | City of Bartlesville (OK), Office of the City Clerk | Email reply in thread, completed Open Records Request Form attached | Unsent Gmail draft r8620709899967012919 | b2-14-ok-bartlesville-city-form-email.txt |
-| 15 | pa-berks-county-herbicide | Berks County (PA), Open Records Office | Email reply in thread, completed RTKL form attached | Unsent Gmail draft r5965122595447585721 | b2-15-pa-berks-county-rtkl-form-email.txt |
-| 16 | pa-erie-city-herbicide | City of Erie (PA), Right-to-Know Office | Email reply in thread, completed RTKL form attached | Unsent Gmail draft r-3075366157709732460 | b2-16-pa-erie-city-rtkl-form-email.txt |
+| 5 | ok-shawnee-city-herbicide | City of Shawnee (OK), Office of the City Clerk | City NextRequest portal | https://shawneeok.nextrequest.com/ | b2-06-ok-shawnee-city-portal.txt |
+| 6 | oh-columbus-dpu-water-herbicide | City of Columbus (OH), Department of Public Utilities | City NextRequest portal | https://cityofcolumbusoh.nextrequest.com/ | b2-07-oh-columbus-dpu-portal.txt |
+| 7 | nc-durham-county-herbicide | Durham County (NC), Public Information Office | County NextRequest portal | https://durhamcountync.nextrequest.com/requests/new | b2-08-nc-durham-county-portal.txt |
+| 8 | or-metro-parks-herbicide | Metro (OR), Public Records Office | Metro GovQA portal | https://oregonmetro.govqa.us/WEBAPP/_rs/supporthome.aspx | b2-09-or-metro-parks-portal.txt |
+| 9 | or-medford-city-herbicide | City of Medford (OR), City Recorder's Office | City GovQA portal | https://medfordor.govqa.us/WEBAPP/_rs/SupportHome.aspx | b2-10-or-medford-city-portal.txt |
+| 10 | co-grand-junction-city-herbicide | City of Grand Junction (CO), City Clerk / CORA Office | City CORA request portal (JustFOIA) | https://cityofgrandjunctionco.justfoia.com/publicportal/home/newrequest | b2-11-co-grand-junction-city-portal.txt |
+| 11 | id-post-falls-city-herbicide | City of Post Falls (ID), City Clerk's Office | City NextRequest portal | https://cityofpostfallsid.nextrequest.com/ | b2-12-id-post-falls-city-portal.txt |
+| 12 | pa-berks-county-herbicide | Berks County (PA), Open Records Office | Email reply in thread, completed RTKL form attached | Unsent Gmail draft r5965122595447585721 | b2-15-pa-berks-county-rtkl-form-email.txt |
+| 13 | pa-erie-city-herbicide | City of Erie (PA), Right-to-Know Office | Email reply in thread, completed RTKL form attached | Unsent Gmail draft r-3075366157709732460 | b2-16-pa-erie-city-rtkl-form-email.txt |
 
-Counts: 12 portal texts, 4 unsent Gmail drafts, 0 holds, 25 skips.
+Counts: 11 portal texts, 2 unsent Gmail drafts, 0 holds, 28 skips.
 
 ## Skipped in this batch
 
@@ -56,20 +53,22 @@ Counts: 12 portal texts, 4 unsent Gmail drafts, 0 holds, 25 skips.
 | ak-unalaska-city-herbicide | City of Unalaska (AK), City Clerk's Office | Signature. The public records request form requires a signature and a certification under penalty of perjury. |
 | or-west-linn-city-herbicide | City of West Linn (OR), City Recorder / Public Records | Signature. The online form says that typing a name and submitting the request adopts it as a signature. |
 | mo-cape-girardeau-city-herbicide | City of Cape Girardeau (MO), City Clerk's Office | Fee agreement. The online request requires a checkbox accepting the Terms of Access and Duplication, treated as a required fee agreement. |
-| id-moscow-city-herbicide | City of Moscow (ID), Office of the City Clerk | Signature. The portal requires a certification under penalty of perjury and signature language. The December 28 portal text was not submitted and is not replaced. |
-| id-kuna-city-herbicide | City of Kuna (ID), City Clerk's Office | Signature. The portal requires an electronic signature and certifications under penalty of perjury. The December 28 portal text was not submitted and is not replaced. |
+| id-moscow-city-herbicide | City of Moscow (ID), Office of the City Clerk | Signature. The portal requires a certification under penalty of perjury and signature language. The December 28 portal text was not submitted and is marked DO NOT FILE - skipped, signature required. |
+| id-kuna-city-herbicide | City of Kuna (ID), City Clerk's Office | Signature. The portal requires an electronic signature and certifications under penalty of perjury. The December 28 portal text was not submitted and is marked DO NOT FILE - skipped, signature required. |
+| nh-merrimack-town-herbicide | Town of Merrimack (NH), Office of the Town Manager | In-person pickup only. The Town's Right to Know / Record Request Form says responsive records are not sent by email or web portal; electronic records are provided on a flash drive picked up at the Town Offices. The unsent Gmail draft r4127857957052168742 was withdrawn, and the repo copy was removed. |
+| ok-bartlesville-city-herbicide | City of Bartlesville (OK), Office of the City Clerk | Fee agreement (fee_deferred). The Open Records Request Form states that by making the request the requester agrees to pay copying and search fees, if applicable. The unsent Gmail draft r8620709899967012919 was withdrawn, and the repo copy was removed. |
+| in-lafayette-city-herbicide | City of Lafayette (IN), Office of the City Clerk | Fee (fee_deferred). The City NextRequest portal FAQ says requests from individuals who are not Indiana residents are subject to fees for search, retrieval and copying, that an out-of-state requester receives a cost estimate, and that records are not released until payment is received. The portal text was removed. |
 
 ## Notes
 
 - Nampa and Post Falls already had portal texts from December 28, 2026 that were not submitted. Those older copies are marked SUPERSEDED - do not file and point to the new copies in this folder.
 - The December 28 MPCA form text and the December 23 Oregon DEQ portal-ready copy, both unfiled and replaced by the first batch, are marked the same way.
 - Copies of requests that were actually sent are left unchanged.
-- Merrimack's form says the Town does not send responsive records by email; electronic records are provided on a flash drive picked up at the Town Offices.
-- Bartlesville's form prints fee language. No fee is agreed in the draft.
-- Lafayette's portal notes that out-of-state requesters receive a cost estimate and must confirm before processing. No fee is agreed in the portal text.
-- Post Falls has an optional Idaho residency checkbox. It should be left unchecked.
+- Merrimack, Bartlesville and Lafayette were prepared in this batch and are now skipped (see the skipped table). Their repo copies were removed.
+- The older December 28 Moscow and Kuna portal texts, which were not submitted, are marked DO NOT FILE - skipped, signature required.
+- Post Falls has an optional Idaho residency checkbox. The file header tells the filer to leave it unchecked.
 - City of Durham, NC NextRequest request 26-5814 is a different agency from Durham County.
-- Status stays awaiting_us on every row in this batch. Channel is updated to the new route where a refile was prepared.
+- Status stays awaiting_us on every row in this batch. Channel is updated to the new route where a refile was prepared. Skipped rows keep their original channel.
 - The leftover sentence in README-b1.md saying the Clovis confirmation is stated in the body is removed. The prepared Clovis text does not confirm who is submitting it, and that request stays on hold for the named requester to submit personally.
 
 ## Left for a later batch
