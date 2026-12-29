@@ -49,3 +49,22 @@ Source: City of Atlanta Parks open-records response of December 22, 2026, a 5-pa
 - Applicators provide application records and safety data sheets to the department's IPM liaison, and records are kept for five years (p. 51). Contractors record each visit in a pest-management logbook for the location and supply an annual report of the number of applications and the name and amount of each pesticide (p. 53).
 - Pest exclusion and prevention are design considerations for construction, renovation and landscape work (p. 54).
 - No product is banned, and no specific non-chemical weed alternatives such as grazing, flame or steam weeding are named.
+
+## City of Merced, California: Integrated Pest Management Policy (April 25, 2023)
+
+Source: City of Merced records release PRR-2026-1043, "IPM 2023", Appendix A of the City of Merced Pyrethroid Management Plan, 8-page PDF. SprayMap records request `city-of-merced-pca`.
+
+- The policy adopts the UC IPM definition, which names biological control, habitat manipulation, modification of cultural practices and resistant varieties, and uses pesticides only after monitoring shows they are needed (p. 1).
+- It applies to City employees and contractors maintaining City facilities, landscaped areas and rights-of-way (p. 1).
+- Staff and contractors are to keep records of the types and amounts of pesticides used, consider a no-action approach, and review non-chemical options before using a chemical pesticide (p. 2).
+- General requirements call for eliminating Category I pesticides and pesticides classified as known carcinogens, reproductive toxicants, endocrine disruptors, carbamates, organophosphates or ground water contaminants (p. 2).
+- The prohibited use list names organophosphates, organochlorines and carbamates, which are not to be used without an emergency exemption (p. 4).
+- Practices named: mulch, hand weeding, mixing plant species, and keeping garbage covered (p. 6).
+- Spraying must not take place within 48 hours of a rain event (p. 6).
+
+## City of Redding, California, Parks Division: integrated pest management statement (undated)
+
+Source: City of Redding records release PRR-2026-802, "IPM Policy", a one-paragraph Word document. SprayMap records request `city-of-redding-pca`.
+
+- The Parks Division states that it uses the UC IPM strategic plan as its integrated pest management plan and links to https://ipm.ucanr.edu/strategic-plan/.
+- The statement names no banned product and no specific alternative.

@@ -1,0 +1,14 @@
+{
+  "source": "cpra-redding-parks",
+  "rows": 19,
+  "lbs_ai": 173.638891,
+  "reported_applications": 112,
+  "counts": {
+    "lines": 515,
+    "in_pur:permit_month_reg_qty": 387,
+    "in_pur:draft_no_qty_permit_month_reg": 33,
+    "inserted": 19,
+    "adjuvant_no_amount": 4,
+    "in_cpra_redding_reu": 76
+  }
+}

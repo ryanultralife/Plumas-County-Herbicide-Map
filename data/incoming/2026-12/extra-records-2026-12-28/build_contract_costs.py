@@ -3,12 +3,15 @@
 import csv, json, os, collections
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+SOURCES = ['contract-costs.csv', os.path.join('..', 'merced-redding-2026-12-29', 'contract-costs.csv')]
 OUT = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'reference', 'contract_costs.json'))
 
 
 def main():
-    with open(os.path.join(HERE, 'contract-costs.csv'), newline='') as f:
-        rows = list(csv.DictReader(f))
+    rows = []
+    for name in SOURCES:
+        with open(os.path.join(HERE, name), newline='') as f:
+            rows += list(csv.DictReader(f))
     groups = collections.OrderedDict()
     for r in rows:
         g = groups.setdefault(r['basis'], {'basis': r['basis'], 'basis_label': r['basis_label'], 'figures': []})
