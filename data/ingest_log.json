@@ -267,6 +267,84 @@
       "request_id": "sbcwd-canal-herbicide"
     },
     {
+      "date": "2026-12-28",
+      "counties": [
+        "Colusa"
+      ],
+      "kind": "applications",
+      "source": "Colusa County Department of Agriculture pesticide use reports (records reply, Dec 2026)",
+      "summary": "2,749 use report rows with 177,189.41 lb of active ingredient, loaded as cpra-colusa-ag, including 48 pre-2026 lines filed late and absent from CDPR PUR. 300 are mapped and 2,449 are unmapped countywide. 11,567 lines already recorded or duplicated were skipped.",
+      "rows": 2749,
+      "request_id": "colusa-ag-sites"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "El Dorado",
+        "Alpine"
+      ],
+      "kind": "applications",
+      "source": "El Dorado County Agricultural Commissioner pesticide use reports (records reply, Dec 2026)",
+      "summary": "13,328 use report rows with 169,924.77 lb of active ingredient, loaded as cpra-el-dorado-ag and cpra-alpine-ag, including 176 pre-2026 lines filed late and absent from CDPR PUR. 3,994 are mapped and 9,334 are unmapped countywide. 29,780 lines already recorded or duplicated were skipped.",
+      "rows": 13328,
+      "request_id": "eldorado-ag-pur-2024"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Placer"
+      ],
+      "kind": "applications",
+      "source": "Placer County Agricultural Commissioner pesticide use reports (records reply, Dec 2026)",
+      "summary": "15,829 use report rows with 132,570.12 lb of active ingredient, loaded as cpra-placer-ag, including 123 pre-2026 lines filed late and absent from CDPR PUR. 0 are mapped and 15,829 are unmapped countywide. 30,173 lines already recorded or duplicated were skipped. 3 Rocklin Pest Control carbon dioxide lines reported in liters are kept with a blank amount.",
+      "rows": 15829,
+      "request_id": "placer-ag-pur-2024"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Yolo"
+      ],
+      "kind": "applications",
+      "source": "Yolo County Department of Agriculture pesticide use reports (records reply, Dec 2026)",
+      "summary": "12,231 use report rows with 204,977.25 lb of active ingredient, loaded as cpra-yolo-county-ag, including 235 pre-2026 lines filed late and absent from CDPR PUR. 913 are mapped and 11,318 are unmapped countywide. 68,582 lines already recorded or duplicated were skipped. 5 Summit Bti MP lines are kept with a blank amount because CDPR has no comparable use of that product.",
+      "rows": 12231,
+      "request_id": "yolo-ag-sites"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Nevada"
+      ],
+      "kind": "applications",
+      "source": "Nevada County Agricultural Commissioner pesticide use reports (records reply, Dec 2026)",
+      "summary": "4,435 use report rows with 59,210.61 lb of active ingredient, loaded as cpra-nevada-ag. 433 are mapped and 4,002 are unmapped countywide. 8,897 lines already recorded or duplicated were skipped. 3 Rocklin Pest Control carbon dioxide lines reported in liters are kept with a blank amount.",
+      "rows": 4435,
+      "request_id": "nevada-ag-pur-2024"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "Santa Cruz"
+      ],
+      "kind": "applications",
+      "source": "Santa Cruz County Agricultural Commissioner pesticide use reports (records reply, Dec 2026)",
+      "summary": "5,635 use report rows with 57,250.74 lb of active ingredient, loaded as cpra-santa-cruz-ag, including 40 pre-2026 lines filed late and absent from CDPR PUR. 280 are mapped and 5,355 are unmapped countywide. 18,806 lines already recorded or duplicated were skipped.",
+      "rows": 5635,
+      "request_id": "santa-cruz-ag-sites"
+    },
+    {
+      "date": "2026-12-28",
+      "counties": [
+        "San Benito"
+      ],
+      "kind": "applications",
+      "source": "San Benito County Water District 2025 contractor completion notices (records reply, Dec 2026)",
+      "summary": "10 2025 use report rows with 546.40 lb of active ingredient, loaded as cpra-sbcwd. All are unmapped countywide rows. 65 lines already in CDPR PUR were skipped.",
+      "rows": 10,
+      "request_id": "sbcwd-canal-herbicide"
+    },
+    {
       "date": "2026-12-27",
       "counties": [
         "San Mateo",
