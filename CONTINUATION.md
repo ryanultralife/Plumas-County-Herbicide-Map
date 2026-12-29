@@ -33,6 +33,7 @@ The database connection string is held outside the repo; it is a secret and is n
 - Portal filings are completed in a browser; anything needing a signature, money, or a secret goes to the owner.
 - The repo is **public**: never commit local or machine paths, credential file names, portal keys or tokenized links, staff names, or personal emails/phones. Name agencies at office level only. Never fabricate data: every date and status must trace to the project mailbox or a committed file.
 - Coordination notes live in this repo's issues and PRs. SprayMap is a separate project from any other organization.
+- **Water-test results.** New water pesticide sample results go into `staging.water_monitoring_results` (private; loader `data/water-monitoring/load_water_monitoring.py`) **and** into the public map layer. Do not add them to spray totals, `public.applications`, `map_agg`, `map_totals`, or `data/ingest_log.json`. After the staging load, regenerate the committed extract with `python3 data/water-monitoring/build_public_extract.py --out data/water_tests`. The California map reads `data/water_tests/ca.geojson`; Iowa and Rhode Island read `ia.geojson` and `ri.geojson`. Open the layer with `/?tab=map&layer=water-tests`, `/states/iowa/?layer=water-tests`, or `/states/rhode-island/?layer=water-tests`.
 
 ## Pending loads (all waiting on the Supabase IO budget; nothing below is in the database)
 Normalizers and CSVs are committed under `data/incoming/2026-12/`; each folder README states the load steps. Loads run in a background shell (see gotchas).

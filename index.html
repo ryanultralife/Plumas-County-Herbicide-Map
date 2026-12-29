@@ -29,6 +29,7 @@
 <script src="js/fee-pins.js"></script>
 <script src="js/planned-use.js"></script>
 <script src="js/caltrans-work-orders.js"></script>
+<script src="js/water-tests.js"></script>
 <style>html,body{height:100%;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
 #nav{position:fixed;top:0;left:0;right:0;height:46px;background:#2E5E3A;z-index:2000;display:flex;align-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 #nav button{flex:1;height:46px;border:0;background:transparent;color:#cfe3d2;font:bold 10px Arial;padding:0 1px;line-height:1.1}
@@ -526,7 +527,8 @@ var DEEPLINK=(function(){
     var tab=(g('tab')||'').toLowerCase(); var ALIAS={science:'sci',sources:'raw',transparency:'ledger'};  /* 'forests'/'work' disabled while the tab is hidden */ tab=ALIAS[tab]||tab;
     if({home:1,map:1,data:1,sci:1,raw:1,ledger:1}[tab])out.tab=tab;
     if(g('donate')==='1'||(g('tab')||'').toLowerCase()==='donate')out.donate=true;
-    if((g('embed')||'')==='1'){out.embed=true;out.donate=false;document.documentElement.classList.add('embed');}  /* embeds: no donate or sign-up prompt */
+    if((g('embed')||'')==='1'){out.embed=true;out.donate=false;document.documentElement.classList.add('embed');}
+    var layer=(g('layer')||'').toLowerCase(); if(layer){out.layer=layer; if(!out.tab) out.tab='map';}
     var ll=(g('ll')||'').split(','), z=parseInt(g('z'),10);
     if(ll.length===2&&isFinite(+ll[0])&&isFinite(+ll[1])){out.view={lat:+ll[0],lng:+ll[1],z:(z>=3&&z<=17)?z:10};}
     var meth=(g('method')||'').toLowerCase();
@@ -1581,6 +1583,14 @@ function buildMap(){
     var caltransG=reg(CaltransWorkOrders.LAYER_LABEL, function(g){ CaltransWorkOrders.fill(g, map); }, false);
     caltransG._keep=true;
   }
+  /* Water pesticide sample results from the public extract. Monitoring results, not spraying,
+     and never added to map totals. Same blue/orange rings as the Plumas water-test layers,
+     on by default. CEDEN Plumas pesticide results already shown on that layer are not repeated.
+     Data: data/water_tests/ca.geojson. A missing file leaves the layer empty. */
+  if(window.WaterTests){
+    var waterTestsG=reg(WaterTests.LAYER_LABEL, function(g){ WaterTests.fill(g, map, 'CA'); }, true);
+    waterTestsG._keep=true;
+  }
   /* County layer: every California county shaded by how many of its records have no map point, so use that the
      dot map cannot place still shows. A click on a county (where no dot is hit) opens a panel with the county's
      sources, row counts, date ranges and amounts in the units each source reports. Amounts are never converted
@@ -1816,7 +1826,7 @@ function buildMap(){
   var lg=L.control({position:'bottomright'});lg.onAdd=function(){var d=L.DomUtil.create('div','legend');
     var body;
       var rows=CLASS_ORDER.concat(['unknown']).map(function(cl){return '<span class="ring" style="background:'+CLASS_COLORS[cl]+';border:0"></span> '+clsLabel(cl)+(cl==='unknown'?' <span style="color:#888">(record omits the product)</span>':'');}).join('<br>');
-      body='<span style="color:#888">Dots colored by dominant class; ◉ layers isolate one.</span><br>'+rows+(window.FeePins?'<br>'+FeePins.swatch(16)+' <b>Agency that asked for a fee</b> <span style="font-size:11px;color:#666">(its records aren&rsquo;t on the map; the pin marks its home town, not a spray site)</span>':'')+(window.PlannedUse?'<br>'+PlannedUse.swatch(14)+' <b>Planned use</b> <span style="font-size:11px;color:#666">(timber harvest plans and forest improvement plans; not confirmed applications, and not counted in the map totals)</span>':'')+(window.CaltransWorkOrders?'<br>'+CaltransWorkOrders.swatch(14)+' <b>Caltrans work orders</b> <span style="font-size:11px;color:#666">(crew activity in Stanislaus, San Diego and Imperial, 2020&ndash;2026; not confirmed applications with measured amounts, and not counted in the map totals. Dashed squares are low-confidence placements; gray slashed squares are no-spray comments)</span>':'')+'<br><span style="font-size:11px;color:#666"><b>Dot size = pounds applied</b> · ▦ total-intensity &amp; ▣ source layers optional · CA 2020&ndash;2026<br><b>Type</b> (above the map) filters aerial, ground, fumigation, or other. Not reported means the aerial/ground field was blank, including USFS activities. With a type selected, dot size is that type\'s pounds.<br>Dots mark the ~1 sq-mi survey section, not the exact field.</span><br><span class="ring" style="background:transparent;border:2px dashed #555;box-sizing:border-box"></span> <b>Dashed hollow ring = location approximate</b> <span style="font-size:11px;color:#666">(roadside work placed at the midpoint of a stretch of road, not at a spot)</span>';
+      body='<span style="color:#888">Dots colored by dominant class; ◉ layers isolate one.</span><br>'+rows+(window.FeePins?'<br>'+FeePins.swatch(16)+' <b>Agency that asked for a fee</b> <span style="font-size:11px;color:#666">(its records aren&rsquo;t on the map; the pin marks its home town, not a spray site)</span>':'')+(window.PlannedUse?'<br>'+PlannedUse.swatch(14)+' <b>Planned use</b> <span style="font-size:11px;color:#666">(timber harvest plans and forest improvement plans; not confirmed applications, and not counted in the map totals)</span>':'')+(window.WaterTests?'<br>'+WaterTests.swatch(12,false)+' <b>Water test results</b> <span style="font-size:11px;color:#666">(pesticide samples, not spraying, and not counted in the map totals. Orange rings have a detection; blue rings are not detected)</span>':'')+(window.CaltransWorkOrders?'<br>'+CaltransWorkOrders.swatch(14)+' <b>Caltrans work orders</b> <span style="font-size:11px;color:#666">(crew activity in Stanislaus, San Diego and Imperial, 2020&ndash;2026; not confirmed applications with measured amounts, and not counted in the map totals. Dashed squares are low-confidence placements; gray slashed squares are no-spray comments)</span>':'')+'<br><span style="font-size:11px;color:#666"><b>Dot size = pounds applied</b> · ▦ total-intensity &amp; ▣ source layers optional · CA 2020&ndash;2026<br><b>Type</b> (above the map) filters aerial, ground, fumigation, or other. Not reported means the aerial/ground field was blank, including USFS activities. With a type selected, dot size is that type\'s pounds.<br>Dots mark the ~1 sq-mi survey section, not the exact field.</span><br><span class="ring" style="background:transparent;border:2px dashed #555;box-sizing:border-box"></span> <b>Dashed hollow ring = location approximate</b> <span style="font-size:11px;color:#666">(roadside work placed at the midpoint of a stretch of road, not at a spot)</span>';
     /* Rolled up by default: only the title shows; click it to expand/collapse the key so
        it stays out of the way of the map when not in use. */
     d.innerHTML='<div class="lgh"><b>Map key</b> <span class="lgcar">▸</span></div><div class="lgbody" style="display:none;margin-top:6px">'+body+'</div>';
@@ -2158,7 +2168,7 @@ function show(v){ if(v==='work')v='map';  /* Working Forests tab hidden for now 
 initPlaceSearch();
 buildMap();
 /* Tab renderers live in later <script> blocks, so apply a linked tab only once the whole page has parsed. */
-(function(){ function applyDeepTab(){ if(DEEPLINK&&DEEPLINK.tab&&DEEPLINK.tab!=='map'){try{show(DEEPLINK.tab);}catch(e){}} else if(window._curTab==='home'&&window.initHome){initHome();} }
+(function(){ function applyDeepTab(){ if(DEEPLINK&&DEEPLINK.tab&&DEEPLINK.tab!=='map'){try{show(DEEPLINK.tab);}catch(e){}} else if(DEEPLINK&&(DEEPLINK.tab==='map'||DEEPLINK.layer)){try{show('map');}catch(e){}} else if(window._curTab==='home'&&window.initHome){initHome();} }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',applyDeepTab); else applyDeepTab(); })();
 if(typeof openSciHash==='function'){ window.addEventListener('hashchange', function(){ if(window._curTab==='sci') openSciHash(); }); }
 if(DEEPLINK&&DEEPLINK.donate){setTimeout(function(){try{window.openDonate&&window.openDonate();}catch(e){}},600);}

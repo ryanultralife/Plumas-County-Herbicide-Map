@@ -100,6 +100,12 @@ python3 data/water-monitoring/load_water_monitoring.py --out <output-directory>
 
 Apply `schema.sql`, then the generated batches. Do not commit the generated SQL or a new copy of the raw results.
 
+The public map layer is a separate extract. After new results are loaded to staging, regenerate it with:
+
+```
+python3 data/water-monitoring/build_public_extract.py --out data/water_tests
+```
+
 ## Questions for the source
 
 Tracker id: `nid`.

@@ -1,0 +1,52 @@
+{
+  "label": "Water test results, not spraying",
+  "loader_rows": 50988,
+  "classification": {
+    "pesticide_sample_results": 45113,
+    "qc": 3771,
+    "surrogates_and_recoveries": 1590,
+    "non_pesticide_analytes": 514
+  },
+  "shown": {
+    "CA": {
+      "sites": 35,
+      "results": 980
+    },
+    "IA": {
+      "sites": 84,
+      "results": 38005
+    },
+    "RI": {
+      "sites": 104,
+      "results": 2938
+    }
+  },
+  "left_off": {
+    "qc": 3771,
+    "surrogate": 1590,
+    "non_pesticide": 514,
+    "non_pesticide_analyte_on_map": 66,
+    "no_coordinates": 3116,
+    "no_coordinates_CA": 3116,
+    "nid_impossible_latitude_held": 2,
+    "no_reliable_location_CA": 2,
+    "already_shown_on_plumas_map": 6,
+    "already_shown_CA": 6
+  },
+  "nid_placed_from_2020_report": 82,
+  "already_shown_ceden_plumas": 6,
+  "sierra_valley_gmd": "excluded entirely; not in the loader and not in this extract",
+  "privacy_coarsening": "Private domestic wells would be rounded to 3 decimal degrees, matching public.map_agg. No private domestic well with coordinates was in the mapped set. USGS well RI-LTW 142 is a named monitoring well, not a private domestic well.",
+  "files": {
+    "CA": "data/water_tests/ca.geojson",
+    "IA": "data/water_tests/ia.geojson",
+    "RI": "data/water_tests/ri.geojson"
+  },
+  "not_written_to": [
+    "staging.water_monitoring_results",
+    "public.applications",
+    "map_agg",
+    "map_totals",
+    "data/ingest_log.json"
+  ]
+}
