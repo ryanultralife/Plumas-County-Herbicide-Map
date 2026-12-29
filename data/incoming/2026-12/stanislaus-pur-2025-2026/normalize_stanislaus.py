@@ -19,7 +19,7 @@ picked); a line with no real AI keeps its product with a blank AI and amount.
            (permit numbers already start with 50), so existing roster names carry over
   activity commodity code before the '-' (same code as CDPR site_code)
   method   Appl. Method label; acres = Treated_Amount when Treated_Units = ACRES
-  lat/lon  lib.comtrs_centroid of the PLSS section (NULL when no section)
+  lat/lon  lib.plss_centroid of the PLSS section (NULL when no section)
 
 Excluded: reports the county marks rejected (Rpt_Status REJ) and unsubmitted drafts
 (Sub_Status DFT). Counts are written to normalize_summary.json.
@@ -79,7 +79,7 @@ def main():
                     if not ai:
                         lbs = None
                     t, td = split_trs(r["Township"]); g, gd = split_trs(r["Range_"])
-                    lat, lon = lib.comtrs_centroid(r["Meridian"], t, td, g, gd, r["Section"]) if t and g else (None, None)
+                    lat, lon, _src = lib.plss_centroid("50", r["Meridian"], t, td, g, gd, r["Section"]) if t and g else (None, None, None)
                     permit = re.sub(r"\D", "", r["Permit__"] or "")
                     owner = f"50{str(year)[2:]}{permit.zfill(7)}" if permit else None
                     act = (r["Commodity_Code"] or "").split("-")[0].strip() or None

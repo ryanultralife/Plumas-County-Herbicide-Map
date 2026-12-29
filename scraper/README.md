@@ -32,7 +32,7 @@ Outputs: `data/db/applications.sqlite` (all regions, all sources) and
 | Module | Coverage | Land | Notes |
 |---|---|---|---|
 | `facts.py` | USFS FACTS chemical treatments, per national forest | federal | Live ArcGIS API; proven. |
-| `pur.py` | CA DPR Pesticide Use Reporting, per county, 2020–2023 | private / ag / utility / **railroad** | Downloads ~200 MB/yr; derives lat/lon from PLSS section. |
+| `pur.py` | CA DPR Pesticide Use Reporting, per county, 2020–2023 | private / ag / utility / **railroad** | Downloads ~200 MB/yr; places each section with `lib.plss_centroid` on `cdpr_plss_centroids.csv.gz`. Keeps the largest-pounds active ingredient; adjuvants stay blank. |
 | `thp.py` | CAL FIRE Timber Harvest Plans, per county | private forestry | Verify ArcGIS endpoint before production run. |
 
 `land_type` is auto-classified (`lib.classify`): federal, utility (PG&E/SCE),

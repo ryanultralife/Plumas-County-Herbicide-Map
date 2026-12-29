@@ -74,8 +74,10 @@ def write(name, cols, rows):
         w.writerows(rows)
 
 
-def centroid(plss):
-    return lib.comtrs_centroid(plss[0], plss[1:3], plss[3], plss[4:6], plss[6], plss[7:9])
+def centroid(county_cd, plss):
+    key = (county_cd or "") + (plss or "")
+    lat, lon, src = lib.co_mtrs_centroid(key)
+    return lat, lon, src
 
 
 def pounds(rate, qty):
@@ -112,7 +114,9 @@ def main():
             sp = single[(cc, x["permit"], y)]
             plss, lq = sp["plss"], PLACE[sp["scope"]]
         if plss:
-            lat, lon = centroid(plss)
+            lat, lon, src = centroid(cc, plss)
+            if src == "approx" and not lq:
+                lq = "approx-plss-centroid"
         else:
             lq = "unmapped-countywide"
         code = x["site_code"]

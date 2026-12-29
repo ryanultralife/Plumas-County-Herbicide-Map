@@ -1,6 +1,8 @@
 # Regenerate map + Tab-4 from BOTH Production-Ag PUR tabs (single-job + monthly-summary).
 # Each chemical labeled by type; units normalized; per-dot herbicides, dates, acres.
-import pandas as pd, numpy as np, re, json, math, os
+import pandas as pd, numpy as np, re, json, math, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'scraper'))
+import lib
 
 SRC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                    'data', 'Plumas County Pesticide Applications 2021-2024.xlsx')
@@ -74,24 +76,12 @@ def to_gal_lb(unit, qty, dry):
         if u in ('Pounds','Grams'): return 0.0, qty*WT[u]   # dry unit on a liquid product
         return 0.0, 0.0
 
-# ---------------- PLSS section centroid (Mount Diablo Meridian) ----------------
-BASE_LAT, MERID_LON, MI_LAT = 37.8817, -121.9144, 1/69.0
+# ---------------- PLSS section centroid (Plumas, Mount Diablo) ----------------
 def centroid(twp, rng, sec):
-    try:
-        tnum=int(re.match(r'(\d+)',str(twp)).group(1)); tdir=str(twp).strip()[-1].upper()
-        rnum=int(re.match(r'(\d+)',str(rng)).group(1)); rdir=str(rng).strip()[-1].upper()
-        s=int(float(sec))
-    except Exception:
+    lat, lon, _src = lib.plss_centroid('32', 'M', twp, None, rng, None, sec)
+    if lat is None:
         return None
-    if not (1<=s<=36): return None
-    row=(s-1)//6
-    col=5-((s-1)%6) if row%2==0 else (s-1)%6
-    x=col+0.5; y=5.5-row
-    me=(rnum-1)*6+x if rdir=='E' else -((rnum-1)*6+(6-x))
-    mn=(tnum-1)*6+y if tdir=='N' else -((tnum-1)*6+(6-y))
-    lat=BASE_LAT+mn*MI_LAT
-    lon=MERID_LON+(me/(69.17*math.cos(math.radians(lat))))
-    return round(lat,4), round(lon,4)
+    return lat, lon
 
 def mtrs(r):
     try:    return f"T{str(r['Township']).strip()} R{str(r['Range']).strip()} S{int(float(r['Section']))}"

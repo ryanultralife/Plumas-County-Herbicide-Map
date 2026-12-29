@@ -11,7 +11,9 @@ Row shape is matched field-for-field against an existing pur:2022 row:
   owner  = grower_id (11-char GROWER_ID)    activity = site_code
   method = AER_GND_IND (A/G/F/C/O -> Aerial/Ground/Fumigation/Chemigation/Other)
   date   = MM/DD/YYYY               status = 'completed'
-  lat/lon= PLSS section centroid (lib.comtrs_centroid), NULL when the section is missing
+  lat/lon= CDPR PLSS centroid (lib.plss_centroid / CO_MTRS), NULL when the section is missing.
+           The corrected meridian approximation is used only when the table has no key,
+           and those rows are counted as approx fallbacks.
   acres  = acre_treated, only when unit_treated = 'A'
 
 PUR emits one row per ACTIVE INGREDIENT per application. The table's grain is one row per
@@ -79,6 +81,7 @@ def transform(year, outpath):
     scanned = 0
     skipped_county = 0
     no_section = 0
+    n_approx = 0
     pulled = time.strftime("%Y-%m-%d")
 
     for path in files:
@@ -99,11 +102,13 @@ def transform(year, outpath):
                 if prev is not None and prev[0] >= lbs:
                     continue
 
-                lat, lon = lib.comtrs_centroid(
-                    row.get("base_ln_mer"), row.get("township"), row.get("tship_dir"),
+                lat, lon, src = lib.plss_centroid(
+                    cc, row.get("base_ln_mer"), row.get("township"), row.get("tship_dir"),
                     row.get("range"), row.get("range_dir"), row.get("section"))
                 if lat is None:
                     no_section += 1
+                elif src == "approx":
+                    n_approx += 1
 
                 acres = None
                 if (row.get("unit_treated") or "").strip().upper() == "A":
@@ -143,6 +148,7 @@ def transform(year, outpath):
     print("  with lat/lon   : " + format(with_ll, ",") + " (" + format(100.0 * with_ll / n, ".1f") + "%)")
     print("  with acres     : " + format(with_ac, ",") + " (" + format(100.0 * with_ac / n, ".1f") + "%)")
     print("  no PLSS section: " + format(no_section, ",") + " AI-rows")
+    print("  approx fallback: " + format(n_approx, ","))
     print("wrote " + outpath)
     return len(best)
 

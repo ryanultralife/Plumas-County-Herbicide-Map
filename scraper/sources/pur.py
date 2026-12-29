@@ -5,6 +5,11 @@ product + chemical lookup tables, derives lat/lon from the PLSS section, and nor
 
 PUR archive: https://files.cdpr.ca.gov/pub/outgoing/pur_archives/pur{YEAR}.zip
 Each ~150-260 MB; latest posted year is 2023. Run locally (large download).
+
+One output row per application (use_no). PUR emits one row per active ingredient;
+this keeps the AI with the largest lbs_chm_used and never substitutes product
+weight (lbs_prd_used). Adjuvant-only applications keep a blank AI and amount.
+lat/lon come from lib.plss_centroid (CDPR CO_MTRS table; approximation flagged).
 """
 import sys, os, io, csv, zipfile, glob, time
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -57,11 +62,62 @@ def _col(row, *names):
     return None
 
 
+def _chem_code(row):
+    raw = _col(row, "chem_code")
+    if raw in (None, ""):
+        return None
+    try:
+        return int(float(str(raw).strip()))
+    except (TypeError, ValueError):
+        return None
+
+
+def _ai_lbs(row):
+    """Active-ingredient pounds only. Never fall back to product weight."""
+    v = _col(row, "lbs_chm_used")
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def collapse_applications(ai_rows):
+    """Keep one row per use_no: largest-pounds AI; adjuvants blank.
+
+    ai_rows are dicts with at least use_no. Ties keep the first row in file order.
+    """
+    best = {}
+    adjuvant = {}
+    for i, row in enumerate(ai_rows):
+        use_no = _col(row, "use_no", "record_id")
+        if not use_no:
+            continue
+        code = _chem_code(row)
+        lbs = _ai_lbs(row)
+        if code is None or code <= 0 or lbs is None:
+            adjuvant.setdefault(use_no, (i, row))
+            continue
+        prev = best.get(use_no)
+        if prev is None or lbs > prev[0]:
+            best[use_no] = (lbs, i, row)
+    out = []
+    for use_no, (_, _, row) in best.items():
+        out.append(row)
+    for use_no, (_, row) in adjuvant.items():
+        if use_no not in best:
+            blank = dict(row)
+            blank["chem_code"] = ""
+            blank["lbs_chm_used"] = ""
+            out.append(blank)
+    return out
+
+
 def pull(region_key, region):
     if requests is None:
         sys.exit("pip install requests")
     county_codes = {c["pur"]: c["name"] for c in region["counties"]}
     rows, pulled = [], time.strftime("%Y-%m-%d")
+    n_approx = 0
     for year in YEARS:
         folder = _download(year)
         prod = _load_lookup(folder, "product.txt", "prodno", "product_name")
@@ -69,33 +125,48 @@ def pull(region_key, region):
         # comprehensive use files; column names are header-driven (lowercased)
         data_files = [p for p in glob.glob(os.path.join(folder, "**", "*.txt"), recursive=True)
                       if os.path.basename(p).lower().startswith(("udc", "pur"))]
+        year_ai = []
         for path in data_files:
             for row in csv.DictReader(open(path, encoding="latin-1")):
                 row = {k.lower(): v for k, v in row.items()}
-                cc = _col(row, "county_cd", "county_code")
+                cc = str(_col(row, "county_cd", "county_code") or "").zfill(2)
                 if cc not in county_codes:
                     continue
-                lat, lon = lib.comtrs_centroid(
-                    _col(row, "base_ln_mer", "baseline_meridian"),
-                    _col(row, "township"), _col(row, "tship_dir", "township_dir"),
-                    _col(row, "range"), _col(row, "range_dir"),
-                    _col(row, "section"))
-                prodno = _col(row, "prodno", "product_no")
-                chemcd = _col(row, "chem_code")
-                site = _col(row, "site_name", "site_code")
-                owner = _col(row, "applic_name", "grower_id", "permit_holder")
-                land = lib.classify(owner=owner, site=site) or "ag"
-                rows.append({
-                    "app_id": f"pur:{year}:{_col(row,'use_no','record_id') or len(rows)}",
-                    "source": "pur", "region": region_key,
-                    "date": _col(row, "applic_dt", "application_date"),
-                    "year": year, "lat": lat, "lon": lon, "county": county_codes[cc],
-                    "land_type": land, "owner": owner,
-                    "product": prod.get(prodno, prodno),
-                    "active_ingredient": chem.get(chemcd, chemcd),
-                    "amount": _col(row, "lbs_chm_used", "lbs_prd_used"),
-                    "unit": "lbs", "method": lib.applic_method(_col(row, "aer_gnd_ind", "applic_method")),
-                    "activity": site, "project": None, "status": "completed",
-                    "url": "https://calpip.cdpr.ca.gov/", "pulled": pulled})
+                year_ai.append(row)
+        for row in collapse_applications(year_ai):
+            cc = str(_col(row, "county_cd", "county_code") or "").zfill(2)
+            lat, lon, src = lib.plss_centroid(
+                cc,
+                _col(row, "base_ln_mer", "baseline_meridian"),
+                _col(row, "township"), _col(row, "tship_dir", "township_dir"),
+                _col(row, "range"), _col(row, "range_dir"),
+                _col(row, "section"))
+            if src == "approx":
+                n_approx += 1
+            prodno = _col(row, "prodno", "product_no")
+            chemcd = _col(row, "chem_code")
+            site = _col(row, "site_name", "site_code")
+            owner = _col(row, "applic_name", "grower_id", "permit_holder")
+            land = lib.classify(owner=owner, site=site) or "ag"
+            code = _chem_code(row)
+            lbs = _ai_lbs(row)
+            if code is None or code <= 0:
+                ai, amount = "", None
+            else:
+                ai, amount = chem.get(str(chemcd), chemcd), lbs
+            rows.append({
+                "app_id": f"pur:{year}:{_col(row,'use_no','record_id')}",
+                "source": "pur", "region": region_key,
+                "date": _col(row, "applic_dt", "application_date"),
+                "year": year, "lat": lat, "lon": lon, "county": county_codes[cc],
+                "land_type": land, "owner": owner,
+                "product": prod.get(prodno, prodno),
+                "active_ingredient": ai,
+                "amount": amount,
+                "unit": "lbs", "method": lib.applic_method(_col(row, "aer_gnd_ind", "applic_method")),
+                "activity": site, "project": None, "status": "completed",
+                "url": "https://calpip.cdpr.ca.gov/", "pulled": pulled})
         print(f"  [pur] {year}: {sum(1 for r in rows if r['year']==year)} region records")
+    if n_approx:
+        print(f"  [pur] approximation fallback: {n_approx} rows")
     return rows

@@ -174,7 +174,8 @@ Dates are UTC merge dates. Squash-merge SHAs are listed per PR. #4, #18-#22, #62
 
 **Coordinates / PLSS**
 - A PUR `owner` (GROWER_ID) is `[county 2][year 2][county 2][permit 5]`, e.g. `54205410929`. **`right(owner,7)` = the county permit number** published in CAC rosters. This join is the backbone of operator naming.
-- `scraper/lib.py::_section_offset` had its **serpentine inverted** (PLSS numbers from the NE corner; EVEN rows mirror). It placed dots a **median 3.7 mi** (max 5.7) off. Fixed — but coordinates in the DB are now **true PLSS centroids**, so the approximation is only a fallback.
+- `scraper/lib.py::_section_offset` had its **serpentine inverted** (PLSS numbers from the NE corner; EVEN rows mirror). It placed dots a **median 3.7 mi** (max 5.7) off. The serpentine was fixed, and `comtrs_centroid` later also mirrored south townships and west ranges by negating the whole distance from the township SW corner. Loaders now place records with `lib.plss_centroid` / `lib.co_mtrs_centroid` on the CDPR table `scraper/cdpr_plss_centroids.csv.gz` (CO_MTRS → CEN_LAT84/CEN_LONG84). The corrected approximation is only a flagged fallback (`source='approx'`).
+- The July 2026 coordinate repair covered **Butte, Tehama, Lassen, Plumas and Sierra through 2024**. **Statewide repair of already-mapped PUR rows is still pending.** Database coordinates outside that Northern Sierra repair are still the old section approximation, not true PLSS centroids.
 - Spine coords came from **BLM CadNSDI** (`gis.blm.gov/caarcgis/.../BLM_CA_CADNSDI/FeatureServer/2`, `returnCentroid=true`, FRSTDIVID = `CA210{tt}0{N/S}0{rrr}0{E/W}0SN{ss}0`). BLM **omits land-grant/unsurveyed areas**, so Butte/Tehama valley came from **CDPR's own PLSS** (`calpip.cdpr.ca.gov/content/groundwater/shapefiles/{County}_County_PLSS_NAD83AlbersCA.zip`) which ships **precomputed `CEN_LAT84`/`CEN_LONG84` + `CO_MTRS`** — a pure attribute join, no GIS math.
 - `applications` stores **no comtrs** — re-derivation must join `dpr_data.csv` (year, use_no) → app_id.
 - Reversal backups: `data/raw/cpra/coord_backup_pre_plss.csv`, `coord_backup_valley_preupgrade.csv`.
@@ -200,7 +201,7 @@ Dates are UTC merge dates. Squash-merge SHAs are listed per PR. #4, #18-#22, #62
 - Gmail filters are not applied through automation; `gmail-filters-spraymapca.xml` in the repo is imported manually (Settings, Filters, Import filters).
 
 ## What happened since launch (`4b1b12b`..`6362983`, 10 commits)
-- **Coordinate rebuild** — 364,732 NS coords → true PLSS centroids; water-safe placement re-run (only 1 landed in water); `lib.py` serpentine fixed.
+- **Coordinate rebuild** — 364,732 Northern Sierra coords (Butte, Tehama, Lassen, Plumas, Sierra through 2024) → true PLSS centroids; water-safe placement re-run (only 1 landed in water); `lib.py` serpentine fixed. Statewide rows outside that repair were not moved.
 - **Valley upgrade** — 148,938 Butte/Tehama coords → CDPR PLSS centroids (from ~1 mi approximation to exact).
 - **Statewide map fix** — dots no longer flash out on scope change (fit view first, build once, suppress the redundant `moveend` rebuild); zoom<7 capped at the busiest **2,500** sections. Also **popups no longer vanish on click** statewide - the `moveend` LOD rebuild clears every marker, so a popup's own autoPan was killing the marker it was attached to; the rebuild is now held while a popup is open and runs on `popupclose`.
 - **Landowner + ownership** — popups relabeled **"Landowner / permittee"** with conservative ownership-class chips (Private timberland / Federal-USFS / Golf / Gov / Ranch / Farm), plus **spatial** USFS point-in-polygon tagging + a soft mismatch note.
