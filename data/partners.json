@@ -40,5 +40,19 @@
     "map_url": "https://www.spraymapca.org/?place=los-angeles",
     "listed": true,
     "consent_note": "Agreed to be listed as a partner, 2026-12-26 (email)."
+  },
+  {
+    "slug": "epic",
+    "name": "Environmental Protection Information Center",
+    "url": "https://www.wildcalifornia.org/",
+    "logo": "images/partners/epic.png",
+    "logo_dark": "images/partners/epic-on-dark.png",
+    "thumbnail": "images/partners/epic-thumb.png",
+    "thumbnail_dark": "images/partners/epic-thumb-on-dark.png",
+    "area": "Northwest California",
+    "blurb": "A grassroots nonprofit advocating for the science-based protection and restoration of Northwest California’s forests, watersheds, and wildlife.",
+    "map_url": "https://www.spraymapca.org/?county=Humboldt",
+    "listed": true,
+    "consent_note": "Asked to be listed as a partner, 2026-12-29 (email)."
   }
 ]
