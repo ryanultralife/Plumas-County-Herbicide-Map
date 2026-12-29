@@ -1,0 +1,12 @@
+file,source_row,reg_no,product_qty,product_unit,reason
+placer-mspur,42305,7173-313-AA,15900,LI,co2_volume_conversion
+placer-mspur,42307,7173-313-AA,2100,LI,co2_volume_conversion
+placer-mspur,42326,7173-313-AA,1500,LI,co2_volume_conversion
+yolo-mspur,75175,6218-83-AA,7230,LB,no_comparable_dpr_history
+yolo-mspur,76465,6218-83-AA,18860,LB,no_comparable_dpr_history
+yolo-mspur,77698,6218-83-AA,102280,LB,no_comparable_dpr_history
+yolo-mspur,78888,6218-83-AA,38670,LB,no_comparable_dpr_history
+yolo-mspur,79933,6218-83-AA,12200,LB,no_comparable_dpr_history
+nevada-mspur,13089,7173-313-AA,20,LI,co2_volume_conversion
+nevada-mspur,13123,7173-313-AA,200,LI,co2_volume_conversion
+nevada-mspur,13124,7173-313-AA,100,LI,co2_volume_conversion

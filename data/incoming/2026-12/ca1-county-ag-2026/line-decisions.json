@@ -1,0 +1,110 @@
+{
+ "colusa-mspur": {
+  "lines": 16366,
+  "pre2026_unresolved": 90,
+  "no_date": 92,
+  "in_dpr_pur": 11543,
+  "LOAD": 2749,
+  "pre2026_zero_use": 1483,
+  "pre2026_no_quantity": 29,
+  "overlap_cpra_caltrans_d3": 24,
+  "incomplete_no_operator_site_or_unit": 4,
+  "zero_use": 349,
+  "no_product_line": 3
+ },
+ "alpine-mspur": {
+  "lines": 1694,
+  "pre2026_zero_use": 498,
+  "in_dpr_pur": 759,
+  "LOAD": 291,
+  "pre2026_incomplete_or_error": 3,
+  "zero_use": 143
+ },
+ "el-dorado-mspur": {
+  "lines": 30819,
+  "pre2026_draft": 136,
+  "draft": 67,
+  "incomplete_or_error": 72,
+  "in_dpr_pur": 18710,
+  "pre2026_zero_use": 2002,
+  "zero_use": 751,
+  "LOAD": 9043,
+  "superseded_by_accepted_report": 18,
+  "pre2026_unresolved": 5,
+  "overlap_cpra_caltrans_d3": 12,
+  "overlap_facts_usfs": 3
+ },
+ "el-dorado-pur": {
+  "lines": 14464,
+  "pre2026_draft": 112,
+  "draft": 73,
+  "LOAD": 3994,
+  "in_dpr_pur": 10249,
+  "superseded_by_accepted_report": 29,
+  "incomplete_or_error": 7
+ },
+ "placer-mspur": {
+  "lines": 48604,
+  "in_dpr_pur": 30149,
+  "pre2026_no_quantity": 1670,
+  "no_product_line": 693,
+  "pre2026_unresolved": 149,
+  "no_registration": 4,
+  "LOAD": 15829,
+  "incomplete_no_operator_site_or_unit": 14,
+  "overlap_cpra_caltrans_d3": 24,
+  "product_without_quantity": 72
+ },
+ "yolo-mspur": {
+  "lines": 81483,
+  "in_dpr_pur": 68549,
+  "LOAD": 12231,
+  "pre2026_unresolved": 113,
+  "pre2026_draft": 394,
+  "pre2026_incomplete_or_error": 19,
+  "pre2026_rejected": 2,
+  "draft": 86,
+  "overlap_cpra_caltrans_d3": 17,
+  "incomplete_or_error": 56,
+  "superseded_by_accepted_report": 16
+ },
+ "nevada-mspur": {
+  "lines": 13519,
+  "in_dpr_pur": 7595,
+  "pre2026_draft": 96,
+  "draft": 101,
+  "pre2026_zero_use": 1203,
+  "LOAD": 4002,
+  "pre2026_incomplete_or_error": 6,
+  "overlap_cpra_caltrans_d3": 9,
+  "zero_use": 504,
+  "incomplete_or_error": 3
+ },
+ "nevada-pur": {
+  "lines": 675,
+  "in_dpr_pur": 520,
+  "LOAD": 154,
+  "pre2026_draft": 1
+ },
+ "nevada-prodag": {
+  "lines": 1081,
+  "in_dpr_pur": 757,
+  "pre2026_draft": 22,
+  "no_date": 4,
+  "LOAD": 279,
+  "draft": 3,
+  "duplicate_of_nevada_pur": 16
+ },
+ "santa-cruz-mspur": {
+  "lines": 28237,
+  "pre2026_draft": 119,
+  "draft": 140,
+  "LOAD": 5635,
+  "in_dpr_pur": 18806,
+  "pre2026_zero_use": 2730,
+  "zero_use": 785,
+  "pre2026_unresolved": 18,
+  "incomplete_or_error": 3,
+  "no_date": 1
+ }
+}
