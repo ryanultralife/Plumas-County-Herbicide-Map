@@ -26,3 +26,5 @@ This follow-up applies two clarifications: a captcha alone is not a reason to sk
 - Bucks County PA: the county says a Right to Know form must be used and links its Submit a Request button to the JustFOIA portal. The paper form has no signature line. Its U.S. legal residency checkbox is acceptable. The portal form fields could not be inspected without starting a submission.
 - Pike County PA: the county says to submit the completed request form to the Right to Know Officer, and the form lists Email as a submission method. The form has no signature line. Its U.S. legal residency checkbox is acceptable.
 - NYC DOT: the December 18 portal text was never submitted. The NYC DOT FOIL page lists the Records Access Officer's FOIL email, and the new email draft supersedes that portal text.
+
+- Fee wording: the Bucks County and Pike County texts ask for a fee estimate before any cost is incurred. The Pike County form asks for notice before fees exceed $0, and its date-submitted line is 12/29/2026.
