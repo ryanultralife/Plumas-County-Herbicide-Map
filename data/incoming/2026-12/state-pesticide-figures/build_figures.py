@@ -23,8 +23,10 @@ def chem_of(name):
         return None
     if '2,4-dp' in n or '2;4-dp' in n or 'propionate' in n or 'propanoic' in n:
         return None
-    if 'glyphosate' in n:
+    if 'glyphosate' in n or 'phosphonomethyl' in n:
         return 'glyphosate'
+    if n.strip() == 'd, choline salt':
+        return '2,4-D'
     if 'atrazine' in n or 'aatrex' in n or 'acuron' in n:
         return 'atrazine'
     if 'simazine' in n or 'princep' in n:
