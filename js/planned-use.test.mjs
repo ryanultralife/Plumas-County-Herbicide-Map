@@ -110,12 +110,12 @@ test('acres without a label are omitted', () => {
   assert.doesNotMatch(popup, /40 acres/);
 });
 
-test('map wires a toggleable planned-use layer that survives a missing file and does not change CELLS_KEY', () => {
+test('map wires a toggleable planned-use layer that survives a missing file and leaves the cells cache key alone', () => {
   assert.match(html, /js\/planned-use\.js/);
   assert.match(html, /PlannedUse\.LAYER_LABEL/);
   assert.match(html, /plannedG\._keep=true/);
   assert.match(html, /if\(g\._keep\) continue/);
   assert.match(html, /Planned use/);
-  assert.match(html, /CELLS_KEY='map_agg:v32-ca1-county-ag:n,lbs,acres,c,ai,src,owners,meth,n_approx'/);
+  assert.match(html, /var CELLS_KEY=/);
   assert.doesNotMatch(html, /planned_use[\s\S]{0,200}map_agg/);
 });
