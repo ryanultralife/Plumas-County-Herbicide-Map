@@ -59,3 +59,29 @@ The committed CSV fields are state, source key, record id, year, county, operato
 `cass_plss_section_centres.csv` lists the 250 section centres used for mapping.
 
 The 92-page handwritten Cass spray-report transcription remains open.
+
+## Follow-up after #387
+
+The staged file before this follow-up is backed up in `nd_cass_vector_source175_before_followup_backup.csv`.
+
+### Clay County, Minnesota
+
+The City of Moorhead states that Cass County Vector Control is the city's mosquito control contractor and that its services include larvicide application: https://www.cityofmoorhead.com/departments/public-works/mosquito-control-information-methodology/mosquito-control-services. The operator name in the records remains Cass County Vector Control. An official page using the name Cass Clay Vector Control was not found.
+
+The 1,379 rows whose PLSS section is in Minnesota, plus the 208 rows in section 14048-32, are Clay County, Minnesota work. Section 14048-32 is split by the Red River. Its North Dakota portion is a small riverside sliver, and the Minnesota portion centroid falls in Clay County and inside Moorhead. Those 208 rows are placed at the Minnesota portion centroid.
+
+No staged Minnesota source covers Clay County mosquito applications. The 1,587 rows were moved from North Dakota, Cass County to Minnesota, Clay County, so they are not counted twice. Each is placed at the BLM PLSS section centroid and labeled an approximate section-level location. 21 sections.
+
+Some of those sections are only partly inside Moorhead. Dilworth reports that it does its own mosquito spraying. The section centres are in Clay County, Minnesota, and the rows are staged as Clay County rather than assigned to a city.
+
+### Section codes outside 1-36
+
+8,964 rows have a section outside 1-36, including 8,109 with section 99. The sheet has no codebook. Site numbers on section 99 rows are mostly in the 200s and 400s, unlike many ordinary sections, but that does not show that 99 means catch basins. These rows stay unmapped. They are not placed at a township point.
+
+### Acres
+
+Five Altosid XR briquet rows have acres equal to the material amount: 41078 (14), 41265 (366), 41382 (306), 41397 (172) and 44032 (63). Other briquet rows with acres have a maximum of 8 acres, and where both fields are filled the amount is typically about 193 per acre. The five acres values are blanked. The reported value is kept in raw properties. No estimate is substituted. Other products sometimes have acres equal to the amount, but those acres are within the range of that product and were left as reported.
+
+### Source 78 section-years with no matching visits
+
+28 source 78 section-years, about 936 acres, have no matching staged source 175 visit in the same year and section. Several pairs have identical 2023 and 2024 acres, including 14049-11 at about 268 acres and 14052-36 at about 58 acres. Many of those section-years have inspection rows with no positive amount or acres, or no workbook rows at all. The repeated acres and the treated-site counts fit a site inventory of mapped breeding-site area more than a visit log. Because source 78 was removed as an overlapping summary, those section-years are not restored. They are not evidence that staged visit-level treatments were deleted.
