@@ -25183,7 +25183,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Portal text prepared, not submitted (https://nevadacountyca.govqa.us/WEBAPP/_rs/SupportHome.aspx). Copy: records-requests/outbox/2026-12-29-pge/21-ca-nevada-ag-pesticide-use-roster-portal.txt. Omitted or limited to avoid overlap: previously delivered, pending or published use reports outside January 1, 2020 through December 31, 2023; previously delivered, pending or published monthly summary export outside January 1, 2020 through December 31, 2023; roster obtained or still pending from an earlier request. Earlier tracker rows: nevada, nevada-ag-pur-2024. California request; send before January 1, 2027."
+      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Portal text prepared, not submitted (https://nevadacountyca.govqa.us/WEBAPP/_rs/SupportHome.aspx). Copy: records-requests/outbox/2026-12-29-pge/21-ca-nevada-ag-pesticide-use-roster-portal.txt. Omitted or limited to avoid overlap: previously delivered, pending or published use reports outside January 1, 2020 through December 31, 2023; previously delivered, pending or published monthly summary export outside January 1, 2020 through December 31, 2023; roster obtained or still pending from an earlier request. Earlier tracker rows: nevada, nevada-ag-pur-2024. California request; send before January 1, 2027. [2026-12-28 revision] Received Nevada County's records under C008653-121426: pesticide use reports, production agriculture monthly summaries, monthly summary reports, notices of intent and permit conditions covering 2024-2026. No longer pending. The request remains limited to use reports and monthly summaries for 2020-2023, plus pest control adviser recommendations for 2020-present."
     },
     {
       "id": "ca-placer-ag-pesticide-use-roster",
@@ -25343,7 +25343,7 @@
       "id": "ca-santa-cruz-ag-pesticide-use-roster",
       "agency": "Santa Cruz County Agricultural Commissioner",
       "county": "Santa Cruz",
-      "program": "Pesticide and herbicide records for all operators, 2020-present: all use reports; monthly summary export; pest control adviser recommendations",
+      "program": "Pesticide and herbicide records for all operators, 2020-present: all use reports other than monthly summaries already released under #26-1481; monthly summary export, January 1, 2020 through June 30, 2022 and December 1, 2026 to present; pest control adviser recommendations",
       "channel": "NextRequest portal",
       "ref": null,
       "sent": null,
@@ -25351,7 +25351,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Portal text prepared, not submitted (https://santacruzcounty-ca.nextrequest.com/). Copy: records-requests/outbox/2026-12-29-pge/33-ca-santa-cruz-ag-pesticide-use-roster-portal.txt. Omitted or limited to avoid overlap: roster obtained or still pending from an earlier request. Earlier tracker rows: santa-cruz-ag-sites. California request; send before January 1, 2027."
+      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Portal text prepared, not submitted (https://santacruzcounty-ca.nextrequest.com/). Copy: records-requests/outbox/2026-12-29-pge/33-ca-santa-cruz-ag-pesticide-use-roster-portal.txt. Omitted or limited to avoid overlap: roster obtained or still pending from an earlier request. Earlier tracker rows: santa-cruz-ag-sites. California request; send before January 1, 2027. [2026-12-28 revision] Santa Cruz County released permits, permit conditions, notices of intent and monthly summary reports under #26-1481 on 2026-12-28. The monthly summary file covers July 2022 through November 2026, including operator and license fields. Those released records remain excluded. The monthly summary item now asks only for January 1, 2020 through June 30, 2022 and December 1, 2026 to the present; application-level use reports and pest control adviser recommendations remain requested for 2020-present."
     },
     {
       "id": "ca-shasta-ag-pesticide-use-roster",
@@ -25519,7 +25519,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r4116641004135260454). Copy: records-requests/outbox/2026-12-29-pge/45-us-ferc-ca-hydro-vegetation-herbicide.txt."
+      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r4116641004135260454). Copy: records-requests/outbox/2026-12-29-pge/45-us-ferc-ca-hydro-vegetation-herbicide.txt. [2026-12-28 revision] Revised unsent Gmail draft r4116641004135260454 and its copy: removed the fee-waiver request and asks FERC to release first whatever is covered by the free two hours of search time and first 100 pages for all other requesters under 18 CFR 388.109(b)(2)(iii), then provide an estimate before any further work. No fee commitment; maximum fee stated as $0 unless agreed otherwise in writing. [2026-12-28 second revision] Restored the fee-waiver request for all requested records in unsent Gmail draft r4116641004135260454 and its copy, because FERC requires the waiver request to accompany the initial request. The request is not limited to the free allowance. If the waiver is denied, FERC is asked to release what the free allowance covers and to send an estimate for any remaining records before further work. No fee commitment; maximum fee $0 unless agreed otherwise in writing."
     }
   ]
 }
