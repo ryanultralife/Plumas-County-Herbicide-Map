@@ -74,5 +74,17 @@
   }
  },
  "documents": 23,
- "duplicate_documents": 2
+ "duplicate_documents": 2,
+ "route_atlas": {
+  "pages": 5,
+  "areas_on_route": 18,
+  "areas_not_on_route": [
+   "ms_hattiesburg_ditch_01",
+   "ms_hattiesburg_ditch_12",
+   "ms_hattiesburg_ditch_17"
+  ],
+  "notes": 6,
+  "unmatched_marks": 1,
+  "staged": 0
+ }
 }

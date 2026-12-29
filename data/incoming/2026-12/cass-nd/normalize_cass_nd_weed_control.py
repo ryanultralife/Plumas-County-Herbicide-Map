@@ -345,7 +345,12 @@ def main():
         'jj_log_rows_by_year': dict(collections.Counter(r_['year'] for r_ in seg_rows)),
         'jj_log_acres_by_year': {y: round(sum(r_['acres_sprayed'] or 0 for r_ in seg_rows if r_['year'] == y), 1) for y in (2023, 2024, 2025, 2026)},
     })
-    json.dump(summary, open(os.path.join(a.out, 'normalize_summary.json'), 'w'), indent=2)
+    sp = os.path.join(a.out, 'normalize_summary.json')
+    if os.path.exists(sp):
+        prev = json.load(open(sp))
+        if 'handwritten_spray_reports' in prev:
+            summary['handwritten_spray_reports'] = prev['handwritten_spray_reports']
+    json.dump(summary, open(sp, 'w'), indent=2)
     print(json.dumps(summary, indent=2))
 
 if __name__ == '__main__':

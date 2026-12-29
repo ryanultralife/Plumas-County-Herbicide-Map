@@ -59,5 +59,45 @@
     "2024": 4700,
     "2025": 4588,
     "2026": 5300
+  },
+  "handwritten_spray_reports": {
+    "pages": 92,
+    "page_kinds": {
+      "spray_report_form": 41,
+      "site_map": 20,
+      "spraysync_screenshot": 26,
+      "strip_test_list": 2,
+      "county_guardrail_map": 3
+    },
+    "reports": 41,
+    "chemical_lines": 130,
+    "weather_readings": 86,
+    "extra_entries": 17,
+    "gps_relation": {
+      "not_in_gps": 19,
+      "gps_overlap": 19,
+      "probable_gps_overlap": 3
+    },
+    "gps_relation_by_year": {
+      "2024": {
+        "not_in_gps": 3,
+        "gps_overlap": 13,
+        "probable_gps_overlap": 3
+      },
+      "2025": {
+        "not_in_gps": 6,
+        "gps_overlap": 6
+      },
+      "2026": {
+        "not_in_gps": 10
+      }
+    },
+    "initial_sample": {
+      "not_in_gps": 6,
+      "gps_overlap": 4
+    },
+    "staged": 19,
+    "staging_source_key": "nd_cass_county_weed_control_spray_reports",
+    "staging_source_id": 177
   }
 }

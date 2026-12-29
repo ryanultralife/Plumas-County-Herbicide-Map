@@ -42,13 +42,32 @@ These are locations the City designated for ditch and waterway herbicide sprayin
 ## Other documents
 
 - **Fagan contract sites**: named sites only (for example Tatum park ballfields, City Hall, Town Square Park, Hwy 49 medians, San Antonio Ditch, Timberton Ditch). No coordinates, products or dates, so they are not turned into rows.
-- **Routes** (`ChemPro Services Spray Contract Routes.pdf`, 5 pages): DeLorme Street Atlas printouts with handwritten route notes ("Stop at Walking bridge" and similar). **Transcription backlog**: the handwritten notes are not transcribed.
+- **Routes** (`ChemPro Services Spray Contract Routes.pdf`, 5 pages): transcribed; see the route atlas section below.
 - Licenses, insurance, fleet lists and the W-9 in the ChemPro proposal are not data and are not reproduced.
+
+## Route atlas
+
+`ChemPro Services Spray Contract Routes.pdf` has five scanned DeLorme Street Atlas pages: one city overview and four detail pages. The routes are blue lines drawn on the maps, and the notes are printed labels with leader lines. There is no handwriting, product, rate, date or acreage on these pages.
+
+- Each page was aligned to Census TIGER/Line road centerlines at the printed map scale, and the blue lines were compared with the 21 staged areas. The alignment is coarse (control-point residuals of about 20-70 m), so each match was checked by eye.
+- `hattiesburg-ms-route-area-coverage.csv`: 18 of the 21 staged areas carry a route line. Areas 01, 12 and 17 do not. Areas 06, 13, 15 and 21 are only partly covered by the route.
+- `hattiesburg-ms-route-notes.csv`: the six distinct route notes, stored as fixed instruction codes and linked to the staged area they point to. Five of them are repeated on the overview page and are counted once. Coordinates are approximate (about 100 m).
+- `hattiesburg-ms-route-unmatched-marks.csv`: one short blue mark south of US Hwy 98 between University Pl and Lakewood Dr, about 1.3 km from the nearest staged area. It has no label, date or size, so it is listed but not staged.
+- No new staging rows. The routes repeat the staged areas, and adding them again would count the same places twice. The Mississippi page and map are unchanged.
+- Pages 22 and 23 of the ChemPro proposal are copies of Ditch Herbicide Spray Maps 1 and 2.
+
+## Questions for the source
+
+Tracker id: hattiesburg-ms-city-herbicide.
+
+1. The ChemPro route atlas (pages 1 and 4) has a short blue route mark on the south side of US Hwy 98 between University Pl and Lakewood Dr. It is not on Ditch Herbicide Spray Maps 1-5. Was this a spraying location?
+2. Three areas on Ditch Herbicide Spray Maps 1-5 have no route line on the ChemPro route atlas: the 422 linear foot area northeast of US Hwy 49 at Rawls Springs Loop (map 1), the corridor along I-59 (map 2) and the area near Helveston Rd (map 4). Were these left off the route on purpose?
 
 ## Confidence
 
 - Area outlines: medium. They are digitized from the city's own vector drawings, and the georeferencing fits the street labels to within about 14-20 m median, but the outlines follow the drawn corridors, not surveyed ditch banks.
 - Labels: high (native PDF text).
+- Route atlas: high for the note wording, medium for the match of each route line to a staged area.
 - Document descriptions: high for text documents, medium for scans (OCR).
 
 ## Withheld
@@ -60,6 +79,7 @@ Applicator license holders' names, license numbers and addresses; insurance prod
 - `hattiesburg-ms-ditch-spray-areas.csv`: 21 areas, staging column order plus sheet, label and geometry columns.
 - `hattiesburg-ms-ditch-spray-labels.csv`: 38 printed length labels and the area each was assigned to.
 - `hattiesburg-ms-documents.csv`: the 23 released files.
+- `build_hattiesburg_ms_routes.py`: writes `hattiesburg-ms-route-area-coverage.csv`, `hattiesburg-ms-route-notes.csv` and `hattiesburg-ms-route-unmatched-marks.csv`.
 - `hattiesburg-ms-map-georef-fits.json`: georeferencing transforms per sheet.
 - `normalize_summary.json`: counts and checks.
 - `../normalize_hattiesburg_ms.py`: builds the CSVs from the raw folder, the TIGER road folders, the TIGER county shapefile and the fits file.

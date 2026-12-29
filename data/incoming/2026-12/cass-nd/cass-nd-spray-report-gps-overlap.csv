@@ -1,0 +1,42 @@
+report_id,date,in_initial_sample,gps_relation,basis,gps_date,gps_cells,gps_acres,gps_products,gps_targets,report_herbicides,report_herbicides_not_in_gps,report_targets
+cassnd_report_2024_p01,2024-05-21,yes,not_in_gps,no_county_gps_on_date,,0,,,,"Freelexx 2,4-D; Plateau; Kleenup Pro",,lawn weeds; bareground
+cassnd_report_2024_p03,2024-06-03,no,not_in_gps,no_county_gps_on_date,,0,,,,Sonar Q,,water weeds
+cassnd_report_2024_p05,2024-06-14,no,not_in_gps,same_day_gps_cell_matches_c24-10_at_page,,0,,,,,,
+cassnd_report_2024_p09,2024-06-19,yes,gps_overlap,same_day_county_gps,2024-06-19,13,0.0,Roundup QuickPro,Bareground,Plateau; Makaze,Plateau; Makaze,
+cassnd_report_2024_p10,2024-06-14,no,gps_overlap,same_day_county_gps,2024-06-14,1,0.0,Roundup QuickPro,Leafy Spurge,Plateau; Roundup QuickPro,Plateau,bareground
+cassnd_report_2024_p11,2024-06-20,no,gps_overlap,same_day_county_gps,2024-06-20,5,0.0,Roundup QuickPro,Bareground,Plateau; Roundup QuickPro; Makaze,Plateau; Makaze,bareground
+cassnd_report_2024_p12,2024-06-25,no,gps_overlap,same_day_county_gps,2024-06-25,4,0.0,Roundup QuickPro,Bareground,Plateau; Makaze,Plateau; Makaze,bareground
+cassnd_report_2024_p13,,no,probable_gps_overlap,date_illegible_july_2024,2024-07-08,8,0.0,Roundup QuickPro,Bareground,Plateau; Makaze,Plateau; Makaze,bareground
+cassnd_report_2024_p14,2024-07-09,no,probable_gps_overlap,adjacent_day_bareground_gps,2024-07-10,5,0.0,Roundup QuickPro,Bareground,Plateau; Makaze,Plateau; Makaze,bareground
+cassnd_report_2024_p16,2024-07-09,no,probable_gps_overlap,adjacent_day_gps_at_same_three_tower_towns,2024-07-10,5,0.0,Roundup QuickPro,Bareground,Plateau; Makaze,Plateau; Makaze,bareground
+cassnd_report_2024_p20,2024-07-11,yes,gps_overlap,same_day_county_gps,2024-07-11,2,9.63,Highnoon; Tordon 22K,Canada Thistle; Leafy Spurge,"Tordon 22K; Freelexx 2,4-D","Freelexx 2,4-D",Canada thistle; leafy spurge
+cassnd_report_2024_p22,2024-07-17,no,gps_overlap,same_day_county_gps,2024-07-17,3,0.21,Freelexx; Highnoon; Tordon 22K,Canada Thistle; Spotted hemlock,Tordon 22K; HighNoon,,Canada thistle
+cassnd_report_2024_p24,2024-07-17,no,gps_overlap,same_day_county_gps,2024-07-17,3,0.21,Freelexx; Highnoon; Tordon 22K,Canada Thistle; Spotted hemlock,HighNoon,,spotted hemlock
+cassnd_report_2024_p26,2024-08-06,no,gps_overlap,same_day_county_gps,2024-08-06,3,25.3,Tordon 22K,Canada Thistle; Leafy Spurge,"Tordon 22K; Freelexx 2,4-D","Freelexx 2,4-D",Canada thistle; leafy spurge
+cassnd_report_2024_p28,2024-08-12,no,gps_overlap,same_day_county_gps,2024-08-12,1,0.31,Tordon 22K,Absinth wormwood; Canada Thistle; Leafy Spurge,"Tordon 22K; Freelexx 2,4-D","Freelexx 2,4-D",
+cassnd_report_2024_p30,2024-08-19,no,gps_overlap,same_day_county_gps,2024-08-19,1,0.73,Milestone,Canada Thistle,Milestone,,Canada thistle
+cassnd_report_2024_p32,2024-10-02,yes,gps_overlap,same_day_county_gps,2024-10-02,1,1.42,Highnoon,Canada Thistle,HighNoon,,Canada thistle
+cassnd_report_2024_p34,2024-08-13,no,gps_overlap,same_day_county_gps,2024-08-13,2,5.64,Milestone,Canada Thistle; Leafy Spurge,HighNoon,HighNoon,Canada thistle
+cassnd_report_2024_p36,2024-10-14,no,gps_overlap,same_day_county_gps,2024-10-14,3,9.64,Tordon 22K,Canada Thistle; Leafy Spurge,"Tordon 22K; Freelexx 2,4-D","Freelexx 2,4-D",absinth wormwood; Canada thistle; leafy spurge
+cassnd_report_2025_p01,2025-06-05,yes,not_in_gps,no_county_gps_on_date,,0,,,,Sonar Q,,aquatic weeds
+cassnd_report_2025_p03,2025-06-19,no,not_in_gps,no_county_gps_on_date,,0,,,,HighNoon,,Canada thistle
+cassnd_report_2025_p05,2025-07-17,no,gps_overlap,same_day_county_gps,2025-07-17,2,9.77,Tordon 22K,Canada Thistle; Leafy Spurge,"Tordon 22K; Freelexx 2,4-D","Freelexx 2,4-D",Canada thistle; leafy spurge
+cassnd_report_2025_p07,2025-07-25,no,not_in_gps,no_county_gps_on_date,,0,,,,Aquaneat,,rocks
+cassnd_report_2025_p09,2025-08-12,yes,gps_overlap,same_day_county_gps,2025-08-12,14,2.82,Plateau; Roundup QuickPro,Bareground,Plateau; Makaze,Makaze,bareground
+cassnd_report_2025_p10,2025-08-13,no,gps_overlap,same_day_county_gps,2025-08-13,13,4.0,Plateau; Roundup QuickPro,Bareground; Leafy Spurge,Plateau; Makaze,Makaze,bareground
+cassnd_report_2025_p11,2025-08-14,no,gps_overlap,same_day_county_gps,2025-08-14,5,1.03,Plateau; Roundup QuickPro,Bareground,Plateau; Makaze,Makaze,bareground
+cassnd_report_2025_p25,2025-08-20,no,not_in_gps,no_county_gps_on_date,,0,,,,Milestone,,Canada thistle; bareground
+cassnd_report_2025_p27,2025-09-17,yes,not_in_gps,no_county_gps_on_date,,0,,,,HighNoon,,Canada thistle
+cassnd_report_2025_p29,2025-09-26,no,gps_overlap,same_day_county_gps,2025-09-26,2,0.12,Plateau; Roundup QuickPro,Bareground; Spotted hemlock,Plateau; Makaze,Makaze,bareground
+cassnd_report_2025_p32,2025-10-07,no,gps_overlap,same_day_county_gps,2025-10-07,1,0.04,Plateau; Roundup QuickPro,Bareground,Plateau; Makaze,Makaze,bareground
+cassnd_report_2025_p34,2025-10-15,no,not_in_gps,no_county_gps_on_date,,0,,,,"Tordon 22K; Freelexx 2,4-D",,absinth wormwood; Canada thistle; leafy spurge
+cassnd_report_2026_p01,2026-07-08,yes,not_in_gps,no_county_gps_on_date,,0,,,,Plateau; Makaze,,bareground
+cassnd_report_2026_p02,2026-07-23,no,not_in_gps,no_county_gps_on_date,,0,,,,Plateau; Makaze,,bareground
+cassnd_report_2026_p03,2026-07-28,no,not_in_gps,no_county_gps_on_date,,0,,,,Overdrive; Makaze,,bareground
+cassnd_report_2026_p05,2026-08-20,no,not_in_gps,no_county_gps_on_date,,0,,,,HighNoon,,Canada thistle
+cassnd_report_2026_p07,2026-08-27,no,not_in_gps,no_county_gps_on_date,,0,,,,Milestone,,bareground
+cassnd_report_2026_p09,2026-09-01,yes,not_in_gps,no_county_gps_on_date,,0,,,,Sonar Q,,aquatic weeds
+cassnd_report_2026_p11,2026-09-11,no,not_in_gps,no_county_gps_on_date,,0,,,,Aquaneat,,rocks
+cassnd_report_2026_p13,2026-09-21,no,not_in_gps,no_county_gps_on_date,,0,,,,Plateau; Makaze,,
+cassnd_report_2026_p17,2026-10-02,yes,not_in_gps,no_county_gps_on_date,,0,,,,HighNoon,,Canada thistle
+cassnd_report_2026_p19,2026-10-19,no,not_in_gps,no_county_gps_on_date,,0,,,,"Tordon 22K; Freelexx 2,4-D",,absinth wormwood; Canada thistle; leafy spurge

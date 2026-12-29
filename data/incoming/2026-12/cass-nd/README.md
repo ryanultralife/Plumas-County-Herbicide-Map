@@ -56,9 +56,61 @@ Folder file counts by type are in `cass-nd-file-inventory.csv`.
 - Existing ND staging before this release: 381 rows in 2 sources (`nd_cass_county_adulticide_ulv`, `nd_cass_county_larvicide_index`, both Cass County Vector Control mosquito spraying). They are a different program, so there is no overlap. After: 40,303 ND rows in 4 sources.
 - A few recorded points fall north of Cass County (up to about 48.57 N, in the J & J 2022 and 2025 logger files). They are kept as recorded.
 
+## Handwritten spray reports
+
+The three scanned PDFs (Cass Spray Reports 2024.pdf, 37 pages; Cass Spray Reports 2025.pdf, 35 pages; Cas Spray Reports 2026.pdf, 20 pages) were read page by page from the images. All 92 pages are accounted for in `cass-nd-spray-report-pages.csv`: 41 Weed Control Spray Report forms, 20 site maps, 26 SpraySync screenshots, 3 county guardrail maps and 2 pages of a printed herbicide strip test list.
+
+### Overlap with the GPS records
+
+A first sample of 10 forms across the three years was compared with the county's own GPS cells. Four fell on a day with county GPS records and six did not, so the reports do not mostly duplicate the GPS data and all 41 forms were transcribed in full.
+
+`cass-nd-spray-report-gps-overlap.csv` gives the result for every form:
+
+| Year | Forms | Same-day county GPS | Probable overlap | Not in GPS |
+|---|---:|---:|---:|---:|
+| 2024 | 19 | 13 | 3 | 3 |
+| 2025 | 12 | 6 | 0 | 6 |
+| 2026 | 10 | 0 | 0 | 10 |
+| Total | 41 | 19 | 3 | 19 |
+
+- Same-day overlap: county Weed Control GPS cells exist on the form's date. The targets usually agree.
+- Probable overlap: 2024 page 13 has an unreadable July day and is matched to the 2024-07-08 bareground GPS day. 2024 pages 14 and 16 are dated 2024-07-09 and are matched to the 2024-07-10 bareground GPS day, which covers the same three radio tower towns.
+- 2024 page 5 (test strips, 2024-06-14) is not counted as overlap, because the single county GPS cell that day is at Page, where 2024 page 10 was sprayed.
+- None of the 19 forms without GPS has a matching county GPS day within a week. Where a contractor has GPS records on the same date, that is a different crew.
+- The overlapping forms still add information: rates, gallons per acre, quantities mixed, adjuvants, weather and times. 18 of the 22 overlapping forms name a herbicide that the GPS cells for that day do not. `report_herbicides_not_in_gps` lists them.
+
+### Tables
+
+- `cass-nd-spray-reports.csv`: one row per form, with date, site type, place, road waypoints, targets, times and sprayer unit.
+- `cass-nd-spray-report-chemicals.csv`: 130 filled chemical lines. EPA registration numbers are the ones printed or written on the form. Rates, GPA and quantities mixed are kept as written, without adding units.
+- `cass-nd-spray-report-weather.csv`: 86 weather readings.
+- `cass-nd-spray-report-extra-entries.csv`: 17 mix recipes and leftover or used amounts written outside the table.
+- `cass-nd-strip-test-list.csv`: the seven strips on the printed list attached to 2024 page 5.
+- `cass-nd-spray-report-staged-rows.csv`: the 19 staged rows.
+- `build_cass_nd_spray_reports.py` holds the transcription and writes these tables.
+
+Every row is flagged `transcribed`. Illegible or overwritten values are blank, and nothing is estimated. No form gives acres sprayed, and only one gives total gallons applied. The quantities mixed are tank amounts, often without units, so all amounts are kept out of totals (`in_totals` = no). Suspect values are flagged `rate_suspect`, `gpa_suspect` or `miles_suspect`.
+
+### Staging of the spray reports
+
+| staging source | id | rows | geolocated |
+|---|---|---|---|
+| `nd_cass_county_weed_control_spray_reports` | 177 | 19 | 0 |
+
+Only the 19 forms that are not in the GPS data are staged, one row per form. The 22 overlapping forms stay in the CSVs so the same spraying is not counted twice. The forms give place and road names only, so the rows are not mapped. No mapped records changed, so the North Dakota page and map are unchanged; their 59,634 total does not include these 19 unmapped rows.
+
+## Questions for the source
+
+Tracker id: nd-cass-county-herbicide. Page numbers are the page of the scanned spray report PDF.
+
+1. The forms and the county GPS records name different herbicides for the same day. On 2024-06-19 and 2024-06-25 (2024 pages 9 and 12) the forms list Plateau and Makaze and GPS lists only Roundup QuickPro. On 2025-08-12 to 2025-08-14, 2025-09-26 and 2025-10-07 (2025 pages 9-11, 29 and 32) the forms list Makaze and GPS lists Roundup QuickPro. On 2024-08-13 (2024 page 34) the form lists HighNoon and GPS lists Milestone. On 2024-07-11 (2024 page 20) the form lists Freelexx 2,4-D and GPS lists HighNoon. Which product was applied?
+2. Three reports have a SpraySync screenshot but no matching county GPS records in the release: 2024-06-03 (2024 pages 3-4), 2025-06-19 (2025 pages 3-4) and 2025-07-25 (2025 pages 7-8). The 2026 reports have no county GPS records either. Are those SpraySync exports available?
+3. Makaze is written as 5 gal per acre on 2024 pages 9, 13, 14 and 16, and as 2.5 gal per acre on the other guardrail and radio tower reports. Was 5 gal per acre used?
+4. 2024 page 5 (2024-06-14) has no chemicals filled in, and the attached strip test list (pages 6-7) is printed "Applied 6-12-23". Does that list describe the 2024-06-14 test strips?
+5. 2024 pages 14 and 16 are dated 2024-07-09, while the matching bareground GPS records are dated 2024-07-10. Which date is correct?
+
 ## Not normalized
 
-- The 92 pages of scanned handwritten Weed Control spray reports (2024-2026) were not transcribed.
 - Contracts, bids, work orders, spray instructions and the sensitive-sites list are administrative documents without application records.
 - The NDDOT state spray reports (SFN 17825) summarize state-highway spraying that is also in the J & J logs; they were not transcribed separately.
 - The sprayed-areas map PDFs are pictures of the same GPS data.
@@ -69,7 +121,8 @@ Folder file counts by type are in `cass-nd-file-inventory.csv`.
 - A grid row is a location summary, not one application. Logger points are track samples, so `source_points_or_sections` is not a count of applications.
 - Medium for products on county logger rows, which come from the logger's product entry and are matched by name.
 - Acres are only as reported by SpraySync sections; logger files do not give acres.
+- Medium for the handwritten spray reports: read from the page images, with unclear values left blank. The match to GPS days is by date and is medium.
 
 ## Withheld
 
-Applicator and staff names and logger user names, applicator license numbers and initials in the spray logs, logger site labels (some name private land), logger comments other than recognized product names, contact details on work orders, email contents, and the "PRIVATE" spray-application sheets in some J & J workbooks.
+Applicator and staff names and logger user names, applicator license numbers and initials in the spray logs, logger site labels (some name private land), logger comments other than recognized product names, contact details on work orders, email contents, and the "PRIVATE" spray-application sheets in some J & J workbooks. From the handwritten spray reports: applicator names, certification numbers and signatures, the private landowner named on the strip test list, and free-text remarks.

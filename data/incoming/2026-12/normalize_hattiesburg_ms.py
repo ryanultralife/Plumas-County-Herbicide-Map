@@ -213,10 +213,10 @@ def main():
         ("Ditch Herbicide Services Spray Specifications", "Bid specifications for ditch and waterway herbicide spraying; refers to maps 1-5"),
         ("ChemPro Services Spray Contract (3)", "Professional services agreement with ChemPro Services, Inc., effective 2020-02-18"),
         ("Executed Professional Services Agreement", "Executed ChemPro Services agreement (scan)"),
-        ("Chem Pro Services (6)", "ChemPro Services bid proposal with specifications, licenses, insurance, fleet list and route atlas pages (scan)"),
+        ("Chem Pro Services (6)", "ChemPro Services bid proposal with specifications, licenses, insurance, fleet list and copies of ditch spray maps 1 and 2 (scan)"),
         ("ChemPro Services Spray Contract Insurance", "Certificate of liability insurance (scan)"),
         ("ChemPro Services Spray Contract License & Permits", "Applicator license and permit certificates (scan)"),
-        ("ChemPro Services Spray Contract Routes", "Route atlas pages (DeLorme Street Atlas printouts) with handwritten route notes (scan)"),
+        ("ChemPro Services Spray Contract Routes", "Route atlas pages (DeLorme Street Atlas printouts) with route lines and printed route notes (scan)"),
         ("Executed Agreement with Fagan", "Labor-only contract with Fagan Tree and Spraying Services for ballfields, turf and ornamentals, with site price list"),
         ("HVM (3)", "Hardy Vegetation Management bid sheet (scan)"),
         ("NOTICE TO BIDDERS", "Notice to bidders, ditch and waterway herbicide spraying"),
@@ -241,7 +241,12 @@ def main():
                 fits=fitinfo)
     summ['documents'] = len(docs)
     summ['duplicate_documents'] = sum(1 for d in docs if d['duplicate_of'])
-    json.dump(summ, open(os.path.join(a.out, 'normalize_summary.json'), 'w'), indent=1)
+    sp = os.path.join(a.out, 'normalize_summary.json')
+    if os.path.exists(sp):
+        prev = json.load(open(sp))
+        if 'route_atlas' in prev:
+            summ['route_atlas'] = prev['route_atlas']
+    json.dump(summ, open(sp, 'w'), indent=1)
     print(json.dumps({k: v for k, v in summ.items() if k != 'fits'}))
     for r in out_rows: print(r['record_id'], r['county'], r['map_sheets'], r['acres'], r['lat'], r['lon'], '|', r['label_texts'])
 

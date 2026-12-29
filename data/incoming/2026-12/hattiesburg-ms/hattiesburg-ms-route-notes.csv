@@ -1,0 +1,7 @@
+note_id,source_file,page,also_on_page,instruction,record_id,near_street,approx_lat,approx_lon,staged,transcribed
+ms_hattiesburg_route_note_01,ChemPro Services Spray Contract Routes.pdf,2,1,stop_at_walking_bridge,ms_hattiesburg_ditch_03,Lakeview Rd,31.354,-89.339,no,yes
+ms_hattiesburg_route_note_02,ChemPro Services Spray Contract Routes.pdf,2,1,spray_both_sides_of_bridge,ms_hattiesburg_ditch_05,Beverly Hills Dr,31.347,-89.350,no,yes
+ms_hattiesburg_route_note_03,ChemPro Services Spray Contract Routes.pdf,3,1,ground_cover,ms_hattiesburg_ditch_11,Hardy St at Eaton St,31.326,-89.294,no,yes
+ms_hattiesburg_route_note_04,ChemPro Services Spray Contract Routes.pdf,3,1,ground_cover,ms_hattiesburg_ditch_11,Hardy St near N Main St,31.325,-89.291,no,yes
+ms_hattiesburg_route_note_05,ChemPro Services Spray Contract Routes.pdf,4,1,no_spray_sign_with_groundcover,ms_hattiesburg_ditch_11,north of Lincoln Rd near Fairmont Pl,31.306,-89.345,no,yes
+ms_hattiesburg_route_note_06,ChemPro Services Spray Contract Routes.pdf,1,,water_source_or_office,ms_hattiesburg_ditch_15,east of Edwards St,31.308,-89.281,no,yes
