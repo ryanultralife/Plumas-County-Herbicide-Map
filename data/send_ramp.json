@@ -1,13 +1,36 @@
 {
   "date": "2026-12-29",
-  "target": 200,
-  "emails_sent": 115,
-  "replies_sent": 97,
+  "ceiling": 443,
+  "target": 443,
+  "emails_sent": 130,
+  "new_emails_sent": 130,
+  "replies_sent": 106,
+  "replies_carried_over": null,
+  "total_sent_today": 236,
+  "rolling_24h_sent": 436,
   "portals_filed": 43,
   "partner_emails": 24,
+  "bounced_emails": 0,
   "limit_hit": false,
   "limit_message": "",
-  "note": "Counts for 2026-12-29 (Pacific Time) through the 2:16 PM PT run. emails_sent counts only new outbound emails toward the 200 target: 91 records requests and referrals plus 24 partner emails. replies_sent (97) are answers, follow-ups, refiles and clarification questions on existing requests and are outside the 200. The 2:16 PM PT run sent 35 new records requests and 10 replies, including 8 source-question and clarification messages. That run stopped sending when its Gmail connector call limit for the run was reached; Gmail itself did not report a sending limit. portals_filed is 43: 24 earlier today (21 from the late-morning run plus Nevada County, Kootenai County and Sherburne County) plus 19 from the December 29 afternoon portal browser pass. No bounces from today's sends were found in the checks during the afternoon run; a final bounce check was not possible after the connector call limit.",
-  "records_emails": 91,
-  "bounced_emails": 0
+  "records_emails": 106,
+  "note": "Counts for 2026-12-29 Pacific Time through the 3:49 PM PT send-only run. Day ceiling 443, chosen for the about-450 combined new-plus-replies volume and saved on this run because no ceiling was recorded earlier today. Gmail Sent today PT is 236. Rolling 24 hours in Sent is 436, including 200 messages from the evening of Dec 28, so headroom to the ceiling is 7 until those age out. This run sent 20 emails: 14 new records requests (Travis County TNR, USGS PNSP, and the 12 afternoon-2 drafts, including Benton County) and 6 in-thread newer-use additions (TCEQ, LCRA, Williamson County, Arizona Department of Agriculture, New Hampshire DAMF, Massachusetts MDAR). new_emails_sent 130 is the prior 115 plus 1 later partner invitation seen at 3:02 PM PT plus these 14. replies_sent 106 is the prior 97 plus 3 later replies seen before this run plus these 6. partner_emails stays 24 from the prior record; the 3:02 PM PT partner invitation is included in new_emails_sent but partner labeling was not recounted after the Gmail search limit. replies_carried_over was not recounted. No portals filed on this send-only run. No Gmail sending limit. Priority-use portal texts for EPA FOIA and Connecticut DEEP were not filed on this send-only run. The two remaining cleanup drafts, Concord NH and Sonoma Water, were left unsent because earlier notes held them.",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "emails_sent": 200,
+      "note": "Verified Dec 28 total of 200 emails."
+    },
+    {
+      "date": "2026-12-29",
+      "ceiling": 443,
+      "new_emails_sent": 130,
+      "replies_sent": 106,
+      "total_sent_today": 236,
+      "rolling_24h_sent": 436,
+      "portals_filed": 43,
+      "partner_emails": 24,
+      "limit_hit": false
+    }
+  ]
 }
