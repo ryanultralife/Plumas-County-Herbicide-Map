@@ -191,10 +191,16 @@ def load_passive():
     return out
 
 
+# Second copies of two lab QC E. coli rows repeated in the Q2 workbook.
+CHEM_REPEAT_LINES = {2759, 2760}
+
+
 def load_chem():
     rel = "data/incoming/2026-12/cvrwqcb-pra279-wy2526/cvrwqcb-pra279-wy2526-chemistry.csv"
     out = []
     for line, r in read_csv(ROOT / rel):
+        if line in CHEM_REPEAT_LINES:
+            continue
         reported = text(r["result"])
         status = status_from_flag(r["detect_flag"], reported, r["units"])
         if r["detect_flag"] == "surrogate_recovery":
@@ -350,10 +356,15 @@ def load_pcwa():
     return out
 
 
+STPUD_WELL_FIXES = {'366': 'SOUTH UPPER TRUCKEE WELL 03', '368': 'SOUTH UPPER TRUCKEE WELL 03', '370': 'SOUTH UPPER TRUCKEE WELL 03', '372': 'SOUTH UPPER TRUCKEE WELL 03', '374': 'SOUTH UPPER TRUCKEE WELL 03', '376': 'SOUTH UPPER TRUCKEE WELL 03', '378': 'SOUTH UPPER TRUCKEE WELL 03', '380': 'SOUTH UPPER TRUCKEE WELL 03', '382': 'SOUTH UPPER TRUCKEE WELL 03', '384': 'SOUTH UPPER TRUCKEE WELL 03', '386': 'SOUTH UPPER TRUCKEE WELL 03', '388': 'SOUTH UPPER TRUCKEE WELL 03', '390': 'SOUTH UPPER TRUCKEE WELL 03', '392': 'SOUTH UPPER TRUCKEE WELL 03', '394': 'SOUTH UPPER TRUCKEE WELL 03', '396': 'SOUTH UPPER TRUCKEE WELL 03', '398': 'SOUTH UPPER TRUCKEE WELL 03', '400': 'SOUTH UPPER TRUCKEE WELL 03', '402': 'SOUTH UPPER TRUCKEE WELL 03', '404': 'SOUTH UPPER TRUCKEE WELL 03', '405': 'SOUTH UPPER TRUCKEE WELL 03', '424': 'BLACKROCK WELL 02 RAW', '426': 'BLACKROCK WELL 02 RAW', '428': 'BLACKROCK WELL 02 RAW', '430': 'BLACKROCK WELL 02 RAW', '432': 'BLACKROCK WELL 02 RAW', '434': 'BLACKROCK WELL 02 RAW', '436': 'BLACKROCK WELL 02 RAW', '438': 'BLACKROCK WELL 02 RAW', '440': 'BLACKROCK WELL 02 RAW', '442': 'BLACKROCK WELL 02 RAW', '444': 'BLACKROCK WELL 02 RAW', '446': 'BLACKROCK WELL 02 RAW', '448': 'BLACKROCK WELL 02 RAW', '450': 'BLACKROCK WELL 02 RAW', '452': 'BLACKROCK WELL 02 RAW', '454': 'BLACKROCK WELL 02 RAW', '456': 'BLACKROCK WELL 02 RAW', '458': 'BLACKROCK WELL 02 RAW', '460': 'BLACKROCK WELL 02 RAW', '462': 'BLACKROCK WELL 02 RAW', '463': 'BLACKROCK WELL 02 RAW', '612': 'HELEN AVE WELL 02 RAW', '614': 'HELEN AVE WELL 02 RAW', '616': 'HELEN AVE WELL 02 RAW', '618': 'HELEN AVE WELL 02 RAW', '620': 'HELEN AVE WELL 02 RAW', '622': 'HELEN AVE WELL 02 RAW', '624': 'HELEN AVE WELL 02 RAW', '626': 'HELEN AVE WELL 02 RAW', '628': 'HELEN AVE WELL 02 RAW', '630': 'HELEN AVE WELL 02 RAW', '631': 'HELEN AVE WELL 02 RAW', '632': 'HELEN AVE WELL 02 RAW', '633': 'HELEN AVE WELL 02 RAW', '634': 'HELEN AVE WELL 02 RAW', '635': 'HELEN AVE WELL 02 RAW', '636': 'HELEN AVE WELL 02 RAW', '637': 'HELEN AVE WELL 02 RAW', '638': 'HELEN AVE WELL 02 RAW', '640': 'HELEN AVE WELL 02 RAW'}
+
 def load_stpud():
     rel = "data/incoming/2026-12/stpud-water/stpud-water-soc-results-2019-2025.csv"
     out = []
     for line, r in read_csv(ROOT / rel):
+        # Same Bakersfield report delivered twice; the "(2)" file is a copy.
+        if r["source_file"].endswith("Bakersfield  2024-07-16 (2).pdf"):
+            continue
         reported = text(r["result"])
         status = "non_detect" if (r["is_detect"] or "").lower() == "false" or (reported or "").upper() == "ND" else status_from_flag(None, reported)
         out.append(base(
@@ -361,7 +372,7 @@ def load_stpud():
             agency="South Tahoe Public Utility District",
             state="CA",
             station_id=text(r["pwsid"]),
-            station_name=text(r["well_or_sample_id"]),
+            station_name=STPUD_WELL_FIXES.get(str(line), text(r["well_or_sample_id"])),
             sample_id=text(r["lab_job_id"]),
             sample_date=text(r["sample_date"]),
             media="drinking water well",
@@ -390,7 +401,14 @@ def load_wqp(dataset, rel, agency, state):
         elif reported and reported.upper() == "NA":
             status = "not_reported"
         elif is_zero(reported):
-            status = "reported_zero"
+            # USGS Iowa lab comment on these rows: "below the detection level".
+            # RI EMAP comments say the concentration was undetectable and the value was set to 0.
+            # USGS-MA (provider NWIS) zeros have no such comment, so they stay reported_zero.
+            provider = (r.get("provider") or "").strip()
+            if dataset == "iowa_usgs_river" or (dataset == "ri_newport_wqp" and provider != "NWIS"):
+                status = "non_detect"
+            else:
+                status = "reported_zero"
         elif is_number(reported):
             status = "detect"
         elif not reported:
