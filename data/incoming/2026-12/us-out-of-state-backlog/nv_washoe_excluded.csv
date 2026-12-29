@@ -1,0 +1,10 @@
+work_order,status,reason
+R000071809,Completed,"completed, zero labor hours, zero pesticide quantities, no action text"
+R000071908,Completed,"completed, zero labor hours, zero pesticide quantities, no action text"
+R000082021,Completed,"completed, zero labor hours, zero pesticide quantities, no action text"
+R000089308,Completed,action text says weed spraying was not done; zero labor and zero pesticide quantities
+R000100419,Completed,"completed, zero labor hours, zero pesticide quantities, no action text"
+R000107441,Completed,"completed, zero labor hours, zero pesticide quantities, no action text"
+R000117511,Completed,"completed, zero labor hours, zero pesticide quantities, no action text"
+R000131359,Completed,"pesticide quantities are recorded, but the action text says a voicemail advised the work order would be completed the next time the crew is in the area; spraying not confirmed"
+R000134382,Planned,status Planned; not a completed application
