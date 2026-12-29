@@ -1,0 +1,51 @@
+# IPM and pesticide-reduction policies: alternatives named in released records
+
+These summaries describe what each released policy says. They do not show what was actually done on the ground. Policy documents are not application records and are not counted as spraying. Each claim was checked against the released document; pages are PDF pages.
+
+## City of Arcata, California: Pesticide Reduction Plan (approved by the City Council on November 17, 2004)
+
+Source: City of Arcata records release 113-PRR-2026, "Arcata Pesticide Reduction Plan", 35-page PDF. SprayMap records request `city-of-arcata-pca`.
+
+- The plan says the City "will not use pesticides, as defined below, on or in any city owned, operated or maintained property" (p. 4). Municipal Code section 5492 bars City pesticide use on City property "except in accordance with the city's pest control management plan" (p. 25).
+- The definition includes herbicides and other pest products, US EPA Toxicity Category I and II products, chemicals California lists as known to cause cancer or reproductive toxicity, and pesticides the US EPA classes as human, probable or possible carcinogens (p. 5).
+- City departments may get written authorization from the Director of Environmental Services for a limited use in a declared public-health emergency or to meet worker-safety requirements, once the plan's other options have been investigated (p. 5).
+- Pesticide use for drinking-water and wastewater treatment and related facilities is excluded (p. 5).
+- FIFRA-exempt minimum-risk pesticide products may be used (p. 6).
+- Alternatives named: covering soil with mulch and removing dirt and debris from gutters and sidewalks (p. 11); removing weeds by hand, mowing or with weeding tools; flame weeding with hand-held flamers; steam or boiling water, which the plan says can reduce some species of unwanted vegetation for up to four weeks; and pruning to maintain plant vigor (p. 12). Mulch mowing, mulching and composting are listed for reducing landscape waste (p. 10).
+- Future grazing permits or leases on City-owned property "shall stipulate the ban of toxic chemicals on such property" (p. 14).
+- New or extended City contracts must require the contractor to comply with the plan (p. 4).
+
+## City of Santa Rosa, California: City-wide Integrated Pest Management Policy 000-74 (effective March 5, 2024)
+
+Source: City of Santa Rosa records release 26-2508, Council Policy 000-74 (23-page PDF) and the adopting resolution RES-2024-032. SprayMap records request `city-of-santa-rosa-pca`.
+
+- Goals include eliminating the need to use pesticides in sensitive areas such as playgrounds, picnic areas and public gathering spaces, and reducing pesticide use across city landscapes, including roadway medians and parking areas (p. 1).
+- The policy prohibits pesticides containing neonicotinoids and herbicides containing glyphosate, naming Roundup, Rodeo and Ranger as examples (p. 3).
+- Glyphosate exceptions: medians and parking areas where public impact is minimal; when the Fire Marshal or Police Chief finds it necessary for public safety; ball fields closed for renovation; and invasive plants where control is only needed to remove existing plants so the natural plant community can return (p. 4).
+- All pesticide treatments are prohibited in dog parks, children's playgrounds, group picnic areas, creeks, and bio-swales or bio-retention areas (p. 4).
+- Methods named (pp. 4-5):
+  - Mechanical or physical: mulch or weed fabric, controlled burning, solarizing or tarping the seedbank, discs, weed mowers, string trimmers, hoes and hand pulling.
+  - Cultural: plants suited to the site, irrigation adjustment, and soil fertility through mulching or compost.
+  - Biological: "Use of cattle, sheep, goats, or other grazing animals" (p. 5); encouraging plant diversity and beneficial organisms.
+  - Chemical: least-toxic pesticides at the lowest recommended label rate, and spot treatments. The goals describe chemical control as for when it is the only effective tool (p. 1).
+- The action-threshold charts (p. 12) list mechanical removal, a weed burner, and mulch where possible for weeds covering 10% or less of the ground in general landscaped and office areas. Above 10%, they also allow spot treatment with herbicide.
+
+## City of Martinez, California: Integrated Pest Management (IPM) Policy (April 2015)
+
+Source: City of Martinez records release, "City of Martinez IPM Policy and Program (April, 2015)", 6-page PDF. SprayMap records request `city-of-martinez-pca`.
+
+- The policy adopts the University of California Statewide IPM Project definition, under which pesticides are used only after monitoring shows they are needed (p. 2).
+- Non-pesticide strategies are to be evaluated before pesticides. Physical controls such as mowing weeds, traps and barriers come first, and the policy encourages naturally occurring insect parasites and predators. When pesticides are necessary, it calls for reduced-risk products in the minimum effective amounts, and spot treatments or containerized baits where possible to limit movement into stormwater (p. 3).
+- The City is to keep accurate pesticide-use records (pp. 2, 4), using a tracking format with date, target pest, location, product, EPA registration number, active ingredient, amount and contractor (p. 6). The release contained the policy only.
+- IPM policies and practices are to be included in City pest-management contracts and purchase orders (pp. 2, 5).
+- The policy names no banned product and sets no numeric reduction target.
+
+## City of Atlanta, Georgia, Department of Parks and Recreation: Preventative Maintenance Plan, Walkways & Roadways
+
+Source: City of Atlanta Parks open-records response of December 22, 2026, a 5-page scan (document pp. 50-54) whose revision line ends August 28, 2020. SprayMap records request `atlanta-ga-city-herbicide`. Checked from text recognized on the scanned pages.
+
+- A procedural IPM policy with injury, action and damage thresholds. Treatments are to be the least hazardous to human health, least damaging to the environment, effective on the target pest, and minimal in their effect on non-target organisms (pp. 50-51).
+- Privately acquired pest-control sprays are not permitted on department buildings or property by staff or licensees who are not pest-management personnel (p. 51).
+- Applicators provide application records and safety data sheets to the department's IPM liaison, and records are kept for five years (p. 51). Contractors record each visit in a pest-management logbook for the location and supply an annual report of the number of applications and the name and amount of each pesticide (p. 53).
+- Pest exclusion and prevention are design considerations for construction, renovation and landscape work (p. 54).
+- No product is banned, and no specific non-chemical weed alternatives such as grazing, flame or steam weeding are named.
