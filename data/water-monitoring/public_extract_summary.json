@@ -1,0 +1,81 @@
+{
+  "label": "Water test results, not spraying",
+  "loader_rows": 50988,
+  "classification": {
+    "pesticide_sample_results": 45113,
+    "qc": 3771,
+    "surrogates_and_recoveries": 1590,
+    "non_pesticide_analytes": 514
+  },
+  "shown": {
+    "CA": {
+      "sites": 50,
+      "results": 3032
+    },
+    "IA": {
+      "sites": 84,
+      "results": 37494
+    },
+    "RI": {
+      "sites": 86,
+      "results": 2934
+    }
+  },
+  "left_off": {
+    "qc": 3771,
+    "surrogate": 1590,
+    "non_pesticide": 514,
+    "negative_value": 1,
+    "non_pesticide_analyte_on_map": 1229,
+    "no_coordinates": 52,
+    "no_coordinates_CA": 52,
+    "nid_impossible_latitude_held": 2,
+    "no_reliable_location_CA": 2,
+    "already_shown_on_plumas_map": 6,
+    "already_shown_CA": 6,
+    "already_shown_on_plumas_water_systems": 363
+  },
+  "left_off_by_source": {
+    "cvrwqcb_pra279_wy2526_chemistry": 1,
+    "eid_triennial_soc": 45,
+    "north_tahoe_pud_source_water": 5,
+    "pcwa_pesticide_herbicide": 10,
+    "stpud_well_soc": 588,
+    "iowa_dnr_surface_water": 507,
+    "iowa_usgs_river": 4,
+    "ri_newport_wqp": 70,
+    "cvrwqcb_pra279_passive": 10,
+    "nid_aquatic_pesticide": 2,
+    "ceden_plumas_pesticides": 6,
+    "chester_pud_pesticides": 44,
+    "napa_ncfcwcd_receiving_water": 42,
+    "plumas_sdwis_pesticides": 319
+  },
+  "non_pesticide_excluded_by_source": {
+    "eid_triennial_soc": 45,
+    "north_tahoe_pud_source_water": 5,
+    "pcwa_pesticide_herbicide": 10,
+    "stpud_well_soc": 588,
+    "iowa_dnr_surface_water": 507,
+    "iowa_usgs_river": 4,
+    "ri_newport_wqp": 70
+  },
+  "non_pesticide_inside_45113": 1229,
+  "negative_values_excluded": 1,
+  "nid_placed_from_2020_report": 82,
+  "already_shown_ceden_plumas": 6,
+  "sierra_valley_gmd": "excluded entirely; not in the loader and not in this extract",
+  "privacy_coarsening": "Private domestic wells are rounded to 2 decimal degrees, about 1 km, and identifying well names are dropped. No private domestic well with coordinates was in the mapped set. USGS well RI-LTW 142 is a named monitoring well, not a private domestic well.",
+  "files": {
+    "CA": "data/water_tests/ca.geojson",
+    "IA": "data/water_tests/ia.geojson",
+    "RI": "data/water_tests/ri.geojson"
+  },
+  "not_written_to": [
+    "staging.water_monitoring_results",
+    "public.applications",
+    "map_agg",
+    "map_totals",
+    "data/ingest_log.json"
+  ]
+}

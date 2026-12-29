@@ -17,6 +17,8 @@ jobs:
           python-version: '3.12'
       - name: Counting tests
         run: node --test js/oregon-map.test.mjs scripts/check_application_counts.test.mjs
+      - name: Water test extract and map layer
+        run: python3 data/water-monitoring/test_public_extract.py && node --test js/water-tests.test.mjs js/visitor-geo.test.mjs
       - name: PLSS centroid and PUR collapse tests
         run: python3 scraper/test_plss.py && python3 scraper/test_pur.py && python3 scraper/test_classify.py
       - name: Published counting rules

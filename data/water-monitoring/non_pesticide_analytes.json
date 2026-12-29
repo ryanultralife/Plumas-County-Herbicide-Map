@@ -1,0 +1,38 @@
+{
+  "note": "Analytes excluded from the public water-test map. Matching uses a normalized name: lowercase, Greek prefixes rewritten, punctuation removed. Pesticides, pesticide degradates, historical fumigants, and copper in Nevada Irrigation District aquatic-pesticide monitoring stay on the map.",
+  "normalized_exact": [
+    "biphenyl",
+    "naphthalene",
+    "caffeine",
+    "caffeinebymethod525mod",
+    "sulfadimethoxine",
+    "2378tcdd",
+    "24dinitrotoluene",
+    "hexachlorocyclopentadiene",
+    "12dichloroethane",
+    "13dichloropropane",
+    "123trichloropropane",
+    "acrylonitrile"
+  ],
+  "normalized_contains": [
+    "pcb",
+    "aroclor",
+    "polychlorinatedbiphenyl",
+    "phthalate",
+    "adipate",
+    "anthracene",
+    "chrysene",
+    "benzopyrene",
+    "fluoranthene",
+    "acenaphthylene",
+    "acenaphthene",
+    "indenopyrene",
+    "benzanthracene",
+    "phenanthrene",
+    "pyrene",
+    "fluorene"
+  ],
+  "keep_even_if_matched": [
+    "copper"
+  ]
+}
