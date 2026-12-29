@@ -13,6 +13,7 @@
 - Starting Dec 29, 2026, @SprayMap also makes three standalone posts a day from this bank, not only replies. Use one finding per post.
 - For a standalone post, state the finding in plain words, name the source, and stay under 260 characters. Findings from F41 onward include a "Question it raises" line. That line is a question the fact supports, not a claim. Use it when it fits, and do not turn it into an accusation.
 - The same rules apply to standalone posts: stay inside the source, do not assign motives, and do not use wording listed under "Wording to avoid."
+- When a figure is out of date, say so. Mention that SprayMap has asked for newer records, and name the agency, only if that request has been sent.
 
 Topic tags: water/surface water, cancer/IARC, cancer/EPA, ecological/amphibians and fish, ecological/plants and drift, data gaps / registrant studies, history of the safety data, inerts/surfactants (POEA), drift, forestry/roadside use, reference dose, court/regulatory history, other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), alternatives.
 
@@ -45,6 +46,8 @@ Topic tags: water/surface water, cancer/IARC, cancer/EPA, ecological/amphibians 
 | IMA-SERA | USDA Forest Service, *Imazapyr: Human Health and Ecological Risk Assessment*, SERA TR-052-29-03a, Final Report, Dec 16, 2011 | https://www.fs.usda.gov/foresthealth/pesticide/pdfs/Imazapyr_TR-052-29-03a.pdf |
 | HEX-SERA | USDA Forest Service, *Hexazinone: Human Health and Ecological Risk Assessment*, SERA TR 05-43-20-03d, Final Report, Oct 25, 2005 | https://www.fs.usda.gov/foresthealth/pesticide/pdfs/102505_hexazinone_ra.pdf |
 | HEX-APPG | EPA, *Hexazinone: Papers that Were Accepted for ECOTOX*, Appendix G, red-legged frog effects literature | https://www3.epa.gov/pesticides/endanger/litstatus/effects/redleg-frog/hexazinone/appendix-g.pdf |
+| RETRACT-NOTICE | Retraction notice to "Safety evaluation and risk assessment of the herbicide roundup and its active ingredient, glyphosate, for humans", Regul Toxicol Pharmacol, online Dec 4, 2025, doi:10.1016/j.yrtph.2025.106006 | https://doi.org/10.1016/j.yrtph.2025.106006 |
+| EPA-SYSREV | EPA, *Glyphosate - Systematic Review of Open Literature*, Dec 12, 2017, docket EPA-HQ-OPP-2009-0361-0067 | https://www.regulations.gov/document/EPA-HQ-OPP-2009-0361-0067 |
 
 ## Findings
 
@@ -796,6 +799,49 @@ Each entry below adds a **Question it raises** line. The question is one the cit
 - **Confidence:** High. Direct quote. Williams is one of several listed sources. Do not say it was the only source, or that EPRI called it "the latter two."
 - **Question it raises:** How much did a later-retracted review shape the glyphosate discussion in this rights-of-way assessment?
 
+### F99. EPA's December 2017 glyphosate cancer paper cross-checked its study list against a review later retracted
+- **Reply-ready:** EPA's 2017 glyphosate cancer paper cross-checked its study list against the 2000 Williams safety review, retracted in 2025 over undisclosed Monsanto involvement.
+- **Source text:** "This list was also cross-referenced with review articles from the open literature [Chang and Delzell (2016), Greim et al. (2015), Kier and Kirkland (2013), Kier (2015), Mink et al. (2012), Schinasi and Leon (2014), and Williams et al. (2000)]." The next sentences say: "Study reports for one animal carcinogenicity study and 17 genotoxicity studies were not available to the agency... For these studies, data and study summaries provided in Greim et al. (2015) and Kier and Kirkland (2013) were relied upon for the current evaluation." (EPA-CANCER, p. 22).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2009-0361-0073
+- **Retraction:** The journal record is marked retracted. The retraction notice is doi:10.1016/j.yrtph.2025.106006, published late 2025. https://www.sciencedirect.com/science/article/pii/S0273230099913715 and https://pubmed.ncbi.nlm.nih.gov/41428335/
+- **Tags:** history of the safety data, cancer/EPA, court/regulatory history
+- **Confidence:** High that EPA used Williams et al. (2000) as a cross-reference on this page, and high that the data reliance sentence names Greim et al. (2015) and Kier and Kirkland (2013), not Williams. Do not say EPA's 2017 cancer conclusion relied on the retracted review.
+- **Question it raises:** When a review used to check a study list is later retracted, what does that change about the list, if anything?
+
+### F100. In the genotoxicity section, EPA again listed Williams et al. (2000) as a cross-reference, and named Kier and Kirkland (2013) for the unavailable studies
+- **Reply-ready:** EPA's 2017 genotoxicity section cross-checked Williams et al. (2000) and Kier and Kirkland (2013). It said summaries in review articles were used for sixteen unavailable studies, and that Kier and Kirkland (2013) was the original publication for those studies.
+- **Source text:** "the list of studies identified in this process were also cross-referenced with genotoxicity review articles for glyphosate from the open literature [Kier and Kirkland (2013), and Williams et al. (2000)]... Sixteen studies for glyphosate technical that were included in Kier and Kirkland (2013) were not available to the agency; therefore, data and study summaries provided in the review articles were relied upon in the current review... The Kier and Kirkland (2013) article serves as the original publication for these studies" (EPA-CANCER, p. 99).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2009-0361-0073
+- **Tags:** data gaps / registrant studies, cancer/EPA, history of the safety data
+- **Confidence:** High. Williams is in the cross-reference list. The sentence that says summaries were relied upon follows the statement that the sixteen studies were included in Kier and Kirkland (2013). Do not say those sixteen studies came from Williams et al. (2000).
+- **Question it raises:** Which review supplied each unavailable genotoxicity study?
+
+### F101. The retracted Williams review is in the 2017 cancer paper's reference list and in its open-literature appendix, tagged relevant to carcinogenicity
+- **Reply-ready:** EPA's December 2017 glyphosate cancer paper lists Williams et al. (2000) in its references, and its appendix of open-literature articles marks that review "Relevant-Carcinogenicity."
+- **Source text:** Reference list: "Williams, G. M., et al. (2000). Safety Evaluation and Risk Assessment of the Herbicide Roundup and Its Active Ingredient, Glyphosate, for Humans. Regulatory Toxicology and Pharmacology 31(2): 117-165." (EPA-CANCER, p. 159). Appendix A, "Journal articles obtained from open literature search," lists the same review with the margin label "Relevant-Carcinogenicity" (EPA-CANCER, p. 188).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2009-0361-0073
+- **Tags:** history of the safety data, cancer/EPA
+- **Confidence:** High that it is listed and labeled relevant to carcinogenicity in the literature appendix. A listing is not the same as reliance. Do not say the appendix label means EPA based its classification on the review.
+- **Question it raises:** What does "relevant" mean in that appendix, beyond inclusion in the literature search?
+
+### F102. EPA's December 2017 systematic review of open literature listed Williams et al. and categorized it as a review, not a study for risk assessment
+- **Reply-ready:** EPA's December 2017 systematic review of glyphosate open literature listed Williams, Kroes and Munro, and categorized it as invalid for risk assessment because it is a review paper, not a single study.
+- **Source text:** "This study is categorized as 'invalid' since it is a review paper not a single study (inappropriate for quantitative or qualitative use in risk assessment because it is of insufficient quality and lacks scientific defensibility)." The reference line reads "Williams, Garry M., Kroes Robert, and Munro, Ian C. (1999)." and gives the same journal, volume and pages as the 2000 paper, Regulatory Toxicology and Pharmacology 31: 117-165 (EPA-SYSREV, printed p. 156). The same review is item 59 in the reference list, again dated 1999, with the 2000 volume and pages (printed p. 33).
+- **URL:** https://www.regulations.gov/document/EPA-HQ-OPP-2009-0361-0067
+- **Tags:** data gaps / registrant studies, history of the safety data, cancer/EPA
+- **Confidence:** High that this is the Williams, Kroes and Munro review, despite the 1999 year on EPA's line. High that EPA categorized it as not for quantitative or qualitative use in risk assessment. Do not say EPA relied on it in this systematic review.
+- **Question it raises:** If EPA's systematic review set this paper aside as a review rather than a study, how should later citations of it be described?
+
+## Retracted studies and regulatory decisions
+
+Williams, Kroes and Munro (2000) was retracted in 2025 (F09, RETRACT, RETRACT-NOTICE). The entries below say how later assessments used that review. Use the verb that matches the document: relied on, used as a source, cross-checked, or only listed.
+
+- **Forest Service glyphosate assessment, 2011 (SERA).** Used as a source. The assessment says information was taken from Williams et al. (2000) and used in the risk assessment, including summaries of unpublished Monsanto studies (F10). It also cites an unpublished POEA LD50 summarized in Williams et al. (2000) (F08). The assessment disclosed those sources. It did not treat Williams as its only source.
+- **EPRI rights-of-way assessment, 2004 (EPRI).** Used as a source. EPRI lists Williams et al. (2000) among "the principal sources for the information in this report" on glyphosate (F98). Williams is one of several listed sources.
+- **EPA Revised Glyphosate Issue Paper, December 2017 (EPA-CANCER).** Cross-checked, and only listed. EPA cross-referenced its study list against Williams et al. (2000) (F99) and again in the genotoxicity section (F100). The paper lists the review in its references and marks it "Relevant-Carcinogenicity" in the open-literature appendix (F101). The sentences that say unavailable study summaries were relied upon name Greim et al. (2015) and Kier and Kirkland (2013), not Williams (F12, F99, F100).
+- **EPA Glyphosate systematic review of open literature, December 2017 (EPA-SYSREV).** Only listed. EPA listed the Williams, Kroes and Munro review and categorized it as invalid for quantitative or qualitative use in risk assessment because it is a review paper, not a single study (F102).
+- **EPA Glyphosate Interim Registration Review Decision, January 2020 (EPA-ID).** The name Williams et al. (2000) was not found in that decision. Do not say the 2020 interim decision cites the retracted review. The decision's human-health finding is a separate record (F22); the Ninth Circuit later vacated the human-health portion (F20).
+
 ## Wording to avoid
 
 These were checked against the sources during the review and do not hold up:
@@ -814,6 +860,10 @@ These were checked against the sources during the review and do not hold up:
 - That EPRI's statement "there are no ponds on these rights-of-way" is factually untenable. Quote the sentence and do not assert that ponds are present (F96).
 - That BLM's table of a 23,000 figure describes 23,000 aquatic organisms. The table sits under an aquatic heading but does not name the organisms.
 - Any wording that assigns political motives, concealment, or dishonesty to an agency or a company. Describe what the documents say.
+- That EPA's 2017 glyphosate cancer conclusion relied on Williams, Kroes & Munro (2000). EPA cross-checked that review and listed it. The reliance sentences name other reviews.
+- That the studies EPA did not hold were filled in from the retracted Williams review. EPA named Greim et al. (2015) and Kier and Kirkland (2013).
+- That the 2020 glyphosate interim decision cites Williams et al. (2000). The name was not found there.
+- That an expression of concern, or a 2026 investigation, is a retraction.
 
 ## Tag list
 

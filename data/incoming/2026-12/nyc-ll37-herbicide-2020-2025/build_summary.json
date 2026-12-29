@@ -1,0 +1,176 @@
+{
+  "2020": {
+    "rows": 82,
+    "gallons": 772.97,
+    "pounds": 34742.71,
+    "applications": 1890.0,
+    "fertilizer_flag_rows": 4,
+    "agencies": {
+      "NYC DEP": {
+        "rows": 7,
+        "gallons": 27.35,
+        "pounds": 0.0,
+        "applications": 125.0
+      },
+      "NYC DOT": {
+        "rows": 6,
+        "gallons": 178.62,
+        "pounds": 22.58,
+        "applications": 872.0
+      },
+      "NYC Parks": {
+        "rows": 66,
+        "gallons": 563.0,
+        "pounds": 34720.13,
+        "applications": 889.0
+      },
+      "NYCHA": {
+        "rows": 3,
+        "gallons": 4.0,
+        "pounds": 0.0,
+        "applications": 4.0
+      }
+    }
+  },
+  "2021": {
+    "rows": 78,
+    "gallons": 1079.15,
+    "pounds": 27066.89,
+    "applications": 2469.0,
+    "fertilizer_flag_rows": 5,
+    "agencies": {
+      "NYC DEP": {
+        "rows": 5,
+        "gallons": 8.19,
+        "pounds": 0.0,
+        "applications": 57.0
+      },
+      "NYC DOT": {
+        "rows": 6,
+        "gallons": 225.85,
+        "pounds": 63.02,
+        "applications": 1191.0
+      },
+      "NYC Parks": {
+        "rows": 66,
+        "gallons": 844.98,
+        "pounds": 27003.87,
+        "applications": 1220.0
+      },
+      "NYCHA": {
+        "rows": 1,
+        "gallons": 0.13,
+        "pounds": 0.0,
+        "applications": 1.0
+      }
+    }
+  },
+  "2022": {
+    "rows": 75,
+    "gallons": 2989.74,
+    "pounds": 24703.55,
+    "applications": 2181.0,
+    "fertilizer_flag_rows": 5,
+    "agencies": {
+      "NYC DEP": {
+        "rows": 2,
+        "gallons": 4.32,
+        "pounds": 0.0,
+        "applications": 37.0
+      },
+      "NYC DOT": {
+        "rows": 8,
+        "gallons": 200.41,
+        "pounds": 0.0,
+        "applications": 1064.0
+      },
+      "NYC Parks": {
+        "rows": 65,
+        "gallons": 2785.01,
+        "pounds": 24703.55,
+        "applications": 1080.0
+      }
+    }
+  },
+  "2023": {
+    "rows": 70,
+    "gallons": 1287.8,
+    "pounds": 25141.31,
+    "applications": 3086.0,
+    "fertilizer_flag_rows": 6,
+    "agencies": {
+      "NYC DEP": {
+        "rows": 2,
+        "gallons": 7.33,
+        "pounds": 0.0,
+        "applications": 9.0
+      },
+      "NYC DOT": {
+        "rows": 6,
+        "gallons": 260.12,
+        "pounds": 111.07,
+        "applications": 2113.0
+      },
+      "NYC Parks": {
+        "rows": 62,
+        "gallons": 1020.35,
+        "pounds": 25030.24,
+        "applications": 964.0
+      }
+    }
+  },
+  "2024": {
+    "rows": 91,
+    "gallons": 1320.82,
+    "pounds": 21970.7,
+    "applications": 3440.0,
+    "fertilizer_flag_rows": 5,
+    "agencies": {
+      "NYC DEP": {
+        "rows": 5,
+        "gallons": 55.59,
+        "pounds": 0.0,
+        "applications": 57.0
+      },
+      "NYC DOT": {
+        "rows": 10,
+        "gallons": 453.22,
+        "pounds": 0.0,
+        "applications": 2222.0
+      },
+      "NYC Parks": {
+        "rows": 76,
+        "gallons": 812.01,
+        "pounds": 21970.7,
+        "applications": 1161.0
+      }
+    }
+  },
+  "2025": {
+    "rows": 88,
+    "gallons": 1562.6,
+    "pounds": 63149.6,
+    "applications": 3680.0,
+    "fertilizer_flag_rows": 6,
+    "agencies": {
+      "NYC DEP": {
+        "rows": 4,
+        "gallons": 70.0,
+        "pounds": 0.0,
+        "applications": 60.0
+      },
+      "NYC DOT": {
+        "rows": 9,
+        "gallons": 322.0,
+        "pounds": 0.0,
+        "applications": 2271.0
+      },
+      "NYC Parks": {
+        "rows": 75,
+        "gallons": 1170.6,
+        "pounds": 63149.6,
+        "applications": 1349.0
+      }
+    }
+  }
+}
