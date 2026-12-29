@@ -1,12 +1,13 @@
 {
   "date": "2026-12-29",
   "target": 200,
-  "emails_sent": 40,
-  "replies_sent": 43,
-  "portals_filed": 6,
-  "partner_emails": 5,
+  "emails_sent": 80,
+  "replies_sent": 58,
+  "portals_filed": 21,
+  "partner_emails": 24,
   "limit_hit": false,
   "limit_message": "",
-  "note": "Counts for 2026-12-29 (Pacific Time) through the late-morning run. emails_sent counts only new outbound emails toward the 200 target: 35 records requests and referrals plus 5 partner emails. replies_sent (43) are answers, follow-ups and refiles on existing requests and are outside the 200. No Gmail sending-limit message. portals_filed covers portal filings recorded so far in the late-morning run. Bounces from the late-morning sends were not checked.",
-  "records_emails": 35
+  "note": "Counts for 2026-12-29 (Pacific Time) through the second late-morning run. emails_sent counts only new outbound emails toward the 200 target: 56 records requests and referrals plus 24 partner emails. replies_sent (58) are answers, follow-ups, refiles and clarification questions on existing requests and are outside the 200; this includes 13 clarification questions and 2 follow-ups that supplied a missing map image to partner outreach. portals_filed is the 21 portal filings recorded in the late-morning run; no earlier portal filings were found for today. No Gmail sending-limit message. No bounces from today's sends were found as of about 10:50 AM PT.",
+  "records_emails": 56,
+  "bounced_emails": 0
 }
