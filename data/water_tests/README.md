@@ -5,7 +5,8 @@ applications. They are not added to spray totals, record counts, or
 `data/ingest_log.json`.
 
 The extract is built from the same files and parsing as
-`data/water-monitoring/load_water_monitoring.py`.
+`data/water-monitoring/load_water_monitoring.py` and from
+`data/water-monitoring/followup_monitoring_results.csv.gz`.
 
 Regenerate:
 

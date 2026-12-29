@@ -20,11 +20,11 @@ const rhode = read('../states/rhode-island/index.html');
 
 test('extracts are water test results, not spraying, with sites and results', () => {
   assert.equal(ca.metadata.record_type, 'water_pesticide_sample_results_not_applications');
-  assert.equal(ca.features.length, 50);
-  assert.equal(ia.features.length, 84);
+  assert.equal(ca.features.length, 379);
+  assert.equal(ia.features.length, 100);
   assert.equal(ri.features.length, 86);
-  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 3032);
-  assert.equal(ia.features.reduce((n, f) => n + f.properties.n, 0), 37494);
+  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 13825);
+  assert.equal(ia.features.reduce((n, f) => n + f.properties.n, 0), 54134);
   const riResults = ri.features.reduce((n, f) => n + f.properties.n, 0);
   assert.equal(riResults, 2934);
   const riAnalytes = ri.features.flatMap(f => f.properties.results.map(r => String(r[1]).toLowerCase()));
@@ -104,7 +104,8 @@ test('large-site popups name the pesticides that were not detected, newest detec
 });
 
 test('Iowa and Rhode Island pages have a reusable interactive map and layer link', () => {
-  for (const page of [iowa, rhode]) {
+  const more = ['minnesota', 'texas', 'alabama', 'kansas', 'tennessee'].map(s => read('../states/' + s + '/index.html'));
+  for (const page of [iowa, rhode, ...more]) {
     assert.match(page, /js\/water-tests\.js/);
     assert.match(page, /js\/state-water-map\.js/);
     assert.match(page, /id="stateMap"/);
@@ -114,4 +115,23 @@ test('Iowa and Rhode Island pages have a reusable interactive map and layer link
   assert.equal(StateWaterMap.parseQuery('?layer=water-tests').layer, 'water-tests');
   assert.equal(StateWaterMap.parseQuery('').layer, 'water-tests');
   assert.equal(StateWaterMap.parseQuery('?layer=none').layer, 'none');
+});
+
+test('new states have extracts, media labels and usable grouped popups', () => {
+  const states = JSON.parse(read('../data/water_tests/states.json'));
+  for (const code of ['MN', 'TX', 'AL', 'KS', 'TN']) {
+    assert.ok(states[code], code);
+    const data = JSON.parse(read('../data/water_tests/' + code.toLowerCase() + '.geojson'));
+    assert.ok(data.features.length > 0, code);
+    const groups = WaterTests.groupFeatures(data.features, WaterTests.clusterStep(6));
+    const biggest = groups.reduce((a, b) => (b.features.length > a.features.length ? b : a));
+    const popup = WaterTests.popupHtml(biggest.features);
+    assert.match(popup, /not counted in the map/);
+    if (biggest.features.length > 2) assert.match(popup, /<details/);
+    assert.ok(popup.length < 400000, code + ' ' + popup.length);
+  }
+  assert.equal(WaterTests.mediaLabel('Rainwater'), 'rainwater');
+  assert.equal(WaterTests.mediaLabel('Spring water'), 'spring water');
+  assert.equal(WaterTests.mediaLabel('Well water'), 'well water');
+  assert.match(WaterTests.resultLine(['2024-01-01', 'Atrazine', 'estimated', '1.2', 'ug/L', 'Water']), /detected, estimated value/);
 });
