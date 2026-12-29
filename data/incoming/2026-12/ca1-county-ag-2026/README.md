@@ -15,7 +15,7 @@ Raw releases stay outside git.
 - `ca1-input-lines.csv`: the 54,207 county lines selected for loading. `source_row` is the row number in the county's export sheet. Only WEB document numbers are kept. License numbers, addresses, submitter names, free text and private individuals' names are left out.
 - `normalize_ca1_county_ag.py` writes `ca1-inserted-rows.csv`, `ca1-operator-names.csv` and `normalize_summary.json`.
 - `line-decisions.json` accounts for every line in the ten exports.
-- `dpr-ai-rates.csv`: CDPR pounds of main active ingredient per unit of product, by registration number. `basis` says whether the rate comes from the same registration in CDPR 2025 or 2024, a related registration suffix, a same-name product, the CDPR 2024 product table, or a unit conversion.
+- `dpr-ai-rates.csv`: CDPR pounds of all active ingredients per unit of product, by registration number. Multi-ingredient rates were scaled from the earlier main-ingredient rate by the PUR 2024 `PROD_CHEM` percents. `basis` says whether the rate comes from the same registration in CDPR 2025 or 2024, a related registration suffix, a same-name product, the CDPR 2024 product table, or a unit conversion. A `+all_ai` suffix marks a scaled rate. Carbon dioxide rates are unchanged.
 - `amount-withheld.csv`: 11 lines kept with a blank `amount` (see Values to review).
 - `site-codes.csv`: CDPR site names used in `project` and for land type.
 - `permit-single-section.csv`: the 78 permit-years whose permit sites for that year fall in exactly one PLSS section.
@@ -88,7 +88,7 @@ filing also had to be in a later year. Loaded lines carry "(filed late, absent f
 
 - `app_id` is `source:YYYY-MM:file-tag:source_row`, so a rerun produces the same ids.
 - `owner` is the permit id `[county][yy][permit]` as in CDPR PUR. Operators who file under a license rather than a permit carry their public business name instead of the license number.
-- `activity` is the CDPR site code. `amount` is pounds of the main active ingredient. 2,541 adjuvant rows have no ingredient and no amount. Acres are kept only when the area was reported in acres. The reported application method is kept; monthly summaries record none.
+- `activity` is the CDPR site code. `amount` is the sum of active-ingredient pounds; the named ingredient is the heaviest one. 2,541 adjuvant rows have no ingredient and no amount. Acres are kept only when the area was reported in acres. The reported application method is kept; monthly summaries record none.
 - Individuals are shown as "Private individual (withheld)". Businesses and agencies keep their names. 1,110 operator names were added where the operator id had none; 4 existing names were left as they were.
 - Notices of intent and permit conditions are not use and are not counted.
 
@@ -155,3 +155,8 @@ lines for 2024 and 6 lines on the 2025 notices.
 
 - Applied to 4,000 CDPR 2025 rows, the rate table gives 121,185.5 lb against 121,185.2 lb in CDPR.
 - 60 inserted rows across all ten exports were checked against the original workbooks.
+
+## Pound rule
+Nine registration numbers in the rate table are absent from the PUR 2024 product file, so those rates stay at the earlier main-ingredient value: 101563-168-AA, 101563-246-AA, 101563-59-AA, 12455-151-ZA, 38167-36-AA-5905, 53883-118-ZA, 53883-90-AA, 8033-109-AA-101563, 8033-96-AA-101563. Overlap matching for this batch used county, operator, month, product and quantity, not pounds, so the pound-rule change does not alter which lines were treated as already in CDPR PUR.
+
+Live totals are being restated. This release was loaded under the earlier largest-ingredient (or main-ingredient) pound rule. The committed rows and summaries were not regenerated. A later rerun of the loader uses the all-ingredient sum; the named ingredient stays the heaviest one.

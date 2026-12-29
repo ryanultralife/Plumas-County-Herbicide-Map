@@ -73,3 +73,6 @@ Aerial), 3 Other**; every event carried exactly one value. The database and the
 derived CSV here now carry those labels, and `build/ingest_plumas_cac_pur.py` reads the
 column on future runs (`cac_method`).
 
+
+## Pound rule
+Live totals are being restated. This release was loaded under the earlier largest-ingredient (or main-ingredient) pound rule. The committed rows and summaries were not regenerated. A later rerun of the loader uses the all-ingredient sum; the named ingredient stays the heaviest one.

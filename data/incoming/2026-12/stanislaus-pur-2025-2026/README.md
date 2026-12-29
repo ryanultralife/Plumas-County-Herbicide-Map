@@ -24,3 +24,6 @@ Steps (same connector path as ../pur2024-statewide):
 The loaded 2025-2026 rows used `lib.comtrs_centroid`. Those map points were not rewritten.
 `normalize_stanislaus.py` now calls `lib.plss_centroid` for Stanislaus (`50` + meridian/township/range/section).
 A rerun would place new output on CDPR centroids; the committed summary and the loaded rows stay as they were.
+
+## Pound rule
+Live totals are being restated. This release was loaded under the earlier largest-ingredient (or main-ingredient) pound rule. The committed rows and summaries were not regenerated. A later rerun of the loader uses the all-ingredient sum; the named ingredient stays the heaviest one.

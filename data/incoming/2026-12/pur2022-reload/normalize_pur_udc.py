@@ -2,7 +2,7 @@
 """Normalize CDPR udc-format PUR files (pur2020.zip - pur2022.zip) for chosen counties.
 
 Same row shape and rules as build/ingest_pur_statewide.py (app_id pur:{year}:{use_no}, one row
-per application keeping the active ingredient with the largest lbs_chm_used, PLSS-section
+per application summing lbs_chm_used and naming the heaviest active ingredient, PLSS-section
 centroid, acres only when unit_treated='A'), with two differences that these archives need:
 
   * product and active-ingredient names come from the archive's product.txt (prodno) and
@@ -18,6 +18,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..',
 sys.path.insert(0, os.path.join(ROOT, 'scraper'))
 sys.path.insert(0, os.path.join(ROOT, 'build'))
 import lib
+import pur_pounds
 from ingest_pur_statewide import COLS, county_maps, fmt_date, to_f
 
 csv.field_size_limit(200000000)
@@ -58,32 +59,36 @@ def main():
                 use_no = (row.get('use_no') or '').strip()
                 if not use_no:
                     continue
-                lbs = to_f(row.get('lbs_chm_used')) or 0.0
                 prev = best.get(use_no)
-                if prev is not None and prev[0] >= lbs:
-                    continue
-                lat, lon, _src = lib.plss_centroid(
-                    cc, row.get('base_ln_mer'), row.get('township'), row.get('tship_dir'),
-                    row.get('range'), row.get('range_dir'), row.get('section'))
-                acres = to_f(row.get('acre_treated')) if (row.get('unit_treated') or '').strip().upper() == 'A' else None
-                owner = (row.get('grower_id') or '').strip() or None
-                pname = prod.get((row.get('prodno') or '').strip(), '')
-                pname = '' if pname.upper() == 'UNKNOWN' else pname
-                land = lib.classify(owner=owner) or 'ag'
-                best[use_no] = (lbs, [
-                    'pur:%d:%s' % (year, use_no), 'pur', region, date_any(row.get('applic_dt')),
-                    year, lat, lon, county, land, owner, pname,
-                    chem.get((row.get('chem_code') or '').strip(), ''),
-                    to_f(row.get('lbs_chm_used')), 'lbs', lib.applic_method(row.get('aer_gnd_ind')),
-                    (row.get('site_code') or '').strip() or None, None, 'completed',
-                    'https://calpip.cdpr.ca.gov/', pulled, acres])
+                if prev is None:
+                    lat, lon, _src = lib.plss_centroid(
+                        cc, row.get('base_ln_mer'), row.get('township'), row.get('tship_dir'),
+                        row.get('range'), row.get('range_dir'), row.get('section'))
+                    acres = to_f(row.get('acre_treated')) if (row.get('unit_treated') or '').strip().upper() == 'A' else None
+                    owner = (row.get('grower_id') or '').strip() or None
+                    pname = prod.get((row.get('prodno') or '').strip(), '')
+                    pname = '' if pname.upper() == 'UNKNOWN' else pname
+                    land = lib.classify(owner=owner) or 'ag'
+                    rec = [
+                        'pur:%d:%s' % (year, use_no), 'pur', region, date_any(row.get('applic_dt')),
+                        year, lat, lon, county, land, owner, pname,
+                        '', None, 'lbs', lib.applic_method(row.get('aer_gnd_ind')),
+                        (row.get('site_code') or '').strip() or None, None, 'completed',
+                        'https://calpip.cdpr.ca.gov/', pulled, acres]
+                    prev = [pur_pounds.ApplicationPounds(), rec]
+                    best[use_no] = prev
+                code = (row.get('chem_code') or '').strip()
+                prev[0].add(code, chem.get(code, ''), row.get('lbs_chm_used'))
+                ai, amount = prev[0].result()
+                prev[1][11] = ai
+                prev[1][12] = amount
     with open(outpath, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f); w.writerow(COLS)
         for _, r in best.values():
-            w.writerow(r)
+            w.writerow(r[1])
     print('year', year, 'AI-rows', scanned, 'applications', len(best),
-          'with lat', sum(1 for _, r in best.values() if r[5] is not None),
-          'with date', sum(1 for _, r in best.values() if r[3]))
+          'with lat', sum(1 for _, r in best.values() if r[1][5] is not None),
+          'with date', sum(1 for _, r in best.values() if r[1][3]))
 
 
 if __name__ == '__main__':

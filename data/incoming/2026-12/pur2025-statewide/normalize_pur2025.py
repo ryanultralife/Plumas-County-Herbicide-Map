@@ -11,15 +11,15 @@ UNIT_TREATED/AREA_TREATED, APPLIC_START_DT/APPLIC_END_DT (M/D/YYYY), COUNTY_CD a
 Row shape follows build/ingest_dpr_pur.py and build/ingest_pur_statewide.py field for field:
   app_id   pur:2025:{USE_NO}            source 'pur'      unit 'lbs'
   owner    GROWER_ID (11-char)          activity SITE_CODE
-  product  PRODUCT_NAME                 active_ingredient CHEMNAME of the AI with the most pounds
-  amount   that AI's LBS_CHM_USED (never summed across AIs)
+  product  PRODUCT_NAME                 active_ingredient CHEMNAME of the heaviest AI
+  amount   sum of LBS_CHM_USED across that application's active ingredients
   method   lib.applic_method(AER_GND_IND)
   date     APPLIC_END_DT, else APPLIC_START_DT, as MM/DD/YYYY
   lat/lon  lib.co_mtrs_centroid of COMTRS (NULL when COMTRS has no section)
   acres    AREA_TREATED only when UNIT_TREATED = 'A'
   land     lib.classify(owner, site_name) or 'ag'
 Rows with no AI (adjuvants, blank CHEM_CODE) keep the product with a blank AI and amount.
-Ties on pounds keep the first AI in file order.
+Identical repeated ingredient lines count once. Ties on the heaviest name keep the first AI.
 
 Counties that already hold 2025 application rows from the county's own export are skipped
 (different id systems, so loading both would double-count): Alameda (pur-cac-alameda),
@@ -38,6 +38,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(HERE))))
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
 sys.path.insert(0, os.path.join(ROOT, "build"))
 import lib
+import pur_pounds
 from ingest_pur_statewide import COLS, county_maps, to_f
 csv.field_size_limit(10**9)
 SRC = os.path.join(ROOT, "data", "raw", "cpra", "dpr_pur_2025_26-1234.csv")
@@ -62,7 +63,7 @@ def parse_comtrs(cm):
 
 def main():
     cmap = county_maps()
-    # pass 1: pick the AI row with the most pounds for each USE_NO
+    # pass 1: sum AI pounds for each USE_NO and remember one source row for the other fields
     best = {}
     meta = collections.Counter()
     with open(SRC, encoding="utf-8", errors="replace", newline="") as f:
@@ -74,12 +75,18 @@ def main():
             u = row[I["USE_NO"]].strip()
             if not u:
                 meta["no_use_no"] += 1; continue
-            lbs = to_f(row[I["LBS_CHM_USED"]]) if row[I["CHEM_CODE"]].strip() else None
-            v = lbs if lbs is not None else -1.0
             cur = best.get(u)
-            if cur is None or v > cur[0]:
-                best[u] = (v, n)
+            if cur is None:
+                best[u] = [pur_pounds.ApplicationPounds(), n]
+                cur = best[u]
+            code = row[I["CHEM_CODE"]].strip()
+            name = row[I["CHEMNAME"]].strip() if "CHEMNAME" in I else ""
+            lbs = to_f(row[I["LBS_CHM_USED"]]) if code else None
+            prev = cur[0].best_lbs
+            if cur[0].add(code, name, lbs) and (prev is None or (lbs or 0) > prev):
+                cur[1] = n
     keep = {n for _, n in best.values()}
+    pounds = {n: best_u[0].result() for best_u in best.values() for n in [best_u[1]]}
     meta["applications"] = len(best)
     del best
     pulled = time.strftime("%Y-%m-%d")
@@ -98,8 +105,8 @@ def main():
             if not hit:
                 meta["unknown_county"] += 1; continue
             county, region = hit
-            has_ai = bool(g("CHEM_CODE")) and bool(g("CHEMNAME"))
-            lbs = to_f(g("LBS_CHM_USED")) if has_ai else None
+            ai, lbs = pounds.get(n, ("", None))
+            has_ai = bool(ai) and lbs is not None
             if county in SKIP:
                 s = skipped[county]; s[0] += 1; s[1] += lbs or 0.0
                 continue
@@ -110,7 +117,7 @@ def main():
             land = lib.classify(owner=owner, site=g("SITE_NAME")) or "ag"
             d = fdate(g("APPLIC_END_DT"), g("APPLIC_START_DT"))
             w.writerow(["pur:2025:" + g("USE_NO"), "pur", region, d, 2025, lat, lon, county, land, owner,
-                        g("PRODUCT_NAME"), g("CHEMNAME") if has_ai else "",
+                        g("PRODUCT_NAME"), ai if has_ai else "",
                         round(lbs, 6) if lbs is not None else None, "lbs",
                         lib.applic_method(g("AER_GND_IND")), sc, None, "completed",
                         "https://calpip.cdpr.ca.gov/", pulled, acres])

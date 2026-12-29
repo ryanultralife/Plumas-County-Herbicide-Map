@@ -11,8 +11,8 @@ Prepared, **not loaded**. Database loads are paused until the IO budget recovers
 ## What the normalizer produces
 `normalize_pur2025.py` -> `data/raw/pur/applications_pur_2025.csv` (git-ignored) + `normalize_summary.json`.
 Same row shape as `build/ingest_dpr_pur.py` / `build/ingest_pur_statewide.py`: `app_id = pur:2025:{USE_NO}`,
-source `pur`, one row per application keeping the active ingredient with the most pounds (amount is that
-AI's pounds, never a sum), adjuvant-only products keep a blank AI and amount, method from `AER_GND_IND`,
+source `pur`, one row per application. Pounds are the sum of every active ingredient; the named
+ingredient is the heaviest one. Adjuvant-only products keep a blank AI and amount, method from `AER_GND_IND`,
 acres from `AREA_TREATED` where the unit is A, lat/lon = CDPR PLSS section centroid from
 `lib.co_mtrs_centroid` (blank when COMTRS has no section). The earlier `normalize_summary.json`
 counts were produced with the meridian approximation and were not regenerated.
@@ -58,3 +58,6 @@ use-report lines are already in this file, so county 2025 lines should not be lo
 4. Operator names for new GROWER_IDs (insert-only), as in `../pur2024-statewide/names_from_rosters_on_file.sql`.
 5. Rebuild `map_agg` with `../pur2024-statewide/map_agg_next_onescan.sql` and swap; refresh `juris_agg`,
    `app_samples`; regenerate `data/operator_coverage.json`; bump `CELLS_KEY` in `index.html` (code change, separate PR).
+
+## Pound rule
+Live totals are being restated. This release was loaded under the earlier largest-ingredient (or main-ingredient) pound rule. The committed rows and summaries were not regenerated. A later rerun of the loader uses the all-ingredient sum; the named ingredient stays the heaviest one.
