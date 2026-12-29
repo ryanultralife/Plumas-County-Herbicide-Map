@@ -1,0 +1,28 @@
+{
+  "inserted": {
+    "source": "cpra-nevada-ag-2026-12-29",
+    "rows": 6,
+    "lbs_ai": 95.895462,
+    "mapped": 0,
+    "unmapped": 6,
+    "adjuvant_no_amount": 0,
+    "by_year": {
+      "2026": 6
+    }
+  },
+  "pending_after_repair": {
+    "source": "cpra-nevada-ag-late-filed",
+    "rows": 27,
+    "lbs_ai": 20.617498,
+    "mapped": 14,
+    "unmapped": 13,
+    "adjuvant_no_amount": 2,
+    "by_year": {
+      "2020": 14,
+      "2022": 9,
+      "2023": 4
+    }
+  },
+  "pending_revisions": 1,
+  "notices_of_intent": 12
+}

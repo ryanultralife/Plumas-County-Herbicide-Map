@@ -28,7 +28,7 @@ Requester mailing address or phone, if a portal asks, is supplied separately: re
 | 18-tx-katy-isd-herbicide.txt | Katy Independent School District (TX), Open Records | tx-katy-isd-herbicide | Unsent Gmail draft r733532284225085038 |
 | 19-tx-houston-isd-herbicide.txt | Houston Independent School District (TX), Public Information Office | tx-houston-isd-herbicide | Unsent Gmail draft r9028034775807361664 |
 | 20-tx-harris-county-engineering-herbicide-portal.txt | Harris County Office of the County Engineer (GovQA) | tx-harris-county-engineering-herbicide | Portal text |
-| 21-id-kootenai-county-weed-control-herbicide.txt | Kootenai County (ID), Board of County Commissioners public records | id-kootenai-county-weed-control-herbicide | Unsent Gmail draft r-8806061788338502780 |
+| 21-id-kootenai-county-weed-control-herbicide.txt | Kootenai County (ID), Board of County Commissioners public records | id-kootenai-county-weed-control-herbicide | FILED 2026-12-29 through JustFOIA, Parks & Waterways, ref KCRR-2026-800 |
 | 22-id-ada-county-weed-pest-mosquito-portal.txt | Ada County Weed, Pest and Mosquito (ID) | id-ada-county-weed-pest-mosquito-herbicide | Portal text |
 | 23-id-bonneville-county-noxious-weeds-portal.txt | Bonneville County Noxious Weeds (ID) | id-bonneville-county-noxious-weeds-herbicide | Portal text |
 | 24-id-moscow-city-herbicide-portal.txt | City of Moscow (ID) | id-moscow-city-herbicide | Portal text |
