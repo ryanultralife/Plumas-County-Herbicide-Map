@@ -68,6 +68,18 @@ class ChemClassTest(unittest.TestCase):
         self.assertEqual(public_label("SIERRA PACIFIC INDUSTRIES-STIRLING DIST."), "Sierra Pacific Industries")
         self.assertEqual(public_label("COLLINS PINE COMPANY |"), "Collins Pine Company")
         self.assertEqual(public_label("PACIFIC FOREST TRUST"), "PACIFIC FOREST TRUST")
+        self.assertEqual(public_label("HEARST FORESTS, LLC"), "HEARST FORESTS, LLC")
+        self.assertEqual(
+            public_label("OAK RIDGE LLC, JANE DOE, JOHN DOE"),
+            "OAK RIDGE LLC; Private landowners",
+        )
+        self.assertEqual(
+            public_label("DOE LAND TRUST, JANE DOE"),
+            "Private landowners",
+        )
+        self.assertEqual(public_label("BIG SUR LAND TRUST"), "BIG SUR LAND TRUST")
+        self.assertEqual(public_label("DOE FAMILY TIMBER LLC"), "Private landowners")
+        self.assertEqual(public_label("DOE FAMILY LP"), "Private landowners")
         self.assertEqual(public_label(""), "Unknown")
 
     def test_outlier_rule_holds_extreme_timber_rate(self):
