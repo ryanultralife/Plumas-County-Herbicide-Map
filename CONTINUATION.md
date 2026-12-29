@@ -270,8 +270,10 @@ Northern-Sierra-only because CDPR has not published `pur2024.zip` yet (it 404s -
   not application records. Do not go looking there.
 - **Loader:** `build/ingest_pur_statewide.py <year> [--load]`. Takes a whole year for all 58 counties.
   One row per application. Pounds are the sum of every active ingredient (`lbs_chm_used`); the
-  named ingredient is the heaviest one, which also sets the chemical class. Adjuvant-only rows
-  stay blank. Matching `build/ingest_dpr_pur.py`. Inserts `ON CONFLICT (app_id) DO NOTHING`.
+  named ingredient is the heaviest one, which also sets the chemical class. A known ingredient
+  with no weight keeps its name and leaves the amount blank. Adjuvant-only rows stay blank.
+  Matching `build/ingest_dpr_pur.py`. Inserts `ON CONFLICT (app_id) DO NOTHING`.
+  Plumas county PUR keeps one row per document and section and sums only that row's product.
   Live database pound totals still reflect the earlier largest-ingredient rule until a separate
   production restatement updates them.
 - **The dedup trap:** the Northern Sierra already held 2023 from the CPRA extract, and both sources

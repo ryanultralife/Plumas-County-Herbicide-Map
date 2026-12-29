@@ -157,6 +157,6 @@ lines for 2024 and 6 lines on the 2025 notices.
 - 60 inserted rows across all ten exports were checked against the original workbooks.
 
 ## Pound rule
-Nine registration numbers in the rate table are absent from the PUR 2024 product file, so those rates stay at the earlier main-ingredient value: 101563-168-AA, 101563-246-AA, 101563-59-AA, 12455-151-ZA, 38167-36-AA-5905, 53883-118-ZA, 53883-90-AA, 8033-109-AA-101563, 8033-96-AA-101563. Overlap matching for this batch used county, operator, month, product and quantity, not pounds, so the pound-rule change does not alter which lines were treated as already in CDPR PUR.
+Transport GHP `8033-96-AA-101563` and Transport Mikron `8033-109-AA-101563` scale through a same-product alias (about 1.83x). Four registration numbers remain unmatched and stay at the earlier main-ingredient value: 12455-151-ZA, 38167-36-AA-5905, 53883-118-ZA, 53883-90-AA. Multi-ingredient factors use 2024 `PROD_CHEM` percents. 2025 observed shares are not in the repo, so HOMEPLATE stays on the 2024 factor (about 1.82x) rather than the 2025 observed share (about 1.77x). Overlap matching for this batch used county, operator, month, product and quantity, not pounds, so the pound-rule change does not alter which lines were treated as already in CDPR PUR.
 
 Live totals are being restated. This release was loaded under the earlier largest-ingredient (or main-ingredient) pound rule. The committed rows and summaries were not regenerated. A later rerun of the loader uses the all-ingredient sum; the named ingredient stays the heaviest one.

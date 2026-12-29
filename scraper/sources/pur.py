@@ -16,6 +16,7 @@ import sys, os, io, csv, zipfile, glob, time
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import lib
 import pur_pounds
+
 try:
     import requests
 except ImportError:
@@ -110,13 +111,13 @@ def collapse_applications(ai_rows):
         acc, row = groups[use_no]
         ai, amount = acc.result()
         rec = dict(row)
-        if amount is None:
+        if not ai:
             rec["chem_code"] = ""
             rec["chemname"] = ""
             rec["lbs_chm_used"] = ""
         else:
             rec["chemname"] = ai or names.get(use_no) or rec.get("chemname") or ""
-            rec["lbs_chm_used"] = amount
+            rec["lbs_chm_used"] = "" if amount is None else amount
         out.append(rec)
     return out
 
@@ -159,11 +160,14 @@ def pull(region_key, region):
             land = lib.classify(owner=owner, site=site) or "ag"
             code = _chem_code(row)
             lbs = _ai_lbs(row)
-            if code is None or code <= 0 or lbs is None:
-                ai, amount = "", None
-            else:
-                ai = (row.get("chemname") or "").strip() or chem.get(str(chemcd), chemcd)
-                amount = lbs
+            ai = (row.get("chemname") or "").strip()
+            if not ai and code not in (None, 0) and chemcd:
+                ai = chem.get(str(chemcd), chemcd) or ""
+            if pur_pounds.is_inert_name(ai):
+                ai = ""
+            amount = lbs if ai and lbs is not None else None
+            if not ai:
+                amount = None
             rows.append({
                 "app_id": f"pur:{year}:{_col(row,'use_no','record_id')}",
                 "source": "pur", "region": region_key,

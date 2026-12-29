@@ -111,6 +111,8 @@ def transform():
                 best[key] = cur
             code = row[chem_i] if chem_i is not None and len(row) > chem_i else ""
             name = row[I["CHEMNAME"]]
+            if pur_pounds.is_inert_name(name):
+                continue
             if not str(code).strip() and (name or "").strip():
                 code = name  # name is stable identity when the extract omits CHEM_CODE
             cur[0].add(code, name, row[I["LBS_CHM_USED"]])

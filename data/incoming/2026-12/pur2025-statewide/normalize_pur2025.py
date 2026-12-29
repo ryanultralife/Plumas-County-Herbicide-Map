@@ -83,10 +83,12 @@ def main():
             name = row[I["CHEMNAME"]].strip() if "CHEMNAME" in I else ""
             lbs = to_f(row[I["LBS_CHM_USED"]]) if code else None
             prev = cur[0].best_lbs
-            if cur[0].add(code, name, lbs) and (prev is None or (lbs or 0) > prev):
+            if cur[0].add(code, name, lbs) and lbs is not None and (prev is None or lbs > prev):
                 cur[1] = n
+            elif not code and name and not cur[0].known:
+                cur[0].add(name, name, None)
     keep = {n for _, n in best.values()}
-    pounds = {n: best_u[0].result() for best_u in best.values() for n in [best_u[1]]}
+    pounds = {best_u[1]: best_u[0].result() for best_u in best.values()}
     meta["applications"] = len(best)
     del best
     pulled = time.strftime("%Y-%m-%d")
@@ -106,7 +108,7 @@ def main():
                 meta["unknown_county"] += 1; continue
             county, region = hit
             ai, lbs = pounds.get(n, ("", None))
-            has_ai = bool(ai) and lbs is not None
+            has_ai = bool(ai)
             if county in SKIP:
                 s = skipped[county]; s[0] += 1; s[1] += lbs or 0.0
                 continue

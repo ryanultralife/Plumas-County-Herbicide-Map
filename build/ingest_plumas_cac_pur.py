@@ -11,7 +11,9 @@ source='pur-cac-plumas' and app_id 'purcac:{document}:{comtrs}' so the whole
 batch is identifiable and reversible.
 
 Grain matches public.applications (one row per application event = one location +
-the sum of that event's active-ingredient pounds; the named ingredient is the heaviest one):
+its primary product). The amount is the sum of that product's active-ingredient
+pounds, not the sum of every product on the event. The named ingredient is the
+heaviest ingredient of that product:
   app_id            = purcac:{Document#}:{COMTRS}
   owner             = 32{yy}{permit7}      (synthetic GROWER_ID; name upserted)
   product           = primary line's Product Name
@@ -206,7 +208,10 @@ def transform():
             ln['_ai'] = chemname(ln['reg_no'])
         herb = [ln for ln in lines if ln['_ai']]
         rep = max(herb, key=lambda x: x['_lbs']) if herb else max(lines, key=lambda x: (x['_lbs'], x['qty'] or 0))
-        event_lbs = round(sum(ln['_lbs'] for ln in herb), 4) if herb else None
+        # Keep the historical event grain: one row, the primary product only.
+        # Sum that product's ingredients through the all-AI rate. Do not add
+        # the other products on the same document and section.
+        event_lbs = rep['_lbs'] if rep['_lbs'] else None
         cent = CENT.get(comtrs)
         if not cent:
             miss_cent.add(comtrs)
