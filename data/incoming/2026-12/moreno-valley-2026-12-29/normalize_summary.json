@@ -1,0 +1,43 @@
+{
+  "rows": 79,
+  "lbs_ai": 2145.000715,
+  "sources": {
+    "cpra-moreno-valley-parks": {
+      "rows": 30,
+      "lbs_ai": 770.543031,
+      "reported_applications": 301,
+      "counts": {
+        "lines": 52,
+        "in_pur:permit_month_reg_qty": 22,
+        "inserted": 30
+      }
+    },
+    "cpra-moreno-valley-greentech": {
+      "rows": 49,
+      "lbs_ai": 1374.457684,
+      "reported_applications": 561,
+      "counts": {
+        "lines": 190,
+        "in_pur:contractor_month_reg_qty": 141,
+        "inserted": 49,
+        "amount_withheld": 1
+      }
+    }
+  },
+  "mariposa_reference_only": {
+    "lines": 132,
+    "lbs_ai_by_year": {
+      "2023": 195.974007,
+      "2024": 361.341452,
+      "2025": 428.737084,
+      "2026": 345.50812
+    },
+    "match_basis": {
+      "contractor_month_reg_qty": 3,
+      "contractor_month_reg_within_monthly_total": 70,
+      "dpr_loose_match_unlinked": 4,
+      "unlinked_2026_pur_not_available": 33,
+      "unlinked_pre2026_unresolved": 22
+    }
+  }
+}

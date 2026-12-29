@@ -93,3 +93,14 @@ Source: City of Ukiah records release PRA #26-261, Resolution 2023-19 updating t
 
 - For diseased or infested plants that put trees at risk, action may include removal and destruction of affected materials, pesticide treatments or alternative cultural practices (p. 5).
 - "The use of pesticides is discouraged" (p. 6). Both sections refer to the City's integrated pest management policy.
+
+## City of Moreno Valley, California: landscape maintenance contract pesticide specifications (2022-2025)
+
+Source: City of Moreno Valley records release PRA1221-162, Exhibit A of landscape maintenance agreements 2022-75 (Greentech Landscape, Inc.), 2023-73 and 2025-152 (Mariposa Landscapes, Inc.). SprayMap records request `ca-city-of-moreno-valley-herbicide`. Checked from text recognized on the scanned pages.
+
+- The City and the Moreno Valley Community Services District encourage the use of effective alternative pest control measures (Section 13).
+- Applications must be made by or under a licensed applicator, on written recommendations from a licensed pest control adviser, after the City approves the contractor's list of proposed pesticides. Written notice is due five working days before any application (Section 13).
+- All shrub bed areas are to be treated with a pre-emergent herbicide at the maximum label rate, and chemical control is required on Bermuda grass, kikuyu grass, nutsedge, field bindweed and spurge (Section 13).
+- In the channel mitigation area, weeds are removed by hand, including the root, or controlled with herbicide determined by a pest control adviser. Only pesticides approved for stream courses may be used there.
+- Vertebrate pests may be controlled by chemical or mechanical methods.
+- Agreements 2023-73 and 2025-152 add that the City prefers the least toxic effective material, such as products with the CAUTION signal word, and may require the contractor to end the use of synthetic pesticides such as glyphosate in favor of naturally derived materials or methods as additional work (Section 20.E). Agreement 2025-152 prices that alternative at $250,181.04 a year against $190,823.64 for base work.

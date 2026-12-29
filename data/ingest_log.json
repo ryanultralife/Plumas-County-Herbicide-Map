@@ -11,6 +11,17 @@
     {
       "date": "2026-12-29",
       "counties": [
+        "Riverside"
+      ],
+      "kind": "applications",
+      "source": "City of Moreno Valley Parks and contractor pesticide use reports (PRA1221-162)",
+      "summary": "79 2026 use rows with 2,145.00 lb of active ingredient, loaded as cpra-moreno-valley-parks and cpra-moreno-valley-greentech. All are unmapped countywide rows, so the map totals are unchanged. 163 lines already recorded were skipped.",
+      "rows": 79,
+      "request_id": "ca-city-of-moreno-valley-herbicide"
+    },
+    {
+      "date": "2026-12-29",
+      "counties": [
         "Shasta"
       ],
       "kind": "applications",
