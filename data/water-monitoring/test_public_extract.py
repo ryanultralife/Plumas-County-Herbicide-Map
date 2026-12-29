@@ -164,6 +164,37 @@ class PublicExtractTests(unittest.TestCase):
         self.assertGreater(summary["left_off"].get("non_pesticide_analyte_on_map", 0), 66)
         self.assertEqual(summary["negative_values_excluded"], 1)
         self.assertFalse((OUT / "summary.json").exists())
+        preview = json.loads((OUT / "preview.json").read_text(encoding="utf-8"))
+        self.assertEqual(preview["label"], "Water test results, not spraying")
+        self.assertEqual(preview["record_type"], "water_pesticide_sample_preview_not_applications")
+
+    def test_preview_matches_public_extract_and_omits_sample_rows(self):
+        preview = json.loads((OUT / "preview.json").read_text(encoding="utf-8"))
+        self.assertEqual(preview["label"], "Water test results, not spraying")
+        self.assertEqual(set(preview["states"]), set(self.files))
+        for state, data in self.files.items():
+            info = preview["states"][state]
+            features = data["features"]
+            self.assertEqual(info["sites"], len(features))
+            self.assertEqual(info["results"], sum(f["properties"]["n"] for f in features))
+            self.assertEqual(len(info["points"]), len(features))
+            expected = []
+            lats = []
+            lons = []
+            for feature in features:
+                lon, lat = feature["geometry"]["coordinates"][:2]
+                expected.append([
+                    round(float(lon), 5),
+                    round(float(lat), 5),
+                    1 if int(feature["properties"].get("n_detected") or 0) > 0 else 0,
+                ])
+                lats.append(round(float(lat), 5))
+                lons.append(round(float(lon), 5))
+            self.assertEqual(sorted(info["points"]), sorted(expected))
+            self.assertEqual(info["bounds"], [min(lats), max(lats), min(lons), max(lons)])
+            blob = json.dumps(info)
+            self.assertNotIn("n_detected", blob)
+            self.assertNotIn("station_id", blob)
 
     def test_followup_rows_are_scrubbed_and_keyed(self):
         rows = [r for r in self.rows if r.get("followup")]

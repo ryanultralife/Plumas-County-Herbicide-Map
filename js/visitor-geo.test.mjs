@@ -81,6 +81,8 @@ test('only a county, region, place, coordinate, or embed link blocks auto-center
   assert.equal(Geo.explicitMapLink({ view: { lat: 40.05, lng: -120.95, z: 12 } }), true);
   assert.equal(Geo.explicitMapLink({ embed: true }), true);
   assert.equal(Geo.explicitMapLink({ layer: 'water-tests' }), true);
+  assert.equal(Geo.explicitMapLink({ layer: 'planned-use' }), true);
+  assert.equal(Geo.explicitMapLink({ layer: 'caltrans' }), true);
   assert.equal(Geo.explicitMapLink({ layer: 'ceden' }), false);
   assert.equal(Geo.explicitMapLink({ tab: 'map' }), false);
   assert.equal(Geo.explicitMapLink({ view: { lat: 'nope', lng: 1 } }), false);

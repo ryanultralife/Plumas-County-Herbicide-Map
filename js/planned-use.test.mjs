@@ -118,4 +118,6 @@ test('map wires a toggleable planned-use layer that survives a missing file and 
   assert.match(html, /Planned use/);
   assert.match(html, /var CELLS_KEY=/);
   assert.doesNotMatch(html, /planned_use[\s\S]{0,200}map_agg/);
+  assert.match(html, /layer==='planned-use'/);
+  assert.match(html, /fitPlannedUse/);
 });
