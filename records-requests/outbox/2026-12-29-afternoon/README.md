@@ -2,6 +2,8 @@
 
 Prepared, not sent and not submitted. Nothing in this folder has been sent or filed. Gmail drafts are unsent and labeled Records Requests.
 
+Update 2026-12-29: individual entries below now show requests filed, held or not to be filed. Follow each entry's current status; the introductory description reflects when this folder was prepared.
+
 Each request is broad: herbicide and pesticide application records for roads, parks, water facilities, public golf courses and other public property, January 1, 2020 to the present, plus daily or per-application records, the underlying export, plans, contracts and contractor logs, maps, and one item for existing pesticide and herbicide water-testing results (wording guidance addition 9). Where the request goes to a clerk or records office, it asks that office to forward it to the department that does the work.
 
 Requester details are included in an emailed request only when the agency asks for them, and only the details it asks for. If the agency asks for name, mailing address and contact info, the phone is left out because the email address covers contact info. Otherwise the draft is signed only SprayMap California. Requester mailing address or phone, if asked: requester details given.
@@ -71,14 +73,14 @@ These are prepared, not submitted. They are partner-area gaps held in the Decemb
 
 | File | Agency | Tracker row | Where it is |
 |---|---|---|---|
-| 49-ma-framingham-city-portal.txt | City of Framingham (MA), Records Access Officer | ma-framingham-city-herbicide | Portal or form text prepared, not submitted |
-| 50-co-gypsum-town-portal.txt | Town of Gypsum (CO), Town Clerk, Official Custodian of Records | co-gypsum-town-herbicide | Portal or form text prepared, not submitted |
-| 51-oh-cuyahoga-county-public-works-portal.txt | Cuyahoga County (OH), Public Works Department | oh-cuyahoga-county-public-works-herbicide | Portal or form text prepared, not submitted |
-| 52-oh-summit-county-portal.txt | Summit County (OH), Executive Office public records request | oh-summit-county-herbicide | Portal or form text prepared, not submitted |
-| 53-oh-twinsburg-city-portal.txt | City of Twinsburg (OH), Clerk of Council | oh-twinsburg-city-herbicide | Portal or form text prepared, not submitted |
-| 54-vt-essex-town-portal.txt | Town of Essex (VT), public records portal | vt-essex-town-herbicide | Portal or form text prepared, not submitted |
+| 49-ma-framingham-city-portal.txt | City of Framingham (MA), Records Access Officer | ma-framingham-city-herbicide | HOLD - not submitted. Mandatory registration with a password; needs login. Do not retry without review. Previous entry: Portal or form text prepared, not submitted |
+| 50-co-gypsum-town-portal.txt | Town of Gypsum (CO), Town Clerk, Official Custodian of Records | co-gypsum-town-herbicide | FILED 2026-12-29 through the portal; confirmation shown, no reference number displayed. Do not file again. Previous entry: Portal or form text prepared, not submitted |
+| 51-oh-cuyahoga-county-public-works-portal.txt | Cuyahoga County (OH), Public Works Department | oh-cuyahoga-county-public-works-herbicide | FILED 2026-12-29 through the portal; reference 597554. Do not file again. Previous entry: Portal or form text prepared, not submitted |
+| 52-oh-summit-county-portal.txt | Summit County (OH), Executive Office public records request | oh-summit-county-herbicide | FILED 2026-12-29 through the portal; confirmation shown, no reference number displayed. Do not file again. Previous entry: Portal or form text prepared, not submitted |
+| 53-oh-twinsburg-city-portal.txt | City of Twinsburg (OH), Clerk of Council | oh-twinsburg-city-herbicide | FILED 2026-12-29 through the portal; reference 26-434. Do not file again. Previous entry: Portal or form text prepared, not submitted |
+| 54-vt-essex-town-portal.txt | Town of Essex (VT), public records portal | vt-essex-town-herbicide | FILED 2026-12-29 through the portal; reference 26-846. Do not file again. Previous entry: Portal or form text prepared, not submitted |
 | 55-or-benton-county-form.txt | Benton County (OR), County Counsel public records requests | or-benton-county-herbicide | SUPERSEDED. Replaced by the unsent Gmail draft in records-requests/outbox/2026-12-29-afternoon-2/01-or-benton-county-email.txt |
-| 56-mi-allegan-county-road-commission-form.txt | Allegan County Road Commission (MI) | mi-allegan-county-road-commission-herbicide | Portal or form text prepared, not submitted |
+| 56-mi-allegan-county-road-commission-form.txt | Allegan County Road Commission (MI) | mi-allegan-county-road-commission-herbicide | FILED 2026-12-29 through the portal; confirmation shown, no reference number displayed. Request attached as a text file. Do not file again. Previous entry: Portal or form text prepared, not submitted |
 
 Portal and form texts: 8. Benton County, OR uses a required PDF form with no signature line. The county information page says a 100% deposit may be required for long-term requests; the request asks for a fee estimate first and does not agree to pay fees in advance. Allegan County Road Commission, MI uses an online service request form that requires a file upload, so the request body is meant to be attached.
 

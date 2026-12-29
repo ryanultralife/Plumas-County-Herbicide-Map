@@ -19,7 +19,7 @@ Requester mailing address or phone, if a portal asks, is supplied separately: re
 | 09-mn-austin-utilities-herbicide.txt | Austin Utilities (MN) | mn-austin-utilities-herbicide | Unsent Gmail draft r-6248190463422712532 |
 | 10-mn-fillmore-county-herbicide.txt | Fillmore County (MN), Highway Department | mn-fillmore-county-herbicide | Unsent Gmail draft r-978879275221793220 |
 | 11-mn-olmsted-county-herbicide.txt | Olmsted County (MN), Data Practices Compliance Official | mn-olmsted-county-herbicide | Unsent Gmail draft r-3249282936826923896 |
-| 12-mn-mpca-herbicide-records-form-text.txt | Minnesota Pollution Control Agency (MPCA), Information Requests | mn-mpca-herbicide-records | Agency form text |
+| 12-mn-mpca-herbicide-records-form-text.txt | Minnesota Pollution Control Agency (MPCA), Information Requests | mn-mpca-herbicide-records | Agency form text. HOLD - fee_deferred; not submitted. A required checkbox agrees to pay all costs within 30 days. No payment agreed. Do not retry without review. Earlier copy remains superseded. |
 | 13-mn-rochester-city-herbicide-portal.txt | City of Rochester (MN), City Clerk (Responsible Authority) | rochester-mn-city-herbicide | Portal text |
 | 14-tx-usace-galveston-district-aquatic-herbicide.txt | U.S. Army Corps of Engineers, Galveston District (CESWG), FOIA Office | tx-usace-galveston-district-aquatic-herbicide | Unsent Gmail draft r-1552091479852107265 |
 | 15-tx-harris-county-precinct-4-herbicide.txt | Harris County Commissioner Precinct 4 (TX), Public Information Act Officer | tx-harris-county-precinct-4-herbicide | Unsent Gmail draft r3055097014691841900 |
