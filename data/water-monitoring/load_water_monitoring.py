@@ -5,7 +5,7 @@ Monitoring results, not applications. This loader does not write public.applicat
 staging.sierra_valley_gmd_water_quality, map aggregates, or spray totals.
 
 It reads result files already in the repository and writes SQL insert batches under
-an output directory (default /var/tmp/monitoring/sql). It does not download data.
+the output directory given by --out. It does not download data.
 Loads are idempotent: result_key is dataset + source path + source line, and inserts
 use ON CONFLICT DO NOTHING.
 """
@@ -696,7 +696,7 @@ def insert_sql(rows: list[dict]) -> str:
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", default="/var/tmp/monitoring/sql")
+    parser.add_argument("--out", required=True, help="directory for the generated SQL batches")
     parser.add_argument("--batch", type=int, default=400)
     args = parser.parse_args()
     outdir = Path(args.out)
