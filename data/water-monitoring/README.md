@@ -33,7 +33,7 @@ Each row key is dataset, source path, and source line. Reloading uses `ON CONFLI
 | scwa_glyphosate_monitoring | 20 | 12 field samples, 4 blanks, 4 duplicates. The SCWA application hold is unchanged |
 | plumas_sdwis_pesticides | 319 | Pesticide and fumigant analytes only, from the Plumas SDWIS extract |
 
-Total: 50,988 rows.
+Total: 50,988 rows in these first datasets. The follow-up sets below add 149,345 rows.
 
 ## Sample results, QC, surrogates, and non-pesticide analytes
 
@@ -86,11 +86,52 @@ No EDT result rows were loaded into this table. `data/water/placer.json` is a co
 - NDEP water monitoring: one summary sentence, no numeric result.
 - DPR GWPP well-kit analyte list: analytes, not results.
 - County EDT files under `data/water/*.json`, `ceden_plumas.json`, `tahoe_pesticide_monitoring.json`, and `water_monitoring.json`: summaries, not result rows.
-- Minnesota Cedar River, Houston Buffalo Bayou, Iowa Cedar/Shellrock, Kansas WQP, and the Tennessee/Alabama/Santa Monica WQP files: catalogues or summaries only.
-- Central Coast CEDEN: no result rows in the repository.
-- MN MDA pesticide monitoring: no result rows in the repository.
-- Alabama ACT: no monitoring result rows in the repository.
 - PCWA canal herbicide tables: application records, not monitoring.
+
+## Follow-up monitoring sets
+
+`followup_monitoring_results.csv.gz` holds 149,345 privacy-scrubbed pesticide sample results from nine more sets. `normalize_followup_monitoring.py` downloads and normalizes them, `followup_sources.json` lists the analyte rules, Iowa site ids and neutral site names, and `followup_monitoring_stats.json` has the counts for each set. `build_public_extract.py` reads the gzip file to regenerate the map layer.
+
+| Dataset | Scope | Window | Full available size | Rows kept |
+|---|---|---|---|---:|
+| ca_central_coast_ceden | Pesticide analytes at CEDEN stations inside Regional Board 3, plus Region 3 station codes 302-317 | 2020-01-01 onward | 58,631 rows, 2001-2026 | 6,027 |
+| mn_mda_pesticide_wqp | Minnesota Department of Agriculture pesticide monitoring in southern HUC4 basins 0704, 0708 and 0710 | 2025 season | 1,923,128 rows at 1,349 sites statewide; 131,382 in 2025 | 26,763 |
+| mn_cedar_river_wqp | MDA, MPCA and USGS in Upper Cedar HUC 07080201 in Minnesota, plus one Dodge County MDA site on the Zumbro River | All years | 26,812 rows | 24,914 |
+| tx_houston_buffalo_bayou_wqp | TCEQ and USGS stations inside the HCFCD Buffalo Bayou, Addicks and Barker watersheds, plus TCEQMAIN-11292 | All years | 29,097 rows in the search box plus 99 WQX3 rows | 7,273 |
+| ia_cedar_shellrock_wqp | 73 WQP sites matched to the Cedar and Shell Rock River catalogue | 2010-01-01 onward | 76,681 rows plus 2,194 WQX3 rows | 16,640 |
+| al_act_basin_wqp | Alabama-Coosa-Tallapoosa basin (HUC 0315) in Alabama | 2018-01-01 onward | 80,872 rows plus 328 WQX3 rows | 13,105 |
+| ks_statewide_wqp | Statewide Kansas | 2020-01-01 onward | 1,117,230 rows at 3,015 sites plus 12,294 WQX3 rows | 32,227 |
+| tn_al_tennessee_basin_wqp | Tennessee River basin HUC 0601-0603 in Tennessee and Alabama | 2018-01-01 onward | 160,306 rows at 916 sites plus 2,443 WQX3 rows | 17,158 |
+| ca_santa_monica_bay_wqp | Santa Monica Bay box, lat 33.65-34.15, lon -118.98 to -118.30 | All years | 6,257 rows | 5,238 |
+
+USGS results after 2024-03-11 come from the WQP WQX3 profile. QC, surrogates, non-pesticide analytes and unreported results are dropped before these counts. 2,997 Iowa rows already loaded and 2,631 MDA rows shared with the Cedar River set were removed. The legacy 21IOWA copies were dropped.
+
+Each `result_key` is the dataset, a hash of the source result identity, and an occurrence number.
+
+### Corrections
+
+- Units: 1,350 detections had no result unit. Each takes the limit unit from the same row.
+- Estimated values: `estimated_detect` is used only when the value is below the limit on the same row. 1,781 values the source marked estimated at or above that limit, or with no limit, are stored as `detect` with `source_estimated` in `qa_note` and shown as "detected, estimated value".
+- 93 negative CEDEN values in the Santa Monica Bay set are CEDEN non-detect placeholders. They are stored as `non_detect` with `ND`.
+- 178 CEDEN matrix-spike rows and 6 CEDEN replicate rows were removed as QC.
+- Media: 761 USGS rows coded Water with a Bed Sediment fraction are sediment. Rainwater, well water and spring water are labeled as such.
+
+### Held off the map
+
+These rows stay in the file with `hold=` in `qa_note` and are not shown.
+
+| Reason | Rows |
+|---|---:|
+| Suspected miscoded non-detects (Prairie Band Potawatomi Nation 1,277, Missouri DNR 9) | 1,286 |
+| Wastewater influent or effluent (454) and septic-system samples (4) | 458 |
+| TCEQ rows with medium "Other" and no source detail | 97 |
+| Leachate and elutriation extracts | 14 |
+| KDHE detection reported in mg/L, likely a unit mix-up | 1 |
+| Implausible ADEM azinphos-methyl value | 1 |
+
+### Privacy
+
+Private wells and wells of unknown use (181 wells) are rounded to 2 decimal degrees, named "Groundwater well", and given opaque station and sample ids. Known monitoring wells in the Minnesota County Well Index keep their coordinates and are labeled by number. Site names that could identify a person were replaced with neutral labels. Free-text descriptions and comments are not stored.
 
 ## Load
 
@@ -117,3 +158,11 @@ Documents: `2021_AquaticPesticideMonitoringResults.pdf`, `2022_AquaticPesticideM
 Records: 84 rows with sample dates from 2021-05-10 through 2025-09-04. Columns `Sample #`, `Date`, `Water Body`, `Location`, `Latitude`, and `Longitude`. 82 rows are Sailors Ravine or Sailor's Ravine. 2 rows are labeled Squirrel Creek, sample ids `10472-052324-P` and `10472-052725-P`. Those rows have `Latitude` `54°56'45"` and `Longitude` `121°10'00"`. The 2020 report gives Sailors Ravine `Latitude` `38°56'13"` and `Longitude` `121°10'27"`. The 54° value is printed in the source PDFs. It is not a parsing error.
 
 Question: What is the correct latitude for these 84 rows?
+
+Tracker id: `ks-kdhe-herbicide-records`. 240 KDHE rows on the Water Quality Portal (organization 21KAN001_WQX) since 2020 report pesticide results in mg/L with the same magnitudes as the ug/L rows. Is the unit ug/L?
+
+Tracker id: `al-adem-pesticide-monitoring-permits`. ADEM station 21AWIC-1140 reports azinphos-methyl at 27.185 ug/L on 2023-07-18. Is that value and unit correct?
+
+Tracker id: `tx-tceq-herbicide-records`. 97 TCEQ rows in the Houston Ship Channel area have medium "Other". What medium was sampled?
+
+Tracker id: `central-coast-rwqcb-pesticide-monitoring`. Four CEDEN samples with lab ids ending in -MS1 are flagged as ordinary samples but look like matrix spikes. Should they be marked QC?

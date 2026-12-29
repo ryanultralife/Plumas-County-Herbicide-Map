@@ -1,26 +1,10 @@
-/* Lightweight interactive state map for pages that previously showed a static
-   image. Reusable: pass the state code, map element id, and default view.
-   Water test results use the same toggle, default-on state, and popup as the
-   California map. Query ?layer=water-tests opens the map with that layer on. */
+/* Water test results section on state pages. The static spray map stays the
+   main map. The water-test map loads only when its section is near view or
+   its toggle is turned on. Query ?layer=water-tests scrolls to the section
+   and turns the layer on. */
 (function (root) {
-  var STATES = {};
-  var statesReady = null;
-
-  function loadStates() {
-    if (statesReady) return statesReady;
-    statesReady = fetch('/data/water_tests/states.json', { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error('states'); return r.json(); })
-      .then(function (data) {
-        Object.keys(data || {}).forEach(function (code) {
-          var info = data[code] || {};
-          var view = info.map || {};
-          STATES[code] = { lat: view.lat, lon: view.lon, z: view.z, name: info.name || code, bounds: info.bounds };
-        });
-        return STATES;
-      })
-      .catch(function () { return STATES; });
-    return statesReady;
-  }
+  var FAIL_TEXT = 'Water test results could not be loaded. Please try again later.';
+  var libsReady = null;
 
   function parseQuery(search) {
     var q = {};
@@ -33,54 +17,171 @@
       try { val = decodeURIComponent(val.replace(/\+/g, ' ')); } catch (e) {}
       if (key && q[key] == null) q[key] = val;
     });
-    var layer = String(q.layer || 'water-tests').trim().toLowerCase();
-    if (layer !== 'water-tests' && layer !== 'none') layer = 'water-tests';
-    return { layer: layer, embed: q.embed === '1' };
+    var asked = String(q.layer || '').trim().toLowerCase();
+    return {
+      layer: asked === 'none' ? 'none' : 'water-tests',
+      jump: asked === 'water-tests',
+      embed: q.embed === '1'
+    };
+  }
+
+  function siteBounds(features) {
+    var s = Infinity, w = Infinity, n = -Infinity, e = -Infinity;
+    (features || []).forEach(function (f) {
+      var c = f && f.geometry && f.geometry.coordinates;
+      if (!c || c.length < 2) return;
+      var lon = +c[0], lat = +c[1];
+      if (!isFinite(lat) || !isFinite(lon)) return;
+      if (lat < s) s = lat;
+      if (lat > n) n = lat;
+      if (lon < w) w = lon;
+      if (lon > e) e = lon;
+    });
+    return s === Infinity ? null : [[s, w], [n, e]];
+  }
+
+  function addScript(src) {
+    return new Promise(function (resolve, reject) {
+      var tag = document.createElement('script');
+      tag.src = src;
+      tag.onload = function () { resolve(); };
+      tag.onerror = function () { reject(new Error(src)); };
+      document.head.appendChild(tag);
+    });
+  }
+
+  function loadLibs() {
+    if (root.L && root.WaterTests) return Promise.resolve();
+    if (libsReady) return libsReady;
+    var css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = '/vendor/leaflet/leaflet.css';
+    document.head.appendChild(css);
+    libsReady = Promise.all([
+      root.L ? null : addScript('/vendor/leaflet/leaflet.js'),
+      root.WaterTests ? null : addScript('/js/water-tests.js')
+    ]).catch(function (err) { libsReady = null; throw err; });
+    return libsReady;
   }
 
   function start(opts) {
-    var L = root.L;
-    var WaterTests = root.WaterTests;
-    if (!L || !opts || !opts.mapId) return null;
-    var query = parseQuery(root.location && root.location.search);
+    if (!opts || !opts.mapId) return null;
     var el = document.getElementById(opts.mapId);
-    if (!el) return null;
-    var live = document.querySelector('.map-live');
-    var still = document.querySelector('figure.map-static');
-    if (live) live.style.display = 'block';
-    if (still) still.style.display = 'none';
+    var section = document.getElementById(opts.sectionId || 'water-tests');
+    if (!el || !section) return null;
+    var toggle = section.querySelector('.wt-toggle input');
+    var frame = section.querySelector('.wt-frame');
+    var status = section.querySelector('.wt-status');
+    var legend = section.querySelector('.wt-legend');
+    if (!toggle || !frame || !status) return null;
+    var query = parseQuery(root.location && root.location.search);
+    var state = { map: null, group: null, query: query, loading: null, observer: null };
 
-    var started = { map: null, group: null, query: query };
-    loadStates().then(function () {
-      var preset = STATES[opts.state] || { lat: 39.8, lon: -98.5, z: 4, name: opts.state };
-      var streets = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-        maxZoom: 19,
-        attribution: 'Tiles &copy; Esri'
+    function say(text) {
+      status.textContent = text || '';
+      status.hidden = !text;
+    }
+
+    function showMap(on) {
+      frame.hidden = !on;
+      if (legend) legend.hidden = !on;
+    }
+
+    function fail() {
+      state.loading = null;
+      showMap(false);
+      if (toggle.checked) say(FAIL_TEXT);
+    }
+
+    function load() {
+      if (state.loading) return state.loading;
+      stopWatching();
+      showMap(true);
+      say('Loading water test results\u2026');
+      state.loading = loadLibs().then(function () {
+        return root.WaterTests.load(opts.state);
+      }).then(function (data) {
+        var bounds = siteBounds(data && data.features);
+        if (!bounds) throw new Error('no sites');
+        var L = root.L;
+        showMap(true);
+        var map = L.map(el, { scrollWheelZoom: false });
+        state.map = map;
+        L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+          maxZoom: 19,
+          attribution: 'Tiles &copy; Esri'
+        }).addTo(map);
+        map.fitBounds(bounds, { padding: [24, 24], maxZoom: 12, animate: false });
+        var group = L.layerGroup().addTo(map);
+        state.group = group;
+        return root.WaterTests.fill(group, map, opts.state).then(function () {
+          if (!group._wtData) throw new Error('no data');
+          say('');
+          showMap(toggle.checked);
+        });
+      }).catch(function () {
+        if (state.map) { state.map.remove(); state.map = null; state.group = null; }
+        fail();
       });
-      var map = L.map(opts.mapId, {
-        center: [preset.lat, preset.lon],
-        zoom: preset.z,
-        layers: [streets]
-      });
-      var group = L.layerGroup();
-      var overlays = {};
-      overlays[WaterTests ? WaterTests.LAYER_LABEL : 'Water test results'] = group;
-      if (query.layer !== 'none') {
-        group.addTo(map);
-        if (WaterTests) WaterTests.fill(group, map, opts.state);
+      return state.loading;
+    }
+
+    function stopWatching() {
+      if (state.observer) { state.observer.disconnect(); state.observer = null; }
+      if (state.onScroll) {
+        root.removeEventListener('scroll', state.onScroll);
+        root.removeEventListener('resize', state.onScroll);
+        state.onScroll = null;
       }
-      L.control.layers({ Streets: streets }, overlays, { collapsed: true }).addTo(map);
-      setTimeout(function () { map.invalidateSize(); }, 50);
-      started.map = map;
-      started.group = group;
+    }
+
+    function watch() {
+      if (root.IntersectionObserver) {
+        state.observer = new root.IntersectionObserver(function (entries) {
+          if (entries.some(function (entry) { return entry.isIntersecting; }) && toggle.checked) load();
+        }, { rootMargin: '100px 0px' });
+        state.observer.observe(section);
+        return;
+      }
+      state.onScroll = function () {
+        if (toggle.checked && section.getBoundingClientRect().top < root.innerHeight + 100) load();
+      };
+      root.addEventListener('scroll', state.onScroll);
+      root.addEventListener('resize', state.onScroll);
+      state.onScroll();
+    }
+
+    toggle.checked = query.layer !== 'none';
+    showMap(toggle.checked);
+    say('');
+    toggle.addEventListener('change', function () {
+      say('');
+      if (!toggle.checked) {
+        stopWatching();
+        if (state.map) state.map.closePopup();
+        showMap(false);
+        return;
+      }
+      showMap(true);
+      if (state.map) state.map.invalidateSize();
+      else if (state.loading) say('Loading water test results\u2026');
+      load();
     });
-    return started;
+
+    if (query.jump) {
+      section.scrollIntoView({ block: 'start' });
+      load();
+    } else if (toggle.checked) {
+      watch();
+    }
+    state.load = load;
+    return state;
   }
 
   root.StateWaterMap = {
-    STATES: STATES,
-    loadStates: loadStates,
+    FAIL_TEXT: FAIL_TEXT,
     parseQuery: parseQuery,
+    siteBounds: siteBounds,
     start: start
   };
 })(typeof window !== 'undefined' ? window : this);

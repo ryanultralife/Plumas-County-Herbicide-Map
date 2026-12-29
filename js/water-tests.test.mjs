@@ -20,11 +20,11 @@ const rhode = read('../states/rhode-island/index.html');
 
 test('extracts are water test results, not spraying, with sites and results', () => {
   assert.equal(ca.metadata.record_type, 'water_pesticide_sample_results_not_applications');
-  assert.equal(ca.features.length, 50);
-  assert.equal(ia.features.length, 84);
+  assert.equal(ca.features.length, 379);
+  assert.equal(ia.features.length, 100);
   assert.equal(ri.features.length, 86);
-  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 3032);
-  assert.equal(ia.features.reduce((n, f) => n + f.properties.n, 0), 37494);
+  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 13825);
+  assert.equal(ia.features.reduce((n, f) => n + f.properties.n, 0), 54134);
   const riResults = ri.features.reduce((n, f) => n + f.properties.n, 0);
   assert.equal(riResults, 2934);
   const riAnalytes = ri.features.flatMap(f => f.properties.results.map(r => String(r[1]).toLowerCase()));
@@ -103,15 +103,114 @@ test('large-site popups name the pesticides that were not detected, newest detec
   }
 });
 
-test('Iowa and Rhode Island pages have a reusable interactive map and layer link', () => {
-  for (const page of [iowa, rhode]) {
-    assert.match(page, /js\/water-tests\.js/);
+const statePages = { IA: 'iowa', RI: 'rhode-island', MN: 'minnesota', TX: 'texas', AL: 'alabama', KS: 'kansas', TN: 'tennessee' };
+
+test('state pages keep the spray map and add a separate water-test section', () => {
+  for (const [code, slug] of Object.entries(statePages)) {
+    const page = read('../states/' + slug + '/index.html');
+    const spray = page.indexOf('<figure class="map">');
+    const section = page.indexOf('<section class="wt-section" id="water-tests"');
+    assert.ok(spray > 0 && section > spray, slug);
+    assert.doesNotMatch(page, /map-static|map-live/);
+    assert.doesNotMatch(page, /\?layer=water-tests/);
+    assert.doesNotMatch(page, /leaflet\.js|water-tests\.js/, 'map code loads lazily');
     assert.match(page, /js\/state-water-map\.js/);
+    assert.match(page, new RegExp("StateWaterMap\\.start\\(\\{state:'" + code + "', mapId:'stateMap'\\}\\)"));
+    assert.match(page, /<h2 id="water-tests-title">Water test results<\/h2>/);
+    assert.match(page, /<label class="wt-toggle"><input type="checkbox"/);
+    assert.match(page, /class="wt-status" role="status"/);
     assert.match(page, /id="stateMap"/);
-    assert.match(page, /\?layer=water-tests/);
     assert.match(page, /water test results, not spraying/);
+    const coverage = page.match(/<p class="wt-coverage">([^<]+)<\/p>/);
+    assert.ok(coverage, slug);
+    const data = JSON.parse(read('../data/water_tests/' + code.toLowerCase() + '.geojson'));
+    const years = data.features.flatMap(f => [f.properties.first, f.properties.last]).filter(Boolean).map(d => d.slice(0, 4)).sort();
+    assert.ok(coverage[1].includes(years[0]), slug + ' start ' + years[0]);
+    assert.ok(coverage[1].includes(years.at(-1)), slug + ' end ' + years.at(-1));
   }
-  assert.equal(StateWaterMap.parseQuery('?layer=water-tests').layer, 'water-tests');
+  assert.match(read('../states/texas/index.html'), /Buffalo Bayou area only/);
+  assert.equal(StateWaterMap.parseQuery('?layer=water-tests').jump, true);
+  assert.equal(StateWaterMap.parseQuery('').jump, false);
   assert.equal(StateWaterMap.parseQuery('').layer, 'water-tests');
   assert.equal(StateWaterMap.parseQuery('?layer=none').layer, 'none');
+});
+
+function fakePage(search, load) {
+  const calls = { loads: 0, scrolled: 0, fit: null };
+  const toggle = { checked: true, addEventListener(_, fn) { this.change = fn; } };
+  const frame = { hidden: false };
+  const status = { hidden: true, textContent: '' };
+  const legend = { hidden: false };
+  const parts = { '.wt-toggle input': toggle, '.wt-frame': frame, '.wt-status': status, '.wt-legend': legend };
+  const section = { querySelector: s => parts[s], scrollIntoView() { calls.scrolled++; } };
+  const map = { fitBounds(b) { calls.fit = b; }, invalidateSize() {}, closePopup() {}, remove() {} };
+  const ctx = {
+    location: { search },
+    document: { getElementById: id => (id === 'water-tests' ? section : {}) },
+    IntersectionObserver: function (fn) { calls.observe = fn; this.observe = () => {}; this.disconnect = () => {}; },
+    L: { map: () => map, tileLayer: () => ({ addTo() {} }), layerGroup: () => ({ addTo() { return this; } }) },
+    WaterTests: {
+      load: () => { calls.loads++; return load(); },
+      fill: group => { group._wtData = {}; return Promise.resolve(group); }
+    }
+  };
+  ctx.window = ctx;
+  vm.createContext(ctx);
+  vm.runInContext(read('./state-water-map.js'), ctx);
+  const started = ctx.StateWaterMap.start({ state: 'IA', mapId: 'stateMap' });
+  return { calls, toggle, frame, status, started, api: ctx.StateWaterMap };
+}
+
+test('state water-test map loads lazily, frames the sites and reports failures', async () => {
+  const lazy = fakePage('', () => Promise.resolve(ia));
+  assert.equal(lazy.calls.loads, 0);
+  lazy.calls.observe([{ isIntersecting: false }]);
+  assert.equal(lazy.calls.loads, 0);
+  lazy.calls.observe([{ isIntersecting: true }]);
+  await lazy.started.loading;
+  assert.equal(lazy.calls.loads, 1);
+  assert.deepEqual(JSON.parse(JSON.stringify(lazy.calls.fit)), JSON.parse(JSON.stringify(StateWaterMap.siteBounds(ia.features))));
+  assert.equal(lazy.frame.hidden, false);
+  lazy.toggle.checked = false;
+  lazy.toggle.change();
+  assert.equal(lazy.frame.hidden, true);
+
+  const jump = fakePage('?layer=water-tests', () => Promise.resolve(ia));
+  assert.equal(jump.calls.scrolled, 1);
+  assert.equal(jump.toggle.checked, true);
+  await jump.started.loading;
+  assert.equal(jump.calls.loads, 1);
+
+  const off = fakePage('?layer=none', () => Promise.resolve(ia));
+  assert.equal(off.toggle.checked, false);
+  assert.equal(off.calls.loads, 0);
+  off.toggle.checked = true;
+  off.toggle.change();
+  await off.started.loading;
+  assert.equal(off.calls.loads, 1);
+
+  const broken = fakePage('?layer=water-tests', () => Promise.reject(new Error('offline')));
+  await broken.started.loading;
+  assert.equal(broken.frame.hidden, true);
+  assert.equal(broken.status.hidden, false);
+  assert.equal(broken.status.textContent, broken.api.FAIL_TEXT);
+});
+
+test('new states have extracts, media labels and usable grouped popups', () => {
+  const states = JSON.parse(read('../data/water_tests/states.json'));
+  for (const code of ['MN', 'TX', 'AL', 'KS', 'TN']) {
+    assert.ok(states[code], code);
+    const data = JSON.parse(read('../data/water_tests/' + code.toLowerCase() + '.geojson'));
+    assert.ok(data.features.length > 0, code);
+    const groups = WaterTests.groupFeatures(data.features, WaterTests.clusterStep(6));
+    const biggest = groups.reduce((a, b) => (b.features.length > a.features.length ? b : a));
+    const popup = WaterTests.popupHtml(biggest.features);
+    assert.match(popup, /not counted in the map/);
+    if (biggest.features.length > 2) assert.match(popup, /<details/);
+    assert.ok(popup.length < 400000, code + ' ' + popup.length);
+  }
+  assert.equal(WaterTests.mediaLabel('Rainwater'), 'rainwater');
+  assert.equal(WaterTests.mediaLabel('Spring water'), 'spring water');
+  assert.equal(WaterTests.mediaLabel('Well water'), 'well water');
+  assert.match(WaterTests.resultLine(['2024-01-01', 'Atrazine', 'estimated', '1.2', 'ug/L', 'Water']), /detected, estimated value/);
 });

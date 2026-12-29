@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import json
 import re
 import sys
@@ -50,6 +51,7 @@ AGENCY_LABEL_PATH = HERE / "agency_labels.json"
 CEDEN_NAME_PATH = HERE / "ceden_station_names.json"
 STATES_PATH = ROOT / "data" / "water_tests" / "states.json"
 SUMMARY_PATH = HERE / "public_extract_summary.json"
+FOLLOWUP_PATH = HERE / "followup_monitoring_results.csv.gz"
 ALREADY_SHOWN_DATASETS = {
     # Same pesticide results already appear on the Plumas CEDEN layer.
     "ceden_plumas_pesticides",
@@ -106,11 +108,31 @@ def repo_path(value: str) -> Path:
     return path
 
 
+def load_followup_rows(path: Path = FOLLOWUP_PATH) -> list[dict]:
+    """Privacy-scrubbed follow-up sets written by normalize_followup_monitoring.py."""
+    rows = []
+    with gzip.open(path, "rt", encoding="utf-8", newline="") as fh:
+        for raw in csv.DictReader(fh):
+            row = {k: (v if v != "" else None) for k, v in raw.items()}
+            row["source_line"] = int(row["source_line"])
+            row["followup"] = True
+            rows.append(row)
+    return rows
+
+
 def load_all_rows() -> list[dict]:
     rows = []
     for load in loader.LOADERS:
         rows.extend(load())
+    rows.extend(load_followup_rows())
     return rows
+
+
+def hold_reason(row: dict) -> str | None:
+    if not row.get("followup"):
+        return None
+    m = re.search(r"(?:^|; )hold=([a-z_]+)", row.get("qa_note") or "")
+    return m.group(1) if m else None
 
 
 def usgs_replicate_lines(path: Path) -> set[int]:
@@ -190,8 +212,11 @@ def negative_value(row: dict) -> bool:
     return False
 
 
+AGENCY_LABELS = json.loads(AGENCY_LABEL_PATH.read_text(encoding="utf-8"))
+
+
 def agency_label(code: str | None) -> str:
-    labels = json.loads(AGENCY_LABEL_PATH.read_text(encoding="utf-8"))
+    labels = AGENCY_LABELS
     text = (code or "").strip()
     if text in labels.get("labels", {}):
         return labels["labels"][text]
@@ -254,6 +279,11 @@ def readable_site_name(name: str, station_id: str = "") -> str:
 def public_site_name(row: dict, chem_names: dict[str, str], ceden_names: dict[str, str]) -> str:
     dataset = row.get("dataset")
     station_id = (row.get("station_id") or "").strip()
+    if row.get("followup"):
+        name = re.sub(r"\s+", " ", (row.get("station_name") or "").strip())
+        if not name or name == station_id or re.fullmatch(r"[A-Z0-9]+(-[A-Z0-9]+)?", name):
+            return "Monitoring site " + (name or station_id)
+        return name
     if dataset == "cvrwqcb_pra279_wy2526_chemistry":
         pretty = chem_names.get(station_id) or ""
         if pretty and not looks_like_code(pretty):
@@ -325,6 +355,8 @@ def result_status_label(status: str) -> str:
         return "reported as 0"
     if status == "detect":
         return "detected"
+    if status == "estimated":
+        return "detected, estimated value"
     return "not reported"
 
 
@@ -338,6 +370,8 @@ def compact_result(row: dict) -> list:
         value = reported if reported not in (None, "") else "0"
     else:
         value = reported
+    if status == "detect" and row.get("followup") and "source_estimated" in (row.get("qa_note") or ""):
+        status = "estimated"
     return [
         row.get("sample_date") or "",
         tidy_analyte(row.get("analyte")),
@@ -380,6 +414,11 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             excluded_by_source[row.get("dataset") or ""] += 1
             left_off_by_source[row.get("dataset") or ""] += 1
             continue
+        held = hold_reason(row)
+        if held:
+            left_off[held] += 1
+            left_off_by_source[row.get("dataset") or ""] += 1
+            continue
         if negative_value(row):
             left_off["negative_value"] += 1
             left_off_by_source[row.get("dataset") or ""] += 1
@@ -387,6 +426,7 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
         samples.append(row)
 
     sites: dict[tuple, dict] = {}
+    by_station: dict[tuple, tuple] = {}
     shown_by_state = Counter()
     sites_by_state = defaultdict(set)
     placed_nid_from_2020 = 0
@@ -463,7 +503,17 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             left_off[f"coordinates_outside_state_{state}"] += 1
             continue
 
-        private_well = looks_like_private_domestic_well(row)
+        followup = bool(row.get("followup"))
+        coarsened = followup and "privacy=coarsened_well" in (row.get("qa_note") or "")
+        if coarsened:
+            lat, lon = coarsen(lat, lon)
+            location_method = "coarsened_well"
+            location_note = (
+                "Approximate location: coordinates of private wells and wells of unknown use "
+                "are rounded to 2 decimal degrees, about 1 km."
+            )
+            name_override = "Groundwater well"
+        private_well = not followup and looks_like_private_domestic_well(row)
         if private_well:
             lat, lon = coarsen(lat, lon)
             location_method = "coarsened_private_domestic_well"
@@ -476,6 +526,13 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
 
         name = name_override or public_site_name(row, chem_names, ceden_names)
         key = site_key(row, lat, lon, name, pwsid)
+        station = (state, row.get("station_id") or "")
+        if followup and station in by_station:
+            key = by_station[station]
+        elif coarsened:
+            key = (state, "well", row.get("station_id"))
+        if station[1] and station not in by_station:
+            by_station[station] = key
         site = sites.get(key)
         if site is None:
             site = {
@@ -516,7 +573,7 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
         state_sites.sort(key=lambda s: (s["name"], s["lat"], s["lon"]))
         for site in state_sites:
             results = sorted(site["results"], key=lambda r: (r[0], r[1], r[2]), reverse=True)
-            detects = sum(1 for r in results if r[2] in {"detect", "estimated_detect"})
+            detects = sum(1 for r in results if r[2] in {"detect", "estimated_detect", "estimated"})
             nondetects = sum(1 for r in results if r[2] == "non_detect")
             dates = [r[0] for r in results if r[0]]
             notes = site["location_notes"]
@@ -557,8 +614,8 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
                 "units": "as reported",
                 "non_detect": "shown as not detected, never as zero",
                 "privacy": (
-                    "Private domestic well coordinates, if present, are rounded to 2 decimal "
-                    "degrees and identifying well names are dropped. Site names omit private individuals, staff names, and street addresses."
+                    "Coordinates of private wells and wells of unknown use are rounded to 2 decimal "
+                    "degrees, with a generic name and an opaque station id. Site names omit private individuals, staff names, and street addresses."
                 ),
             },
             "features": features,
@@ -589,9 +646,10 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
         "already_shown_ceden_plumas": left_off["already_shown_on_plumas_map"],
         "sierra_valley_gmd": "excluded entirely; not in the loader and not in this extract",
         "privacy_coarsening": (
-            "Private domestic wells are rounded to 2 decimal degrees, about 1 km, and "
-            "identifying well names are dropped. No private domestic well with coordinates "
-            "was in the mapped set. USGS well RI-LTW 142 is a named monitoring well, not a private domestic well."
+            "Private wells and wells of unknown use are rounded to 2 decimal degrees, about 1 km, "
+            "named Groundwater well, and given an opaque station id. Known monitoring wells in the "
+            "Minnesota County Well Index keep their coordinates under a numbered label. "
+            "USGS well RI-LTW 142 is a named monitoring well, not a private domestic well."
         ),
         "files": files,
         "not_written_to": [
