@@ -30,7 +30,7 @@ Requester mailing address or phone, if a portal or form asks, is supplied separa
 | Agency | Tracker row | Where it is |
 |---|---|---|
 | New York City Department of Parks & Recreation (NYC Parks) | nyc-parks-herbicide | Still drafted, not sent. Portal text: records-requests/outbox/2026-12-18-nationwide-100/031-ny-nyc-parks-herbicide-portal.txt (NYC OpenRecords, https://a860-openrecords.nyc.gov/) |
-| New York City Department of Transportation (NYC DOT) | nyc-dot-herbicide | Still drafted, not sent. Portal text: records-requests/outbox/2026-12-18-nationwide-100/032-ny-nyc-dot-herbicide-portal.txt (NYC OpenRecords). The NYC DOT FOIL page also lists a FOIL email for the Records Access Officer. |
+| New York City Department of Transportation (NYC DOT) | nyc-dot-herbicide | Still drafted, not sent. The December 18 portal text is superseded and should not be filed: records-requests/outbox/2026-12-18-nationwide-100/032-ny-nyc-dot-herbicide-portal.txt. Use the FOIL email draft instead: records-requests/outbox/2026-12-29-area-gaps-followup/03-ny-nyc-dot-foil-email.txt. |
 
 ## Skips and holds
 
