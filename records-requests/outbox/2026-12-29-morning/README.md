@@ -4,20 +4,17 @@ Prepared, not sent and not posted. Nothing in this folder has been sent or submi
 
 ## Follow-ups
 
-10 unsent in-thread Gmail drafts for requests sent December 18, 2026 that the tracker still lists as sent, with no follow-up recorded. Drafting stopped when this run reached its Gmail tool call limit. Other requests sent December 18 or 19 that are still listed as sent were not drafted in this run.
+5 unsent in-thread Gmail drafts for requests sent December 18, 2026 that the tracker still lists as sent, with no follow-up recorded. Drafting stopped when this run reached its Gmail tool call limit. Other requests sent December 18 or 19 that are still listed as sent were not drafted in this run.
 
 | File | Tracker row | Status |
 |---|---|---|
 | 01-cda-pesticide-records-followup.txt | cda-pesticide-records | Unsent Gmail draft r7828278120665861454 |
 | 02-mt-billings-city-herbicide-followup.txt | mt-billings-city-herbicide | Unsent Gmail draft r614770793733101289 |
-| 03-ma-mdar-pesticide-records-followup.txt | ma-mdar-pesticide-records | Unsent Gmail draft r-3844213931736348220 |
-| 04-baltimore-md-city-herbicide-followup.txt | baltimore-md-city-herbicide | Unsent Gmail draft r-1281878632857523544 |
-| 05-tx-tda-pesticide-records-followup.txt | tx-tda-pesticide-records | Unsent Gmail draft r-1525340088505926643 |
 | 06-txdot-roadside-followup.txt | txdot-roadside | Unsent Gmail draft r-93580852835335556 |
-| 07-vdot-roadside-followup.txt | vdot-roadside | Unsent Gmail draft r5665191360239940911 |
 | 08-mndot-roadside-followup.txt | mndot-roadside | Unsent Gmail draft r7630416350853249853 |
-| 09-il-idoa-pesticide-records-followup.txt | il-idoa-pesticide-records | Unsent Gmail draft r-483761276546627221 |
 | 10-wi-wisdot-roadside-followup.txt | wi-wisdot-roadside | Unsent Gmail draft r-6001037278702668141 |
+
+Five follow-ups prepared earlier in this run were removed on December 29, 2026 after a check of each thread: three because a later message from us was sent in the thread on December 27, 2026, so the 10-day wait counts from that message; one because Virginia's records law limits access to Virginia citizens; and one because Maryland allows 30 days to respond, which has not yet passed. Their drafts and copies were deleted, and the tracker notes for those rows were restored.
 
 ## Thank-yous
 

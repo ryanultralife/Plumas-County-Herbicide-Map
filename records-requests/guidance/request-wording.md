@@ -29,3 +29,12 @@ When an agency says another department or agency holds the records, check whethe
 ## Timing
 
 No new California requests on or after January 1, 2027.
+
+## Follow-up checks
+
+Before drafting a follow-up on an unanswered request, check all of the following. If any check fails, do not draft the follow-up.
+
+1. **Count the wait from our latest sent message in the thread.** If we wrote again in the thread after the original request, the 10-day wait starts from that later message, not from the original send date.
+2. **Skip states whose records law is limited to in-state residents or citizens.** A follow-up is not drafted where the law limits access to residents or citizens of that state.
+3. **Wait until the state's statutory response deadline has passed.** Count business days, and exclude weekends and legal holidays. Where the law sets no fixed number of days (for example, "promptly", "as soon as practicable" or "in a timely manner"), use the project's 10-day wait, and note the statute if the timing could reasonably be read differently.
+4. **Confirm the agency has not replied, including in a separate thread.** Search the mailbox since the request was sent by the agency's email domain and by the agency's name, and check portal notification senders (for example NextRequest, JustFOIA and GovQA) and the spam folder, before treating the request as unanswered.
