@@ -1,0 +1,12 @@
+{
+  "tracker_id": "ia-hancock-county-roadside-herbicide",
+  "input_sha256": "036e9c1bd3efe86c921793df8607b48ea92b707b67beaeeaabf6ab90fb2503e2",
+  "pages": 5,
+  "product_lines": 6,
+  "product_lines_in_totals": 3,
+  "staging_source_id": 180,
+  "staging_source_key": "ia_hancock_county_weed_commissioner_annual_2026",
+  "loaded_to_staging": true,
+  "staged_rows": 1,
+  "mapped_rows": 0
+}
