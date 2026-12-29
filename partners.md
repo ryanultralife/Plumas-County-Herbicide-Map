@@ -109,6 +109,11 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Oregon Natural Desert Association | Oregon | 2026-12-27 | Intro sent |
 | Greenaction for Health and Environmental Justice | California | 2026-12-27 | Intro sent |
 | Feather River Action! | Plumas | - | ON HOLD per Ryan - do not contact |
+| San Francisco Estuary Institute (CD3) | California (Bay-Delta and statewide pesticide data) | 2026-12-29 | Water-map outreach: intro sent 2026-12-29 to ds@sfei.org, proposing data sharing and links between maps. Not a partner; not listed on the site |
+| Tracking California (Public Health Institute) | California (community water systems) | 2026-12-29 | Water-map outreach: intro sent 2026-12-29 to info@trackingcalifornia.org, proposing data sharing and links between maps. Not a partner; not listed on the site |
+| Native Lands Advocacy Project (Native Land Information System) | US Native Lands | 2026-12-29 | Water-map outreach: intro sent 2026-12-29 to info@nativeland.info, offering map links and saying any data sharing would follow their data-sovereignty policy. Not a partner; not listed on the site |
+| Environmental Working Group (Tap Water Database) | National (drinking water) | 2026-12-29 | Water-map outreach: intro sent 2026-12-29 to monica@ewg.org, the water media contact published on ewg.org. Not a partner; not listed on the site |
+| University of Iowa IIHR / CHEEC | Iowa | 2026-12-29 | Water-map outreach: intro sent 2026-12-29 to iihr@uiowa.edu, proposing data sharing and links between maps. Not a partner; not listed on the site |
 
 ## Contact-form only (not emailed)
 
@@ -121,6 +126,8 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 - American River Conservancy (El Dorado)
 - Save the American River Association (Sacramento)
 - Sierra Foothill Conservancy (Madera, Mariposa)
+
+- The Water Map (national drinking water; contact form only, not submitted) — water-map outreach text prepared 2026-12-29, not sent
 
 ## Run log
 
@@ -135,3 +142,4 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 - 2026-12-24: intro sent to Houston Audubon (Texas), confirmed in the spraymapca Sent folder (about 11:24 AM PT).
 - 2026-12-25: asked Friends of the River, New Hampshire Audubon, Greater Edwards Aquifer Alliance and Poison Free Malibu whether they may be listed on the partners page. Poison Free Malibu agreed 2026-12-26.
 - 2026-12-27: sent 25 new partner intros (Battle Creek Alliance, Association to Preserve Cape Cod, Dogwood Alliance, North Fork Environmental Council, Sheep Mountain Alliance, New Mexico Wilderness Alliance, Idaho Conservation League, Wilderness Workshop, High Country Conservation Advocates, Gallatin Watershed Council, Hawaii Alliance for Progressive Action, Southeast Alaska Conservation Council, Yadkin Riverkeeper, NOFA Vermont, Catskill Center, Practical Farmers of Iowa, Methow Valley Citizens Council, Bear Warriors United, Bark, San Juan Citizens Alliance, Powder River Basin Resource Council, Our Santa Fe River, Friends of the San Juans, Oregon Natural Desert Association, Greenaction for Health and Environmental Justice). No bounces by early afternoon.
+- 2026-12-29: water-map outreach sent 5 intros from spraymapca (San Francisco Estuary Institute CD3, Tracking California, Native Lands Advocacy Project, Environmental Working Group Tap Water Database, University of Iowa IIHR/CHEEC), labeled Partners. None is listed as a partner. The Water Map has a contact form only; its text was prepared and the form was not submitted.
