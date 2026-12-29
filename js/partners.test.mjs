@@ -91,6 +91,40 @@ test('logo paths stay under images/partners and initials fall back cleanly', () 
   assert.equal(Partners.initials('Solo'), 'SO');
 });
 
+test('partner strip motion helpers stay still when logos fit and pace a long loop calmly', () => {
+  assert.equal(Partners.stripNeedsMotion(400, 400), false);
+  assert.equal(Partners.stripNeedsMotion(401, 400), false);
+  assert.equal(Partners.stripNeedsMotion(402, 400), true);
+  assert.equal(Partners.marqueeDurationMs(0, 36), 0);
+  assert.equal(Partners.marqueeDurationMs(360, 36), 12000);
+  assert.equal(Partners.marqueeDurationMs(1800, 36), 50000);
+});
+
+test('homepage strip stays on one row, loops only when needed, and leaves /partners/ unchanged', () => {
+  const home = fs.readFileSync(path.join(repo, 'index.html'), 'utf8');
+  const js = fs.readFileSync(path.join(repo, 'js', 'partners.js'), 'utf8');
+  const page = fs.readFileSync(path.join(repo, 'partners', 'index.html'), 'utf8');
+  assert.match(home, /flex-wrap:nowrap/);
+  assert.match(home, /partner-marquee/);
+  assert.match(home, /data-moving=true/);
+  assert.match(home, /data-paused=true/);
+  assert.match(home, /data-manual=true/);
+  assert.match(home, /prefers-reduced-motion:reduce/);
+  assert.match(home, /overflow:hidden/);
+  assert.match(js, /See all partners/);
+  assert.match(js, /data-clone-set/);
+  assert.match(js, /aria-hidden/);
+  assert.match(js, /tabindex/);
+  assert.match(js, /prefers-reduced-motion: reduce/);
+  assert.match(js, /pointerdown/);
+  assert.match(js, /focusin/);
+  assert.match(js, /revealFocusedLogo/);
+  assert.match(js, /scrollIntoView/);
+  assert.match(js, /ResizeObserver/);
+  assert.doesNotMatch(page, /partner-marquee/);
+  assert.doesNotMatch(page, /data-moving/);
+});
+
 test('homepage and partners page include the shared data hooks and nav link', () => {
   const home = fs.readFileSync(path.join(repo, 'index.html'), 'utf8');
   const page = fs.readFileSync(path.join(repo, 'partners', 'index.html'), 'utf8');

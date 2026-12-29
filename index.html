@@ -196,8 +196,14 @@ html.embed #embedBtn{display:none}
 .hm-partners[hidden]{display:none!important}
 .hm-partners-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 18px}
 .hm-partners-head h2{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#2E5E3A}
-.hm-partners-track{display:flex;flex-wrap:wrap;align-items:center;gap:28px 48px;max-width:100%}
-.partner-logo{display:flex;align-items:center;justify-content:center;background:transparent;padding:4px 2px;text-decoration:none;color:#1d3f27;opacity:.9;transition:opacity .16s ease,transform .16s ease}
+.hm-partners-row{display:flex;align-items:center;gap:16px 24px;max-width:100%}
+.hm-partners-track{display:block;flex:1 1 auto;min-width:0;max-width:100%;overflow:hidden}
+.hm-partners-track[data-manual=true]{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.partner-marquee,.partner-marquee-set{display:flex;flex-wrap:nowrap;align-items:center;gap:28px 48px;width:max-content}
+.hm-partners-track[data-moving=true] .partner-marquee{animation:partner-marquee var(--partner-marquee-duration,40s) linear infinite}
+.hm-partners-track[data-paused=true] .partner-marquee{animation-play-state:paused}
+@keyframes partner-marquee{from{transform:translateX(0)}to{transform:translateX(calc(-1 * var(--partner-marquee-shift,0px)))}}
+.partner-logo{display:flex;align-items:center;justify-content:center;flex:0 0 auto;background:transparent;padding:4px 2px;text-decoration:none;color:#1d3f27;opacity:.9;transition:opacity .16s ease,transform .16s ease}
 .partner-logo:hover{opacity:1;transform:translateY(-1px)}
 .partner-logo:focus-visible,.partner-see-all:focus-visible{outline:3px solid #fd8d3c;outline-offset:4px}
 .partner-logo-box{display:flex;align-items:center;justify-content:center}
@@ -206,10 +212,10 @@ html.embed #embedBtn{display:none}
 .hm-partners .partner-fallback{display:flex;align-items:center;gap:10px;color:#1d3f27}
 .hm-partners .partner-fallback-mono{font:700 22px/1 Georgia,Times,serif;letter-spacing:.04em}
 .hm-partners .partner-fallback-name{font:700 15px/1.2 Arial,Helvetica,sans-serif}
-.partner-see-all{display:inline-flex;align-items:center;min-height:44px;padding:0 2px;color:#2E5E3A;font:bold 13px Arial,Helvetica,sans-serif;text-decoration:none}
+.partner-see-all{display:inline-flex;flex:0 0 auto;align-items:center;min-height:44px;padding:0 2px;color:#2E5E3A;font:bold 13px Arial,Helvetica,sans-serif;text-decoration:none;white-space:nowrap}
 .partner-see-all:hover{text-decoration:underline}
-@media(max-width:420px){.hm-partners-track{gap:22px 28px}.partner-logo-img{max-height:68px;max-width:min(260px,86vw)}.partner-logo[data-shape=square] .partner-logo-img,.partner-logo[data-shape=tall] .partner-logo-img{max-height:96px;max-width:104px}}
-@media(prefers-reduced-motion:reduce){.partner-logo{transition:none}.partner-logo:hover{transform:none}}
+@media(max-width:420px){.partner-marquee,.partner-marquee-set{gap:22px 28px}.partner-logo-img{max-height:68px;max-width:min(260px,86vw)}.partner-logo[data-shape=square] .partner-logo-img,.partner-logo[data-shape=tall] .partner-logo-img{max-height:96px;max-width:104px}}
+@media(prefers-reduced-motion:reduce){.partner-logo{transition:none}.partner-logo:hover{transform:none}.hm-partners-track[data-moving=true] .partner-marquee{animation:none}}
 </style></head>
 <body>
 <div id="nav"><button id="bhome" onclick="show('home')">Home</button><button id="bmap" class="active" onclick="show('map')">Map</button><button id="bdata" onclick="show('data')">Data &amp; Trends</button><button id="bsci" onclick="show('sci')">Herbicides &amp; Science</button><button id="bwork" onclick="show('work')" style="display:none" title="Hidden for now">Working Forests</button><button id="braw" onclick="show('raw')">Source Data</button><button id="bled" onclick="show('ledger')">Transparency</button><button type="button" id="bstates" data-state-switcher="open" aria-haspopup="dialog">States</button><a class="navx navpartners" href="/partners/">Partners</a><a class="navx" href="https://x.com/SprayMap" target="_blank" rel="noopener noreferrer" aria-label="@SprayMap on X" title="@SprayMap on X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>@SprayMap</span></a></div>
