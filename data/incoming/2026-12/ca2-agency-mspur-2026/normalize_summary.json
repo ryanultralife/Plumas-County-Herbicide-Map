@@ -1,0 +1,122 @@
+{
+  "rows": 486,
+  "lbs_ai": 34967.694,
+  "items": {
+    "amador-pw-roadside": {
+      "lines": 52,
+      "in_pur": 44,
+      "inserted": 8,
+      "lbs": 1024.128972
+    },
+    "kings-pw-herbicide": {
+      "lines": 163,
+      "in_pur": 136,
+      "inserted": 27,
+      "lbs": 335.737987
+    },
+    "sac-dot-roadside": {
+      "lines": 391,
+      "in_pur": 330,
+      "inserted": 60,
+      "lbs": 4888.043215,
+      "probable_duplicate": 1
+    },
+    "sd-dpw-roadside": {
+      "lines": 364,
+      "in_pur": 313,
+      "inserted": 51,
+      "lbs": 4327.972183
+    },
+    "shasta-ag": {
+      "lines": 288,
+      "in_pur": 243,
+      "inserted": 30,
+      "lbs": 56.1932,
+      "overlaps_cpra_shasta_ag_dpw": 15
+    },
+    "shasta-rss": {
+      "lines": 56,
+      "in_pur": 44,
+      "inserted": 12,
+      "lbs": 539.597277
+    },
+    "midpen-herbicide": {
+      "lines": 19,
+      "in_pur": 3,
+      "inserted": 5,
+      "lbs": 33.346667,
+      "zero_use": 8,
+      "in_cpra_san_mateo_ag": 3
+    },
+    "sac-dwr-drainage": {
+      "lines": 193,
+      "zero_use": 6,
+      "in_pur": 148,
+      "inserted": 39,
+      "lbs": 534.326192
+    },
+    "butte-pw-roadside": {
+      "lines": 110,
+      "in_pur": 98,
+      "draft": 3,
+      "inserted": 9,
+      "lbs": 1483.928258
+    },
+    "glenn-pw-roadside": {
+      "lines": 92,
+      "in_pur": 68,
+      "draft": 4,
+      "inserted": 20,
+      "lbs": 1730.79743
+    },
+    "mariposa-pw-roadside": {
+      "lines": 16,
+      "inserted": 16,
+      "lbs": 985.967317
+    },
+    "paradise-roadside": {
+      "lines": 7,
+      "inserted": 7,
+      "lbs": 1010.907905
+    },
+    "rcfcwcd-herbicide": {
+      "lines": 362,
+      "in_pur": 345,
+      "inserted": 17,
+      "lbs": 4698.265075
+    },
+    "sj-pw-roadside": {
+      "lines": 87,
+      "in_pur": 67,
+      "inserted": 15,
+      "lbs": 0.0031,
+      "rejected": 5
+    },
+    "stanislaus-pw-roadside": {
+      "lines": 283,
+      "in_pur": 172,
+      "inserted": 111,
+      "lbs": 8637.733912
+    },
+    "yuba-water-herbicide": {
+      "lines": 57,
+      "in_pur": 28,
+      "left_for_nevada_county": 10,
+      "inserted": 19,
+      "lbs": 727.476932
+    },
+    "yolo-ag-roadside": {
+      "lines": 71,
+      "in_pur": 35,
+      "inserted": 35,
+      "lbs": 3880.114237,
+      "cross_file_duplicate": 1
+    },
+    "sbcwd-canal-herbicide": {
+      "lines": 6,
+      "inserted": 5,
+      "lbs": 73.153925,
+      "no_registration_fertilizer": 1
+    }
+  }
+}
