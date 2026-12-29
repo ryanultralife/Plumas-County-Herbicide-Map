@@ -57,7 +57,30 @@ ALREADY_SHOWN_DATASETS = {
 }
 # Public water-system layers already show Plumas drinking-water test records.
 # Those source files also have no coordinates, so they stay off this layer.
-PRIVACY_COARSEN_DECIMALS = 3  # same rounding as public.map_agg (round lat/lon, 3)
+PRIVACY_COARSEN_DECIMALS = 2  # about 1 km; 3 decimals is too precise for a private well
+PLUMAS_PWS_PATH = "data/water_systems_plumas.json"
+PWS_LOOKUP_PATH = "data/water_tests/pws_locations.json"
+PCWA_SYSTEM_IDS = {
+    "Alta": "CA3110024",
+    "American River": "CA3110025",
+    "Applegate": "CA3110050",
+    "Auburn": "CA3110005",
+    "Bowman": "CA3110005",
+    "Colfax": "CA3110006",
+    "Foothill": "CA3110025",
+    "Monte Vista": "CA3110124",
+    "Sunset": "CA3110025",
+    "Weimar": "CA3110035",
+}
+DRINKING_WATER_DATASETS = {
+    "pcwa_pesticide_herbicide",
+    "eid_triennial_soc",
+    "stpud_well_soc",
+    "north_tahoe_pud_source_water",
+    "tcpud_glyphosate",
+    "plumas_sdwis_pesticides",
+    "chester_pud_pesticides",
+}
 NID_BAD_LAT_NOTE = "latitude_dms_raw outside California"
 SAILORS_RAVINE_2020 = {
     "lat": 38.0 + 56.0 / 60.0 + 13.0 / 3600.0,
@@ -158,6 +181,30 @@ def public_site_name(row: dict, chem_names: dict[str, str]) -> str:
     return agency or "Monitoring site"
 
 
+def pwsid_for(row: dict) -> str | None:
+    dataset = row.get("dataset")
+    if dataset == "pcwa_pesticide_herbicide":
+        return PCWA_SYSTEM_IDS.get(row.get("station_name") or "")
+    if dataset == "eid_triennial_soc":
+        return "CA0910001"
+    if dataset in {"stpud_well_soc", "chester_pud_pesticides", "plumas_sdwis_pesticides"}:
+        raw = row.get("station_id") or ""
+        return raw[:9] if raw.startswith("CA") else None
+    if dataset in {"north_tahoe_pud_source_water", "tcpud_glyphosate"}:
+        raw = row.get("station_id") or ""
+        return raw[:9] if raw.startswith("CA") else None
+    return None
+
+
+def load_plumas_pwsids(path: Path) -> set[str]:
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return {s["pwsid"] for s in data.get("systems") or [] if s.get("pwsid")}
+
+
+def load_pws_lookup(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8")).get("systems") or {}
+
+
 def looks_like_private_domestic_well(row: dict) -> bool:
     """True only for a private household well, not a public-system or USGS monitoring well."""
     blob = " ".join(
@@ -225,6 +272,7 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
 
     counts = Counter()
     left_off = Counter()
+    left_off_by_source = Counter()
     samples = []
     for row in rows:
         kind = classify(row, replicate_lines)
@@ -235,6 +283,7 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
         analyte = (row.get("analyte") or "").strip().lower()
         if analyte in NON_PESTICIDE_ANALYTES:
             left_off["non_pesticide_analyte_on_map"] += 1
+            left_off_by_source[row.get("dataset") or ""] += 1
             continue
         samples.append(row)
 
@@ -242,6 +291,8 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
     shown_by_state = Counter()
     sites_by_state = defaultdict(set)
     placed_nid_from_2020 = 0
+    plumas_pwsids = load_plumas_pwsids(ROOT / PLUMAS_PWS_PATH)
+    pws_lookup = load_pws_lookup(ROOT / PWS_LOOKUP_PATH)
 
     for row in samples:
         state = row.get("state") or ""
@@ -249,12 +300,33 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
         if dataset in ALREADY_SHOWN_DATASETS:
             left_off["already_shown_on_plumas_map"] += 1
             left_off[f"already_shown_{state}"] += 1
+            left_off_by_source[dataset] += 1
             continue
 
         lat = parse_float(row.get("latitude"))
         lon = parse_float(row.get("longitude"))
         location_method = "source_coordinates"
         location_note = "Coordinates as reported by the source."
+        name_override = None
+        pwsid = pwsid_for(row) if dataset in DRINKING_WATER_DATASETS else None
+        if pwsid and pwsid in plumas_pwsids:
+            left_off["already_shown_on_plumas_water_systems"] += 1
+            left_off_by_source[dataset] += 1
+            continue
+        if (lat is None or lon is None) and pwsid and pwsid in pws_lookup and pws_lookup[pwsid].get("lat") is not None:
+            place = pws_lookup[pwsid]
+            lat = float(place["lat"])
+            lon = float(place["lon"])
+            location_method = place.get("geom") or "service_area_centroid"
+            if location_method == "town_centroid_approx":
+                location_note = (
+                    "Approximate system location: town centre, because the state has no mapped service-area boundary for this public water system."
+                )
+            else:
+                location_note = (
+                    "Approximate system location: centre of the state's mapped service area, not the well or treatment plant."
+                )
+            name_override = place.get("name") or pwsid
 
         nid_bad = (
             dataset == "nid_aquatic_pesticide"
@@ -276,11 +348,13 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             else:
                 left_off["nid_impossible_latitude_held"] += 1
                 left_off[f"no_reliable_location_{state}"] += 1
+                left_off_by_source[dataset] += 1
                 continue
 
         if lat is None or lon is None:
             left_off["no_coordinates"] += 1
             left_off[f"no_coordinates_{state}"] += 1
+            left_off_by_source[dataset] += 1
             continue
         if nid_bad is False and dataset == "nid_aquatic_pesticide" and not in_state("CA", lat, lon):
             left_off["nid_impossible_latitude_held"] += 1
@@ -296,11 +370,12 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             location_method = "coarsened_private_domestic_well"
             location_note = (
                 "Approximate location: private domestic well coordinates are rounded "
-                "to 3 decimal degrees, the same rounding the map uses for survey sections."
+                "to 2 decimal degrees, about 1 km."
             )
+            name_override = "Private domestic well"
             left_off["private_wells_coarsened"] += 1
 
-        name = public_site_name(row, chem_names)
+        name = name_override or public_site_name(row, chem_names)
         key = site_key(row, lat, lon, name)
         site = sites.get(key)
         if site is None:
@@ -308,7 +383,8 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
                 "state": state,
                 "dataset": dataset,
                 "agency": row.get("agency") or "",
-                "station_id": row.get("station_id") or "",
+                "station_id": pwsid or row.get("station_id") or "",
+                "pwsid": pwsid or "",
                 "name": name,
                 "lat": lat,
                 "lon": lon,
@@ -342,6 +418,7 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
                     "name": site["name"],
                     "agency": site["agency"],
                     "station_id": site["station_id"],
+                "pwsid": site.get("pwsid") or "",
                     "dataset": site["dataset"],
                     "state": site["state"],
                     "media": sorted(site["media"]),
@@ -366,8 +443,8 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
                 "units": "as reported",
                 "non_detect": "shown as not detected, never as zero",
                 "privacy": (
-                    "Private domestic well coordinates, if present, are rounded to 3 decimal "
-                    "degrees. Site names omit private individuals, staff names, and street addresses."
+                    "Private domestic well coordinates, if present, are rounded to 2 decimal "
+                    "degrees and identifying well names are dropped. Site names omit private individuals, staff names, and street addresses."
                 ),
             },
             "features": features,
@@ -390,13 +467,15 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             for state in ("CA", "IA", "RI")
         },
         "left_off": dict(left_off),
+        "left_off_by_source": dict(left_off_by_source),
+        "non_pesticide_inside_45113": left_off.get("non_pesticide_analyte_on_map", 0),
         "nid_placed_from_2020_report": placed_nid_from_2020,
         "already_shown_ceden_plumas": left_off["already_shown_on_plumas_map"],
         "sierra_valley_gmd": "excluded entirely; not in the loader and not in this extract",
         "privacy_coarsening": (
-            "Private domestic wells would be rounded to 3 decimal degrees, matching "
-            "public.map_agg. No private domestic well with coordinates was in the mapped set. "
-            "USGS well RI-LTW 142 is a named monitoring well, not a private domestic well."
+            "Private domestic wells are rounded to 2 decimal degrees, about 1 km, and "
+            "identifying well names are dropped. No private domestic well with coordinates "
+            "was in the mapped set. USGS well RI-LTW 142 is a named monitoring well, not a private domestic well."
         ),
         "files": files,
         "not_written_to": [

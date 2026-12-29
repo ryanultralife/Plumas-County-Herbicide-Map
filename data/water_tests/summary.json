@@ -9,8 +9,8 @@
   },
   "shown": {
     "CA": {
-      "sites": 35,
-      "results": 980
+      "sites": 64,
+      "results": 3681
     },
     "IA": {
       "sites": 84,
@@ -26,17 +26,28 @@
     "surrogate": 1590,
     "non_pesticide": 514,
     "non_pesticide_analyte_on_map": 66,
-    "no_coordinates": 3116,
-    "no_coordinates_CA": 3116,
+    "no_coordinates": 52,
+    "no_coordinates_CA": 52,
     "nid_impossible_latitude_held": 2,
     "no_reliable_location_CA": 2,
     "already_shown_on_plumas_map": 6,
-    "already_shown_CA": 6
+    "already_shown_CA": 6,
+    "already_shown_on_plumas_water_systems": 363
   },
+  "left_off_by_source": {
+    "ri_newport_wqp": 66,
+    "cvrwqcb_pra279_passive": 10,
+    "nid_aquatic_pesticide": 2,
+    "ceden_plumas_pesticides": 6,
+    "chester_pud_pesticides": 44,
+    "napa_ncfcwcd_receiving_water": 42,
+    "plumas_sdwis_pesticides": 319
+  },
+  "non_pesticide_inside_45113": 66,
   "nid_placed_from_2020_report": 82,
   "already_shown_ceden_plumas": 6,
   "sierra_valley_gmd": "excluded entirely; not in the loader and not in this extract",
-  "privacy_coarsening": "Private domestic wells would be rounded to 3 decimal degrees, matching public.map_agg. No private domestic well with coordinates was in the mapped set. USGS well RI-LTW 142 is a named monitoring well, not a private domestic well.",
+  "privacy_coarsening": "Private domestic wells are rounded to 2 decimal degrees, about 1 km, and identifying well names are dropped. No private domestic well with coordinates was in the mapped set. USGS well RI-LTW 142 is a named monitoring well, not a private domestic well.",
   "files": {
     "CA": "data/water_tests/ca.geojson",
     "IA": "data/water_tests/ia.geojson",

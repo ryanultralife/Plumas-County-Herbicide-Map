@@ -528,7 +528,7 @@ var DEEPLINK=(function(){
     if({home:1,map:1,data:1,sci:1,raw:1,ledger:1}[tab])out.tab=tab;
     if(g('donate')==='1'||(g('tab')||'').toLowerCase()==='donate')out.donate=true;
     if((g('embed')||'')==='1'){out.embed=true;out.donate=false;document.documentElement.classList.add('embed');}
-    var layer=(g('layer')||'').toLowerCase(); if(layer){out.layer=layer; if(!out.tab) out.tab='map';}
+    var layer=(g('layer')||'').toLowerCase(); if(layer){out.layer=layer; if(!out.tab) out.tab='map'; if(layer==='water-tests'&&!out.county&&!out.region){SCOPE.county=null;SCOPE.region=null;}}
     var ll=(g('ll')||'').split(','), z=parseInt(g('z'),10);
     if(ll.length===2&&isFinite(+ll[0])&&isFinite(+ll[1])){out.view={lat:+ll[0],lng:+ll[1],z:(z>=3&&z<=17)?z:10};}
     var meth=(g('method')||'').toLowerCase();
@@ -1991,8 +1991,20 @@ function startVisitorGeo(){
     applyVisitorCenter(true);
   }).catch(function(){clearTimeout(timer);});
 }
+function fitWaterTests(){
+  if(!map||!window.WaterTests) return;
+  WaterTests.load('CA').then(function(d){
+    if(!d||!d.features||!d.features.length) return;
+    var lats=[], lons=[];
+    d.features.forEach(function(f){var c=f.geometry&&f.geometry.coordinates; if(c&&c.length>=2){lons.push(c[0]); lats.push(c[1]);}});
+    if(!lats.length) return;
+    _progView=true; setTimeout(function(){_progView=false;},400);
+    map.fitBounds([[Math.min.apply(null,lats),Math.min.apply(null,lons)],[Math.max.apply(null,lats),Math.max.apply(null,lons)]],{padding:[28,28],maxZoom:9,animate:false});
+  }).catch(function(){});
+}
 function fitScope(){
   if(!map) return;
+  if(DEEPLINK&&DEEPLINK.layer==='water-tests'&&!DEEPLINK.view){fitWaterTests(); return;}
   if(DEEPLINK&&DEEPLINK.view){var _v=DEEPLINK.view; DEEPLINK.view=null; _progView=true; setTimeout(function(){_progView=false;},400); map.setView([_v.lat,_v.lng],_v.z,{animate:false}); return;}
   var pl=SCOPE.place&&PLACE_BY[SCOPE.place];
   if(pl){_progView=true; setTimeout(function(){_progView=false;},400); map.setView([pl.lat,pl.lng],pl.z||11,{animate:false}); return;}

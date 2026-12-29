@@ -20,10 +20,10 @@ const rhode = read('../states/rhode-island/index.html');
 
 test('extracts are water test results, not spraying, with sites and results', () => {
   assert.equal(ca.metadata.record_type, 'water_pesticide_sample_results_not_applications');
-  assert.equal(ca.features.length, 35);
+  assert.equal(ca.features.length, 64);
   assert.equal(ia.features.length, 84);
   assert.equal(ri.features.length, 104);
-  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 980);
+  assert.equal(ca.features.reduce((n, f) => n + f.properties.n, 0), 3681);
   assert.equal(ia.features.reduce((n, f) => n + f.properties.n, 0), 38005);
   const riResults = ri.features.reduce((n, f) => n + f.properties.n, 0);
   assert.equal(riResults, 2938);
@@ -78,6 +78,7 @@ test('California map wires an on-by-default water-test layer and a layer link', 
   assert.ok(layerCall, 'water-test layer is registered');
   assert.match(layerCall[0], /,\s*true\)/);
   assert.match(html, /layer=water-tests|out\.layer=layer/);
+  assert.match(html, /fitWaterTests/);
   assert.match(html, /Water test results/);
 });
 

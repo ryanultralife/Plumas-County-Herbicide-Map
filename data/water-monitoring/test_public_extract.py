@@ -89,20 +89,29 @@ class PublicExtractTests(unittest.TestCase):
                 self.assertNotIn("sierra", (feature["properties"].get("agency") or "").lower())
                 self.assertNotIn("sierra", (feature["properties"].get("name") or "").lower())
 
-    def test_no_coordinates_are_invented_for_unlocated_drinking_water_sets(self):
+    def test_public_drinking_water_systems_use_the_plumas_placement_method(self):
         datasets = {f["properties"]["dataset"] for f in self.files["CA"]["features"]}
-        for missing in (
+        for placed in (
             "stpud_well_soc",
             "pcwa_pesticide_herbicide",
             "eid_triennial_soc",
-            "plumas_sdwis_pesticides",
-            "chester_pud_pesticides",
-            "napa_ncfcwcd_receiving_water",
             "tcpud_glyphosate",
             "north_tahoe_pud_source_water",
         ):
-            self.assertNotIn(missing, datasets)
-        self.assertEqual(self.summary["left_off"]["no_coordinates"], 3116)
+            self.assertIn(placed, datasets)
+        for already in ("plumas_sdwis_pesticides", "chester_pud_pesticides"):
+            self.assertNotIn(already, datasets)
+        systems = [
+            f for f in self.files["CA"]["features"]
+            if f["properties"]["location_method"] in {"service_area_centroid", "town_centroid_approx"}
+        ]
+        self.assertTrue(systems)
+        for feature in systems:
+            self.assertIn("Approximate system location", feature["properties"]["location_note"])
+            self.assertTrue(feature["properties"]["pwsid"].startswith("CA"))
+        self.assertEqual(self.summary["left_off"]["no_coordinates"], 52)
+        self.assertEqual(self.summary["left_off_by_source"]["napa_ncfcwcd_receiving_water"], 42)
+        self.assertEqual(self.summary["left_off_by_source"]["cvrwqcb_pra279_passive"], 10)
 
     def test_extract_is_not_an_application_total(self):
         self.assertIn("data/ingest_log.json", self.summary["not_written_to"])
