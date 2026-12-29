@@ -145,9 +145,9 @@ The chemical maps do not read this file. Showing these figures needs a separate 
 
 ## Later review of flagged county outliers
 
-Oswego County, 2021, reported use of glyphosate is restored. The 2021 commercial-use product file lists 7,643 gallons of Rodeo in Oswego County, against 16 gallons in 2020. Rodeo is an aquatic glyphosate product.
+Oswego County, 2021, reported use of glyphosate is left out again. The product file is computed from the same reports as the ingredient file, so it does not independently confirm the amount. No independent 2021 source for a large aquatic or right-of-way treatment in that county was found.
 
-Jefferson County, 2021, reported use of triclopyr is restored. The 2021 commercial-use product file lists 2,094 gallons of Vastlan in Jefferson County, and Vastlan was not listed there in 2020. Vastlan is triclopyr choline.
+Jefferson County, 2021, reported use of triclopyr is left out again, for the same reason. No independent 2021 source for a large aquatic or right-of-way treatment in that county was found.
 
 Windham County, Vermont, 2024, reported use of triclopyr is restored. The county report places 5,920 pounds in Highway & Railway. That treatment type was already 2,464 pounds in Windham County in 2023, and statewide triclopyr rose in 2023 and 2024.
 

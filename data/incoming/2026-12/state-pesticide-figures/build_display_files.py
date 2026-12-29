@@ -58,12 +58,9 @@ def caveats(row, geography):
         out.append("Restricted-use pesticide reports only.")
         if row["basis"] == "product":
             out.append("Product weight or volume, not active ingredient.")
-        else:
-            out.append("Pounds of active ingredient.")
     if st == "MN":
-        out.append("Statewide sales of pesticide active ingredients.")
+        out.append("These are sales reported in Minnesota, not the amount used in the state.")
         out.append("Sales for formulating other products are not included.")
-        out.append("A printed amount below 0.01 pound is not included.")
     if st == "NJ":
         out.append("Survey of private agricultural applicators. Response rate 73 percent.")
     if st == "NY":
@@ -72,18 +69,16 @@ def caveats(row, geography):
         else:
             out.append("Commercial applicator applications.")
         if row["geography"] == "statewide" and row["year"] in ("2022", "2023", "2024"):
-            out.append("Statewide top-ten list only. A chemical missing from the list is not zero.")
-        if geography == "statewide" and row["year"] in ("2020", "2021"):
-            out.append("Sum of county rows, including rows with no assigned county.")
+            out.append("This statewide total uses the top-ten list, so forms that were not in the top ten are left out and the total may be incomplete.")
     if st == "VT":
         out.append("Reported use by certified commercial, non-commercial, and government applicators.")
     if st == "MD":
-        out.append("Survey estimate.")
         if geography == "county":
-            out.append("County lists are the top 10 publishable pesticides only. A chemical missing from a county list is not zero.")
+            out.append("County lists show only the top 10 pesticides. A chemical missing from a county list is not zero, and the total may be incomplete.")
+        else:
+            out.append("A form that was not published is left out, so the total may be incomplete.")
     if row["basis"] == "active ingredient":
         out.append("Forms are summed as reported, not converted to acid equivalent.")
-    # unique preserve order
     seen = []
     for c in out:
         if c not in seen:
@@ -101,20 +96,20 @@ def usable(row):
 def withheld_note(rows):
     statuses = {r["value_status"] for r in rows}
     if "suspect" in statuses:
-        return "This county-year is withheld as suspect and is not shown as a number."
+        return "This year's figure looks unusually high and is left out until it's confirmed."
     if "archive_disagrees_with_dec_report" in statuses:
-        return "This county-year is withheld because the archived 2022 county files disagree with the DEC 2022 annual report."
+        return "This year's county figure is left out because the 2022 county files do not match the state annual report."
     if "does_not_match_later_statewide_revision" in statuses:
-        return "This county-year is withheld because the county report does not match the later statewide revision."
+        return "This year's county figure is left out because it does not match the later statewide figure."
     if "suspect_county_label" in statuses:
-        return "This county-year is withheld because the county label is suspect."
+        return "This year's figure is left out because the county name on the source table is unclear."
     if "not_publishable" in statuses:
-        return "This value was not publishable. It is missing, not zero."
+        return "This figure was not published. It is missing, not zero."
     if "less_than_0.01_lb" in statuses:
-        return "The source printed an amount below 0.01 pound, which is not a confirmed zero."
+        return "The source printed an amount too small to show as a confirmed quantity."
     if any("mixture" in r["ingredient_as_reported"].lower() or "acuron" in (r["product_name"] + " " + r["ingredient_as_reported"]).lower() for r in rows):
         return "The only listed product is a mixture, and it is not added to this chemical."
-    return "This county-year is withheld and is not shown as a number."
+    return "This year's figure is left out until it is confirmed."
 
 def entry(year, amount, unit, basis, row, geography, extra=None):
     item = {
@@ -178,20 +173,29 @@ for (chemical, state), group in sorted(by.items()):
                 if state == "NY" and year == "2022":
                     continue
                 usable_c = [r for r in countyish if usable(r) and r["amount"] != ""]
-                excluded = [r for r in countyish if not usable(r)]
-                # If any excluded numeric row exists, the county sum is not a complete statewide total.
-                if excluded and any(r["amount"] != "" for r in excluded):
-                    # still allow sum only if excluded rows are below precision or formulating, which are intentionally omitted
-                    blocking = [r for r in excluded if r["value_status"] not in ("less_than_0.01_lb",) and r["product_type"] != "FORMULATING" and r["basis"] != "product"]
-                    if blocking:
-                        sample = excluded[0]
-                        statewide.append(entry(year, None, sample["unit"], sample["basis"], sample, "statewide", {"note": "A statewide total is not shown because some county rows for this year are withheld."}))
-                        continue
+                excluded = [r for r in countyish if not usable(r) and r["amount"] != ""]
+                blocking = [r for r in excluded if r["value_status"] not in ("less_than_0.01_lb",) and r["product_type"] != "FORMULATING" and not (r["basis"] == "product" and ("mixture" in r["ingredient_as_reported"].lower() or "acuron" in (r["product_name"] + " " + r["ingredient_as_reported"]).lower()))]
+                left_out = []
+                for r in blocking:
+                    if r["geography"] == "county":
+                        name = county_key(state, r["county"])
+                    else:
+                        name = "places with no assigned county"
+                    if name not in left_out:
+                        left_out.append(name)
                 buckets = collections.defaultdict(lambda: {"amount": 0.0, "row": None})
                 for r in usable_c:
                     add_amount(buckets, r)
+                if not buckets and blocking:
+                    sample = blocking[0]
+                    statewide.append(entry(year, None, sample["unit"], sample["basis"], sample, "statewide", {"note": "This year's statewide figure is left out because the county figures are left out."}))
+                    continue
                 for (yy, unit, basis), info in buckets.items():
-                    statewide.append(entry(yy, info["amount"], unit, basis, info["row"], "statewide"))
+                    item = entry(yy, info["amount"], unit, basis, info["row"], "statewide")
+                    if left_out:
+                        names = ", ".join(left_out)
+                        item["caveats"] = item["caveats"] + ["This statewide figure leaves out " + names + ", where the figure is left out until it is confirmed."]
+                    statewide.append(item)
 
         # county lists
         for r in krows:
