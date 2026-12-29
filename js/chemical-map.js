@@ -209,12 +209,81 @@
     });
   }
 
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var SENT = { sent: 1, acknowledged: 1, awaiting_us: 1, delivered: 1, ingested: 1, refused: 1, filed: 1 };
+
+  function monthAsked(sent) {
+    var m = String(sent || '').slice(0, 7).split('-');
+    if (m.length < 2 || !MONTHS[Number(m[1]) - 1]) return '';
+    return MONTHS[Number(m[1]) - 1] + ' ' + m[0];
+  }
+
+  function covers2020(r) {
+    var blob = [r.program, r.notes, r.outcome].join(' ');
+    var years = blob.match(/20\d{2}/g) || [];
+    if (years.some(function (y) { return Number(y) >= 2020; })) return true;
+    return /2020-present|2020 onward|present/i.test(blob);
+  }
+
+  function requestState(r) {
+    var county = String(r.county || '');
+    var m = county.match(/,\s*([A-Z]{2})\b/);
+    if (m) return m[1];
+    return '';
+  }
+
+  function requestScore(r) {
+    var blob = ((r.agency || '') + ' ' + (r.program || '')).toLowerCase();
+    var county = String(r.county || '').toLowerCase();
+    var s = 0;
+    if (/agriculture|pesticide/.test(blob)) s += 8;
+    if (/farm-use|farm use|sales|chemical/.test(blob)) s += 5;
+    if (/statewide/.test(county)) s += 3;
+    return s;
+  }
+
+  function fillNewerRecords(meta) {
+    var slot = document.querySelector('[data-newer-records]');
+    if (!slot || meta.source !== 'usgs') return;
+    if (meta.scope === 'national') {
+      slot.textContent = 'SprayMap is seeking newer records.';
+      return;
+    }
+    fetch('/data/records_requests.json').then(function (r) {
+      if (!r.ok) throw new Error('requests ' + r.status);
+      return r.json();
+    }).then(function (data) {
+      var rows = (data.requests || []).filter(function (r) {
+        return SENT[r.status] && r.sent && covers2020(r) && requestState(r) === meta.state;
+      });
+      rows.sort(function (a, b) { return requestScore(b) - requestScore(a); });
+      var picked = [];
+      var seen = {};
+      rows.forEach(function (r) {
+        var name = String(r.agency || '').split(',')[0].trim();
+        if (!name || seen[name] || picked.length >= 3) return;
+        seen[name] = 1;
+        picked.push(name + ' (' + monthAsked(r.sent) + ')');
+      });
+      if (!picked.length) {
+        slot.textContent = 'No newer county-level figures are published.';
+        return;
+      }
+      slot.textContent = 'SprayMap is seeking newer records and has asked ' + picked.join('; ') + '.';
+    }).catch(function () {
+      slot.textContent = 'No newer county-level figures are published.';
+    });
+  }
+
   function boot() {
     if (!document.getElementById('chem-page')) return;
     fetch('/data/chemical_links_index.json').then(function (r) {
       if (!r.ok) throw new Error('index ' + r.status);
       return r.json();
-    }).then(start).catch(function () {
+    }).then(function (index) {
+      start(index);
+      fillNewerRecords(pageMeta());
+    }).catch(function () {
       var box = document.getElementById('county-hit');
       if (box) box.innerHTML = '<p class="miss">County figures could not be loaded.</p>';
     });

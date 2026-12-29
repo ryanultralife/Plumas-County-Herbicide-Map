@@ -20,6 +20,11 @@ test('chemical index lists live pages and county figures', () => {
   assert.deepEqual(index.counties.PA.glyphosate['071'].slice(0, 2), [1559939, 1575390]);
   assert.ok(index.california.glyphosate);
   assert.equal(index.reconcile_farm_use_estimates.mismatches, 0);
+  assert.match(index.county_array.usgs, /low_lb, high_lb, first_year, last_year, missing_low_years, latest_year_high_lb/);
+  const caDicamba = index.pages.find((p) => p.scope === 'california' && p.chem === 'dicamba');
+  assert.ok(caDicamba.lb > 250000);
+  assert.equal(caDicamba.latest_year, 2025);
+  assert.match(index.county_array.california, /2020-2025/);
 });
 
 test('chemical pages keep unique preview images and state pages keep theirs', () => {
@@ -32,6 +37,13 @@ test('chemical pages keep unique preview images and state pages keep theirs', ()
   assert.match(tx, /\/states\/texas\/chemicals\/atrazine\//);
   const us = fs.readFileSync(path.join(root, 'chemicals/atrazine/index.html'), 'utf8');
   assert.match(us, /chemicals\/maps\/atrazine\.png/);
+  assert.match(us, /2013–2019 \(2018–19 preliminary\)/);
+  assert.match(us, /newest county-level estimates published/);
+  assert.match(us, /March 2027/);
+  assert.match(us, /≤ .+ lb/);
+  const ca = fs.readFileSync(path.join(root, 'chemicals/dicamba/california/index.html'), 'utf8');
+  assert.match(ca, /DIGLYCOLAMINE SALT OF 3,6-DICHLORO-O-ANISIC ACID/);
+  assert.match(ca, /Combined names: [^<]*; /);
 });
 
 test('county lookup helper matches Travis', () => {

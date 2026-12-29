@@ -72,7 +72,8 @@ CDPR_FILES = {
     2023: "https://files.cdpr.ca.gov/pub/outgoing/pur/data/2023_pur_report_textfiles/County_totals/2023_chemical_subtotals_by_county_pounds_apps_acres.txt",
 }
 CDPR_2024_ZIP = "https://files.cdpr.ca.gov/pub/outgoing/pur/data/2024_pur_report_textfiles.zip"
-CENSUS_SHP = "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_20m.zip"
+# 2021 boundaries still use Connecticut counties. Later cartographic files use planning regions, which do not match USGS county FIPS.
+CENSUS_SHP = "https://www2.census.gov/geo/tiger/GENZ2021/shp/cb_2021_us_county_20m.zip"
 CENSUS_NAMES = "https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt"
 
 FONT_REG = "/usr/share/fonts/truetype/macos/Inter-Regular.ttf"
@@ -148,13 +149,13 @@ def load_county_names():
 
 
 def load_shapes():
-    zpath = fetch(CENSUS_SHP, CACHE / "geo" / "cb_2023_us_county_20m.zip")
-    shpdir = CACHE / "geo" / "shp"
-    if not (shpdir / "cb_2023_us_county_20m.shp").exists():
+    zpath = fetch(CENSUS_SHP, CACHE / "geo" / "cb_2021_us_county_20m.zip")
+    shpdir = CACHE / "geo" / "shp2021"
+    if not (shpdir / "cb_2021_us_county_20m.shp").exists():
         shpdir.mkdir(parents=True, exist_ok=True)
         with zipfile.ZipFile(zpath) as z:
             z.extractall(shpdir)
-    reader = shapefile.Reader(str(shpdir / "cb_2023_us_county_20m"))
+    reader = shapefile.Reader(str(shpdir / "cb_2021_us_county_20m"))
     fields = [f[0] for f in reader.fields[1:]]
     out = []
     for sr in reader.iterShapeRecords():
@@ -272,13 +273,22 @@ def ca_ai(name: str):
         return "atrazine"
     if n == "GLYPHOSATE" or n.startswith("GLYPHOSATE,") or n.startswith("GLYPHOSATE-"):
         return "glyphosate"
-    if n.startswith("2,4-DB") or n.startswith("2,4-DP"):
+    if n.startswith("2,4-DB") or n.startswith("2,4-DP") or n.startswith("2-(2,4-D"):
         return None
     if n == "2,4-D" or n.startswith("2,4-D,") or n.startswith("2,4-DICHLOROPHENOXYACETIC ACID"):
         return "2-4-d"
     if n == "PARAQUAT" or n.startswith("PARAQUAT ") or n.startswith("PARAQUAT,"):
         return "paraquat"
-    if n == "DICAMBA" or n.startswith("DICAMBA,") or n.startswith("DICAMBA "):
+    # Dicamba is 3,6-dichloro-o-anisic acid / 3,6-dichloro-2-methoxybenzoic acid.
+    # CDPR's main California form is named as the diglycolamine salt of that acid.
+    if (
+        n == "DICAMBA"
+        or n.startswith("DICAMBA,")
+        or n.startswith("DICAMBA ")
+        or "3,6-DICHLORO-O-ANISIC ACID" in n
+        or "3,6-DICHLORO-2-METHOXYBENZOIC" in n
+        or "DICHLORO-O-ANISIC ACID" in n
+    ):
         return "dicamba"
     if n.startswith("GLUFOSINATE"):
         return "glufosinate"
@@ -324,6 +334,15 @@ def load_ca_pur():
         county = row["County"].strip().title()
         totals[chem][county][2024] += parse_pounds(row["Pounds_Applied"])
         salts[chem].add(row["Chemical"])
+    path_2025 = ROOT / "data" / "cdpr_pur_2025_county_chemical.csv"
+    with open(path_2025, encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            chem = ca_ai(row["Chemical"])
+            if not chem:
+                continue
+            county = row["County"].strip().title()
+            totals[chem][county][2025] += parse_pounds(row["Pounds_Applied"])
+            salts[chem].add(row["Chemical"])
     return totals, salts
 
 
@@ -336,16 +355,77 @@ def ca_county_fips(names):
     return out
 
 
-def color_for(value, vmin, vmax):
+def fmt_break(n):
+    n = float(n)
+    if n >= 1_000_000:
+        return f"{n/1_000_000:.1f}M"
+    if n >= 10_000:
+        return f"{n/1000:.0f}K"
+    if n >= 1000:
+        return f"{n/1000:.1f}K"
+    return f"{n:.0f}"
+
+
+def quantile_breaks(values, n_classes=6):
+    present = sorted(v for v in values.values() if v is not None and v > 0)
+    if not present:
+        return []
+    raw = []
+    for i in range(1, n_classes):
+        idx = min(len(present) - 1, max(0, int(round(i * len(present) / n_classes)) - 1))
+        raw.append(present[idx])
+    breaks = []
+    for b in raw:
+        if not breaks or b > breaks[-1]:
+            breaks.append(b)
+    return breaks
+
+
+def class_index(value, breaks):
     if value is None:
+        return None
+    if value <= 0 or not breaks:
+        return 0
+    for i, edge in enumerate(breaks):
+        if value <= edge:
+            return i
+    return min(len(breaks), len(COLORS) - 1)
+
+
+def color_for(value, breaks):
+    idx = class_index(value, breaks)
+    if idx is None:
         return hex_rgb(MISSING)
-    if value <= 0:
-        return hex_rgb(COLORS[0])
-    if vmax <= vmin:
-        t = 1.0
-    else:
-        t = (math.log10(max(value, vmin)) - math.log10(vmin)) / (math.log10(vmax) - math.log10(vmin))
-    return lerp_color(t)
+    return hex_rgb(COLORS[min(idx, len(COLORS) - 1)])
+
+
+def legend_labels(breaks):
+    if not breaks:
+        return ["0"]
+    labels = [f"≤ {fmt_break(breaks[0])} lb"]
+    for i in range(1, len(breaks)):
+        labels.append(f"{fmt_break(breaks[i-1])}–{fmt_break(breaks[i])} lb")
+    labels.append(f"> {fmt_break(breaks[-1])} lb")
+    return labels
+
+
+def legend_html(breaks, missing_label="No estimate"):
+    labels = legend_labels(breaks)
+    swatches = []
+    for i, label in enumerate(labels):
+        color = COLORS[min(i, len(COLORS) - 1)]
+        swatches.append(f'<span class="swatch"><i style="background:{color}"></i>{html_escape(label)}</span>')
+    swatches.append(f'<span class="swatch"><i class="na"></i>{html_escape(missing_label)}</span>')
+    return '<div class="legend">' + "".join(swatches) + "</div>"
+
+
+def years_with_prelim(years):
+    span = f"{years[0]}–{years[-1]}" if years[0] != years[-1] else str(years[0])
+    if years[-1] >= 2019:
+        return f"{span} (2018–19 preliminary)"
+    if years[-1] == 2018:
+        return f"{span} (2018 preliminary)"
+    return span
 
 
 def draw_preview(path, title, place, years, source, total_line, latest_line, shapes, values, lat0, highlight=None):
@@ -359,11 +439,9 @@ def draw_preview(path, title, place, years, source, total_line, latest_line, sha
         projected.append(project_rings(rings, lat0))
         geoids.append(geoid)
     tf = fit_transform(bounds(projected), map_box)
-    present = [v for v in values.values() if v is not None and v > 0]
-    vmin = max(min(present), 1) if present else 1
-    vmax = max(present) if present else 1
+    breaks = quantile_breaks(values)
     for geoid, rings in zip(geoids, projected):
-        fill = color_for(values.get(geoid), vmin, vmax)
+        fill = color_for(values.get(geoid), breaks)
         outline = (255, 255, 255) if highlight and geoid == highlight else hex_rgb(BG)
         width = 3 if highlight and geoid == highlight else 1
         for ring in rings:
@@ -371,15 +449,16 @@ def draw_preview(path, title, place, years, source, total_line, latest_line, sha
             draw.polygon(pts, fill=fill, outline=outline)
             if width > 1:
                 draw.line(pts + [pts[0]], fill=outline, width=width)
-    # legend bar
-    lx0, ly0, lx1, ly1 = 48, 888, 520, 910
-    for i in range(lx1 - lx0):
-        col = lerp_color(i / max(lx1 - lx0 - 1, 1))
-        draw.line([(lx0 + i, ly0), (lx0 + i, ly1)], fill=col)
-    draw.text((48, 862), "Lower", font=font(16), fill=(201, 209, 217))
-    draw.text((470, 862), "Higher", font=font(16), fill=(201, 209, 217))
-    draw.rectangle((540, 890, 558, 908), fill=hex_rgb(MISSING), outline=(48, 54, 61))
-    draw.text((566, 888), "No estimate (missing, not zero)", font=font(16), fill=(201, 209, 217))
+    labels = legend_labels(breaks)
+    x0 = 36
+    y0 = 868
+    for i, label in enumerate(labels):
+        color = hex_rgb(COLORS[min(i, len(COLORS) - 1)])
+        draw.rectangle((x0, y0, x0 + 22, y0 + 18), fill=color, outline=(48, 54, 61))
+        draw.text((x0 + 28, y0 - 1), label, font=font(15), fill=(201, 209, 217))
+        x0 += 28 + max(78, 8 * len(label))
+    draw.rectangle((x0, y0, x0 + 22, y0 + 18), fill=hex_rgb(MISSING), outline=(48, 54, 61))
+    draw.text((x0 + 28, y0 - 1), "No estimate", font=font(15), fill=(201, 209, 217))
 
     # right panel
     x = 1010
@@ -400,6 +479,7 @@ def draw_preview(path, title, place, years, source, total_line, latest_line, sha
     draw.text((x, 860), "spraymapca.org", font=font(24, True), fill=(88, 166, 255))
     path.parent.mkdir(parents=True, exist_ok=True)
     img.save(path, "PNG", optimize=True, compress_level=9)
+    return breaks
 
 
 def svg_map(shapes, values, lat0, width=980, height=820, min_step=1.2):
@@ -409,12 +489,10 @@ def svg_map(shapes, values, lat0, width=980, height=820, min_step=1.2):
         projected.append(project_rings(rings, lat0))
         geoids.append(geoid)
     tf = fit_transform(bounds(projected), (8, 8, width - 8, height - 8))
-    present = [v for v in values.values() if v is not None and v > 0]
-    vmin = max(min(present), 1) if present else 1
-    vmax = max(present) if present else 1
+    breaks = quantile_breaks(values)
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img">']
     for geoid, rings in zip(geoids, projected):
-        fill = "#{:02x}{:02x}{:02x}".format(*color_for(values.get(geoid), vmin, vmax))
+        fill = "#{:02x}{:02x}{:02x}".format(*color_for(values.get(geoid), breaks))
         d = []
         for ring in rings:
             pts = [tf(x, y) for x, y in ring]
@@ -456,7 +534,15 @@ def chem_switch_html(scope, current, available, state_slug=None):
     return '<div class="chem-switch"><h2>Switch chemical</h2><ul>' + "".join(items) + "</ul></div>"
 
 
-def page_html(*, title, description, canonical, image, image_alt, h1, sub, svg, panel, source_note, extra_head=""):
+USGS_NOTE = (
+    '<p class="newer" id="newer-records">These are the newest county-level estimates published. '
+    'USGS says final 2018–2022 estimates are due in March 2027 '
+    '(<a href="https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/">USGS county-level maps</a>). '
+    '<span data-newer-records>No newer county-level figures are published.</span></p>'
+)
+
+
+def page_html(*, title, description, canonical, image, image_alt, h1, sub, svg, panel, source_note, extra_head="", legend="", usgs_note=""):
     img_url = SITE + image
     can_url = SITE + canonical
     return f"""<!DOCTYPE html>
@@ -486,10 +572,11 @@ def page_html(*, title, description, canonical, image, image_alt, h1, sub, svg, 
 {extra_head}
 <header class="top"><a class="brand" href="/?state=ca">SPRAYMAP</a><nav><a href="/chemicals/">Chemical maps</a><a href="/states/">All state maps</a><a href="/?state=ca">Live map</a><a href="https://x.com/SprayMap">@SprayMap on X</a></nav></header>
 <h1>{h1}</h1><p class="sub">{sub}</p>
+{usgs_note}
 <div id="county-banner" class="county-banner" hidden></div>
 <div class="layout">
 <figure class="map">{svg}<div class="hint">Click a county or use the lookup. Add ?county=Name to highlight it.</div>
-<div class="legend"><span>Lower</span><i></i><span>Higher</span><span class="na" title="No estimate"></span><span>No estimate</span></div>
+{legend}
 </figure>
 <aside class="panel">
 {panel}
@@ -575,9 +662,9 @@ def main():
     for slug, chem_name, _ in CHEMS:
         counties = ca_totals.get(slug, {})
         total = sum(sum(years.values()) for years in counties.values())
-        latest = 2024
+        latest = 2025
         latest_total = sum(years.get(latest, 0.0) for years in counties.values())
-        rec = {"total": total, "latest": latest, "latest_total": latest_total, "counties": sum(1 for c, ys in counties.items() if sum(ys.values()) > 0), "years": [2020, 2021, 2022, 2023, 2024]}
+        rec = {"total": total, "latest": latest, "latest_total": latest_total, "counties": sum(1 for c, ys in counties.items() if sum(ys.values()) > 0), "years": [2020, 2021, 2022, 2023, 2024, 2025]}
         ca_sum[slug] = rec
         if total < MIN_HIGH_LB:
             skipped.append({"state": "CA", "chem": slug, "reason": f"negligible reported use {round(total)} lb"})
@@ -644,7 +731,7 @@ def main():
             if total <= 0:
                 continue
             chem_block[geoid] = {"n": county_name + " County" if not county_name.endswith("County") else county_name,
-                                 "lb": round(total), "latest": round(years.get(2024, 0.0)), "y0": 2020, "y1": 2024}
+                                 "lb": round(total), "latest": round(years.get(2025, 0.0)), "y0": 2020, "y1": 2025}
         ca_index[slug] = chem_block
 
     # fix CA county matching more carefully
@@ -664,7 +751,7 @@ def main():
             if total < 0.5:
                 continue
             pretty = names[geoid]
-            chem_block[geoid] = {"n": pretty, "lb": round(total), "latest": round(years.get(2024, 0.0)), "y0": 2020, "y1": 2024}
+            chem_block[geoid] = {"n": pretty, "lb": round(total), "latest": round(years.get(2025, 0.0)), "y0": 2020, "y1": 2025}
         ca_index[slug] = chem_block
 
     available_by_state = defaultdict(set)
@@ -677,18 +764,17 @@ def main():
     for slug, chem_name, _ in CHEMS:
         rec = national[slug]
         years = rec["years"]
-        year_label = f"{years[0]}–{years[-1]}"
-        prelim = "2018–2019 preliminary" if years[-1] >= 2018 else ("2018 preliminary" if years[-1] == 2018 else "")
+        year_label = years_with_prelim(years)
         values = {}
         for geoid, rings in national_shapes:
             crec = county.get((geoid, slug))
             values[geoid] = None if not crec else crec["high"]
         img_path = ROOT / "chemicals" / "maps" / f"{slug}.png"
         latest_year = rec["latest"]
-        draw_preview(
+        breaks = draw_preview(
             img_path, chem_name, "United States",
-            f"{year_label}  {prelim}".strip(),
-            ["USGS estimates of farm use", "Agricultural use only", "Not spray records", "Source: USGS PNSP"],
+            year_label,
+            ["USGS estimates of farm use", "Newest county data published", "Not spray records", "Source: USGS PNSP"],
             f"High est. {fmt_lb(rec['high'])}",
             [f"Low to high: {fmt_lb(rec['low'])} to {fmt_lb(rec['high'])}",
              f"{latest_year} high est. {fmt_lb(rec['latest_high'])}"],
@@ -714,7 +800,7 @@ def main():
 {chem_switch_html('national', slug, avail)}
 {lookup_block()}
 <div class="actions"><a class="btn primary" href="/chemicals/{slug}/california/">California reported use</a><a class="btn secondary" href="/states/">All state maps</a></div>
-<p class="note">USGS estimates of farm use, not spray records. Blank low estimates are missing, not zero. {prelim + '. ' if prelim else ''}California reported-use maps use CDPR Pesticide Use Reports and are not on this USGS color scale. Alaska and Hawaii are outside this county series.</p>"""
+<p class="note">USGS estimates of farm use, not spray records. Blank low estimates are missing, not zero. Color classes are quantiles of counties with estimates on this map. California reported-use maps use CDPR Pesticide Use Reports and are not on this USGS color scale. Alaska and Hawaii are outside this county series.</p>"""
         svg = svg_map(national_shapes, values, 37.5, 1100, 720, min_step=2.0)
         desc = f"{chem_name} map for the United States: USGS farm-use high estimate {fmt_lb(rec['high'])}, {year_label}. County choropleth. Not spray records."
         html = page_html(
@@ -727,8 +813,10 @@ def main():
             sub=f"USGS estimates of agricultural use by county, {year_label}. Not spray records.",
             svg=svg,
             panel=panel,
+            legend=legend_html(breaks),
             source_note='Source: U.S. Geological Survey Pesticide National Synthesis Project county estimates. <a href="https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/">USGS county-level maps</a>.',
             extra_head=f'<div id="chem-page" data-chem="{slug}" data-scope="national" data-source="usgs" hidden></div>',
+            usgs_note=USGS_NOTE,
         )
         write_html(ROOT / "chemicals" / slug / "index.html", html)
         pages.append({
@@ -745,12 +833,7 @@ def main():
         chem_name = CHEM_BY_SLUG[slug][1]
         rec = state_sum[(abbr, slug)]
         years = rec["years"]
-        year_label = f"{years[0]}–{years[-1]}"
-        prelim = ""
-        if years[-1] == 2019:
-            prelim = "2018–2019 preliminary"
-        elif years[-1] == 2018:
-            prelim = "2018 preliminary"
+        year_label = years_with_prelim(years)
         st = ABBR_TO_FIPS[abbr]
         values = {}
         for geoid, rings in shapes_by_state[st]:
@@ -758,10 +841,10 @@ def main():
             values[geoid] = None if not crec else crec["high"]
         img_rel = f"/states/maps/chemicals/{abbr.lower()}-{slug}.png"
         lat0 = 37.5
-        draw_preview(
+        breaks = draw_preview(
             ROOT / img_rel.lstrip("/"), chem_name, STATE_NAMES[abbr],
-            f"{year_label}  {prelim}".strip(),
-            ["USGS estimates of farm use", "Agricultural use only", "Not spray records", "Source: USGS PNSP"],
+            year_label,
+            ["USGS estimates of farm use", "Newest county data published", "Not spray records", "Source: USGS PNSP"],
             f"High est. {fmt_lb(rec['high'])}",
             [f"Low to high: {fmt_lb(rec['low'])} to {fmt_lb(rec['high'])}",
              f"{rec['latest']} high est. {fmt_lb(rec['latest_high'])}"],
@@ -784,7 +867,7 @@ def main():
 {chem_switch_html('state', slug, available_by_state[abbr], state_slug)}
 {lookup_block()}
 <div class="actions"><a class="btn primary" href="{back}">{html_escape(STATE_NAMES[abbr])} state map</a><a class="btn secondary" href="/chemicals/{slug}/">National {html_escape(chem_name)} map</a></div>
-<p class="note">USGS estimates of farm use, not spray records. Blank low estimates are missing, not zero. {prelim + '. ' if prelim else ''}County lookup uses the same estimates.</p>"""
+<p class="note">USGS estimates of farm use, not spray records. Blank low estimates are missing, not zero. Color classes are quantiles of counties with estimates on this map. County lookup uses the same estimates.</p>"""
         svg = svg_map(shapes_by_state[st], values, lat0)
         desc = f"{chem_name} map for {STATE_NAMES[abbr]}: USGS farm-use high estimate {fmt_lb(rec['high'])}, {year_label}. County choropleth. Not spray records."
         html = page_html(
@@ -797,8 +880,10 @@ def main():
             sub=f"USGS estimates of agricultural use by county, {year_label}. Not spray records.",
             svg=svg,
             panel=panel,
+            legend=legend_html(breaks),
             source_note='Source: U.S. Geological Survey Pesticide National Synthesis Project county estimates. <a href="https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/">USGS county-level maps</a>.',
             extra_head=f'<div id="chem-page" data-chem="{slug}" data-scope="state" data-state="{abbr}" data-source="usgs" hidden></div>',
+            usgs_note=USGS_NOTE,
         )
         write_html(ROOT / "states" / state_slug / "chemicals" / slug / "index.html", html)
         pages.append({
@@ -824,46 +909,47 @@ def main():
             # pounds of this active ingredient in that file, which is zero reported use.
             values[geoid] = county_lbs.get(geoid, 0)
         img_rel = f"/chemicals/maps/ca-{slug}.png"
-        draw_preview(
+        breaks = draw_preview(
             ROOT / img_rel.lstrip("/"), chem_name, "California",
-            "2020–2024 reported use",
+            "2020–2025 reported use",
             ["CDPR Pesticide Use Reports", "Salts of the same AI combined", "Reported use, not USGS estimates", "Source: CDPR PUR"],
             f"{fmt_lb(rec['total'])} reported",
-            [f"2024: {fmt_lb(rec['latest_total'])}", f"{rec['counties']} counties with reported use"],
+            [f"2025: {fmt_lb(rec['latest_total'])}", f"{rec['counties']} counties with reported use"],
             ca_shapes, values, 37.5,
         )
         tops = sorted(((info["lb"], info["n"], geoid) for geoid, info in ca_index[slug].items()), reverse=True)
         top_html = "".join(
             f"<li><span>{html_escape(name)}</span><span>{fmt_lb(lb)}</span></li>" for lb, name, geoid in tops[:8]
         )
-        panel = f"""<div class="stat"><div class="k" style="color:#e3b341">CDPR reported use, 2020–2024</div><div class="v">{fmt_lb(rec['total'])}</div><div class="n">{rec['counties']} counties. Salts and related forms of this active ingredient are combined.</div></div>
-<div class="stat"><div class="k" style="color:#58a6ff">Latest complete year (2024)</div><div class="v">{fmt_lb(rec['latest_total'])}</div><div class="n">Public CDPR annual report county chemical subtotals.</div></div>
+        panel = f"""<div class="stat"><div class="k" style="color:#e3b341">CDPR reported use, 2020–2025</div><div class="v">{fmt_lb(rec['total'])}</div><div class="n">{rec['counties']} counties. Salts and related forms of this active ingredient are combined.</div></div>
+<div class="stat"><div class="k" style="color:#58a6ff">Latest year (2025)</div><div class="v">{fmt_lb(rec['latest_total'])}</div><div class="n">2025 county totals from CDPR statewide PUR data released on public records request #26-1234.</div></div>
 <div class="top3"><h2>Top counties by reported pounds</h2><ol>{top_html}</ol></div>
 {chem_switch_html('california', slug, set(live_ca))}
 {lookup_block()}
 <div class="actions"><a class="btn primary" href="/?state=ca">California live map</a><a class="btn secondary" href="/chemicals/{slug}/">National {html_escape(chem_name)} USGS map</a></div>
-<p class="note">These figures are CDPR reported use, not USGS farm-use estimates. They are not on the USGS color scale. Combined names: {html_escape(', '.join(sorted(ca_salts[slug])))}.</p>"""
+<p class="note">These figures are CDPR reported use, not USGS farm-use estimates. They are not on the USGS color scale. Color classes are quantiles of counties with reported use on this map. Combined names: {html_escape('; '.join(sorted(ca_salts[slug])))}.</p>"""
         svg = svg_map(ca_shapes, values, 37.5)
-        desc = f"{chem_name} map for California: CDPR reported use {fmt_lb(rec['total'])}, 2020–2024. County choropleth of Pesticide Use Reports."
+        desc = f"{chem_name} map for California: CDPR reported use {fmt_lb(rec['total'])}, 2020–2025. County choropleth of Pesticide Use Reports."
         html = page_html(
             title=f"{chem_name} reported-use map, California | SprayMap",
             description=desc,
             canonical=f"/chemicals/{slug}/california/",
             image=img_rel,
-            image_alt=f"{chem_name} CDPR reported-use map of California, 2020-2024",
+            image_alt=f"{chem_name} CDPR reported-use map of California, 2020-2025",
             h1=f"{chem_name} in California",
-            sub="CDPR Pesticide Use Report pounds by county, 2020–2024. Reported use.",
+            sub="CDPR Pesticide Use Report pounds by county, 2020–2025. Reported use.",
             svg=svg,
             panel=panel,
-            source_note='Source: California Department of Pesticide Regulation, Pesticide Use Report county chemical subtotals, 2020–2024. <a href="https://files.cdpr.ca.gov/pub/outgoing/pur/data/">CDPR PUR archive</a>.',
+            legend=legend_html(breaks, missing_label="No reported use"),
+            source_note='Source: California Department of Pesticide Regulation, Pesticide Use Report county chemical subtotals, 2020–2024, from the <a href="https://files.cdpr.ca.gov/pub/outgoing/pur/data/">CDPR PUR archive</a>. 2025 county totals are summed from CDPR statewide 2025 Pesticide Use Report data released on public records request #26-1234.',
             extra_head=f'<div id="chem-page" data-chem="{slug}" data-scope="california" data-state="CA" data-source="cdpr" hidden></div>',
         )
         write_html(ROOT / "chemicals" / slug / "california" / "index.html", html)
         pages.append({
             "url": f"{SITE}/chemicals/{slug}/california/",
             "chem": slug, "scope": "california", "state": "CA", "place": "California",
-            "years": "2020-2024", "source": "CDPR Pesticide Use Reports, reported use",
-            "lb": round(rec["total"]), "latest_year": 2024, "latest_lb": round(rec["latest_total"]),
+            "years": "2020-2025", "source": "CDPR Pesticide Use Reports, reported use; 2025 from statewide PUR data released on public records request #26-1234",
+            "lb": round(rec["total"]), "latest_year": 2025, "latest_lb": round(rec["latest_total"]),
             "image": SITE + img_rel,
         })
 
@@ -889,13 +975,17 @@ def main():
 <h1>Chemical maps</h1>
 <p class="sub">One map per herbicide. Outside California the figures are USGS estimates of farm use, not spray records. California maps use CDPR reported use.</p>
 <div class="actions">{''.join(hub_items)}</div>
-<p class="note">Each chemical page has its own preview image naming the chemical, place, years and source.</p>
+<p class="note">Each chemical page has its own preview image naming the chemical, place, years and source. California reported-use maps: <a href="/chemicals/atrazine/california/">atrazine</a>, <a href="/chemicals/glyphosate/california/">glyphosate</a>, <a href="/chemicals/2-4-d/california/">2,4-D</a>, <a href="/chemicals/paraquat/california/">paraquat</a>, <a href="/chemicals/dicamba/california/">dicamba</a>, <a href="/chemicals/glufosinate/california/">glufosinate</a>, <a href="/chemicals/triclopyr/california/">triclopyr</a>, <a href="/chemicals/simazine/california/">simazine</a>.</p>
 </div></body></html>
 """
     write_html(ROOT / "chemicals" / "index.html", hub)
 
     index = {
         "about": "Live chemical-map URLs and compact county figures for SprayMap replies. USGS figures are farm-use estimates in pounds, not spray records. Blank USGS low estimates are missing, not zero. California figures are CDPR reported-use pounds.",
+        "county_array": {
+            "usgs": "Each USGS county value is [low_lb, high_lb, first_year, last_year, missing_low_years, latest_year_high_lb]. low_lb is null when every year for that county is missing a low estimate. missing_low_years counts years whose low estimate is blank. County keys are 3-digit county FIPS; names are in counties.<ST>.names.",
+            "california": "Each California county value is {n: county name, lb: reported pounds summed 2020-2025, latest: 2025 pounds, y0: 2020, y1: 2025}. Keys are 5-digit county FIPS.",
+        },
         "generated": "2026-12-29",
         "kg_to_lb": KG_TO_LB,
         "usgs_years": {"final": [2013, 2014, 2015, 2016, 2017], "preliminary": [2018, 2019], "paraquat_glufosinate_end": 2018},

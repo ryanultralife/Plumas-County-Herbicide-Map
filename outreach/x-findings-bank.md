@@ -13,6 +13,7 @@
 - Starting Dec 29, 2026, @SprayMap also makes three standalone posts a day from this bank, not only replies. Use one finding per post.
 - For a standalone post, state the finding in plain words, name the source, and stay under 260 characters. Findings from F41 onward include a "Question it raises" line. That line is a question the fact supports, not a claim. Use it when it fits, and do not turn it into an accusation.
 - The same rules apply to standalone posts: stay inside the source, do not assign motives, and do not use wording listed under "Wording to avoid."
+- When a figure is out of date, say so. Mention that SprayMap has asked for newer records, and name the agency, only if that request has been sent.
 
 Topic tags: water/surface water, cancer/IARC, cancer/EPA, ecological/amphibians and fish, ecological/plants and drift, data gaps / registrant studies, history of the safety data, inerts/surfactants (POEA), drift, forestry/roadside use, reference dose, court/regulatory history, other herbicides (dicamba, atrazine, paraquat, triclopyr, 2,4-D), alternatives.
 
