@@ -78,6 +78,7 @@ Requester mailing address or phone, if a portal asks, is supplied separately: re
 - FERC: the letter requests a fee waiver for all requested records. If the waiver is denied, it asks for release of what the free allowance covers and an estimate before any further work, with no fee commitment.
 - Santa Cruz: excludes the records released under #26-1481; the monthly summary item now covers only January 2020 through June 2022 and December 2026 to the present.
 - Nevada: the wording now reflects that the records under C008653-121426 were received.
+- Placer: adds a request to re-export the 2024-to-present agricultural pesticide use reports with the application date, permit, site location or MTRS, product and amount.
 
 ## FERC fees
 
