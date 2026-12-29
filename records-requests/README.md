@@ -42,3 +42,7 @@ California map, their state page and `/states/`, with a short note on why their 
 ## Request wording and referrals
 
 Before preparing records requests, see `records-requests/guidance/request-wording.md` for wording to add where it fits, keeping each request broad, and `records-requests/guidance/who-holds-what.csv` for what agencies said they hold or whom they referred us to.
+
+## Water-testing results in records requests (2026-12-29)
+
+Since December 29, 2026, records requests also ask, as one added item, for existing pesticide and herbicide water-testing results the agency holds: surface water, stormwater, groundwater, drinking water and sediment samples, and monitoring tied to aquatic or forestry applications, with the sample date, site location or coordinates, analyte, result, units, detection limit and medium, as a spreadsheet or database export. The county letters in records-requests/letters and the templates in records-requests/templates and Records_Request_Templates.md include this item. Where results are already public, for example in the Water Quality Portal, CEDEN or state drinking-water data, download them instead of requesting them. See addition 9 in records-requests/guidance/request-wording.md. Water-test results are mapped on the water-test layer and are not counted in spray totals.

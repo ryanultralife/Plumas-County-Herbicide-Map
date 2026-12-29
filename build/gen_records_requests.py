@@ -7,6 +7,10 @@ or publish them (see memory/applicator-ids). Responses get ingested into the
 public.operator_names table via build/ingest_operator_names.py, after which real
 names appear automatically in the map popups + Data & Trends + Source Data.
 
+Since 2026-12-29 the county letters also ask, as one added item, for existing
+pesticide and herbicide water-testing results the office holds (see
+records-requests/guidance/request-wording.md, addition 9).
+
 Usage:  python build/gen_records_requests.py
 Writes: records-requests/letters/<rank>-<county>.md  (one per priority county)
 
@@ -15,7 +19,8 @@ Writes: records-requests/templates/city-county-public-property-pca.md
         A separate template for CPRA requests to cities and counties about
         pesticide use on the agency's own property. It adds written pest control
         adviser (PCA) recommendations (DPR CAC letter 26-16, 09/15/2026) to the
-        application logs and IPM policy. Running it never rewrites the county
+        application logs and IPM policy, and asks for existing pesticide and
+        herbicide water-testing results the agency holds. Running it never rewrites the county
         letters above.
 """
 import os
@@ -74,12 +79,18 @@ copies of the following public records held by your office:
 2. If maintained as such, your **"Permits, Sites, and Commodities"** export (or the
    equivalent CalAgPermits report) covering the same period.
 
-The purpose is to attach real operator names to California Pesticide Use Report
-records, which CDPR publishes only as coded permit numbers. We are not requesting
-any confidential application-site detail beyond what is already public in the PUR —
-only the operator-ID → name correspondence.
+3. Existing **pesticide and herbicide water-testing results** your office holds,
+   including surface water, stormwater, groundwater, drinking water and sediment
+   samples and monitoring tied to aquatic applications, with the sample date, site
+   location or coordinates, analyte, result, units, detection limit and medium for
+   each result, as a spreadsheet or database export.
 
-**Preferred format:** a machine-readable file (CSV or Excel). A column of operator/
+The purpose of item 1 is to attach real operator names to California Pesticide Use Report
+records, which CDPR publishes only as coded permit numbers. For item 1 we are not requesting
+any confidential application-site detail beyond what is already public in the PUR —
+only the operator-ID → name correspondence. If some of the results in item 3 are already public online, for example in the Water Quality Portal or CEDEN, a link to them is sufficient for those results.
+
+**Preferred format:** a machine-readable file (CSV or Excel). For item 1, a column of operator/
 permit IDs and a column of names is sufficient.
 
 **Fee waiver / costs:** This request serves the public interest in government
@@ -177,6 +188,7 @@ Under the California Public Records Act (Gov. Code section 7920.000 et seq.), pl
    2. The monthly pesticide use reports submitted to the county agricultural commissioner for these applications, for the same period;
    3. The agency's integrated pest management (IPM) policy, plan or program description covering pesticide use on its property, and any annual IPM or pesticide use reports prepared under it;
    4. Contracts, task orders or work orders for pesticide application on agency property;
+   5. Existing pesticide and herbicide water-testing results held by {agency_short}, including surface water, stormwater, groundwater, drinking water and sediment samples and monitoring tied to aquatic applications, with the sample date, site location or coordinates, analyte, result, units, detection limit and medium for each result, as a spreadsheet or database export;
    {pca_no}. Written pest control adviser (PCA) recommendations for pesticide use on property owned or maintained by {agency_short}, including recommendations prepared by agency staff and recommendations prepared by a contractor or pest control business, and contractor or agency work orders that contain the elements of a written recommendation, together with the name and license number of the licensed adviser shown on each record. DPR County Agricultural Commissioner letter 26-16 (September 15, 2026) explains that public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (Food and Agricultural Code section 12003; 3 CCR section 6556), and that the adviser keeps a copy for one year (Food and Agricultural Code section 12004). Please provide these records for the period the agency is required to retain them and, in any case, for the past year to the present (from {past_year_start} to the present).
 If no pesticide was applied, or no such records exist, for a given area or period, a short statement saying so fully answers that part. CSV or Excel files, or scans or PDFs of recommendations and logs, are preferred.
 
@@ -196,7 +208,7 @@ for portal text; Gmail adds the signature itself, so leave it out of Gmail draft
 def write_pca_template(past_year_start="[date one year ago]"):
     os.makedirs(TEMPLATE_DIR, exist_ok=True)
     fn = os.path.join(TEMPLATE_DIR, "city-county-public-property-pca.md")
-    body = PCA_LETTER.replace("{pca_no}", "5").replace("{past_year_start}", past_year_start)
+    body = PCA_LETTER.replace("{pca_no}", "6").replace("{past_year_start}", past_year_start)
     open(fn, "w", encoding="utf-8").write(body)
     print(f"Wrote {fn}")
 

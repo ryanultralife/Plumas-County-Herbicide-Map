@@ -21,13 +21,19 @@ copies of the following public records held by your office:
 2. If maintained as such, your **"Permits, Sites, and Commodities"** export or the
    equivalent CalAgPermits **PERMIT QUERY** covering the same period.
 
-The purpose is to attach real operator names to California Pesticide Use Report
-records, which CDPR publishes only as coded permit numbers. We map this data at
-https://www.spraymapca.org. We are not requesting confidential application-site
-detail beyond what is already public in the PUR — only the operator-ID → name
-correspondence.
+3. Existing **pesticide and herbicide water-testing results** your office holds,
+   including surface water, stormwater, groundwater, drinking water and sediment
+   samples and monitoring tied to aquatic applications, with the sample date, site
+   location or coordinates, analyte, result, units, detection limit and medium for
+   each result, as a spreadsheet or database export.
 
-**Preferred format:** a machine-readable file (CSV or Excel). A column of operator/
+The purpose of item 1 is to attach real operator names to California Pesticide Use Report
+records, which CDPR publishes only as coded permit numbers. We map this data at
+https://www.spraymapca.org. For item 1 we are not requesting confidential application-site
+detail beyond what is already public in the PUR — only the operator-ID → name
+correspondence. If some of the results in item 3 are already public online, for example in the Water Quality Portal or CEDEN, a link to them is sufficient for those results.
+
+**Preferred format:** a machine-readable file (CSV or Excel). For item 1, a column of operator/
 permit IDs and a column of names is sufficient.
 
 **Fee waiver / costs:** This request serves the public interest in government

@@ -40,6 +40,7 @@ California requests copies of the following public records:
 2. Any data dictionary or record layout needed to interpret the above.
 3. Confirmation of the **most recent reporting year currently available** and the expected
    release date for the latest (in-progress) season not yet published in bulk.
+4. Existing pesticide and herbicide water-testing results held by DPR, including surface water, stormwater, groundwater, drinking water and sediment samples and monitoring tied to aquatic or forestry applications, with the sample date, site location or coordinates, analyte, result, units, detection limit and medium for each result, as a spreadsheet or database export.
 
 Please provide the records in an electronic, machine-readable format (CSV, Excel, or
 database export) sent to this email address. If the full PUR dataset is already published
@@ -88,6 +89,7 @@ California requests copies of the following records for [County] County for the 
    and any application-specific notices) submitted under 3 CCR § 6690, if any.
 6. Any inspection, complaint, investigation, or enforcement records relating to the
    applications above.
+7. Existing pesticide and herbicide water-testing results held by your office, including surface water, stormwater, groundwater, drinking water and sediment samples and monitoring tied to aquatic or forestry applications, with the sample date, site location or coordinates, analyte, result, units, detection limit and medium for each result, as a spreadsheet or database export.
 
 Please provide the records electronically in **machine-readable format (CSV or Excel
 preferred over PDF)** to this email — CSV/Excel is what allows us to map the data. We
@@ -134,6 +136,7 @@ following records for [the ___ National Forest / all national forests in Califor
 7. The associated NEPA decision documents (EA/EIS, Decision Notices/Records of Decision)
    authorizing the treatments, and any **treatment maps, GIS files, or shapefiles** of
    treatment units.
+8. Existing pesticide and herbicide water-testing results held by the Forest Service, including surface water, stormwater, groundwater, drinking water and sediment samples and monitoring tied to aquatic or forestry applications, with the sample date, site location or coordinates, analyte, result, units, detection limit and medium for each result, as a spreadsheet or database export.
 
 Please provide records electronically in machine-readable format where available
 (CSV/Excel/shapefile/GeoJSON) and PDFs for the decision documents.
