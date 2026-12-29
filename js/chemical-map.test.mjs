@@ -98,3 +98,123 @@ test('newer-records line uses program years and ranks chemical and farm-use requ
     'SprayMap has asked these agencies for newer pesticide records: Texas atrazine desk (December 2026); Texas pesticide sales office (December 2026); Texas Department of Agriculture (December 2026).'
   );
 });
+
+function loadChemicalMap() {
+  const src = fs.readFileSync(path.join(root, 'js/chemical-map.js'), 'utf8');
+  const sandbox = { window: {}, document: { readyState: 'complete', getElementById: () => null, addEventListener: () => {} } };
+  sandbox.window = sandbox;
+  vm.runInNewContext(src, sandbox);
+  return { src, map: sandbox.ChemicalMap };
+}
+
+test('state chemical pages load only their own newer figure file', () => {
+  const index = JSON.parse(fs.readFileSync(path.join(root, 'data/state_figures/index.json'), 'utf8'));
+  const { src } = loadChemicalMap();
+  assert.doesNotMatch(src, /state_pesticide_figures\.json/);
+  assert.match(src, /data-state-figures/);
+  const unmatched = [];
+  for (const file of index.files) {
+    const pagePath = path.join(root, 'states', file.state, 'chemicals', file.chemical, 'index.html');
+    if (!fs.existsSync(pagePath)) {
+      unmatched.push(`${file.chemical}/${file.state}`);
+      continue;
+    }
+    const html = fs.readFileSync(pagePath, 'utf8');
+    assert.match(html, new RegExp(`data-state-figures="/${file.path}"`));
+    assert.match(html, /id="state-figures"/);
+    assert.match(html, /Newer figures published by the state/);
+    assert.match(html, /They are not added to those estimates or to any spray totals/);
+    assert.doesNotMatch(html, /These are the newest county-level estimates published/);
+    assert.doesNotMatch(html, /No newer county-level figures are published/);
+    assert.match(html, /Latest USGS year/);
+    assert.match(html, /Newer state-published figures are also on this page/);
+    assert.doesNotMatch(html, /state_pesticide_figures\.json/);
+  }
+  assert.deepEqual(unmatched.sort(), [
+    'atrazine/hawaii',
+    'glufosinate/vermont',
+    'paraquat/hawaii',
+    'simazine/hawaii',
+    'triclopyr/new-jersey'
+  ]);
+  const texas = fs.readFileSync(path.join(root, 'states/texas/chemicals/glyphosate/index.html'), 'utf8');
+  assert.doesNotMatch(texas, /data-state-figures/);
+  assert.doesNotMatch(texas, /id="state-figures"/);
+  assert.match(texas, /These are the newest county-level estimates published/);
+  const ny = fs.readFileSync(path.join(root, 'states/new-york/chemicals/glyphosate/index.html'), 'utf8');
+  assert.match(ny, /The USGS county estimates on this map end in 2019/);
+  const generator = fs.readFileSync(path.join(root, 'build/gen_chemical_maps.py'), 'utf8');
+  assert.match(generator, /data-state-figures/);
+  assert.match(generator, /Latest USGS year/);
+  assert.match(generator, /usgs_note_with_state_figures/);
+});
+
+test('state figures lead with the newest amount and keep kinds separate', () => {
+  const { map } = loadChemicalMap();
+  const ny = JSON.parse(fs.readFileSync(path.join(root, 'data/state_figures/glyphosate/new-york.json'), 'utf8'));
+  const html = map.stateFiguresHtml(ny, '');
+  assert.match(html, /<h3>Sales<\/h3>/);
+  assert.match(html, /<h3>Reported use<\/h3>/);
+  assert.match(html, /2024 · Statewide:<\/strong> 1,253,543 lb of active ingredient/);
+  assert.match(html, /2024 · Statewide:<\/strong> 769,088 lb of active ingredient/);
+  assert.match(html, /Earlier years/);
+  assert.match(html, /New York State Department of Environmental Conservation annual pesticide report/);
+  const salesCaveat = 'Sales to private applicators.';
+  assert.equal(html.split(salesCaveat).length - 1, 1);
+  assert.doesNotMatch(html, /0 lb of active ingredient/);
+
+  const livingston = map.stateFiguresHtml(ny, 'Livingston');
+  assert.match(livingston, /Livingston County/);
+  assert.match(livingston, /2021 · Livingston County:<\/strong> 75,265\.72 lb of active ingredient/);
+  assert.match(livingston, /Newer figures for this source are published for the whole state only/);
+  assert.match(livingston, /2022 · Livingston County:<\/strong> This year's county figure is left out/);
+  assert.match(livingston, /newer-notes/);
+
+  const oswego = map.stateFiguresHtml(ny, 'Oswego');
+  assert.match(oswego, /This year's figure looks unusually high and is left out until it's confirmed/);
+  assert.doesNotMatch(oswego, /Oswego County:<\/strong> 0/);
+
+  const missing = map.stateFiguresHtml(ny, 'NotACounty');
+  assert.match(missing, /No published figure for NotACounty\. A missing figure is not zero/);
+});
+
+test('statewide-only figures stay labeled statewide when a county is selected', () => {
+  const { map } = loadChemicalMap();
+  const mn = JSON.parse(fs.readFileSync(path.join(root, 'data/state_figures/glyphosate/minnesota.json'), 'utf8'));
+  const html = map.stateFiguresHtml(mn, 'Hennepin');
+  assert.match(html, /These figures are published for the whole state only, not by county/);
+  assert.match(html, /2025 · Statewide:<\/strong> 17,386,630\.34 lb of active ingredient/);
+  assert.doesNotMatch(html, /Hennepin County:<\/strong>/);
+
+  const nj = JSON.parse(fs.readFileSync(path.join(root, 'data/state_figures/glyphosate/new-jersey.json'), 'utf8'));
+  const njHtml = map.stateFiguresHtml(nj, '');
+  assert.match(njHtml, /<h3>Survey<\/h3>/);
+  assert.match(njHtml, /2021 · Statewide:<\/strong> 167,674 lb of active ingredient/);
+});
+
+test('note-only entries never display as zero, and mixed units stay separate', () => {
+  const { map } = loadChemicalMap();
+  const md = JSON.parse(fs.readFileSync(path.join(root, 'data/state_figures/2-4-d/maryland.json'), 'utf8'));
+  const html = map.stateFiguresHtml(md, "Prince George's");
+  assert.match(html, /This year's figure looks unusually high and is left out until it's confirmed/);
+  assert.doesNotMatch(html, /2022 · Prince George's County:<\/strong> 0/);
+
+  const mixed = {
+    kinds: {
+      reported_use: {
+        kind_label: 'Reported use',
+        statewide: [
+          { year: 2025, amount: 2.65, unit: 'lb', basis: 'active ingredient', source_name: 'Hawaii report', source_url: 'https://example.test/2025', caveats: ['Restricted-use pesticide reports only.'] },
+          { year: 2021, amount: 49.42, unit: 'gal', basis: 'product', source_name: 'Hawaii report', source_url: 'https://example.test/2021', caveats: ['Product weight or volume, not active ingredient.'] },
+          { year: 2020, note: 'This figure was not published. It is missing, not zero.', unit: 'gal', basis: 'product', source_name: 'Hawaii report', source_url: 'https://example.test/2020', caveats: ['Product weight or volume, not active ingredient.'] }
+        ],
+        counties: {}
+      }
+    }
+  };
+  const mixedHtml = map.stateFiguresHtml(mixed, '');
+  assert.match(mixedHtml, /lb of active ingredient/);
+  assert.match(mixedHtml, /gal of product/);
+  assert.match(mixedHtml, /This figure was not published\. It is missing, not zero/);
+  assert.doesNotMatch(mixedHtml, /2020 · Statewide:<\/strong> 0/);
+});
