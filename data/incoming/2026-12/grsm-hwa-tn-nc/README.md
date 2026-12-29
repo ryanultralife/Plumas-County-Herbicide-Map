@@ -15,3 +15,21 @@ After:
 - source 173: 7,135 North Carolina-side rows
 
 State records: Tennessee 89,781 to 90,314; North Carolina 8,913 to 9,214. Tennessee page local treatments are 88,815 (87,652 historic HWA + 1,163 ash/EAB). The other Tennessee staged rows are USFS and stay in the USFS count.
+
+## Why 7,121 and 7,135 are different counts
+
+The #382 North Carolina map card labeled "NPS Great Smoky Mtns NC-side HWA treatments: 7,121". That figure is historic source 173 (6,834) plus current source 174 (287).
+
+This change adds the 301 historic points moved from source 52 to source 173 only. Source 173 goes from 6,834 to 7,135. Current source 174 stays 287. Historic plus current is then 7,135 + 287 = 7,422, which is the HWA figure on the updated North Carolina map card.
+
+Before and after:
+
+| Source | What | Before | After |
+|---|---|---:|---:|
+| 52 | Tennessee historic HWA | 87,119 | 87,652 |
+| 173 | North Carolina historic HWA | 6,834 | 7,135 |
+| 174 | North Carolina current HWA | 287 | 287 |
+| 172 | North Carolina ash/EAB | 1,256 | 1,256 |
+| 146 | Tennessee ash/EAB | 1,163 | 1,163 |
+
+Source 52 after = 87,119 + 834 Tennessee-side additions - 301 moved to North Carolina.

@@ -5,6 +5,7 @@ Keeps actual applications only. Drops staff names, emails, certification numbers
 resident details, street addresses and free-text notes. The sheet has no coordinates,
 so staged rows are unmapped.
 """
+Review revision: the committed CSV keeps product rows with zero or blank amount and acres only when the note states treatment, and drops Test-material rows. This script is the earlier extraction and does not apply that filter.
 import csv, json, collections, hashlib
 from datetime import datetime, timedelta
 
