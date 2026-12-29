@@ -22958,6 +22958,20 @@
       "outcome": null,
       "effect": null,
       "notes": "[area-gaps 2026-12-28] Hold: no records office email address could be verified on the district website. Status drafted."
+    },
+    {
+      "id": "mi-midland-county-spongy-moth-herbicide",
+      "agency": "Midland County (MI), FOIA Coordinator (Civil Counsel)",
+      "county": "Midland County, MI",
+      "program": "Midland County Spongy Moth Suppression Program completed treatments, contracts and maps, and county road and park herbicide and pesticide application records, 2020-present",
+      "channel": "NextRequest portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[area-gaps 2026-12-28] New MI FOIA request drafted, not submitted. Official channel: NextRequest portal https://midlandcountymi.nextrequest.com/, linked from the county FOIA page (https://www.midlandcountymi.gov/foia), which names Civil Counsel as FOIA Coordinator and lists no FOIA email. Portal-ready text prepared; no Gmail draft created. Portal submission requirements were not visible without starting a submission. midlandcountymi.gov and co.midland.mi.us have working MX records (checked 2026-12-28 via DNS-over-HTTPS). Copy: records-requests/outbox/2026-12-28-midland/01-mi-midland-county.txt. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. Context: Midland County GIS planned spongy moth spray blocks for 2021, 2024 and 2025 are catalogued in data/incoming/2026-12/mi-dnr-egle-harvest/michigan_dnr_egle_catalogue.csv; completion is not recorded there. Scope: completed spongy moth treatments in 2021, 2024, 2025 and any other year from January 1, 2020 to present, including dates, blocks and acreage, products and rates, applicators, completion reports, aerial logs, GIS or maps and contracts, plus county road and park herbicide and pesticide application records. The Midland County Road Commission has its own FOIA process (https://midlandroads.com/foia-requests/); no separate request to it was drafted. Electronic copies requested; itemized fee estimate required before any costs, with no fees agreed in advance."
     }
   ]
 }
