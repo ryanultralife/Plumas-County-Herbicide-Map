@@ -2,29 +2,28 @@
 
 Loaded 2026-12-29. Tracker id: `ca-city-of-moreno-valley-herbicide`. Raw releases stay outside git.
 
-This is a partial load. Five more Parks and Landscape Services files are still to be retrieved, so the request
-stays `delivered`. The Parks files loaded here cover 2020 and December 2025 through September 2026. CDPR PUR has
-rows for the Parks permit in every year from 2020 to 2025, so the missing years are already in
-`public.applications`.
+All files of the release are now covered, and the request is `ingested`.
 
-79 new 2026 monthly use rows were added to `public.applications`. No existing application row was changed, no
-aggregate was refreshed and `CELLS_KEY` is unchanged. Everything else here is outside application totals.
+30 new 2026 Parks monthly use rows were added to `public.applications`. No existing application row was changed,
+no aggregate was refreshed and `CELLS_KEY` is unchanged. Everything else here is outside application totals.
 
 ## Files
 
 | File | Rows | Contents |
 |---|---:|---|
-| `parks-mspur-2020-2026.csv` | 52 | Every Parks monthly report line |
+| `parks-mspur-2020-2026.csv` | 161 | Every Parks monthly report line |
 | `greentech-mspur-2023-2026.csv` | 190 | Every distinct Greentech monthly report line |
-| `pur-line-matches.csv` | 163 | Monthly report lines matched to CDPR PUR |
+| `pur-line-matches.csv` | 272 | Monthly report lines matched to CDPR PUR |
 | `dpr-ai-rates.csv` | 27 | Pounds of all active ingredients per product unit |
 | `amount-withheld.csv` | 1 | Line kept with a blank amount |
-| `normalize_moreno_valley.py` | | Builds the inserted rows, Mariposa pounds and `normalize_summary.json` |
-| `moreno-valley-inserted-rows.csv` | 79 | The rows inserted into `public.applications` |
+| `normalize_moreno_valley.py` | | Builds the inserted rows, contractor reference pounds and `normalize_summary.json` |
+| `moreno-valley-inserted-rows.csv` | 30 | The rows inserted into `public.applications` |
+| `greentech-line-pounds.csv` | 49 | Active-ingredient pounds for the 2026 Greentech lines, reference only |
+| `greentech-removed-applications-backup.csv` | 49 | Backup of the Greentech rows taken out of `public.applications` |
 | `mariposa-use-log-2023-2026.csv` | 132 | Mariposa Landscapes monthly use log lines for Moreno Valley |
 | `mariposa-line-pounds.csv` | 132 | Active-ingredient pounds for those lines, reference only |
 | `contractor-pur-summary.csv` | 6 | Both contractors' Riverside County PUR rows, 2023-2025 |
-| `parks-application-record-inventory.csv` | 20 | Handwritten Parks application records by file |
+| `parks-application-record-inventory.csv` | 71 | Handwritten Parks application records by file |
 | `contract-inventory.csv` | 5 | Landscape maintenance agreements |
 | `moreno-valley-contract-scope.csv` | 49 | Contract service areas, planned use |
 | `contract-costs.csv` | 13 | Reference cost figures |
@@ -36,18 +35,33 @@ aggregate was refreshed and `CELLS_KEY` is unchanged. Everything else here is ou
 ## Release
 
 The City's 2026-12-29 response letter points to documents on its portal. The files loaded here are the Special
-Districts 2023-2026 pesticide usage reports and five landscape agreements, two Parks and Landscape Services
-archives, and a Technology Services GIS archive. The response letter itself holds no records. No PCA
+Districts 2023-2026 pesticide usage reports and five landscape agreements, seven yearly Parks and Landscape
+Services archives for 2020-2026, and a Technology Services GIS archive. The response letter itself holds no records. No PCA
 recommendations or separate IPM policy were among these files.
 
 ## Parks monthly reports
 
-The 20 Parks PDFs hold 21 monthly reports for Moreno Valley Parks & Rec., permit 3318090, with 52 lines. All were
+The 71 Parks PDFs hold 75 monthly reports for Moreno Valley Parks & Rec., permit 3318090, with 161 lines. All were
 read from scanned pages and checked by eye. Each report's line counts add up to its printed total applications.
+`report_month` is the printed month, which is the month reported to the county.
 
-- 2020 and December 2025: all 22 lines match CDPR PUR one to one on permit, month, registration and quantity.
-  July 2020 has two reports, WEB203195446 and WEB203196474, and both are in CDPR PUR. There is no August or
-  December 2020 report, and CDPR PUR has none for those months either.
+- 2020-2025: all 131 lines are in CDPR PUR. 126 match one to one on permit, month, registration and quantity.
+  The other 5 are on two draft reports dated 2025-01-09: WEB254048929 for September 2023 (1 line) and
+  WEB254049010 for September 2024 (4 lines). CDPR PUR holds each of those lines in the following month with the
+  same product, quantity and application count. The two Roundup ProMax lines are registered 524-579-ZA on the
+  drafts and 524-579-AA in CDPR PUR. They are linked as `draft_permit_next_month_product_qty_apps`.
+- July 2020 has two reports, WEB203195446 and WEB203196474. April 2023 has three, WEB233727562, WEB233727625 and
+  WEB233727639. All are in CDPR PUR.
+- October 2023 report WEB233825206 has the status Submitted to DPR and is in CDPR PUR.
+- Three reports are filed under one month and printed with the next:
+  - `April_May 2024.pdf` (WEB243921679) is printed 5/2024 and corrected by hand to 4/24.
+  - `Sept_Oct 2024.pdf` (WEB244000890) is printed 10/2024.
+  - `Jan_Feb 2025.pdf` (WEB254070970) is printed 2/2025 and corrected by hand to 1/2025.
+- There is no March 2024 report. CDPR PUR has 3 lines for that month, so no use is missing. No other month from
+  January 2020 through December 2025 has CDPR PUR rows without a report here.
+- April 2025 report WEB254118338 lists 11,109 oz of Cheetah Pro over 24 applications. The 24 application records
+  in that file that list Cheetah Pro add up to 1,209 oz, while their Roundup ProMax amounts add up to the
+  reported 4,251 oz. The reported figure is kept, and the CDPR PUR row is unchanged.
 - January-September 2026: 30 new lines with 301 reported applications and 770.54 lb of active ingredient, loaded
   as `cpra-moreno-valley-parks`.
 
@@ -57,15 +71,39 @@ The 47 Greentech PDFs are 46 distinct reports with 190 lines. `2025/Greentech/9.
 September 2024 report WEB243992642 and is counted once. CDPR PUR has 6 Greentech lines for September 2025.
 
 - 2023-2025: all 141 lines match CDPR PUR one to one on contractor, month, registration and quantity.
-- January-November 2026: 49 new lines with 561 reported applications and 1,374.46 lb of active ingredient, loaded
-  as `cpra-moreno-valley-greentech`.
-- These are the contractor's Riverside County monthly summaries. They name no customer, and CDPR PUR has 17 more
-  Greentech lines in June, August and September 2023 and March 2025 that are not in this release. The 2026 rows
-  may include work for other customers.
+- January-November 2026: 49 lines with 561 reported applications and 1,374.46 lb of active ingredient are kept as
+  reference in `staging.contractor_use` and `greentech-line-pounds.csv`. They were first inserted as
+  `cpra-moreno-valley-greentech` and then removed. The removed rows are backed up in
+  `greentech-removed-applications-backup.csv`.
 - `2026/Greentech/7. July 2026.pdf` (WEB264360918) is printed 6/2026 and was submitted 2026-07-31. The printed
   month is kept because that is the month reported to the county.
 - The October 2026 Fusilade 2E line reports 8 GA. Every other Fusilade line in this release is 30 oz or less. The
-  row is kept with its reported quantity and a blank amount rather than an estimated substitute.
+  line is kept with its reported quantity and blank pounds rather than an estimated substitute.
+
+### Why Greentech is outside totals
+
+The reports do not show that the work was only for the City of Moreno Valley.
+
+- Each report is a one-page Riverside County monthly summary under Greentech Landscape, Inc. and its Whittier
+  address. None names a customer or site.
+- Greentech's 2022 proposal in agreement 2022-75 says its clients include the private sector and municipalities,
+  naming San Clemente, Bell Gardens, Los Alamitos, Pasadena and Riverside. It lists a Moreno Valley satellite
+  location and an earlier Moreno Valley medians contract from July 2019 to July 2023.
+- CDPR PUR has no Riverside County rows for Greentech's licenses in 2020-2022, although agreement 2022-75 began
+  2022-07-01. Its Riverside reporting starts in January 2023, so the countywide volume does not predate the
+  contract. The January-August 2023 reports were all submitted on 2023-12-10.
+- In the same years Greentech also reported use in Los Angeles and Orange counties:
+
+| Year | Riverside | Los Angeles | Orange |
+|---|---:|---:|---:|
+| 2023 | 957.71 lb | 395.17 lb | 503.98 lb |
+| 2024 | 1,101.42 lb | 618.87 lb | 581.21 lb |
+| 2025 | 1,336.77 lb | 529.38 lb | 524.22 lb |
+
+- CDPR PUR has 17 more Greentech lines in Riverside County (387.33 lb) in June, August and September 2023 and
+  March 2025 that are not in this release. Each of those months also has a released report.
+- Agreement 2022-75 asks for a separate report of the pesticides used on the City's work, with date, time and
+  location. No such report was released.
 
 ## Pounds and fields
 
@@ -107,11 +145,14 @@ license is the one CDPR lists for its Fontana branch.
 
 ## Parks application records
 
-The other 253 pages of the Parks PDFs are handwritten pesticide application records: 140 for 2020, 12 for
-December 2025 and 101 for January-September 2026. Each form has a date, product amounts in ounces, a site and
-equipment. Some forms list several parks. In 19 of the 20 files the number of forms equals the largest
-application count on a line of that file's monthly reports. April 2020 has 40 forms against a largest line count
-of 37. The forms describe the same use as the monthly reports. They are not transcribed.
+The other 887 pages of the Parks PDFs are handwritten pesticide application records: 140 for 2020, 73 for 2021,
+107 for 2022, 139 for 2023, 158 for 2024, 169 for 2025 and 101 for January-September 2026. Each form has a date,
+product amounts, a site and equipment. Some forms list several parks.
+
+In 52 of the 71 files the number of forms equals the largest application count on a line of that file's monthly
+reports. In 9 more it equals the total reported applications. In 9 of the remaining 10 the number of forms falls
+between those two counts. July 2022 has 4 forms against 9 reported applications. The forms describe the same use
+as the monthly reports. They are not transcribed.
 
 Recommendation: transcribe the 101 forms from 2026 one month at a time, reconcile each month against its monthly
 report, and keep them as location detail for those rows. A form that lists several parks gives one amount for

@@ -1,27 +1,28 @@
 {
-  "rows": 79,
-  "lbs_ai": 2145.000715,
+  "rows": 30,
+  "lbs_ai": 770.543031,
   "sources": {
     "cpra-moreno-valley-parks": {
       "rows": 30,
       "lbs_ai": 770.543031,
       "reported_applications": 301,
       "counts": {
-        "lines": 52,
-        "in_pur:permit_month_reg_qty": 22,
+        "lines": 161,
+        "in_pur:permit_month_reg_qty": 126,
+        "in_pur:draft_permit_next_month_product_qty_apps": 5,
         "inserted": 30
       }
-    },
-    "cpra-moreno-valley-greentech": {
-      "rows": 49,
-      "lbs_ai": 1374.457684,
-      "reported_applications": 561,
-      "counts": {
-        "lines": 190,
-        "in_pur:contractor_month_reg_qty": 141,
-        "inserted": 49,
-        "amount_withheld": 1
-      }
+    }
+  },
+  "greentech_reference_only": {
+    "lines": 49,
+    "lbs_ai": 1374.457684,
+    "reported_applications": 561,
+    "counts": {
+      "lines": 190,
+      "in_pur:contractor_month_reg_qty": 141,
+      "reference_only": 49,
+      "amount_withheld": 1
     }
   },
   "mariposa_reference_only": {

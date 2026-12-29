@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Build public.applications rows for the City of Moreno Valley release.
 
-Reads the Parks and Greentech monthly report lines, skips every line that
-matches a CDPR PUR line (pur-line-matches.csv), and converts product quantity
-to pounds of all active ingredients with dpr-ai-rates.csv. The named
-ingredient is the heaviest one. A line in amount-withheld.csv keeps its
-reported quantity and gets a blank amount.
+Reads the Parks monthly report lines, skips every line that matches a CDPR
+PUR line (pur-line-matches.csv), and converts product quantity to pounds of
+all active ingredients with dpr-ai-rates.csv. The named ingredient is the
+heaviest one.
+
+The Greentech Landscape reports are the contractor's Riverside County
+summaries and name no customer. Their 2026 pounds are written to
+greentech-line-pounds.csv for reference and are not inserted. A line in
+amount-withheld.csv keeps its reported quantity and gets a blank amount.
 
 Region, land type, activity and date format follow the existing Riverside
 monthly summary load cpra-rcfcwcd. Monthly summaries name no site, so every
@@ -24,7 +28,6 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SOURCES = (
     ("parks-mspur-2020-2026.csv", "cpra-moreno-valley-parks", "City of Moreno Valley", "Parks MSPUR"),
-    ("greentech-mspur-2023-2026.csv", "cpra-moreno-valley-greentech", "Greentech Landscape, Inc.", "Contractor MSPUR"),
 )
 COLS = ["app_id", "source", "region", "date", "year", "lat", "lon", "county", "land_type", "owner",
         "product", "active_ingredient", "amount", "unit", "method", "activity", "project", "status",
@@ -68,12 +71,10 @@ def main():
             if not ym.startswith("2026"):
                 raise SystemExit(f"unmatched line inside CDPR years {key}")
             rt = rates[(x["reg_no"], x["unit"])]
+            if key in held:
+                raise SystemExit(f"withheld line would be inserted {key}")
             amt = round(float(x["quantity"]) * float(rt["lbs_ai_per_unit"]), 6)
             project = f"{label} {x['document']} ({x['n_appl']} apps, {x['quantity']} {x['unit']})"
-            if key in held:
-                amt = ""
-                project += " (amount withheld)"
-                st["amount_withheld"] += 1
             rows.append({
                 "app_id": f"{source}:{ym}:{x['document']}:{x['line']}", "source": source,
                 "region": "southern-california", "date": f"{ym[5:]}/01/{ym[:4]}", "year": ym[:4],
@@ -88,6 +89,31 @@ def main():
                            "reported_applications": sum(int(r["reported_applications"]) for r in rows),
                            "counts": dict(st)}
         out += rows
+    gt, gst = [], Counter()
+    for x in read("greentech-mspur-2023-2026.csv"):
+        key = (x["document"], x["line"])
+        if key in seen:
+            raise SystemExit(f"repeated line {key}")
+        seen.add(key)
+        gst["lines"] += 1
+        if key in pur:
+            gst["in_pur:" + pur[key]["match_basis"]] += 1
+            continue
+        if x["submittal_status"] != "Submitted to County" or not x["report_month"].startswith("2026"):
+            raise SystemExit(f"unexpected unmatched Greentech line {key}")
+        rt = rates[(x["reg_no"], x["unit"])]
+        lbs = round(float(x["quantity"]) * float(rt["lbs_ai_per_unit"]), 6)
+        if key in held:
+            lbs = ""
+            gst["amount_withheld"] += 1
+        gt.append({"document": x["document"], "line": x["line"], "report_month": x["report_month"],
+                   "product": rt["product"], "reg_no": x["reg_no"], "reported_applications": x["n_appl"],
+                   "product_qty": x["quantity"], "product_unit": x["unit"],
+                   "active_ingredient": rt["active_ingredient"], "lbs_ai": lbs,
+                   "match_basis": "unlinked_2026_countywide_scope"})
+        gst["reference_only"] += 1
+    write("greentech-line-pounds.csv", list(gt[0]), gt)
+
     if set(pur) - seen or set(held) - seen:
         raise SystemExit("match or withheld list names a missing line")
     write("moreno-valley-inserted-rows.csv", COLS + EXTRA, out)
@@ -105,6 +131,9 @@ def main():
     write("mariposa-line-pounds.csv", list(ref[0]), ref)
 
     doc = {"rows": len(out), "lbs_ai": round(sum(r["amount"] or 0 for r in out), 6), "sources": summary,
+           "greentech_reference_only": {"lines": len(gt), "lbs_ai": round(sum(r["lbs_ai"] or 0 for r in gt), 6),
+                                        "reported_applications": sum(int(r["reported_applications"]) for r in gt),
+                                        "counts": dict(gst)},
            "mariposa_reference_only": {"lines": len(ref),
                                        "lbs_ai_by_year": {y: round(v, 6) for y, v in sorted(by_year.items())},
                                        "match_basis": dict(sorted(basis.items()))}}

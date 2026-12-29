@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Write the SQL that loads this batch from the CSVs in this folder.
 
-Applications: inserts only missing app_id values for the two Moreno Valley
-sources. It never updates an existing application row and does not refresh
-aggregates.
+Applications: inserts only missing app_id values for the Moreno Valley Parks
+source. It never updates an existing application row and does not refresh
+aggregates. Greentech Landscape lines are not loaded into applications.
 
 Extras: replaces this request's own rows in the private staging tables for
 planned use, policies and costs. None of those feed application totals. The
@@ -18,7 +18,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REQUEST = "ca-city-of-moreno-valley-herbicide"
 PULLED = "2026-12-29"
-SOURCES = ("cpra-moreno-valley-parks", "cpra-moreno-valley-greentech")
+SOURCES = ("cpra-moreno-valley-parks",)
 
 
 def read(name):
