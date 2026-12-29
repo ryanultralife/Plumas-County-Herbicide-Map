@@ -2,6 +2,8 @@
 
 Prepared, not sent and not submitted. Nothing in this folder has been sent or filed. Gmail drafts are unsent and labeled Records Requests.
 
+Update 2026-12-29: individual entries below now show requests filed, held or not to be filed. Follow each entry's current status; the introductory description reflects when this folder was prepared.
+
 Requests to California agencies should go out before January 1, 2027. These requests ask for all operators and applicators and include rights-of-way and utility work. Each one omits record types already received, still pending, or published.
 
 Requester mailing address or phone, if a portal asks, is supplied separately: requester details given.
@@ -61,7 +63,7 @@ Requester mailing address or phone, if a portal asks, is supplied separately: re
 | 49-ca-fresno-county-public-works-portal.txt | Fresno County Department of Public Works and Planning | ca-fresno-county-public-works-herbicide | Portal text: https://fresnocountyca.nextrequest.com/ |
 | 50-in-oisc-pesticide-records-portal.txt | Office of Indiana State Chemist | in-oisc-pesticide-records | Portal text: https://purdue.ca1.qualtrics.com/jfe/form/SV_1N5olJnvTFbn662 |
 | 51-in-indot-roadside-portal.txt | Indiana Department of Transportation (INDOT) | in-indot-roadside | DO NOT FILE - skipped, not submitted. The form requires a Requestor's Signature Attestation checkbox, which counts as a digital signature. |
-| 52-in-bloomington-city-herbicide.txt | City of Bloomington (IN) | in-bloomington-city-herbicide | Portal text: https://bloomingtonin.nextrequest.com/ |
+| 52-in-bloomington-city-herbicide.txt | City of Bloomington (IN) | in-bloomington-city-herbicide | DO NOT FILE - skipped, not submitted. The form requires certifying use of records under IC 5-14-3-3(f). Previous entry: Portal text: https://bloomingtonin.nextrequest.com/ |
 
 ## Combined offices and coverage
 

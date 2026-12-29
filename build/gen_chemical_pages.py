@@ -157,6 +157,17 @@ def table(head, rows, cls='data'):
     return f'<div class="tablewrap"><table class="{cls}"><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'
 
 
+def fold(label, inner):
+    return f'<details class="fold"><summary>{label}</summary>{inner}</details>'
+
+
+def long_table(head, rows, rest):
+    """First ten rows in view, the others one tap away."""
+    if len(rows) <= 13:
+        return table(head, rows)
+    return table(head, rows[:10]) + fold(f'{len(rows) - 10} more {rest}', table(head, rows[10:]))
+
+
 def join(xs):
     xs = list(xs)
     return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
@@ -210,7 +221,7 @@ def sec_ca(c, pounds=True):
     else:
         rows = [[e(k), num(n), year_cell(k, YEARS[-1], last)] for n, lb, last, k in by_county]
         head = ['County', 'Applications, 2020 to 2025', 'In 2025']
-    out += f'<p>Every county that reported it, most applications first.</p>{table(head, rows, "data tall")}'
+    out += f'<p>Most applications first.</p>{long_table(head, rows, "counties")}'
     out += f'<h2>How much {e(nm)} is used each year?</h2>'
     head = ['Year', 'Applications'] + (['Pounds of active ingredient on them'] if pounds else [])
     out += table(head, [[str(y), num(by_year[i][0])] + ([num(by_year[i][1])] if pounds else []) for i, y in enumerate(YEARS)])
@@ -229,7 +240,7 @@ def sec_ca(c, pounds=True):
     if sum(mo.values()) >= 500:
         top = sorted(mo.items(), key=lambda x: -x[1])[:3]
         out += (f'<h2>When is {e(nm)} applied?</h2><p>California applications were reported most often in {join([MONTHS[m - 1] for m, _ in top])}.</p>'
-                + table(['Month', 'Applications, 2020 to 2025'], [[MONTHS[m - 1], num(mo.get(m, 0))] for m in range(1, 13)]))
+                + fold('Applications by month', table(['Month', 'Applications, 2020 to 2025'], [[MONTHS[m - 1], num(mo.get(m, 0))] for m in range(1, 13)])))
     me = c.get('methods', {})
     stated = sum(n for k, n in me.items() if k != 'not stated')
     bits = []
@@ -260,7 +271,7 @@ def sec_us(c):
             rows.append([f'<a href="/{"states/" + slugify(st) + "/" if st != "California" else ""}">{e(st)}</a>', num(tot), f'{y0} to {y1}' if y0 != y1 else str(y0), num(last[1])])
         out += (f'<h2>Which states use the most {e(nm)}?</h2><p>These are U.S. Geological Survey estimates of farm use in pounds, high estimate. They are estimates and not spray records, they leave out homes, roads, parks and forests, '
                 f'and 2018 and 2019 are preliminary. They are the newest state and county estimates published.</p>'
-                + table(['State', 'Pounds, all years', 'Years', 'Pounds, last year'], rows, 'data tall'))
+                + long_table(['State', 'Pounds, all years', 'Years', 'Pounds, last year'], rows, 'states'))
     rec = c.get('other_records')
     if rec:
         items = []
@@ -311,7 +322,7 @@ def sources(c, ca=True):
 def related(c, slug):
     same = [f for f in FAMS if f['kind'] == c['kind'] and f['slug'] != slug]
     same.sort(key=lambda f: -ca_totals(DATA['chemicals'][f['slug']])[2])
-    lis = ''.join(f'<li><a href="/chemicals/{f["slug"]}/">{e(short(DATA["chemicals"][f["slug"]]))}</a></li>' for f in same[:14])
+    lis = ''.join(f'<li><a href="/chemicals/{f["slug"]}/">{e(short(DATA["chemicals"][f["slug"]]))}</a></li>' for f in same[:6])
     return f'<nav class="chem-maps" aria-label="More chemicals"><h2>Other {KIND_PLURAL[c["kind"]].lower()}</h2><ul>{lis}<li><a href="/chemicals/">All {len(FAMS)} chemicals</a></li></ul></nav>'
 
 
@@ -463,14 +474,14 @@ def build_page(slug, c, images):
     p.write_text(body, encoding='utf-8')
 
 
-def inject(path, block):
+def inject(path, label, block):
     raw = path.read_bytes().decode('utf-8')
     crlf = '\r\n' in raw
     t = raw.replace('\r\n', '\n')
     t = re.sub(re.escape(START) + r'.*?' + re.escape(END) + r'\n?', '', t, flags=re.S)
     mark = '<p class="sources">'
     assert t.count(mark) == 1, path
-    t = t.replace(mark, f'{START}<div class="chem">{block}</div>{END}\n{mark}')
+    t = t.replace(mark, f'{START}<div class="chem">{fold(label, block)}</div>{END}\n{mark}')
     path.write_bytes((t.replace('\n', '\r\n') if crlf else t).encode('utf-8'))
 
 
@@ -484,9 +495,8 @@ def index_block():
             t = ca_totals(c)[2]
             us = us_totals(c)
             rows.append([f'<a href="/chemicals/{f["slug"]}/">{e(c["name"])}</a>', num(t) if t else 'none', e(us[0][4]) if us else 'no estimate'])
-        out.append(f'<h2 id="{kind}s">{plural}</h2>' + table(['Chemical', 'California applications, 2020 to 2025', 'State with most farm use (USGS estimate)'], rows))
-    return ('<h2>Every chemical with its own page</h2><p>SprayMap holds ' + num(DATA['applications_with_named_ingredient']) + ' California applications from 2020 to 2025 that name an active ingredient. '
-            f'These {len(FAMS)} chemicals cover {num(sum(ca_totals(DATA["chemicals"][f["slug"]])[2] for f in FAMS))} of them. Spray oils, soaps, disinfectants and insect pheromones are left out. '
+        out.append(fold(f'{plural} ({len(fs)})', table(['Chemical', 'California applications, 2020 to 2025', 'State with most farm use (USGS estimate)'], rows)))
+    return ('<h2>All ' + str(len(FAMS)) + ' chemicals</h2><p>Each has its own page. Spray oils, soaps, disinfectants and insect pheromones are left out. '
             '<a href="/chemicals/data/all-chemicals-california.csv">Download the full list (CSV)</a></p>' + ''.join(out))
 
 
@@ -501,10 +511,10 @@ def main():
             files = write_csvs(f['slug'], c)
             us_only = [x for x in files if 'us-state' in x[0]]
             ca_only = [x for x in files if 'california' in x[0]]
-            inject(ROOT / 'chemicals' / f['slug'] / 'index.html', sec_us(c) + sec_near() + sec_cite(c, f'{SITE}/chemicals/{f["slug"]}/', us_only))
+            inject(ROOT / 'chemicals' / f['slug'] / 'index.html', f'{e(short(c))} by state: numbers and download', sec_us(c) + sec_near() + sec_cite(c, f'{SITE}/chemicals/{f["slug"]}/', us_only))
             # Pounds stay out of this block: the map above shows the state's own per-chemical pounds.
             strip = [x for x in ca_only]
-            inject(ROOT / 'chemicals' / f['slug'] / 'california/index.html', f'<p class="lead">{lead({**c, "usgs": {}})}</p>' + sec_what(c) + sec_ca(c, pounds=False) + sec_near() + sec_limits(True) + sec_cite(c, f'{SITE}/chemicals/{f["slug"]}/california/', strip))
+            inject(ROOT / 'chemicals' / f['slug'] / 'california/index.html', f'{e(short(c))} in California: products, counties, years and download', f'<p class="lead">{lead({**c, "usgs": {}})}</p>' + sec_what(c) + sec_ca(c, pounds=False) + sec_near() + sec_limits(True) + sec_cite(c, f'{SITE}/chemicals/{f["slug"]}/california/', strip))
         else:
             build_page(f['slug'], c, images)
     with open(ROOT / 'chemicals/data/all-chemicals-california.csv', 'w', newline='') as fh:

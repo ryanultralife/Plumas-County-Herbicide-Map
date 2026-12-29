@@ -10119,7 +10119,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-5 2026-12-19] New IN public records request drafted, not submitted. Official channel: Portal (https://bloomingtonin.nextrequest.com/), verified on https://bloomington.in.gov/public-records-requests. Copy: records-requests/outbox/2026-12-19-nationwide-wave-5/054-in-bloomington-city-herbicide.txt. Law cited: Indiana Access to Public Records Act (APRA, Ind. Code § 5-14-3-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, public works roadsides, medians and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [area-gaps-2 2026-12-29] Portal text moved to records-requests/outbox/2026-12-29-pge/52-in-bloomington-city-herbicide.txt and listed in that folder's README so the sending run picks it up first. The earlier copy is marked SUPERSEDED. Not submitted. [march 2026-12-29 late morning] Portal filing not completed (skipped): Required acknowledgment certifies that records are not being used for political or commercial purposes under Indiana Code 5-14-3-3(f). Status unchanged."
+      "notes": "[nationwide-wave-5 2026-12-19] New IN public records request drafted, not submitted. Official channel: Portal (https://bloomingtonin.nextrequest.com/), verified on https://bloomington.in.gov/public-records-requests. Copy: records-requests/outbox/2026-12-19-nationwide-wave-5/054-in-bloomington-city-herbicide.txt. Law cited: Indiana Access to Public Records Act (APRA, Ind. Code § 5-14-3-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, public works roadsides, medians and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [area-gaps-2 2026-12-29] Portal text moved to records-requests/outbox/2026-12-29-pge/52-in-bloomington-city-herbicide.txt and listed in that folder's README so the sending run picks it up first. The earlier copy is marked SUPERSEDED. Not submitted. [march 2026-12-29 late morning] Portal filing not completed (skipped): Required acknowledgment certifies that records are not being used for political or commercial purposes under Indiana Code 5-14-3-3(f). Status unchanged. [tracker 2026-12-29] DO NOT FILE - skipped, not submitted. The form requires certifying use of records under IC 5-14-3-3(f). Status unchanged (drafted)."
     },
     {
       "id": "ks-lawrence-city-herbicide",
@@ -12843,13 +12843,13 @@
       "county": "Statewide, UT",
       "program": "State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present",
       "channel": "email -> Utah DNR GRAMA portal (JustFOIA)",
-      "ref": null,
-      "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "ref": "GRR-2026-659",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New UT public records request drafted, not sent. Unsent Gmail draft ID: r7549390018286197828 (Label_2 / Records Requests). Official channel: Email (dnr@utah.gov), verified on https://naturalresources.utah.gov/grama/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/031-ut-dnr-herbicide-records.txt. Law cited: Utah Government Records Access and Management Act (GRAMA, Utah Code § 63G-2-101 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 12:47 PM PT): DNR asked for requester information through its portal. Contact-info decision pending; not answered. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the Utah DNR GRAMA record request portal linked in the December 21 reply (https://utahdnrgramarequest.justfoia.com/publicportal/home/newrequest). Requester details given. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b1-05-ut-dnr-portal.txt. Status stays awaiting_us until it is filed."
+      "notes": "[nationwide-wave-8 2026-12-20] New UT public records request drafted, not sent. Unsent Gmail draft ID: r7549390018286197828 (Label_2 / Records Requests). Official channel: Email (dnr@utah.gov), verified on https://naturalresources.utah.gov/grama/. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/031-ut-dnr-herbicide-records.txt. Law cited: Utah Government Records Access and Management Act (GRAMA, Utah Code § 63G-2-101 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, natural areas, trails and public lands pesticide and herbicide application records, invasive-weed treatment logs, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [sweep 2026-12-22 catch-up] 2026-12-21 (about 12:47 PM PT): DNR asked for requester information through its portal. Contact-info decision pending; not answered. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the Utah DNR GRAMA record request portal linked in the December 21 reply (https://utahdnrgramarequest.justfoia.com/publicportal/home/newrequest). Requester details given. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b1-05-ut-dnr-portal.txt. Status stays awaiting_us until it is filed. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference GRR-2026-659. Refiled through the portal after the original email of 2026-12-20. Requester details given. Do not file again. Status awaiting_us -> sent."
     },
     {
       "id": "ut-washington-county-herbicide",
@@ -13053,13 +13053,13 @@
       "county": "Statewide, LA",
       "program": "Statewide pesticide and herbicide application records, aquatic/watershed treatment permits or logs, invasive-weed control records, and IPM policies, 2020-present",
       "channel": "email -> LDEQ online public records request form",
-      "ref": null,
-      "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "ref": "109361",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New LA public records request drafted, not sent. Unsent Gmail draft ID: r2160916470729922808 (Label_2 / Records Requests). Official channel: Email (publicrecords@la.gov), verified on https://www.deq.louisiana.gov/page/information-records. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/046-la-deq-herbicide-records.txt. Law cited: Louisiana Public Records Law (La. R.S. 44:1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide and herbicide application records, aquatic/watershed treatment permits or logs, invasive-weed control records, and IPM policies, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency requires its own form or portal before it will process the request. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the LDEQ online Public Records Request Form linked in the December 21 reply (https://edms.deq.louisiana.gov/edmsv2/create-my-request). Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b1-06-la-deq-portal.txt. Status stays awaiting_us until it is filed."
+      "notes": "[nationwide-wave-8 2026-12-20] New LA public records request drafted, not sent. Unsent Gmail draft ID: r2160916470729922808 (Label_2 / Records Requests). Official channel: Email (publicrecords@la.gov), verified on https://www.deq.louisiana.gov/page/information-records. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/046-la-deq-herbicide-records.txt. Law cited: Louisiana Public Records Law (La. R.S. 44:1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide and herbicide application records, aquatic/watershed treatment permits or logs, invasive-weed control records, and IPM policies, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency requires its own form or portal before it will process the request. Status sent -> awaiting_us. [refile 2026-12-29] Portal text prepared for the LDEQ online Public Records Request Form linked in the December 21 reply (https://edms.deq.louisiana.gov/edmsv2/create-my-request). Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b1-06-la-deq-portal.txt. Status stays awaiting_us until it is filed. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 109361. Refiled through the portal after the original email of 2026-12-20. Requester details given. Do not file again. Status awaiting_us -> sent."
     },
     {
       "id": "la-ldwf-herbicide-records",
@@ -13181,11 +13181,11 @@
       "channel": "email -> MPCA online information request form",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "awaiting_us",
+      "status": "fee_deferred",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-8 2026-12-20] New MN public records request drafted, not sent. Unsent Gmail draft ID: r-1670818394513953497 (Label_2 / Records Requests). Official channel: Email (recordsmanagementintaketriage.pca@state.mn.us), verified on https://www.pca.state.mn.us/about-mpca/information-requests. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/055-mn-mpca-herbicide-records.txt. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide and herbicide application records, aquatic/watershed treatment permits or logs, invasive-weed control records, and IPM policies, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-22: agency requires its own form or portal before it will process the request. Status sent -> awaiting_us. [area-gaps 2026-12-28] MPCA asked on 2026-12-22 that requests use its online information request form. Form-ready text prepared, not submitted. The form page showed a browser security check when fetched; if the form needs an account, a signature, ID, payment or a human check, stop and note it. Status stays awaiting_us until the form is filed. Copy: records-requests/outbox/2026-12-28-area-gaps/12-mn-mpca-herbicide-records-form-text.txt. [refile 2026-12-29] Form text prepared again for the MPCA online information request form (https://www.pca.state.mn.us/about-mpca/information-request-form). The page shows a browser security check; a captcha alone is not a reason to skip. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b1-07-mn-mpca-form.txt. Status stays awaiting_us until it is filed."
+      "notes": "[nationwide-wave-8 2026-12-20] New MN public records request drafted, not sent. Unsent Gmail draft ID: r-1670818394513953497 (Label_2 / Records Requests). Official channel: Email (recordsmanagementintaketriage.pca@state.mn.us), verified on https://www.pca.state.mn.us/about-mpca/information-requests. Copy: records-requests/outbox/2026-12-20-nationwide-wave-8/055-mn-mpca-herbicide-records.txt. Law cited: Minnesota Government Data Practices Act (Minn. Stat. Ch. 13). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide and herbicide application records, aquatic/watershed treatment permits or logs, invasive-weed control records, and IPM policies, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 10:51-10:53 AM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-22: agency requires its own form or portal before it will process the request. Status sent -> awaiting_us. [area-gaps 2026-12-28] MPCA asked on 2026-12-22 that requests use its online information request form. Form-ready text prepared, not submitted. The form page showed a browser security check when fetched; if the form needs an account, a signature, ID, payment or a human check, stop and note it. Status stays awaiting_us until the form is filed. Copy: records-requests/outbox/2026-12-28-area-gaps/12-mn-mpca-herbicide-records-form-text.txt. [refile 2026-12-29] Form text prepared again for the MPCA online information request form (https://www.pca.state.mn.us/about-mpca/information-request-form). The page shows a browser security check; a captcha alone is not a reason to skip. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b1-07-mn-mpca-form.txt. Status stays awaiting_us until it is filed. [tracker 2026-12-29] HOLD - fee_deferred; not submitted. A required checkbox agrees to pay all costs within 30 days. No payment agreed. Do not retry without review. Status awaiting_us -> fee_deferred."
     },
     {
       "id": "mn-met-council-herbicide",
@@ -25541,13 +25541,13 @@
       "county": "St. Clair County, MI",
       "program": "Herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-296",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps 2026-12-29] New MI FOIA request drafted, not submitted. Official channel: NextRequest portal https://stclaircountymi.nextrequest.com/, linked as Submit FOIA Request on https://stclaircounty.org/. No county FOIA email found. Portal submission requirements were not visible without starting a submission. County roads are maintained by the separate St. Clair County Road Commission, which has its own FOIA process; see mi-st-clair-county-road-commission-herbicide. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/04-mi-st-clair-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts."
+      "notes": "[area-gaps 2026-12-29] New MI FOIA request drafted, not submitted. Official channel: NextRequest portal https://stclaircountymi.nextrequest.com/, linked as Submit FOIA Request on https://stclaircounty.org/. No county FOIA email found. Portal submission requirements were not visible without starting a submission. County roads are maintained by the separate St. Clair County Road Commission, which has its own FOIA process; see mi-st-clair-county-road-commission-herbicide. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/04-mi-st-clair-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 26-296. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "mi-st-clair-county-road-commission-herbicide",
@@ -25561,7 +25561,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps 2026-12-29] New MI FOIA request drafted, not submitted. County roads belong to the separate St. Clair County Road Commission. Its FOIA page (https://sccrc-roads.org/foia-requests/) says requests may be submitted online or by mail and that no specific form is required. Online form: https://sccrc-roads.org/foia-request-form/. No captcha, signature or fee field was visible on the public form page. No FOIA email listed. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/05-mi-st-clair-county-road-commission-form.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts."
+      "notes": "[area-gaps 2026-12-29] New MI FOIA request drafted, not submitted. County roads belong to the separate St. Clair County Road Commission. Its FOIA page (https://sccrc-roads.org/foia-requests/) says requests may be submitted online or by mail and that no specific form is required. Online form: https://sccrc-roads.org/foia-request-form/. No captcha, signature or fee field was visible on the public form page. No FOIA email listed. Law cited: Michigan Freedom of Information Act (MCL 15.231 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/05-mi-st-clair-county-road-commission-form.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. [tracker 2026-12-29] DO NOT FILE - superseded by St. Clair County 26-296. Not filed because St. Clair County is the same county, and only one letter is filed per county. Status unchanged (drafted)."
     },
     {
       "id": "mi-port-huron-city-herbicide",
@@ -25597,13 +25597,13 @@
       "county": "St. Croix County, WI",
       "program": "Herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-224",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps 2026-12-29] New WI public records request drafted, not submitted. Official channel: county online public records portal https://st-croix-county-wi.nextrequest.com/, per https://www.sccwi.gov/1099/Public-Records-Requests. No records email listed. Portal submission requirements were not visible without starting a submission. Law cited: Wisconsin Public Records Law, Wis. Stat. sections 19.31-19.39. Copy: records-requests/outbox/2026-12-29-area-gaps/08-wi-st-croix-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts."
+      "notes": "[area-gaps 2026-12-29] New WI public records request drafted, not submitted. Official channel: county online public records portal https://st-croix-county-wi.nextrequest.com/, per https://www.sccwi.gov/1099/Public-Records-Requests. No records email listed. Portal submission requirements were not visible without starting a submission. Law cited: Wisconsin Public Records Law, Wis. Stat. sections 19.31-19.39. Copy: records-requests/outbox/2026-12-29-area-gaps/08-wi-st-croix-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 26-224. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "wi-river-falls-city-herbicide",
@@ -25667,13 +25667,13 @@
       "county": "Dorchester County, SC",
       "program": "Herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-2900",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps 2026-12-29] New SC FOIA request drafted, not submitted. Official channel: online FOIA request portal https://dorchestercountysc.nextrequest.com/, per the county FOIA Records Request page. Portal submission requirements were not visible without starting a submission. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. section 30-4-10 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/13-sc-dorchester-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts."
+      "notes": "[area-gaps 2026-12-29] New SC FOIA request drafted, not submitted. Official channel: online FOIA request portal https://dorchestercountysc.nextrequest.com/, per the county FOIA Records Request page. Portal submission requirements were not visible without starting a submission. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. section 30-4-10 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/13-sc-dorchester-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 26-2900. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "sc-spartanburg-county-herbicide",
@@ -25681,13 +25681,13 @@
       "county": "Spartanburg County, SC",
       "program": "Herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-3237",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps 2026-12-29] New SC FOIA request drafted, not submitted. Official channel: online FOIA request portal https://spartanburg-county-sc.nextrequest.com/requests/new, per the county FOIA page. Portal submission requirements were not visible without starting a submission. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. section 30-4-10 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/14-sc-spartanburg-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts."
+      "notes": "[area-gaps 2026-12-29] New SC FOIA request drafted, not submitted. Official channel: online FOIA request portal https://spartanburg-county-sc.nextrequest.com/requests/new, per the county FOIA page. Portal submission requirements were not visible without starting a submission. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. section 30-4-10 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/14-sc-spartanburg-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 26-3237. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "sc-lancaster-county-sc-herbicide",
@@ -25695,13 +25695,13 @@
       "county": "Lancaster County, SC",
       "program": "Herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-1058",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps 2026-12-29] New SC FOIA request drafted, not submitted. Official channel: online FOIA request portal https://lancastercountysc.nextrequest.com/, per https://www.lancastercountysc.gov/349/Freedom-of-Information-Act. Portal submission requirements were not visible without starting a submission. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. section 30-4-10 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/15-sc-lancaster-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts."
+      "notes": "[area-gaps 2026-12-29] New SC FOIA request drafted, not submitted. Official channel: online FOIA request portal https://lancastercountysc.nextrequest.com/, per https://www.lancastercountysc.gov/349/Freedom-of-Information-Act. Portal submission requirements were not visible without starting a submission. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. section 30-4-10 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/15-sc-lancaster-county-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 26-1058. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "sc-greenville-city-herbicide",
@@ -25709,13 +25709,13 @@
       "county": "Greenville County, SC",
       "program": "Herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, 2020-present",
       "channel": "JustFOIA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "FOIA2026-1940",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps 2026-12-29] New SC FOIA request drafted, not submitted. Official channel: JustFOIA portal https://greenvillesc.justfoia.com/publicportal/home/newrequest, linked from https://www.greenvillesc.gov/1273/. Portal submission requirements were not visible without starting a submission. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. section 30-4-10 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/16-sc-greenville-city-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts."
+      "notes": "[area-gaps 2026-12-29] New SC FOIA request drafted, not submitted. Official channel: JustFOIA portal https://greenvillesc.justfoia.com/publicportal/home/newrequest, linked from https://www.greenvillesc.gov/1273/. Portal submission requirements were not visible without starting a submission. Law cited: South Carolina Freedom of Information Act (S.C. Code Ann. section 30-4-10 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps/16-sc-greenville-city-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering roads, parks, water or drainage, weed control and public golf. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference FOIA2026-1940. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "pa-bucks-county-herbicide",
@@ -25729,7 +25729,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps follow-up 2026-12-29] New PA Right-to-Know request prepared, not submitted. Portal text for the county JustFOIA portal (https://buckscounty.justfoia.com/publicportal/home/newrequest). The county Right to Know page (https://www.buckscounty.gov/1290/Right-to-Know-Requests---County-Administ) says a Right to Know form must be used and links Submit a Request to that portal; no request email is published. The county paper form has no signature line. Its checkbox affirms that the requester's contact information is true and correct and that the requester is a legal resident of the United States, which is not an in-state residency requirement. A captcha alone, if the portal shows one, is not a reason to skip. The portal form fields could not be inspected without starting a submission; if the portal requires a signature, a sworn statement, in-state residency, or payment, stop. Law cited: Pennsylvania Right-to-Know Law (RTKL, 65 P.S. § 67.101 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps-followup/01-pa-bucks-county-rtk-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering county administration departments, including parks and recreation and public works. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. This replaces the December 29 area-gap skip of Bucks County, which was based on the U.S. residency checkbox. [area-gaps follow-up 2026-12-29 fee wording] The portal text now asks for a fee estimate before any cost is incurred, instead of before fees exceed $25. No fees are agreed in advance."
+      "notes": "[area-gaps follow-up 2026-12-29] New PA Right-to-Know request prepared, not submitted. Portal text for the county JustFOIA portal (https://buckscounty.justfoia.com/publicportal/home/newrequest). The county Right to Know page (https://www.buckscounty.gov/1290/Right-to-Know-Requests---County-Administ) says a Right to Know form must be used and links Submit a Request to that portal; no request email is published. The county paper form has no signature line. Its checkbox affirms that the requester's contact information is true and correct and that the requester is a legal resident of the United States, which is not an in-state residency requirement. A captcha alone, if the portal shows one, is not a reason to skip. The portal form fields could not be inspected without starting a submission; if the portal requires a signature, a sworn statement, in-state residency, or payment, stop. Law cited: Pennsylvania Right-to-Know Law (RTKL, 65 P.S. § 67.101 et seq.). Copy: records-requests/outbox/2026-12-29-area-gaps-followup/01-pa-bucks-county-rtk-portal.txt. Scope: herbicide and pesticide application records or logs with dates, locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, January 1, 2020 to present; one request covering county administration departments, including parks and recreation and public works. Fee estimate requested before any fees exceed $25; no fees agreed in advance. No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts. This replaces the December 29 area-gap skip of Bucks County, which was based on the U.S. residency checkbox. [area-gaps follow-up 2026-12-29 fee wording] The portal text now asks for a fee estimate before any cost is incurred, instead of before fees exceed $25. No fees are agreed in advance. [tracker 2026-12-29] DO NOT FILE - skipped, not submitted. A required checkbox is an attestation that affirms legal U.S. residence and that the information is true and correct. Status unchanged (drafted)."
     },
     {
       "id": "pa-pike-county-herbicide",
@@ -26073,13 +26073,13 @@
       "county": "Alameda and Contra Costa Counties, CA",
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "JustFOIA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "PRR-2026-415",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://ebmud.justfoia.com/publicportal/home/newrequest). Copy: records-requests/outbox/2026-12-29-water-tests/07-ca-ebmud-water-testing-portal.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://ebmud.justfoia.com/publicportal/home/newrequest). Copy: records-requests/outbox/2026-12-29-water-tests/07-ca-ebmud-water-testing-portal.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference PRR-2026-415. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "ca-alameda-county-water-district-water-testing",
@@ -26087,13 +26087,13 @@
       "county": "Alameda County, CA",
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-409",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://alamedacountywaterdistrict.nextrequest.com/requests/new). Copy: records-requests/outbox/2026-12-29-water-tests/08-ca-alameda-county-water-district-water-testing-portal.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://alamedacountywaterdistrict.nextrequest.com/requests/new). Copy: records-requests/outbox/2026-12-29-water-tests/08-ca-alameda-county-water-district-water-testing-portal.txt. No earlier request to this agency was found in the tracker. California request; send before January 1, 2027. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 26-409. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "mi-great-lakes-water-authority-water-testing",
@@ -26130,12 +26130,12 @@
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "Clean Water Services online records request form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://cleanwaterservices.org/Forms/RecordsRequest). Copy: records-requests/outbox/2026-12-29-water-tests/11-or-clean-water-services-water-testing-portal.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://cleanwaterservices.org/Forms/RecordsRequest). Copy: records-requests/outbox/2026-12-29-water-tests/11-or-clean-water-services-water-testing-portal.txt. No earlier request to this agency was found in the tracker. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; confirmation shown, no reference number displayed. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "nc-deq-water-testing",
@@ -26157,13 +26157,13 @@
       "county": "Statewide, NE",
       "program": "Existing pesticide and herbicide water-testing results and related records, 2020-present",
       "channel": "JustFOIA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "RM-2026-1008",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://dwee.justfoia.com/publicportal/home/newrequest). Copy: records-requests/outbox/2026-12-29-water-tests/13-ne-dwee-water-testing-portal.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://dwee.justfoia.com/publicportal/home/newrequest). Copy: records-requests/outbox/2026-12-29-water-tests/13-ne-dwee-water-testing-portal.txt. No earlier request to this agency was found in the tracker. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference RM-2026-1008. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "ga-epd-water-testing",
@@ -26173,11 +26173,11 @@
       "channel": "JustFOIA portal",
       "ref": null,
       "sent": null,
-      "status": "drafted",
+      "status": "fee_deferred",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://gaepd.justfoia.com/publicportal/home/newrequest). Copy: records-requests/outbox/2026-12-29-water-tests/14-ga-epd-water-testing-portal.txt. No earlier request to this agency was found in the tracker."
+      "notes": "[2026-12-29] Water-testing request prepared, not sent and not filed. Asks for existing pesticide and herbicide water-testing results and related records, 2020-present. Portal text prepared, not submitted (https://gaepd.justfoia.com/publicportal/home/newrequest). Copy: records-requests/outbox/2026-12-29-water-tests/14-ga-epd-water-testing-portal.txt. No earlier request to this agency was found in the tracker. [tracker 2026-12-29] HOLD - fee_deferred; not submitted. A required checkbox agrees to fees even if no records are provided. No payment agreed. Do not retry without review. Status drafted -> fee_deferred."
     },
     {
       "id": "mn-coon-creek-watershed-district-water-testing",
@@ -27759,7 +27759,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/49-ma-framingham-city-portal.txt."
+      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/49-ma-framingham-city-portal.txt. [tracker 2026-12-29] HOLD - not submitted. Mandatory registration with a password; needs login. Do not retry without review. Status unchanged (drafted)."
     },
     {
       "id": "co-gypsum-town-herbicide",
@@ -27768,12 +27768,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Town Open Records Request web form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/50-co-gypsum-town-portal.txt."
+      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/50-co-gypsum-town-portal.txt. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; confirmation shown, no reference number displayed. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "oh-cuyahoga-county-public-works-herbicide",
@@ -27781,13 +27781,13 @@
       "county": "Cuyahoga County, OH",
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Cuyahoga County public records portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "597554",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/51-oh-cuyahoga-county-public-works-portal.txt."
+      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/51-oh-cuyahoga-county-public-works-portal.txt. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 597554. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "oh-summit-county-herbicide",
@@ -27796,12 +27796,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Summit County Executive Office public records web form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/52-oh-summit-county-portal.txt."
+      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/52-oh-summit-county-portal.txt. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; confirmation shown, no reference number displayed. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "oh-twinsburg-city-herbicide",
@@ -27809,13 +27809,13 @@
       "county": "Summit County, OH",
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-434",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/53-oh-twinsburg-city-portal.txt."
+      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/53-oh-twinsburg-city-portal.txt. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 26-434. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "vt-essex-town-herbicide",
@@ -27823,13 +27823,13 @@
       "county": "Chittenden County, VT",
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-846",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/54-vt-essex-town-portal.txt."
+      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/54-vt-essex-town-portal.txt. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 26-846. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "or-benton-county-herbicide",
@@ -27852,12 +27852,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Road commission online service request and question form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/56-mi-allegan-county-road-commission-form.txt."
+      "notes": "[2026-12-29 afternoon batch 2] Portal or form text prepared, not submitted. Partner-area gap held in the December 29 midday batch 1 because it takes a portal or required form. Broad request for herbicide and pesticide application records, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon/56-mi-allegan-county-road-commission-form.txt. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; confirmation shown, no reference number displayed. Request attached as a text file. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "ia-clayton-county-engineer-herbicide",
@@ -28019,13 +28019,13 @@
       "county": "Boone County, MO",
       "program": "Utility right-of-way vegetation management and herbicide records, and existing water-testing results, 2020-present",
       "channel": "NextRequest portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-8861",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-29 afternoon top-up] Portal text prepared, not submitted. Municipal utility right-of-way vegetation management and herbicide records, including existing water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon-2/13-mo-columbia-water-and-light-portal.txt. No earlier request to Columbia Water and Light was found in the tracker."
+      "notes": "[2026-12-29 afternoon top-up] Portal text prepared, not submitted. Municipal utility right-of-way vegetation management and herbicide records, including existing water-testing results. Copy: records-requests/outbox/2026-12-29-afternoon-2/13-mo-columbia-water-and-light-portal.txt. No earlier request to Columbia Water and Light was found in the tracker. [tracker 2026-12-29] Filed on 2026-12-29; method: portal; reference 26-8861. Requester details given. Do not file again. Status drafted -> sent."
     },
     {
       "id": "us-epa-foia-atrazine-monitoring-usage",

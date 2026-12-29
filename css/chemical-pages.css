@@ -70,3 +70,6 @@ table.data th,table.data td{border-bottom:1px solid #1f2a3d;padding:6px 10px;tex
 table.data th:first-child{text-align:left;font-weight:400}
 table.data thead th{color:#9da7b3;font-weight:700;background:#111a2b}
 .chem .cite{font-size:14px;color:#c9d1d9;background:#111a2b;border:1px solid #1f2a3d;border-radius:8px;padding:10px 12px;overflow-wrap:anywhere}
+.fold{border-top:1px solid #1f2a3d;margin:6px 0}
+.fold>summary{cursor:pointer;padding:10px 0;color:#58a6ff;font-size:15px}
+.fold>summary:hover{text-decoration:underline}

@@ -2,6 +2,8 @@
 
 Prepared, not sent and not submitted. Nothing in this folder has been sent or filed. Gmail drafts are unsent and labeled Records Requests.
 
+Update 2026-12-29: individual entries below now show requests filed, held or not to be filed. Follow each entry's current status; the introductory description reflects when this folder was prepared.
+
 Requester mailing address or phone, if a portal or form asks, is supplied separately: requester details given.
 
 A refile is a request already sent where the agency asked for it to be resubmitted through another channel. This first batch covers the City of Clovis (CA), the state agencies on the refile list, the City and Borough of Sitka, and three rows carried over from the December 29 cleanup: Richland County (SC), the City of Pittsburgh and the City of Conway (AR). Each route below is the one the agency's reply gave. Portal form fields were not inspected field by field; a captcha or a plain portal account is not a reason to skip.
@@ -14,9 +16,9 @@ A refile is a request already sent where the agency asked for it to be resubmitt
 | 2 | ndot-roadside | Nevada Department of Transportation (NDOT), Records Management Section | NDOT online public records request form | Link given in the December 21 reply (see file) | b1-02-nv-ndot-roadside-portal.txt |
 | 3 | sd-gfp-parks-wildlife-herbicide | South Dakota Department of Game, Fish and Parks (GFP) | HOLD: state online records request form | https://www.sd.gov/cs?id=sc_cat_item&sys_id=f7f939eddbd4b150b2fb93d4f39619c0 | b1-03-sd-gfp-parks-wildlife-portal.txt |
 | 4 | or-odfw-herbicide-records | Oregon Department of Fish and Wildlife (ODFW) | HOLD: GovQA portal | https://oregondfw.govqa.us/WEBAPP/_rs/supporthome.aspx | b1-04-or-odfw-portal.txt |
-| 5 | ut-dnr-herbicide-records | Utah Department of Natural Resources (DNR), GRAMA Office | JustFOIA portal | https://utahdnrgramarequest.justfoia.com/publicportal/home/newrequest | b1-05-ut-dnr-portal.txt |
-| 6 | la-deq-herbicide-records | Louisiana Department of Environmental Quality (LDEQ) | Online public records request form | https://edms.deq.louisiana.gov/edmsv2/create-my-request | b1-06-la-deq-portal.txt |
-| 7 | mn-mpca-herbicide-records | Minnesota Pollution Control Agency (MPCA) | Online information request form | https://www.pca.state.mn.us/about-mpca/information-request-form | b1-07-mn-mpca-form.txt |
+| 5 | ut-dnr-herbicide-records | Utah Department of Natural Resources (DNR), GRAMA Office | FILED 2026-12-29 through the portal; reference GRR-2026-659. Do not file again. Previous entry: JustFOIA portal | https://utahdnrgramarequest.justfoia.com/publicportal/home/newrequest | b1-05-ut-dnr-portal.txt |
+| 6 | la-deq-herbicide-records | Louisiana Department of Environmental Quality (LDEQ) | FILED 2026-12-29 through the portal; reference 109361. Do not file again. Previous entry: Online public records request form | https://edms.deq.louisiana.gov/edmsv2/create-my-request | b1-06-la-deq-portal.txt |
+| 7 | mn-mpca-herbicide-records | Minnesota Pollution Control Agency (MPCA) | HOLD - fee_deferred; not submitted. A required checkbox agrees to pay all costs within 30 days. No payment agreed. Do not retry without review. Previous entry: Online information request form | https://www.pca.state.mn.us/about-mpca/information-request-form | b1-07-mn-mpca-form.txt |
 | 8 | mt-deq-herbicide-records | Montana Department of Environmental Quality (DEQ) | Montana public information request portal | https://mt-pir.arkcase.us/pir/portal/reading-room | b1-08-mt-deq-portal.txt |
 | 9 | or-deq-herbicide-records | Oregon Department of Environmental Quality (DEQ) | GovQA portal | https://oregondeq.govqa.us/WEBAPP/_rs/supporthome.aspx | b1-09-or-deq-govqa-portal.txt |
 | 10 | or-oprd-parks-herbicide | Oregon Parks and Recreation Department (OPRD) | NextRequest portal | https://oregonparksandrec.nextrequest.com/ | b1-10-or-oprd-nextrequest-portal.txt |

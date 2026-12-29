@@ -116,8 +116,33 @@
         state.group = group;
         return root.WaterTests.fill(group, map, opts.state).then(function () {
           if (!group._wtData) throw new Error('no data');
-          say('');
-          showMap(toggle.checked);
+          var sourcesReady = root.DrinkingWaterSources
+            ? Promise.resolve()
+            : addScript('/js/drinking-water-sources.js').catch(function () {});
+          return sourcesReady.then(function () {
+            if (!root.DrinkingWaterSources || !L.control || !L.control.layers) return;
+            var srcGroup = L.layerGroup();
+            state.sources = srcGroup;
+            L.control.layers(null, { 'Drinking-water sources (service areas, not intakes)': srcGroup }, { collapsed: true }).addTo(map);
+            map.on('overlayadd', function (e) {
+              if (e.layer === srcGroup) root.DrinkingWaterSources.fill(srcGroup, map, opts.state);
+            });
+            map.on('overlayremove', function (e) {
+              if (e.layer === srcGroup && root.DrinkingWaterSources.hideLegend) root.DrinkingWaterSources.hideLegend(map);
+            });
+            if (root.document && root.document.createElement) {
+              var note = root.document.createElement('p');
+              note.className = 'wt-sources-note';
+              note.textContent = root.DrinkingWaterSources.NOTE;
+              if (legend && legend.parentNode && section.querySelector && !section.querySelector('.wt-sources-note')) {
+                legend.parentNode.insertBefore(note, legend.nextSibling);
+              }
+            }
+          }).then(function () {
+            if (!group._wtData) throw new Error('no data');
+            say('');
+            showMap(toggle.checked);
+          });
         });
       }).catch(function () {
         if (state.map) { state.map.remove(); state.map = null; state.group = null; }

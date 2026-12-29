@@ -2,6 +2,8 @@
 
 Prepared, not sent and not submitted. Nothing in this folder has been sent or filed. Gmail drafts are unsent and labeled Records Requests.
 
+Update 2026-12-29: individual entries below now show requests filed, held or not to be filed. Follow each entry's current status; the introductory description reflects when this folder was prepared.
+
 Benton County, OR is converted here from the earlier form text into an unsent Gmail draft. The completed county form, with an additional sheet, is attached to that Gmail draft only. The earlier form text is marked SUPERSEDED.
 
 The other items are additional requests. County and district letters use the same broad request as the afternoon batch: herbicide and pesticide application records for roads, parks, water facilities, public golf courses and other public property, January 1, 2020 to the present, plus the water-testing item. The Missouri utility requests focus on right-of-way vegetation management and herbicide records, keep the water-testing item, and do not claim that any specific spraying occurred.
@@ -31,7 +33,7 @@ Additional email drafts besides Benton County: 11. Iowa 7, Indiana 1, Ohio 1, Ne
 
 | File | Agency | Tracker row | Where it is |
 |---|---|---|---|
-| 13-mo-columbia-water-and-light-portal.txt | City of Columbia (MO), Utilities/Water and Light | mo-columbia-water-and-light-herbicide | Portal text prepared, not submitted |
+| 13-mo-columbia-water-and-light-portal.txt | City of Columbia (MO), Utilities/Water and Light | mo-columbia-water-and-light-herbicide | FILED 2026-12-29 through the portal; reference 26-8861. Do not file again. Previous entry: Portal text prepared, not submitted |
 
 ## Missouri utility right-of-way requests
 

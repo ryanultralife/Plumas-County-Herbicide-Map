@@ -20,7 +20,7 @@ test('each page states the stored count, and its county table adds up to it', ()
     const n = total(data.chemicals[s]);
     if (n < 500) continue;
     assert.ok(h.includes(`main ingredient in ${fmt(n)} pesticide applications`), s);
-    const table = h.split('used in California?</h2>')[1].split('</table>')[0];
+    const table = h.split('used in California?</h2>')[1].split('<h2>')[0];
     const sum = [...table.matchAll(/<tr><th scope="row">[^<]+<\/th><td>([\d,]+)<\/td>/g)].reduce((a, m) => a + Number(m[1].replace(/,/g, '')), 0);
     assert.equal(sum, n, s);
     const years = h.split('is used each year?</h2>')[1].split('</table>')[0];

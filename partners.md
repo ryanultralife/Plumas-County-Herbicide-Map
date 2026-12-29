@@ -9,7 +9,7 @@ Rule: one intro per organization, at most one follow-up after 10+ days with no r
 | Creek Team OC | Orange | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
 | Valley Improvement Projects (VIP) | Stanislaus | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
 | Central California Environmental Justice Network (CCEJN) | Fresno, Kern | early Dec 2026 | Follow-up sent 2026-12-17; no reply |
-| EPIC (Environmental Protection Information Center) | Humboldt | 2026-12-04 | Partner: replied yes 12/5; map added to EPIC herbicide-report community toolkit 12/17; replied 12/18 asking about lower Klamath watersheds and Google Drive folders (data sent 12/18); replied 12/19 asking to schedule a Zoom walkthrough of SprayMap features (reply draft pending for Ryan) |
+| EPIC (Environmental Protection Information Center) | Humboldt | 2026-12-04 | Partner: replied yes 12/5; map added to EPIC herbicide-report community toolkit 12/17; replied 12/18 asking about lower Klamath watersheds and Google Drive folders (data sent 12/18); replied 12/19 asking to schedule a Zoom walkthrough of SprayMap features (reply draft pending for Ryan); asked by email 2026-12-29 to be listed as a partner; added to the partners page 2026-12-29 |
 | CleanEarth4Kids | San Diego | 2026-12-17 | Intro sent |
 | YardSmartMarin | Marin | 2026-12-17 | Intro sent |
 | Communities United for Water Protection | Humboldt | 2026-12-17 | Replied 12/17: asked about Siskiyou/Trinity data (Klamath) - for Ryan |
