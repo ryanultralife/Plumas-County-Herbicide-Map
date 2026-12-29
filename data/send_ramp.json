@@ -1,10 +1,12 @@
 {
   "date": "2026-12-28",
   "target": 200,
-  "emails_sent": 194,
+  "emails_sent": 200,
   "portals_filed": 9,
-  "partner_emails": 18,
+  "partner_emails": 24,
   "limit_hit": false,
   "limit_message": "",
-  "note": "Catch-up sent 115 records emails and 18 partner emails after the evening run's 61. The 194 is 61 plus those 133 logged sends; Sent was last recounted at 176, before the 18 partner sends, and was not recounted afterward because the Gmail connector tool-call limit was reached. No Gmail sending-limit message. Partner emails are 18 of the 24 minimum. Known bounces so far: Iowa State, Dodge Soil and Water Conservation District, and Boone County IL. Bounce check after the catch-up sends was not completed."
+  "note": "Verified in the Sent folder for 2026-12-28 (Pacific Time): 200 emails, comprising 176 records emails and 24 partner emails. The 9 portal filings are separate. No Gmail sending-limit message. Two emails sent on 2026-12-28 bounced: Boone County IL (recipient address not found) and Dodge Soil and Water Conservation District MN (group does not accept outside senders). A third bounce received on 2026-12-28 at 12:43 PM PT was for the 2026-12-27 Iowa State University email; today's Iowa State email to an alternate address had no bounce at this check. No bounce has been received for today's partner emails.",
+  "records_emails": 176,
+  "bounced_emails": 2
 }
