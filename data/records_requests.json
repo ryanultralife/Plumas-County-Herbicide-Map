@@ -17672,14 +17672,14 @@
       "agency": "City of Harrisburg (PA), Office of the City Solicitor (Right-to-Know Officer)",
       "county": "Dauphin County, PA",
       "program": "City parks, streets and rights-of-way, public works, stormwater and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
-      "channel": "email",
+      "channel": "email -> City of Harrisburg Laserfiche Right-to-Know form",
       "ref": null,
       "sent": "2026-12-23",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[mi-pa-ia 2026-12-23] New PA public records request drafted, not sent. Unsent Gmail draft ID: r-2786570801764863776 (Label_2 / Records Requests). Official channel: email to righttoknow@harrisburgpa.gov. The City of Harrisburg instruction sheet \"How to submit a Right-To-Know request to the City of Harrisburg\" (https://public.powerdms.com/HarrisburgBP/documents/932000) says requests may be submitted by email to the Right-to-Know Officer's generic mailbox in the Office of the City Solicitor, or through the City's online Laserfiche form. The email route is used. The PA RTKL asks that a request include the requester's name and address: requester details given. harrisburgpa.gov has working MX records (checked 2026-12-23 via DNS-over-HTTPS). Copy: records-requests/outbox/2026-12-23-mi-pa-ia/04-pa-city-of-harrisburg-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a4ce421cf9d22), with requester details given; labeled Records Requests. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: portal_pending: agency requires submission through its portal or form; resubmission pending. Status sent -> awaiting_us."
+      "notes": "[mi-pa-ia 2026-12-23] New PA public records request drafted, not sent. Unsent Gmail draft ID: r-2786570801764863776 (Label_2 / Records Requests). Official channel: email to righttoknow@harrisburgpa.gov. The City of Harrisburg instruction sheet \"How to submit a Right-To-Know request to the City of Harrisburg\" (https://public.powerdms.com/HarrisburgBP/documents/932000) says requests may be submitted by email to the Right-to-Know Officer's generic mailbox in the Office of the City Solicitor, or through the City's online Laserfiche form. The email route is used. The PA RTKL asks that a request include the requester's name and address: requester details given. harrisburgpa.gov has working MX records (checked 2026-12-23 via DNS-over-HTTPS). Copy: records-requests/outbox/2026-12-23-mi-pa-ia/04-pa-city-of-harrisburg-herbicide.txt. Law cited: Pennsylvania Right-to-Know Law (65 P.S. § 67.101 et seq.). No earlier request to this agency was found in this tracker, the spraymapca Sent folder or Drafts, so this is a new request, not a follow-up. [sent 2026-12-23] Sent by email from the spraymapca mailbox on 2026-12-23 (Gmail message 1a2a4ce421cf9d22), with requester details given; labeled Records Requests. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: portal_pending: agency requires submission through its portal or form; resubmission pending. Status sent -> awaiting_us. [refile 2026-12-29 b5] Portal text prepared for the City of Harrisburg Right-to-Know form (https://laserfiche.harrisburgpa.gov/Forms/Righ-to-Know-Request), the route named in the December 29 reply. This is the City of Harrisburg, not Capital Region Water. The form has no signature field. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b5-01-pa-city-of-harrisburg-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "pa-capital-region-water-herbicide",
@@ -20213,7 +20213,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [sweep 2026-12-29] 2026-12-29: portal_pending: agency requires submission through its portal or form; resubmission pending. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [sweep 2026-12-29] 2026-12-29: portal_pending: agency requires submission through its portal or form; resubmission pending. Status sent -> awaiting_us. [refile 2026-12-29 b5] Skipped, signature: the December 29 reply required a completed CORA request form, and that form marks Signature (Required). No text or draft prepared. Status stays awaiting_us."
     },
     {
       "id": "co-saguache-county-weed-program-herbicide",
@@ -22502,14 +22502,14 @@
       "agency": "Olmsted County (MN), Data Practices Compliance Official",
       "county": "Olmsted County, MN",
       "program": "Herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, 2020-present",
-      "channel": "Email",
+      "channel": "Email -> Olmsted County online data request platform",
       "ref": null,
       "sent": "2026-12-28",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[area-gaps 2026-12-28] New request drafted, not sent. Unsent Gmail draft saved (Gmail draft ID r-3249282936826923896; Label_2 / Records Requests). Address or portal verified on the agency's own website. Copy: records-requests/outbox/2026-12-28-area-gaps/11-mn-olmsted-county-herbicide.txt. Scope: herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and any GIS of treated areas, January 1, 2020 to present. Electronic copies preferred; fee notice requested before charges exceed $25. No earlier request to this agency was found in this tracker or the spraymapca mailbox. [march 2026-12-28 evening] Sent by email from spraymapca on 2026-12-28 (6:31 PM PT); Gmail message 1a2bfa3d78b895ea, draft r-3249282936826923896. Requester details given. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: portal_pending: agency requires submission through its portal or form; resubmission pending. Status sent -> awaiting_us."
+      "notes": "[area-gaps 2026-12-28] New request drafted, not sent. Unsent Gmail draft saved (Gmail draft ID r-3249282936826923896; Label_2 / Records Requests). Address or portal verified on the agency's own website. Copy: records-requests/outbox/2026-12-28-area-gaps/11-mn-olmsted-county-herbicide.txt. Scope: herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and any GIS of treated areas, January 1, 2020 to present. Electronic copies preferred; fee notice requested before charges exceed $25. No earlier request to this agency was found in this tracker or the spraymapca mailbox. [march 2026-12-28 evening] Sent by email from spraymapca on 2026-12-28 (6:31 PM PT); Gmail message 1a2bfa3d78b895ea, draft r-3249282936826923896. Requester details given. Status drafted -> sent. [sweep 2026-12-29] 2026-12-29: portal_pending: agency requires submission through its portal or form; resubmission pending. Status sent -> awaiting_us. [refile 2026-12-29 b5] Portal text prepared for the Olmsted County online data request platform (https://webapp.co.olmsted.mn.us/publicdatarequest), the route named in the December 29 reply. The fields after \"Data Requested\" were not visible in this review; the file header tells the filer to stop if a signature or other blocked requirement appears. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b5-02-mn-olmsted-county-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "tx-usace-galveston-district-aquatic-herbicide",
@@ -23566,14 +23566,14 @@
       "agency": "Brazos County Clerk (TX)",
       "county": "Brazos County, TX",
       "program": "Herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and GIS of treated areas, 2020-present",
-      "channel": "Email",
+      "channel": "Email -> Brazos County JustFOIA open records portal",
       "ref": null,
       "sent": "2026-12-28",
       "status": "awaiting_us",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[catch-up 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:52 PM PT); Gmail message 1a2bfb6a01a98deb. Address source: https://www.txcourts.gov/media/1460591/2025-county-clerk-offices.pdf. One row added. Status -> sent. [sweep 2026-12-29] 2026-12-29: portal_pending: agency requires submission through its portal or form; resubmission pending. Status sent -> awaiting_us."
+      "notes": "[catch-up 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:52 PM PT); Gmail message 1a2bfb6a01a98deb. Address source: https://www.txcourts.gov/media/1460591/2025-county-clerk-offices.pdf. One row added. Status -> sent. [sweep 2026-12-29] 2026-12-29: portal_pending: agency requires submission through its portal or form; resubmission pending. Status sent -> awaiting_us. [refile 2026-12-29 b5] Portal text prepared for the Brazos County JustFOIA general Open Records Requests form (https://brazoscountytx.justfoia.com/Forms/Launch/d705cbd6-1396-49b7-939e-8d86c5a87deb), reached from the public information portal named in the December 29 reply. This is Brazos County, not the Brazos River Authority. The form has no signature field. Not submitted. Copy: records-requests/outbox/2026-12-29-refiles/b5-03-tx-brazos-county-portal.txt. Status stays awaiting_us until it is filed."
     },
     {
       "id": "ks-marion-county-weed-herbicide",
