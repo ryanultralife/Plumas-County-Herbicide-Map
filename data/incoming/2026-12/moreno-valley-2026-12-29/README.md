@@ -4,7 +4,8 @@ Loaded 2026-12-29. Tracker id: `ca-city-of-moreno-valley-herbicide`. Raw release
 
 All files of the release are now covered, and the request is `ingested`.
 
-30 new 2026 Parks monthly use rows were added to `public.applications`. No existing application row was changed,
+30 new 2026 Parks monthly use rows and 33 new 2026 Mariposa Landscapes use-log rows were added to
+`public.applications`. No existing application row was changed,
 no aggregate was refreshed and `CELLS_KEY` is unchanged. Everything else here is outside application totals.
 
 ## Files
@@ -21,7 +22,10 @@ no aggregate was refreshed and `CELLS_KEY` is unchanged. Everything else here is
 | `greentech-line-pounds.csv` | 49 | Active-ingredient pounds for the 2026 Greentech lines, reference only |
 | `greentech-removed-applications-backup.csv` | 49 | Backup of the Greentech rows taken out of `public.applications` |
 | `mariposa-use-log-2023-2026.csv` | 132 | Mariposa Landscapes monthly use log lines for Moreno Valley |
-| `mariposa-line-pounds.csv` | 132 | Active-ingredient pounds for those lines, reference only |
+| `mariposa-line-pounds.csv` | 132 | Active-ingredient pounds for those lines |
+| `normalize_mariposa_2026.py` | | Builds the 2026 Mariposa rows |
+| `mariposa-2026-inserted-rows.csv` | 33 | The 2026 Mariposa rows inserted into `public.applications` |
+| `load_mariposa_2026.py` | | Writes the SQL that loads those rows and links their contractor records |
 | `contractor-pur-summary.csv` | 6 | Both contractors' Riverside County PUR rows, 2023-2025 |
 | `parks-application-record-inventory.csv` | 71 | Handwritten Parks application records by file |
 | `contract-inventory.csv` | 5 | Landscape maintenance agreements |
@@ -122,9 +126,25 @@ The 38 Mariposa PDFs are cumulative yearly sheets titled "Monthly/Annual chemica
 The last sheet of each year was read and checked by eye, and every product's months add up to its printed yearly
 total. That gives 132 product-month lines from January 2023 through September 2026.
 
-The log covers the contractor's work for the City, which is part of its countywide reporting. It is kept in
-`staging.contractor_use` and is not added to `public.applications`. The pounds in `mariposa-line-pounds.csv` are
-reference only: 195.97 lb in 2023, 361.34 lb in 2024, 428.74 lb in 2025 and 345.51 lb in 2026.
+The log covers the contractor's work for the City, which is part of its countywide reporting. All 132 lines are
+in `staging.contractor_use`. `mariposa-line-pounds.csv` gives 195.97 lb in 2023, 361.34 lb in 2024, 428.74 lb in
+2025 and 345.51 lb in 2026. The 2023-2025 lines are reference only, because CDPR PUR already holds the
+contractor's countywide rows for those years.
+
+### 2026 rows
+
+The 33 lines for January-September 2026, with 345.51 lb of active ingredient, are in `public.applications` as
+`cpra-moreno-valley-mariposa`. Every 2026 unit is printed on the sheet. The owner is the contractor, and region,
+land type, activity and date format follow the Parks rows. All are `unmapped-countywide`.
+
+- `staging.contractor_use` records contractor details beside application rows, as in `../ca2-agency-mspur-2026/`,
+  so it is not a reason to hold these lines. Each of the 33 records there is now linked to its new `app_id` as
+  `inserted_line`. The CSVs keep the match basis recorded when the log was read.
+- No other 2026 Riverside load holds this use. The Parks rows are the City's own reports under permit 3318090,
+  and `cpra-rcfcwcd` is the flood control district. The only shared product and month is Cheetah Pro in January
+  and February, where Parks reported 1,513 and 394 oz against 6 and 4 oz here.
+- **Replace these rows when 2026 CDPR PUR arrives.** They will be part of the contractor's countywide rows, so
+  remove `cpra-moreno-valley-mariposa` then and relink the `staging.contractor_use` records to the PUR rows.
 
 - 73 of the 99 lines from 2023-2025 fall within the contractor's Riverside County PUR row for the same month and
   product. Three of those equal the whole PUR row.
