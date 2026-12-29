@@ -3,7 +3,8 @@
 import csv, json, os, collections
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SOURCES = ['contract-costs.csv', os.path.join('..', 'merced-redding-2026-12-29', 'contract-costs.csv')]
+SOURCES = ['contract-costs.csv', os.path.join('..', 'merced-redding-2026-12-29', 'contract-costs.csv'),
+           os.path.join('..', 'ukiah-2026-12-29', 'contract-costs.csv')]
 OUT = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'reference', 'contract_costs.json'))
 
 
