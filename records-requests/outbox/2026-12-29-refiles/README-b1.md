@@ -10,7 +10,7 @@ A refile is a request already sent where the agency asked for it to be resubmitt
 
 | # | Tracker row | Agency | Channel | Portal URL or draft ID | File |
 |---|---|---|---|---|---|
-| 1 | city-of-clovis-pca | City of Clovis (CA), City Clerk | JustFOIA portal | https://cityofclovisca.justfoia.com/publicportal/home/newrequest | b1-01-ca-clovis-city-portal.txt |
+| 1 | city-of-clovis-pca | City of Clovis (CA), City Clerk | HOLD: JustFOIA portal, requester to submit personally | https://cityofclovisca.justfoia.com/publicportal/home/newrequest | b1-01-ca-clovis-city-portal.txt |
 | 2 | ndot-roadside | Nevada Department of Transportation (NDOT), Records Management Section | NDOT online public records request form | Link given in the December 21 reply (see file) | b1-02-nv-ndot-roadside-portal.txt |
 | 3 | sd-gfp-parks-wildlife-herbicide | South Dakota Department of Game, Fish and Parks (GFP) | State online records request form | https://www.sd.gov/cs?id=sc_cat_item&sys_id=f7f939eddbd4b150b2fb93d4f39619c0 | b1-03-sd-gfp-parks-wildlife-portal.txt |
 | 4 | or-odfw-herbicide-records | Oregon Department of Fish and Wildlife (ODFW) | GovQA portal | https://oregondfw.govqa.us/WEBAPP/_rs/supporthome.aspx | b1-04-or-odfw-portal.txt |
@@ -31,6 +31,8 @@ A refile is a request already sent where the agency asked for it to be resubmitt
 Counts: 13 portal or form texts, 4 unsent Gmail drafts, 6 skips.
 
 ## City of Clovis (CA)
+
+HOLD: the named requester reviews and submits this personally. The prepared text no longer confirms who is submitting it.
 
 PRR-2026-475 was closed on December 28, 2026 because the City did not receive the confirmation it asked for on December 23, 2026. The City asked for a new request through its online portal, confirming that the requester is the person submitting it. No reply confirming the requester, and no later portal submission, was found in the spraymapca mailbox. A new portal text with the same scope is prepared, with that confirmation stated in the body. It is not submitted. New California filings stop on January 1, 2027.
 
