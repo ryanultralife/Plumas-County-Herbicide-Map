@@ -8,20 +8,26 @@ section centre listed in cass_plss_section_centres.csv and labeled as approximat
 section-level locations. Other rows stay unmapped. Addresses are not used.
 The numeric site code is omitted because it can identify a site.
 """
-import csv, json, collections, hashlib
+import argparse, csv, json, collections, hashlib
+from pathlib import Path
 from datetime import datetime, timedelta
 
-SRC = "/workspace/releases/backlog/nd-cass-county-herbicide/InspectionsAndApplications.xlsx"
-OUT = "nd_cass_vector_inspections_applications.csv"
+HERE = Path(__file__).resolve().parent
+OUT = HERE / "nd_cass_vector_inspections_applications.csv"
 SOURCE_KEY = "nd_cass_county_vector_inspections_applications"
 # Product rows with zero or blank amount and acres, kept only because the note states treatment.
 NOTE_EVIDENCED_IDS = {47553, 56555, 58353, 60942, 70182, 78333, 83308, 88031, 88195, 93612}
-CENTRES = "cass_plss_section_centres.csv"
-OUTSIDE_CASS = {"14048-32"}
-MINNESOTA_SECTIONS = {
-    "13848-01", "13948-03", "13948-04", "13948-09", "13948-10", "13948-14", "13948-15", "13948-16",
-    "13948-21", "13948-22", "13948-23", "13948-26", "13948-27", "13948-28", "13948-29",
-    "14048-08", "14048-16", "14048-33", "14048-34", "14248-32",
+CENTRES = HERE / "cass_plss_section_centres.csv"
+# Altosid XR briquet rows whose acres equal the material amount and exceed the other briquet acres (maximum 8).
+IMPLAUSIBLE_BRIQUET_ACRES = {"41078", "41265", "41382", "41397", "44032"}
+# Range 48 sections that exist on both the North Dakota and Minnesota PLSS.
+# Workbook fields do not show which side of the Red River the rows are on.
+SPLIT_RIVER_SECTIONS = {
+    "13848-06", "13848-07", "13848-17", "13848-18", "13848-19", "13848-30", "13848-31",
+    "13948-05", "13948-06", "13948-07", "13948-08", "13948-17", "13948-18", "13948-19",
+    "13948-20", "13948-30", "13948-31",
+    "14048-06", "14048-17", "14048-18", "14048-19", "14048-20", "14048-21", "14048-28",
+    "14048-29", "14048-32",
 }
 
 BARRIER = {"50 wisdom tc", "80 zenivex e4"}
@@ -70,13 +76,16 @@ def load_centres():
     centres = {}
     with open(CENTRES, newline="") as f:
         for row in csv.DictReader(f):
-            centres[row["section_key"]] = (row["lat"], row["lon"], row["basis"])
+            centres[row["section_key"]] = (row["lat"], row["lon"], row["basis"], row.get("state_abbr") or "ND", row.get("county") or "Cass")
     return centres
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("workbook", help="InspectionsAndApplications.xlsx")
+    args = parser.parse_args()
     import openpyxl
     centres = load_centres()
-    wb = openpyxl.load_workbook(SRC, read_only=True, data_only=True)
+    wb = openpyxl.load_workbook(args.workbook, read_only=True, data_only=True)
     ws = wb.active
     it = ws.iter_rows(values_only=True)
     hdr = list(next(it))
@@ -176,6 +185,8 @@ def main():
         sec = props.get("section")
         centre = None
         reason = "missing township/range/section"
+        state = "ND"
+        county = "Cass"
         if tr and sec:
             s = int(sec)
             if not 1 <= s <= 36:
@@ -184,30 +195,36 @@ def main():
                 key = f"{int(tr)}-{s:02d}"
                 centre = centres.get(key)
                 if centre is None:
-                    if key in OUTSIDE_CASS:
-                        reason = "section centre falls outside Cass County"
-                    elif key in MINNESOTA_SECTIONS:
-                        reason = "no North Dakota PLSS section; matching section is in Minnesota"
-                    else:
-                        reason = "section centre is not a Cass County PLSS section centre"
+                    reason = "section centre is not a Cass County or Clay County PLSS section centre"
         if centre:
-            lat, lon, basis = centre
+            lat, lon, basis, state, county = centre
+            props["location"] = "approximate section-level location: centre of the PLSS section"
+            props["location_basis"] = basis
+            if tr and sec and f"{int(tr)}-{int(sec):02d}" in SPLIT_RIVER_SECTIONS:
+                props["river_section"] = "section straddles the Red River; side not confirmed"
+        elif False:
+            lat, lon, basis, state, county = centre
             props["location"] = "approximate section-level location: centre of the PLSS section"
             props["location_basis"] = basis
         else:
             props["location"] = "unmapped; " + reason
+        acres_out = "" if acres is None or acres == 0 else (str(int(acres)) if acres == int(acres) else str(acres))
+        if rid in IMPLAUSIBLE_BRIQUET_ACRES and acres_out:
+            props["reported_acres"] = float(acres_out)
+            props["acres_note"] = "reported acres equal the material amount and are implausible for Altosid XR briquet acres; acres left blank; no estimate"
+            acres_out = ""
         props = {k: v for k, v in props.items() if v is not None}
         out.append({
-            "state_abbr": "ND",
+            "state_abbr": state,
             "source_key": SOURCE_KEY,
             "record_id": rid,
             "year": "" if year is None else str(int(year)),
-            "county": "Cass",
+            "county": county,
             "operator": "Cass County Vector Control",
             "activity": activity,
             "chemical": chem,
             "helicopter": "false",
-            "acres": "" if acres is None or acres == 0 else (str(int(acres)) if acres == int(acres) else str(acres)),
+            "acres": acres_out,
             "lat": lat,
             "lon": lon,
             "raw_props": json.dumps(props, ensure_ascii=False, separators=(",", ":")),
@@ -237,7 +254,6 @@ def main():
         "missing_treatment_date": missing_date,
         "acres_sum": round(sum(float(r["acres"]) for r in out if r["acres"]), 3),
     }
-    json.dump(summary, open("/var/tmp/spraymap-cass/out/summary.json", "w"), indent=2)
     print(json.dumps(summary, indent=2))
 
 if __name__ == "__main__":
