@@ -33,12 +33,29 @@ Other Cass sources are distinct:
 - Source 77 is 85 undated Perm-X ULV adulticide spray sections. This sheet has no Perm-X rows.
 - Sources 128 and 129 are Cass County Weed Control herbicide GPS cells and the J & J rights-of-way spray log. Their products are herbicides such as Tordon, Freelexx and Milestone, not mosquito larvicides or barrier sprays.
 
-Rows removed from source 175 in this revision are backed up in `nd_cass_vector_source175_removed_backup.csv`.
+Rows removed from source 175 in the review revision are not in this pull request. That backup is kept only locally, outside git, because it is a large set of excluded rows and is not needed to reproduce the staged applications. The staged CSV and this README record the exclusion counts.
 
 ## Location and privacy
 
-The sheet has no latitude or longitude. Location is a numeric site code and PLSS township/range/section. No coordinates were derived, so every staged row is unmapped.
+The sheet has no latitude or longitude. Location is a numeric site code and PLSS township/range/section. The site code can identify a site, so it is omitted from the committed CSV and from staging. Township/range and section are kept.
 
-The committed CSV fields are state, source key, record id, year, county, operator, activity, chemical, helicopter, acres, blank coordinates, and raw properties limited to treatment date, numeric site code, township/range, section, material amount, application basis and a fixed location note. There are no addresses, residence site names, staff names, emails or free-text notes.
+Rows with a valid Cass County PLSS section (section 1 through 36) are placed at the centre of that one-square-mile section and labeled approximate section-level locations. Where the source 78 backup has a section coordinate that falls inside Cass County, that coordinate is reused. Source 77 is city and rural adulticide spray areas, not PLSS sections, so it does not supply section centres. Remaining Cass sections use the centroid of the BLM National PLSS section polygon. Where a source 78 coordinate falls outside the Census TIGER Cass County boundary and the BLM centroid falls inside, the BLM centroid is used.
+
+Mapped: 10,130 rows in 250 sections. Of those, 8,230 rows reuse a source 78 section coordinate and 1,900 use a BLM PLSS centroid. All 250 mapped points fall inside Cass County.
+
+Unmapped: 10,649 rows.
+
+| Reason | Rows |
+|---|---:|
+| Section is not a PLSS section 1-36 | 8,964 |
+| Recorded section is a Minnesota PLSS section, in Clay County, MN | 1,379 |
+| Section centre falls outside Cass County (14048-32, 208 rows) | 208 |
+| Township/range or section missing | 98 |
+
+Addresses were not used for placement.
+
+The committed CSV fields are state, source key, record id, year, county, operator, activity, chemical, helicopter, acres, coordinates where a Cass County section centre is available, and raw properties limited to treatment date, township/range, section, material amount, application basis and the location label. There are no addresses, residence site names, site codes, staff names, emails or free-text notes.
+
+`cass_plss_section_centres.csv` lists the 250 section centres used for mapping.
 
 The 92-page handwritten Cass spray-report transcription remains open.

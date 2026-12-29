@@ -3,8 +3,10 @@
 
 Keeps actual applications only. Drops staff names, emails, certification numbers,
 resident details, street addresses and free-text notes. The sheet has no coordinates,
-so staged rows are unmapped.
-Review revision: the committed CSV keeps product rows with zero or blank amount and acres only when the note states treatment, and drops Test-material rows. This script is the earlier extraction and does not apply that filter.
+Rows with a valid Cass County PLSS township/range/section are placed at the
+section centre listed in cass_plss_section_centres.csv and labeled as approximate
+section-level locations. Other rows stay unmapped. Addresses are not used.
+The numeric site code is omitted because it can identify a site.
 """
 import csv, json, collections, hashlib
 from datetime import datetime, timedelta
@@ -12,6 +14,15 @@ from datetime import datetime, timedelta
 SRC = "/workspace/releases/backlog/nd-cass-county-herbicide/InspectionsAndApplications.xlsx"
 OUT = "nd_cass_vector_inspections_applications.csv"
 SOURCE_KEY = "nd_cass_county_vector_inspections_applications"
+# Product rows with zero or blank amount and acres, kept only because the note states treatment.
+NOTE_EVIDENCED_IDS = {47553, 56555, 58353, 60942, 70182, 78333, 83308, 88031, 88195, 93612}
+CENTRES = "cass_plss_section_centres.csv"
+OUTSIDE_CASS = {"14048-32"}
+MINNESOTA_SECTIONS = {
+    "13848-01", "13948-03", "13948-04", "13948-09", "13948-10", "13948-14", "13948-15", "13948-16",
+    "13948-21", "13948-22", "13948-23", "13948-26", "13948-27", "13948-28", "13948-29",
+    "14048-08", "14048-16", "14048-33", "14048-34", "14248-32",
+}
 
 BARRIER = {"50 wisdom tc", "80 zenivex e4"}
 PRODUCT = {
@@ -55,8 +66,16 @@ def num(x):
     except Exception:
         return None
 
+def load_centres():
+    centres = {}
+    with open(CENTRES, newline="") as f:
+        for row in csv.DictReader(f):
+            centres[row["section_key"]] = (row["lat"], row["lon"], row["basis"])
+    return centres
+
 def main():
     import openpyxl
+    centres = load_centres()
     wb = openpyxl.load_workbook(SRC, read_only=True, data_only=True)
     ws = wb.active
     it = ws.iter_rows(values_only=True)
@@ -85,8 +104,13 @@ def main():
     qty_only = 0
     for r in rows:
         if mat_real(r[idx["field_MaterialCode"]]):
-            apps.append((r, "product"))
+            if nonzero(r[idx["field_MaterialAmount"]]) or nonzero(r[idx["field_AcresTreated"]]):
+                apps.append((r, "product"))
+            elif r[idx["ID"]] in NOTE_EVIDENCED_IDS:
+                apps.append((r, "note"))
         elif nonzero(r[idx["field_MaterialAmount"]]) or nonzero(r[idx["field_AcresTreated"]]):
+            if str(r[idx["field_MaterialCode"]] or "").strip() == "Test":
+                continue
             apps.append((r, "quantity_without_product"))
             qty_only += 1
 
@@ -120,7 +144,7 @@ def main():
         dt = as_dt(r[idx["field_TreatmentDate"]])
         year = dt.year if dt else (r[idx["Year"]] if r[idx["Year"]] not in (None, 1900) else None)
         raw_mat = r[idx["field_MaterialCode"]]
-        if kind == "product":
+        if kind in ("product", "note"):
             chem = PRODUCT.get(str(raw_mat).strip().lower(), str(raw_mat).strip())
             barrier = str(raw_mat).strip().lower() in BARRIER
             activity = "Mosquito barrier spray application" if barrier else "Mosquito larvicide application"
@@ -136,15 +160,42 @@ def main():
             rid = str(int(rid))
         props = {
             "treatment_date": dt.date().isoformat() if dt else None,
-            "site_code": None if r[idx["field_SiteCode"]] is None else str(int(r[idx["field_SiteCode"]])),
             "township_range": None if r[idx["field_TownshipRange"]] is None else str(int(r[idx["field_TownshipRange"]])),
             "section": None if r[idx["field_Section"]] is None else str(int(r[idx["field_Section"]])),
             "material_amount": amount,
-            "application_basis": "product recorded" if kind == "product" else "amount or acres recorded, product not recorded",
-            "location": "no coordinates in source; PLSS township/range/section only; unmapped",
+            "application_basis": (
+                "product and amount or acres recorded" if kind == "product"
+                else "product recorded with no amount or acres; note states treatment" if kind == "note"
+                else "amount or acres recorded, product not recorded"
+            ),
         }
         if r[idx["Year"]] == 1900:
             props["source_year_field"] = 1900
+        lat = lon = ""
+        tr = props.get("township_range")
+        sec = props.get("section")
+        centre = None
+        reason = "missing township/range/section"
+        if tr and sec:
+            s = int(sec)
+            if not 1 <= s <= 36:
+                reason = "section is not a PLSS section 1-36"
+            else:
+                key = f"{int(tr)}-{s:02d}"
+                centre = centres.get(key)
+                if centre is None:
+                    if key in OUTSIDE_CASS:
+                        reason = "section centre falls outside Cass County"
+                    elif key in MINNESOTA_SECTIONS:
+                        reason = "no North Dakota PLSS section; matching section is in Minnesota"
+                    else:
+                        reason = "section centre is not a Cass County PLSS section centre"
+        if centre:
+            lat, lon, basis = centre
+            props["location"] = "approximate section-level location: centre of the PLSS section"
+            props["location_basis"] = basis
+        else:
+            props["location"] = "unmapped; " + reason
         props = {k: v for k, v in props.items() if v is not None}
         out.append({
             "state_abbr": "ND",
@@ -157,8 +208,8 @@ def main():
             "chemical": chem,
             "helicopter": "false",
             "acres": "" if acres is None or acres == 0 else (str(int(acres)) if acres == int(acres) else str(acres)),
-            "lat": "",
-            "lon": "",
+            "lat": lat,
+            "lon": lon,
             "raw_props": json.dumps(props, ensure_ascii=False, separators=(",", ":")),
         })
         years[year] += 1

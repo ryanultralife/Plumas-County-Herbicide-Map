@@ -30,11 +30,11 @@ CFG = {
    src="Sources: USGS PNSP (2013–2019)  |  NPS GRSM HWA (2013–2019) & Ash / EAB Treatments (2018–2025)  |  USFS FACTS (FY2004–2019 & FY2020–2027)  |  spraymapca.org",
    usfs_staged=["tn_usfs_facts_chem_addl"], local=["tn_nps_grsm_hwa_historic", "tn_nps_grsm_ash_eab_treatments"]),
  "ND": dict(fp="38", name="North Dakota", gly="126.86M lbs", ncos="Across 53 counties",
-   s2=("LOCAL PUBLIC RECORDS", "61,221 records", ["Cass vector mosquito applications 2022–2026 (20,779, not mapped)", "Cass ULV adulticide sections (85); Weed Control GPS cells (39,750)", "J & J 2026 log (172, not mapped); Barnes logger (435)"]),
+   s2=("LOCAL PUBLIC RECORDS", "61,221 records", ["Cass vector apps 2022–2026: 20,779 (10,130 at section centres)", "Cass ULV adulticide sections (85); Weed Control GPS cells (39,750)", "J & J 2026 log (172, not mapped); Barnes logger (435)"]),
    s3=("USFS NATIONAL FORESTS (FY2020–2027)", "1,131 chemical treatments", "61.6K acres reported"),
    legend=[("#58a6ff", "o", "Local Mosquito & Weed Control Records"), ("#3fb950", "s", "USFS Chemical Treatments (FY2020–27)"), ("#df571e", "s", "County Glyphosate Intensity (USGS)")],
    src="Sources: USGS PNSP (2013–2019)  |  Cass County Vector Control  |  Cass County Weed Control (2020–2026)  |  Barnes County Weed Board (2022–2026)  |  USFS FACTS (FY2020–2027)  |  spraymapca.org",
-   usfs_staged=[], local=["nd_barnes_county_weed_board_logger_applications", "nd_cass_county_adulticide_ulv", "nd_cass_county_weed_control_gps_cells"]),
+   usfs_staged=[], local=["nd_barnes_county_weed_board_logger_applications", "nd_cass_county_adulticide_ulv", "nd_cass_county_weed_control_gps_cells", "nd_cass_county_vector_inspections_applications"]),
 }
 C = CFG[AB]
 gly = {r["county_fips"]: float(r["kg"]) * 2.20462 for r in json.load(open(os.path.join(HERE, "glyph_county.json"))) if r["state_fips"] == C["fp"]}
