@@ -60,6 +60,22 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 .card .t{padding:10px 12px}
 .card .t strong{display:block;font-size:17px}
 .card .t span{font-size:13px;color:#9da7b3}
+
+.wt-section{margin-top:28px;scroll-margin-top:16px}
+.wt-section h2{font-size:22px;margin:0 0 4px}
+.wt-coverage{margin:0 0 10px;color:#c9d1d9;font-size:14px}
+.wt-toggle{display:inline-flex;align-items:center;gap:8px;margin:0 0 10px;padding:7px 12px;border:1px solid #30363d;border-radius:8px;background:#111a2b;font-weight:700;font-size:14px;cursor:pointer}
+.wt-toggle input{width:16px;height:16px;margin:0;accent-color:#238636}
+.wt-status{margin:0 0 10px;color:#c9d1d9;font-size:14px}
+.wt-frame{position:relative;z-index:0}
+#stateMap{width:100%;height:min(64vh,560px);background:#0d1526}
+.wt-legend{margin:8px 0 0;font-size:12px;color:#9da7b3}
+.wt-section .leaflet-container{background:#0d1526;font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wt-section .leaflet-popup-content-wrapper,.wt-section .leaflet-popup-tip{background:#111a2b;color:#e6edf3}
+.wt-section .leaflet-popup-content{margin:10px 12px}
+.wt-section .leaflet-popup-content [style*="color:#666"]{color:#9da7b3!important}
+.wt-section .leaflet-popup-content [style*="color:#1e63c7"]{color:#58a6ff!important}
+.wt-section .leaflet-control-attribution{background:rgba(11,18,32,.8)!important;color:#9da7b3!important}
 </style>
 <script src="/js/us-states.js"></script>
 <script src="/js/state-switcher.js"></script>
@@ -79,7 +95,18 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 <p class="sources">Sources: USGS PNSP (2013–2019) | Ford County KS Noxious Weed Spray &amp; DOI NIFC IFT | USFS FACTS (FY2010–2027) | Verified public records via spraymapca.org</p>
 <p class="note">USGS figures are estimated agricultural glyphosate use by county (high estimate), summed 2013–2019. Other counts are public records of treatments, notices or applications from the agencies named.</p>
 </aside></div>
+<section class="wt-section" id="water-tests" aria-labelledby="water-tests-title">
+<h2 id="water-tests-title">Water test results</h2>
+<p class="wt-coverage">Covers sites across Kansas from 2020 to 2026.</p>
+<label class="wt-toggle"><input type="checkbox" checked aria-controls="stateMap"> Show water test results</label>
+<p class="wt-status" role="status" hidden></p>
+<div class="map wt-frame"><div id="stateMap" role="region" aria-label="Map of Kansas water test results"></div></div>
+<p class="wt-legend">Blue or orange rings are water test results, not spraying. Orange means a pesticide was detected. A non-detect is not a zero.</p>
+</section>
 <div data-farm-use="KS"></div>
 <div data-fee-pins="KS"></div>
 <footer>SprayMap maps public herbicide and pesticide records. <a href="/?state=ca">Explore the live map</a> &middot; <a href="/states/">All state maps</a> &middot; <a href="/partners/">Partners</a> &middot; <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
-</div></body></html>
+</div><noscript><style>.wt-toggle,.wt-frame,.wt-legend{display:none}</style></noscript>
+<script src="/js/state-water-map.js"></script>
+<script>StateWaterMap.start({state:'KS', mapId:'stateMap'});</script>
+</body></html>

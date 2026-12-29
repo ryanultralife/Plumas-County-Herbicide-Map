@@ -1,24 +1,44 @@
 {
   "label": "Water test results, not spraying",
-  "loader_rows": 50988,
+  "loader_rows": 200333,
   "classification": {
-    "pesticide_sample_results": 45113,
+    "pesticide_sample_results": 194458,
     "qc": 3771,
     "surrogates_and_recoveries": 1590,
     "non_pesticide_analytes": 514
   },
   "shown": {
     "CA": {
-      "sites": 50,
-      "results": 3032
+      "sites": 379,
+      "results": 13825
     },
     "IA": {
-      "sites": 84,
-      "results": 37494
+      "sites": 100,
+      "results": 54134
     },
     "RI": {
       "sites": 86,
       "results": 2934
+    },
+    "MN": {
+      "sites": 63,
+      "results": 51677
+    },
+    "TX": {
+      "sites": 53,
+      "results": 7176
+    },
+    "AL": {
+      "sites": 78,
+      "results": 20913
+    },
+    "KS": {
+      "sites": 80,
+      "results": 30940
+    },
+    "TN": {
+      "sites": 107,
+      "results": 9349
     }
   },
   "left_off": {
@@ -27,6 +47,12 @@
     "non_pesticide": 514,
     "negative_value": 1,
     "non_pesticide_analyte_on_map": 1229,
+    "wastewater_or_septic": 458,
+    "lab_extract_medium": 14,
+    "unit_mixup": 1,
+    "suspected_miscoded_nondetect": 1286,
+    "implausible_magnitude": 1,
+    "unknown_medium": 97,
     "no_coordinates": 52,
     "no_coordinates_CA": 52,
     "nid_impossible_latitude_held": 2,
@@ -44,6 +70,11 @@
     "iowa_dnr_surface_water": 507,
     "iowa_usgs_river": 4,
     "ri_newport_wqp": 70,
+    "ca_central_coast_ceden": 454,
+    "ca_santa_monica_bay_wqp": 18,
+    "ks_statewide_wqp": 1287,
+    "tn_al_tennessee_basin_wqp": 1,
+    "tx_houston_buffalo_bayou_wqp": 97,
     "cvrwqcb_pra279_passive": 10,
     "nid_aquatic_pesticide": 2,
     "ceden_plumas_pesticides": 6,
@@ -65,11 +96,16 @@
   "nid_placed_from_2020_report": 82,
   "already_shown_ceden_plumas": 6,
   "sierra_valley_gmd": "excluded entirely; not in the loader and not in this extract",
-  "privacy_coarsening": "Private domestic wells are rounded to 2 decimal degrees, about 1 km, and identifying well names are dropped. No private domestic well with coordinates was in the mapped set. USGS well RI-LTW 142 is a named monitoring well, not a private domestic well.",
+  "privacy_coarsening": "Private wells and wells of unknown use are rounded to 2 decimal degrees, about 1 km, named Groundwater well, and given an opaque station id. Known monitoring wells in the Minnesota County Well Index keep their coordinates under a numbered label. USGS well RI-LTW 142 is a named monitoring well, not a private domestic well.",
   "files": {
     "CA": "data/water_tests/ca.geojson",
     "IA": "data/water_tests/ia.geojson",
-    "RI": "data/water_tests/ri.geojson"
+    "RI": "data/water_tests/ri.geojson",
+    "MN": "data/water_tests/mn.geojson",
+    "TX": "data/water_tests/tx.geojson",
+    "AL": "data/water_tests/al.geojson",
+    "KS": "data/water_tests/ks.geojson",
+    "TN": "data/water_tests/tn.geojson"
   },
   "not_written_to": [
     "staging.water_monitoring_results",

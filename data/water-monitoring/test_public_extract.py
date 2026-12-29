@@ -24,21 +24,21 @@ class PublicExtractTests(unittest.TestCase):
         cls.summary = json.loads((HERE / "public_extract_summary.json").read_text(encoding="utf-8"))
         cls.files = {
             state: json.loads((OUT / f"{state.lower()}.geojson").read_text(encoding="utf-8"))
-            for state in ("CA", "IA", "RI")
+            for state in extract.STATE_BOUNDS
         }
         cls.rows = extract.load_all_rows()
         cls.replicates = extract.usgs_replicate_lines(HERE / "iowa_usgs_field_replicate_lines.json")
 
     def test_loader_row_count_and_classification_match_readme(self):
-        self.assertEqual(len(self.rows), 50988)
+        self.assertEqual(len(self.rows), 50988 + 149345)
         counts = {"sample": 0, "qc": 0, "surrogate": 0, "non_pesticide": 0}
         for row in self.rows:
             counts[extract.classify(row, self.replicates)] += 1
-        self.assertEqual(counts["sample"], 45113)
+        self.assertEqual(counts["sample"], 45113 + 149345)
         self.assertEqual(counts["qc"], 3771)
         self.assertEqual(counts["surrogate"], 1590)
         self.assertEqual(counts["non_pesticide"], 514)
-        self.assertEqual(self.summary["classification"]["pesticide_sample_results"], 45113)
+        self.assertEqual(self.summary["classification"]["pesticide_sample_results"], 45113 + 149345)
 
     def test_shown_counts_match_summary_and_exclude_qc(self):
         for state, data in self.files.items():
@@ -160,10 +160,61 @@ class PublicExtractTests(unittest.TestCase):
             HERE / "iowa_usgs_field_replicate_lines.json",
             ROOT / "data/incoming/2026-12/cvrwqcb-pra279-wy2526/cvrwqcb-pra279-wy2526-stations.csv",
         )
-        self.assertEqual(summary["shown"]["IA"]["results"], 37494)
+        self.assertEqual(summary["shown"]["IA"]["results"], 37494 + 16640)
         self.assertGreater(summary["left_off"].get("non_pesticide_analyte_on_map", 0), 66)
         self.assertEqual(summary["negative_values_excluded"], 1)
         self.assertFalse((OUT / "summary.json").exists())
+
+    def test_followup_rows_are_scrubbed_and_keyed(self):
+        rows = [r for r in self.rows if r.get("followup")]
+        self.assertEqual(len({r["result_key"] for r in rows}), len(rows))
+        for r in rows:
+            self.assertRegex(r["source_path"], r"^(wqp|wqx3|ceden):[0-9a-f]{20}$")
+            if r["detect_status"] in ("detect", "estimated_detect"):
+                self.assertTrue(r["unit"])
+            site_type = (r["sample_type"] or "").lower()
+            if "well" in site_type or "test hole" in site_type:
+                if r["station_name"].startswith("Monitoring well "):
+                    self.assertEqual(r["state"], "MN")
+                    continue
+                self.assertEqual(r["station_name"], "Groundwater well")
+                self.assertRegex(r["station_id"], r"^groundwater-well-[a-z]{2}-\d{3}$")
+                self.assertTrue(r["sample_id"].startswith(r["station_id"]))
+                self.assertEqual(round(float(r["latitude"]), 2), float(r["latitude"]))
+                self.assertEqual(round(float(r["longitude"]), 2), float(r["longitude"]))
+        names = " ".join({r["station_name"] or "" for r in rows}).lower()
+        for word in ("adolf", "tawney", "preston mn 55965", "allotment"):
+            self.assertNotIn(word, names)
+        self.assertFalse((HERE / "sites_privacy.csv").exists())
+
+    def test_followup_media_and_held_rows(self):
+        left = self.summary["left_off"]
+        self.assertEqual(left["suspected_miscoded_nondetect"], 1286)
+        self.assertEqual(left["wastewater_or_septic"], 458)
+        self.assertEqual(left["unknown_medium"], 97)
+        self.assertEqual(left["lab_extract_medium"], 14)
+        self.assertEqual(left["unit_mixup"], 1)
+        self.assertEqual(left["implausible_magnitude"], 1)
+        media = set()
+        for state in ("MN", "TX", "AL", "KS", "TN"):
+            for f in self.files[state]["features"]:
+                for row in f["properties"]["results"]:
+                    media.add(row[5])
+                    if row[5] == "Water":
+                        self.assertNotIn("/kg", row[4].lower())
+        self.assertEqual(media, {"Water", "Well water", "Spring water", "Rainwater", "Sediment", "Tissue"})
+        ca_names = {f["properties"]["name"] for f in self.files["CA"]["features"]}
+        self.assertNotIn("Watsonville Influent", ca_names)
+        self.assertNotIn("Scotts Valley Effluent", ca_names)
+
+    def test_iowa_sites_merge_and_files_stay_small(self):
+        ids = [f["properties"]["station_id"] for f in self.files["IA"]["features"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        palo = next(f for f in self.files["IA"]["features"] if f["properties"]["station_id"] == "USGS-05464420")
+        self.assertEqual(palo["properties"]["agency"], "USGS Iowa")
+        self.assertGreater(palo["properties"]["last"], "2026-01-01")
+        for state in extract.STATE_BOUNDS:
+            self.assertLess((OUT / f"{state.lower()}.geojson").stat().st_size, 4_000_000)
 
 
 if __name__ == "__main__":

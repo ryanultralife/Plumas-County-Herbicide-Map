@@ -12,8 +12,8 @@ A refile is a request already sent where the agency asked for it to be resubmitt
 |---|---|---|---|---|---|
 | 1 | city-of-clovis-pca | City of Clovis (CA), City Clerk | HOLD: JustFOIA portal, requester to submit personally | https://cityofclovisca.justfoia.com/publicportal/home/newrequest | b1-01-ca-clovis-city-portal.txt |
 | 2 | ndot-roadside | Nevada Department of Transportation (NDOT), Records Management Section | NDOT online public records request form | Link given in the December 21 reply (see file) | b1-02-nv-ndot-roadside-portal.txt |
-| 3 | sd-gfp-parks-wildlife-herbicide | South Dakota Department of Game, Fish and Parks (GFP) | State online records request form | https://www.sd.gov/cs?id=sc_cat_item&sys_id=f7f939eddbd4b150b2fb93d4f39619c0 | b1-03-sd-gfp-parks-wildlife-portal.txt |
-| 4 | or-odfw-herbicide-records | Oregon Department of Fish and Wildlife (ODFW) | GovQA portal | https://oregondfw.govqa.us/WEBAPP/_rs/supporthome.aspx | b1-04-or-odfw-portal.txt |
+| 3 | sd-gfp-parks-wildlife-herbicide | South Dakota Department of Game, Fish and Parks (GFP) | HOLD: state online records request form | https://www.sd.gov/cs?id=sc_cat_item&sys_id=f7f939eddbd4b150b2fb93d4f39619c0 | b1-03-sd-gfp-parks-wildlife-portal.txt |
+| 4 | or-odfw-herbicide-records | Oregon Department of Fish and Wildlife (ODFW) | HOLD: GovQA portal | https://oregondfw.govqa.us/WEBAPP/_rs/supporthome.aspx | b1-04-or-odfw-portal.txt |
 | 5 | ut-dnr-herbicide-records | Utah Department of Natural Resources (DNR), GRAMA Office | JustFOIA portal | https://utahdnrgramarequest.justfoia.com/publicportal/home/newrequest | b1-05-ut-dnr-portal.txt |
 | 6 | la-deq-herbicide-records | Louisiana Department of Environmental Quality (LDEQ) | Online public records request form | https://edms.deq.louisiana.gov/edmsv2/create-my-request | b1-06-la-deq-portal.txt |
 | 7 | mn-mpca-herbicide-records | Minnesota Pollution Control Agency (MPCA) | Online information request form | https://www.pca.state.mn.us/about-mpca/information-request-form | b1-07-mn-mpca-form.txt |
@@ -60,3 +60,9 @@ PRR-2026-475 was closed on December 28, 2026 because the City did not receive th
 ## Left for a later batch
 
 The other 61 entries on the refile list are not prepared here: city, county and regional agencies, including the residents-only and NJ rows among them.
+
+## December 29 portal outcomes
+
+- South Dakota GFP (sd-gfp-parks-wildlife-herbicide): HOLD. The shared sd.gov portal needs a mySD account with mandatory phone or authenticator-app verification. The portal copy is marked HOLD. The December 19 email copy is the request that was sent and is left unchanged.
+- ODFW (or-odfw-herbicide-records): HOLD. The GovQA sign-up page rejected the generated password twice, so no account exists. The current ODFW public records page (https://www.dfw.state.or.us/agency/public_record/) says to fill out the online request form. It lists odfw.info@odfw.oregon.gov as the Public Service Representative contact for questions, not as a records-request address. No current official page says requests may be emailed to ODFW.PublicRecords@state.or.us or to another public records address. No email draft was prepared. The portal copy is marked HOLD. The December 20 email copy is the request that was sent and is left unchanged.
+- South Dakota DANR (sd-danr-pesticide-records) and SDDOT (sd-sddot-roadside): HOLD, same shared sd.gov portal and mySD verification requirement. Their portal copies are marked HOLD: records-requests/outbox/2026-12-18-nationwide-50state/091-sd-danr-pesticide-records-portal.txt and records-requests/outbox/2026-12-18-nationwide-50state/092-sd-sddot-roadside-portal.txt. Statuses stay drafted.

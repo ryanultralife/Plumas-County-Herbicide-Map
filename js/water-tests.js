@@ -2,11 +2,14 @@
    and they are never added to map totals. DOM ring markers, never a second
    canvas, matching the Plumas water-test layers. Nearby sites group at low
    zoom so thousands of results stay usable. A missing file leaves the layer empty.
-   Data: data/water_tests/{ca,ia,ri}.geojson */
+   Data: data/water_tests/<state>.geojson, one file per state in states.json */
 (function (root) {
   var LAYER_LABEL = '&#9678; Water test results &mdash; pesticide samples, not spraying';
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var caches = {};
+  var MAX_LISTED = 150;
+  var MAX_NAMES = 40;
+  var MAX_GROUP = 60;
 
   function esc(value) {
     return String(value == null ? '' : value)
@@ -37,6 +40,7 @@
     var shown;
     if (status === 'non_detect') shown = '<b>not detected</b>';
     else if (status === 'estimated_detect') shown = '<b>detected below the reporting limit</b>' + (present(value) ? ' ' + esc(value) + unit : '');
+    else if (status === 'estimated') shown = '<b>detected, estimated value</b>' + (present(value) ? ' ' + esc(value) + unit : '');
     else if (status === 'reported_zero') shown = '<b>reported as 0</b>' + unit;
     else if (status === 'detect') {
       var num = parseFloat(value);
@@ -51,6 +55,9 @@
     var key = String(media || '').toLowerCase();
     if (key === 'sediment') return 'sediment sample';
     if (key === 'tissue') return 'tissue sample';
+    if (key === 'rainwater') return 'rainwater';
+    if (key === 'spring water') return 'spring water';
+    if (key === 'groundwater') return 'groundwater';
     if (key.indexOf('well') >= 0 || key === 'wl') return 'well water';
     if (key === 'treated') return 'treated drinking water';
     if (key === 'raw' || key.indexOf('raw source') >= 0) return 'raw source water';
@@ -69,7 +76,7 @@
   function siteHtml(feature) {
     var p = (feature && feature.properties) ? feature.properties : (feature || {});
     var results = Array.isArray(p.results) ? p.results : [];
-    var detects = results.filter(function (r) { return r[2] === 'detect' || r[2] === 'estimated_detect'; })
+    var detects = results.filter(function (r) { return r[2] === 'detect' || r[2] === 'estimated_detect' || r[2] === 'estimated'; })
       .sort(function (a, b) { return String(b[0] || '').localeCompare(String(a[0] || '')); });
     var zeros = results.filter(function (r) { return r[2] === 'reported_zero'; });
     var nondetects = results.filter(function (r) { return r[2] === 'non_detect'; });
@@ -87,8 +94,11 @@
     html += '<br><br>';
     if (detects.length) {
       html += '<b>Detected:</b><ul style="margin:4px 0 0 16px;padding:0;max-height:160px;overflow:auto">';
-      detects.forEach(function (r) { html += '<li>' + resultLine(r) + '</li>'; });
+      detects.slice(0, MAX_LISTED).forEach(function (r) { html += '<li>' + resultLine(r) + '</li>'; });
       html += '</ul>';
+      if (detects.length > MAX_LISTED) {
+        html += '<div style="color:#666">Newest ' + MAX_LISTED + ' of ' + detects.length.toLocaleString() + ' detections listed.</div>';
+      }
     } else {
       html += '<b>No pesticide detection</b> in these sample results.';
     }
@@ -116,7 +126,9 @@
           if (!seen[name] && !detectedNames[name]) { seen[name] = 1; names.push(name); }
         });
         if (names.length) {
-          html += '<div style="margin-top:4px">Pesticides not detected: ' + names.map(esc).join(', ') + '.</div>';
+          var more = names.length - MAX_NAMES;
+          html += '<div style="margin-top:4px">Pesticides not detected: ' + names.slice(0, MAX_NAMES).map(esc).join(', ') +
+            (more > 0 ? ', and ' + more.toLocaleString() + ' more' : '') + '.</div>';
         }
       }
     }
@@ -132,9 +144,30 @@
     var html = '<div style="font-size:13px;line-height:1.45">';
     html += '<div style="font-weight:bold;color:#1e63c7;margin-bottom:6px">Water test results, not spraying</div>';
     html += features.length + ' monitoring sites grouped at this zoom. Each site is listed separately; results are not added.';
-    features.forEach(function (f) {
-      html += '<div style="margin-top:8px;border-top:1px solid #ddd;padding-top:6px">' + siteHtml(f) + '</div>';
+    if (features.length <= 2) {
+      features.forEach(function (f) {
+        html += '<div style="margin-top:8px;border-top:1px solid #ddd;padding-top:6px">' + siteHtml(f) + '</div>';
+      });
+      return html + '</div>';
+    }
+    var props = function (f) { return (f && f.properties) || f || {}; };
+    var ordered = features.slice().sort(function (a, b) {
+      var pa = props(a), pb = props(b);
+      return (+pb.n_detected || 0) - (+pa.n_detected || 0) || String(pa.name || '').localeCompare(String(pb.name || ''));
     });
+    html += ' Open a site to see its results, or zoom in to separate the sites.';
+    ordered.slice(0, MAX_GROUP).forEach(function (f) {
+      var p = props(f);
+      var n = +p.n || 0, d = +p.n_detected || 0;
+      html += '<details style="margin-top:6px;border-top:1px solid #ddd;padding-top:4px"><summary style="cursor:pointer"><b>' +
+        esc(p.name || 'Monitoring site') + '</b><br><span style="color:#666">' + n.toLocaleString() + ' result' + (n === 1 ? '' : 's') + ', ' +
+        (d ? d.toLocaleString() + ' detected' : 'none detected') + '</span></summary>' +
+        '<div style="margin-top:6px">' + siteHtml(f) + '</div></details>';
+    });
+    if (ordered.length > MAX_GROUP) {
+      html += '<div style="margin-top:8px;color:#666">' + (ordered.length - MAX_GROUP) + ' more sites. Zoom in to see them.</div>';
+    }
+    html += '<div style="margin-top:8px;font-size:11px;color:#666">These are water test results, not spray records, and they are not counted in the map&rsquo;s application totals.</div>';
     html += '</div>';
     return html;
   }
@@ -284,6 +317,7 @@
     swatch: swatch,
     groupFeatures: groupFeatures,
     clusterStep: clusterStep,
-    resultLine: resultLine
+    resultLine: resultLine,
+    mediaLabel: mediaLabel
   };
 })(typeof window !== 'undefined' ? window : this);
