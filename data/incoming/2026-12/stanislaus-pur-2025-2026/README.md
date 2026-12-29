@@ -19,3 +19,8 @@ Steps (same connector path as ../pur2024-statewide):
 3. `../pur2024-statewide/staging.sql`, the generated batches, then `water_and_insert.sql` (5 lake-cell section centres moved onto land)
 4. `names_from_rosters_on_file.sql`: 2,649 operator IDs named; 2,660 of 2,873 are named
 5. Map rebuild with `../pur2024-statewide/map_agg_next_onescan.sql` + swap; refresh juris_agg, app_samples; regenerate operator_coverage.json
+
+## Coordinates
+The loaded 2025-2026 rows used `lib.comtrs_centroid`. Those map points were not rewritten.
+`normalize_stanislaus.py` now calls `lib.plss_centroid` for Stanislaus (`50` + meridian/township/range/section).
+A rerun would place new output on CDPR centroids; the committed summary and the loaded rows stay as they were.

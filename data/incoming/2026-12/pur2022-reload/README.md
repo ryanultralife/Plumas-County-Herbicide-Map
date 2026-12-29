@@ -54,3 +54,9 @@ active ingredient, because that load did not read these archives' date format or
 `fix_placer_nevada_2022.sql` fills only NULL fields from the same CDPR records: every row now has
 a date and product; active ingredient, owner and method are filled where CDPR has them. Amounts
 and coordinates were not changed.
+
+## Coordinates
+This release was loaded with `lib.comtrs_centroid`, the meridian approximation. The committed
+load is unchanged. `normalize_pur_udc.py` now calls `lib.plss_centroid` (CDPR CO_MTRS table,
+approximation only as a flagged fallback) so a later rerun places new files on true centroids.
+The already-loaded rows were not rewritten.

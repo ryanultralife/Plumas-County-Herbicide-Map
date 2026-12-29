@@ -62,8 +62,8 @@ def main():
                 prev = best.get(use_no)
                 if prev is not None and prev[0] >= lbs:
                     continue
-                lat, lon = lib.comtrs_centroid(
-                    row.get('base_ln_mer'), row.get('township'), row.get('tship_dir'),
+                lat, lon, _src = lib.plss_centroid(
+                    cc, row.get('base_ln_mer'), row.get('township'), row.get('tship_dir'),
                     row.get('range'), row.get('range_dir'), row.get('section'))
                 acres = to_f(row.get('acre_treated')) if (row.get('unit_treated') or '').strip().upper() == 'A' else None
                 owner = (row.get('grower_id') or '').strip() or None

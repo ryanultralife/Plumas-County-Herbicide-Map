@@ -105,6 +105,11 @@ Mapped rows sit at the PLSS section centroid. Permit sections were read only for
 releases with permit-site exports. El Dorado, Placer and Nevada monthly summaries therefore stay unmapped. No placement
 of existing CDPR PUR rows was changed.
 
+The 2026-12-28 load used `lib.comtrs_centroid`. `ca1-inserted-rows.csv` and the database rows were not regenerated.
+`normalize_ca1_county_ag.py` now looks up `county_cd + plss` in the CDPR table (`lib.co_mtrs_centroid`). If a later
+rerun has to fall back to the approximation, `loc_quality` is set to `approx-plss-centroid` unless a permit-site
+flag is already present.
+
 ## Values to review
 
 - 15 rows for six products (Adament Flow, Sumari Triton Ant Gel Bait, Pre-Empt Fly Bait, Rightline Dithiopyr 2 EW, Elisys Fungicide, Apivar 2.0) have no CDPR reference and carry no ingredient or amount. Their `project` ends "(active ingredient unknown)".
