@@ -45,6 +45,18 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 .newer{margin:0 0 16px;padding:12px 14px;border-radius:10px;border:1px solid #30363d;background:#111a2b;color:#c9d1d9;font-size:14px}
 .county-banner{margin:0 0 16px;padding:12px 14px;border-radius:10px;border:1px solid #e3b341;background:#1a1608;color:#e6edf3}
 .county-banner strong{color:#e3b341}
+.state-figures{margin:20px 0 0;padding:16px 18px;background:#111a2b;border:1px solid #1f2a3d;border-radius:12px}
+.state-figures h2{font-size:22px;margin:0 0 8px}
+.state-figures .lead-note,.state-figures .note,.state-figures .place-label,.state-figures .figure-source,.state-figures .unit-basis{font-size:14px;color:#c9d1d9;margin:0 0 10px}
+.state-figures .kind{margin-top:16px;padding-top:14px;border-top:1px solid #1f2a3d}
+.state-figures .kind h3{font-size:16px;margin:0 0 8px}
+.state-figures .figure-lead{font-size:22px;font-weight:700;margin:0 0 6px}
+.state-figures .caveats{margin:0 0 10px;padding-left:18px;color:#9da7b3;font-size:13px}
+.state-figures .earlier-years{margin:8px 0 0}
+.state-figures .earlier-years summary{cursor:pointer;color:#58a6ff;font-size:14px}
+.state-figures .earlier-years ul,.state-figures .newer-notes{margin:8px 0 0;padding-left:18px;font-size:14px}
+.state-figures .figure-group{margin:0 0 12px}
+@media(max-width:900px){.state-figures{padding:14px}.state-figures h2{font-size:20px}.state-figures .figure-lead{font-size:20px}}
 .chem-maps{margin-top:22px;background:#111a2b;border:1px solid #1f2a3d;border-radius:12px;padding:16px 18px}
 .chem-maps h2{font-size:18px;margin:0 0 4px}
 .chem-maps p{margin:0 0 12px;font-size:14px;color:#9da7b3}

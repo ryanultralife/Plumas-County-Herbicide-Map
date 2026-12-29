@@ -541,8 +541,36 @@ USGS_NOTE = (
     '<span data-newer-records>No newer county-level figures are published.</span></p>'
 )
 
+STATE_FIGURES_SECTION = (
+    '<section class="state-figures" id="state-figures">'
+    "<h2>Newer figures published by the state</h2>"
+    '<p class="lead-note">These figures are published by the state as sales, reported use, or surveys. '
+    "They measure different things from the USGS farm-use estimates on the map. "
+    "They are not added to those estimates or to any spray totals.</p>"
+    '<div id="state-figures-body"><p class="note">Loading the state figures.</p></div>'
+    "</section>"
+)
 
-def page_html(*, title, description, canonical, image, image_alt, h1, sub, svg, panel, source_note, extra_head="", legend="", usgs_note=""):
+
+def state_figures_relpath(slug, state_slug):
+    path = ROOT / "data" / "state_figures" / slug / f"{state_slug}.json"
+    if path.is_file():
+        return f"/data/state_figures/{slug}/{state_slug}.json"
+    return ""
+
+
+def usgs_note_with_state_figures(latest_year):
+    return (
+        f'<p class="newer" id="newer-records">The USGS county estimates on this map end in {latest_year}. '
+        "USGS says final 2018–2022 estimates are due in March 2027 "
+        '(<a href="https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/">USGS county-level maps</a>). '
+        "Newer figures published by the state are in the separate section below. "
+        "Those figures are sales, reported use, or surveys, and they measure different things from the USGS estimates. "
+        "<span data-newer-records></span></p>"
+    )
+
+
+def page_html(*, title, description, canonical, image, image_alt, h1, sub, svg, panel, source_note, extra_head="", legend="", usgs_note="", after_layout=""):
     img_url = SITE + image
     can_url = SITE + canonical
     return f"""<!DOCTYPE html>
@@ -581,7 +609,7 @@ def page_html(*, title, description, canonical, image, image_alt, h1, sub, svg, 
 <aside class="panel">
 {panel}
 </aside></div>
-<p class="sources">{source_note}</p>
+{after_layout + chr(10) if after_layout else ""}<p class="sources">{source_note}</p>
 <footer>SprayMap maps public herbicide and pesticide records. <a href="/chemicals/">Chemical maps</a> · <a href="/states/">All state maps</a> · <a href="/?state=ca">Explore the live map</a> · <a href="https://x.com/SprayMap">Follow @SprayMap on X</a></footer>
 </div>
 <script src="/js/chemical-map.js"></script>
@@ -861,15 +889,41 @@ def main():
         )
         state_slug = STATE_SLUGS[abbr]
         back = f"/states/{state_slug}/"
+        figures_path = state_figures_relpath(slug, state_slug)
+        latest_year_label = (
+            f"Latest USGS year ({rec['latest']}{', preliminary' if rec['latest'] >= 2018 else ''})"
+            if figures_path
+            else f"Latest year ({rec['latest']}{', preliminary' if rec['latest'] >= 2018 else ''})"
+        )
         panel = f"""<div class="stat"><div class="k" style="color:#e3b341">USGS high estimate, {year_label}</div><div class="v">{fmt_lb(rec['high'])}</div><div class="n">Low estimate {fmt_lb(rec['low'])} across {rec['counties']} counties with estimates. Agricultural use only.</div></div>
-<div class="stat"><div class="k" style="color:#58a6ff">Latest year ({rec['latest']}{', preliminary' if rec['latest'] >= 2018 else ''})</div><div class="v">{fmt_lb(rec['latest_high'])}</div><div class="n">Low to high {fmt_lb(rec['latest_low'])} to {fmt_lb(rec['latest_high'])}</div></div>
+<div class="stat"><div class="k" style="color:#58a6ff">{latest_year_label}</div><div class="v">{fmt_lb(rec['latest_high'])}</div><div class="n">Low to high {fmt_lb(rec['latest_low'])} to {fmt_lb(rec['latest_high'])}</div></div>
 <div class="top3"><h2>Top counties by high estimate</h2><ol>{top_html}</ol></div>
 {chem_switch_html('state', slug, available_by_state[abbr], state_slug)}
 {lookup_block()}
 <div class="actions"><a class="btn primary" href="{back}">{html_escape(STATE_NAMES[abbr])} state map</a><a class="btn secondary" href="/chemicals/{slug}/">National {html_escape(chem_name)} map</a></div>
 <p class="note">USGS estimates of farm use, not spray records. Blank low estimates are missing, not zero. Color classes are quantiles of counties with estimates on this map. County lookup uses the same estimates.</p>"""
         svg = svg_map(shapes_by_state[st], values, lat0)
-        desc = f"{chem_name} map for {STATE_NAMES[abbr]}: USGS farm-use high estimate {fmt_lb(rec['high'])}, {year_label}. County choropleth. Not spray records."
+        if figures_path:
+            desc = (
+                f"{chem_name} map for {STATE_NAMES[abbr]}: USGS farm-use high estimate {fmt_lb(rec['high'])}, {year_label}. "
+                "Newer state-published figures are also on this page. County choropleth. Not spray records."
+            )
+            sub = (
+                f"USGS estimates of agricultural use by county, {year_label}. "
+                "Newer figures published by the state are in a separate section below. Not spray records."
+            )
+            extra_head = (
+                f'<div id="chem-page" data-chem="{slug}" data-scope="state" data-state="{abbr}" '
+                f'data-source="usgs" data-state-figures="{figures_path}" hidden></div>'
+            )
+            usgs_note = usgs_note_with_state_figures(rec["latest"])
+            after_layout = STATE_FIGURES_SECTION
+        else:
+            desc = f"{chem_name} map for {STATE_NAMES[abbr]}: USGS farm-use high estimate {fmt_lb(rec['high'])}, {year_label}. County choropleth. Not spray records."
+            sub = f"USGS estimates of agricultural use by county, {year_label}. Not spray records."
+            extra_head = f'<div id="chem-page" data-chem="{slug}" data-scope="state" data-state="{abbr}" data-source="usgs" hidden></div>'
+            usgs_note = USGS_NOTE
+            after_layout = ""
         html = page_html(
             title=f"{chem_name} farm-use map, {STATE_NAMES[abbr]} | SprayMap",
             description=desc,
@@ -877,13 +931,14 @@ def main():
             image=img_rel,
             image_alt=f"{chem_name} USGS farm-use map of {STATE_NAMES[abbr]}, {year_label}",
             h1=f"{chem_name} in {STATE_NAMES[abbr]}",
-            sub=f"USGS estimates of agricultural use by county, {year_label}. Not spray records.",
+            sub=sub,
             svg=svg,
             panel=panel,
             legend=legend_html(breaks),
             source_note='Source: U.S. Geological Survey Pesticide National Synthesis Project county estimates. <a href="https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/">USGS county-level maps</a>.',
-            extra_head=f'<div id="chem-page" data-chem="{slug}" data-scope="state" data-state="{abbr}" data-source="usgs" hidden></div>',
-            usgs_note=USGS_NOTE,
+            extra_head=extra_head,
+            usgs_note=usgs_note,
+            after_layout=after_layout,
         )
         write_html(ROOT / "states" / state_slug / "chemicals" / slug / "index.html", html)
         pages.append({
