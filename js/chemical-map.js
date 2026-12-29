@@ -219,10 +219,10 @@
   }
 
   function covers2020(r) {
-    var blob = [r.program, r.notes, r.outcome].join(' ');
-    var years = blob.match(/20\d{2}/g) || [];
+    var program = String(r.program || '');
+    var years = program.match(/20\d{2}/g) || [];
     if (years.some(function (y) { return Number(y) >= 2020; })) return true;
-    return /2020-present|2020 onward|present/i.test(blob);
+    return /2020-present|2020 onward|present/i.test(program);
   }
 
   function requestState(r) {
@@ -232,14 +232,61 @@
     return '';
   }
 
-  function requestScore(r) {
-    var blob = ((r.agency || '') + ' ' + (r.program || '')).toLowerCase();
-    var county = String(r.county || '').toLowerCase();
-    var s = 0;
-    if (/agriculture|pesticide/.test(blob)) s += 8;
-    if (/farm-use|farm use|sales|chemical/.test(blob)) s += 5;
-    if (/statewide/.test(county)) s += 3;
-    return s;
+  function chemicalNeedles(chem) {
+    if (chem === '2-4-d') return ['2,4-d', '2,4 d'];
+    return chem ? [String(chem).toLowerCase()] : [];
+  }
+
+  function namesChemical(r, chem) {
+    var program = String(r.program || '').toLowerCase();
+    return chemicalNeedles(chem).some(function (needle) { return program.indexOf(needle) >= 0; });
+  }
+
+  function isStatewide(r) {
+    return /statewide/i.test(String(r.county || ''));
+  }
+
+  function isFarmUseOrSales(r) {
+    return /farm-use|farm use|sales/i.test(String(r.program || ''));
+  }
+
+  function isStateRegulator(r) {
+    if (!isStatewide(r)) return false;
+    return /department of agriculture|pesticide/i.test(String(r.agency || ''));
+  }
+
+  function requestRank(r, chem) {
+    if (namesChemical(r, chem) || isFarmUseOrSales(r)) return 0;
+    if (isStateRegulator(r)) return 1;
+    return 2;
+  }
+
+  function compareRequests(a, b, chem) {
+    var ra = requestRank(a, chem);
+    var rb = requestRank(b, chem);
+    if (ra !== rb) return ra - rb;
+    return String(a.agency || '').localeCompare(String(b.agency || ''));
+  }
+
+  function pickAgencies(rows, chem, picked, seen) {
+    rows.slice().sort(function (a, b) { return compareRequests(a, b, chem); }).forEach(function (r) {
+      var name = String(r.agency || '').split(',')[0].trim();
+      if (!name || seen[name] || picked.length >= 3) return;
+      seen[name] = 1;
+      picked.push(name + ' (' + monthAsked(r.sent) + ')');
+    });
+  }
+
+  function newerRecordsLine(requests, state, chem) {
+    var rows = (requests || []).filter(function (r) {
+      return SENT[r.status] && r.sent && covers2020(r) && requestState(r) === state;
+    });
+    var picked = [];
+    var seen = {};
+    pickAgencies(rows.filter(isStatewide), chem, picked, seen);
+    if (picked.length < 3) pickAgencies(rows.filter(function (r) { return !isStatewide(r); }), chem, picked, seen);
+    if (!picked.length) return 'No newer county-level figures are published.';
+    return 'SprayMap has asked these agencies for newer pesticide records: ' + picked.join('; ') + '.';
   }
 
   function fillNewerRecords(meta) {
@@ -253,23 +300,7 @@
       if (!r.ok) throw new Error('requests ' + r.status);
       return r.json();
     }).then(function (data) {
-      var rows = (data.requests || []).filter(function (r) {
-        return SENT[r.status] && r.sent && covers2020(r) && requestState(r) === meta.state;
-      });
-      rows.sort(function (a, b) { return requestScore(b) - requestScore(a); });
-      var picked = [];
-      var seen = {};
-      rows.forEach(function (r) {
-        var name = String(r.agency || '').split(',')[0].trim();
-        if (!name || seen[name] || picked.length >= 3) return;
-        seen[name] = 1;
-        picked.push(name + ' (' + monthAsked(r.sent) + ')');
-      });
-      if (!picked.length) {
-        slot.textContent = 'No newer county-level figures are published.';
-        return;
-      }
-      slot.textContent = 'SprayMap is seeking newer records and has asked ' + picked.join('; ') + '.';
+      slot.textContent = newerRecordsLine(data.requests || [], meta.state, meta.chem);
     }).catch(function () {
       slot.textContent = 'No newer county-level figures are published.';
     });
@@ -292,5 +323,11 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 
-  root.ChemicalMap = { norm: norm, range: range, findCounty: findCounty };
+  root.ChemicalMap = {
+    norm: norm,
+    range: range,
+    findCounty: findCounty,
+    covers2020: covers2020,
+    newerRecordsLine: newerRecordsLine
+  };
 })(typeof window !== 'undefined' ? window : this);
