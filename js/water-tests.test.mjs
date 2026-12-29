@@ -77,6 +77,8 @@ test('California map wires an on-by-default water-test layer and a layer link', 
   assert.doesNotMatch(html, /CEDEN \(Plumas\)/);
   assert.match(html, /WaterTests\.fill\(g, map, 'CA'\)/);
   assert.match(html, /layer==='water-tests'/);
+  assert.match(html, /layer==='water-tests'\|\|layer==='planned-use'\|\|layer==='caltrans'/);
+  assert.match(html, /if\(!out\.county&&!out\.region\)\{SCOPE\.county=null;SCOPE\.region=null;\}/);
   assert.match(html, /_waterTestsFramed/);
   assert.match(html, /embeds: no donate or sign-up prompt/);
   assert.match(html, /fitWaterTests/);
