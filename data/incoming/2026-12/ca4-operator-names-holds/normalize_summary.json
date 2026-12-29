@@ -1,0 +1,525 @@
+{
+ "operator_ids_named": 9676,
+ "by_basis": {
+  "roster": 5074,
+  "carried": 3939,
+  "san-benito": 663
+ },
+ "totals": {
+  "unnamed_ids": 18916,
+  "unparsed_id": 4,
+  "withheld_ids": 5735,
+  "withheld_mapped": 314466,
+  "named_ids": 9676,
+  "named_mapped": 2513170,
+  "basis_roster": 5074,
+  "no_name_on_file": 3443,
+  "no_name_mapped": 185319,
+  "basis_carried": 3939,
+  "blocked": 4,
+  "conflicting_names": 54,
+  "conflicting_mapped": 3568,
+  "basis_san-benito": 663
+ },
+ "san_benito": {
+  "permit_year_rows": 2441,
+  "permits": 521,
+  "withheld_permits": 208,
+  "permits_renamed": 31,
+  "roster_rows": 313
+ },
+ "counties": {
+  "Alpine": {
+   "unnamed_ids": 8,
+   "named_ids": 3,
+   "named_mapped": 0,
+   "basis_roster": 3,
+   "no_name_on_file": 5,
+   "no_name_mapped": 23
+  },
+  "Amador": {
+   "unnamed_ids": 144,
+   "named_ids": 68,
+   "named_mapped": 1815,
+   "basis_roster": 68,
+   "withheld_ids": 75,
+   "withheld_mapped": 1012,
+   "no_name_on_file": 1,
+   "no_name_mapped": 0
+  },
+  "Butte": {
+   "unnamed_ids": 662,
+   "withheld_ids": 315,
+   "withheld_mapped": 13767,
+   "named_ids": 310,
+   "named_mapped": 32148,
+   "basis_carried": 310,
+   "no_name_on_file": 37,
+   "no_name_mapped": 398
+  },
+  "Calaveras": {
+   "unnamed_ids": 51,
+   "withheld_ids": 20,
+   "withheld_mapped": 100,
+   "blocked": 1,
+   "named_ids": 30,
+   "named_mapped": 592,
+   "basis_roster": 30
+  },
+  "Colusa": {
+   "unnamed_ids": 451,
+   "withheld_ids": 221,
+   "withheld_mapped": 13777,
+   "named_ids": 218,
+   "named_mapped": 32168,
+   "basis_roster": 218,
+   "conflicting_names": 12,
+   "conflicting_mapped": 913
+  },
+  "Contra Costa": {
+   "unnamed_ids": 192,
+   "no_name_on_file": 46,
+   "no_name_mapped": 673,
+   "named_ids": 98,
+   "named_mapped": 9903,
+   "basis_carried": 98,
+   "withheld_ids": 48,
+   "withheld_mapped": 941
+  },
+  "Del Norte": {
+   "unnamed_ids": 12,
+   "no_name_on_file": 12,
+   "no_name_mapped": 1550
+  },
+  "El Dorado": {
+   "unnamed_ids": 164,
+   "named_ids": 77,
+   "named_mapped": 4226,
+   "basis_roster": 77,
+   "withheld_ids": 87,
+   "withheld_mapped": 638
+  },
+  "Fresno": {
+   "unnamed_ids": 2008,
+   "named_ids": 799,
+   "named_mapped": 194800,
+   "basis_carried": 799,
+   "withheld_ids": 910,
+   "withheld_mapped": 66010,
+   "no_name_on_file": 299,
+   "no_name_mapped": 12582
+  },
+  "Glenn": {
+   "unnamed_ids": 442,
+   "named_ids": 173,
+   "named_mapped": 25250,
+   "basis_carried": 173,
+   "withheld_ids": 221,
+   "withheld_mapped": 11994,
+   "no_name_on_file": 48,
+   "no_name_mapped": 605
+  },
+  "Humboldt": {
+   "unnamed_ids": 32,
+   "named_ids": 28,
+   "named_mapped": 3377,
+   "basis_roster": 28,
+   "withheld_ids": 4,
+   "withheld_mapped": 3
+  },
+  "Imperial": {
+   "unnamed_ids": 335,
+   "named_ids": 273,
+   "named_mapped": 35142,
+   "basis_roster": 273,
+   "withheld_ids": 62,
+   "withheld_mapped": 3735
+  },
+  "Inyo": {
+   "unnamed_ids": 7,
+   "no_name_on_file": 7,
+   "no_name_mapped": 35
+  },
+  "Kern": {
+   "unnamed_ids": 782,
+   "named_ids": 577,
+   "named_mapped": 190437,
+   "basis_carried": 577,
+   "withheld_ids": 104,
+   "withheld_mapped": 13845,
+   "no_name_on_file": 101,
+   "no_name_mapped": 10584
+  },
+  "Kings": {
+   "unnamed_ids": 671,
+   "no_name_on_file": 586,
+   "no_name_mapped": 51862,
+   "named_ids": 61,
+   "named_mapped": 23898,
+   "basis_carried": 61,
+   "withheld_ids": 24,
+   "withheld_mapped": 4015
+  },
+  "Lake": {
+   "unnamed_ids": 140,
+   "no_name_on_file": 140,
+   "no_name_mapped": 9328
+  },
+  "Lassen": {
+   "unnamed_ids": 49,
+   "no_name_on_file": 48,
+   "no_name_mapped": 2667,
+   "named_ids": 1,
+   "named_mapped": 25,
+   "basis_carried": 1
+  },
+  "Los Angeles": {
+   "unnamed_ids": 294,
+   "no_name_on_file": 288,
+   "no_name_mapped": 8027,
+   "named_ids": 5,
+   "named_mapped": 187,
+   "basis_carried": 5,
+   "unparsed_id": 1
+  },
+  "Madera": {
+   "unnamed_ids": 484,
+   "no_name_on_file": 3,
+   "no_name_mapped": 38,
+   "withheld_ids": 163,
+   "withheld_mapped": 12955,
+   "named_ids": 317,
+   "named_mapped": 67516,
+   "basis_roster": 317,
+   "conflicting_names": 1,
+   "conflicting_mapped": 295
+  },
+  "Marin": {
+   "unnamed_ids": 7,
+   "no_name_on_file": 7,
+   "no_name_mapped": 31
+  },
+  "Mariposa": {
+   "unnamed_ids": 14,
+   "no_name_on_file": 14,
+   "no_name_mapped": 29
+  },
+  "Mendocino": {
+   "unnamed_ids": 10,
+   "no_name_on_file": 6,
+   "no_name_mapped": 0,
+   "named_ids": 3,
+   "named_mapped": 191,
+   "basis_roster": 3,
+   "blocked": 1
+  },
+  "Merced": {
+   "unnamed_ids": 903,
+   "no_name_on_file": 148,
+   "no_name_mapped": 3694,
+   "named_ids": 368,
+   "named_mapped": 58032,
+   "basis_carried": 368,
+   "withheld_ids": 387,
+   "withheld_mapped": 26234
+  },
+  "Modoc": {
+   "unnamed_ids": 139,
+   "no_name_on_file": 139,
+   "no_name_mapped": 3876
+  },
+  "Mono": {
+   "unnamed_ids": 5,
+   "no_name_on_file": 5,
+   "no_name_mapped": 94
+  },
+  "Monterey": {
+   "unnamed_ids": 669,
+   "no_name_on_file": 303,
+   "no_name_mapped": 14932,
+   "named_ids": 330,
+   "named_mapped": 548642,
+   "basis_carried": 330,
+   "withheld_ids": 36,
+   "withheld_mapped": 12386
+  },
+  "Napa": {
+   "unnamed_ids": 513,
+   "no_name_on_file": 162,
+   "no_name_mapped": 3093,
+   "named_ids": 292,
+   "named_mapped": 52559,
+   "basis_carried": 292,
+   "withheld_ids": 59,
+   "withheld_mapped": 1308
+  },
+  "Nevada": {
+   "unnamed_ids": 63,
+   "named_ids": 49,
+   "named_mapped": 593,
+   "basis_roster": 49,
+   "withheld_ids": 14,
+   "withheld_mapped": 81
+  },
+  "Orange": {
+   "unnamed_ids": 150,
+   "named_ids": 89,
+   "named_mapped": 2580,
+   "basis_carried": 89,
+   "no_name_on_file": 33,
+   "no_name_mapped": 1100,
+   "conflicting_names": 24,
+   "conflicting_mapped": 615,
+   "withheld_ids": 4,
+   "withheld_mapped": 17
+  },
+  "Placer": {
+   "unnamed_ids": 149,
+   "named_ids": 89,
+   "named_mapped": 2985,
+   "basis_roster": 89,
+   "withheld_ids": 60,
+   "withheld_mapped": 1476
+  },
+  "Riverside": {
+   "unnamed_ids": 439,
+   "no_name_on_file": 283,
+   "no_name_mapped": 3769,
+   "named_ids": 139,
+   "named_mapped": 76850,
+   "basis_carried": 139,
+   "withheld_ids": 17,
+   "withheld_mapped": 3044
+  },
+  "Sacramento": {
+   "unnamed_ids": 325,
+   "named_ids": 197,
+   "named_mapped": 28688,
+   "basis_carried": 195,
+   "no_name_on_file": 54,
+   "no_name_mapped": 3374,
+   "withheld_ids": 73,
+   "withheld_mapped": 2900,
+   "unparsed_id": 1,
+   "basis_roster": 2
+  },
+  "San Benito": {
+   "unnamed_ids": 903,
+   "named_ids": 663,
+   "named_mapped": 292901,
+   "basis_san-benito": 663,
+   "withheld_ids": 240,
+   "withheld_mapped": 8361
+  },
+  "San Bernardino": {
+   "unnamed_ids": 186,
+   "withheld_ids": 70,
+   "withheld_mapped": 821,
+   "named_ids": 116,
+   "named_mapped": 3863,
+   "basis_roster": 116
+  },
+  "San Diego": {
+   "unnamed_ids": 543,
+   "named_ids": 409,
+   "named_mapped": 82825,
+   "basis_roster": 409,
+   "conflicting_names": 1,
+   "conflicting_mapped": 737,
+   "withheld_ids": 133,
+   "withheld_mapped": 1925
+  },
+  "San Francisco": {
+   "unnamed_ids": 18,
+   "no_name_on_file": 17,
+   "no_name_mapped": 374,
+   "named_ids": 1,
+   "named_mapped": 136,
+   "basis_carried": 1
+  },
+  "San Joaquin": {
+   "unnamed_ids": 950,
+   "unparsed_id": 1,
+   "withheld_ids": 378,
+   "withheld_mapped": 18307,
+   "named_ids": 564,
+   "named_mapped": 110874,
+   "basis_roster": 560,
+   "no_name_on_file": 7,
+   "no_name_mapped": 91,
+   "basis_carried": 4
+  },
+  "San Luis Obispo": {
+   "unnamed_ids": 647,
+   "named_ids": 476,
+   "named_mapped": 56165,
+   "basis_roster": 476,
+   "withheld_ids": 167,
+   "withheld_mapped": 8852,
+   "conflicting_names": 4,
+   "conflicting_mapped": 403
+  },
+  "San Mateo": {
+   "unnamed_ids": 7,
+   "no_name_on_file": 7,
+   "no_name_mapped": 137
+  },
+  "Santa Barbara": {
+   "unnamed_ids": 546,
+   "named_ids": 365,
+   "named_mapped": 149443,
+   "basis_carried": 365,
+   "no_name_on_file": 122,
+   "no_name_mapped": 3706,
+   "withheld_ids": 59,
+   "withheld_mapped": 2707
+  },
+  "Santa Clara": {
+   "unnamed_ids": 195,
+   "named_ids": 173,
+   "named_mapped": 30464,
+   "basis_roster": 173,
+   "withheld_ids": 22,
+   "withheld_mapped": 433
+  },
+  "Santa Cruz": {
+   "unnamed_ids": 235,
+   "no_name_on_file": 82,
+   "no_name_mapped": 3793,
+   "named_ids": 126,
+   "named_mapped": 25495,
+   "basis_carried": 126,
+   "withheld_ids": 25,
+   "withheld_mapped": 863,
+   "conflicting_names": 2,
+   "conflicting_mapped": 55
+  },
+  "Shasta": {
+   "unnamed_ids": 83,
+   "withheld_ids": 32,
+   "withheld_mapped": 1337,
+   "named_ids": 42,
+   "named_mapped": 2957,
+   "basis_roster": 42,
+   "no_name_on_file": 9,
+   "no_name_mapped": 0
+  },
+  "Sierra": {
+   "unnamed_ids": 3,
+   "named_ids": 2,
+   "named_mapped": 67,
+   "basis_roster": 2,
+   "withheld_ids": 1,
+   "withheld_mapped": 2
+  },
+  "Siskiyou": {
+   "unnamed_ids": 169,
+   "no_name_on_file": 166,
+   "no_name_mapped": 7363,
+   "named_ids": 3,
+   "named_mapped": 113,
+   "basis_carried": 3
+  },
+  "Solano": {
+   "unnamed_ids": 229,
+   "named_ids": 147,
+   "named_mapped": 20143,
+   "basis_roster": 147,
+   "withheld_ids": 80,
+   "withheld_mapped": 6206,
+   "no_name_on_file": 1,
+   "no_name_mapped": 3,
+   "conflicting_names": 1,
+   "conflicting_mapped": 30
+  },
+  "Sonoma": {
+   "unnamed_ids": 547,
+   "named_ids": 410,
+   "named_mapped": 75024,
+   "basis_roster": 410,
+   "no_name_on_file": 15,
+   "no_name_mapped": 0,
+   "withheld_ids": 122,
+   "withheld_mapped": 4364
+  },
+  "Sutter": {
+   "unnamed_ids": 669,
+   "withheld_ids": 354,
+   "withheld_mapped": 14356,
+   "named_ids": 311,
+   "named_mapped": 29473,
+   "basis_roster": 311,
+   "conflicting_names": 3,
+   "conflicting_mapped": 187,
+   "blocked": 1
+  },
+  "Tehama": {
+   "unnamed_ids": 299,
+   "withheld_ids": 205,
+   "withheld_mapped": 8130,
+   "named_ids": 89,
+   "named_mapped": 25269,
+   "basis_roster": 89,
+   "no_name_on_file": 5,
+   "no_name_mapped": 0
+  },
+  "Trinity": {
+   "unnamed_ids": 4,
+   "no_name_on_file": 3,
+   "no_name_mapped": 289,
+   "named_ids": 1,
+   "named_mapped": 606,
+   "basis_carried": 1
+  },
+  "Tulare": {
+   "unnamed_ids": 1359,
+   "no_name_on_file": 67,
+   "no_name_mapped": 158,
+   "withheld_ids": 582,
+   "withheld_mapped": 36329,
+   "named_ids": 710,
+   "named_mapped": 136645,
+   "basis_roster": 710
+  },
+  "Tuolumne": {
+   "unnamed_ids": 39,
+   "named_ids": 26,
+   "named_mapped": 693,
+   "basis_roster": 26,
+   "unparsed_id": 1,
+   "withheld_ids": 9,
+   "withheld_mapped": 38,
+   "no_name_on_file": 3,
+   "no_name_mapped": 0
+  },
+  "Ventura": {
+   "unnamed_ids": 589,
+   "named_ids": 312,
+   "named_mapped": 63498,
+   "basis_roster": 310,
+   "no_name_on_file": 140,
+   "no_name_mapped": 36874,
+   "withheld_ids": 136,
+   "withheld_mapped": 1707,
+   "basis_carried": 2,
+   "blocked": 1
+  },
+  "Yolo": {
+   "unnamed_ids": 135,
+   "withheld_ids": 111,
+   "withheld_mapped": 5596,
+   "no_name_on_file": 24,
+   "no_name_mapped": 167
+  },
+  "Yuba": {
+   "unnamed_ids": 247,
+   "withheld_ids": 105,
+   "withheld_mapped": 3894,
+   "conflicting_names": 6,
+   "conflicting_mapped": 333,
+   "named_ids": 136,
+   "named_mapped": 13912,
+   "basis_roster": 136
+  }
+ }
+}
