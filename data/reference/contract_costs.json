@@ -1,7 +1,7 @@
 {
  "metadata": {
   "label": "Contract, purchase or budget figure only; not evidence of spraying.",
-  "figure_count": 201,
+  "figure_count": 214,
   "basis_note": "Each figure has its own basis and unit. Do not add figures from different bases, and do not add overlapping figures such as a table total and its line items."
  },
  "groups": [
@@ -558,6 +558,51 @@
      "scope": "weed_abatement_services",
      "source": "City of Merced PRR-2026-1043 Allied Weed Control services agreement",
      "note": "Equals the sum of the 62 fee lines using the handwritten correction on line 27."
+    },
+    {
+     "cost_id": "moreno-valley-2022-75-base",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2022-75, Landscape Districts - Moreno",
+     "date_or_term": "2022-07-01 to 2027-06-30",
+     "vendor": "Greentech Landscape, Inc.",
+     "cost_item": "Annual base work, 39 planter items",
+     "amount_usd": 150580.92,
+     "unit": "per year",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, Greentech (Moreno District) Executed Contract.pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only. Sum of the 39 base work items."
+    },
+    {
+     "cost_id": "moreno-valley-2023-73-base",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2023-73, Landscape Districts - North",
+     "date_or_term": "2023-07-01 to 2028-06-30",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "Annual base work, 4 planter items",
+     "amount_usd": 167435.88,
+     "unit": "per year",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, Executed Agreement, Mariposa North.pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only. Sum of the 4 base work items."
+    },
+    {
+     "cost_id": "moreno-valley-2025-152-base",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2025-152, Landscape Districts - West",
+     "date_or_term": "2025-07-01 to 2030-06-30",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "Annual base work, 4 items",
+     "amount_usd": 190823.64,
+     "unit": "per year",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, EXECUTED AGREEMENT w Mariposa WEST 2025-2030.pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only. Computed as 12 times the four monthly base work prices."
     }
    ]
   },
@@ -917,6 +962,81 @@
      "scope": "whole_landscape_contract",
      "source": "data/incoming/2026-12/us-out-of-state-backlog/non_application_catalogue.csv",
      "note": "Extension of landscape maintenance mowing and herbicide services."
+    },
+    {
+     "cost_id": "moreno-valley-2026-204-fy26-27",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2026-204, Landscape Districts - South",
+     "date_or_term": "FY 2026/27",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "FY 26/27 amount",
+     "amount_usd": 854587.0,
+     "unit": "per fiscal year",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, EXECUTED AGREEMENT No. 2026-204 Mariposa Landscapes, Inc..pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only. Initial term."
+    },
+    {
+     "cost_id": "moreno-valley-2026-204-fy27-28",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2026-204, Landscape Districts - South",
+     "date_or_term": "FY 2027/28",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "FY 27/28 amount",
+     "amount_usd": 871679.0,
+     "unit": "per fiscal year",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, EXECUTED AGREEMENT No. 2026-204 Mariposa Landscapes, Inc..pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only. Optional extension year, subject to budget approval."
+    },
+    {
+     "cost_id": "moreno-valley-2026-204-fy28-29",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2026-204, Landscape Districts - South",
+     "date_or_term": "FY 2028/29",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "FY 28/29 amount",
+     "amount_usd": 897829.0,
+     "unit": "per fiscal year",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, EXECUTED AGREEMENT No. 2026-204 Mariposa Landscapes, Inc..pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only. Optional extension year, subject to budget approval."
+    },
+    {
+     "cost_id": "moreno-valley-2026-204-fy29-30",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2026-204, Landscape Districts - South",
+     "date_or_term": "FY 2029/30",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "FY 29/30 amount",
+     "amount_usd": 924764.0,
+     "unit": "per fiscal year",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, EXECUTED AGREEMENT No. 2026-204 Mariposa Landscapes, Inc..pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only. Optional extension year, subject to budget approval."
+    },
+    {
+     "cost_id": "moreno-valley-2026-204-fy30-31",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2026-204, Landscape Districts - South",
+     "date_or_term": "FY 2030/31",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "FY 30/31 amount",
+     "amount_usd": 952507.0,
+     "unit": "per fiscal year",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, EXECUTED AGREEMENT No. 2026-204 Mariposa Landscapes, Inc..pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only. Optional extension year, subject to budget approval."
     }
    ]
   },
@@ -953,6 +1073,21 @@
      "scope": "whole_landscape_contract",
      "source": "data/incoming/2026-12/us-out-of-state-backlog/non_application_catalogue.csv",
      "note": "Naper Settlement landscape maintenance mowing and herbicide applications."
+    },
+    {
+     "cost_id": "moreno-valley-2025-152-nonchem",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2025-152, Landscape Districts - West",
+     "date_or_term": "2025-07-01 to 2030-06-30",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "Annual price for non-chemical alternatives, 4 items",
+     "amount_usd": 250181.04,
+     "unit": "per year",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, EXECUTED AGREEMENT w Mariposa WEST 2025-2030.pdf",
+     "note": "Alternative price under Exhibit A, Section 20.E, for ending synthetic pesticides and adding a supplemental weed control strategy. Computed as 12 times the four monthly option prices. Not evidence that the option was used."
     }
    ]
   },
@@ -1112,6 +1247,66 @@
      "unit": "contract term",
      "scope": "pest_control_service",
      "source": "City of Ukiah PRA #26-261 Hunters Services pest control agreement 2324-110"
+    },
+    {
+     "cost_id": "moreno-valley-2022-75-nte",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2022-75, Landscape Districts - Moreno",
+     "date_or_term": "2022-07-01 to 2027-06-30",
+     "vendor": "Greentech Landscape, Inc.",
+     "cost_item": "Contractor compensation not to exceed",
+     "amount_usd": 1736794.5,
+     "unit": "whole contract",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, Greentech (Moreno District) Executed Contract.pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only."
+    },
+    {
+     "cost_id": "moreno-valley-2023-73-nte",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2023-73, Landscape Districts - North",
+     "date_or_term": "2023-07-01 to 2028-06-30",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "Contractor compensation not to exceed",
+     "amount_usd": 2032771.18,
+     "unit": "whole contract",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, Executed Agreement, Mariposa North.pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only."
+    },
+    {
+     "cost_id": "moreno-valley-2025-152-nte",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2025-152, Landscape Districts - West",
+     "date_or_term": "2025-07-01 to 2030-06-30",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "Contractor compensation not to exceed",
+     "amount_usd": 2213719.0,
+     "unit": "whole contract",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, EXECUTED AGREEMENT w Mariposa WEST 2025-2030.pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only."
+    },
+    {
+     "cost_id": "moreno-valley-2026-204-nte",
+     "request_id": "ca-city-of-moreno-valley-herbicide",
+     "agency": "City of Moreno Valley",
+     "state": "CA",
+     "document": "Agreement 2026-204, Landscape Districts - South",
+     "date_or_term": "FY 2026/27 to FY 2030/31",
+     "vendor": "Mariposa Landscapes, Inc.",
+     "cost_item": "Five-year not to exceed including four optional extensions",
+     "amount_usd": 4501366.0,
+     "unit": "five fiscal years",
+     "scope": "whole_landscape_contract",
+     "source": "City of Moreno Valley PRA1221-162, EXECUTED AGREEMENT No. 2026-204 Mariposa Landscapes, Inc..pdf",
+     "note": "Whole landscape maintenance contract, not herbicide only. Total of the five fiscal-year amounts in the council staff report."
     }
    ]
   },
