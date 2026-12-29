@@ -11,7 +11,8 @@ Column mapping mirrors scraper/sources/pur.py (the authoritative transform):
   owner             = GROWER_ID            product = PRODUCT_NAME
   active_ingredient = CHEMNAME             amount  = LBS_CHM_USED   unit = lbs
   activity          = SITE_CODE            date    = APPLIC_END/START_DT -> MM/DD/YYYY
-  lat/lon           = comtrs_centroid(parsed COMTRS)   (null when COMTRS lacks a section)
+  lat/lon           = CDPR PLSS centroid of COMTRS/CO_MTRS (null when COMTRS lacks a section).
+                      Corrected approximation only as a flagged fallback.
   county            = Title(COUNTY)        region  = REGION[county]
   land_type         = lib.classify(owner, site) or 'ag'
 PUR reports one product per USE_NO but expands to one row per active ingredient;
@@ -30,7 +31,7 @@ import sys, os, csv, subprocess, tempfile, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
-import lib  # comtrs_centroid, classify
+import lib  # plss_centroid, classify
 
 csv.field_size_limit(100_000_000)
 SRC = os.path.join(ROOT, "data", "raw", "cpra", "dpr_data.csv")
@@ -51,12 +52,12 @@ I = {"YEAR": 0, "USE_NO": 1, "GROWER_ID": 4, "SITE_CODE": 6, "SITE_NAME": 7,
 
 
 def parse_comtrs(cm):
-    """'04M18N02E26' -> centroid lat/lon. Layout: county(2) mer(1) twp(2) dir(1)
-    rng(2) dir(1) sec(2). Anything shorter has no section -> (None, None)."""
+    """'04M18N02E26' -> (lat, lon, source). Layout: county(2) mer(1) twp(2) dir(1)
+    rng(2) dir(1) sec(2). Anything shorter has no section -> (None, None, None)."""
     cm = (cm or "").strip()
     if len(cm) != 11:
-        return (None, None)
-    return lib.comtrs_centroid(cm[2], cm[3:5], cm[5], cm[6:8], cm[8], cm[9:11])
+        return (None, None, None)
+    return lib.co_mtrs_centroid(cm)
 
 
 def fmt_date(end, start):
@@ -90,7 +91,7 @@ def transform():
             if cur is not None and lbs <= cur[0]:
                 continue  # keep the higher-lbs active ingredient
             county = (row[I["COUNTY"]] or "").title()
-            lat, lon = parse_comtrs(row[I["COMTRS"]])
+            lat, lon, _src = parse_comtrs(row[I["COMTRS"]])
             owner = (row[I["GROWER_ID"]] or "").strip()
             site = row[I["SITE_NAME"]] or row[I["SITE_CODE"]]
             rec = {

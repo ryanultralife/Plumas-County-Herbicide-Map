@@ -10,7 +10,7 @@ active-ingredient grain. This rebuilds the same thing the statewide ingest
   products with no AI (adjuvants, chem_code <= 0) keep product_name, blank AI and amount.
 All other fields follow build/ingest_pur_statewide.py field-for-field:
   app_id pur:2024:{use_no}, source 'pur', owner = grower_id, activity = site_code,
-  method = AER_GND_IND label, lat/lon = lib.comtrs_centroid (NULL when no section),
+  method = AER_GND_IND label, lat/lon = lib.plss_centroid (NULL when no section),
   acres = acre_treated only when unit_treated = 'A', land = lib.classify(owner, site_name) or 'ag'.
 
 Counties already holding 2024 PUR rows are skipped entirely (their 2024 came from the
@@ -73,7 +73,7 @@ def main():
                     ai, lbs = chem.get(code, ""), v
             if not ai:
                 lbs = None
-            lat, lon = lib.comtrs_centroid(row.get("base_ln_mer"), row.get("township"), row.get("tship_dir"),
+            lat, lon, _src = lib.plss_centroid(cc, row.get("base_ln_mer"), row.get("township"), row.get("tship_dir"),
                                            row.get("range"), row.get("range_dir"), row.get("section"))
             acres = to_f(row.get("acre_treated")) if (row.get("unit_treated") or "").strip().upper() == "A" else None
             owner = (row.get("grower_id") or "").strip() or None

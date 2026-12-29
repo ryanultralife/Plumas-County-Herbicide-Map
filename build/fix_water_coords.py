@@ -3,7 +3,8 @@
 
 THE RULE: a dot must never leave its reported ~1-sq-mi PLSS section. California
 publishes pesticide use only to the section, so the dot marks that square mile:
- - normally at the section CENTER (scraper/lib.py comtrs_centroid, cos(point-lat));
+ - normally at the CDPR PLSS section centroid (scraper/lib.py plss_centroid);
+   the corrected meridian approximation is only a flagged fallback;
  - if the center renders in a lake/reservoir, at the farthest-inland point of the
    SAME section's land portion (ST_MaximumInscribedCircle of section minus water)
    so it sits on land without migrating to some other shoreline;
@@ -24,7 +25,7 @@ import sys, os, io, csv, json, zipfile, subprocess, tempfile, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scraper"))
-import lib   # comtrs_centroid (fixed cos(point-lat))
+import lib   # plss_centroid (CDPR CO_MTRS table; approx fallback)
 
 csv.field_size_limit(100_000_000)
 RAW = os.environ.get("PUR_RAW", r"C:/Users/ryanv/pur_rescrape")
@@ -104,7 +105,8 @@ def stage_centroids():
                         use_no = row.get("use_no") or row.get("record_id")
                         if not use_no:
                             continue
-                        lat, lon = lib.comtrs_centroid(
+                        lat, lon, _src = lib.plss_centroid(
+                            row.get("county_cd") or row.get("county_code"),
                             row.get("base_ln_mer") or row.get("baseline_meridian"),
                             row.get("township"), row.get("tship_dir") or row.get("township_dir"),
                             row.get("range"), row.get("range_dir"), row.get("section"))
