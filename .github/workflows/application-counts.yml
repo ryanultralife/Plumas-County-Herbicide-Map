@@ -20,7 +20,7 @@ jobs:
       - name: Water test extract and map layer
         run: python3 data/water-monitoring/test_public_extract.py && node --test js/water-tests.test.mjs js/visitor-geo.test.mjs js/home-inset.test.mjs js/planned-use.test.mjs js/caltrans-work-orders.test.mjs middleware.test.mjs
       - name: Watershed, timberland, and drinking-water source checks
-        run: python3 scripts/test_watershed_build.py && node --test js/watersheds.test.mjs
+        run: python3 -m pip install shapely && python3 scripts/test_watershed_build.py && node --test js/watersheds.test.mjs
       - name: PLSS centroid and PUR collapse tests
         run: python3 scraper/test_plss.py && python3 scraper/test_pur.py && python3 scraper/test_classify.py
       - name: Published counting rules
