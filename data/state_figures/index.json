@@ -1,0 +1,400 @@
+{
+  "files": [
+    {
+      "chemical": "2-4-d",
+      "state": "maryland",
+      "state_abbr": "MD",
+      "path": "data/state_figures/2-4-d/maryland.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "2-4-d",
+      "state": "minnesota",
+      "state_abbr": "MN",
+      "path": "data/state_figures/2-4-d/minnesota.json",
+      "kinds": [
+        "sales"
+      ]
+    },
+    {
+      "chemical": "2-4-d",
+      "state": "new-jersey",
+      "state_abbr": "NJ",
+      "path": "data/state_figures/2-4-d/new-jersey.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "2-4-d",
+      "state": "new-york",
+      "state_abbr": "NY",
+      "path": "data/state_figures/2-4-d/new-york.json",
+      "kinds": [
+        "reported_use",
+        "sales"
+      ]
+    },
+    {
+      "chemical": "2-4-d",
+      "state": "vermont",
+      "state_abbr": "VT",
+      "path": "data/state_figures/2-4-d/vermont.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "atrazine",
+      "state": "hawaii",
+      "state_abbr": "HI",
+      "path": "data/state_figures/atrazine/hawaii.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "atrazine",
+      "state": "maryland",
+      "state_abbr": "MD",
+      "path": "data/state_figures/atrazine/maryland.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "atrazine",
+      "state": "minnesota",
+      "state_abbr": "MN",
+      "path": "data/state_figures/atrazine/minnesota.json",
+      "kinds": [
+        "sales"
+      ]
+    },
+    {
+      "chemical": "atrazine",
+      "state": "new-jersey",
+      "state_abbr": "NJ",
+      "path": "data/state_figures/atrazine/new-jersey.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "atrazine",
+      "state": "new-york",
+      "state_abbr": "NY",
+      "path": "data/state_figures/atrazine/new-york.json",
+      "kinds": [
+        "reported_use",
+        "sales"
+      ]
+    },
+    {
+      "chemical": "atrazine",
+      "state": "vermont",
+      "state_abbr": "VT",
+      "path": "data/state_figures/atrazine/vermont.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "dicamba",
+      "state": "maryland",
+      "state_abbr": "MD",
+      "path": "data/state_figures/dicamba/maryland.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "dicamba",
+      "state": "minnesota",
+      "state_abbr": "MN",
+      "path": "data/state_figures/dicamba/minnesota.json",
+      "kinds": [
+        "sales"
+      ]
+    },
+    {
+      "chemical": "dicamba",
+      "state": "new-jersey",
+      "state_abbr": "NJ",
+      "path": "data/state_figures/dicamba/new-jersey.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "dicamba",
+      "state": "new-york",
+      "state_abbr": "NY",
+      "path": "data/state_figures/dicamba/new-york.json",
+      "kinds": [
+        "reported_use",
+        "sales"
+      ]
+    },
+    {
+      "chemical": "dicamba",
+      "state": "vermont",
+      "state_abbr": "VT",
+      "path": "data/state_figures/dicamba/vermont.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "glufosinate",
+      "state": "maryland",
+      "state_abbr": "MD",
+      "path": "data/state_figures/glufosinate/maryland.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "glufosinate",
+      "state": "minnesota",
+      "state_abbr": "MN",
+      "path": "data/state_figures/glufosinate/minnesota.json",
+      "kinds": [
+        "sales"
+      ]
+    },
+    {
+      "chemical": "glufosinate",
+      "state": "new-jersey",
+      "state_abbr": "NJ",
+      "path": "data/state_figures/glufosinate/new-jersey.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "glufosinate",
+      "state": "new-york",
+      "state_abbr": "NY",
+      "path": "data/state_figures/glufosinate/new-york.json",
+      "kinds": [
+        "reported_use",
+        "sales"
+      ]
+    },
+    {
+      "chemical": "glufosinate",
+      "state": "vermont",
+      "state_abbr": "VT",
+      "path": "data/state_figures/glufosinate/vermont.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "glyphosate",
+      "state": "maryland",
+      "state_abbr": "MD",
+      "path": "data/state_figures/glyphosate/maryland.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "glyphosate",
+      "state": "minnesota",
+      "state_abbr": "MN",
+      "path": "data/state_figures/glyphosate/minnesota.json",
+      "kinds": [
+        "sales"
+      ]
+    },
+    {
+      "chemical": "glyphosate",
+      "state": "new-jersey",
+      "state_abbr": "NJ",
+      "path": "data/state_figures/glyphosate/new-jersey.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "glyphosate",
+      "state": "new-york",
+      "state_abbr": "NY",
+      "path": "data/state_figures/glyphosate/new-york.json",
+      "kinds": [
+        "reported_use",
+        "sales"
+      ]
+    },
+    {
+      "chemical": "glyphosate",
+      "state": "vermont",
+      "state_abbr": "VT",
+      "path": "data/state_figures/glyphosate/vermont.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "paraquat",
+      "state": "hawaii",
+      "state_abbr": "HI",
+      "path": "data/state_figures/paraquat/hawaii.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "paraquat",
+      "state": "maryland",
+      "state_abbr": "MD",
+      "path": "data/state_figures/paraquat/maryland.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "paraquat",
+      "state": "minnesota",
+      "state_abbr": "MN",
+      "path": "data/state_figures/paraquat/minnesota.json",
+      "kinds": [
+        "sales"
+      ]
+    },
+    {
+      "chemical": "paraquat",
+      "state": "new-jersey",
+      "state_abbr": "NJ",
+      "path": "data/state_figures/paraquat/new-jersey.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "paraquat",
+      "state": "new-york",
+      "state_abbr": "NY",
+      "path": "data/state_figures/paraquat/new-york.json",
+      "kinds": [
+        "reported_use",
+        "sales"
+      ]
+    },
+    {
+      "chemical": "paraquat",
+      "state": "vermont",
+      "state_abbr": "VT",
+      "path": "data/state_figures/paraquat/vermont.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "simazine",
+      "state": "hawaii",
+      "state_abbr": "HI",
+      "path": "data/state_figures/simazine/hawaii.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "simazine",
+      "state": "maryland",
+      "state_abbr": "MD",
+      "path": "data/state_figures/simazine/maryland.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "simazine",
+      "state": "minnesota",
+      "state_abbr": "MN",
+      "path": "data/state_figures/simazine/minnesota.json",
+      "kinds": [
+        "sales"
+      ]
+    },
+    {
+      "chemical": "simazine",
+      "state": "new-jersey",
+      "state_abbr": "NJ",
+      "path": "data/state_figures/simazine/new-jersey.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "simazine",
+      "state": "new-york",
+      "state_abbr": "NY",
+      "path": "data/state_figures/simazine/new-york.json",
+      "kinds": [
+        "reported_use",
+        "sales"
+      ]
+    },
+    {
+      "chemical": "simazine",
+      "state": "vermont",
+      "state_abbr": "VT",
+      "path": "data/state_figures/simazine/vermont.json",
+      "kinds": [
+        "reported_use"
+      ]
+    },
+    {
+      "chemical": "triclopyr",
+      "state": "maryland",
+      "state_abbr": "MD",
+      "path": "data/state_figures/triclopyr/maryland.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "triclopyr",
+      "state": "minnesota",
+      "state_abbr": "MN",
+      "path": "data/state_figures/triclopyr/minnesota.json",
+      "kinds": [
+        "sales"
+      ]
+    },
+    {
+      "chemical": "triclopyr",
+      "state": "new-jersey",
+      "state_abbr": "NJ",
+      "path": "data/state_figures/triclopyr/new-jersey.json",
+      "kinds": [
+        "survey"
+      ]
+    },
+    {
+      "chemical": "triclopyr",
+      "state": "new-york",
+      "state_abbr": "NY",
+      "path": "data/state_figures/triclopyr/new-york.json",
+      "kinds": [
+        "reported_use",
+        "sales"
+      ]
+    },
+    {
+      "chemical": "triclopyr",
+      "state": "vermont",
+      "state_abbr": "VT",
+      "path": "data/state_figures/triclopyr/vermont.json",
+      "kinds": [
+        "reported_use"
+      ]
+    }
+  ],
+  "note": "Each file is one chemical and one state. County keys match the ?county= value on the state chemical pages, which is the county name without the word County."
+}
