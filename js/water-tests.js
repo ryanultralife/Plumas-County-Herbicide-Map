@@ -348,8 +348,14 @@
     }).catch(function () { return group; });
   }
 
+  function fillSources(group, map, state) {
+    if (!root.DrinkingWaterSources) return Promise.resolve(group);
+    return root.DrinkingWaterSources.fill(group, map, state || 'CA');
+  }
+
   root.WaterTests = {
     LAYER_LABEL: LAYER_LABEL,
+    fillSources: fillSources,
     dataUrl: dataUrl,
     load: load,
     unpack: unpack,

@@ -1,0 +1,67 @@
+{
+  "source": "CDPR PUR archives https://files.cdpr.ca.gov/pub/outgoing/pur_archives/",
+  "wbd": "USGS Watershed Boundary Dataset",
+  "placement": "CDPR PLSS centroids for COMTRS; section assigned to the HUC that contains the centroid",
+  "straddle_rule": "A section is flagged when sample points about 800 m from the centroid fall in more than one HUC12. The whole section stays with the centroid watershed.",
+  "years_built": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "year_2025": "Not in the official CDPR PUR archive at build time",
+  "placed_applications": 16439648,
+  "placed_lbs": 751764120.61,
+  "unplaced_no_comtrs_applications": 3581867,
+  "unplaced_no_comtrs_lbs": 79284724.69,
+  "unplaced_no_centroid_applications": 1038,
+  "unplaced_no_centroid_lbs": 46586.78,
+  "unplaced_outside_wbd_applications": 0,
+  "unplaced_outside_wbd_lbs": 0.0,
+  "straddle_applications": 7849826,
+  "straddle_lbs": 361584710.25,
+  "timberland_applications": 57389,
+  "timberland_lbs": 1747586.02,
+  "years": {
+    "2020": {
+      "applications": 4205887.0,
+      "pesticide_lbs": 191459719.77,
+      "adjuvant_product_lbs": 30375817.35,
+      "placed_lbs": 174501496.85,
+      "unplaced_lbs": 16958222.92
+    },
+    "2021": {
+      "applications": 3970181.0,
+      "pesticide_lbs": 168940693.66,
+      "adjuvant_product_lbs": 28165873.68,
+      "unplaced_lbs": 16745697.35,
+      "placed_lbs": 152194996.31
+    },
+    "2022": {
+      "applications": 3885519.0,
+      "pesticide_lbs": 159754682.4,
+      "adjuvant_product_lbs": 27308205.37,
+      "unplaced_lbs": 15184920.3,
+      "placed_lbs": 144569762.1
+    },
+    "2023": {
+      "applications": 3921818.0,
+      "pesticide_lbs": 153621915.74,
+      "adjuvant_product_lbs": 28674588.89,
+      "unplaced_lbs": 14816208.96,
+      "placed_lbs": 138805706.78
+    },
+    "2024": {
+      "applications": 4039148.0,
+      "pesticide_lbs": 157318420.51,
+      "adjuvant_product_lbs": 28864409.54,
+      "unplaced_lbs": 15626261.93,
+      "placed_lbs": 141692158.58
+    }
+  },
+  "oregon_mapped_applications": 133706,
+  "oregon_placed_applications": 133706,
+  "oregon_unplaced_applications": 0,
+  "county_level_only_excluded": true
+}

@@ -1,0 +1,491 @@
+{
+  "title": "California most-sprayed watersheds, HUC8",
+  "year": 2024,
+  "latest_full_year": 2024,
+  "ranking_deep_link": "/?tab=data&view=watersheds",
+  "geography": "USGS Watershed Boundary Dataset HUC8 subbasins",
+  "placement": "Each PUR record is placed by COMTRS at the official CDPR PLSS centroid. The section is assigned to the HUC8 that contains that centroid.",
+  "pounds": "Sum of lbs_chm_used for chem_code > 0. Adjuvant products (confid_sw = X) are excluded.",
+  "herbicide_classification": {
+    "source": "SprayMap chem_class, the same active-ingredient rule used for map colours (supabase/chem_class.sql)",
+    "rule": "An active ingredient is a herbicide when its CDPR chemical name matches the site herbicide pattern. Sulfur is classed as a fungicide. Petroleum and mineral oils are classed as adjuvants. Those high-pound groups therefore do not drive the herbicide ranking."
+  },
+  "why_two_rankings": "Total pesticide pounds are dominated by sulfur, oils and fumigants. The herbicide ranking is the one to use when the question is which watersheds received the most herbicide.",
+  "california_huc8_top10_all_pesticides": [
+    {
+      "rank": 1,
+      "name": "Upper Dry",
+      "huc": "18030009",
+      "main_county": "Fresno",
+      "pounds": 14696150.21,
+      "applications": 212712,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 4920280.2
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 2686216.02
+        },
+        {
+          "chemical": "POTASSIUM N-METHYLDITHIOCARBAMATE",
+          "lbs": 2293077.66
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030009"
+    },
+    {
+      "rank": 2,
+      "name": "Tulare Lake Bed",
+      "huc": "18030012",
+      "main_county": "Kern",
+      "pounds": 14062892.53,
+      "applications": 192122,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 3805620.33
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 3466275.3
+        },
+        {
+          "chemical": "POTASSIUM N-METHYLDITHIOCARBAMATE",
+          "lbs": 1025372.87
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030012"
+    },
+    {
+      "rank": 3,
+      "name": "Middle San Joaquin-Lower Chowchilla",
+      "huc": "18040001",
+      "main_county": "Madera",
+      "pounds": 11851750.45,
+      "applications": 179300,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 4524656.78
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 1683269.43
+        },
+        {
+          "chemical": "POTASSIUM N-METHYLDITHIOCARBAMATE",
+          "lbs": 952072.23
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040001"
+    },
+    {
+      "rank": 4,
+      "name": "Middle Kern-Upper Tehachapi-Grapevine",
+      "huc": "18030003",
+      "main_county": "Kern",
+      "pounds": 8612761.17,
+      "applications": 72916,
+      "top_chemicals": [
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 2809652.87
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 1536800.57
+        },
+        {
+          "chemical": "METAM-SODIUM",
+          "lbs": 1148510.19
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030003"
+    },
+    {
+      "rank": 5,
+      "name": "Upper Deer-Upper White",
+      "huc": "18030005",
+      "main_county": "Tulare",
+      "pounds": 8085810.64,
+      "applications": 107066,
+      "top_chemicals": [
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 2992417.88
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 2040498.01
+        },
+        {
+          "chemical": "KAOLIN",
+          "lbs": 420612.72
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030005"
+    },
+    {
+      "rank": 6,
+      "name": "Upper Kaweah",
+      "huc": "18030007",
+      "main_county": "Tulare",
+      "pounds": 5922818.86,
+      "applications": 166980,
+      "top_chemicals": [
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 3249019.97
+        },
+        {
+          "chemical": "KAOLIN",
+          "lbs": 338408.15
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 328866.51
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030007"
+    },
+    {
+      "rank": 7,
+      "name": "Salinas",
+      "huc": "18060005",
+      "main_county": "Monterey",
+      "pounds": 5533171.25,
+      "applications": 486628,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 1010834.16
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 909092.92
+        },
+        {
+          "chemical": "CHLOROPICRIN",
+          "lbs": 756027.42
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18060005"
+    },
+    {
+      "rank": 8,
+      "name": "Upper Mokelumne",
+      "huc": "18040012",
+      "main_county": "San Joaquin",
+      "pounds": 5013900.82,
+      "applications": 40676,
+      "top_chemicals": [
+        {
+          "chemical": "SULFUR",
+          "lbs": 4445631.75
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 115851.01
+        },
+        {
+          "chemical": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+          "lbs": 62707.92
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040012"
+    },
+    {
+      "rank": 9,
+      "name": "Calleguas",
+      "huc": "18070103",
+      "main_county": "Ventura",
+      "pounds": 4326743.57,
+      "applications": 72830,
+      "top_chemicals": [
+        {
+          "chemical": "CHLOROPICRIN",
+          "lbs": 1577974.46
+        },
+        {
+          "chemical": "MINERAL OIL",
+          "lbs": 829453.09
+        },
+        {
+          "chemical": "POTASSIUM N-METHYLDITHIOCARBAMATE",
+          "lbs": 721898.56
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18070103"
+    },
+    {
+      "rank": 10,
+      "name": "Sacramento-Stone Corral",
+      "huc": "18020104",
+      "main_county": "Colusa",
+      "pounds": 4236897.98,
+      "applications": 99209,
+      "top_chemicals": [
+        {
+          "chemical": "PROPANIL",
+          "lbs": 1034159.97
+        },
+        {
+          "chemical": "SULFUR",
+          "lbs": 476579.18
+        },
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 332550.65
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020104"
+    }
+  ],
+  "california_huc8_top10_herbicides": [
+    {
+      "rank": 1,
+      "name": "Tulare Lake Bed",
+      "huc": "18030012",
+      "main_county": "Kern",
+      "pounds": 2304889.79,
+      "applications": 46980,
+      "top_chemicals": [
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 847793.53
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 368353.55
+        },
+        {
+          "chemical": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+          "lbs": 353970.42
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030012"
+    },
+    {
+      "rank": 2,
+      "name": "Sacramento-Stone Corral",
+      "huc": "18020104",
+      "main_county": "Colusa",
+      "pounds": 2026356.6,
+      "applications": 27544,
+      "top_chemicals": [
+        {
+          "chemical": "PROPANIL",
+          "lbs": 1034159.97
+        },
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 332550.65
+        },
+        {
+          "chemical": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+          "lbs": 194048.28
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020104"
+    },
+    {
+      "rank": 3,
+      "name": "Middle San Joaquin-Lower Chowchilla",
+      "huc": "18040001",
+      "main_county": "Madera",
+      "pounds": 1983052.57,
+      "applications": 48981,
+      "top_chemicals": [
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 746266.33
+        },
+        {
+          "chemical": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+          "lbs": 426327.92
+        },
+        {
+          "chemical": "GLUFOSINATE-AMMONIUM",
+          "lbs": 308353.79
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040001"
+    },
+    {
+      "rank": 4,
+      "name": "Upper Dry",
+      "huc": "18030009",
+      "main_county": "Fresno",
+      "pounds": 1798103.25,
+      "applications": 47248,
+      "top_chemicals": [
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 562090.34
+        },
+        {
+          "chemical": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+          "lbs": 497436.93
+        },
+        {
+          "chemical": "GLUFOSINATE-AMMONIUM",
+          "lbs": 268268.58
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030009"
+    },
+    {
+      "rank": 5,
+      "name": "Salton Sea",
+      "huc": "18100204",
+      "main_county": "Imperial",
+      "pounds": 901832.65,
+      "applications": 14426,
+      "top_chemicals": [
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 329423.17
+        },
+        {
+          "chemical": "BENSULIDE",
+          "lbs": 108145.76
+        },
+        {
+          "chemical": "TRIFLURALIN",
+          "lbs": 102024.24
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18100204"
+    },
+    {
+      "rank": 6,
+      "name": "Butte Creek",
+      "huc": "18020158",
+      "main_county": "Butte",
+      "pounds": 861028.68,
+      "applications": 9485,
+      "top_chemicals": [
+        {
+          "chemical": "PROPANIL",
+          "lbs": 553061.39
+        },
+        {
+          "chemical": "THIOBENCARB",
+          "lbs": 83939.16
+        },
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 63480.3
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020158"
+    },
+    {
+      "rank": 7,
+      "name": "Upper Deer-Upper White",
+      "huc": "18030005",
+      "main_county": "Tulare",
+      "pounds": 771968.22,
+      "applications": 24092,
+      "top_chemicals": [
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 233294.14
+        },
+        {
+          "chemical": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+          "lbs": 187334.03
+        },
+        {
+          "chemical": "GLUFOSINATE-AMMONIUM",
+          "lbs": 143194.73
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030005"
+    },
+    {
+      "rank": 8,
+      "name": "Middle Kern-Upper Tehachapi-Grapevine",
+      "huc": "18030003",
+      "main_county": "Kern",
+      "pounds": 746165.36,
+      "applications": 14929,
+      "top_chemicals": [
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 239685.65
+        },
+        {
+          "chemical": "PENDIMETHALIN",
+          "lbs": 135800.63
+        },
+        {
+          "chemical": "OXYFLUORFEN",
+          "lbs": 111973.32
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18030003"
+    },
+    {
+      "rank": 9,
+      "name": "Lower San Joaquin River",
+      "huc": "18040002",
+      "main_county": "Stanislaus",
+      "pounds": 694938.42,
+      "applications": 23896,
+      "top_chemicals": [
+        {
+          "chemical": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+          "lbs": 242762.89
+        },
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 173301.02
+        },
+        {
+          "chemical": "GLUFOSINATE-AMMONIUM",
+          "lbs": 114257.75
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18040002"
+    },
+    {
+      "rank": 10,
+      "name": "Lower Sacramento",
+      "huc": "18020163",
+      "main_county": "Yolo",
+      "pounds": 673426.85,
+      "applications": 16112,
+      "top_chemicals": [
+        {
+          "chemical": "GLYPHOSATE, POTASSIUM SALT",
+          "lbs": 226763.66
+        },
+        {
+          "chemical": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+          "lbs": 126732.71
+        },
+        {
+          "chemical": "GLUFOSINATE-AMMONIUM",
+          "lbs": 60314.04
+        }
+      ],
+      "deep_link": "/?tab=map&layer=watersheds&scale=huc8&huc=18020163"
+    }
+  ],
+  "statewide_check": {
+    "cdpr_published_2024_applied_ai_lbs": 179096065,
+    "cdpr_source": "https://www.cdpr.ca.gov/wp-content/uploads/2026/10/2024_pur_annual_report.pdf",
+    "this_build_statewide_ai_lbs": 157318420.51,
+    "this_build_statewide_herbicide_lbs": 22995147.66,
+    "placed_ai_lbs": 141692158.58,
+    "placed_herbicide_lbs": 20210799.7,
+    "unplaced_ai_lbs": 15626261.93,
+    "applications": 4039148,
+    "note": "CDPR's 2024 annual report says statewide use was 179,096,065 pounds and that 12 percent of pounds applied were adjuvants. This build's 157,318,421 pounds of non-adjuvant active ingredient plus 28,864,410 pounds of adjuvant product is 186,182,830 pounds, about 4 percent above the published statewide total. The gap is consistent with adjuvant product weight not being the same measure as CDPR's adjuvant active-ingredient pounds. Watershed rankings use only records that could be placed on a survey section.",
+    "adjuvant_product_lbs": 28864409.54
+  },
+  "coverage_warning": "Coverage differs a lot between states. These California rankings are not a national census."
+}

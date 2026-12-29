@@ -31,6 +31,9 @@
 <script src="js/caltrans-work-orders.js"></script>
 <script src="js/water-tests.js"></script>
 <script src="js/home-inset.js"></script>
+<script src="js/watersheds.js"></script>
+<script src="js/timber-trends.js"></script>
+<script src="js/drinking-water-sources.js"></script>
 <style>html,body{height:100%;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
 #nav{position:fixed;top:0;left:0;right:0;height:46px;background:#2E5E3A;z-index:2000;display:flex;align-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 #nav button{flex:1;height:46px;border:0;background:transparent;color:#cfe3d2;font:bold 10px Arial;padding:0 1px;line-height:1.1}
@@ -551,7 +554,8 @@ var DEEPLINK=(function(){
     if({home:1,map:1,data:1,sci:1,raw:1,ledger:1}[tab])out.tab=tab;
     if(g('donate')==='1'||(g('tab')||'').toLowerCase()==='donate')out.donate=true;
     if((g('embed')||'')==='1'){out.embed=true;out.donate=false;document.documentElement.classList.add('embed');}  /* embeds: no donate or sign-up prompt */
-    var layer=(g('layer')||'').toLowerCase(); if(layer==='water-tests'||layer==='planned-use'||layer==='caltrans'){out.layer=layer; if(!out.tab) out.tab='map'; if(!out.county&&!out.region){SCOPE.county=null;SCOPE.region=null;}}
+    var layer=(g('layer')||'').toLowerCase(); if(layer==='water-tests'||layer==='planned-use'||layer==='caltrans'||layer==='watersheds'||layer==='drinking-water'){out.layer=layer; if(!out.tab) out.tab='map'; if(!out.county&&!out.region){SCOPE.county=null;SCOPE.region=null;}}
+    if((g('view')||'').toLowerCase()==='timber'){out.viewTimber=true; if(!out.tab) out.tab='data';}
     var ll=(g('ll')||'').split(','), z=parseInt(g('z'),10);
     if(ll.length===2&&isFinite(+ll[0])&&isFinite(+ll[1])){out.view={lat:+ll[0],lng:+ll[1],z:(z>=3&&z<=17)?z:10};}
     var meth=(g('method')||'').toLowerCase();
@@ -1472,6 +1476,8 @@ function buildMap(){
     });
   }, true);
   waterTestsG._keep=true;
+  if(window.Watersheds) Watersheds.register(map, overlays, reg);
+  if(window.DrinkingWaterSources) DrinkingWaterSources.register(map, reg);
   /* Wastewater permits (Central Valley Water Board, Region 5 PRA #633 FTP production, Oct 2026): the two
      permitted small wastewater plants whose monitoring files the Board produced. Located at the PLSS section(s)
      named in each Board Notice of Applicability (BLM CadNSDI centroids), so approximate to ~half a mile.
@@ -2057,7 +2063,7 @@ function fitCaltransPreview(){
 }
 function fitScope(){
   if(!map) return;
-  if(!_waterTestsFramed&&DEEPLINK&&DEEPLINK.layer==='water-tests'&&!DEEPLINK.view&&!DEEPLINK.county&&!DEEPLINK.region){_waterTestsFramed=true; fitWaterTests(); return;}
+  if(!_waterTestsFramed&&DEEPLINK&&(DEEPLINK.layer==='water-tests'||DEEPLINK.layer==='drinking-water')&&!DEEPLINK.view&&!DEEPLINK.county&&!DEEPLINK.region){_waterTestsFramed=true; if(DEEPLINK.layer==='drinking-water'&&window.DrinkingWaterSources){map.fitBounds(DrinkingWaterSources.californiaBounds(),{padding:[28,28],maxZoom:7,animate:false});} else {fitWaterTests();} return;}
   if(!_plannedUseFramed&&DEEPLINK&&DEEPLINK.layer==='planned-use'&&!DEEPLINK.view&&!DEEPLINK.county&&!DEEPLINK.region){_plannedUseFramed=true; fitPlannedUse(); return;}
   if(!_caltransFramed&&DEEPLINK&&DEEPLINK.layer==='caltrans'&&!DEEPLINK.view&&!DEEPLINK.county&&!DEEPLINK.region){_caltransFramed=true; fitCaltransPreview(); return;}
   if(DEEPLINK&&DEEPLINK.view){var _v=DEEPLINK.view; DEEPLINK.view=null; _progView=true; setTimeout(function(){_progView=false;},400); map.setView([_v.lat,_v.lng],_v.z,{animate:false}); return;}
@@ -2132,6 +2138,8 @@ function renderData(){
     _dataInit=true;
     if(!document.getElementById('scopeRegion')||!document.getElementById('scopeRegion').options.length) populateScopeBar();
     wrap.innerHTML=renderDataHtml();
+    if(window.Watersheds) Watersheds.mountData(wrap);
+    if(window.TimberTrends) TimberTrends.mount(wrap);
     collapsifyCards(wrap);
   }).catch(function(){wrap.innerHTML='<p style="color:#a00;padding:24px 0">Data unavailable. Try reloading.</p>';});
 }
@@ -2235,7 +2243,7 @@ function show(v){ if(v==='work')v='map';  /* Working Forests tab hidden for now 
 initPlaceSearch();
 buildMap();
 /* Tab renderers live in later <script> blocks, so apply a linked tab only once the whole page has parsed. */
-(function(){ function applyDeepTab(){ if(DEEPLINK&&DEEPLINK.tab&&DEEPLINK.tab!=='map'){try{show(DEEPLINK.tab);}catch(e){}} else if(DEEPLINK&&(DEEPLINK.layer==='water-tests'||DEEPLINK.layer==='planned-use'||DEEPLINK.layer==='caltrans')){try{show('map');}catch(e){}} else if(window._curTab==='home'&&window.initHome){initHome();} }
+(function(){ function applyDeepTab(){ if(DEEPLINK&&DEEPLINK.tab&&DEEPLINK.tab!=='map'){try{show(DEEPLINK.tab);}catch(e){}} else if(DEEPLINK&&(DEEPLINK.layer==='water-tests'||DEEPLINK.layer==='planned-use'||DEEPLINK.layer==='caltrans'||DEEPLINK.layer==='watersheds'||DEEPLINK.layer==='drinking-water')){try{show('map');}catch(e){}} else if(window._curTab==='home'&&window.initHome){initHome();} }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',applyDeepTab); else applyDeepTab(); })();
 if(typeof openSciHash==='function'){ window.addEventListener('hashchange', function(){ if(window._curTab==='sci') openSciHash(); }); }
 if(DEEPLINK&&DEEPLINK.donate){setTimeout(function(){try{window.openDonate&&window.openDonate();}catch(e){}},600);}

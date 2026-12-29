@@ -1,0 +1,16 @@
+{
+  "intake_locations_public": false,
+  "tnc_2012": "Not included. The ArcGIS item is public, but its license field is empty, so redistribution terms are not clear.",
+  "layers": {
+    "ca_service_areas": "SWRCB SABL joined to Drinking Water Watch primary source type",
+    "other_states": "EPA public water system service areas joined to ECHO SDWA primary source",
+    "f2f": "USDA Forest Service Forests to Faucets 2.0 IMP_R"
+  },
+  "omitted_fields": [
+    "contact names",
+    "phones",
+    "emails",
+    "intake coordinates",
+    "private intakes"
+  ]
+}
