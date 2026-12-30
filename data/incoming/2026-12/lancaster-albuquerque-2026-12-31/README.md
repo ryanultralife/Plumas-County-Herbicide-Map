@@ -2,7 +2,7 @@
 
 Prepared for the December 31, 2026 batch. Nothing has been loaded. The SQL files are not test-run.
 
-Starting totals after the December 30 load, before this batch: New Mexico 3,596 rows and 3,536 mapped; Pennsylvania 9,945 rows and 9,819 mapped.
+Starting totals after the December 30 load, before this batch: New Mexico 3,596 rows and 3,535 mapped; Pennsylvania 9,945 rows and 9,819 mapped.
 
 ## Lancaster County park and facility spray records
 
@@ -80,7 +80,7 @@ The repeated April 2024 amount and mix-rate mistake was reading .075 as .025 and
 
 | State | Rows before | Mapped before | Rows added | Mapped added | Rows after | Mapped after |
 |---|---:|---:|---:|---:|---:|---:|
-| NM | 3,596 | 3,536 | 246 | 183 | 3,842 | 3,719 |
+| NM | 3,596 | 3,535 | 246 | 183 | 3,842 | 3,718 |
 | PA | 9,945 | 9,819 | 75 | 32 | 10,020 | 9,851 |
 
 ## Repeats

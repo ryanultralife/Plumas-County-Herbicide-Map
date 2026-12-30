@@ -2,7 +2,7 @@
 
 Included in ../records-releases-state-pages-2026-12-31/state_page_registration.sql. Register only after the load files have been run. Counts are loaded rows, not CSV rows. Held Albuquerque forms are not loaded and are not registered.
 
-Starting totals after the December 30 load: New Mexico 3,596 rows and 3,536 mapped; Pennsylvania 9,945 rows and 9,819 mapped.
+Starting totals after the December 30 load: New Mexico 3,596 rows and 3,535 mapped; Pennsylvania 9,945 rows and 9,819 mapped.
 
 | source_key | state | rows | mapped | fingerprint (md5) |
 |---|---|---:|---:|---|
@@ -14,7 +14,7 @@ Starting totals after the December 30 load: New Mexico 3,596 rows and 3,536 mapp
 
 | State | Rows before | Mapped before | Rows added | Mapped added | Rows after | Mapped after |
 |---|---:|---:|---:|---:|---:|---:|
-| NM | 3,596 | 3,536 | 246 | 183 | 3,842 | 3,719 |
+| NM | 3,596 | 3,535 | 246 | 183 | 3,842 | 3,718 |
 | PA | 9,945 | 9,819 | 75 | 32 | 10,020 | 9,851 |
 
 The static states/new-mexico/index.html and states/pennsylvania/index.html files on this branch still show the counts from before the December 30 load. After this registration is live, update the static pages from the rebuilt interactive page documents and check them against the totals above.

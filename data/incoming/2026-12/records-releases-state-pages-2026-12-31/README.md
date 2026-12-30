@@ -62,7 +62,7 @@ Expected interactive state page totals, starting from the totals after the Decem
 
 | State | Rows before | Mapped before | Rows added | Mapped added | Rows after | Mapped after |
 |---|---:|---:|---:|---:|---:|---:|
-| NM | 3,596 | 3,536 | 246 | 183 | 3,842 | 3,719 |
+| NM | 3,596 | 3,535 | 246 | 183 | 3,842 | 3,718 |
 | PA | 9,945 | 9,819 | 75 | 32 | 10,020 | 9,851 |
 
 Not loaded. Not registered. These files have not been run.

@@ -621,7 +621,7 @@ BEGIN
  END LOOP;
 
  -- Expected state totals after the December 30, 2026 load and these releases.
- FOR w IN SELECT * FROM (VALUES ('NM',3842,3719),('PA',10020,9851)) AS totals(st,rows,mapped) LOOP
+ FOR w IN SELECT * FROM (VALUES ('NM',3842,3718),('PA',10020,9851)) AS totals(st,rows,mapped) LOOP
    IF NOT EXISTS (
      SELECT 1 FROM (
        SELECT p.state,

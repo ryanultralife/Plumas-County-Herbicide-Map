@@ -10,7 +10,7 @@ Do not add these entries to data/ingest_log.json until the data are loaded and t
 
 staging_source_id: look up by source_key after loading; fill in only then.
 
-Expected interactive state page totals after loading and registering these five sources: New Mexico 3,842 rows and 3,719 mapped; Pennsylvania 10,020 rows and 9,851 mapped.
+Expected interactive state page totals after loading and registering these five sources: New Mexico 3,842 rows and 3,718 mapped; Pennsylvania 10,020 rows and 9,851 mapped.
 
 | source_key | state | rows | mapped | fingerprint (md5) |
 |---|---|---:|---:|---|
