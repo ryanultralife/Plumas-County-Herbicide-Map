@@ -132,3 +132,16 @@ Great Smoky Mountains National Park historic hemlock treatment locations. Datase
    - `OBJECTID` 47527, `GlobalID` 380f36a2-0da0-436f-8ad8-7a6a28ecb08e, year 2017, latitude 36.052013, longitude -82.725402
    - `OBJECTID` 47528, `GlobalID` b2403af5-71de-42c4-99f6-e152f1a4d10c, year 2017, latitude 36.053941, longitude -82.723015
    - `OBJECTID` 47529, `GlobalID` 0fc95049-c237-454e-aa40-c02ba8f815b3, year 2017, latitude 36.054442, longitude -82.722333
+
+## County corrections, December 29 evening
+
+Cass County Vector Control explained the section codes and two records.
+
+- Sections 87-98 are a new 2026 site structure, not PLSS sections. Those rows stay unmapped. The county pointed to https://services3.arcgis.com/FfaYFAGw35NpRJTp/arcgis/rest/services/AtvSectionsBeta/FeatureServer.
+- Section 99 covers sites that span multiple sections, such as an interstate ditch. Those sites were later changed to the 87-98 codes. Section 99 rows stay unmapped.
+- Section 80 is an error. Those rows stay unmapped.
+- Sections 48 and 49 are still under investigation. Those rows stay unmapped.
+- Record 41265 is 366 bricks applied over 1.66 acres, at 220 bricks per acre. Acres are now 1.66. The recorded value 366 is kept as the briquet count.
+- Record 199798 should have section code 18, not 48. It is placed at the centre of section 13948-18, the same approximate point used for the other rows in that section. That section straddles the Red River, and the side is not confirmed.
+
+The staged CSV SHA-256 is `b972ec70a5852008d70940ac042b57d1e388eaadc5aaf760d616919e9aa3bb3a`. The source metadata hash remains the raw workbook hash.
