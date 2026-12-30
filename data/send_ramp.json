@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-29",
-  "ceiling": 443,
-  "target": 443,
-  "emails_sent": 130,
-  "new_emails_sent": 130,
-  "replies_sent": 106,
-  "replies_carried_over": null,
-  "total_sent_today": 236,
-  "rolling_24h_sent": 436,
-  "portals_filed": 43,
-  "partner_emails": 24,
+  "date": "2026-12-30",
+  "ceiling": 437,
+  "target": 437,
+  "emails_sent": 27,
+  "new_emails_sent": 27,
+  "replies_sent": 29,
+  "replies_carried_over": 0,
+  "total_sent_today": 56,
+  "rolling_24h_sent": 432,
+  "portals_filed": 0,
+  "partner_emails": 0,
   "bounced_emails": 0,
   "limit_hit": false,
   "limit_message": "",
-  "records_emails": 106,
-  "note": "Counts for 2026-12-29 Pacific Time through the 3:49 PM PT send-only run. Day ceiling 443, chosen for the about-450 combined new-plus-replies volume and saved on this run because no ceiling was recorded earlier today. Gmail Sent today PT is 236. Rolling 24 hours in Sent is 436, including 200 messages from the evening of Dec 28, so headroom to the ceiling is 7 until those age out. This run sent 20 emails: 14 new records requests (Travis County TNR, USGS PNSP, and the 12 afternoon-2 drafts, including Benton County) and 6 in-thread newer-use additions (TCEQ, LCRA, Williamson County, Arizona Department of Agriculture, New Hampshire DAMF, Massachusetts MDAR). new_emails_sent 130 is the prior 115 plus 1 later partner invitation seen at 3:02 PM PT plus these 14. replies_sent 106 is the prior 97 plus 3 later replies seen before this run plus these 6. partner_emails stays 24 from the prior record; the 3:02 PM PT partner invitation is included in new_emails_sent but partner labeling was not recounted after the Gmail search limit. replies_carried_over was not recounted. No portals filed on this send-only run. No Gmail sending limit. Priority-use portal texts for EPA FOIA and Connecticut DEEP were not filed on this send-only run. The two remaining cleanup drafts, Concord NH and Sonoma Water, were left unsent because earlier notes held them.",
+  "records_emails": 27,
+  "note": "Counts for 2026-12-30 Pacific Time through the 8:46 AM PT send-only run. Day ceiling 437. The 7:53 AM PT run had recorded 20 new emails and 16 replies. The morning inbox sweep then sent 13 replies around 8:30 AM PT, including two partner replies to Greater Edwards Aquifer Alliance. This run sent 7 new California city records requests: West Hollywood, Manhattan Beach, San Dimas, Bell, Beverly Hills, Desert Hot Springs and San Pablo. No replies sent this run. Concord NH and Sonoma Water drafts stayed held. Today's total is 56: 27 new emails and 29 replies. Rolling 24 hours was 425 before this run and 432 after these 7 sends, against the ceiling of 437. No portals filed on this send-only run. Partner emails today: 0. No Gmail sending limit. No bounces observed.",
   "history": [
     {
       "date": "2026-12-28",
@@ -24,13 +24,14 @@
     {
       "date": "2026-12-29",
       "ceiling": 443,
-      "new_emails_sent": 130,
-      "replies_sent": 106,
-      "total_sent_today": 236,
-      "rolling_24h_sent": 436,
+      "new_emails_sent": 276,
+      "replies_sent": 120,
+      "total_sent_today": 396,
+      "rolling_24h_sent": 396,
       "portals_filed": 43,
       "partner_emails": 24,
-      "limit_hit": false
+      "limit_hit": false,
+      "replies_carried_over": 15
     }
   ]
 }

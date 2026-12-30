@@ -83,7 +83,7 @@
       el.setAttribute('role', 'dialog');
       el.setAttribute('aria-modal', 'true');
       el.setAttribute('aria-labelledby', 'sprayStatesTitle');
-      el.innerHTML = '<div id="sprayStatesPanel"><button type="button" id="sprayStatesClose" aria-label="Close state list">&times;</button><h2 id="sprayStatesTitle">Choose a state</h2><p class="ss-lead">California is the live interactive map. Every other state has its own public-records spray map. Your choice is remembered so the site does not bounce you back.</p><input id="sprayStatesSearch" type="search" placeholder="Search states, e.g. Texas or TX" aria-label="Search states" autocomplete="off"><div id="sprayStatesGrid"></div><p id="sprayStatesEmpty">No state matches that search.</p></div>';
+      el.innerHTML = '<div id="sprayStatesPanel"><button type="button" id="sprayStatesClose" aria-label="Close state list">&times;</button><h2 id="sprayStatesTitle">Choose a state</h2><p class="ss-lead">Every state opens its own live map, built from public records. Your choice is remembered so the site does not bounce you back.</p><input id="sprayStatesSearch" type="search" placeholder="Search states, e.g. Texas or TX" aria-label="Search states" autocomplete="off"><div id="sprayStatesGrid"></div><p id="sprayStatesEmpty">No state matches that search.</p></div>';
       document.body.appendChild(el);
       el.addEventListener('click', function (ev) { if (ev.target === el) close(); });
       el.querySelector('#sprayStatesClose').addEventListener('click', close);
@@ -248,6 +248,9 @@
       location.replace(States.hrefFor(region));
     }).catch(function () {});
   }
+
+  /* For pages that add their own buttons after load (js/state-app.js). */
+  window.SprayStateSwitcher = { refresh: function () { ensureCss(); wireButtons(); paintButtons(); wireCaliforniaLinks(); } };
 
   function boot() {
     if (document.documentElement.classList.contains('embed')) return;

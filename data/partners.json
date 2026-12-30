@@ -68,5 +68,19 @@
     "map_url": "https://www.spraymapca.org/?tab=map&layer=watersheds&scale=huc8&huc=18010209",
     "listed": true,
     "consent_note": "Asked to be listed as a partner, 2026-12-29 (email)."
+  },
+  {
+    "slug": "no-poison-california",
+    "name": "No Poison California",
+    "url": "https://nopoisonca.org/",
+    "logo": "images/partners/no-poison-california.png",
+    "logo_dark": "images/partners/no-poison-california-on-dark.png",
+    "thumbnail": "images/partners/no-poison-california.png",
+    "thumbnail_dark": "images/partners/no-poison-california-on-dark.png",
+    "area": "California",
+    "blurb": "A statewide effort uniting residents, scientists and land stewards to stop toxic herbicide spraying on public land and restore environmental protections.",
+    "map_url": "https://www.spraymapca.org/",
+    "listed": true,
+    "consent_note": "Agreed to be listed as a partner, 2026-12-29 (email)."
   }
 ]
