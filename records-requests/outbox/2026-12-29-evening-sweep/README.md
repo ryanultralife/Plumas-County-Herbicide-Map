@@ -25,6 +25,17 @@ Prepared, not sent and not posted. Nothing in this folder has been sent or submi
 | 15-ca-madera-ag-pesticide-use-roster-thank-you.txt | ca-madera-ag-pesticide-use-roster | Unsent Gmail draft r4210759630977449456 |
 | 16-krcd-herbicide-second-followup-portal.txt | krcd-herbicide | Contact-form text, not submitted |
 
+## Questions included in thank-yous
+
+Two thank-you drafts now also ask questions about the released records, so each agency receives one email.
+
+| File | Agency | Questions | Source |
+|---|---|---|---|
+| 13-ms-forestry-commission-herbicide-thank-you.txt | Mississippi Forestry Commission | 2 | #468 |
+| 15-ca-madera-ag-pesticide-use-roster-thank-you.txt | Madera County Agricultural Commissioner | 3 | #461 |
+
+None of these questions had been asked in sent email or appeared in another unsent draft. No open questions for the other 13 agencies were found in merged data pull requests or the files they added; those 13 thank-yous are unchanged.
+
 ## Thank-yous skipped
 
 - Already sent a thank-you or a later reply about the same release, or already prepared, as recorded at the midday sweep: San Benito County, Santa Cruz County, City of Santa Rosa, City of Arcata, Solano County Public Works, Imperial Irrigation District, City of Ukiah, Oregon Department of Agriculture, Brown County, Hancock County, Calumet County, Jasper County, City of Rutland, Forest Preserve District of Will County, Nevada County Agricultural Commissioner, Metrolink, and Conejo Recreation and Park District.
