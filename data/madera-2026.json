@@ -7,14 +7,14 @@
   "status": "Not yet shown on the map",
   "unit": "pounds of active ingredient",
   "totals": {
-    "rows": 97683,
-    "lbs_ai": 6398703.25,
+    "rows": 89599,
+    "lbs_ai": 6181058.77,
     "date_start": "2026-01-01",
     "date_end": "2026-12-10",
-    "rows_with_amount": 73188,
-    "rows_without_amount": 24495,
+    "rows_with_amount": 65298,
+    "rows_without_amount": 24301,
     "rows_without_amount_by_reason": {
-      "adjuvant_no_active_ingredient": 24493,
+      "adjuvant_no_active_ingredient": 24299,
       "no_conversion_available": 0,
       "withheld_implausible_quantity": 2
     }
@@ -23,130 +23,130 @@
     {
       "month": "2026-01",
       "label": "January",
-      "rows": 6469,
-      "lbs_ai": 737358.27,
-      "rows_without_amount": 1363
+      "rows": 5885,
+      "lbs_ai": 730071.53,
+      "rows_without_amount": 1348
     },
     {
       "month": "2026-02",
       "label": "February",
-      "rows": 8483,
-      "lbs_ai": 498042.54,
-      "rows_without_amount": 2687
+      "rows": 7863,
+      "lbs_ai": 485529.39,
+      "rows_without_amount": 2665
     },
     {
       "month": "2026-03",
       "label": "March",
-      "rows": 10847,
-      "lbs_ai": 445600.44,
-      "rows_without_amount": 3014
+      "rows": 10072,
+      "lbs_ai": 417408.26,
+      "rows_without_amount": 2992
     },
     {
       "month": "2026-04",
       "label": "April",
-      "rows": 14521,
-      "lbs_ai": 986276.19,
-      "rows_without_amount": 3286
+      "rows": 13708,
+      "lbs_ai": 950852.55,
+      "rows_without_amount": 3269
     },
     {
       "month": "2026-05",
       "label": "May",
-      "rows": 11558,
-      "lbs_ai": 1171393.86,
-      "rows_without_amount": 2757
+      "rows": 10768,
+      "lbs_ai": 1149516.43,
+      "rows_without_amount": 2738
     },
     {
       "month": "2026-06",
       "label": "June",
-      "rows": 13877,
-      "lbs_ai": 1165730.69,
-      "rows_without_amount": 3104
+      "rows": 12988,
+      "lbs_ai": 1135577.83,
+      "rows_without_amount": 3078
     },
     {
       "month": "2026-07",
       "label": "July",
-      "rows": 15131,
-      "lbs_ai": 795329.69,
-      "rows_without_amount": 3824
+      "rows": 14292,
+      "lbs_ai": 762862.44,
+      "rows_without_amount": 3806
     },
     {
       "month": "2026-08",
       "label": "August",
-      "rows": 6515,
-      "lbs_ai": 314736.88,
-      "rows_without_amount": 1876
+      "rows": 5674,
+      "lbs_ai": 291866.78,
+      "rows_without_amount": 1858
     },
     {
       "month": "2026-09",
       "label": "September",
-      "rows": 2661,
-      "lbs_ai": 69041.51,
-      "rows_without_amount": 633
+      "rows": 1881,
+      "lbs_ai": 53480.2,
+      "rows_without_amount": 614
     },
     {
       "month": "2026-10",
       "label": "October",
-      "rows": 3798,
-      "lbs_ai": 103036.67,
-      "rows_without_amount": 948
+      "rows": 3071,
+      "lbs_ai": 93942.39,
+      "rows_without_amount": 938
     },
     {
       "month": "2026-11",
       "label": "November",
-      "rows": 3469,
-      "lbs_ai": 93793.76,
-      "rows_without_amount": 872
+      "rows": 3051,
+      "lbs_ai": 91588.83,
+      "rows_without_amount": 864
     },
     {
       "month": "2026-12",
       "label": "December",
-      "rows": 354,
-      "lbs_ai": 18362.75,
+      "rows": 346,
+      "lbs_ai": 18362.14,
       "rows_without_amount": 131
     }
   ],
   "top_ingredients": [
     {
       "name": "Sulfur",
-      "lbs_ai": 2442024.36,
-      "share_pct": 38.2,
-      "rows": 4551
+      "lbs_ai": 2422391.11,
+      "share_pct": 39.2,
+      "rows": 4546
     },
     {
       "name": "Mineral oil",
-      "lbs_ai": 1690174.65,
-      "share_pct": 26.4,
-      "rows": 2117
+      "lbs_ai": 1684711.03,
+      "share_pct": 27.3,
+      "rows": 2095
     },
     {
       "name": "Glyphosate, potassium salt",
-      "lbs_ai": 440377.65,
-      "share_pct": 6.9,
-      "rows": 4508
+      "lbs_ai": 433992.58,
+      "share_pct": 7.0,
+      "rows": 4478
     },
     {
       "name": "Glyphosate, isopropylamine salt",
-      "lbs_ai": 275171.51,
-      "share_pct": 4.3,
-      "rows": 2952
+      "lbs_ai": 245347.26,
+      "share_pct": 4.0,
+      "rows": 2801
     },
     {
       "name": "Glufosinate-ammonium",
-      "lbs_ai": 241417.23,
+      "lbs_ai": 235783.97,
       "share_pct": 3.8,
-      "rows": 5535
+      "rows": 5401
     },
     {
       "name": "Potassium N-methyldithiocarbamate",
       "lbs_ai": 190463.71,
-      "share_pct": 3.0,
+      "share_pct": 3.1,
       "rows": 30
     },
     {
       "name": "Pendimethalin",
-      "lbs_ai": 90821.86,
-      "share_pct": 1.4,
-      "rows": 801
+      "lbs_ai": 90237.44,
+      "share_pct": 1.5,
+      "rows": 791
     },
     {
       "name": "1,3-Dichloropropene",
@@ -157,101 +157,95 @@
     {
       "name": "Methoxyfenozide",
       "lbs_ai": 66963.76,
-      "share_pct": 1.0,
+      "share_pct": 1.1,
       "rows": 2775
     },
     {
-      "name": "Methyl bromide",
-      "lbs_ai": 58164.26,
-      "share_pct": 0.9,
-      "rows": 27
-    },
-    {
       "name": "Copper hydroxide",
-      "lbs_ai": 51888.02,
+      "lbs_ai": 51848.98,
       "share_pct": 0.8,
-      "rows": 772
+      "rows": 759
     },
     {
       "name": "Kaolin",
       "lbs_ai": 47985.93,
-      "share_pct": 0.7,
+      "share_pct": 0.8,
       "rows": 42
     },
     {
-      "name": "Copper sulfate (pentahydrate)",
-      "lbs_ai": 40483.7,
-      "share_pct": 0.6,
-      "rows": 86
-    },
-    {
-      "name": "Sodium hypochlorite",
-      "lbs_ai": 37629.9,
-      "share_pct": 0.6,
-      "rows": 11
-    },
-    {
       "name": "Oxyfluorfen",
-      "lbs_ai": 36687.29,
+      "lbs_ai": 36542.65,
       "share_pct": 0.6,
-      "rows": 2903
+      "rows": 2889
+    },
+    {
+      "name": "Potassium phosphite",
+      "lbs_ai": 35711.95,
+      "share_pct": 0.6,
+      "rows": 238
+    },
+    {
+      "name": "Bifenthrin",
+      "lbs_ai": 33558.07,
+      "share_pct": 0.5,
+      "rows": 2694
+    },
+    {
+      "name": "Chlorothalonil",
+      "lbs_ai": 27126.95,
+      "share_pct": 0.4,
+      "rows": 143
     },
     {
       "name": "Other ingredients",
       "other": true,
-      "ingredient_count": 300,
-      "lbs_ai": 607552.97,
-      "share_pct": 9.5
+      "ingredient_count": 206,
+      "lbs_ai": 497496.93,
+      "share_pct": 8.0
     }
   ],
   "top_crops": [
     {
       "name": "Almonds",
-      "lbs_ai": 2489888.26,
-      "share_pct": 38.9,
-      "rows": 50502
+      "lbs_ai": 2462339.27,
+      "share_pct": 39.8,
+      "rows": 50455
     },
     {
       "name": "Wine grapes",
-      "lbs_ai": 1408680.03,
-      "share_pct": 22.0,
-      "rows": 6989
+      "lbs_ai": 1388852.43,
+      "share_pct": 22.5,
+      "rows": 6987
     },
     {
       "name": "Grapes (other or unspecified)",
-      "lbs_ai": 1047893.34,
-      "share_pct": 16.4,
-      "rows": 7689
+      "lbs_ai": 1040649.31,
+      "share_pct": 16.8,
+      "rows": 7656
     },
     {
       "name": "Pistachios",
-      "lbs_ai": 591340.46,
-      "share_pct": 9.2,
-      "rows": 14118
+      "lbs_ai": 584392.74,
+      "share_pct": 9.5,
+      "rows": 14077
     },
     {
       "name": "Processing tomatoes",
       "lbs_ai": 323701.3,
-      "share_pct": 5.1,
+      "share_pct": 5.2,
       "rows": 1266
     },
     {
       "name": "Tangerines",
       "lbs_ai": 97957.01,
-      "share_pct": 1.5,
+      "share_pct": 1.6,
       "rows": 1273
     },
     {
       "name": "Oranges",
       "lbs_ai": 66476.63,
-      "share_pct": 1.0,
+      "share_pct": 1.1,
       "rows": 1587
-    },
-    {
-      "name": "Roadsides and other rights-of-way",
-      "lbs_ai": 59942.52,
-      "share_pct": 0.9,
-      "rows": 710
     },
     {
       "name": "Forage corn",
@@ -260,15 +254,9 @@
       "rows": 1500
     },
     {
-      "name": "Water areas",
-      "lbs_ai": 33278.94,
-      "share_pct": 0.5,
-      "rows": 81
-    },
-    {
       "name": "Peaches",
       "lbs_ai": 28464.78,
-      "share_pct": 0.4,
+      "share_pct": 0.5,
       "rows": 353
     },
     {
@@ -279,15 +267,9 @@
     },
     {
       "name": "Figs",
-      "lbs_ai": 10007.66,
+      "lbs_ai": 9856.66,
       "share_pct": 0.2,
-      "rows": 680
-    },
-    {
-      "name": "Buildings and structures",
-      "lbs_ai": 8892.53,
-      "share_pct": 0.1,
-      "rows": 6324
+      "rows": 677
     },
     {
       "name": "Cherries",
@@ -296,12 +278,30 @@
       "rows": 753
     },
     {
+      "name": "Roadsides and other rights-of-way",
+      "lbs_ai": 7328.53,
+      "share_pct": 0.1,
+      "rows": 248
+    },
+    {
+      "name": "Alfalfa",
+      "lbs_ai": 7189.55,
+      "share_pct": 0.1,
+      "rows": 538
+    },
+    {
+      "name": "Tangelos",
+      "lbs_ai": 5291.06,
+      "share_pct": 0.1,
+      "rows": 239
+    },
+    {
       "name": "Other crops and sites",
       "other": true,
-      "site_count": 45,
-      "lbs_ai": 164270.49,
-      "share_pct": 2.6,
-      "rows": 3304
+      "site_count": 34,
+      "lbs_ai": 90650.2,
+      "share_pct": 1.5,
+      "rows": 1436
     }
   ],
   "method": {
@@ -318,10 +318,10 @@
     "These pounds use a corrected method that counts every active ingredient in a product, so they are not directly comparable with the earlier years shown on the map."
   ],
   "not_fully_accepted": {
-    "note": "Rows whose report status is not accepted, kept in the county release where no accepted report covers the same operator and period. These rows are not included in the totals above.",
+    "note": "Individually reported uses (permit use reports) whose report status is OK/SUB or OK/DPR, kept in the county release where no accepted report covers the same operator and period. The county release notes describe OK/SUB as submitted but not yet accepted. They do not say what OK/DPR means beyond its not being accepted. These rows are not included in the totals above. Monthly summary rows with these statuses are listed under monthly_summaries.",
     "OK/SUB": {
-      "rows": 2182,
-      "lbs_ai": 158343.4,
+      "rows": 2144,
+      "lbs_ai": 158317.4,
       "rows_without_amount": 650,
       "rows_without_amount_by_reason": {
         "adjuvant_no_active_ingredient": 650,
@@ -331,7 +331,7 @@
       "date_start": "2026-01-15",
       "date_end": "2026-12-28",
       "mapped_rows": 2144,
-      "unmapped_rows": 38
+      "unmapped_rows": 0
     },
     "OK/DPR": {
       "rows": 136,
@@ -348,8 +348,8 @@
       "unmapped_rows": 0
     },
     "combined": {
-      "rows": 2318,
-      "lbs_ai": 160552.92,
+      "rows": 2280,
+      "lbs_ai": 160526.92,
       "rows_without_amount": 688,
       "rows_without_amount_by_reason": {
         "adjuvant_no_active_ingredient": 688,
@@ -359,14 +359,14 @@
       "date_start": "2026-01-15",
       "date_end": "2026-12-28",
       "mapped_rows": 2280,
-      "unmapped_rows": 38
+      "unmapped_rows": 0
     }
   },
   "rejected": {
-    "note": "Rows whose report status is REJ/DPR, kept in the county release where no accepted report covers the same operator and period. These rows are not included in the totals above.",
+    "note": "Individually reported uses (permit use reports) whose report status is REJ/DPR, kept in the county release where no accepted report covers the same operator and period. These rows are not included in the totals above. Monthly summary rows with this status are listed under monthly_summaries.",
     "REJ/DPR": {
-      "rows": 430,
-      "lbs_ai": 15343.05,
+      "rows": 395,
+      "lbs_ai": 9740.35,
       "rows_without_amount": 133,
       "rows_without_amount_by_reason": {
         "adjuvant_no_active_ingredient": 125,
@@ -376,7 +376,292 @@
       "date_start": "2026-01-01",
       "date_end": "2026-12-03",
       "mapped_rows": 395,
-      "unmapped_rows": 35
+      "unmapped_rows": 0
+    }
+  },
+  "monthly_summaries": {
+    "note": "Monthly summary reports, which have no location. They carry a report status. Only accepted (ACC/DPR) monthly summary rows are counted in this block, and none of the monthly summary rows are added to the totals above.",
+    "added_to_application_total": false,
+    "months_covered": [
+      "2026-01",
+      "2026-12"
+    ],
+    "accepted": {
+      "rows": 8084,
+      "lbs_ai": 217644.48,
+      "rows_without_amount": 194,
+      "rows_without_amount_by_reason": {
+        "adjuvant_no_active_ingredient": 194,
+        "no_conversion_available": 0,
+        "withheld_implausible_quantity": 0
+      },
+      "months_covered": [
+        "2026-01",
+        "2026-12"
+      ],
+      "by_month": [
+        {
+          "month": "2026-01",
+          "label": "January",
+          "rows": 584,
+          "lbs_ai": 7286.75,
+          "rows_without_amount": 15
+        },
+        {
+          "month": "2026-02",
+          "label": "February",
+          "rows": 620,
+          "lbs_ai": 12513.16,
+          "rows_without_amount": 22
+        },
+        {
+          "month": "2026-03",
+          "label": "March",
+          "rows": 775,
+          "lbs_ai": 28192.19,
+          "rows_without_amount": 22
+        },
+        {
+          "month": "2026-04",
+          "label": "April",
+          "rows": 813,
+          "lbs_ai": 35423.63,
+          "rows_without_amount": 17
+        },
+        {
+          "month": "2026-05",
+          "label": "May",
+          "rows": 790,
+          "lbs_ai": 21877.41,
+          "rows_without_amount": 19
+        },
+        {
+          "month": "2026-06",
+          "label": "June",
+          "rows": 889,
+          "lbs_ai": 30152.86,
+          "rows_without_amount": 26
+        },
+        {
+          "month": "2026-07",
+          "label": "July",
+          "rows": 839,
+          "lbs_ai": 32467.25,
+          "rows_without_amount": 18
+        },
+        {
+          "month": "2026-08",
+          "label": "August",
+          "rows": 841,
+          "lbs_ai": 22870.1,
+          "rows_without_amount": 18
+        },
+        {
+          "month": "2026-09",
+          "label": "September",
+          "rows": 780,
+          "lbs_ai": 15561.31,
+          "rows_without_amount": 19
+        },
+        {
+          "month": "2026-10",
+          "label": "October",
+          "rows": 727,
+          "lbs_ai": 9094.28,
+          "rows_without_amount": 10
+        },
+        {
+          "month": "2026-11",
+          "label": "November",
+          "rows": 418,
+          "lbs_ai": 2204.93,
+          "rows_without_amount": 8
+        },
+        {
+          "month": "2026-12",
+          "label": "December",
+          "rows": 8,
+          "lbs_ai": 0.61,
+          "rows_without_amount": 0
+        }
+      ]
+    },
+    "not_counted": {
+      "note": "Monthly summary rows whose report status is not accepted. Not counted anywhere on this card.",
+      "OK/SUB": {
+        "rows": 38,
+        "lbs_ai": 26.0,
+        "rows_without_amount": 0,
+        "rows_without_amount_by_reason": {
+          "adjuvant_no_active_ingredient": 0,
+          "no_conversion_available": 0,
+          "withheld_implausible_quantity": 0
+        },
+        "months_covered": [
+          "2026-06",
+          "2026-12"
+        ],
+        "by_month": [
+          {
+            "month": "2026-06",
+            "label": "June",
+            "rows": 2,
+            "lbs_ai": 0.82,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-07",
+            "label": "July",
+            "rows": 1,
+            "lbs_ai": 0.83,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-08",
+            "label": "August",
+            "rows": 3,
+            "lbs_ai": 0.9,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-09",
+            "label": "September",
+            "rows": 1,
+            "lbs_ai": 0.87,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-10",
+            "label": "October",
+            "rows": 3,
+            "lbs_ai": 0.98,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-11",
+            "label": "November",
+            "rows": 27,
+            "lbs_ai": 5.15,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-12",
+            "label": "December",
+            "rows": 1,
+            "lbs_ai": 16.45,
+            "rows_without_amount": 0
+          }
+        ]
+      },
+      "REJ/DPR": {
+        "rows": 35,
+        "lbs_ai": 5602.7,
+        "rows_without_amount": 0,
+        "rows_without_amount_by_reason": {
+          "adjuvant_no_active_ingredient": 0,
+          "no_conversion_available": 0,
+          "withheld_implausible_quantity": 0
+        },
+        "months_covered": [
+          "2026-03",
+          "2026-11"
+        ],
+        "by_month": [
+          {
+            "month": "2026-03",
+            "label": "March",
+            "rows": 6,
+            "lbs_ai": 28.0,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-10",
+            "label": "October",
+            "rows": 21,
+            "lbs_ai": 3784.29,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-11",
+            "label": "November",
+            "rows": 8,
+            "lbs_ai": 1790.41,
+            "rows_without_amount": 0
+          }
+        ]
+      },
+      "combined": {
+        "rows": 73,
+        "lbs_ai": 5628.7,
+        "rows_without_amount": 0,
+        "rows_without_amount_by_reason": {
+          "adjuvant_no_active_ingredient": 0,
+          "no_conversion_available": 0,
+          "withheld_implausible_quantity": 0
+        },
+        "months_covered": [
+          "2026-03",
+          "2026-12"
+        ],
+        "by_month": [
+          {
+            "month": "2026-03",
+            "label": "March",
+            "rows": 6,
+            "lbs_ai": 28.0,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-06",
+            "label": "June",
+            "rows": 2,
+            "lbs_ai": 0.82,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-07",
+            "label": "July",
+            "rows": 1,
+            "lbs_ai": 0.83,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-08",
+            "label": "August",
+            "rows": 3,
+            "lbs_ai": 0.9,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-09",
+            "label": "September",
+            "rows": 1,
+            "lbs_ai": 0.87,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-10",
+            "label": "October",
+            "rows": 24,
+            "lbs_ai": 3785.28,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-11",
+            "label": "November",
+            "rows": 35,
+            "lbs_ai": 1795.55,
+            "rows_without_amount": 0
+          },
+          {
+            "month": "2026-12",
+            "label": "December",
+            "rows": 1,
+            "lbs_ai": 16.45,
+            "rows_without_amount": 0
+          }
+        ]
+      }
     }
   }
 }
