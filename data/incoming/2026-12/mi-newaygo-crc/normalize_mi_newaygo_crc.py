@@ -66,8 +66,8 @@ def read_workbooks(folder):
             if s(ws.cell(r, 1).value).upper() in DAYS:
                 d = r + 1
                 loc = [s(ws.cell(r, 12).value), s(ws.cell(d, 12).value)]
-                # 2020-09-06: the township names are written on the line below the date line.
-                if pdate(ws.cell(d, 1).value) == '2020-09-06' and s(ws.cell(d + 1, 12).value):
+                # 2020-09-06 and 2020-09-07: more location text is written on the line below the date line.
+                if pdate(ws.cell(d, 1).value) in ('2020-09-06', '2020-09-07') and s(ws.cell(d + 1, 12).value):
                     loc.append(s(ws.cell(d + 1, 12).value))
                 occ.append({
                     'file': name,

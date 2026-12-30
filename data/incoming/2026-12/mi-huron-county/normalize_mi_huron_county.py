@@ -13,7 +13,7 @@ SOURCE_KEY = 'mi_huron_county_buildings_grounds_contractor_applications_2026'
 
 # page, date, location as written, service checked, target checked, product, active ingredient, EPA reg. no., total applied, unit, time in, time out
 FORMS = [
-    (1, '2026-04-15', '250 E Huron Ave', 'Applied Crabgrass Control and Fertilizer', '', 'Barricade', 'Prodiamine', '9198-163', '62', 'lbs', '7:19', '9:48'),
+    (1, '2026-04-15', '250 E Huron Ave', 'Applied Crabgrass Control and Fertilizer', '', 'Barricade', 'Prodiamine', '9198-163', '62', 'lbs', '7:19', '9:42'),
     (2, '2026-05-26', '', 'Applied Weed Control and Fertilizer', 'Broadleaf Weeds', 'Escalade 2', '2-4D, Dicamba, Fluroxypyr', '228-442', '10', 'gal', '9:42', '10:10'),
     (3, '2026-05-12', '250 E Huron Ave', 'Applied Weed Control and Fertilizer', 'Broadleaf Weeds', '4 Speed XT', '2-4D, Fluroxypyr, Triclopyr, Dicamba', '228-590', '6', 'gal', '8:01', '8:38'),
     (4, '2026-07-30', '250 E Huron', 'Applied Grub Control', 'Grubs', 'Mineiro 2F', 'Imidacloprid', '91234-137', '6', 'gal', '8:06', '8:30'),
