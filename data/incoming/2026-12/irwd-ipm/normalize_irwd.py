@@ -12,8 +12,8 @@ Usage: python3 normalize_irwd.py <folder with the pdftotext -layout .txt files>
 
 Rules followed: amounts stay in the units the reports use (gallons or fluid ounces of product).
 No pounds are derived, because the reports give no product registration numbers or
-active-ingredient rates. Nothing is estimated. Rows are unmapped: the reports name basins and
-facilities but give no coordinates. Applicator and staff names are not written out.
+active-ingredient rates. Nothing is estimated. San Joaquin Marsh and named reservoirs are placed at approximate points from OpenStreetMap.
+Other rows, including all Natural Treatment System basin rows, are unmapped. Applicator and staff names are not written out.
 """
 import csv, json, re, sys
 from pathlib import Path
@@ -49,9 +49,18 @@ AI = {
 COLS = ["record_id", "request_id", "report", "source_file", "source_location", "year", "period",
         "application_date", "date_as_written", "site_group", "site_as_written", "product_as_written",
         "product", "active_ingredient", "amount_as_written", "amount", "unit", "quantity_oz_as_written",
-        "area_treated_sqft_as_written", "record_level", "county", "lat", "lon", "location_status",
+        "area_treated_sqft_as_written", "record_level", "county", "lat", "lon", "location_status", "location_basis", "location_source",
         "pounds_ai", "pounds_note", "in_totals", "confidence", "flags", "note"]
 
+
+# Approximate points for named facilities, from OpenStreetMap features of the same name in Orange County.
+# The 2019 IPM plan (sections 3.1-3.5) identifies these as IRWD facilities. NTS basin rows stay unmapped.
+FACILITY_POINTS = {
+    "San Joaquin Marsh": ("33.665406", "-117.843245", "https://www.openstreetmap.org/relation/10840802"),
+    "San Joaquin Reservoir": ("33.617247", "-117.842094", "https://www.openstreetmap.org/way/172604734"),
+    "Rattlesnake Reservoir": ("33.728317", "-117.739576", "https://www.openstreetmap.org/way/59430343"),
+    "Syphon Reservoir": ("33.710367", "-117.730616", "https://www.openstreetmap.org/way/60419494"),
+}
 
 def row(**k):
     r = {c: "" for c in COLS}
@@ -326,6 +335,21 @@ def main():
       content="Species identified for maintenance and all methods advised per site. Recommendations, not applications.")
     R(report="2024 annual report (revised)", source_file=FILES["2024"][1], pages="Table 2 (report p. 14)", kind="pesticide usage comparison",
       content="Table 2 labels 2024 as Jan-Oct, total 36.875 gal (SJM/NTS 17.375, Other IRWD facilities 19.5), while Appendix C-2 dates run from 04/10/2024 to 12/28/2024. Table 2 also restates Jan-Dec 2019 SJM/NTS as 60.58 gal chemical plus 1.2 gal organic.")
+
+    for r in apps:
+        place = None
+        if r["site_group"] == "San Joaquin Marsh":
+            place = "San Joaquin Marsh"
+        elif r["site_group"] != "NTS basin" and r["site_as_written"] in FACILITY_POINTS:
+            place = r["site_as_written"]
+        if place:
+            r["lat"], r["lon"], r["location_source"] = FACILITY_POINTS[place]
+            r["location_status"] = f"approximate location: point for {place}"
+            r["location_basis"] = "named facility, placed at an approximate point for that place (OpenStreetMap)"
+            if r["site_as_written"].startswith("SJM Zone"):
+                r["location_basis"] += "; the whole marsh point is used because the zone itself is not located"
+        elif r["site_group"] == "NTS basin":
+            r["location_status"] = "unmapped; Natural Treatment System basin"
 
     with (HERE / "irwd-applications.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, COLS); w.writeheader(); w.writerows(apps)

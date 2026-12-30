@@ -29,8 +29,7 @@ The 2024 Appendix C-2 table is a scanned image; its 44 lines were read by eye an
 | 2024 | 44 | 36.875 | matches the Appendix C-2 and Table 2 total |
 
 Amounts are gallons or fluid ounces of product, as reported. **No pounds are derived**: the reports give no
-registration numbers or active-ingredient rates. Nothing is estimated. All rows are unmapped, because the reports
-name basins and facilities but give no coordinates. Applicator and staff names are not included.
+registration numbers or active-ingredient rates. Nothing is estimated. 30 rows are placed at approximate points for named facilities; 145 are unmapped (see Locations). Applicator and staff names are not included.
 
 The rows are annual or period totals by basin, not individual applications, except the dated 2019 lines and the
 2024 Appendix C-2 lines. The handwritten forms in the appendices give dates for 2020, 2021 and 2023 but are not
@@ -49,9 +48,51 @@ transcribed.
 - 2020: Table D says its numbers are rounded. Ridge Valley A sums to 0.68 against a printed 0.69, and Trabuco to 1.43 against 1.42.
 - Manufacturing-use screen: all amounts are field applications of end-use products. None are manufacturing use.
 
-## Overlap
+## Locations
 
-Not yet checked against CDPR PUR rows for Irvine Ranch Water District. Check before any move into `public.applications`.
+The reports themselves give no coordinates. San Joaquin Marsh and the named reservoirs are placed at an approximate
+point for that place from OpenStreetMap. Sections 3.1-3.5 of the 2019 IPM plan identify these as IRWD facilities.
+
+| Place | Rows | Latitude | Longitude | OpenStreetMap |
+|---|---|---|---|---|
+| San Joaquin Marsh | 13 | 33.665406 | -117.843245 | [relation 10840802](https://www.openstreetmap.org/relation/10840802) |
+| San Joaquin Reservoir | 15 | 33.617247 | -117.842094 | [way 172604734](https://www.openstreetmap.org/way/172604734) |
+| Rattlesnake Reservoir | 1 | 33.728317 | -117.739576 | [way 59430343](https://www.openstreetmap.org/way/59430343) |
+| Syphon Reservoir | 1 | 33.710367 | -117.730616 | [way 60419494](https://www.openstreetmap.org/way/60419494) |
+
+The marsh point is for the OpenStreetMap area named San Joaquin Marsh, which contains the wildlife sanctuary.
+The nine 2024 rows for San Joaquin Marsh Zones 1-4 share this point, because the individual zones are not located.
+These points do not show where within a facility the product was applied.
+No extracted row is for Sand Canyon Reservoir.
+The 144 Natural Treatment System basin rows stay unmapped, including the 2021 basin row named "Sand Canyon".
+The 2021 row for unnamed Other IRWD facilities also stays unmapped.
+
+## Handwritten forms
+
+The handwritten forms (2024, 2023, 2021 and 2020, newest first) are queued for transcription behind Albuquerque
+and Lancaster. When a form duplicates a summary-table row, the form replaces that row rather than being added on top.
+
+## Overlap with state pesticide-use records (checked 2026-12-29)
+
+A read-only check compared these rows with CDPR PUR and other application records for Orange County, 2019-2024.
+No confirmed duplicate was found, but overlap cannot be ruled out for state rows that have no operator.
+
+- Operator and permit: no operator name or application owner matches Irvine Ranch Water District, IRWD or LandCare
+  in Orange County. The IRWD reports give no permit number to compare. The database has no Orange County state
+  pesticide-use records for 2019.
+- Related operators: the state records include Irvine Ranch Conservancy, Orange County Water District and Serrano
+  Water District. These are separate organizations, and their names alone do not make their records IRWD applications.
+- Sites: no state row names the IRWD marsh, reservoirs or treatment system in its text fields. State pesticide-use
+  rows near Rattlesnake and Syphon Reservoirs use different chemicals. Nearby rows with matching chemicals near
+  Syphon Reservoir are Caltrans records.
+- Products and periods: for 174 IRWD rows that name a product, the county has some state rows for the same product
+  in the same month or period for 150 of them (2020: 55, 2021: 39, 2023: 27, 2024: 29; 2019: 0).
+  Most Orange County state rows have no operator. Units differ (state pounds of active ingredient versus IRWD product
+  volume), and state records are often monthly, so a shared product and period is only a possible overlap.
+
+Handling: all 175 IRWD rows are kept. If a confirmed duplicate is found later, keep the state record in the public
+totals and mark the IRWD row as linked detail, or replace the IRWD row through a single reviewed change, so the
+same application is counted once. Until then the IRWD rows remain held in staging.
 
 ## Load
 
