@@ -1,0 +1,20 @@
+{
+ "workbooks": 29,
+ "dated_day_slots": 141,
+ "filled_day_entries": 84,
+ "distinct_filled_days": 47,
+ "repeated_day_entries_dropped": 37,
+ "dates_with_conflicting_copies": [],
+ "spray_day_rows": 35,
+ "spray_day_rows_by_year": {
+  "2020": 8,
+  "2021": 7,
+  "2022": 3,
+  "2023": 6,
+  "2025": 4,
+  "2026": 7
+ },
+ "no_spray_or_no_work_days": 12,
+ "mapped": 0,
+ "csv_sha256": "2a26611a0059fbab340cdc7550c4ba47e17069a15acdd06fbd219d6ef77e3dbf"
+}

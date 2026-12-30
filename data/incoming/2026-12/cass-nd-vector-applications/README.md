@@ -137,11 +137,30 @@ Great Smoky Mountains National Park historic hemlock treatment locations. Datase
 
 Cass County Vector Control explained the section codes and two records.
 
-- Sections 87-98 are a new 2026 site structure, not PLSS sections. Those rows stay unmapped. The county pointed to https://services3.arcgis.com/FfaYFAGw35NpRJTp/arcgis/rest/services/AtvSectionsBeta/FeatureServer.
+- Sections 87-98 are a new 2026 site structure, not PLSS sections. Those rows are now placed at approximate site locations; see Section codes 87-98 placement below. The county pointed to https://services3.arcgis.com/FfaYFAGw35NpRJTp/arcgis/rest/services/AtvSectionsBeta/FeatureServer.
 - Section 99 covers sites that span multiple sections, such as an interstate ditch. Those sites were later changed to the 87-98 codes. Section 99 rows stay unmapped.
 - Section 80 is an error. Those rows stay unmapped.
 - Sections 48 and 49 are still under investigation. Those rows stay unmapped.
 - Record 41265 is 366 bricks applied over 1.66 acres, at 220 bricks per acre. Acres are now 1.66. The recorded value 366 is kept as the briquet count.
 - Record 199798 should have section code 18, not 48. It is placed at the centre of section 13948-18, the same approximate point used for the other rows in that section. That section straddles the Red River, and the side is not confirmed.
 
-The staged CSV SHA-256 is `b972ec70a5852008d70940ac042b57d1e388eaadc5aaf760d616919e9aa3bb3a`. The source metadata hash remains the raw workbook hash.
+The committed CSV SHA-256 is `bab6307bdc932b6005e62e5a626a7f1ac513b4f49958ad717c05cedaf49d5c66`. The source metadata hash remains the raw workbook hash.
+
+## Section codes 87-98 placement
+
+The 830 unmapped rows with section codes 87-98 are placed from the Cass County Vector Control layer AtvSectionsBeta (https://services3.arcgis.com/FfaYFAGw35NpRJTp/arcgis/rest/services/AtvSectionsBeta/FeatureServer). The layer has 43 polygons. Each polygon has a township name and a section code from 87 to 98.
+
+Township names were matched to PLSS township-range by polygon location: Reed 14049, Barnes 13949, Stanley 13849, Moorhead 13948, Oakport 14048, Mapleton 13950, Warren 13850. Each of the 830 rows matched exactly one polygon by its township/range and section code. No match was ambiguous, and none was skipped.
+
+Each row is placed at a point inside its polygon and labeled as an approximate site location. The 643 rows on the North Dakota side remain North Dakota, Cass County. For 187 of these rows the approximate site location falls on the Minnesota side of the Red River. Those rows are assigned to Clay County, Minnesota, the same way the earlier 1,587 Minnesota-side rows were.
+
+Counts in the committed CSV, after this placement:
+
+| State | Rows | Mapped | Unmapped |
+|---|---:|---:|---:|
+| North Dakota, Cass County | 19,005 | 10,774 | 8,231 |
+| Minnesota, Clay County | 1,774 | 1,774 | 0 |
+
+Section 99, section 80, sections 48 and 49, and rows missing township/range or section stay unmapped.
+
+The committed CSV SHA-256 is `bab6307bdc932b6005e62e5a626a7f1ac513b4f49958ad717c05cedaf49d5c66`.
