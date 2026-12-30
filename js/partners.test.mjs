@@ -16,8 +16,8 @@ test('committed partners.json lists only consented organizations with required f
   const data = JSON.parse(fs.readFileSync(path.join(repo, 'data', 'partners.json'), 'utf8'));
   assert.equal(Array.isArray(data), true);
   const listed = Partners.listedPartners(data);
-  assert.equal(listed.length, 5);
-  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe,poison-free-malibu,epic,nature-rights-council');
+  assert.equal(listed.length, 6);
+  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe,poison-free-malibu,epic,nature-rights-council,no-poison-california');
   for (const entry of data) {
     assert.equal(typeof entry.listed, 'boolean', entry.slug || entry.name || 'entry');
     if (entry.listed) {
@@ -64,6 +64,14 @@ test('committed partners.json lists only consented organizations with required f
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'nature-rights-council-on-dark.png')), true);
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'nature-rights-council-thumb.png')), true);
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'nature-rights-council-thumb-on-dark.png')), true);
+  assert.equal(listed[5].url, 'https://nopoisonca.org/');
+  assert.equal(listed[5].logo, '/images/partners/no-poison-california.png');
+  assert.equal(listed[5].logo_dark, '/images/partners/no-poison-california-on-dark.png');
+  assert.equal(listed[5].thumbnail, '/images/partners/no-poison-california.png');
+  assert.equal(listed[5].thumbnail_dark, '/images/partners/no-poison-california-on-dark.png');
+  assert.equal(listed[5].map_url, 'https://www.spraymapca.org/');
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'no-poison-california.png')), true);
+  assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'no-poison-california-on-dark.png')), true);
 });
 
 test('listedPartners keeps only consented http(s) entries', () => {
