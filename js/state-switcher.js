@@ -258,8 +258,25 @@
     paintButtons();
     wireCaliforniaLinks();
     galleryTools();
+    loadRecentAdditions();
     if (applyQueryChoice()) return;
     maybeGeoRoute();
+  }
+
+  function loadRecentAdditions() {
+    var path = location.pathname || '';
+    var onStatePage = /^\/states\/[a-z0-9-]+\/?$/i.test(path);
+    if (!onStatePage) return;
+    if (document.getElementById('spray-ingest-recent')) return;
+    var helper = document.createElement('script');
+    helper.src = '/js/ingest-log.js';
+    helper.onload = function () {
+      var recent = document.createElement('script');
+      recent.id = 'spray-ingest-recent';
+      recent.src = '/js/ingest-recent.js';
+      document.head.appendChild(recent);
+    };
+    document.head.appendChild(helper);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
