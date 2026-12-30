@@ -391,7 +391,7 @@
     fitLater = false; map.invalidateSize(false);
     if (SCOPE.county != null) { var c = D.counties[SCOPE.county].b; b = [[c[1], c[0]], [c[3], c[2]]]; }
     else if (STATE.box) b = STATE.box;
-    if (b) map.fitBounds(b, { padding: [12, 12], animate: false });
+    if (b) { map.options.zoomSnap = 0.25; map.fitBounds(b, { padding: [10, 10], animate: false }); map.options.zoomSnap = 1; }   /* fill the screen, then whole steps again */
   }
   function wireScope() {
     $('scopeCounty').innerHTML = '<option value="">All ' + (CODE === 'LA' ? 'parishes' : CODE === 'AK' ? 'areas' : 'counties') + '</option>' + D.counties.map(function (c, i) { return '<option value="' + i + '">' + esc(countyName(c, CODE).replace(/ (County|Parish)$/, '')) + '</option>'; }).join('');
@@ -412,7 +412,7 @@
     if (SCOPE.year != null) p.push('year=' + SCOPE.year);
     if (SCOPE.method) p.push('method=' + SCOPE.method);
     if (q('layer') && SCOPE.src) p.push('layer=' + encodeURIComponent(q('layer')));
-    if (onMap && map) { var c = map.getCenter(); p.push('ll=' + c.lat.toFixed(4) + ',' + c.lng.toFixed(4), 'z=' + map.getZoom()); }
+    if (onMap && map) { var c = map.getCenter(); p.push('ll=' + c.lat.toFixed(4) + ',' + c.lng.toFixed(4), 'z=' + Math.round(map.getZoom())); }
     if (embed) p.push('embed=1');
     return p.length ? '?' + p.join('&') : '';
   }
@@ -515,11 +515,12 @@
     if (Object.keys(haveK).length > 1) KIND_ORDER.forEach(function (d) { if (haveK[d]) register(over, (d === 't' ? '\u25cf ' : '\u25cc ') + KINDS[d].word, function (g) { visible(function (c) { return rowsOf(c.i, function (j) { return D.r.d[j] === d; }); }).forEach(function (c) { dot(c, KINDS[d].color, rowsOf(c.i, function (j) { return D.r.d[j] === d; }), d !== 't').addTo(g); }); }); });
     if (src.filter(function (s) { return s.mapped; }).length > 1) src.forEach(function (s, x) { if (s.mapped) register(over, '\u25a3 ' + esc(s.label), function (g) { visible(function (c) { return rowsOf(c.i, function (j) { return D.r.s[j] === x; }); }).forEach(function (c) { dot(c, '#d6604d', rowsOf(c.i, function (j) { return D.r.s[j] === x; }), false, true).addTo(g); }); }); });
     register(over, '\u25a6 County lines', null).addLayer(outline([].concat.apply([], D.counties.map(function (c) { return c.p; })), { color: '#ffffff', weight: 1, opacity: 0.7 }));
-    var extras = [];
     if (WATER_STATES[CODE]) {
       var wg = L.layerGroup(); over['&#9678; Water test results, not spraying'] = wg;
-      if (!EMBED || q('layer') === 'water-tests') wg.addTo(map);
-      extras.push(script('/js/drinking-water-sources.js').catch(function () {}).then(function () { return script('/js/water-tests.js'); }).then(function () { root.WaterTests.fill(wg, map, CODE); }).catch(function () {}));
+      var wantWater = q('layer') === 'water-tests', loadWater = function () { loadWater = null;
+      script('/js/drinking-water-sources.js').catch(function () {}).then(function () { return script('/js/water-tests.js'); }).then(function () { root.WaterTests.fill(wg, map, CODE); }).catch(function () {}); };
+      map.on('overlayadd', function (e) { if (e.layer === wg && loadWater) loadWater(); });
+      if (wantWater) wg.addTo(map);   /* otherwise off at first, so it does not cover the spray records */
     }
     if (root.FeePins) { var fg = L.layerGroup(); root.FeePins.fill(fg, CODE).then(function () { if (fg.getLayers().length) { ctl.addOverlay(fg, '<b>$</b> Agencies that asked for a fee'); if (!EMBED) fg.addTo(map); } }); }
     var ctl = L.control.layers({ 'Streets (Esri)': streets, Topographic: topo, Satellite: sat }, over, { collapsed: true }).addTo(map);
@@ -796,7 +797,7 @@
     if (c) for (i = 0; i < D.counties.length; i++) if (D.counties[i].n.toLowerCase() === c.toLowerCase().replace(/ (county|parish)$/, '')) SCOPE.county = i;
     if (y > 1900) SCOPE.year = y;
     if (METHOD_LABEL[m]) SCOPE.method = m;
-    if (l === 'aerial') SCOPE.method = 'aerial';
+    if (l === 'aerial') { SCOPE.method = 'aerial'; l = CODE === 'OR' ? 'ferns' : l; }
     if (l === 'ferns' || l === 'usfs' || l === 'blm') { SCOPE.src = {}; D.doc.sources.forEach(function (s, x) { if (s.key.indexOf(l) >= 0) SCOPE.src[x] = 1; }); }
   }
   function boot() {
