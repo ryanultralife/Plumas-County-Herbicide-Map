@@ -31960,6 +31960,62 @@
       "outcome": null,
       "effect": null,
       "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. The official City Clerk's Office page links to a Public Record Request Form on Microsoft Forms. No office-level clerk or records email was found on the clerk and records pages checked. Source: https://www.lawndale.ca.gov/government/departments/city_clerk_s_office. Form: https://forms.office.com/r/5kqg5AWpVs. Microsoft Forms fields could not be read; requirements unknown, including any signature, ID, residency, payment or certification. Check before submitting. Form text prepared, not submitted. If submitting needs a new account, agreeing to terms, a signature, ID, a sworn or certified statement, proof of residency, a residential or in-state address, prepayment, a fee agreement or a prove-you're-human check, stop without submitting and note it in the tracker. Cost limit $0. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/18-ca-lawndale-city-portal.txt."
+    },
+    {
+      "id": "ca-antioch-city-herbicide",
+      "agency": "City of Antioch (CA), City Clerk's Office",
+      "county": "Contra Costa County, CA",
+      "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2026-12-30 second retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official city website lists this office-level City Clerk's Office address. Source: https://www.antiochca.gov/m/directory. MX confirmed 2026-12-30. Unsent Gmail draft r3924432529393498795. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/19-ca-antioch-city.txt."
+    },
+    {
+      "id": "ca-costa-mesa-city-herbicide",
+      "agency": "City of Costa Mesa (CA), City Clerk's Office",
+      "county": "Orange County, CA",
+      "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
+      "channel": "City online records form",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2026-12-30 second retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. The official city website provides an online public records request form. The only published email address belongs to an individual, so it was not used. Form: https://www.costamesaca.gov/government/departments-and-divisions/city-clerk/make-a-public-records-request/online-public-records-request. Page 1 asks for name, mailing address, email and phone; none of these fields was visibly marked required. Page 2 of the form was not viewed, so any further requirements, including a signature, identification, residency, certification or a human check, are unknown. Check page 2 before submitting. Payment: the city charges direct copying costs. Form text prepared, not submitted. If submitting needs a new account, agreeing to terms, a signature, ID, a sworn or certified statement, proof of residency, a residential or in-state address, prepayment, a fee agreement or a prove-you're-human check, stop without submitting and note it in the tracker. Cost limit $0. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/20-ca-costa-mesa-city-portal.txt."
+    },
+    {
+      "id": "ca-ione-city-herbicide",
+      "agency": "City of Ione (CA), City Clerk's Office",
+      "county": "Amador County, CA",
+      "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
+      "channel": "City online contact form",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2026-12-30 second retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. The City Clerk is reached through the contact form on the official city website. No office-level clerk or records email address was confirmed. Form: https://www.ione.ca.gov/email-contact/node/321/field_email. Form fields: name, email, subject and message. Use the subject and the body below as the message. Human check: the form uses reCAPTCHA. No signature, identification, residency, payment or certification field was reported. Form text prepared, not submitted. If submitting needs a new account, agreeing to terms, a signature, ID, a sworn or certified statement, proof of residency, a residential or in-state address, prepayment, a fee agreement or a prove-you're-human check, stop without submitting and note it in the tracker. Cost limit $0. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/21-ca-ione-city-portal.txt."
+    },
+    {
+      "id": "ca-sutter-yuba-mvcd-pesticide",
+      "agency": "Sutter-Yuba Mosquito and Vector Control District (CA)",
+      "county": "Sutter and Yuba Counties, CA",
+      "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
+      "channel": "District general contact form",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2026-12-30 second retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. This is a general contact form, not a records form. The district's contact page links its email option to this form. No office-level district email address was confirmed. Form: https://sutter-yubamvcd.org/contact-information/mosquito-questions/. Required: name, email and question. Paste the body below into the question field. No signature, identification, residency, payment or certification field was reported. Form text prepared, not submitted. If submitting needs a new account, agreeing to terms, a signature, ID, a sworn or certified statement, proof of residency, a residential or in-state address, prepayment, a fee agreement or a prove-you're-human check, stop without submitting and note it in the tracker. Cost limit $0. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/22-ca-sutter-yuba-mvcd-portal.txt."
     }
   ]
 }
