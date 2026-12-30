@@ -76,7 +76,7 @@ def main():
 
     used = set()
     import csv
-    for name in ("sonoma-2026-rows.csv", "sonoma-late-filed-rows.csv"):
+    for name in ("sonoma-2026-rows.csv", "sonoma-2026-held-rows.csv", "sonoma-late-filed-rows.csv"):
         path = N.RAW / name
         if path.exists():
             for r in csv.DictReader(open(path, encoding="utf-8")):

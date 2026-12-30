@@ -11,7 +11,9 @@ Inputs (kept outside git):
   the manufacturing-use flag (see README)
 
 Outputs go to the git-ignored data/raw/county-pur/sonoma/:
-  sonoma-2026-rows.csv        rows for public.applications (source cpra-sonoma-ag)
+  sonoma-2026-rows.csv        accepted rows for public.applications (source cpra-sonoma-ag)
+  sonoma-2026-held-rows.csv   2026 not-yet-accepted and rejected rows for staging.pending_applications
+  sonoma-held-input.tsv       held 2026 rows with owner ids, for make_load_sql.py only
   sonoma-late-filed-rows.csv  late-filed 2020-2024 rows for staging.pending_applications
   sonoma-load-input.tsv       2026 rows with owner ids, for make_load_sql.py only
   sonoma-pending-input.tsv    late-filed rows with owner ids, for make_load_sql.py only
@@ -22,7 +24,7 @@ outliers_for_county.md.
 
 Usage: python3 normalize_sonoma_ag.py <release_dir> <cdpr_dir>
 """
-import csv, datetime, glob, hashlib, json, os, re, statistics, sys
+import csv, datetime, glob, hashlib, json, math, os, re, statistics, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -456,14 +458,21 @@ def main():
             "active_ingredient", "amount", "unit", "method", "activity", "project", "status", "acres", "loc_quality",
             "source_row", "decision", "source_status", "reg_no", "product_qty", "product_unit", "plss", "rate_basis",
             "amount_flag", "lbs_reported"]
-    with (RAW / "sonoma-2026-rows.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
-        w.writeheader()
-        w.writerows(out_rows)
-    with (RAW / "sonoma-load-input.tsv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cols + ["owner"], delimiter="\t", lineterminator="\n")
-        w.writeheader()
-        w.writerows(load_input)
+    accepted_decisions = {"load_accepted", "load_unsettled_repeat_commodity"}
+    held_decisions = {"load_not_yet_accepted", "load_rejected_no_accepted_report"}
+    accepted_rows = [x for x in out_rows if x["decision"] in accepted_decisions]
+    held_rows = [x for x in out_rows if x["decision"] in held_decisions]
+    assert len(accepted_rows) + len(held_rows) == len(out_rows)
+    for name, data, delim, fields in (
+        ("sonoma-2026-rows.csv", accepted_rows, ",", cols),
+        ("sonoma-2026-held-rows.csv", held_rows, ",", cols),
+        ("sonoma-load-input.tsv", [x for x in load_input if x["decision"] in accepted_decisions], "\t", cols + ["owner"]),
+        ("sonoma-held-input.tsv", [x for x in load_input if x["decision"] in held_decisions], "\t", cols + ["owner"]),
+    ):
+        with (RAW / name).open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=fields, delimiter=delim, lineterminator="\n")
+            w.writeheader()
+            w.writerows(data)
 
     dec_counts = Counter(dec.values())
     by_status = defaultdict(Counter)
@@ -472,7 +481,7 @@ def main():
 
     def summ(rows):
         amt = [x for x in rows if x["amount"] != ""]
-        return {"rows": len(rows), "lbs_ai": round(sum(float(x["amount"]) for x in amt), 2),
+        return {"rows": len(rows), "lbs_ai": round(math.fsum(float(x["amount"]) for x in amt), 2),
                 "rows_with_amount": len(amt), "rows_without_amount": len(rows) - len(amt),
                 "section_centroid": sum(1 for x in rows if x["loc_quality"] == "section-centroid"),
                 "amount_withheld": sum(1 for x in rows if x["amount_flag"].startswith("withheld")),
@@ -481,8 +490,10 @@ def main():
     summary = {"pur_2026": {"lines": len(pur), "decisions": dict(sorted(dec_counts.items())),
                             "by_status": {k: dict(v) for k, v in sorted(by_status.items())},
                             "loaded_by_decision": {d: summ([x for x in out_rows if x["decision"] == d]) for d in sorted({x["decision"] for x in out_rows})},
-                            "loaded_total": summ(out_rows), "placement": dict(placed),
-                            "rate_basis": dict(Counter(x["rate_basis"] for x in out_rows))}}
+                            "loaded_total": summ(accepted_rows),
+                            "held_outside_total": {d: summ([x for x in held_rows if x["decision"] == d]) for d in sorted(held_decisions)},
+                            "placement": dict(Counter("cdpr" if x["loc_quality"] == "section-centroid" else "blank" for x in accepted_rows)),
+                            "rate_basis": dict(Counter(x["rate_basis"] for x in accepted_rows))}}
 
     # ---------- 2026 monthly summaries ----------
     ms = read_xlsx(release / "MSPURs 2026.xlsx", "MonthySummaryResults")
@@ -536,8 +547,11 @@ def main():
     json.dump(summary, open(HERE / "normalize_summary.json", "w"), indent=2)
     json.dump({"pur_2026": {k: dict(v) for k, v in sorted(by_status.items())}, "mspur_2026": dict(sorted(mdec.items()))},
               open(HERE / "line-decisions.json", "w"), indent=1)
+    held_source_rows = {x["source_row"] for x in held_rows}
+    for x in withheld:
+        x["in_headline"] = "no" if x["source_row"] in held_source_rows else "yes"
     with (HERE / "amount-withheld.csv").open("w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["file", "source_row", "reg_no", "product_qty", "product_unit", "reason"], lineterminator="\n")
+        w = csv.DictWriter(f, fieldnames=["file", "source_row", "reg_no", "product_qty", "product_unit", "reason", "in_headline"], lineterminator="\n")
         w.writeheader()
         w.writerows(withheld)
     json.dump({"outliers": outliers, "mrows_count": len(mrows)}, open(RAW / "scratch_card_inputs.json", "w"))

@@ -108,26 +108,46 @@
       }
     },
     "loaded_total": {
-      "rows": 66342,
-      "lbs_ai": 2422743.2,
-      "rows_with_amount": 48698,
-      "rows_without_amount": 17644,
-      "section_centroid": 66342,
-      "amount_withheld": 35,
-      "lbs_withheld": 37075.36
+      "rows": 64674,
+      "lbs_ai": 2404337.56,
+      "rows_with_amount": 47437,
+      "rows_without_amount": 17237,
+      "section_centroid": 64674,
+      "amount_withheld": 31,
+      "lbs_withheld": 29777.38
+    },
+    "held_outside_total": {
+      "load_not_yet_accepted": {
+        "rows": 984,
+        "lbs_ai": 12737.67,
+        "rows_with_amount": 807,
+        "rows_without_amount": 177,
+        "section_centroid": 984,
+        "amount_withheld": 0,
+        "lbs_withheld": 0
+      },
+      "load_rejected_no_accepted_report": {
+        "rows": 684,
+        "lbs_ai": 5667.97,
+        "rows_with_amount": 454,
+        "rows_without_amount": 230,
+        "section_centroid": 684,
+        "amount_withheld": 4,
+        "lbs_withheld": 7297.99
+      }
     },
     "placement": {
-      "cdpr": 66342
+      "cdpr": 64674
     },
     "rate_basis": {
-      "adjuvant_no_active_ingredient": 17295,
-      "dpr2025": 38610,
-      "cdpr2025_sonoma_observed": 6246,
-      "no_rate": 312,
-      "cdpr2020_2024_sonoma_observed": 238,
-      "dpr2025+all_ai": 3622,
+      "adjuvant_no_active_ingredient": 16937,
+      "dpr2025": 37821,
+      "cdpr2025_sonoma_observed": 5900,
+      "no_rate": 267,
+      "cdpr2020_2024_sonoma_observed": 204,
+      "dpr2025+all_ai": 3527,
       "inconsistent_observed_rate": 7,
-      "county_export_ai": 12
+      "county_export_ai": 11
     }
   },
   "mspur_2026": {

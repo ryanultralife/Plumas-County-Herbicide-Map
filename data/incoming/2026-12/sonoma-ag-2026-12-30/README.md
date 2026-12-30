@@ -18,30 +18,33 @@ No committed file here holds an operator, permittee, license or applicator name,
 
 ## 2026 permit use reports
 
-`PURs 2026.xlsx` has 68,429 lines. Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.
+`PURs 2026.xlsx` has 68,429 lines. The totals and the main load count accepted reports only. Accepted permit use reports cover January 1 to November 24, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.
 
 | Decision | Lines | Treatment |
 | --- | ---: | --- |
-| Accepted | 64,596 | Loaded |
-| OK/SUB, OK/CTY or OK/DPR, no accepted report for the same operator and period | 984 | Loaded, labeled not yet accepted |
-| REJ/DPR, no accepted report for the same operator and period | 684 | Loaded, labeled not yet accepted |
-| Accepted repeat that differs only by commodity | 78 | Loaded, unsettled |
+| Accepted | 64,596 | Main load |
+| OK/SUB, OK/CTY or OK/DPR, no accepted report for the same operator and period | 984 | Held in staging, outside totals and map |
+| REJ/DPR, no accepted report for the same operator and period | 684 | Held in staging, outside totals and map |
+| Accepted repeat that differs only by commodity | 78 | Main load, counted as reported |
 | Superseded by an accepted report | 507 | Not loaded |
 | Duplicate resubmission | 623 | Not loaded |
 | Same document entered again | 3 | Not loaded |
 | Draft | 708 | Not loaded |
 | Incomplete or error | 246 | Not loaded |
 
-Loaded: 66,342 rows, 2,422,743.20 lb of active ingredient. 48,698 rows have pounds and 17,644 do not: 17,290 adjuvant-only, 312 with no conversion rate, 7 with inconsistent observed rates, and 35 whose amount is withheld. Every loaded row is on the centroid of its reported section, labeled `section-centroid`.
+Accepted headline: 64,674 rows, 2,404,337.56 lb of active ingredient. 47,437 rows have pounds and 17,237 do not: 16,932 adjuvant-only, 267 with no conversion rate, 7 with inconsistent observed rates, and 31 whose amount is withheld. Every accepted row is on the centroid of its reported section, labeled `section-centroid`.
 
-| Status group | Rows | Pounds |
+| Accepted group included in the headline | Rows | Pounds |
 | --- | ---: | ---: |
 | Accepted | 64,596 | 2,404,335.67 |
-| Not yet accepted | 984 | 12,737.67 |
-| Rejected, no accepted report | 684 | 5,667.97 |
-| Unsettled commodity repeat | 78 | 1.89 |
+| Accepted reports matching another accepted report except for the crop or site | 78 | 1.89 |
 
-The 78 unsettled lines are included. Without them the total is 66,264 rows and 2,422,741.31 lb.
+These 78 reports are counted as reported.
+
+| Held outside the headline, in `staging.pending_applications` | Status reason | Rows | Pounds | Rows without pounds |
+| --- | --- | ---: | ---: | ---: |
+| Not yet accepted | `sonoma_2026_not_yet_accepted` | 984 | 12,737.67 | 177 |
+| Rejected, no accepted replacement | `sonoma_2026_rejected_no_accepted_report` | 684 | 5,667.97 | 230 |
 
 A sample of the OK/SUB lines and the REJ/DPR lines was read line by line. Each sampled line has a date, a section, a product, a quantity and a unit, like an accepted line.
 
@@ -52,7 +55,7 @@ Accepted lines were grouped by permit, site, date, registration, quantity and tr
 - 1,235 extra accepted lines differ in document or time. They are treated as separate applications and kept.
 - 84 accepted lines are identical except for the start, end or entry time. They are kept as separate timed applications.
 - 3 lines repeat the same document with the same times and differ only by the entry timestamp. They are dropped as duplicates.
-- 78 lines differ only by commodity, for example parsley and arugula. They are kept and marked unsettled.
+- 78 lines are accepted reports that match another accepted report except for the crop or site, for example parsley and arugula. They are counted as reported.
 
 The earlier overlap check counted 820 repeated accepted lines. That count used a different duplicate key, and this pass did not reproduce it exactly. The classes above are the ones used for loading.
 
@@ -60,7 +63,7 @@ The earlier overlap check counted 820 repeated accepted lines. That count used a
 
 Pounds are the sum of every active ingredient. Adjuvant-only rows stay blank. Product weight is not used.
 
-Rates come from the repo `dpr-ai-rates.csv` tables where those tables have the registration and unit. Where they do not, the median all-ingredient rate seen for the same registration and unit in Sonoma CDPR PUR is used, labeled `cdpr2025_sonoma_observed` or `cdpr2020_2024_sonoma_observed`. These are product-composition rates of the same kind as the Madera rates. 6,484 loaded rows use them, after 7 of the original 6,491 rows were blanked for inconsistent rates. 312 loaded rows have no rate and stay blank.
+Rates come from the repo `dpr-ai-rates.csv` tables where those tables have the registration and unit. Where they do not, the median all-ingredient rate seen for the same registration and unit in Sonoma CDPR PUR is used, labeled `cdpr2025_sonoma_observed` or `cdpr2020_2024_sonoma_observed`. These are product-composition rates of the same kind as the Madera rates. 6,104 accepted rows use them. Another 7 accepted rows are blank because their observed rates are inconsistent, and 267 accepted rows have no rate and stay blank.
 
 The named ingredient is the heaviest active ingredient for the registration, taken from the state product chemistry table and state use records. Every prepared row with pounds has an ingredient, including the late-filed rows and monthly summaries.
 
@@ -104,8 +107,8 @@ The repo tables were also compared with Sonoma state records. 55 of 1,689 repo p
 
 The screen lists a line when its product per acre is at least 20 times the median for the same registration and unit in the county's accepted 2025 permit reports. Units were checked first. No amount was changed or dropped.
 
-- 35 lines stay in the data as reported, and their pounds are left out of the totals: 37,075.36 lb. They are listed in `outliers_for_county.md`.
-- 10 lines report 0.1 acre or less. The amount itself is small, so those pounds stay in the totals. They are listed as treated-area questions.
+- 35 lines stay in the data as reported, and their pounds are withheld. They are listed in `outliers_for_county.md`. Of these, 31 are accepted reports in the headline (29,777.38 lb withheld), and 4 are rejected reports held outside the headline (7,297.99 lb withheld). None are in the not-yet-accepted group.
+- 10 lines report 0.1 acre or less. The amount itself is small, so the pounds are retained in their own group: 2 on accepted reports and 8 on rejected reports held outside the headline. They are listed as treated-area questions.
 - Sulfur dust, 10,191 lb on 430 acres, sheet row 52489, is about 23.7 lb per acre. That is in line with the other sulfur dust reports, so it stays in the totals.
 
 PureSpray Green 340 gallons on 4.84 acres and Roundup PowerMax 3 248.64 gallons on 5.18 acres are in the withheld set. For the Roundup line, and for three Surmise 5 lines and one Cayuse Plus line, reading the gallons as fluid ounces would put the rate near the 2025 median. The reported unit was not changed.
@@ -116,7 +119,7 @@ PureSpray Green 340 gallons on 4.84 acres and Roundup PowerMax 3 248.64 gallons 
 
 Accepted summaries: 11,139 rows, 90,815.58 lb, January through November. These are a countywide summary only. They are never placed as points and never added to application totals or map totals.
 
-Not yet accepted, with no accepted summary for the same operator and month: 1,031 rows, 9,307.08 lb, January through December. They are kept separate and are not in the accepted summary.
+Not yet accepted, with no accepted summary for the same operator and month: 1,031 rows, 9,307.08 lb, January through December. They are kept separate and are not included in any total.
 
 Left out: 116 draft, 15 incomplete or error, 13 superseded, 740 zero-use, and 3 manufacturing-use rows. The manufacturing-use rows are accepted and are screened out by the CDPR 2023 product flag.
 
@@ -135,14 +138,29 @@ Held, not in the pending SQL:
 
 The CDPR input directory must also contain `CHEMICAL_2023.txt` and `PROD_CHEM_2023.txt`, copied from the CDPR 2023 lookup tables, for active-ingredient names.
 
-The 2026 rows are a new source, `cpra-sonoma-ag`, in `public.applications`. The first batch stops if that source already has rows. Each insert uses `on conflict (app_id) do nothing`. No existing row is changed and no aggregate is rebuilt.
+Accepted 2026 rows are a new source, `cpra-sonoma-ag`, in `public.applications`. The 1,668 other 2026 rows go to `staging.pending_applications` as `cpra-sonoma-ag-held`, with a separate `hold_reason` for each group. The 429 late-filed rows go to the same staging table as `cpra-sonoma-ag-late-filed`. Neither staged source is counted in totals or shown on the map.
+
+| File | Expected rows |
+| --- | ---: |
+| `sonoma_main_001.sql` | 8,840 |
+| `sonoma_main_002.sql` | 8,758 |
+| `sonoma_main_003.sql` | 8,751 |
+| `sonoma_main_004.sql` | 8,680 |
+| `sonoma_main_005.sql` | 8,664 |
+| `sonoma_main_006.sql` | 8,485 |
+| `sonoma_main_007.sql` | 8,695 |
+| `sonoma_main_008.sql` | 3,801 |
+| `sonoma_2026_held.sql` | 1,668 |
+| `sonoma_late_filed.sql` | 429 |
+
+Each load file is one transaction. It stops without changing anything if it is run again or if any of its app ids already exist, and it checks the row count and pounds before committing. No existing row is changed and no aggregate is rebuilt. `sonoma_checks.sql` is read-only and raises an error if the loaded groups differ from the expected counts or pounds.
 
 `owner` is `49` plus the two-digit year plus the permit, as in CDPR. Those ids are only in the git-ignored load input and in the SQL written outside the repo.
 
-Undo deletes only `source = 'cpra-sonoma-ag'` for 2026 and this batch's pending rows.
+`sonoma_undo.sql` deletes only `source = 'cpra-sonoma-ag'` for 2026 and this batch's held and late-filed staging rows. It stops if none of those rows remain or if their counts are unexpected.
 
 These 2026 rows are replaced when the state publishes 2026 pesticide use.
 
 The log entry waits for the map rebuild that picks these rows up.
 
-**Confidence: high** for the accepted 2026 lines and the section placement. **Moderate** for the not-yet-accepted and rejected lines, the commodity repeats, and the late-filed lines. **High** for pounds converted with tested rates; the observed pairs with inconsistent rates are blank.
+**Confidence: high** for the accepted 2026 lines and the section placement. **Moderate** for the commodity repeats and the late-filed lines. **High** for pounds converted with tested rates; the observed pairs with inconsistent rates are blank.

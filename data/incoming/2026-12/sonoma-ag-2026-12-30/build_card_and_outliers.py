@@ -3,7 +3,7 @@
 
 Run normalize_sonoma_ag.py first. Neither file holds names, permit numbers or site ids.
 """
-import csv, json
+import csv, datetime, json, math
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -40,11 +40,14 @@ def top(rows, key, total, n=10):
 
 def main():
     rows = list(csv.DictReader(open(RAW / "sonoma-2026-rows.csv", encoding="utf-8")))
+    held = list(csv.DictReader(open(RAW / "sonoma-2026-held-rows.csv", encoding="utf-8")))
+    assert all(r["decision"] in ("load_accepted", "load_unsettled_repeat_commodity")
+               and r["source_status"] in ("ACC/DPR", "ACC/CTY") for r in rows)
     summary = json.load(open(HERE / "normalize_summary.json"))
     monthly = json.load(open(HERE / "sonoma-2026-monthly-summary.json"))
     outliers = json.load(open(RAW / "scratch_card_inputs.json"))["outliers"]
     dates = sorted(iso(r["date"]) for r in rows)
-    lbs = round(sum(float(r["amount"]) for r in rows if r["amount"] != ""), 2)
+    lbs = round(math.fsum(float(r["amount"]) for r in rows if r["amount"] != ""), 2)
     reasons = Counter()
     for r in rows:
         if r["amount"] == "":
@@ -64,6 +67,34 @@ def main():
         by_month.append({"month": m, "label": MONTHS[int(m[5:]) - 1], "rows": len(rr),
                          "lbs_ai": round(sum(float(r["amount"]) for r in rr if r["amount"] != ""), 2),
                          "rows_without_amount": sum(1 for r in rr if r["amount"] == "")})
+    def longdate(d):
+        x = datetime.date.fromisoformat(d)
+        return f"{MONTHS[x.month - 1]} {x.day}"
+
+    start, end = dates[0], dates[-1]
+    period = (f"Accepted permit use reports cover {longdate(start)} to {longdate(end)}, {end[:4]}. "
+              "Reported volume drops sharply after July, so the later months are probably incomplete.")
+
+    def withheld_lbs(rr):
+        return round(math.fsum(float(r["lbs_reported"]) for r in rr
+                          if r["amount_flag"].startswith("withheld") and r["lbs_reported"] != ""), 2)
+
+    def held_block(decision, reason):
+        rr = [r for r in held if r["decision"] == decision]
+        ds = sorted(iso(r["date"]) for r in rr)
+        return {
+            "rows": len(rr),
+            "lbs_ai": round(math.fsum(float(r["amount"]) for r in rr if r["amount"] != ""), 2),
+            "rows_without_amount": sum(1 for r in rr if r["amount"] == ""),
+            "date_start": ds[0] if ds else None,
+            "date_end": ds[-1] if ds else None,
+            "hold_reason": reason,
+            "added_to_application_total": False,
+            "amounts_withheld_rows_kept": sum(1 for r in rr if r["amount_flag"].startswith("withheld")),
+            "pounds_withheld": withheld_lbs(rr),
+        }
+
+    accepted_wh = sum(1 for r in rows if r["amount_flag"].startswith("withheld"))
     dec = summary["pur_2026"]["decisions"]
     by_dec = summary["pur_2026"]["loaded_by_decision"]
     uns = by_dec["load_unsettled_repeat_commodity"]
@@ -78,7 +109,7 @@ def main():
         "coverage": {
             "application_dates": {"start": dates[0], "end": dates[-1]},
             "months": [b["month"] for b in by_month],
-            "note": 'Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.'
+            "note": period
         },
         "totals": {
             "rows": len(rows),
@@ -92,6 +123,7 @@ def main():
         "totals_by_status": {
             k: {"rows": v["rows"], "lbs_ai": v["lbs_ai"], "rows_without_amount": v["rows_without_amount"]}
             for k, v in by_dec.items()
+            if k in ("load_accepted", "load_unsettled_repeat_commodity")
         },
         "by_month": by_month,
         "top_products": top(rows, "product", lbs),
@@ -111,7 +143,15 @@ def main():
             "lbs_ai": uns["lbs_ai"],
             "included_in_totals": True,
             "totals_if_excluded": {"rows": len(rows) - uns["rows"], "lbs_ai": round(lbs - uns["lbs_ai"], 2)},
-            "note": "Accepted lines that repeat another accepted line except for the commodity. Kept until the county says whether they are separate uses."
+            "note": "These are accepted reports that match another accepted report except for the crop or site, and are counted as reported."
+        },
+        "not_yet_accepted": held_block("load_not_yet_accepted", "sonoma_2026_not_yet_accepted"),
+        "rejected_no_accepted_report": held_block("load_rejected_no_accepted_report", "sonoma_2026_rejected_no_accepted_report"),
+        "withheld_outliers": {
+            "rows": sum(1 for r in rows + held if r["amount_flag"].startswith("withheld")),
+            "in_headline": accepted_wh,
+            "outside_headline": sum(1 for r in held if r["amount_flag"].startswith("withheld")),
+            "pounds_withheld_in_headline": withheld_lbs(rows),
         },
         "monthly_summaries": {
             "note": "Monthly summary reports. Countywide only, never placed as points, and never added to the application totals above.",
@@ -123,40 +163,46 @@ def main():
         },
         "unresolved_ingredients": summary.get("unresolved_ingredients", {}),
         "method": {
-            "rows": "Each row is one product line on a permit use report.",
+            "rows": "Each row is one product line on an accepted permit use report.",
             "ingredients": "Each row names the heaviest active ingredient for its registration.",
-            "pounds": "Pounds are the sum of every active ingredient in each product, using the repo rate tables first and, where those have no rate, the median rate seen for the same product and unit in Sonoma CDPR PUR.",
+            "pounds": "Pounds are the sum of every active ingredient in each product, using standard product rates first and, where those have no rate, the median rate state records show for the same product and unit in Sonoma County.",
             "placement": "Every row is placed at the centroid of its reported section. These are section centroids, not field locations.",
             "rounding": "Pounds are rounded to two decimals.",
         },
         "caveats": [
             "These 2026 reports are not on the map yet.",
-            'Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.',
-            "Lines that are not yet accepted, and rejected lines with no accepted report for the same operator and period, are included and labeled by status.",
-            "35 reported amounts are kept on their rows but left out of the pounds because the rate per acre is far above the county's 2025 reports for the same product.",
-            "Monthly summary reports are shown separately and are not part of the application total.",
+            period,
+            f"Only accepted reports are counted. {sum(1 for r in held if r['decision'] == 'load_not_yet_accepted'):,} reports not yet accepted and {sum(1 for r in held if r['decision'] == 'load_rejected_no_accepted_report'):,} rejected reports with no accepted replacement are held separately, outside the totals and the map.",
+            f"{accepted_wh} accepted reports have amounts kept on their rows but left out of the pounds because the rate per acre is far above the county's 2025 reports for the same product. {sum(1 for r in held if r['amount_flag'].startswith('withheld'))} more such amounts are on reports held outside the total.",
+            "The monthly summary section contains accepted monthly summaries only. They are shown separately and are not part of the application total. Monthly summaries that are not yet accepted are in no total.",
             "These rows are replaced when the state publishes 2026 pesticide use.",
         ],
     }
     json.dump(card, open(HERE / "card_data.json", "w"), indent=2)
 
-    flag = {r["source_row"]: r["amount_flag"] for r in rows}
+    flag = {r["source_row"]: r["amount_flag"] for r in rows + held}
     lines = ["# Sonoma County 2026 amounts to check", "",
              "These lines are listed as reported in `PURs 2026.xlsx`, sheet `PermitUseReport`. Nothing was changed or dropped.",
              "The screen compares the product per acre with the median for the same registration and unit in the county's accepted 2025 permit reports, and lists lines at 20 times that median or more.",
              "",
              "Sheet row is the row number in the workbook, counting the header as row 1. Section is township, range and section as reported.",
+             "",
+             f"Of the {len([o for o in outliers if flag.get(str(o['sheet_row'])) == 'withheld_implausible_rate_per_acre'])} amounts withheld, "
+             f"{accepted_wh} are on accepted reports included in the headline and "
+             f"{sum(1 for r in held if r['amount_flag'].startswith('withheld'))} are on reports held outside the headline.",
              ""]
     held = [o for o in outliers if flag.get(str(o["sheet_row"])) == "withheld_implausible_rate_per_acre"]
     review = [o for o in outliers if flag.get(str(o["sheet_row"])) == "review_treated_area"]
     lines += ["## Amounts kept out of the totals", "",
               f"{len(held)} lines. Each row stays in the data as reported. Its pounds are left out of the totals until the county confirms the amount and unit.", "",
-              "| Sheet row | Date | Section | Product | Amount | Unit | Acres | Per acre | 2025 median per acre | Times median | Unit check |",
-              "| ---: | --- | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | --- |"]
+              "| Sheet row | Date | Section | Product | Amount | Unit | Acres | Per acre | 2025 median per acre | Times median | Status | Unit check |",
+              "| ---: | --- | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | --- | --- |"]
     for o in held:
-        lines.append(f"| {o['sheet_row']} | {o['date']} | {o['section']} | {o['product']} | {o['amount']} | {o['unit']} | {o['treated']} | {o['rate_per_acre']} | {o['median_2025']} | {o['times_median']} | {UNIT_NOTE.get(o['sheet_row'], 'No other unit brings the rate near the 2025 median.')} |")
+        lines.append(f"| {o['sheet_row']} | {o['date']} | {o['section']} | {o['product']} | {o['amount']} | {o['unit']} | {o['treated']} | {o['rate_per_acre']} | {o['median_2025']} | {o['times_median']} | {o['status']} | {UNIT_NOTE.get(o['sheet_row'], 'No other unit brings the rate near the 2025 median.')} |")
     lines += ["", "## Treated area to check, amounts kept in the totals", "",
-              f"{len(review)} lines report 0.1 acre or less. The rate per acre is high because the treated area is small, and the reported amount itself is small, so the pounds stay in the totals.", "",
+              f"{len(review)} lines report 0.1 acre or less. The rate per acre is high because the treated area is small, and the reported amount itself is small. "
+              f"{sum(1 for r in rows if r['amount_flag'] == 'review_treated_area')} are on accepted reports and their pounds stay in the totals; "
+              f"{sum(1 for o in review if o['decision'] not in ('load_accepted', 'load_unsettled_repeat_commodity'))} are on reports held outside the totals.", "",
               "| Sheet row | Date | Section | Product | Amount | Unit | Acres |",
               "| ---: | --- | --- | --- | ---: | --- | ---: |"]
     for o in review:
