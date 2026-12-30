@@ -2054,6 +2054,18 @@
       "unit": "applications",
       "link": "/states/michigan/",
       "request_id": "mi-huron-county-herbicide"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "applications",
+      "source": "Newaygo County Road Commission contractor brush control daily records, 2020-2026",
+      "summary": "35 roadside brush control spray days from contractor daily records for 2020-2023, 2025 and 2026, after removing repeated day entries. Gallons are kept as recorded on each day and are not summed. The rows are not mapped.",
+      "counties": [],
+      "state": "MI",
+      "rows": 35,
+      "unit": "spray days",
+      "link": "/states/michigan/",
+      "request_id": "mi-newaygo-county-road-commission-herbicide"
     }
   ]
 }

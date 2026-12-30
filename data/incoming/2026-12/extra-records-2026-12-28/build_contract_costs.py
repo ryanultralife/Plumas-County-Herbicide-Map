@@ -9,7 +9,8 @@ SOURCES = ['contract-costs.csv', os.path.join('..', 'merced-redding-2026-12-29',
            os.path.join('..', 'burbank-cathedral-city-2026-12-29', 'contract-costs.csv'),
            os.path.join('..', 'eve-us-small-releases-2026-12-29', 'contract-costs.csv'),
            os.path.join('..', 'eve-us2-releases-2026-12-29', 'contract-costs.csv'),
-           os.path.join('..', 'ri-east-greenwich', 'contract-costs.csv')]
+           os.path.join('..', 'ri-east-greenwich', 'contract-costs.csv'),
+           os.path.join('..', 'mi-newaygo-crc', 'contract-costs.csv')]
 OUT = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'reference', 'contract_costs.json'))
 
 

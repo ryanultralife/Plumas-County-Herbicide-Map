@@ -28527,11 +28527,12 @@
       "channel": "Email",
       "ref": null,
       "sent": null,
-      "status": "drafted",
-      "received": null,
-      "outcome": null,
-      "effect": null,
-      "notes": "[2026-12-29 evening second half] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r4474341825993240859. The Gmail draft carries the Records Requests label and was checked for redirect links. Copy: records-requests/outbox/2026-12-29-evening-2/06-mi-newaygo-county-road-commission.txt. Requester details given."
+      "status": "delivered",
+      "received": "2026-12-30",
+      "outcome": "2026-12-30: records received: the 2026 brush control bid, seven contractor invoices for 2020-2026, and 29 contractor workbooks of weekly brush control application records for 2020-2023, 2025 and 2026.",
+      "effect": "Prepared, not loaded: 35 spray-day rows after dropping 37 repeated day entries from later weekly workbooks. Gallons are kept as recorded on each day and are not summed. 12 no-spray or no-work days are kept separately. All rows are unmapped. Seven invoice totals are recorded as contract costs; the bid is planned work and kept separate (data/incoming/2026-12/mi-newaygo-crc/).",
+      "notes": "[2026-12-29 evening second half] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r4474341825993240859. The Gmail draft carries the Records Requests label and was checked for redirect links. Copy: records-requests/outbox/2026-12-29-evening-2/06-mi-newaygo-county-road-commission.txt. Requester details given. [tracker 2026-12-30] Release reviewed and prepared.",
+      "updated": "2026-12-30"
     },
     {
       "id": "mi-mecosta-county-road-commission-herbicide",
