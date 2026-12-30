@@ -185,7 +185,8 @@
   function topList(m, names, lim) {
     return Object.keys(m).map(function (k) { return [names ? names[k] : k, m[k], k]; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, lim || 15);
   }
-  function radius(a) { return Math.max(3.5, Math.min(3 + Math.sqrt(a) * 0.9, 18)); }
+  /* Bigger dots hold more records; zoomed out they shrink, so close neighbours stay apart. */
+  function radius(a, zoom) { var f = zoom == null || zoom >= 10 ? 1 : zoom >= 8 ? 0.75 : 0.55; return Math.max(3 + (f > 0.55 ? 0.5 : 0), Math.min(3 + Math.sqrt(a) * 0.9, 18) * f); }
   var STATE_CODES = ' AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY ';
   function requestState(q, names) {
     function known(c) { return c && STATE_CODES.indexOf(' ' + c + ' ') >= 0 ? c : ''; }
@@ -331,9 +332,16 @@
     $('mapStat').onclick = function () { this.classList.toggle('msopen'); };
     if (root.innerWidth > 560) $('mapStat').classList.add('msopen');
     if (root.SprayStateSwitcher && !EMBED) root.SprayStateSwitcher.refresh();
+    layout();
+    if (root.ResizeObserver) new root.ResizeObserver(function () { layout(); if (map) map.invalidateSize(false); }).observe($('scopebar'));
     html.classList.add('sa-ready');
   }
 
+  /* The selector wraps onto more lines on a phone: keep every view starting right below it. */
+  function layout() {
+    var top = (EMBED ? 0 : 46) + $('scopebar').offsetHeight + 'px';
+    ['mapview', 'dataview', 'sciview', 'rawview', 'ledgerview'].forEach(function (id) { $(id).style.top = top; });
+  }
   function donate(join) {
     ledgerCode.then(function () { root.openDonate(); if (join) root.setTimeout(function () { var n = $('netName'); if (n) { n.scrollIntoView({ block: 'center' }); n.focus(); } }, 250); });
   }
@@ -361,6 +369,7 @@
   function render() {
     if (!D) return;
     var t = root._curTab;
+    if (t === 'home') inset();
     if (t === 'data' && dirty.data) { dirty.data = false; $('dataWrap').innerHTML = dataHtml(); root.collapsifyCards($('dataview')); }
     if (t === 'raw' && dirty.raw) { dirty.raw = false; renderSources(); renderRaw(); }
     if (t === 'sci' && dirty.sci) { dirty.sci = false; renderSciScope(); }
@@ -455,12 +464,17 @@
     if (cs.length > lim) {
       var b = map.getBounds().pad(0.15), s = b.getSouth(), n = b.getNorth(), w = b.getWest(), e = b.getEast();
       cs = cs.filter(function (c) { return D.la[c.i] >= s && D.la[c.i] <= n && D.lo[c.i] >= w && D.lo[c.i] <= e; });
-      if (cs.length > lim) cs = cs.slice().sort(function (a, b2) { return b2.a - a.a; }).slice(0, lim);
+      if (cs.length > lim) {   /* too many to draw: keep the fullest dot in each small square of the screen, so no area looks empty */
+        var z = map.getZoom(), size = root.innerWidth < 600 ? 8 : 7, best = {};
+        cs.forEach(function (c) { var p = map.project([D.la[c.i], D.lo[c.i]], z), k = Math.floor(p.x / size) + '_' + Math.floor(p.y / size); if (!best[k] || c.a > best[k].a) best[k] = c; });
+        cs = Object.keys(best).map(function (k) { return best[k]; });
+        if (cs.length > lim) cs = cs.sort(function (a, b2) { return b2.a - a.a; }).slice(0, lim);
+      }
     }
     return cs;
   }
   function dot(c, color, n, hollow, ring) {
-    var L = root.L, o = { renderer: canvas, radius: radius(n), weight: 0.7, color: '#ffffff', opacity: 0.9, fillColor: color, fillOpacity: 0.9 };
+    var L = root.L, o = { renderer: canvas, radius: radius(n, map.getZoom()), weight: 0.7, color: '#ffffff', opacity: 0.9, fillColor: color, fillOpacity: 0.9 };
     if (hollow) { o.color = color; o.weight = 2; o.opacity = 1; o.dashArray = '4 3'; o.fillOpacity = 0.14; }
     if (ring) { o.color = color; o.weight = 2.5; o.fill = false; o.opacity = 0.95; }
     var m = L.circleMarker([D.la[c.i], D.lo[c.i]], o);
@@ -527,7 +541,7 @@
       var t = e.originalEvent && e.originalEvent.target; if (popupOpen || (t && t.closest && t.closest('.leaflet-control,.leaflet-popup,.leaflet-marker-icon'))) return;
       var best = null, bd = 1e9, slop = root.matchMedia && root.matchMedia('(pointer:coarse)').matches ? 30 : 12;
       if (!map.hasLayer(layers['\u25c9 All records'])) return;
-      visible().forEach(function (c) { var d = map.latLngToContainerPoint([D.la[c.i], D.lo[c.i]]).distanceTo(e.containerPoint); if (d <= radius(c.a) + slop && d < bd) { bd = d; best = c; } });
+      visible().forEach(function (c) { var d = map.latLngToContainerPoint([D.la[c.i], D.lo[c.i]]).distanceTo(e.containerPoint); if (d <= radius(c.a, map.getZoom()) + slop && d < bd) { bd = d; best = c; } });
       if (best) openDot(best.i);
     });
     var ll = /^(-?[\d.]+),(-?[\d.]+)$/.exec(q('ll') || ''), z = parseInt(q('z'), 10);
@@ -737,14 +751,18 @@
     $('hmMapped').textContent = fmt(T.n); $('hmPlaces').textContent = fmt(T.places); $('hmAcres').textContent = T.acres ? fmt(T.acres) : 'Not given';
     $('hmAsOf').textContent = 'From the map database, updated ' + dateText(String(D.doc.built).slice(0, 10)) + (T.y0 ? '. Records from ' + span(T.y0, T.y1) + '.' : '.');
     var t = T.kind.t || 0, few = T.n < 500, bits = [];
-    if (t < T.n) bits.push(t ? fmt(t) + ' of the ' + fmt(T.n) + ' records are reported treatments. The rest are plans, permits or standing routes.' : 'None of these records confirms a treatment. They are plans, permits or standing routes.');
+    var rest = [['p', 'plans or notices'], ['e', 'permits'], ['z', 'standing routes or zones'], ['s', 'yearly totals']].filter(function (x) { return T.kind[x[0]]; }).map(function (x) { return x[1]; });
+    rest = rest.length > 1 ? rest.slice(0, -1).join(', ') + ' and ' + rest[rest.length - 1] : rest[0];
+    if (t < T.n) bits.push(t ? fmt(t) + ' of the ' + fmt(T.n) + ' records are reported treatments. The rest are ' + rest + '.' : 'None of these records confirms a treatment. They are ' + rest + '.');
     if (few) bits.push('Records here are still thin: ' + fmt(T.n) + ' with a location so far. We are asking more agencies.');
     if (bits.length) $('saLead').insertAdjacentHTML('beforeend', ' <b>' + esc(bits.join(' ')) + '</b>');
     requestRows().then(function (j) { $('hmReq').textContent = fmt(j.rows.filter(function (r) { return r.sent; }).length); }).catch(function () { $('hmReq').textContent = '\u2014'; });
     inset();
   }
-  function inset() {
-    if (EMBED) return;
+  var insetDone = false;
+  function inset() {   /* drawn the first time Home is on screen, because a hidden map has no size */
+    if (EMBED || insetDone || root._curTab !== 'home') return;
+    insetDone = true;
     var L = root.L, m = L.map('homeInsetMap', { zoomControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, touchZoom: false, preferCanvas: true, zoomSnap: 0.25 });
     L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', { attribution: 'Esri' }).addTo(m);
     m.fitBounds(STATE.box, { padding: [6, 6] });
