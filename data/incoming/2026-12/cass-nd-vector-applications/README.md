@@ -144,4 +144,25 @@ Cass County Vector Control explained the section codes and two records.
 - Record 41265 is 366 bricks applied over 1.66 acres, at 220 bricks per acre. Acres are now 1.66. The recorded value 366 is kept as the briquet count.
 - Record 199798 should have section code 18, not 48. It is placed at the centre of section 13948-18, the same approximate point used for the other rows in that section. That section straddles the Red River, and the side is not confirmed.
 
-The staged CSV SHA-256 is `b972ec70a5852008d70940ac042b57d1e388eaadc5aaf760d616919e9aa3bb3a`. The source metadata hash remains the raw workbook hash.
+The committed CSV SHA-256 is `6dea632bfdc50ca6503be913e49df84a036e7fe268d405ab5efd39c7736f0a78`. The source metadata hash remains the raw workbook hash.
+
+## Section codes 87-98 placement
+
+The 830 unmapped rows with section codes 87-98 are placed from the Cass County Vector Control layer AtvSectionsBeta (https://services3.arcgis.com/FfaYFAGw35NpRJTp/arcgis/rest/services/AtvSectionsBeta/FeatureServer). The layer has 43 polygons. Each polygon has a township name and a section code from 87 to 98.
+
+Township names were matched to PLSS township-range by polygon location: Reed 14049, Barnes 13949, Stanley 13849, Moorhead 13948, Oakport 14048, Mapleton 13950, Warren 13850. Each of the 830 rows matched exactly one polygon by its township/range and section code. No match was ambiguous, and none was skipped.
+
+Each row is placed at a point inside its polygon and labeled as an approximate location. The rows keep their recorded state and county, North Dakota, Cass County. For 187 of these rows the point inside the polygon falls on the Minnesota side of the Red River. Those rows keep the North Dakota label and carry the note that the side is not confirmed.
+
+Counts in the committed CSV, after this placement:
+
+| State | Rows | Mapped | Unmapped |
+|---|---:|---:|---:|
+| North Dakota, Cass County | 19,192 | 10,961 | 8,231 |
+| Minnesota, Clay County | 1,587 | 1,587 | 0 |
+
+Staging still has the 830 rows unmapped. The North Dakota page and the North Dakota map are left as they are until that staging update is applied.
+
+Section 99, section 80, sections 48 and 49, and rows missing township/range or section stay unmapped.
+
+The committed CSV SHA-256 is `6dea632bfdc50ca6503be913e49df84a036e7fe268d405ab5efd39c7736f0a78`. The staging update for these 830 rows is prepared but not applied.

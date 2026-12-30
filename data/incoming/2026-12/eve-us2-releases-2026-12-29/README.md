@@ -24,7 +24,7 @@ Staged by year: 2020: 557; 2021: 479; 2022: 1,578; 2023: 659; 2024: 2,827; 2025:
 - A duplicate copy is a point at the same location with the same attributes. In the 2020-2022 layer the GPS accuracy field may differ between copies. Copies are listed in `ms-mfc-features-not-staged.csv`. Points at the same location with different dates or attributes are kept, because they can be separate visits or spots.
 - Points with no treatment date are in layers named as treated, but nothing records that they were treated. They are not staged. The 473 undated points in the 2024-2025 layer are one block between the 2025 and 2024 records, and all of them also have no spot size.
 - One 2026 point has the treatment date 1970-01-01 and no chemical or spot size. It is not staged.
-- Acres: the 2020-2022 layer records area in square metres, converted at 4,046.8564224 m2 per acre, with the square metres kept. The 2023 layer records acres. The 2024-2025 and 2026 layers record spot size (.01, .05, .1, .25, .5), read as acres. Acres are filled on all 10,574 staged rows and sum to 1,949.391. No product quantities are recorded.
+- Acres: the 2020-2022 layer records area in square metres, converted at 4,046.8564224 m2 per acre, with the square metres kept. The 2023 layer records acres. The 2024-2025 and 2026 layers record spot size (.01, .05, .1, .25, .5), read as acres. Nothing in the release confirms that unit. See "Spot size units, 2024-2026" below. Acres are filled on all 10,574 staged rows and sum to 1,949.391. No product quantities are recorded.
 - Chemicals are recorded only in the 2024-2025 and 2026 layers: glyphosate, imazapyr, glyphosate plus imazapyr (including the value GandI_Combo), or Other. Five staged points are kudzu, the rest cogongrass.
 - County is assigned from the point location using Census county boundaries.
 - No point is within 50 m of a Camp Shelby cogongrass treatment centroid in source 76, so the loads do not overlap.
@@ -109,3 +109,13 @@ Sampled pages are handwritten City of Albuquerque Park Management Division pesti
 
 - Cedar Rapids (`cedar-rapids-ia-city-herbicide`): all 43 scanned pages were reviewed. Five pages list a product: page 1 (2026-04-30, quantity 9 3/4), page 7 (2026-05-01, 2 1/2), page 15 (2026-05-01, 1/4), page 19 (2026-05-01, 1 3/4) and page 23 (2026-04-30, quantity blank). Each is a 1st round visit with the pre-emergent row checked and type "Granular". No product name is written, and the units column is blank. These five are staged unmapped as source 199, `ia_cedar_rapids_contractor_work_orders_2026`. Quantities are kept as written and out of totals. Pages 3 and 10 have product rows checked (page 3 pre-emergent and herbicide, page 10 fertilizer and herbicide) but no type, quantity or product name, so they are not loaded. The other pages have blank product tables. Pages 9 and 22 are rotated and blank. Technician names and street addresses are not stored. The Iowa page is unchanged because the rows are unmapped.
 - Fulton County quote cost-088: the 2024 estimate 1912 reads "Spray guardrails as indicated, IL 27 and IL 28. 11000 LF (~1.20 acre)". The recorded wording matches the source, so it is kept.
+
+## Spot size units, 2024-2026
+
+Nothing in the release confirms that the 2024-2025 and 2026 spot sizes are acres.
+
+- Field name: the field is `size_spot`. In the 2026 layer metadata its alias is "Size of Spot". Neither the name nor the alias gives a unit.
+- Layer metadata: the 2024-2025 layer metadata shows that the source layer also had a field `est_acres`, and that `est_acres` was deleted from the delivered shapefile on 2026-12-29. The delivered file does not contain those values, and the metadata does not say how `est_acres` related to `size_spot`. The 2026 layer metadata has no acres field.
+- Contract and bid wording: the 2024, 2025 and 2026 contracts and bid packets say contractors report treatments in the ESRI Field Maps "Invasive Treatment Reporting" map. They do not define the spot-size choices or their units. The 2026 invitation for bids describes treatment needs from "small patches (<0.1 acre)" to "large infestations (5+ acres)", but it does not say that spot size is recorded in acres.
+
+The values .01, .05, .1, .25 and .5 are the same order of magnitude as the 2023 `acres` values, which are mostly 0.05 to 0.25. That similarity is not a confirmation of the unit. The acres on the 2024-2026 rows remain as loaded, read as acres, and should be treated as unconfirmed until the source states the unit.
