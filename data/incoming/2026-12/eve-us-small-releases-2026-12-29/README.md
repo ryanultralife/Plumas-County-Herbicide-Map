@@ -1,7 +1,5 @@
 # December 29 evening smaller out-of-state releases
 
-Loaded from the December 29 evening releases. Arizona source 193 and the earlier corrections pull request were left unchanged.
-
 ## Lancaster County, Pennsylvania, mosquito applications, 2024-2026
 
 Tracker id: pa-lancaster-county-herbicide. Staging source 196, `pa_lancaster_county_mosquito_applications_2024_2026`.
@@ -16,15 +14,19 @@ Staged: 926 rows, all with coordinates. 59 adulticide and 867 larvicide.
 | 2025 | 338 |
 | 2026 | 418 |
 
-No earlier Lancaster County mosquito application source was found. Lancaster County already had PA DEP black fly treatments (5), PA DEP pesticide treatment areas (165) and a PA Game Commission spongy moth spray (1). Those are different programs. The DEP treatment areas are permits, not the county mosquito logs. None of the 5 DEP black fly sites is within 0.002 degrees of these coordinates.
+The larvicide rate-times-area question was already asked in the 2026-12-29 evening tracker note and in the thank-you reply sent that day. No earlier Lancaster County mosquito application source was found under another name. Lancaster County already had PA DEP black fly treatments (5), PA DEP pesticide treatment areas (165) and a PA Game Commission spongy moth spray (1). Those are different programs. These mosquito rows were not held in an earlier batch.
 
-Acres are filled on 573 rows and sum to 82.673. Larvicide areas recorded in square feet or catchbasins were not converted to acres. Nine AquaDUET adulticide rows report hundreds of acres at named sites, from 153.6 to 513.2. Those reported acres match rate times amount, but they are not plausible for point sites. The reported acres stay in the row properties, the acres column is blank, and they are left out of acre totals.
+Nine AquaDUET adulticide rows report 153.6 to 513.2 acres. AquaDUET is a truck-mounted ULV adulticide, and hundreds of acres per run at about 1 oz/acre is normal for that method. The source field comments do not describe these rows as spot treatments. The reported acres are restored to the acres column. Monroe County, PA kept a 598.71 acre adulticide row as reported, so keeping these reported ULV acres is consistent with that earlier mosquito load.
+
+180 larvicide rows record the area in square feet. Those areas are converted to acres at 43,560 sq ft per acre. The recorded square feet stay in `area_as_recorded`. The converted square-foot areas sum to 3.705762 acres. Catch-basin counts, 163 rows, are not converted. One larvicide row records 0 acres and stays blank.
+
+Acres are filled on 762 rows and sum to 3,038.668425.
 
 Applicator names and site names are not stored, because many site names include street addresses. Municipality and coordinates are kept.
 
-The larvicide rate-times-area question was already asked. It is not asked again here.
+Pennsylvania staged state and federal records are 9,196. The Pennsylvania page and map include these 926 applications. The page does not publish an acre total for this load.
 
-Pennsylvania staged state and federal records went from 8,270 to 9,196. The Pennsylvania page and map were updated.
+The scanned spray records are 192 pages: 2023, 66 pages; 2024, 54 pages; 2025, 22 pages; 2026, 50 pages. Sampled pages are pesticide application records for parks and county property, mostly herbicides such as Rodeo and Killzall, plus notification forms. They are not the same mosquito records as the adulticide and larvicide spreadsheets. They are not yet transcribed, so the tracker status stays delivered.
 
 ## Grundy County, Illinois, pesticide spraying log
 
@@ -39,50 +41,44 @@ The scanned log is two pages. Page 1 is handwritten and headed "Pesticide Sprayi
 
 No acres are recorded. No coordinates are recorded, so the rows are unmapped and the Illinois map image is unchanged. Street addresses, the applicator name and the certification number are not stored.
 
-On 26 October 2026, the Ranger Pro row is written with EPA number 432-1532, and the Round Up Quik Pro row is written with EPA number 524-517. Other rows use 524-517 for Ranger Pro and 432-1532 for Round Up Quik Pro. The EPA numbers on those two rows look swapped. The EPA numbers are kept as written in the row properties, with a note that they do not match the other rows. The staged chemical names follow the product names on the form.
+On 26 October 2026, the Ranger Pro row is written with EPA number 432-1532, and the Round Up Quik Pro row is written with EPA number 524-517. Other rows use 524-517 for Ranger Pro and 432-1532 for Round Up Quik Pro. The EPA numbers are kept as written, with a note that they do not match the other rows. The staged chemical names follow the product names on the form.
 
-Illinois staged records went from 20,418 to 20,435. The Illinois page count excludes the tollway roadside source, so the displayed count went from 19,244 to 19,261.
+The Illinois page count is 19,261. That page count excludes the tollway roadside source.
 
-## Not loaded
+## Fulton County, Illinois, non-application material
 
-### Topeka, Kansas, contracts
+Tracker id: il-fulton-county-il-herbicide-2026-12-24.
 
-Tracker id: ks-topeka-city-herbicide. Three Lawrence Pest Control contract and amendment PDFs are pest and rodent control service contracts. They are not application records and were not loaded.
+Recorded in `non-application-reference.csv` and `contract-costs.csv`, and added to `data/reference/contract_costs.json`. These figures are quotes and planned locations, not confirmed applications, and they are kept out of spray totals.
 
-### Fulton County, Illinois
+| Document | Contractor as printed | Date | Scope | Amount |
+|---|---|---|---|---:|
+| Estimate 1912, file named KDM Signed Quote, 2024 | JIMAX Landscape LLC | 2024-05-15 | Spray guardrails on IL 27 and IL 28, 11,000 LF (about 1.20 acre) | $2,348.50 |
+| Estimate 2011 | JIMAX Landscape LLC | 2025-02-28 | Spray guardrails, 37,700 LF (about 4.3 acre) | $5,492.32 |
+| Estimate 2147 | JIMAX Landscape LLC | 2026-03-06 | Guardrail and maintenance spraying, 6.70 acre total area | $6,125.15 |
 
-Tracker id: il-fulton-county-il-herbicide-2026-12-24. The zip has three signed contractor quotes, two spray-location maps (2025, and 2026 with maintenance sheds) and six safety data sheets. These are quotes, planned or mapped locations, and product sheets, not confirmed application logs. They were not loaded and are kept out of spray totals.
+The 2025 spray-location map marks road segments in red. The 2026 map marks additional road segments and two county maintenance sheds. Street addresses of those sheds are not recorded here.
 
-### Minnesota Department of Agriculture license list
+Safety data sheets name Roundup PROMAX, Alligare Diuron 80 DF, Chlorsulfuron 75, Escort XP, imazapyr 4 SL and Oust XP. Those names are products supplied as sheets, not evidence of application.
 
-Tracker id: mn-mda-pesticide-division-alt. Data Request 26-258 included an active applicator license spreadsheet. It was received and withheld. The file is not in this repository, and no individual details from it are published. This follows the earlier Pennsylvania pesticide business license list, which was licensing data and was not staged. Nothing from the Minnesota list was staged.
+Signatures and personal contact details are not recorded.
 
-## Large scans, not transcribed
+## Topeka, Kansas, contracts and location lists
 
-### Lancaster County scanned spray records
+Tracker id: ks-topeka-city-herbicide.
 
-Four scanned PDFs: 2023, 66 pages; 2024, 54 pages; 2025, 22 pages; 2026, 50 pages. 192 pages in all. The sampled pages are handwritten pesticide application records and blank notification forms. The 2023 scans are earlier than the 2024-2026 spreadsheets, so they would add a year that is not in the loaded spreadsheets. The later scans may overlap the spreadsheets. They are worth transcribing later, especially 2023, but they are a large handwritten set and were not transcribed.
+Contract No. 51722 is with Lawrence Pest Control Company for pest and rodent control services for the Building and General Services Division. The annual cost is $26,630. The contract runs through 31 October 2024, and may be renewed for three additional one-year periods. Amendment No. 1 extends it through 31 October 2025. Amendment No. 2 extends it through 31 October 2026. This is building pest and rodent service, not a herbicide application record. The three annual figures are in `contract-costs.csv`.
 
-### Cedar Rapids, Iowa
+Three scanned location lists, 31 pages, record places and dates, such as blight roundabout, median and bridge/lot lists. They do not record products or amounts. They were not transcribed.
 
-Tracker id: cedar-rapids-ia-city-herbicide. One scanned PDF, 43 pages, of Greg's Services work orders, mostly for city departments. Sampled pages show a date, a service type and a location, and the product table is blank. They are not worth transcribing for product or amount unless other pages fill in the product table. Not transcribed.
+## Cedar Rapids, Iowa
 
-### Topeka location lists
+Tracker id: cedar-rapids-ia-city-herbicide.
 
-Three scanned PDFs, 9, 5 and 17 pages, 31 pages in all. They are handwritten location lists with dates, titled like "Blight Roundabout List", "Blight Median Spray List" and "WEED CONTROL/BRIDGES-LOTS". They record places and dates, not products or amounts. They could support a location-and-date list, but they would not add chemical or acreage records. Not transcribed.
+One scanned PDF, 43 pages, of Greg's Services work orders. Sampled pages show a date, a service type and a location, and the product table is blank. Not transcribed.
 
-## Cass County, North Dakota, section codes 87-98
+## Minnesota Department of Agriculture license list
 
-Not edited. The AtvSectionsBeta layer has 43 polygons. Codes 87, 88 and 89 each occur once, in Reed. The other codes repeat across named townships, so a code alone does not identify one polygon.
+Tracker id: mn-mda-pesticide-division-alt.
 
-The staged Cass vector rows with section codes 87-98 number 830, and all 830 are unmapped. Each of those rows also has a PLSS township-range. The layer stores township names, not PLSS numbers. Matching the polygons to PLSS townships by location gives:
-
-- Reed: 14049
-- Barnes: 13949
-- Stanley: 13849
-- Moorhead: 13948
-- Oakport: 14048
-- Mapleton: 13950
-- Warren: 13850
-
-With that inferred match, every code and township-range pair in the 830 rows matches one polygon. All 830 could be placed if that match is accepted. Codes 87 and 89 account for 15 of those rows and are unique even without the township. This is a location inference, not a field join, because the layer has no PLSS township field.
+Data Request 26-258 included an active applicator license spreadsheet. It was received and withheld. The file is not in this repository, and no individual details from it are published. Nothing from the list was staged.

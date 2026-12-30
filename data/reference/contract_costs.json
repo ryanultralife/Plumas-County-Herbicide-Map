@@ -1,7 +1,7 @@
 {
  "metadata": {
   "label": "Contract, purchase or budget figure only; not evidence of spraying.",
-  "figure_count": 226,
+  "figure_count": 232,
   "basis_note": "Each figure has its own basis and unit. Do not add figures from different bases, and do not add overlapping figures such as a table total and its line items."
  },
  "groups": [
@@ -3344,6 +3344,108 @@
      "scope": "materials for knotweed treatment",
      "source": "data/incoming/2026-12/midday-releases-2026-12-29/rutland-vt-purchase-reference.csv",
      "note": "Purchase of one unit of 41% glyphosate concentrate. Not an application."
+    }
+   ]
+  },
+  {
+   "basis": "quote_total",
+   "basis_label": "Quote total",
+   "figures": [
+    {
+     "cost_id": "cost-088",
+     "request_id": "il-fulton-county-il-herbicide-2026-12-24",
+     "agency": "Fulton County Highway Department",
+     "state": "IL",
+     "document": "JIMAX Landscape LLC Estimate 1912",
+     "date_or_term": "2024-05-15",
+     "vendor": "JIMAX Landscape LLC",
+     "cost_item": "Quote for spraying guardrails on IL 27 and IL 28: 11000 LF (about 1.20 acre)",
+     "amount_usd": 2348.5,
+     "unit": "whole quote",
+     "scope": "guardrail_spraying",
+     "source": "Fulton County FOIA response 2026-12-28; file named KDM Signed Quote 2024.pdf",
+     "note": "Quote, accepted 2024-05-16. The file name says KDM, but the estimate is printed as JIMAX Landscape LLC. Not evidence of spraying."
+    },
+    {
+     "cost_id": "cost-089",
+     "request_id": "il-fulton-county-il-herbicide-2026-12-24",
+     "agency": "Fulton County Highway Department",
+     "state": "IL",
+     "document": "JIMAX Landscape LLC Estimate 2011",
+     "date_or_term": "2025-02-28",
+     "vendor": "JIMAX Landscape LLC",
+     "cost_item": "Quote to spray guardrails as indicated: 37700 LF (about 4.3 acre)",
+     "amount_usd": 5492.32,
+     "unit": "whole quote",
+     "scope": "guardrail_spraying",
+     "source": "Fulton County FOIA response 2026-12-28; Fulton Co Guardrail 2025 Signed.pdf",
+     "note": "Quote, accepted 2025-03-04. Not evidence of spraying."
+    },
+    {
+     "cost_id": "cost-090",
+     "request_id": "il-fulton-county-il-herbicide-2026-12-24",
+     "agency": "Fulton County Highway Department",
+     "state": "IL",
+     "document": "JIMAX Landscape LLC Estimate 2147",
+     "date_or_term": "2026-03-06",
+     "vendor": "JIMAX Landscape LLC",
+     "cost_item": "Quote for guardrail and maintenance spraying as directed: 6.70 acre total area",
+     "amount_usd": 6125.15,
+     "unit": "whole quote",
+     "scope": "guardrail_and_maintenance_spraying",
+     "source": "Fulton County FOIA response 2026-12-28; Fulton County 2026 Spraying Signed.pdf",
+     "note": "Quote, accepted 2026-03-09. Not evidence of spraying."
+    }
+   ]
+  },
+  {
+   "basis": "annual_contract_cost",
+   "basis_label": "Annual contract cost",
+   "figures": [
+    {
+     "cost_id": "cost-091",
+     "request_id": "ks-topeka-city-herbicide",
+     "agency": "City of Topeka Building and General Services Division",
+     "state": "KS",
+     "document": "City of Topeka Contract No. 51722",
+     "date_or_term": "through 2024-10-31",
+     "vendor": "Lawrence Pest Control Company",
+     "cost_item": "Annual cost for pest and rodent control services",
+     "amount_usd": 26630.0,
+     "unit": "per year",
+     "scope": "building_pest_and_rodent_control",
+     "source": "City of Topeka release; 51722 - Lawrence Pest Control Company.pdf",
+     "note": "Building pest and rodent control services, not a herbicide application record. Renewable for three additional one-year periods."
+    },
+    {
+     "cost_id": "cost-092",
+     "request_id": "ks-topeka-city-herbicide",
+     "agency": "City of Topeka Building and General Services Division",
+     "state": "KS",
+     "document": "Amendment No. 1 to City of Topeka Contract No. 51722",
+     "date_or_term": "through 2025-10-31",
+     "vendor": "Lawrence Pest Control Company",
+     "cost_item": "Renewal cost for pest and rodent control services",
+     "amount_usd": 26630.0,
+     "unit": "per year",
+     "scope": "building_pest_and_rodent_control",
+     "source": "City of Topeka release; 52476 Amendment 1",
+     "note": "Renewal of the building pest and rodent control contract. Not evidence of spraying."
+    },
+    {
+     "cost_id": "cost-093",
+     "request_id": "ks-topeka-city-herbicide",
+     "agency": "City of Topeka Building and General Services Division",
+     "state": "KS",
+     "document": "Amendment No. 2 to City of Topeka Contract No. 51722",
+     "date_or_term": "through 2026-10-31",
+     "vendor": "Lawrence Pest Control Company",
+     "cost_item": "Renewal cost for pest and rodent control services",
+     "amount_usd": 26630.0,
+     "unit": "per year",
+     "scope": "building_pest_and_rodent_control",
+     "source": "City of Topeka release; 53472 Amendment 2",
+     "note": "Renewal 2 of 3 of the building pest and rodent control contract. Not evidence of spraying."
     }
    ]
   }
