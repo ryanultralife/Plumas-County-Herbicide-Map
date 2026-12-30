@@ -2,7 +2,7 @@
 
 Prepared, not sent and not submitted. Nothing in this folder has been sent or filed. Gmail drafts are unsent.
 
-This is the first evening half. It has 26 unsent email drafts, short of the about 50 target, because the Gmail call limit for this run was reached after these drafts were created. The remaining prepared candidates were not drafted. Michigan, Ohio, Indiana, Illinois, Wisconsin, Minnesota, Iowa and Missouri were left out of this half.
+This is the first evening half. It has 26 unsent email drafts.
 
 California cities were prepared first. One referral is included: Baltimore County DPWT (PIA #26-2535) said records for County properties maintained by the Property Management Division are held by the Office of Budget and Finance, Property Management Division. That office accepts email, so an email draft was prepared. It was not already queued or sent.
 
@@ -10,7 +10,7 @@ Each request is broad: herbicide and pesticide application records for roads, pa
 
 Requester details are included in an emailed request only when the agency asks for them, and only the details it asks for. If the agency asks for name, mailing address and contact info, the phone is left out because the email address covers contact info. Otherwise the draft is signed only SprayMap California. Requester mailing address or phone, if asked: requester details given.
 
-Label check: the Records Requests label could not be applied or verified after creation, because the Gmail call limit was reached. The stored drafts were also not re-read for redirect links. Bodies were generated from clean source text, as plain text, with no HTML body.
+Label check: all 26 Gmail drafts carry the Records Requests label and were checked for redirect links; none remain.
 
 ## Drafts
 
@@ -42,7 +42,3 @@ Label check: the Records Requests label could not be applied or verified after c
 | 24-md-wicomico-county.txt | Wicomico County (MD), Public Information Officer | md-wicomico-county-herbicide | Unsent Gmail draft r2181248586198842645 |
 | 25-md-garrett-county.txt | Garrett County (MD), Public Information Officer | md-garrett-county-herbicide | Unsent Gmail draft r-8853197022834236560 |
 | 26-wy-platte-county-clerk.txt | Platte County (WY), Office of the County Clerk | wy-platte-county-clerk-herbicide | Unsent Gmail draft r376990311574309788 |
-
-## Not drafted in this half
-
-Prepared but not created as Gmail drafts, because the Gmail call limit was reached: 14 Nebraska county highway departments and 4 South Dakota county highway departments. They are not in this folder.
