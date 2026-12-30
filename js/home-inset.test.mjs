@@ -70,7 +70,7 @@ test('captions use real counts and keep plans, work orders, and water tests out 
   assert.ok(states.length >= 1);
   assert.equal(preview.states.CA.sites, 1270);
   assert.equal(preview.states.CA.results, 75153);
-  assert.equal(sites, 1836);
+  assert.equal(sites, 1874);
 });
 
 test('regional framing comes from the view data', () => {

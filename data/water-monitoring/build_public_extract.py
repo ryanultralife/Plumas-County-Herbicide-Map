@@ -53,6 +53,8 @@ STATES_PATH = ROOT / "data" / "water_tests" / "states.json"
 SUMMARY_PATH = HERE / "public_extract_summary.json"
 FOLLOWUP_PATH = HERE / "followup_monitoring_results.csv.gz"
 CA_COAST_PATH = HERE / "ca_coast_monitoring_results.csv.gz"
+INDIANA_PATH = HERE / "indiana_monitoring_results.csv.gz"
+INDIANA_DATASET = "in_idem_fixed_station_wqp"
 SDWIS_DATASET = "ca_bay_socal_sdwis"
 SDWIS_NOTE = (
     "Approximate system location: the center of this water system's service area, "
@@ -74,14 +76,18 @@ STATE_AGENCIES = {
     "Minnesota Department of Agriculture": "MN",
     "Minnesota Pollution Control Agency": "MN",
     "Texas Commission on Environmental Quality": "TX",
+    "Indiana Department of Environmental Management": "IN",
 }
 # Sites within 150 m of another state's boundary, measured against the
 # U.S. Census Bureau TIGER/Line 2023 state boundaries.
 NEAR_BORDER_SITES = {
     "MDNR-226/2.6": "MO",
     "TDECWR_WQX-TNW000005596": "VA",
+    "INSTOR_WQX-15201": "IL",
+    "INSTOR_WQX-15054": "IL",
+    "INSTOR_WQX-9941": "OH",
 }
-BORDER_NAMES = {"MO": "Missouri", "VA": "Virginia"}
+BORDER_NAMES = {"MO": "Missouri", "VA": "Virginia", "IL": "Illinois", "OH": "Ohio"}
 PACKED_STATES = {"CA"}
 PACKED_COLUMNS = (0, 1, 2, 4, 5)
 ALREADY_SHOWN_DATASETS = {
@@ -202,6 +208,7 @@ def load_all_rows() -> list[dict]:
         rows.extend(load())
     rows.extend(load_followup_rows())
     rows.extend(load_followup_rows(CA_COAST_PATH))
+    rows.extend(load_followup_rows(INDIANA_PATH))
     return rows
 
 
@@ -258,6 +265,37 @@ def hold_reason(row: dict) -> str | None:
         return None
     m = re.search(r"(?:^|; )hold=([a-z_]+)", row.get("qa_note") or "")
     return m.group(1) if m else None
+
+
+def indiana_one_per_sample(samples: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Show one Indiana result per chemical per sample.
+
+    IDEM measures some chemicals twice in one sample, in ng/L and in ug/L. The
+    ng/L result is shown. Held rows are already gone from samples, so a ug/L
+    result is shown when its ng/L partner was held. A ug/L detection is also
+    shown when the ng/L result is unquantified. Other datasets pass through.
+    """
+
+    def rank(row: dict) -> int:
+        if row.get("unit") == "ng/L":
+            return 1 if row.get("detect_status") == "non_detect" else 3
+        return 2 if row.get("detect_status") in ("detect", "estimated_detect") else 0
+
+    best: dict[tuple, dict] = {}
+    for row in samples:
+        if row.get("dataset") != INDIANA_DATASET:
+            continue
+        key = (row.get("sample_id"), row.get("analyte"))
+        kept = best.get(key)
+        if kept is None or rank(row) > rank(kept):
+            best[key] = row
+    shown, dropped = [], []
+    for row in samples:
+        if row.get("dataset") == INDIANA_DATASET and best[(row.get("sample_id"), row.get("analyte"))] is not row:
+            dropped.append(row)
+        else:
+            shown.append(row)
+    return shown, dropped
 
 
 def usgs_replicate_lines(path: Path) -> set[int]:
@@ -555,6 +593,10 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             left_off_by_source[row.get("dataset") or ""] += 1
             continue
         samples.append(row)
+    samples, second_results = indiana_one_per_sample(samples)
+    for row in second_results:
+        left_off["indiana_second_result_same_sample"] += 1
+        left_off_by_source[row["dataset"]] += 1
 
     sites: dict[tuple, dict] = {}
     by_station: dict[tuple, tuple] = {}
