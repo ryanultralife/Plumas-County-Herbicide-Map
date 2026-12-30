@@ -29,6 +29,8 @@ jobs:
         run: python3 -m pip install shapely && python3 scripts/test_watershed_build.py && node --test js/watersheds.test.mjs
       - name: Temporary Madera 2026 summary
         run: node --test js/madera-2026.test.mjs
+      - name: Temporary Sonoma 2026 summary
+        run: node --test js/sonoma-2026.test.mjs
       - name: PLSS centroid and PUR collapse tests
         run: python3 scraper/test_plss.py && python3 scraper/test_pur.py && python3 scraper/test_classify.py
       - name: State pages with California's tabs
