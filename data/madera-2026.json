@@ -1,0 +1,320 @@
+{
+  "title": "Madera County 2026 pesticide use (all pesticides)",
+  "county": "Madera",
+  "year": 2026,
+  "source": "Madera County Agricultural Commissioner pesticide use reports, received December 29, 2026",
+  "generated": "2026-12-29",
+  "status": "Not yet shown on the map",
+  "unit": "pounds of active ingredient",
+  "totals": {
+    "rows": 100431,
+    "lbs_ai": 6574599.22,
+    "date_start": "2026-01-01",
+    "date_end": "2026-12-28",
+    "rows_with_amount": 75115,
+    "rows_without_amount": 25316,
+    "rows_without_amount_by_reason": {
+      "adjuvant_no_active_ingredient": 25306,
+      "no_conversion_available": 7,
+      "withheld_implausible_quantity": 3
+    }
+  },
+  "by_month": [
+    {
+      "month": "2026-01",
+      "label": "January",
+      "rows": 6516,
+      "lbs_ai": 738253.5,
+      "rows_without_amount": 1378
+    },
+    {
+      "month": "2026-02",
+      "label": "February",
+      "rows": 8567,
+      "lbs_ai": 498681.55,
+      "rows_without_amount": 2711
+    },
+    {
+      "month": "2026-03",
+      "label": "March",
+      "rows": 10927,
+      "lbs_ai": 446331.81,
+      "rows_without_amount": 3033
+    },
+    {
+      "month": "2026-04",
+      "label": "April",
+      "rows": 14662,
+      "lbs_ai": 987433.15,
+      "rows_without_amount": 3317
+    },
+    {
+      "month": "2026-05",
+      "label": "May",
+      "rows": 11643,
+      "lbs_ai": 1173435.85,
+      "rows_without_amount": 2786
+    },
+    {
+      "month": "2026-06",
+      "label": "June",
+      "rows": 14031,
+      "lbs_ai": 1168699.48,
+      "rows_without_amount": 3144
+    },
+    {
+      "month": "2026-07",
+      "label": "July",
+      "rows": 15354,
+      "lbs_ai": 800583.21,
+      "rows_without_amount": 3898
+    },
+    {
+      "month": "2026-08",
+      "label": "August",
+      "rows": 6560,
+      "lbs_ai": 316089.94,
+      "rows_without_amount": 1886
+    },
+    {
+      "month": "2026-09",
+      "label": "September",
+      "rows": 2703,
+      "lbs_ai": 69746.49,
+      "rows_without_amount": 644
+    },
+    {
+      "month": "2026-10",
+      "label": "October",
+      "rows": 3946,
+      "lbs_ai": 108539.18,
+      "rows_without_amount": 1001
+    },
+    {
+      "month": "2026-11",
+      "label": "November",
+      "rows": 4048,
+      "lbs_ai": 107734.7,
+      "rows_without_amount": 1032
+    },
+    {
+      "month": "2026-12",
+      "label": "December",
+      "rows": 1474,
+      "lbs_ai": 159070.36,
+      "rows_without_amount": 486
+    }
+  ],
+  "top_ingredients": [
+    {
+      "name": "Sulfur",
+      "lbs_ai": 2443162.55,
+      "share_pct": 37.2,
+      "rows": 4557
+    },
+    {
+      "name": "Mineral oil",
+      "lbs_ai": 1694745.85,
+      "share_pct": 25.8,
+      "rows": 2133
+    },
+    {
+      "name": "Glyphosate, potassium salt",
+      "lbs_ai": 452720.65,
+      "share_pct": 6.9,
+      "rows": 4668
+    },
+    {
+      "name": "Glyphosate, isopropylamine salt",
+      "lbs_ai": 285580.82,
+      "share_pct": 4.3,
+      "rows": 3115
+    },
+    {
+      "name": "Glufosinate-ammonium",
+      "lbs_ai": 246978.12,
+      "share_pct": 3.8,
+      "rows": 5670
+    },
+    {
+      "name": "Potassium N-methyldithiocarbamate",
+      "lbs_ai": 237951.1,
+      "share_pct": 3.6,
+      "rows": 37
+    },
+    {
+      "name": "1,3-Dichloropropene",
+      "lbs_ai": 137429.4,
+      "share_pct": 2.1,
+      "rows": 18
+    },
+    {
+      "name": "Pendimethalin",
+      "lbs_ai": 102311.55,
+      "share_pct": 1.6,
+      "rows": 930
+    },
+    {
+      "name": "Methoxyfenozide",
+      "lbs_ai": 67419.97,
+      "share_pct": 1.0,
+      "rows": 2803
+    },
+    {
+      "name": "Methyl bromide",
+      "lbs_ai": 60046.26,
+      "share_pct": 0.9,
+      "rows": 32
+    },
+    {
+      "name": "Copper hydroxide",
+      "lbs_ai": 52670.69,
+      "share_pct": 0.8,
+      "rows": 779
+    },
+    {
+      "name": "Kaolin",
+      "lbs_ai": 47985.93,
+      "share_pct": 0.7,
+      "rows": 42
+    },
+    {
+      "name": "Oxyfluorfen",
+      "lbs_ai": 40488.95,
+      "share_pct": 0.6,
+      "rows": 3084
+    },
+    {
+      "name": "Copper sulfate (pentahydrate)",
+      "lbs_ai": 40483.7,
+      "share_pct": 0.6,
+      "rows": 86
+    },
+    {
+      "name": "Sodium hypochlorite",
+      "lbs_ai": 37629.9,
+      "share_pct": 0.6,
+      "rows": 11
+    },
+    {
+      "name": "Other ingredients",
+      "other": true,
+      "ingredient_count": 302,
+      "lbs_ai": 626993.78,
+      "share_pct": 9.5
+    }
+  ],
+  "top_crops": [
+    {
+      "name": "Almonds",
+      "lbs_ai": 2576760.16,
+      "share_pct": 39.2,
+      "rows": 51634
+    },
+    {
+      "name": "Wine grapes",
+      "lbs_ai": 1409632.71,
+      "share_pct": 21.4,
+      "rows": 7009
+    },
+    {
+      "name": "Grapes (other or unspecified)",
+      "lbs_ai": 1050439.34,
+      "share_pct": 16.0,
+      "rows": 7831
+    },
+    {
+      "name": "Pistachios",
+      "lbs_ai": 609548.83,
+      "share_pct": 9.3,
+      "rows": 14492
+    },
+    {
+      "name": "Processing tomatoes",
+      "lbs_ai": 371675.49,
+      "share_pct": 5.7,
+      "rows": 1280
+    },
+    {
+      "name": "Tangerines",
+      "lbs_ai": 102558.12,
+      "share_pct": 1.6,
+      "rows": 1339
+    },
+    {
+      "name": "Oranges",
+      "lbs_ai": 68977.84,
+      "share_pct": 1.0,
+      "rows": 1737
+    },
+    {
+      "name": "Roadsides and other rights-of-way",
+      "lbs_ai": 62354.4,
+      "share_pct": 0.9,
+      "rows": 838
+    },
+    {
+      "name": "Forage corn",
+      "lbs_ai": 40970.88,
+      "share_pct": 0.6,
+      "rows": 1597
+    },
+    {
+      "name": "Water areas",
+      "lbs_ai": 33278.94,
+      "share_pct": 0.5,
+      "rows": 81
+    },
+    {
+      "name": "Peaches",
+      "lbs_ai": 28620.77,
+      "share_pct": 0.4,
+      "rows": 358
+    },
+    {
+      "name": "Walnuts",
+      "lbs_ai": 21074.71,
+      "share_pct": 0.3,
+      "rows": 559
+    },
+    {
+      "name": "Figs",
+      "lbs_ai": 12029.93,
+      "share_pct": 0.2,
+      "rows": 859
+    },
+    {
+      "name": "Cherries",
+      "lbs_ai": 9060.99,
+      "share_pct": 0.1,
+      "rows": 768
+    },
+    {
+      "name": "Buildings and structures",
+      "lbs_ai": 8899.76,
+      "share_pct": 0.1,
+      "rows": 6357
+    },
+    {
+      "name": "Other crops and sites",
+      "other": true,
+      "site_count": 47,
+      "lbs_ai": 168716.35,
+      "share_pct": 2.6,
+      "rows": 3692
+    }
+  ],
+  "method": {
+    "rows": "Each row is one product line on a use report. Monthly summary reports are dated the first of their month.",
+    "pounds": "Pounds are the sum of every active ingredient in each product.",
+    "ingredients": "Products with more than one active ingredient are split among those ingredients in proportion to their weights in the same product. A row with several ingredients is counted once under each of them, so ingredient row counts overlap.",
+    "crops": "Crops and sites are the use sites named on the reports, with simplified names.",
+    "other": "Entries reported by fewer than three operators are grouped under Other.",
+    "rounding": "Pounds are rounded to two decimals. Any rounding difference is absorbed by the largest entry in each list so the entries add up to the total."
+  },
+  "caveats": [
+    "These 2026 reports are not on the map yet. They will be added when the map is next updated.",
+    "The most recent months may be incomplete, because some reports have not been filed or processed yet.",
+    "These pounds use a corrected method that counts every active ingredient in a product, so they are not directly comparable with the earlier years shown on the map."
+  ]
+}

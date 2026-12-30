@@ -33,6 +33,7 @@
 <script src="js/water-tests.js"></script>
 <script src="js/home-inset.js"></script>
 <script src="js/watersheds.js"></script>
+<script src="js/madera-2026.js"></script>
 <script src="js/timber-trends.js"></script>
 <script src="js/drinking-water-sources.js"></script>
 <script src="js/timber-harvest.js"></script>
@@ -1157,6 +1158,7 @@ function populateScopeBar(){
   var pbox=document.getElementById('placeSearch'); if(pbox&&SCOPE.place&&PLACE_BY[SCOPE.place]&&document.activeElement!==pbox) pbox.value=PLACE_BY[SCOPE.place].name;
   syncEmbedCredit();
   if(window.renderNewBubble) renderNewBubble();  /* regions known now */
+  if(window.Madera2026) Madera2026.syncLink();
 }
 function populateCountyOptions(){
   var cs=document.getElementById('scopeCounty'); if(!cs) return;
@@ -1175,6 +1177,7 @@ function setScope(region,county){
   var note=document.getElementById('scopeNote');
   if(note) note.textContent=scopeNoteText();
   syncEmbedCredit();
+  if(window.Madera2026) Madera2026.syncLink();
   if(map){fitScope(); rebuildLayers(); updateMapStat();}
   var dv=document.getElementById('dataview'); if(dv&&dv.style.display!=='none') renderData();
   var rv=document.getElementById('rawview'); if(rv&&rv.style.display!=='none'){RAW_ROWS=null; renderRaw();}
@@ -1704,6 +1707,7 @@ function buildMap(){
       h+='</div>';
     }
     if(c.pur2025_note) h+='<div style="margin-top:4px;color:#666">'+_esc(c.pur2025_note)+'</div>';
+    if(name==='Madera' && window.Madera2026) h+=Madera2026.countyPanelHtml();
     if(c.naming) h+='<div style="margin-top:6px"><b>Operator names:</b> '+ctyN(c.naming.named)+' of '+ctyN(c.naming.apps)+' mapped applications have a named operator ('+c.naming.pct+'%).</div>';
     if(c.requests&&c.requests.length){
       var L=sum.request_status_legend||{};
@@ -2151,12 +2155,15 @@ function collapsifyCards(root){
 function renderData(){
   var wrap=document.getElementById('dataWrap'); if(!wrap) return;
   if(!_dataInit){wrap.innerHTML='<p style="color:#777;padding:24px 0">Loading statewide data…</p>';}
-  Promise.all([loadCells(),loadJuris(),loadOperatorNames(),loadOperatorCoverage(),loadContacts()]).then(function(){
+  var jobs=[loadCells(),loadJuris(),loadOperatorNames(),loadOperatorCoverage(),loadContacts()];
+  if(window.Madera2026 && SCOPE.county==='Madera' && !SCOPE.place) jobs.push(Madera2026.load());
+  Promise.all(jobs).then(function(){
     _dataInit=true;
     if(!document.getElementById('scopeRegion')||!document.getElementById('scopeRegion').options.length) populateScopeBar();
     wrap.innerHTML=renderDataHtml();
     if(window.Watersheds) Watersheds.mountData(wrap);
     if(window.TimberTrends) TimberTrends.mount(wrap);
+    if(window.Madera2026) Madera2026.mount(wrap);
     collapsifyCards(wrap);
   }).catch(function(){wrap.innerHTML='<p style="color:#a00;padding:24px 0">Data unavailable. Try reloading.</p>';});
 }
@@ -2193,6 +2200,7 @@ function renderDataHtml(){
   h.push('<div class="kpi"><div class="n">'+_fmt(cs.length)+'</div><div class="l">Mapped ~sections</div></div>');
   h.push('<div class="kpi"><div class="n">'+yrspan+'</div><div class="l">Years covered</div></div>');
   h.push('</div>');
+  if(window.Madera2026 && Madera2026.shouldShow()) h.push('<div id="madera2026Slot"></div>');
 
   if(yk.length){var _yrNote=yk.some(function(y){return +y>=2024;})
       ? 'California publishes statewide Pesticide Use Reports with a multi-year lag; <b>2020&ndash;2023</b> are now complete for every county. The <b>2024</b> figures here were obtained directly from CDPR by public-records request for the five Northern Sierra counties (Butte, Tehama, Lassen, Plumas, Sierra)'+(yk.some(function(y){return +y>=2025;})?', and <b>Plumas 2025&ndash;2026</b> directly from the county&rsquo;s own permit records':'')+'; the rest of California is not yet public past 2023.'
