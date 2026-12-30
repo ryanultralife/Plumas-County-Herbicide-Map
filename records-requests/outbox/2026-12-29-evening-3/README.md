@@ -41,7 +41,7 @@ Willows, Lindsay, Atwater, Selma, La Habra Heights and Taft were prepared as pla
 
 | File | Agency | Tracker row | Where it is |
 |---|---|---|---|
-| 19-blm-nv-elko-district-foia-portal.txt | Bureau of Land Management, Nevada State Office FOIA, Elko District Office records | blm-nv-elko-district-foia | Portal text prepared, not submitted |
+| 19-blm-nv-elko-district-foia-portal.txt | Bureau of Land Management, Nevada State Office FOIA, Elko District Office records | blm-nv-elko-district-foia | Portal text prepared, not submitted. Fee waiver requested; if the waiver is not granted, a fee estimate is requested before any cost is incurred; we do not agree to pay fees. Portal cost limit: $0. |
 | 20-fl-indian-river-county-portal.txt | Indian River County (FL), public records, JustFOIA portal | fl-indian-river-county-herbicide | Portal text prepared, not submitted |
 
 ## Not drafted as email
