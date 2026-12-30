@@ -74,9 +74,20 @@
     return monthName(months[0]) + ' through ' + monthName(months[months.length - 1]) + ' ' + year;
   }
 
+  function otherLast(list) {
+    var rows = (list || []).slice();
+    rows.sort(function (a, b) {
+      if (!!a.other === !!b.other) return 0;
+      return a.other ? 1 : -1;
+    });
+    return rows;
+  }
+
   function reasonText(byReason) {
     if (!byReason) return '';
-    return Object.keys(byReason).map(function (key) {
+    return Object.keys(byReason).filter(function (key) {
+      return +byReason[key];
+    }).map(function (key) {
       var label = REASON_LABEL[key] || 'rows with no pounds shown';
       return fmt(byReason[key]) + ' ' + label;
     }).join('; ');
@@ -100,7 +111,7 @@
 
   function namedTable(rows, nameHeader) {
     return '<table><thead><tr><th>' + esc(nameHeader) + '</th><th>Pounds</th><th>Share</th></tr></thead><tbody>' +
-      (rows || []).map(function (row) {
+      otherLast(rows).map(function (row) {
         return '<tr><td>' + esc(displayName(row.name)) + '</td><td>' + lbs(row.lbs_ai) + '</td><td>' +
           esc(share(row.share_pct)) + '</td></tr>';
       }).join('') + '</tbody></table>';
@@ -122,19 +133,27 @@
     var end = t.date_end || dates.end;
     var repeats = d.unsettled_repeat_commodity || {};
     var withheld = d.withheld_outliers || {};
+    var withheldCount = withheld.in_headline ||
+      ((t.rows_without_amount_by_reason || {}).withheld_implausible_quantity) || 0;
+    var pending = d.not_yet_accepted ||
+      (d.not_fully_accepted && d.not_fully_accepted.combined) || null;
+    var rejected = d.rejected_no_accepted_report ||
+      (d.rejected && (d.rejected.combined || d.rejected['REJ/DPR'])) || null;
     var monthly = d.monthly_summaries || {};
     var monthlyAccepted = monthly.accepted || {};
     var cardId = opts.cardId || 'county2026Card';
     var monthlyId = opts.monthlyCardId || 'county2026MonthlyCard';
-    var county = d.county || opts.county || '';
+    var pendingLabel = opts.pendingLabel || 'reports not yet accepted';
     var h = [];
 
     h.push('<div class="card" id="' + esc(cardId) + '">');
     h.push('<h2>' + esc(d.title) + '</h2>');
     h.push('<p class="sub">' + esc(d.source) + '.</p>');
     h.push('<p class="sub">All pesticides, not only herbicides. These 2026 reports are not on the map yet.</p>');
-    h.push('<div class="datedbanner">Accepted reports cover ' + esc(dateRange(start, end)) +
-      '. Reported volume drops sharply after July, so the later months are probably incomplete.</div>');
+    h.push('<div class="datedbanner">' + (opts.banner ||
+      ('Accepted reports cover ' + esc(dateRange(start, end)) +
+        '. Reported volume drops sharply after July, so the later months are probably incomplete.')) +
+      '</div>');
     h.push('<div class="kpis">');
     h.push('<div class="kpi"><div class="n">' + fmt(t.rows) + '</div><div class="l">Reported use rows</div></div>');
     h.push('<div class="kpi"><div class="n">' + lbs(t.lbs_ai) + ' lb</div><div class="l">Pounds of active ingredient</div></div>');
@@ -145,17 +164,29 @@
       h.push('<p class="note">' + fmt(t.rows_without_amount) + ' accepted rows have no pounds shown: ' +
         esc(reasonText(t.rows_without_amount_by_reason)) + '.</p>');
     }
-    h.push(outsideLine('reports not yet accepted', d.not_yet_accepted));
-    h.push(outsideLine('rejected reports with no accepted replacement', d.rejected_no_accepted_report));
+    h.push(outsideLine(pendingLabel, pending));
+    h.push(outsideLine('rejected reports with no accepted replacement', rejected));
+    if (opts.earlierTotalNote) {
+      h.push('<p class="note">' + esc(opts.earlierTotalNote) + '</p>');
+    }
+    if (opts.monthlyIncludedNote) {
+      h.push('<p class="note">' + esc(opts.monthlyIncludedNote) + '</p>');
+    }
     if (withheld.in_headline || withheld.outside_headline) {
       h.push('<p class="note">' + fmt(withheld.in_headline || 0) +
         ' amounts in the counted reports' +
         (withheld.outside_headline ? ', and ' + fmt(withheld.outside_headline) + ' more in the rejected reports,' : '') +
         ' are left out of the pounds because they are far above the usual rate for the same product.</p>');
+    } else if (withheldCount) {
+      h.push('<p class="note">' + fmt(withheldCount) +
+        ' amounts are left out of the pounds because they are far above the usual rate for the same product.</p>');
     }
     if (repeats.rows) {
       h.push('<p class="note">' + fmt(repeats.rows) +
         ' counted reports match another accepted report except for the crop or site, and are counted as reported.</p>');
+    }
+    if (opts.extraNote) {
+      h.push('<p class="note">' + esc(opts.extraNote) + '</p>');
     }
     h.push('<h3>By month</h3>');
     h.push(monthTable(d.by_month));
@@ -205,6 +236,7 @@
     lbs: lbs,
     displayName: displayName,
     dateRange: dateRange,
-    html: html
+    html: html,
+    otherLast: otherLast
   };
 })(typeof window !== 'undefined' ? window : globalThis);

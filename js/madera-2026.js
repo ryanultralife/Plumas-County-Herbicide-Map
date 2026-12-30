@@ -1,37 +1,16 @@
 /* Temporary static summary of Madera County 2026 pesticide use reports.
-   These figures stay out of map totals, charts, and the new-data log.
-   Remove this file, data/madera-2026.json, and the index.html hooks when the map is rebuilt. */
+   Headline figures count accepted reports only. These figures stay out of map
+   totals, charts, and the new-data log. Remove this file, data/madera-2026.json,
+   js/county-2026-summary.js, and the index.html hooks when the map is rebuilt. */
 (function (root) {
   var DATA_URL = 'data/madera-2026.json';
   var cached = null;
   var pending = null;
   var pendingReveal = false;
   var renderGen = 0;
-  var REASON_LABEL = {
-    adjuvant_no_active_ingredient: 'adjuvant or spreader lines with no active ingredient',
-    no_conversion_available: 'rows with no conversion to pounds',
-    withheld_implausible_quantity: 'rows whose amount was withheld because the quantity looked implausible'
-  };
 
-  function esc(value) {
-    return String(value == null ? '' : value)
-      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  }
-
-  function fmt(n) {
-    var x = +n;
-    if (!isFinite(x)) return '0';
-    return x.toLocaleString('en-US');
-  }
-
-  function wholeLbs(n) {
-    return Math.round(+n || 0).toLocaleString('en-US');
-  }
-
-  function share(n) {
-    var x = +n;
-    if (!isFinite(x)) return '';
-    return x.toLocaleString('en-US', { maximumFractionDigits: 1 }) + '%';
+  function summary() {
+    return root.County2026Summary;
   }
 
   function scope() {
@@ -52,15 +31,6 @@
     }
   }
 
-  function otherLast(list) {
-    var rows = (list || []).slice();
-    rows.sort(function (a, b) {
-      if (!!a.other === !!b.other) return 0;
-      return a.other ? 1 : -1;
-    });
-    return rows;
-  }
-
   function load() {
     if (cached) return Promise.resolve(cached);
     if (pending) return pending;
@@ -78,68 +48,20 @@
     return pending;
   }
 
-  function reasonText(byReason) {
-    if (!byReason) return '';
-    return Object.keys(byReason).map(function (key) {
-      var label = REASON_LABEL[key] || key.replace(/_/g, ' ');
-      return fmt(byReason[key]) + ' ' + label;
-    }).join('; ');
-  }
-
-  function monthTable(rows) {
-    return '<table><thead><tr><th>Month</th><th>Reported use rows</th><th>Pounds</th></tr></thead><tbody>' +
-      (rows || []).map(function (row) {
-        return '<tr><td>' + esc(row.label) + '</td><td>' + fmt(row.rows) + '</td><td>' + wholeLbs(row.lbs_ai) + '</td></tr>';
-      }).join('') + '</tbody></table>';
-  }
-
-  function namedTable(rows, nameHeader) {
-    return '<table><thead><tr><th>' + esc(nameHeader) + '</th><th>Pounds</th><th>Share</th></tr></thead><tbody>' +
-      otherLast(rows).map(function (row) {
-        return '<tr><td>' + esc(row.name) + '</td><td>' + wholeLbs(row.lbs_ai) + '</td><td>' + esc(share(row.share_pct)) + '</td></tr>';
-      }).join('') + '</tbody></table>';
-  }
-
   function html(d) {
-    if (!d) return '';
+    var shared = summary();
+    if (!shared || !d) return '';
     var t = d.totals || {};
-    var method = d.method || {};
-    var caveats = d.caveats || [];
-    var h = [];
-    h.push('<div class="card" id="madera2026Card">');
-    h.push('<h2>' + esc(d.title) + '</h2>');
-    h.push('<p class="sub">' + esc(d.source) + '. ' + esc(d.status) + '.</p>');
-    h.push('<p class="sub">This summary covers all pesticides reported in Madera County in 2026, including herbicides, insecticides, fungicides, fumigants, and other pesticides.</p>');
-    if (caveats.length) {
-      h.push('<div class="datedbanner">' + caveats.map(function (c) { return esc(c); }).join(' ') + '</div>');
-    }
-    h.push('<div class="kpis">');
-    h.push('<div class="kpi"><div class="n">' + fmt(t.rows) + '</div><div class="l">Reported use rows</div></div>');
-    h.push('<div class="kpi"><div class="n">' + wholeLbs(t.lbs_ai) + ' lb</div><div class="l">Pounds of active ingredient</div></div>');
-    h.push('<div class="kpi"><div class="n">' + esc(t.date_start) + ' to ' + esc(t.date_end) + '</div><div class="l">Dates covered</div></div>');
-    h.push('<div class="kpi"><div class="n">' + fmt(t.rows_without_amount) + '</div><div class="l">Rows with no amount</div></div>');
-    h.push('</div>');
-    if (t.rows_without_amount_by_reason) {
-      h.push('<p class="note">' + fmt(t.rows_without_amount) + ' reported use rows have no pound amount: ' +
-        esc(reasonText(t.rows_without_amount_by_reason)) + '.</p>');
-    }
-    h.push('<p class="note">This summary always shows all of Madera County\'s 2026 reports. The application-type filter above does not change it. These figures are not added to the mapped totals.</p>');
-    h.push('<h3>By month</h3>');
-    h.push(monthTable(d.by_month));
-    h.push('<h3>Top active ingredients</h3>');
-    h.push(namedTable(d.top_ingredients, 'Active ingredient'));
-    h.push('<p class="note">A reported use row with more than one active ingredient is counted once under each ingredient, so ingredient row counts overlap and should not be added up.</p>');
-    h.push('<h3>Crops and sites</h3>');
-    h.push(namedTable(d.top_crops, 'Crop or site'));
-    var notes = [];
-    if (method.rows) notes.push(method.rows);
-    if (method.pounds) notes.push(method.pounds);
-    if (method.ingredients) notes.push(method.ingredients);
-    if (method.crops) notes.push(method.crops);
-    if (method.other) notes.push(method.other);
-    if (notes.length) h.push('<p class="note">' + notes.map(esc).join(' ') + '</p>');
-    h.push('</div>');
-    return h.join('');
+    return shared.html(d, {
+      cardId: 'madera2026Card',
+      county: 'Madera',
+      pendingLabel: 'reports not fully accepted',
+      banner: 'Accepted reports cover ' + shared.esc(shared.dateRange(t.date_start, t.date_end)) +
+        '. The most recent months may be incomplete.',
+      earlierTotalNote: 'The total shown earlier on this card included those rows.',
+      monthlyIncludedNote: 'Monthly summary reports are part of this total.',
+      extraNote: 'These pounds use a corrected method, so they aren\'t directly comparable with earlier years on the map.'
+    });
   }
 
   function expandCard(card) {
@@ -255,7 +177,6 @@
 
   root.Madera2026 = {
     DATA_URL: DATA_URL,
-    esc: esc,
     html: html,
     load: load,
     mount: mount,
@@ -265,7 +186,8 @@
     openFromCounty: openFromCounty,
     countyPanelHtml: countyPanelHtml,
     afterRender: afterRender,
-    otherLast: otherLast,
-    wholeLbs: wholeLbs
+    otherLast: function (list) {
+      return summary() ? summary().otherLast(list) : list;
+    }
   };
 })(typeof window !== 'undefined' ? window : globalThis);
