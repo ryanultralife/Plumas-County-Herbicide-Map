@@ -16,7 +16,8 @@ The forms were transcribed by eye. Applicator names and certification numbers ar
 
 - 4 rows, one per form. 3 are herbicide applications. Page 4 is a grub insecticide and is labeled as an insecticide application.
 - Amounts and units are as handwritten in "Total applied". The forms do not say whether the gallons are product or diluted mix. No pounds are derived, and amounts are not summed.
-- All 4 rows are unmapped. The forms give a street address without a town, and page 2 gives no location.
+- 3 rows are mapped at one approximate point (43.802056, -82.997918): pages 1, 3 and 4. Approximate point: 250 E Huron Ave is the Huron County Building in Bad Axe, Michigan, according to Huron County (https://www.co.huron.mi.us/departments). The form gives no town; the town is taken from the county release and the county address. Coordinates are the U.S. Census Bureau address-range geocode for 250 E Huron Ave, Bad Axe, MI 48413, not the exact treated area.
+- Page 2 is unmapped because its location is blank. The county's other forms are not used to infer where that application happened.
 - Page 2 is dated after page 3. The dates are kept as written.
 - A read-only check of the database on 2026-12-30 found no earlier Huron County records.
 

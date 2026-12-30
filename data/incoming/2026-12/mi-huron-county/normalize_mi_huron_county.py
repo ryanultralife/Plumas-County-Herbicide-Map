@@ -19,9 +19,13 @@ FORMS = [
     (4, '2026-07-30', '250 E Huron', 'Applied Grub Control', 'Grubs', 'Mineiro 2F', 'Imidacloprid', '91234-137', '6', 'gal', '8:06', '8:30'),
 ]
 
+LAT, LON = '43.802056', '-82.997918'
+MAPPED_LOCATIONS = {'250 E Huron Ave', '250 E Huron'}
+LOCATION_BASIS = 'Approximate point: 250 E Huron Ave is the Huron County Building in Bad Axe, Michigan, according to Huron County (https://www.co.huron.mi.us/departments). The form gives no town; the town is taken from the county release and the county address. Coordinates are the U.S. Census Bureau address-range geocode for 250 E Huron Ave, Bad Axe, MI 48413, not the exact treated area.'
+
 FIELDS = ['record_id', 'request_id', 'source_page', 'application_date', 'location_as_written', 'service_checked',
           'target_checked', 'product', 'active_ingredient', 'epa_reg_no', 'total_applied_as_recorded', 'unit_as_recorded',
-          'time_in', 'time_out', 'kind', 'location_status', 'confidence', 'note']
+          'time_in', 'time_out', 'kind', 'location_status', 'lat', 'lon', 'location_basis', 'confidence', 'note']
 
 
 def rows():
@@ -51,7 +55,10 @@ def rows():
             'time_in': tin,
             'time_out': tout,
             'kind': 'insecticide application' if insect else 'herbicide application',
-            'location_status': 'unmapped',
+            'location_status': 'approximate' if loc in MAPPED_LOCATIONS else 'unmapped',
+            'lat': LAT if loc in MAPPED_LOCATIONS else '',
+            'lon': LON if loc in MAPPED_LOCATIONS else '',
+            'location_basis': LOCATION_BASIS if loc in MAPPED_LOCATIONS else 'Unmapped: the form gives no verified location.',
             'confidence': 'high' if loc else 'medium',
             'note': ' '.join(note),
         })
@@ -75,14 +82,15 @@ def main():
 
     vals = []
     for r in data:
-        props = {k: r[k] for k in FIELDS if k not in ('record_id', 'request_id')}
-        props['location'] = 'unmapped; the form gives a street address with no town, or no location'
-        vals.append("('MI',%s,%s,%s,'Huron','Huron County',%s,%s,false,NULL,NULL,NULL,%s)" % (
+        props = {k: r[k] for k in FIELDS if k not in ('record_id', 'request_id', 'lat', 'lon')}
+        props['location'] = ('Huron County Building, 250 E Huron Ave, Bad Axe, MI (approximate)' if r['lat'] else 'unmapped; the form gives no location')
+        vals.append("('MI',%s,%s,%s,'Huron','Huron County',%s,%s,false,NULL,%s,%s,%s)" % (
             q(SOURCE_KEY), q(r['record_id']), r['application_date'][:4], q('County buildings and grounds contractor application'),
-            q(r['product']), q(json.dumps(props, ensure_ascii=False))))
+            q(r['product']), r['lat'] or 'NULL', r['lon'] or 'NULL', q(json.dumps(props, ensure_ascii=False))))
     n = len(data)
+    mapped = sum(1 for r in data if r['lat'])
     sql = f"""-- Huron County, Michigan: contractor application forms for county buildings and grounds, 2026.
--- {n} forms, one product each, all unmapped. Prepared for the December 30 daily batch. NOT RUN.
+-- {n} forms, one product each. {mapped} are mapped at an approximate point; page 2 is unmapped. Prepared for the December 30 daily batch. NOT RUN.
 -- Run only at the scheduled batch, with write access. No database writes have been made.
 -- Safe to run twice: the source and the rows are inserted only when missing.
 -- The source id is assigned by staging.sources_id_seq. Look it up afterwards by source_key.
@@ -94,7 +102,7 @@ SELECT
   'Huron County, MI contractor application records for county buildings and grounds, 2026',
   '{sha}',
   {n},
-  'Four scanned contractor forms dated April 15, May 12, May 26 and July 30, 2026, read by eye. Three herbicide applications and one grub insecticide application. Amounts are the handwritten total applied, in pounds or gallons as written. All four are unmapped. Applicator names and certification numbers are not stored.'
+  'Four scanned contractor forms dated April 15, May 12, May 26 and July 30, 2026, read by eye. Three herbicide applications and one grub insecticide application. Amounts are the handwritten total applied, in pounds or gallons as written. Three forms give 250 E Huron Ave, the Huron County Building in Bad Axe, and are mapped at an approximate address point. The form on page 2 gives no location and is unmapped. Applicator names and certification numbers are not stored.'
 WHERE NOT EXISTS (
   SELECT 1 FROM staging.sources WHERE source_key = '{SOURCE_KEY}'
 );
@@ -118,8 +126,8 @@ BEGIN
   SELECT count(*), count(lat) INTO n, m
   FROM staging.state_records
   WHERE source_key = '{SOURCE_KEY}';
-  IF n <> {n} OR m <> 0 THEN
-    RAISE EXCEPTION 'expected {n} Huron County rows with 0 mapped, found % rows and % mapped', n, m;
+  IF n <> {n} OR m <> {mapped} OR (SELECT count(lon) FROM staging.state_records WHERE source_key = '{SOURCE_KEY}') <> {mapped} THEN
+    RAISE EXCEPTION 'expected {n} Huron County rows with {mapped} mapped, found % rows and % mapped', n, m;
   END IF;
 END $$;
 
@@ -131,7 +139,8 @@ COMMIT;
         f.write(sql)
     summary = {
         'rows': n,
-        'mapped': 0,
+        'mapped': mapped,
+        'unmapped': n - mapped,
         'herbicide_rows': sum(1 for r in data if r['kind'] == 'herbicide application'),
         'insecticide_rows': sum(1 for r in data if r['kind'] == 'insecticide application'),
         'csv_sha256': sha,

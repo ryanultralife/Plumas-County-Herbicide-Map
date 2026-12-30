@@ -1,7 +1,8 @@
 {
  "rows": 4,
- "mapped": 0,
+ "mapped": 3,
+ "unmapped": 1,
  "herbicide_rows": 3,
  "insecticide_rows": 1,
- "csv_sha256": "8aea7ea15dd3320405344fa7684df201b3515a469bc03ddd16b75034eccdc147"
+ "csv_sha256": "b89978290e4526dcae81fd1daf65cba6b7a511ef3579c4ad09c57497d1f02455"
 }
