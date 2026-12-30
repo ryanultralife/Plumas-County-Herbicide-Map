@@ -214,11 +214,16 @@ def main():
             year="2021", period="January-December 2021", site_group="NTS basin", site_as_written=basin, product_as_written=prod,
             product="Lifeline", amount_as_written=amt, amount=amt, unit="gal", record_level="annual total for the basin and product",
             note="As reported by LandCare in the Chemical Pesticide Usage Reports. The report says no pesticides were used at the San Joaquin Marsh in 2021.")
-    add(report="2021 annual report", source_file=f, source_location="Table 2: Pesticide Usage Comparison (report p. 14)",
-        year="2021", period="January-December 2021", site_group="Other IRWD facilities", site_as_written="Other IRWD Facilities",
-        product_as_written="", product="not named", amount_as_written="3", amount="3", unit="gal", record_level="annual total for a group of facilities",
-        in_totals="no", flags="product and individual facilities not named; held out of totals until checked",
-        note="Table 2 gives 3 gal of prioritized chemical pesticides for Other IRWD Facilities in 2021, with no product or site breakdown.")
+    t21 = re.sub(r"\s+", " ", t)
+    assert "the only additional site where herbicide was applied was the San Joaquin Reservoir" in t21
+    assert "A total of 3 gallons of Roundup Pro Max Herbicide was used at the reservoir for the period of January-December 2021." in t21
+    add(report="2021 annual report", source_file=f, source_location="Table 2: Pesticide Usage Comparison (report p. 15); San Joaquin Reservoir (report p. 10)",
+        year="2021", period="January-December 2021", site_group="Other IRWD facilities (reservoir)", site_as_written="San Joaquin Reservoir",
+        product_as_written="Roundup Pro Max Herbicide", product="Roundup Pro Max", amount_as_written="3 gallons", amount="3", unit="gal", record_level="annual total for a group of facilities",
+        in_totals="yes", flags="",
+        note="Report p. 10: a total of 3 gallons of Roundup Pro Max Herbicide was used at San Joaquin Reservoir in January-December 2021, along the dam face and around the reservoir. Table 2 reports the same amount for Other IRWD Facilities. The 2021 report does not state the active ingredient. The site comes from pages 6 and 10 of the same 2021 report; the product comes from page 10.")
+    # The 2021 report does not state the active ingredient.
+    apps[-1]["active_ingredient"] = ""
 
     # ---- 2023
     t = txt["2023"]; f = FILES["2023"][1]
@@ -238,7 +243,7 @@ def main():
         product_as_written="Roundup (glyphosphate)", product="Roundup", amount_as_written="approximately 5.891 gallons", amount="5.891", unit="gal",
         record_level="period total for the site and product", flags="amount written as approximate")
 
-    # ---- 2024: Appendix C-2 herbicide data summary, read by eye from the page images (PDF pp. 199-200)
+    # ---- 2024: Appendix C-2 herbicide data summary, digital text verified visually (PDF pp. 199-200)
     f = FILES["2024"][1]
     C2 = [
         # date, site, product, sqft, oz, gal, site total
@@ -270,7 +275,7 @@ def main():
         ("04/11/2024", "SJM Zone 2", "Triclopyr-4", "7130", "46", "0.359375", ""),
         ("04/10/2024", "SJM Zone 2", "Triclopyr-4", "6320", "40", "0.3125", ""),
         ("04/19/2024", "SJM Zone 3", "Triclopyr-4", "7130", "46", "0.359375", "3.015625"),
-        ("04/18/2024", "SJM Zone 3", "Triclopyr-4", "6200", "40", "0.3125", ""),
+        ("04/18/3034", "SJM Zone 3", "Triclopyr-4", "6200", "40", "0.3125", ""),
         ("05/16/2024", "SJM Zone 3", "Roundup Pro-Max", "54000", "300", "2.34375", ""),
         ("04/24/2024", "SJM Zone 4", "Roundup Pro-Max", "43200", "300", "2.34375", "2.34375"),
         ("04/18/2024", "San Joaquin Reservoir", "Prosecutor", "54,000", "225", "1.7578125", "19.5"),
@@ -291,12 +296,12 @@ def main():
         m, dd, y = d.split("/")
         grp = "San Joaquin Marsh" if site.startswith("SJM") else ("Recycled Water Reservoir Sites (Other IRWD facilities)" if site == "San Joaquin Reservoir" else "NTS basin")
         flags, note = [], "Appendix C-2 gives ounces and gallons; gallons = ounces / 128 on every row."
-        if site == "SJM Zone 3" and d == "04/18/2024":
-            flags.append("Table 3 in the report body prints this date as 04/18/3034; Appendix C-2 prints 04/18/2024")
+        if site == "SJM Zone 3" and d == "04/18/3034":
+            flags.append("application date unclear: both Table 3 and Appendix C-2 print 04/18/3034; normalized application date left blank")
         if site == "Marshburn" and prod == "Roundup Pro-Max" and sqft == "800":
             note += " Table 3 lists this 0.1875 gal Roundup Pro-Max line on a second 10/31/2024 entry with the Ranger line."
         add(report="2024 annual report (revised)", source_file=f, source_location="Appendix C-2 Herbicide Data Summary (PDF pp. 199-200)",
-            year="2024", period=d, application_date=f"{y}-{int(m):02d}-{int(dd):02d}", date_as_written=d, site_group=grp, site_as_written=site,
+            year="2024", period="unclear" if y != "2024" else d, application_date="" if y != "2024" else f"{y}-{int(m):02d}-{int(dd):02d}", date_as_written=d, site_group=grp, site_as_written=site,
             product_as_written=prod, amount_as_written=gal, amount=gal, unit="gal", quantity_oz_as_written=oz, area_treated_sqft_as_written=sqft,
             record_level="single dated application line", confidence="medium",
             flags="; ".join(flags), note=note + (f" Site total printed {stot} gal." if stot else ""))

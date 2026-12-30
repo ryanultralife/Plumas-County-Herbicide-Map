@@ -19,7 +19,7 @@
     },
     "2021": {
       "NTS basin": 14.41,
-      "Other IRWD facilities": 3.0
+      "Other IRWD facilities (reservoir)": 3.0
     },
     "2023": {
       "NTS basin": 6.35938,
@@ -31,8 +31,8 @@
       "Recycled Water Reservoir Sites (Other IRWD facilities)": 19.5
     }
   },
-  "mapped_rows": 30,
-  "rows_held_out_of_totals": 1,
+  "mapped_rows": 31,
+  "rows_held_out_of_totals": 0,
   "pounds_derived": 0,
   "checks": {
     "2020_table_d_total": "9.60",
