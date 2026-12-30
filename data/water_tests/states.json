@@ -40,5 +40,11 @@
     "name": "Tennessee",
     "bounds": [34.9, 36.8, -90.4, -81.6],
     "map": {"lat": 35.8, "lon": -85.0, "z": 7}
+  },
+  "IN": {
+    "name": "Indiana",
+    "bounds": [37.7, 41.8, -88.2, -84.7],
+    "map": {"lat": 39.9, "lon": -86.3, "z": 7},
+    "attribution": "Source: Indiana Department of Environmental Management fixed station monitoring, through the Water Quality Portal."
   }
 }

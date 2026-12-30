@@ -176,9 +176,34 @@ Drinking water covers active community water systems and active facilities in th
 | Suspected miscoded non-detects: 43 Southern California Bight 2023 sediment zeros, 11 San Mateo County 2022 water results stored as 0, and 1 detection below its detection limit | 55 |
 | Ethion detections in ng/L with reporting limits that look like ug/L | 5 |
 
+## Indiana set
+
+`indiana_monitoring_results.csv.gz` holds 27,480 surface-water pesticide sample results from the Indiana Department of Environmental Management (IDEM). `normalize_indiana_monitoring.py` downloads and normalizes them from the Water Quality Portal (organization `INSTOR_WQX`), and `indiana_monitoring_stats.json` has the counts. The portal's data is listed as public domain. No Indiana rows were in the table before this set.
+
+| Dataset | Sites shown | Rows | Rows shown | Dates |
+|---|---:|---:|---:|---|
+| in_idem_fixed_station_wqp | 38 | 27,480 | 27,407 | 2024-01-03 to 2026-05-26 |
+
+The set covers the 2024, 2025 and 2026 Fixed Station Monitoring projects, which test pesticides at about 40 sites across Indiana. It includes 35 pesticides and breakdown products. Desethylatrazine is fetched by name because the portal files it outside the pesticide type. Site names come from IDEM's location descriptions followed by the station code.
+
+### Handling
+
+- IDEM records every unquantified result as "Present Below Quantification Limit" with no value. It has used only this condition since at least 2010, and nearly all field blanks carry it, so these 22,787 results are treated as non-detects. The source condition stays in `qualifier`.
+- Values flagged J above their detection limit are shown as estimated detections.
+- Atrazine and simazine are often measured twice in one sample, once in ug/L and once in ng/L. Both results are kept as reported.
+- Excluded: 13,142 QC rows. Left out of scope: 4,118 fish-tissue results and 19,404 results from the 2024 Blue River and Indian Creek special project and the 2025 Marion County Public Health Department project, to keep the set near 30,000 rows. 2,248 results from three Lake Michigan water-utility intake sites are also left out, in line with not publishing intake locations.
+
+### Held off the map
+
+| Reason | Rows |
+|---|---:|
+| ng/L results whose detection limit is 100 times or more the usual 4 ng/L; where the same sample has a ug/L detection, these are about 8 to 6,000 times higher | 28 |
+| The ug/L panel of one 2025-08-27 sample that reads about 10 ug/L for nearly every chemical, including banned insecticides, while its ng/L panel is ordinary | 26 |
+| Detections matched by contaminated field blanks: 12 endrin and DDT results from 2024-11-14 to 2024-11-18, and 7 ng/L results from 2024-05-22 | 19 |
+
 ## Sites on a state line
 
-Each site stays with the state that contains its coordinates. Within 150 m of another state's boundary, a site sampled by that neighboring state's agency is left off the map, and a site sampled by the state's own agency stays with a note that it is near the state line. This leaves off one Missouri Department of Natural Resources fish-tissue site on the Missouri River (11 results) and adds the note to one Tennessee site on the South Fork Holston River. Fish tissue remains in scope, as it is in the Rhode Island, California, Tennessee and Alabama extracts.
+Each site stays with the state that contains its coordinates. Within 150 m of another state's boundary, a site sampled by that neighboring state's agency is left off the map, and a site sampled by the state's own agency stays with a note that it is near the state line. This leaves off one Missouri Department of Natural Resources fish-tissue site on the Missouri River (11 results) and adds the note to one Tennessee site on the South Fork Holston River and three Indiana sites on the Illinois and Ohio lines. Fish tissue remains in scope, as it is in the Rhode Island, California, Tennessee and Alabama extracts.
 
 ## Load
 

@@ -105,7 +105,7 @@ test('large-site popups name the pesticides that were not detected, newest detec
   }
 });
 
-const statePages = { IA: 'iowa', RI: 'rhode-island', MN: 'minnesota', TX: 'texas', AL: 'alabama', KS: 'kansas', TN: 'tennessee' };
+const statePages = { IA: 'iowa', RI: 'rhode-island', MN: 'minnesota', TX: 'texas', AL: 'alabama', KS: 'kansas', TN: 'tennessee', IN: 'indiana' };
 
 test('state pages keep the spray map and add a separate water-test section', () => {
   for (const [code, slug] of Object.entries(statePages)) {
@@ -200,7 +200,7 @@ test('state water-test map loads lazily, frames the sites and reports failures',
 
 test('new states have extracts, media labels and usable grouped popups', () => {
   const states = JSON.parse(read('../data/water_tests/states.json'));
-  for (const code of ['MN', 'TX', 'AL', 'KS', 'TN']) {
+  for (const code of ['MN', 'TX', 'AL', 'KS', 'TN', 'IN']) {
     assert.ok(states[code], code);
     const data = JSON.parse(read('../data/water_tests/' + code.toLowerCase() + '.geojson'));
     assert.ok(data.features.length > 0, code);

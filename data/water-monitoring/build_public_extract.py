@@ -53,6 +53,7 @@ STATES_PATH = ROOT / "data" / "water_tests" / "states.json"
 SUMMARY_PATH = HERE / "public_extract_summary.json"
 FOLLOWUP_PATH = HERE / "followup_monitoring_results.csv.gz"
 CA_COAST_PATH = HERE / "ca_coast_monitoring_results.csv.gz"
+INDIANA_PATH = HERE / "indiana_monitoring_results.csv.gz"
 SDWIS_DATASET = "ca_bay_socal_sdwis"
 SDWIS_NOTE = (
     "Approximate system location: the center of this water system's service area, "
@@ -74,14 +75,18 @@ STATE_AGENCIES = {
     "Minnesota Department of Agriculture": "MN",
     "Minnesota Pollution Control Agency": "MN",
     "Texas Commission on Environmental Quality": "TX",
+    "Indiana Department of Environmental Management": "IN",
 }
 # Sites within 150 m of another state's boundary, measured against the
 # U.S. Census Bureau TIGER/Line 2023 state boundaries.
 NEAR_BORDER_SITES = {
     "MDNR-226/2.6": "MO",
     "TDECWR_WQX-TNW000005596": "VA",
+    "INSTOR_WQX-15201": "IL",
+    "INSTOR_WQX-15054": "IL",
+    "INSTOR_WQX-9941": "OH",
 }
-BORDER_NAMES = {"MO": "Missouri", "VA": "Virginia"}
+BORDER_NAMES = {"MO": "Missouri", "VA": "Virginia", "IL": "Illinois", "OH": "Ohio"}
 PACKED_STATES = {"CA"}
 PACKED_COLUMNS = (0, 1, 2, 4, 5)
 ALREADY_SHOWN_DATASETS = {
@@ -202,6 +207,7 @@ def load_all_rows() -> list[dict]:
         rows.extend(load())
     rows.extend(load_followup_rows())
     rows.extend(load_followup_rows(CA_COAST_PATH))
+    rows.extend(load_followup_rows(INDIANA_PATH))
     return rows
 
 

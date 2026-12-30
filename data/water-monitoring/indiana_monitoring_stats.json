@@ -1,0 +1,20 @@
+{
+ "rows": 27480,
+ "datasets": {
+  "in_idem_fixed_station_wqp": {
+   "excluded_qc": 13142,
+   "held_field_blank_contamination": 19,
+   "held_implausible_magnitude": 28,
+   "held_suspected_spiked_sample": 26,
+   "idem_below_limit_as_nondetect": 22787,
+   "out_of_scope_other_project": 19404,
+   "out_of_scope_tissue": 4118,
+   "out_of_scope_water_supply_intake": 2248,
+   "raw": 66392,
+   "rows": 27480,
+   "status_detect": 4692,
+   "status_estimated_detect": 1,
+   "status_non_detect": 22787
+  }
+ }
+}
