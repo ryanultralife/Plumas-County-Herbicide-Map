@@ -35,7 +35,7 @@ The mix line lists product names only, such as Buccaneer, Interline, Hyvar, AMS 
 
 Targets are mostly guard rails, signs, rip rap, thistle, Johnson grass, and fire hydrants or phone boxes. One form has a blank target line. One form has a blank location line; its target line names the dog pound and cemetery.
 
-Locations are road and area names, and most forms name several roads. None of the rows is mapped. A road list does not give one verified point, and no road was placed at an approximate point. Staff initials on the forms are not stored. A few locations use a landmark named by a person; those names are not stored, and the location says "a landmark".
+Locations are road and area names, and most forms name several roads. None of the rows is mapped. A road list does not give one verified point, and no road was placed at an approximate point. Staff initials on the forms are not stored. Landmarks that may identify a person, such as a named yard, corner or business, are withheld and replaced with [landmark withheld]. This affects 23 records, including those whose landmarks had already been removed earlier. Public road names are kept.
 
 A read-only check of the database on 2026-12-30 found no earlier Clinton County, Illinois records. Clinton County records already present are in Kentucky and Pennsylvania, which are different counties.
 

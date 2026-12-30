@@ -172,3 +172,43 @@ WHERE s.source_key='ms_mfc_cogongrass_treatments_2020_2026'
 SELECT count(*) AS irwd_page_registrations,count(*)=0 AS passed
 FROM staging.state_page_sources
 WHERE source_key ILIKE '%irwd%';
+
+-- Clinton roads and privacy: expected passed = true.
+WITH c AS (
+ SELECT r.*,p.fields
+ FROM staging.state_records r
+ LEFT JOIN staging.state_page_sources p USING(source_key)
+ WHERE r.source_key='il_clinton_county_highway_spraying_log'
+), checks AS (
+ SELECT count(*) AS rows,
+ count(*) FILTER (WHERE nullif(raw_props->>'location_as_recorded','') IS NOT NULL) AS rows_with_roads,
+ count(*) FILTER (WHERE position('[landmark withheld]' in coalesce(raw_props->>'location_as_recorded',''))>0) AS withheld_rows,
+ count(*) FILTER (WHERE fields->>'Roads as recorded'='location_as_recorded') AS published_rows,
+ md5(string_agg(
+   concat_ws(chr(31),coalesce(c.record_id,''),coalesce(c.operator,''),coalesce(c.activity,''),
+   coalesce(c.chemical,''),coalesce(c.county,''),
+   (SELECT string_agg(coalesce(c.raw_props->>f.key,''),chr(31) ORDER BY f.key COLLATE "C")
+    FROM unnest(ARRAY['application_date','legibility','location','location_as_recorded','mix_as_recorded','target_as_recorded']::text[]) f(key))),
+   chr(30) ORDER BY c.record_id COLLATE "C")) AS fingerprint
+ FROM c
+)
+SELECT rows,rows_with_roads,withheld_rows,published_rows,fingerprint,
+ coalesce(rows=212 AND rows_with_roads=211 AND withheld_rows=23 AND published_rows=212
+          AND fingerprint='6230021dd72dec94b40fd9a9bf9f340d',false) AS passed
+FROM checks;
+
+-- Albuquerque: four verified public-park addresses retained; one unverified address withheld.
+SELECT
+ count(*) FILTER (WHERE record_id='abq2026_r4_099'
+   AND position('[address withheld]' in coalesce(raw_props->>'specific_area_as_recorded',''))>0) AS withheld,
+ count(*) FILTER (WHERE
+   (record_id IN ('abq2026_r8_007','abq2026_r8_008') AND raw_props->>'location_basis' LIKE '%8300 Mendocino%')
+   OR (record_id IN ('abq2026_r9_029','abq2026_r9_032') AND raw_props->>'note' LIKE '%7001 Osuna%')) AS retained_public_parks,
+ (count(*) FILTER (WHERE record_id='abq2026_r4_099'
+   AND position('[address withheld]' in coalesce(raw_props->>'specific_area_as_recorded',''))>0)=1
+  AND count(*) FILTER (WHERE
+   (record_id IN ('abq2026_r8_007','abq2026_r8_008') AND raw_props->>'location_basis' LIKE '%8300 Mendocino%')
+   OR (record_id IN ('abq2026_r9_029','abq2026_r9_032') AND raw_props->>'note' LIKE '%7001 Osuna%'))=4
+ ) AS passed
+FROM staging.state_records
+WHERE source_key='nm_albuquerque_park_management_pesticide_applications_2026';

@@ -34,6 +34,7 @@ Backups and undo SQL are stored separately from the repo. The undo for state-pag
    - Skips a source or record id that already exists. Checks 532 rows and 471 mapped.
 
 5. clinton_il_spraying_log_pending_insert.sql
+   - Use this updated copy, which has landmarks withheld. The registration rejects rows that differ from the reviewed values.
    - Inserts 212 spraying-log rows, all unmapped.
    - Skips a source or record id that already exists. Checks 212 rows and 0 mapped.
 
@@ -117,15 +118,15 @@ Every registered source also shows the standard date, county, product, activity 
   Excluded: `application_id`, `epa_registration_as_recorded`, `location`, `note`, `size_of_area_as_recorded`, `source_page`, `transcription`.
 - **NM — `nm_albuquerque_park_management_pesticide_applications_2026`**: 'Date' → `application_date`, 'Product as recorded' → `product_as_recorded`, 'Public place' → `park_as_recorded`, 'Amount of chemical as recorded' → `amount_of_chemical_as_recorded`, 'Mix rate as recorded' → `mix_rate_as_recorded`, 'Total amount applied as recorded' → `total_amount_applied_as_recorded`, 'Legibility' → `legibility`, 'Location basis' → `location`.
   Excluded: `application_id`, `confidence`, `epa_registration_as_recorded`, `location_basis`, `note`, `source_file`, `source_page`, `specific_area_as_recorded`, `transcription`.
-- **IL — `il_clinton_county_highway_spraying_log`**: 'Date' → `application_date`, 'Product as recorded' → `mix_as_recorded`, 'Target' → `target_as_recorded`, 'Legibility' → `legibility`, 'Location basis' → `location`.
-  Excluded: `amount_as_recorded`, `confidence`, `date_as_recorded`, `form_position`, `location_as_recorded`, `note`, `source_file`, `source_page`, `transcription`, `weather_as_recorded`.
+- **IL — `il_clinton_county_highway_spraying_log`**: 'Date' → `application_date`, 'Product as recorded' → `mix_as_recorded`, 'Target' → `target_as_recorded`, 'Roads as recorded' → `location_as_recorded`, 'Legibility' → `legibility`, 'Location basis' → `location`.
+  Excluded: `amount_as_recorded`, `confidence`, `date_as_recorded`, `form_position`, `note`, `source_file`, `source_page`, `transcription`, `weather_as_recorded`.
 - **MI — `mi_huron_county_buildings_grounds_contractor_applications_2026`**: 'Date' → `application_date`, 'Product as recorded' → `product`, 'Target' → `target_checked`, 'Public place' → `location`, 'Amount as recorded' → `total_applied_as_recorded`, 'Unit as recorded' → `unit_as_recorded`, 'Location basis' → `location_basis`.
   Excluded: `active_ingredient`, `confidence`, `epa_reg_no`, `kind`, `location_as_written`, `location_status`, `note`, `service_checked`, `source_page`, `time_in`, `time_out`.
 - **MI — `mi_newaygo_crc_brush_control_daily_records_2020_2026`**: 'Date' → `application_date`, 'Product as recorded' → `product_names_public`, 'Public area' → `location_as_written`, 'Gallons as recorded (not totaled)' → `gallons_as_recorded`, 'Location basis' → `location`.
   Excluded: `copies_found`, `gallons_note`, `location_status`, `products_listed_on_record`, `record_id`, `record_kind`, `request_id`, `source_files`, `time_as_recorded`, `year`.
 
-Clinton's location_as_recorded is withheld because some entries use landmarks that may identify people. Its records: clinton_il_a03_t, clinton_il_a39_b, clinton_il_a23_b, clinton_il_b29_t, clinton_il_b22_b, clinton_il_a01_b, clinton_il_a23_t, clinton_il_a07_b, clinton_il_b22_t.
-Albuquerque's specific_area_as_recorded is withheld because it contains a street address in abq2026_r4_099. Albuquerque's location_basis is withheld because abq2026_r8_007 and abq2026_r8_008 contain a street address.
+Clinton's location_as_recorded is public as 'Roads as recorded'. Before loading, landmarks that may identify a person were replaced with [landmark withheld] in 23 records; public road names remain. Eight of those records also use the same marker in their notes.
+Albuquerque addresses in abq2026_r8_007 and abq2026_r8_008 are Vineyard Park, and those in abq2026_r9_029 and abq2026_r9_032 are Arroyo del Oso Park and golf course; all four are retained in the stored files. The address in abq2026_r4_099 could not be confirmed as a public park or facility and was replaced with [address withheld]. Albuquerque's specific_area_as_recorded, location_basis and note fields remain off the interactive pages.
 
 Huron's displayed place is the public Huron County Building. Newaygo's displayed area names townships or the county; some long entries are cut to 120 characters by the existing display function.
 
@@ -134,6 +135,10 @@ Clinton and Newaygo have no mapped records. The existing interactive page lists 
 ### Amounts
 
 All five sources have NULL acres. The page totals only the acres field. Extra fields are displayed as individual text values; js/state-app.js does not sum them or convert them to pounds. Newaygo gallons are kept per day. Clinton exposes no amount field. Huron shows its recorded number and recorded unit separately, including one product amount that the form itself records in pounds. Albuquerque keeps each amount and unit as recorded.
+
+### Repository privacy review
+
+All files changed by #471 were scanned for personal information before the load. No other personal information requiring redaction was found. Earlier commits still contain the removed values; pushed history was not rewritten.
 
 ### Visibility
 

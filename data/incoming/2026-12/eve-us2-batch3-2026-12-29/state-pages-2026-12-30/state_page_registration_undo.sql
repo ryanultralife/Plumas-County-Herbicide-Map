@@ -93,6 +93,7 @@ SELECT * FROM jsonb_to_recordset($config$[
    "Date": "application_date",
    "Product as recorded": "mix_as_recorded",
    "Target": "target_as_recorded",
+   "Roads as recorded": "location_as_recorded",
    "Legibility": "legibility",
    "Location basis": "location"
   },
@@ -100,10 +101,11 @@ SELECT * FROM jsonb_to_recordset($config$[
    "application_date",
    "legibility",
    "location",
+   "location_as_recorded",
    "mix_as_recorded",
    "target_as_recorded"
   ],
-  "fingerprint": "dffc2961f8602aca9c9c04d15e99615c"
+  "fingerprint": "6230021dd72dec94b40fd9a9bf9f340d"
  },
  {
   "source_key": "mi_huron_county_buildings_grounds_contractor_applications_2026",

@@ -37,4 +37,4 @@ Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-48; 4-2026.
 
 SKM_C551i26122810130.pdf (46 pages) is a separate scan of handwritten City of Albuquerque Park Management Division pesticide application forms, mostly or entirely from June 2020. All 46 pages were reviewed. Pages other than 39 and 40 are dated between June 2 and June 30, 2020. The date on page 39 is illegible, and the date area on page 40 is cut off by the scan. No separate June 2020 monthly file was included in this release. Nothing from this scan was added to the 2026 CSV.
 
-File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `e64a409ac522e94529b6c0baeb6f66f41df960aca6b75f3509b11e77bea875b5`.
+File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `7887d0cb1b366c8349b09c4f43f855afd0e63e7265ec61658d9e79913eb31547`.

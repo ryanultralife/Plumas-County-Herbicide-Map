@@ -94,6 +94,7 @@ SELECT * FROM jsonb_to_recordset($config$[
    "Date": "application_date",
    "Product as recorded": "mix_as_recorded",
    "Target": "target_as_recorded",
+   "Roads as recorded": "location_as_recorded",
    "Legibility": "legibility",
    "Location basis": "location"
   },
@@ -101,10 +102,11 @@ SELECT * FROM jsonb_to_recordset($config$[
    "application_date",
    "legibility",
    "location",
+   "location_as_recorded",
    "mix_as_recorded",
    "target_as_recorded"
   ],
-  "fingerprint": "dffc2961f8602aca9c9c04d15e99615c"
+  "fingerprint": "6230021dd72dec94b40fd9a9bf9f340d"
  },
  {
   "source_key": "mi_huron_county_buildings_grounds_contractor_applications_2026",
@@ -287,6 +289,21 @@ BEGIN
      RAISE EXCEPTION 'Public values for % differ from the records reviewed for privacy.',w.source_key;
    END IF;
  END LOOP;
+
+ IF (SELECT count(*) FROM staging.state_records
+     WHERE source_key='il_clinton_county_highway_spraying_log'
+       AND position('[landmark withheld]' in coalesce(raw_props->>'location_as_recorded',''))>0) <> 23 THEN
+   RAISE EXCEPTION 'Clinton must contain the 23 records with withheld landmarks.';
+ END IF;
+
+ IF NOT EXISTS (
+   SELECT 1 FROM staging.state_records
+   WHERE source_key='nm_albuquerque_park_management_pesticide_applications_2026'
+     AND record_id='abq2026_r4_099'
+     AND position('[address withheld]' in coalesce(raw_props->>'specific_area_as_recorded',''))>0
+ ) THEN
+   RAISE EXCEPTION 'Albuquerque abq2026_r4_099 must contain the withheld address marker.';
+ END IF;
 
  IF EXISTS (
    SELECT 1 FROM staging.state_records
