@@ -112,31 +112,41 @@ test('state chemical pages load only their own newer figure file', () => {
   const { src } = loadChemicalMap();
   assert.doesNotMatch(src, /state_pesticide_figures\.json/);
   assert.match(src, /data-state-figures/);
-  const unmatched = [];
-  for (const file of index.files) {
-    const pagePath = path.join(root, 'states', file.state, 'chemicals', file.chemical, 'index.html');
-    if (!fs.existsSync(pagePath)) {
-      unmatched.push(`${file.chemical}/${file.state}`);
-      continue;
-    }
-    const html = fs.readFileSync(pagePath, 'utf8');
-    assert.match(html, new RegExp(`data-state-figures="/${file.path}"`));
-    assert.match(html, /id="state-figures"/);
-    assert.match(html, /Newer figures published by the state/);
-    assert.match(html, /They are not added to those estimates or to any spray totals/);
-    assert.doesNotMatch(html, /These are the newest county-level estimates published/);
-    assert.doesNotMatch(html, /No newer county-level figures are published/);
-    assert.match(html, /Latest USGS year/);
-    assert.match(html, /Newer state-published figures are also on this page/);
-    assert.doesNotMatch(html, /state_pesticide_figures\.json/);
-  }
-  assert.deepEqual(unmatched.sort(), [
+  const figuresOnly = new Set([
     'atrazine/hawaii',
     'glufosinate/vermont',
     'paraquat/hawaii',
     'simazine/hawaii',
     'triclopyr/new-jersey'
   ]);
+  for (const file of index.files) {
+    const pagePath = path.join(root, 'states', file.state, 'chemicals', file.chemical, 'index.html');
+    assert.ok(fs.existsSync(pagePath), `${file.chemical}/${file.state}`);
+    const html = fs.readFileSync(pagePath, 'utf8');
+    const key = `${file.chemical}/${file.state}`;
+    assert.match(html, new RegExp(`data-state-figures="/${file.path}"`));
+    assert.match(html, /id="state-figures"/);
+    assert.doesNotMatch(html, /state_pesticide_figures\.json/);
+    if (figuresOnly.has(key)) {
+      assert.match(html, /data-source="state-figures"/);
+      assert.match(html, /Figures published by the state/);
+      assert.doesNotMatch(html, /USGS farm-use|Latest USGS|county-level estimates/);
+      assert.doesNotMatch(html, /<figure class="map">/);
+      assert.doesNotMatch(html, /Latest USGS year/);
+      const links = JSON.parse(fs.readFileSync(path.join(root, 'data/chemical_links_index.json'), 'utf8'));
+      assert.ok(links.pages.some((p) => p.state === file.state_abbr && p.chem === file.chemical && p.figures_only));
+    } else {
+      assert.match(html, /Newer figures published by the state/);
+      assert.match(html, /They are not added to those estimates or to any spray totals/);
+      assert.doesNotMatch(html, /These are the newest county-level estimates published/);
+      assert.doesNotMatch(html, /No newer county-level figures are published/);
+      assert.match(html, /Latest USGS year/);
+      assert.match(html, /Newer state-published figures are also on this page/);
+    }
+  }
+  assert.match(fs.readFileSync(path.join(root, 'states/hawaii/index.html'), 'utf8'), /\/states\/hawaii\/chemicals\/atrazine\//);
+  assert.match(fs.readFileSync(path.join(root, 'states/vermont/index.html'), 'utf8'), /\/states\/vermont\/chemicals\/glufosinate\//);
+  assert.match(fs.readFileSync(path.join(root, 'states/new-jersey/index.html'), 'utf8'), /\/states\/new-jersey\/chemicals\/triclopyr\//);
   const texas = fs.readFileSync(path.join(root, 'states/texas/chemicals/glyphosate/index.html'), 'utf8');
   assert.doesNotMatch(texas, /data-state-figures/);
   assert.doesNotMatch(texas, /id="state-figures"/);
@@ -161,11 +171,15 @@ test('state figures lead with the newest amount and keep kinds separate', () => 
   assert.match(html, /New York State Department of Environmental Conservation annual pesticide report/);
   const salesCaveat = 'Sales to private applicators.';
   assert.equal(html.split(salesCaveat).length - 1, 1);
-  assert.doesNotMatch(html, /0 lb of active ingredient/);
+  assert.doesNotMatch(html, /<\/strong> 0 lb of active ingredient/);
+  const reportedLead = html.split('<h3>Reported use</h3>')[1].split('Earlier years')[0];
+  assert.doesNotMatch(reportedLead, /leaves out Oswego/);
+  assert.match(html, /leaves out Oswego/);
+  assert.match(reportedLead, /This statewide total uses the top-ten list/);
 
   const livingston = map.stateFiguresHtml(ny, 'Livingston');
   assert.match(livingston, /Livingston County/);
-  assert.match(livingston, /2021 · Livingston County:<\/strong> 75,265\.72 lb of active ingredient/);
+  assert.match(livingston, /2021 · Livingston County:<\/strong> 75,266 lb of active ingredient/);
   assert.match(livingston, /Newer figures for this source are published for the whole state only/);
   assert.match(livingston, /2022 · Livingston County:<\/strong> This year's county figure is left out/);
   assert.match(livingston, /newer-notes/);
@@ -183,7 +197,7 @@ test('statewide-only figures stay labeled statewide when a county is selected', 
   const mn = JSON.parse(fs.readFileSync(path.join(root, 'data/state_figures/glyphosate/minnesota.json'), 'utf8'));
   const html = map.stateFiguresHtml(mn, 'Hennepin');
   assert.match(html, /These figures are published for the whole state only, not by county/);
-  assert.match(html, /2025 · Statewide:<\/strong> 17,386,630\.34 lb of active ingredient/);
+  assert.match(html, /2025 · Statewide:<\/strong> 17,386,630 lb of active ingredient/);
   assert.doesNotMatch(html, /Hennepin County:<\/strong>/);
 
   const nj = JSON.parse(fs.readFileSync(path.join(root, 'data/state_figures/glyphosate/new-jersey.json'), 'utf8'));
@@ -217,4 +231,14 @@ test('note-only entries never display as zero, and mixed units stay separate', (
   assert.match(mixedHtml, /gal of product/);
   assert.match(mixedHtml, /This figure was not published\. It is missing, not zero/);
   assert.doesNotMatch(mixedHtml, /2020 · Statewide:<\/strong> 0/);
+  assert.ok(mixedHtml.indexOf('2025 · Statewide') < mixedHtml.indexOf('gal of product'));
+  assert.match(mixedHtml, /2025 · Statewide:<\/strong> 3 lb of active ingredient/);
+
+  const hi = JSON.parse(fs.readFileSync(path.join(root, 'data/state_figures/simazine/hawaii.json'), 'utf8'));
+  const hiHtml = map.stateFiguresHtml(hi, 'Hawaii');
+  assert.match(hiHtml, /less than 1 gal of product/);
+  assert.doesNotMatch(hiHtml, /2021 · Hawaii County:<\/strong> 0/);
+  assert.equal(map.fmtAmount(0.24), 'less than 1');
+  assert.equal(map.fmtAmount(2.65), '3');
+  assert.equal(map.fmtAmount(75265.72), '75,266');
 });
