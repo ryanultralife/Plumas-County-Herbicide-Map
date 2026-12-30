@@ -118,4 +118,16 @@ Nothing in the release confirms that the 2024-2025 and 2026 spot sizes are acres
 - Layer metadata: the 2024-2025 layer metadata shows that the source layer also had a field `est_acres`, and that `est_acres` was deleted from the delivered shapefile on 2026-12-29. The delivered file does not contain those values, and the metadata does not say how `est_acres` related to `size_spot`. The 2026 layer metadata has no acres field.
 - Contract and bid wording: the 2024, 2025 and 2026 contracts and bid packets say contractors report treatments in the ESRI Field Maps "Invasive Treatment Reporting" map. They do not define the spot-size choices or their units. The 2026 invitation for bids describes treatment needs from "small patches (<0.1 acre)" to "large infestations (5+ acres)", but it does not say that spot size is recorded in acres.
 
-The values .01, .05, .1, .25 and .5 are the same order of magnitude as the 2023 `acres` values, which are mostly 0.05 to 0.25. That similarity is not a confirmation of the unit. The acres on the 2024-2026 rows remain as loaded, read as acres, and should be treated as unconfirmed until the source states the unit.
+Nothing in the release confirms that the unit of the 2024–2026 spot sizes is acres. A comparison with the 2023 layer, which records acres, is supporting evidence only:
+
+| Layer | Rows | 25th percentile | Median | 75th percentile | Mean | 0.01 or less | Over 0.01 to 0.5 | Over 0.5 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2023 (acres) | 659 | 0.1 | 0.2 | 0.25 | 0.390 | 0.0% | 91.0% | 9.0% |
+| 2024 (spot size) | 2,827 | 0.01 | 0.05 | 0.1 | 0.085 | 48.8% | 51.2% | 0.0% |
+| 2025 (spot size) | 3,937 | 0.01 | 0.05 | 0.1 | 0.116 | 42.7% | 57.3% | 0.0% |
+| 2026 (spot size) | 537 | 0.05 | 0.1 | 0.1 | 0.102 | 3.0% | 97.0% | 0.0% |
+| 2024–2026 combined (spot size) | 7,301 | 0.01 | 0.05 | 0.1 | 0.103 | 42.2% | 57.8% | 0.0% |
+
+Both distributions consist mostly of small fractional values. In 2023, 600 of 659 rows (91.0%) are 0.5 acres or less, and the most common values are 0.1 (275), 0.25 (181) and 0.2 (83). All 7,301 rows from 2024–2026 use one of five values: .01, .05, .1, .25 and .5. The later values are smaller: the 2024–2026 median is 0.05, compared with 0.2 in 2023, and 3,079 later rows (42.2%) are 0.01. No 2023 row is 0.01 or less, and 59 rows from 2023 (9.0%) are over 0.5.
+
+The later values are consistent with acres for small treatment spots, but this similarity does not confirm the unit. The acres on the 2024–2026 rows remain as loaded, read as acres, and should be treated as unconfirmed until the Mississippi Forestry Commission states the unit.
