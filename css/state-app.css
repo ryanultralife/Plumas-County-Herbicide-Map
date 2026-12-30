@@ -2,6 +2,8 @@
    page's styles). Only what the state pages add or need to undo from their plain version. */
 html.sa body{margin:0;padding:0;background:#f4f6f4;color:#222;font-family:Arial,Helvetica,sans-serif;line-height:normal}
 html.sa #stateApp a:not([class]){color:#0050b3}
+/* The plain page has dark cards of its own: keep that look out of the tabs. */
+html.sa #stateApp .card{color:#222;border-width:0;overflow:visible}
 html.sa #homeview,html.sa #mapview{display:none}
 html.sa #homeview h1{font-size:34px;line-height:1.15;margin:0 0 12px}
 html.sa .wrap{max-width:860px;margin:0 auto;padding:14px 14px 90px}
@@ -45,6 +47,7 @@ html.sa .leaflet-popup-content{margin:12px 14px}
 /* the plain page's own panels, now inside the tabs: light instead of dark */
 html.sa .layout{display:block}
 html.sa figure.map{background:#fff;border:1px solid #dde5dd;margin:0 0 12px}
+html.sa .panel .actions{display:none}
 html.sa .panel{background:#fff;border:0;padding:0;color:#222}
 html.sa .panel .stat{border-color:#e3e9e3}
 html.sa .panel .stat .k,html.sa .panel .top3 h2{color:#2E5E3A!important}

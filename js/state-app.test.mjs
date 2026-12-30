@@ -121,3 +121,10 @@ test('the daily refresh covers exactly the states that have a page', async () =>
   const files = fs.readdirSync(new URL('../data/us/counties/', import.meta.url)).map((f) => f.replace('.json', '').toUpperCase()).filter((c) => c !== 'CA').sort();
   assert.deepEqual([...STATES].sort(), files);
 });
+
+test('when the records are switched off, the plain page comes back with everything the tabs borrowed', () => {
+  const s = read('js/state-app.js');
+  assert.match(s, /e\.message === 'closed'\) \{ plain\(\); return; \}/);
+  assert.match(s, /spots\.forEach\(function \(x\) \{ if \(x\[1\]\.parentNode\) x\[1\]\.parentNode\.replaceChild\(x\[0\], x\[1\]\); \}\)/);
+  assert.match(read('css/state-app.css'), /html\.sa #stateApp \.card\{color:#222/);
+});

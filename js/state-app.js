@@ -216,7 +216,10 @@
   function sheet(href) { var l = doc.createElement('link'); l.rel = 'stylesheet'; l.href = href; doc.head.appendChild(l); return l; }
   var hide = doc.createElement('style'); hide.textContent = 'html.sa body{background:#f4f6f4}html.sa body>*:not(#stateApp):not(#donateBubble):not(#donateOverlay):not(#sprayStatesOverlay){display:none!important}'; doc.head.appendChild(hide);
   var sheets = [hide, sheet('/vendor/leaflet/leaflet.css'), sheet('/css/site-tabs.css'), sheet('/css/state-app.css')];
-  function plain() { html.classList.remove('sa', 'embed'); sheets.forEach(function (s) { s.remove(); }); var a = $('stateApp'); if (a) a.remove(); }   /* back to the plain page */
+  function plain() { html.classList.remove('sa', 'embed'); sheets.forEach(function (s) { s.remove(); }); var a = $('stateApp'), old = $('saOld');
+    spots.forEach(function (x) { if (x[1].parentNode) x[1].parentNode.replaceChild(x[0], x[1]); });   /* what the tabs borrowed goes back where it was */
+    if (a) a.remove(); if (ledgerCode) ledgerCode.then(function () { ['donateBubble', 'donateOverlay'].forEach(function (id) { var e = $(id); if (e) e.remove(); }); }); if (old) old.removeAttribute('id'); }   /* back to the plain page */
+  var spots = [], kept = {};
   html.classList.add('sa');
   var EMBED = q('embed') === '1';
   if (EMBED) html.classList.add('embed');
@@ -267,11 +270,12 @@
 
   function shell() {
     var name = esc(STATE.name), old = doc.querySelector('body > .wrap');
-    var keep = {};
+    var keep = kept;
     if (old) {
       keep.panel = old.querySelector('aside.panel'); keep.figure = old.querySelector('figure.map'); keep.water = old.querySelector('.wt-section');
       keep.nc = old.querySelector('[data-nc-cases]'); keep.farm = old.querySelector('[data-farm-use]'); keep.fee = old.querySelector('[data-fee-pins]'); keep.chem = old.querySelector('.chem-maps');
       old.id = 'saOld';
+      Object.keys(keep).forEach(function (k) { if (keep[k]) { var m = doc.createComment(k); keep[k].parentNode.insertBefore(m, keep[k]); spots.push([keep[k], m]); } });
     }
     var nav = '<div id="nav">' + TABS.map(function (t) { return '<button type="button" id="' + BTN[t[0]] + '" data-tab="' + t[0] + '">' + t[1] + '</button>'; }).join('') +
       '<button type="button" id="bstates" data-state-switcher="open" aria-haspopup="dialog">States</button><a class="navx navpartners" href="/partners/">Partners</a>' +
@@ -314,7 +318,6 @@
     doc.body.insertBefore(app, doc.body.firstChild);
 
     if (keep.panel) {
-      var act = keep.panel.querySelector('.actions'); if (act) act.remove();
       var card = doc.createElement('div'); card.className = 'card'; card.innerHTML = '<h2>' + name + ' at a glance</h2><p class="sub">State totals, with the U.S. Geological Survey&rsquo;s estimates of farm use. The estimates are not spray records, so they are never drawn as dots. These figures were worked out separately from the map, so they can count things that it leaves out, such as fertilizer and records with no location.</p>';
       if (keep.figure) card.appendChild(keep.figure);
       card.appendChild(keep.panel); $('dataKeep').appendChild(card);
@@ -672,7 +675,7 @@
   }
   function loadScience() {
     if (sciLoaded) return; sciLoaded = true;
-    var links = keep.chem ? [].slice.call(keep.chem.querySelectorAll('a[href]')).map(function (x) { return '<li><a href="' + esc(x.getAttribute('href')) + '">' + esc(x.textContent) + '</a></li>'; }).join('') : '';
+    var links = kept.chem ? [].slice.call(kept.chem.querySelectorAll('a[href]')).map(function (x) { return '<li><a href="' + esc(x.getAttribute('href')) + '">' + esc(x.textContent) + '</a></li>'; }).join('') : '';
     $('sciCards').innerHTML = (links ? '<div class="card"><h2>Common herbicides in ' + esc(STATE.name) + '</h2><p>Each has its own map of farm use by county. The figures are USGS estimates, not spray records.</p><ul class="sa-plain">' + links + '</ul></div>' : '') +
       '<div class="card"><h2>What the research says</h2><p>The research and water-test cards were written for Plumas County, California, and stay on <a href="/?tab=sci">the California page</a>.</p></div>';
   }
