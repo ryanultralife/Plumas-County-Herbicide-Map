@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* Once a day: ask the database to rebuild each state page's prepared document, so records loaded since
-   yesterday show. The database refuses to rebuild a state twice within 20 hours, one at a time, and keeps
+   yesterday show. The database refuses to rebuild a state twice within 16 hours, one at a time, and keeps
    the old document when a rebuild would lose more than 30% of a state's records. Uses the same public
    key every page uses. */
 import fs from 'node:fs';
