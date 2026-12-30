@@ -83,3 +83,17 @@ Seven Kentucky rows completed in FY2020-2024 use method Manual Chemical. The exi
 - Upper Verde invasive treatment polygons: the publisher is not clearly an official government source, and the layer includes applicator names. Not staged.
 - New Hampshire DOT pesticide layers are restrictions and road intersections, not applications.
 - Maryland NASS survey figures are survey data and are already published separately.
+
+## Screening on 2026-12-29
+
+Counts above are from the first load. After screening, the staged files are:
+
+| Source | Rows | Mapped | Acres |
+|---|---:|---:|---:|
+| 190 az_doi_fuels_chemical | 291 | 291 | 74,912.0 |
+| 191 md_doi_fuels_chemical | 5 | 5 | 1,634.0 |
+| 192 nh_usfs_facts_chem_completed_pre2020 | 372 | 256 | 915.1 |
+| 193 az_usfs_facts_chem_completed_pre2020 | 2,286 | 1,645 | 73,833.2 |
+| 194 ky_usfs_facts_chem_completed_pre2020 | 1,129 | 879 | 13,736.2 |
+
+Source 194 now includes seven completed FY2020-2024 Manual Chemical rows. Removed duplicate copies are listed in `screening-duplicates-removed.csv`. The screening decisions are described in `../south-dakota-facts-2026-12-29/README.md`.

@@ -1,0 +1,97 @@
+state_abbr,objectid,fiscal_year_completed,name,activity,method,acres_accomplished,site_nbr_of_units,gis_acres,reason
+SD,1705,2013,HOODOO TS INVASIVES MONITOR 2013,Invasives - Treatment Activity Monitoring,Chemical,40.0,5445.0,,"activity is treatment monitoring, not a confirmed application"
+SD,4164,2000,,Invasives - Pesticide Application,Chemical,120.0,20.0,19.638,reported acres 120.0 are 6.0 times site units 20.0; acreage not reliable
+SD,59046,2008,WALL FLEA DUST CONTROL,Invasives - Pesticide Application,Chemical,10350.0,1600.0,,"WALL FLEA DUST CONTROL: 10,350 acres accomplished but site units are 1,600, no GIS acres and no coordinates; not confirmed"
+SD,163299,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,30.2,2.5,,reported acres 30.2 are 12.1 times site units 2.5; acreage not reliable
+SD,293069,1996,,Invasives - Pesticide Application,Chemical,0.0,10.0,11.15,completed year recorded but acres accomplished is zero
+SD,380836,2017,NORTHERN HILLS DUPLICATEACRES 2017,Invasives - Pesticide Application,Chemical,2633.0,4254.6,4254.558,treatment name says duplicate acres
+SD,413448,1999,,Invasives - Pesticide Application,Chemical,24.0,3.0,3.221,reported acres 24.0 are 8.0 times site units 3.0; acreage not reliable
+SD,440121,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,525.0,3.0,,reported acres 525.0 are 175.0 times site units 3.0; acreage not reliable
+SD,462082,2010,NOXIOUS WEEDS 2010,Invasives - Treatment Activity Monitoring,Manual Chemical,50.0,248.0,245.71,"activity is treatment monitoring, not a confirmed application"
+SD,514981,2015,SETH INVASIVES MONITORING 2015,Invasives - Treatment Activity Monitoring,Chemical,30.0,856.0,,"activity is treatment monitoring, not a confirmed application"
+SD,565975,2009,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,19.9,2.5,,reported acres 19.9 are 8.0 times site units 2.5; acreage not reliable
+SD,703922,2015,HARDESTY TIMBER SALE,Invasives - Treatment Activity Monitoring,Chemical,10.0,185.0,,"activity is treatment monitoring, not a confirmed application"
+SD,816072,2019,MYSTIC DUPLICATE ACRES (1542AC) 2019,Invasives - Pesticide Application,Chemical,1542.0,7147.6,7147.574,treatment name says duplicate acres
+SD,1141452,1996,,Invasives - Pesticide Application,Chemical,0.0,42.0,45.789,completed year recorded but acres accomplished is zero
+SD,1227856,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,28.2,3.0,,reported acres 28.2 are 9.4 times site units 3.0; acreage not reliable
+SD,1587422,1996,,Invasives - Pesticide Application,Chemical,2.0,97.0,97.492,"duplicate of objectid 1395034: same subunit, completion date, acres and activity"
+SD,1912678,2017,HELL CANYON DUPLICATEACRES 2017,Invasives - Pesticide Application,Chemical,1207.0,2759.7,2759.655,treatment name says duplicate acres
+SD,1988262,1999,,Invasives - Pesticide Application,Chemical,0.0,27.0,27.262,completed year recorded but acres accomplished is zero
+SD,1992979,2019,HELL CANYON DUPLICATE ACRES 2019,Invasives - Pesticide Application,Chemical,1383.0,3021.8,3021.813,treatment name says duplicate acres
+SD,2018482,1995,,Invasives - Pesticide Application,Chemical,0.0,42.0,45.789,completed year recorded but acres accomplished is zero
+SD,2234940,1996,,Invasives - Pesticide Application,Chemical,0.0,15.0,14.934,completed year recorded but acres accomplished is zero
+SD,2281750,2010,3A 2010 NX WEED CHEM TX,Invasives - Pesticide Application,Chemical,3.0,3.0,,"duplicate of objectid 913631: same subunit, completion date, acres and activity"
+SD,2298274,2008,WALL HOARY CRESS CONTROL,Range Control Vegetation,Chemical,1545.0,9.2,,reported acres 1545.0 are 167.9 times site units 9.2; acreage not reliable
+SD,2353148,1995,,Invasives - Pesticide Application,Chemical,2.0,122.0,120.366,"duplicate of objectid 862043: same subunit, completion date, acres and activity"
+SD,2612233,2007,,Invasives - Pesticide Application,Chemical,4.0,975.0,992.22,"duplicate of objectid 1113063: same subunit, completion date, acres and activity"
+SD,3179979,2008,WALL CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,100.5,6.5,,reported acres 100.5 are 15.5 times site units 6.5; acreage not reliable
+SD,3321263,2009,ECHO VALLEY/FOX RIDGE INV.,Invasives - Pesticide Application,Chemical,4.0,1610.0,1610.929,"duplicate of objectid 2509769: same subunit, completion date, acres and activity"
+SD,3435556,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,57.4,2.5,,reported acres 57.4 are 23.0 times site units 2.5; acreage not reliable
+SD,3501217,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,88.2,3.0,,reported acres 88.2 are 29.4 times site units 3.0; acreage not reliable
+SD,3623108,1999,,Invasives - Pesticide Application,Chemical,25.0,3.0,3.259,reported acres 25.0 are 8.3 times site units 3.0; acreage not reliable
+SD,3625454,2008,WALL SICKLE WEED SPRAYING,Range Control Vegetation,Chemical,90.0,3.0,,reported acres 90.0 are 30.0 times site units 3.0; acreage not reliable
+SD,3752773,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,49.1,2.5,,reported acres 49.1 are 19.6 times site units 2.5; acreage not reliable
+SD,3782917,2017,MYSTIC DUPLICATEACRES 2017,Invasives - Pesticide Application,Chemical,1656.0,2315.6,2315.601,treatment name says duplicate acres
+SD,3791064,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,165.7,2.5,,reported acres 165.7 are 66.3 times site units 2.5; acreage not reliable
+SD,3797527,1996,,Invasives - Pesticide Application,Chemical,0.0,11.0,11.302,completed year recorded but acres accomplished is zero
+SD,3912562,1995,,Invasives - Pesticide Application,Chemical,1.0,80.0,80.326,"duplicate of objectid 3616295: same subunit, completion date, acres and activity"
+SD,3923139,2008,,Invasives - Pesticide Application,Chemical,70.0,1653.0,1654.059,"duplicate of objectid 83571: same subunit, completion date, acres and activity"
+SD,4123828,2007,,Invasives - Pesticide Application,Chemical,3.0,15.0,15.396,"duplicate of objectid 2243749: same subunit, completion date, acres and activity"
+SD,4124958,2008,WALL HOARY CRESS CONTROL,Invasives - Pesticide Application,Chemical,1545.0,9.2,,reported acres 1545.0 are 167.9 times site units 9.2; acreage not reliable
+SD,4160248,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,88.2,3.0,,reported acres 88.2 are 29.4 times site units 3.0; acreage not reliable
+SD,4192398,2002,,Invasives - Pesticide Application,Chemical,20.0,147.0,146.637,"duplicate of objectid 2980194: same subunit, completion date, acres and activity"
+SD,4208776,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,30.2,2.5,,reported acres 30.2 are 12.1 times site units 2.5; acreage not reliable
+SD,4255826,2012,LEAFY SPRUGE,Invasives - Pesticide Application,Chemical,0.0,0.0,0.013,completed year recorded but acres accomplished is zero
+SD,4343778,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,31.5,3.0,,reported acres 31.5 are 10.5 times site units 3.0; acreage not reliable
+SD,4365399,1995,,Invasives - Pesticide Application,Chemical,0.0,42.0,45.789,completed year recorded but acres accomplished is zero
+SD,4395606,1995,,Invasives - Pesticide Application,Chemical,1.0,67.0,79.454,"duplicate of objectid 3942519: same subunit, completion date, acres and activity"
+SD,4546054,2018,HELL CANYON DUPLICATE ACRES (1007AC),Invasives - Pesticide Application,Chemical,1007.0,1962.6,1962.609,treatment name says duplicate acres
+SD,4593800,2010,,Invasives - Pesticide Application,Chemical,0.0,71.0,38.946,completed year recorded but acres accomplished is zero
+SD,5021548,1998,,Invasives - Pesticide Application,Chemical,8.0,1.0,0.402,"duplicate of objectid 119680: same subunit, completion date, acres and activity"
+SD,5072646,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,165.7,2.5,,reported acres 165.7 are 66.3 times site units 2.5; acreage not reliable
+SD,5158445,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,49.1,2.5,,reported acres 49.1 are 19.6 times site units 2.5; acreage not reliable
+SD,5165116,2008,,Invasives - Pesticide Application,Chemical,3.0,975.0,992.22,"duplicate of objectid 4704739: same subunit, completion date, acres and activity"
+SD,5171964,2010,HD NX WEED TX 2010,Invasives - Pesticide Application,Chemical,5.1,17.4,,"duplicate of objectid 2392505: same subunit, completion date, acres and activity"
+SD,5248713,1995,,Invasives - Pesticide Application,Chemical,2.0,526.0,527.361,"duplicate of objectid 1429009: same subunit, completion date, acres and activity"
+SD,5268830,2006,,Invasives - Pesticide Application,Chemical,80.0,2957.0,2958.777,"duplicate of objectid 5114432: same subunit, completion date, acres and activity"
+SD,5270996,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,99.6,3.0,,reported acres 99.6 are 33.2 times site units 3.0; acreage not reliable
+SD,5324581,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,43.4,80.5,,"same subunit, year, acres and name as invasive treatment objectid 2446504, recorded again as range control"
+SD,5364396,2011,,Invasives - Pesticide Application,Chemical,0.0,62.0,63.117,completed year recorded but acres accomplished is zero
+SD,5401566,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,525.0,3.0,,reported acres 525.0 are 175.0 times site units 3.0; acreage not reliable
+SD,5450036,2016,HELL CANYON DUP WEED ACRES 16,Invasives - Pesticide Application,Chemical,854.9,854.9,1885.993,treatment name says duplicate acres
+SD,5591388,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,99.6,3.0,,reported acres 99.6 are 33.2 times site units 3.0; acreage not reliable
+SD,5621865,1995,,Invasives - Pesticide Application,Chemical,1.0,80.0,80.326,"duplicate of objectid 3616295: same subunit, completion date, acres and activity"
+SD,5851817,2011,,Invasives - Pesticide Application,Chemical,0.0,219.0,222.229,completed year recorded but acres accomplished is zero
+SD,5876670,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,28.2,3.0,,reported acres 28.2 are 9.4 times site units 3.0; acreage not reliable
+SD,5895418,2009,,Invasives - Pesticide Application,Chemical,1.0,2071.0,2072.569,"duplicate of objectid 1940072: same subunit, completion date, acres and activity"
+SD,5995356,2008,WALL SICKLE WEED SPRAYING,Invasives - Pesticide Application,Chemical,90.0,3.0,,reported acres 90.0 are 30.0 times site units 3.0; acreage not reliable
+SD,6061793,2016,NHILLS DUP WEED AC 2016,Invasives - Pesticide Application,Chemical,750.3,1562.1,1562.121,treatment name says duplicate acres
+SD,6083354,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,54.5,3.0,,reported acres 54.5 are 18.2 times site units 3.0; acreage not reliable
+SD,6244407,1995,,Invasives - Pesticide Application,Chemical,2.0,122.0,120.366,"duplicate of objectid 862043: same subunit, completion date, acres and activity"
+SD,6381970,2010,OFFICE,Invasives - Pesticide Application,Chemical,3.0,36.0,35.76,"duplicate of objectid 1272082: same subunit, completion date, acres and activity"
+SD,6383444,2010,BEAGLE,Invasives - Pesticide Application,Chemical,0.0,100.0,40.076,completed year recorded but acres accomplished is zero
+SD,6436569,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,54.5,3.0,,reported acres 54.5 are 18.2 times site units 3.0; acreage not reliable
+SD,6511372,2018,NORTHERN HILLS DUPLICATE ACRES (803AC),Invasives - Pesticide Application,Chemical,803.0,2199.3,2199.322,treatment name says duplicate acres
+SD,6612865,1996,,Invasives - Pesticide Application,Chemical,0.0,5.0,3.692,completed year recorded but acres accomplished is zero
+SD,6625159,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,57.4,2.5,,reported acres 57.4 are 23.0 times site units 2.5; acreage not reliable
+SD,6641608,2011,,Invasives - Pesticide Application,Chemical,2.0,975.0,992.22,"duplicate of objectid 3920922: same subunit, completion date, acres and activity"
+SD,6663012,2019,N HILLS DUPLICATE ACRES (1256AC) 2019,Invasives - Pesticide Application,Chemical,1256.0,3897.2,3897.234,treatment name says duplicate acres
+SD,6772651,2015,TAYLOR TS WEEDS,Invasives - Treatment Activity Monitoring,Chemical,204.0,3461.0,70.34,"activity is treatment monitoring, not a confirmed application"
+SD,6814734,2004,,Invasives - Pesticide Application,Chemical,3.0,1778.0,1780.763,"duplicate of objectid 3417563: same subunit, completion date, acres and activity"
+SD,6855779,2008,FR CANADA THISTLE CONTROL,Invasives - Pesticide Application,Chemical,31.5,3.0,,reported acres 31.5 are 10.5 times site units 3.0; acreage not reliable
+SD,6869801,1995,,Invasives - Pesticide Application,Chemical,2.0,122.0,120.366,"duplicate of objectid 862043: same subunit, completion date, acres and activity"
+SD,6896359,2007,,Invasives - Pesticide Application,Chemical,18.0,1064.0,1069.561,"duplicate of objectid 315532: same subunit, completion date, acres and activity"
+SD,7005341,2010,GREEN MOUNTAIN,Invasives - Treatment Activity Monitoring,Chemical,30.0,2811.0,165.986,"activity is treatment monitoring, not a confirmed application"
+SD,7019059,1995,,Invasives - Pesticide Application,Chemical,0.0,18.0,17.293,completed year recorded but acres accomplished is zero
+SD,7075113,2018,MYSTIC FA DUPLICATE ACRES 624 2018,Invasives - Pesticide Application,Chemical,624.0,1285.9,1285.882,treatment name says duplicate acres
+SD,7162074,2011,,Invasives - Pesticide Application,Chemical,5.0,85.0,85.401,"duplicate of objectid 1131931: same subunit, completion date, acres and activity"
+SD,7270106,2010,HD NX WEED TX 2010,Invasives - Pesticide Application,Chemical,0.8,17.4,,"duplicate of objectid 185882: same subunit, completion date, acres and activity"
+SD,7290112,2011,TINY TAYLOR REGEN,Invasives - Pesticide Application,Chemical,34.0,750.0,522.755,"duplicate of objectid 4096216: same subunit, completion date, acres and activity"
+SD,7296641,2016,MYSTIC DUPLICATE ACRES 2016,Invasives - Pesticide Application,Chemical,1347.0,6681.4,6681.357,treatment name says duplicate acres
+SD,7351310,1998,,Invasives - Pesticide Application,Chemical,7.0,2.0,1.854,"duplicate of objectid 3668573: same subunit, completion date, acres and activity"
+SD,7356152,2010,3B NX WEED TX 2010,Invasives - Pesticide Application,Chemical,2.5,2.5,,"duplicate of objectid 6326103: same subunit, completion date, acres and activity"
+SD,7376601,2009,,Invasives - Pesticide Application,Chemical,2.0,1346.0,1346.185,"duplicate of objectid 4610695: same subunit, completion date, acres and activity"
+SD,7393987,2008,WALL CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,100.5,6.5,,reported acres 100.5 are 15.5 times site units 6.5; acreage not reliable
+SD,7407289,1995,,Invasives - Pesticide Application,Chemical,2.0,117.0,117.271,"duplicate of objectid 1666923: same subunit, completion date, acres and activity"
+SD,7411257,2008,FR CANADA THISTLE CONTROL,Range Control Vegetation,Chemical,9.0,2.5,,"same subunit, year, acres and name as invasive treatment objectid 5912323, recorded again as range control"
+SD,7427412,1995,,Invasives - Pesticide Application,Chemical,5.0,79.0,79.094,"duplicate of objectid 148136: same subunit, completion date, acres and activity"
