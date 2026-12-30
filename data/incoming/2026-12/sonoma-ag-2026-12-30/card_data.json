@@ -25,17 +25,18 @@
       "2026-11",
       "2026-12"
     ],
-    "note": "Permit use reports with application dates from 2026-01-01 through 2026-12-23. December is partial."
+    "note": "Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete."
   },
   "totals": {
     "rows": 66342,
-    "lbs_ai": 2422755.76,
+    "lbs_ai": 2422743.2,
     "date_start": "2026-01-01",
     "date_end": "2026-12-23",
-    "rows_with_amount": 48705,
-    "rows_without_amount": 17637,
+    "rows_with_amount": 48698,
+    "rows_without_amount": 17644,
     "rows_without_amount_by_reason": {
       "adjuvant_no_active_ingredient": 17290,
+      "inconsistent_observed_rate": 7,
       "no_conversion_available": 312,
       "withheld_implausible_quantity": 35
     }
@@ -43,8 +44,8 @@
   "totals_by_status": {
     "load_accepted": {
       "rows": 64596,
-      "lbs_ai": 2404348.23,
-      "rows_without_amount": 17230
+      "lbs_ai": 2404335.67,
+      "rows_without_amount": 17237
     },
     "load_not_yet_accepted": {
       "rows": 984,
@@ -67,8 +68,8 @@
       "month": "2026-01",
       "label": "January",
       "rows": 4326,
-      "lbs_ai": 23541.59,
-      "rows_without_amount": 1406
+      "lbs_ai": 23530.56,
+      "rows_without_amount": 1407
     },
     {
       "month": "2026-02",
@@ -88,15 +89,15 @@
       "month": "2026-04",
       "label": "April",
       "rows": 14577,
-      "lbs_ai": 675378.42,
-      "rows_without_amount": 3555
+      "lbs_ai": 675377.44,
+      "rows_without_amount": 3557
     },
     {
       "month": "2026-05",
       "label": "May",
       "rows": 14713,
-      "lbs_ai": 688397.49,
-      "rows_without_amount": 3896
+      "lbs_ai": 688396.94,
+      "rows_without_amount": 3900
     },
     {
       "month": "2026-06",
@@ -213,63 +214,63 @@
   "top_ingredients": [
     {
       "name": "SULFUR",
-      "lbs_ai": 1915741.64,
-      "share_pct": 79.1,
-      "rows": 13648
+      "lbs_ai": 2003880.1,
+      "share_pct": 82.7,
+      "rows": 14074
     },
     {
       "name": "MINERAL OIL",
-      "lbs_ai": 244590.3,
-      "share_pct": 10.1,
-      "rows": 2908
-    },
-    {
-      "name": "(blank)",
-      "lbs_ai": 130695.94,
-      "share_pct": 5.4,
-      "rows": 6482
-    },
-    {
-      "name": "GLUFOSINATE-AMMONIUM",
-      "lbs_ai": 15312.44,
-      "share_pct": 0.6,
-      "rows": 1672
-    },
-    {
-      "name": "GLYPHOSATE, ISOPROPYLAMINE SALT",
-      "lbs_ai": 12503.41,
-      "share_pct": 0.5,
-      "rows": 725
-    },
-    {
-      "name": "KAOLIN",
-      "lbs_ai": 11466.75,
-      "share_pct": 0.5,
-      "rows": 74
+      "lbs_ai": 246701.42,
+      "share_pct": 10.2,
+      "rows": 3019
     },
     {
       "name": "HYDROGEN PEROXIDE",
-      "lbs_ai": 10614.74,
-      "share_pct": 0.4,
-      "rows": 395
+      "lbs_ai": 22823.33,
+      "share_pct": 0.9,
+      "rows": 693
+    },
+    {
+      "name": "GLUFOSINATE-AMMONIUM",
+      "lbs_ai": 15324.3,
+      "share_pct": 0.6,
+      "rows": 1674
+    },
+    {
+      "name": "LIME-SULFUR",
+      "lbs_ai": 15125.1,
+      "share_pct": 0.6,
+      "rows": 206
+    },
+    {
+      "name": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+      "lbs_ai": 14556.82,
+      "share_pct": 0.6,
+      "rows": 791
+    },
+    {
+      "name": "KAOLIN",
+      "lbs_ai": 11503.8,
+      "share_pct": 0.5,
+      "rows": 77
     },
     {
       "name": "GLYPHOSATE, POTASSIUM SALT",
-      "lbs_ai": 9759.35,
+      "lbs_ai": 10318.65,
       "share_pct": 0.4,
-      "rows": 470
+      "rows": 483
+    },
+    {
+      "name": "CYPRODINIL",
+      "lbs_ai": 7083.35,
+      "share_pct": 0.3,
+      "rows": 1809
     },
     {
       "name": "CUPROUS OXIDE",
-      "lbs_ai": 6858.5,
+      "lbs_ai": 6997.33,
       "share_pct": 0.3,
-      "rows": 956
-    },
-    {
-      "name": "1,3-DICHLOROPROPENE",
-      "lbs_ai": 6363.77,
-      "share_pct": 0.3,
-      "rows": 4
+      "rows": 983
     }
   ],
   "left_out": {
@@ -288,7 +289,7 @@
     "included_in_totals": true,
     "totals_if_excluded": {
       "rows": 66264,
-      "lbs_ai": 2422753.87
+      "lbs_ai": 2422741.31
     },
     "note": "Accepted lines that repeat another accepted line except for the commodity. Kept until the county says whether they are separate uses."
   },
@@ -301,8 +302,8 @@
     ],
     "accepted": {
       "rows": 11139,
-      "lbs_ai": 90815.7,
-      "rows_without_amount": 442,
+      "lbs_ai": 90815.58,
+      "rows_without_amount": 443,
       "applications_reported": 181329,
       "months_covered": [
         "2026-01",
@@ -337,8 +338,8 @@
           "month": "2026-04",
           "label": "April",
           "rows": 1158,
-          "lbs_ai": 8281.37,
-          "rows_without_amount": 43,
+          "lbs_ai": 8281.26,
+          "rows_without_amount": 44,
           "applications_reported": 17732
         },
         {
@@ -479,14 +480,20 @@
       "zero_use": 740
     }
   },
+  "unresolved_ingredients": {
+    "2026_applications": [],
+    "2026_monthly_summaries": 0
+  },
   "method": {
     "rows": "Each row is one product line on a permit use report.",
+    "ingredients": "Each row names the heaviest active ingredient for its registration.",
     "pounds": "Pounds are the sum of every active ingredient in each product, using the repo rate tables first and, where those have no rate, the median rate seen for the same product and unit in Sonoma CDPR PUR.",
     "placement": "Every row is placed at the centroid of its reported section. These are section centroids, not field locations.",
     "rounding": "Pounds are rounded to two decimals."
   },
   "caveats": [
     "These 2026 reports are not on the map yet.",
+    "Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.",
     "Lines that are not yet accepted, and rejected lines with no accepted report for the same operator and period, are included and labeled by status.",
     "35 reported amounts are kept on their rows but left out of the pounds because the rate per acre is far above the county's 2025 reports for the same product.",
     "Monthly summary reports are shown separately and are not part of the application total.",

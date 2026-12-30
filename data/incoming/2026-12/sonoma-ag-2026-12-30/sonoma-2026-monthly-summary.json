@@ -2,8 +2,8 @@
  "note": "Monthly summary reports of non-agricultural and licensed-operator use. Countywide only, never placed as points, and never added to application totals or map totals.",
  "accepted": {
   "rows": 11139,
-  "lbs_ai": 90815.7,
-  "rows_without_amount": 442,
+  "lbs_ai": 90815.58,
+  "rows_without_amount": 443,
   "applications_reported": 181329,
   "months_covered": [
    "2026-01",
@@ -38,8 +38,8 @@
     "month": "2026-04",
     "label": "April",
     "rows": 1158,
-    "lbs_ai": 8281.37,
-    "rows_without_amount": 43,
+    "lbs_ai": 8281.26,
+    "rows_without_amount": 44,
     "applications_reported": 17732
    },
    {

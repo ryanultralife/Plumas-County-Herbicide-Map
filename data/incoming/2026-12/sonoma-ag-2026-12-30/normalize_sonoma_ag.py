@@ -32,6 +32,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 sys.path.insert(0, str(ROOT / "scraper"))
 import lib
+import pur_pounds
 
 SOURCE = "cpra-sonoma-ag"
 PENDING_SOURCE = "cpra-sonoma-ag-late-filed"
@@ -50,7 +51,7 @@ OUTLIER_RATIO = 20  # product per acre at least 20x the 2025 county median for t
 
 def h(v):
     v = "" if v is None else str(v).strip().upper()
-    return hashlib.sha1(("sonoma-sd141|" + v).encode()).hexdigest()[:12] if v else ""
+    return hashlib.sha1(("sonoma|" + v).encode()).hexdigest()[:12] if v else ""
 
 
 def s(v):
@@ -100,6 +101,102 @@ def status(r):
 
 
 # ---------- rates ----------
+MATERIAL_RATE_DEVIATION = 0.05  # observed rate more than 5% from the pair's median
+INGREDIENTS = {}
+INCONSISTENT = {}
+
+
+def rate_deviation(vals):
+    m = statistics.median(vals)
+    base = abs(m) if m else max(abs(v) for v in vals)
+    return max(abs(v - m) for v in vals) / base if base else 0.0
+
+
+def state_uses(cdpr, y):
+    """Yield one record per state use, with the sum of active-ingredient pounds."""
+    products = {}
+    if y < 2025:
+        for r in csv.DictReader(open(cdpr / "PRODUCT_2023.txt", encoding="latin-1")):
+            products[r["prodno"].strip()] = r["show_regno"].strip().upper()
+        fn = cdpr / f"udc{str(y)[2:]}_49.txt"
+    else:
+        fn = cdpr / "pur2025_49.csv"
+    uses = {}
+    with open(fn, encoding="latin-1" if y < 2025 else "utf-8", errors="replace") as fh:
+        for raw in csv.DictReader(fh):
+            r = {k.lower(): v for k, v in raw.items() if k}
+            u = r["use_no"]
+            if u not in uses:
+                reg = r["reg_no"].strip().upper() if y == 2025 else products.get(r["prodno"].strip(), "")
+                uses[u] = {"reg": reg, "unit": r["unit_of_meas"].strip(), "qty": r["amt_prd_used"],
+                           "lbs": 0.0, "chems": defaultdict(float), "names": {}, "rec": r["record_id"].strip()}
+            v = uses[u]
+            cc = pur_pounds.chem_code(r["chem_code"])
+            if cc is not None and cc > 0 and not pur_pounds.is_inert_name(r.get("chemname", "")):
+                lb = fnum(r["lbs_chm_used"]) or 0.0
+                v["lbs"] += lb
+                v["chems"][cc] += lb
+                if (r.get("chemname") or "").strip():
+                    v["names"][cc] = r["chemname"].strip().upper()
+    yield from uses.values()
+
+
+def load_ingredients(cdpr):
+    """Heaviest active ingredient per registration from state data.
+
+    Product-table percentages give the composition directly. State use records
+    fill registrations missing from that table, using the most recent year.
+    """
+    chem = {pur_pounds.chem_code(r["chem_code"]): r["chemname"].strip().upper()
+            for r in csv.DictReader(open(cdpr / "CHEMICAL_2023.txt", encoding="latin-1"))}
+    observed = {}
+    lookup = dict(chem)
+    for y in range(2025, 2019, -1):
+        year_comp = defaultdict(lambda: defaultdict(float))
+        for v in state_uses(cdpr, y):
+            reg = v["reg"]
+            if not reg or (reg in observed and observed[reg][0] != y):
+                continue
+            q = fnum(v["qty"])
+            if not q or q <= 0:
+                continue
+            for cc, lb in v["chems"].items():
+                if cc not in lookup and v["names"].get(cc):
+                    lookup[cc] = v["names"][cc]
+                # Latest recorded name is preferred.
+                name = v["names"].get(cc) or lookup.get(cc, "")
+                if name and lb > 0:
+                    year_comp[reg][name] += lb / q
+        for reg, vals in year_comp.items():
+            observed[reg] = (y, vals)
+
+    products = {r["prodno"].strip(): r["show_regno"].strip().upper()
+                for r in csv.DictReader(open(cdpr / "PRODUCT_2023.txt", encoding="latin-1"))}
+    label = defaultdict(lambda: defaultdict(float))
+    for r in csv.DictReader(open(cdpr / "PROD_CHEM_2023.txt", encoding="latin-1")):
+        reg = products.get(r["prodno"].strip(), "")
+        cc = pur_pounds.chem_code(r["chem_code"])
+        pct = fnum(r["prodchem_pct"]) or 0
+        name = chem.get(cc, "")
+        if reg and cc is not None and cc > 0 and name and pct > 0 and not pur_pounds.is_inert_name(name):
+            label[reg][name] = max(label[reg][name], pct)
+
+    def heaviest(vals):
+        return sorted(vals.items(), key=lambda kv: (-kv[1], kv[0]))[0][0] if vals else ""
+
+    out = {reg: heaviest(vals) for reg, (_, vals) in observed.items()}
+    for reg, vals in label.items():
+        cur = out.get(reg, "")
+        top = heaviest(vals)
+        # Keep the use record's current name if the product table has an older name.
+        if cur and cur not in vals:
+            continue
+        if cur and abs(vals[cur] - vals[top]) < 1e-9:
+            continue
+        out[reg] = top
+    return out
+
+
 def load_rates(cdpr):
     rates = {}
     for f in sorted(glob.glob(str(HERE.parent / "*" / "dpr-ai-rates.csv"))):
@@ -148,7 +245,37 @@ def load_rates(cdpr):
         uses[u][3] += lbs
     for reg, unit, qty, lbs, name in uses.values():
         add(reg, unit, qty, lbs, "2025", name)
+
+    MEDIAN_CACHE.clear()
+    INGREDIENTS.clear()
+    INGREDIENTS.update(load_ingredients(cdpr))
+    INCONSISTENT.clear()
+    for table, basis in ((obs25, "cdpr2025_sonoma_observed"), (obs, "cdpr2020_2024_sonoma_observed")):
+        for k, vals in table.items():
+            if k in rates or (basis == "cdpr2020_2024_sonoma_observed" and k in obs25):
+                continue
+            m = statistics.median(vals)
+            if m <= 0 and max(vals) <= 0:
+                continue
+            dev = rate_deviation(vals)
+            if dev > MATERIAL_RATE_DEVIATION:
+                INCONSISTENT[k] = {"reg_no": k[0], "unit": k[1], "product": names.get(k[0], ""),
+                                   "basis": basis, "observations": len(vals),
+                                   "min_lbs_ai_per_unit": float(f"{min(vals):.8g}"),
+                                   "median_lbs_ai_per_unit": float(f"{m:.8g}"),
+                                   "max_lbs_ai_per_unit": float(f"{max(vals):.8g}"),
+                                   "max_deviation_pct": round(100 * dev, 2)}
     return rates, obs, obs25, mfg, names
+
+
+MEDIAN_CACHE = {}
+
+
+def median_rate(table, k):
+    ck = (id(table), k)
+    if ck not in MEDIAN_CACHE:
+        MEDIAN_CACHE[ck] = statistics.median(table[k])
+    return MEDIAN_CACHE[ck]
 
 
 def pounds(rates, obs, obs25, reg, unit, qty):
@@ -164,10 +291,13 @@ def pounds(rates, obs, obs25, reg, unit, qty):
         return round(rt["rate"] * q, 6), rt["basis"], rt["ai"]
     for table, basis in ((obs25, "cdpr2025_sonoma_observed"), (obs, "cdpr2020_2024_sonoma_observed")):
         if k in table:
-            m = statistics.median(table[k])
+            ai = INGREDIENTS.get(k[0], "")
+            if k in INCONSISTENT:
+                return None, "inconsistent_observed_rate", ai
+            m = median_rate(table, k)
             if m <= 0:
                 return None, "adjuvant_no_active_ingredient", ""
-            return round(m * q, 6), basis, ""
+            return round(m * q, 6), basis, ai
     return None, "no_rate", ""
 
 
@@ -384,8 +514,24 @@ def main():
         lbs, basis, ai = pounds(rates, obs, obs25, s(r.get("EPA Reg No")), s(r.get("Quantity Units")), r.get("Quantity Used"))
         mrows.append({"month": s(r.get("Month/Year"))[:7], "decision": d, "lbs": lbs, "basis": basis,
                       "product": s(r.get("Product")), "commodity": s(r.get("Commodity")), "n_appl": fnum(r.get("# Appl.")) or 0,
-                      "ai": ai})
+                      "ai": ai, "key": (s(r.get("EPA Reg No")).upper(),
+                                        UNIT.get(s(r.get("Quantity Units")), s(r.get("Quantity Units"))))})
     summary["mspur_2026"] = {"lines": len(ms), "decisions": dict(sorted(mdec.items()))}
+    unresolved = [x for x in out_rows if x["amount"] != "" and not x["active_ingredient"]]
+    summary["unresolved_ingredients"] = {
+        "2026_applications": [{"source_row": x["source_row"], "reg_no": x["reg_no"], "product": x["product"],
+                               "lbs_ai": x["amount"]} for x in unresolved],
+        "2026_monthly_summaries": sum(1 for x in mrows if x["lbs"] is not None and not x["ai"]),
+    }
+    inconsistent = []
+    for k, item in sorted(INCONSISTENT.items()):
+        app = [x for x in out_rows if (x["reg_no"].upper(), x["product_unit"]) == k]
+        monthly = [x for x in mrows if x.get("key") == k]
+        inconsistent.append(dict(item, application_rows_2026=len(app), monthly_summary_rows_2026=len(monthly)))
+    summary["inconsistent_observed_rates"] = {
+        "rule": "An observed registration-unit rate is blanked when any state observation differs from the median by more than 5%.",
+        "pairs": inconsistent,
+    }
 
     json.dump(summary, open(HERE / "normalize_summary.json", "w"), indent=2)
     json.dump({"pur_2026": {k: dict(v) for k, v in sorted(by_status.items())}, "mspur_2026": dict(sorted(mdec.items()))},

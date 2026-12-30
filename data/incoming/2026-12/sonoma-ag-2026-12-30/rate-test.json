@@ -1,0 +1,743 @@
+{
+  "note": "State 2025 Sonoma applications, including monthly summary records, one per use. Most observed rates are derived from this same 2025 data; observed_2020_2024 rates are also checked against 2020-2024.",
+  "year_2025": {
+    "adjuvant_no_active_ingredient": {
+      "rows": 6001,
+      "calculated_lbs": 0.0,
+      "state_lbs": 0.0,
+      "absolute_difference_lbs": 0.0,
+      "rows_differing_over_1pct": 0,
+      "difference_lbs": 0.0,
+      "difference_pct": null
+    },
+    "all_converted": {
+      "rows": 70548,
+      "calculated_lbs": 2429867.29,
+      "state_lbs": 2429866.18,
+      "absolute_difference_lbs": 5.11,
+      "rows_differing_over_1pct": 36,
+      "difference_lbs": 1.11,
+      "difference_pct": 5e-05
+    },
+    "all_state_rows": {
+      "rows": 94625,
+      "calculated_lbs": 2429867.29,
+      "state_lbs": 2429888.21,
+      "absolute_difference_lbs": 27.14,
+      "rows_differing_over_1pct": 81,
+      "difference_lbs": -20.91,
+      "difference_pct": -0.00086
+    },
+    "observed_2025": {
+      "rows": 10748,
+      "calculated_lbs": 194012.77,
+      "state_lbs": 194035.21,
+      "absolute_difference_lbs": 22.5,
+      "rows_differing_over_1pct": 51,
+      "difference_lbs": -22.44,
+      "difference_pct": -0.01156
+    },
+    "observed_converted": {
+      "rows": 10699,
+      "calculated_lbs": 194012.77,
+      "state_lbs": 194013.18,
+      "absolute_difference_lbs": 0.47,
+      "rows_differing_over_1pct": 6,
+      "difference_lbs": -0.41,
+      "difference_pct": -0.00021
+    },
+    "repo_converted": {
+      "rows": 59849,
+      "calculated_lbs": 2235854.52,
+      "state_lbs": 2235853.0,
+      "absolute_difference_lbs": 4.64,
+      "rows_differing_over_1pct": 30,
+      "difference_lbs": 1.52,
+      "difference_pct": 7e-05
+    },
+    "repo_no_amount": {
+      "rows": 18027,
+      "calculated_lbs": 0.0,
+      "state_lbs": 0.0,
+      "absolute_difference_lbs": 0.0,
+      "rows_differing_over_1pct": 0,
+      "difference_lbs": 0.0,
+      "difference_pct": null
+    },
+    "repo_with_amount": {
+      "rows": 59849,
+      "calculated_lbs": 2235854.52,
+      "state_lbs": 2235853.0,
+      "absolute_difference_lbs": 4.64,
+      "rows_differing_over_1pct": 30,
+      "difference_lbs": 1.52,
+      "difference_pct": 7e-05
+    },
+    "state_pounds_not_converted": {
+      "rows": 48,
+      "calculated_lbs": 0.0,
+      "state_lbs": 22.02,
+      "absolute_difference_lbs": 22.02,
+      "rows_differing_over_1pct": 45,
+      "difference_lbs": -22.02,
+      "difference_pct": -100.0
+    }
+  },
+  "observed_2020_2024_on_2020_2024": {
+    "rows": 17742,
+    "calculated_lbs": 581262.81,
+    "state_lbs": 581262.78,
+    "difference_lbs": 0.03
+  },
+  "consistency": {
+    "threshold": "More than 5% from the median of the same registration and unit",
+    "observed_pairs_checked": 2142,
+    "observed_pairs_blanked": 14,
+    "repo_pairs_checked": 1689,
+    "repo_pairs_with_sonoma_spread_over_5pct": 55,
+    "repo_pairs_used_in_sonoma_applications_with_spread_over_5pct": 2,
+    "repo_spread_pairs": [
+      {
+        "reg_no": "100-1066-AA",
+        "unit": "ML",
+        "product": "DEMAND CS INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.000220867409,
+        "sonoma_min": 0.00021700224,
+        "sonoma_median": 0.00022796741,
+        "sonoma_max": 0.00023950617,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "100-1218-AA",
+        "unit": "OZ",
+        "product": "DEMON MAX",
+        "repo_lbs_ai_per_unit": 0.01614534943,
+        "sonoma_min": 0.012974359,
+        "sonoma_median": 0.015352991,
+        "sonoma_max": 0.01614534,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "100-1260-AA",
+        "unit": "GR",
+        "product": "OPTIGARD ANT GEL BAIT",
+        "repo_lbs_ai_per_unit": 2.20454282e-07,
+        "sonoma_min": 2.2e-07,
+        "sonoma_median": 2.2045352e-07,
+        "sonoma_max": 2.4e-07,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "100-1484-AA",
+        "unit": "GR",
+        "product": "ADVION COCKROACH GEL BAIT",
+        "repo_lbs_ai_per_unit": 1.32276749e-05,
+        "sonoma_min": 1.2e-05,
+        "sonoma_median": 1.3227267e-05,
+        "sonoma_max": 1.44e-05,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "100-1484-ZA",
+        "unit": "GR",
+        "product": "ADVION EVOLUTION COCKROACH GEL BAIT",
+        "repo_lbs_ai_per_unit": 1.32275518e-05,
+        "sonoma_min": 1.2e-05,
+        "sonoma_median": 1.3224407e-05,
+        "sonoma_max": 1.3246154e-05,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "100-1498-AA",
+        "unit": "GR",
+        "product": "ADVION ANT GEL",
+        "repo_lbs_ai_per_unit": 1.10229676e-06,
+        "sonoma_min": 1e-06,
+        "sonoma_median": 1.1022399e-06,
+        "sonoma_max": 1.6666667e-06,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "100-1501-ZA",
+        "unit": "OZ",
+        "product": "ADVION WDG",
+        "repo_lbs_ai_per_unit": 0.0125000644,
+        "sonoma_min": 0.0125,
+        "sonoma_median": 0.012501639,
+        "sonoma_max": 0.015384615,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "101563-165-AA",
+        "unit": "OZ",
+        "product": "TEMPRID FX INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.02377955175,
+        "sonoma_min": 0.0196875,
+        "sonoma_median": 0.023779521,
+        "sonoma_max": 0.03,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "1021-1603-AA",
+        "unit": "ML",
+        "product": "NYLAR 10EC",
+        "repo_lbs_ai_per_unit": 0.000199398336,
+        "sonoma_min": 0.00016,
+        "sonoma_median": 0.00019940972,
+        "sonoma_max": 0.0002,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "1021-1603-ZA",
+        "unit": "ML",
+        "product": "NYGUARD IGR CONCENTRATE",
+        "repo_lbs_ai_per_unit": 0.000234827672,
+        "sonoma_min": 0.00021321962,
+        "sonoma_median": 0.000235,
+        "sonoma_max": 0.00031948882,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "1021-1771-AA",
+        "unit": "OZ",
+        "product": "PYGANIC CROP PROTECTION EC 1.4 II",
+        "repo_lbs_ai_per_unit": 0.000840849482,
+        "sonoma_min": 0.00083986002,
+        "sonoma_median": 0.00084084,
+        "sonoma_max": 0.001037037,
+        "used_in_sonoma_applications": true
+      },
+      {
+        "reg_no": "1021-1815-ZA",
+        "unit": "OZ",
+        "product": "ONSLAUGHT MICROENCAPSULATED INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.00425384865,
+        "sonoma_min": 0.0,
+        "sonoma_median": 0.0042540904,
+        "sonoma_max": 0.0064,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "1021-2574-AA",
+        "unit": "OZ",
+        "product": "ONSLAUGHT FASTCAP SPIDER & SCORPION INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.01054786,
+        "sonoma_min": 0.0096969697,
+        "sonoma_median": 0.010547935,
+        "sonoma_max": 0.0128,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "1021-2796-AA",
+        "unit": "GR",
+        "product": "VENDETTA NITRO COCKROACH GEL BAIT",
+        "repo_lbs_ai_per_unit": 2.2046306e-05,
+        "sonoma_min": 2.2e-05,
+        "sonoma_median": 2.2040816e-05,
+        "sonoma_max": 2.4e-05,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "1021-2807-AA",
+        "unit": "OZ",
+        "product": "ONEGUARD MULTI MOA CONCENTRATE",
+        "repo_lbs_ai_per_unit": 0.007667439234,
+        "sonoma_min": 0.0076635,
+        "sonoma_median": 0.0076674538,
+        "sonoma_max": 0.00819,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "12455-101-AA",
+        "unit": "GR",
+        "product": "TALPIRID",
+        "repo_lbs_ai_per_unit": 5.51153796e-07,
+        "sonoma_min": 5.4708223e-07,
+        "sonoma_median": 5.511697e-07,
+        "sonoma_max": 6.25e-06,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "149-8-AA",
+        "unit": "OZ",
+        "product": "TERRO CALIFORNIA ANT KILLER",
+        "repo_lbs_ai_per_unit": 0.00460365833,
+        "sonoma_min": 0.0046025,
+        "sonoma_median": 0.0046036204,
+        "sonoma_max": 0.00486,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "241-392-AA",
+        "unit": "OZ",
+        "product": "PHANTOM TERMITICIDE-INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.0160838556,
+        "sonoma_min": 0.014542373,
+        "sonoma_median": 0.016083925,
+        "sonoma_max": 0.016094698,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "264-598-AA",
+        "unit": "OZ",
+        "product": "TERMIDOR SC INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.00625493322,
+        "sonoma_min": 0.0062222222,
+        "sonoma_median": 0.0062975779,
+        "sonoma_max": 0.007,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "2724-351-AA",
+        "unit": "OZ",
+        "product": "ZOECON RF-259 EMULSIFIABLE CONCENTRATE",
+        "repo_lbs_ai_per_unit": 0.00499603736,
+        "sonoma_min": 0.0045918367,
+        "sonoma_median": 0.00499625,
+        "sonoma_max": 0.0051923077,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "2724-351-ZA",
+        "unit": "OZ",
+        "product": "ZOECON GENTROL IGR CONCENTRATE",
+        "repo_lbs_ai_per_unit": 0.00497846937,
+        "sonoma_min": 0.0042857143,
+        "sonoma_median": 0.0049782575,
+        "sonoma_max": 0.0054,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "2724-352-AA",
+        "unit": "OZ",
+        "product": "ZOECON RF-291 EMULSIFIABLE CONCENTRATE",
+        "repo_lbs_ai_per_unit": 0.000654425279,
+        "sonoma_min": 0.000544,
+        "sonoma_median": 0.00054585714,
+        "sonoma_max": 0.0006552,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "2724-352-ZC",
+        "unit": "OZ",
+        "product": "ZOECON PRECOR IGR CONCENTRATE",
+        "repo_lbs_ai_per_unit": 0.000616937658,
+        "sonoma_min": 0.000576,
+        "sonoma_median": 0.00061692378,
+        "sonoma_max": 0.00066666667,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "2724-469-ZA",
+        "unit": "OZ",
+        "product": "GENTROL POINT SOURCE ROACH CONTROL DEVICE",
+        "repo_lbs_ai_per_unit": 0.0524750693,
+        "sonoma_min": 0.050333333,
+        "sonoma_median": 0.052473873,
+        "sonoma_max": 0.0604,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "279-3393-AA",
+        "unit": "OZ",
+        "product": "CB-80 INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.00256215519844,
+        "sonoma_min": 0.002559375,
+        "sonoma_median": 0.0025621557,
+        "sonoma_max": 0.0027,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "279-3612-AA",
+        "unit": "OZ",
+        "product": "SCION INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.00273039775,
+        "sonoma_min": 0.0,
+        "sonoma_median": 0.0039183102,
+        "sonoma_max": 0.0039187162,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-1259-ZA",
+        "unit": "GR",
+        "product": "MAXFORCE FC SELECT PROFESSIONAL INSECT CONTROL ROACH KILLER BAIT GEL",
+        "repo_lbs_ai_per_unit": 2.20450875e-07,
+        "sonoma_min": 2.2e-07,
+        "sonoma_median": 2.2048611e-07,
+        "sonoma_max": 2.4e-07,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-1264-ZC",
+        "unit": "GR",
+        "product": "MAXFORCE FLEET",
+        "repo_lbs_ai_per_unit": 2.20452716e-08,
+        "sonoma_min": 2e-08,
+        "sonoma_median": 2.2046291e-08,
+        "sonoma_max": 2.2162162e-08,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-1377-AA",
+        "unit": "OZ",
+        "product": "TEMPO ULTRA WSP",
+        "repo_lbs_ai_per_unit": 0.00625001916,
+        "sonoma_min": 0.0062499568,
+        "sonoma_median": 0.0086805556,
+        "sonoma_max": 0.02,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-1483-AA",
+        "unit": "OZ",
+        "product": "TEMPRID SC INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.02377954875,
+        "sonoma_min": 0.021,
+        "sonoma_median": 0.023779627,
+        "sonoma_max": 0.02394,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-1506-AA",
+        "unit": "GR",
+        "product": "MAXFORCE QUANTUM ANT BAIT",
+        "repo_lbs_ai_per_unit": 6.61375796e-07,
+        "sonoma_min": 6e-07,
+        "sonoma_median": 6.6133592e-07,
+        "sonoma_max": 1.5e-06,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-1527-AA",
+        "unit": "OZ",
+        "product": "TEMPRID READYSPRAY INSECTICIDE",
+        "repo_lbs_ai_per_unit": 4.879910325000001e-05,
+        "sonoma_min": 4.5e-05,
+        "sonoma_median": 4.8798778e-05,
+        "sonoma_max": 4.9e-05,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-763-AA",
+        "unit": "OZ",
+        "product": "K-OTHRINE SC INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.00325503623,
+        "sonoma_min": 0.00325375,
+        "sonoma_median": 0.0032553128,
+        "sonoma_max": 0.0041304348,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-763-ZA",
+        "unit": "OZ",
+        "product": "SUSPEND SC INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.00325504547,
+        "sonoma_min": 0.0032386364,
+        "sonoma_median": 0.003255,
+        "sonoma_max": 0.0052777778,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-763-ZC",
+        "unit": "OZ",
+        "product": "SUSPEND SC INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.003245771,
+        "sonoma_min": 0.002375,
+        "sonoma_median": 0.0032458333,
+        "sonoma_max": 0.0052777778,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-772-ZB",
+        "unit": "OZ",
+        "product": "DELTADUST INSECTICIDE",
+        "repo_lbs_ai_per_unit": 3.12502172e-05,
+        "sonoma_min": 2.173913e-05,
+        "sonoma_median": 3.125e-05,
+        "sonoma_max": 0.00016666667,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-901-AA",
+        "unit": "OZ",
+        "product": "TERMIDOR SC TERMITICIDE/INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.0062549289,
+        "sonoma_min": 0.00455,
+        "sonoma_median": 0.0062549505,
+        "sonoma_max": 0.0062551319,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "432-992-ZA",
+        "unit": "GR",
+        "product": "DRIONE INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.00112423910528,
+        "sonoma_min": 0.001115625,
+        "sonoma_median": 0.001122,
+        "sonoma_max": 0.0051,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "499-294-AA",
+        "unit": "GR",
+        "product": "AVERT PRESCRIPTION TREATMENT 310",
+        "repo_lbs_ai_per_unit": 1.1904933744e-06,
+        "sonoma_min": 1.1e-06,
+        "sonoma_median": 1.188e-06,
+        "sonoma_max": 1.1929091e-06,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "499-362-AA",
+        "unit": "OZ",
+        "product": "WHITMIRE PT 515 WASP-FREEZE WASP AND HORNET KILLER",
+        "repo_lbs_ai_per_unit": 0.0001296358363604651,
+        "sonoma_min": 0.00012948,
+        "sonoma_median": 0.00012963563,
+        "sonoma_max": 0.00019153846,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "499-546-AA",
+        "unit": "GR",
+        "product": "TERMIDOR DRY CALIFORNIA",
+        "repo_lbs_ai_per_unit": 1.102286977e-05,
+        "sonoma_min": 1.1e-05,
+        "sonoma_median": 1.1125e-05,
+        "sonoma_max": 1.2e-05,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "499-561-AA",
+        "unit": "GR",
+        "product": "ALPINE WSG",
+        "repo_lbs_ai_per_unit": 0.000881853114,
+        "sonoma_min": 0.00076775432,
+        "sonoma_median": 0.00088183099,
+        "sonoma_max": 0.0010243278,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "499-561-ZA",
+        "unit": "GR",
+        "product": "ALPINE WSG",
+        "repo_lbs_ai_per_unit": 0.000881852625,
+        "sonoma_min": 0.00076775432,
+        "sonoma_median": 0.0008818514,
+        "sonoma_max": 0.00089719626,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "499-561-ZA",
+        "unit": "OZ",
+        "product": "ALPINE WSG",
+        "repo_lbs_ai_per_unit": 0.0250000088,
+        "sonoma_min": 0.017391304,
+        "sonoma_median": 0.025,
+        "sonoma_max": 0.025688073,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "53883-335-AA",
+        "unit": "OZ",
+        "product": "TEKKO PRO",
+        "repo_lbs_ai_per_unit": 0.001557514874,
+        "sonoma_min": 0.0015398633,
+        "sonoma_median": 0.0015575171,
+        "sonoma_max": 0.013,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "53883-476-AA",
+        "unit": "GR",
+        "product": "TAURUS DRY",
+        "repo_lbs_ai_per_unit": 1.10218258e-05,
+        "sonoma_min": 1e-05,
+        "sonoma_median": 1.1101392e-05,
+        "sonoma_max": 1.2e-05,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "5785-17-AA-1015",
+        "unit": "OZ",
+        "product": "CHLOR-O-PIC",
+        "repo_lbs_ai_per_unit": 0.0675171106,
+        "sonoma_min": 0.0603125,
+        "sonoma_median": 0.0603125,
+        "sonoma_max": 0.10425217,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "67702-2-AA-59807",
+        "unit": "OZ",
+        "product": "GROTTO",
+        "repo_lbs_ai_per_unit": 0.00684426752,
+        "sonoma_min": 0.0068428571,
+        "sonoma_median": 0.0068443333,
+        "sonoma_max": 0.068445455,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "70313-1-AA",
+        "unit": "OZ",
+        "product": "DEKKO SILVERFISH PAKS",
+        "repo_lbs_ai_per_unit": 0.0125001273,
+        "sonoma_min": 0.0125,
+        "sonoma_median": 0.012535714,
+        "sonoma_max": 0.015,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "7173-304-AA",
+        "unit": "GR",
+        "product": "CANNON SOFT BAIT",
+        "repo_lbs_ai_per_unit": 2.20464816e-07,
+        "sonoma_min": 1.6393443e-07,
+        "sonoma_median": 4.784689e-07,
+        "sonoma_max": 9.2592593e-07,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "7173-304-ZA",
+        "unit": "GR",
+        "product": "TAKEDOWN SOFT BAIT",
+        "repo_lbs_ai_per_unit": 2.20463391e-07,
+        "sonoma_min": 2.2044693e-07,
+        "sonoma_median": 2.2048232e-07,
+        "sonoma_max": 1.1494253e-06,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "73049-39-ZA",
+        "unit": "OZ",
+        "product": "DIPEL PRO DF",
+        "repo_lbs_ai_per_unit": 0.0337507485,
+        "sonoma_min": 0.031764706,
+        "sonoma_median": 0.03375,
+        "sonoma_max": 0.135,
+        "used_in_sonoma_applications": true
+      },
+      {
+        "reg_no": "7969-210-AA",
+        "unit": "OZ",
+        "product": "TERMIDOR SC TERMITICIDE/INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.00625493205,
+        "sonoma_min": 0.00546,
+        "sonoma_median": 0.0062549306,
+        "sonoma_max": 0.0065942029,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "7969-382-AA",
+        "unit": "GR",
+        "product": "SELONTRA RODENT BAIT",
+        "repo_lbs_ai_per_unit": 1.65347569e-06,
+        "sonoma_min": 1.6502323e-06,
+        "sonoma_median": 1.6534759e-06,
+        "sonoma_max": 1.75e-06,
+        "used_in_sonoma_applications": false
+      },
+      {
+        "reg_no": "7969-382-AA",
+        "unit": "OZ",
+        "product": "SELONTRA RODENT BAIT",
+        "repo_lbs_ai_per_unit": 4.68750035e-05,
+        "sonoma_min": 4.5180723e-05,
+        "sonoma_median": 4.6875e-05,
+        "sonoma_max": 9.375e-05,
+        "used_in_sonoma_applications": false
+      }
+    ],
+    "repo_rates_differing_over_1pct_from_sonoma_2025_median": [
+      {
+        "reg_no": "100-1066-AA",
+        "unit": "ML",
+        "product": "DEMAND CS INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.000220867409,
+        "sonoma_2025_median": 0.00022796741,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "100-1218-AA",
+        "unit": "OZ",
+        "product": "DEMON MAX",
+        "repo_lbs_ai_per_unit": 0.01614534943,
+        "sonoma_2025_median": 0.015352991,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "100-1218-ZA",
+        "unit": "OZ",
+        "product": "DEMON MAX",
+        "repo_lbs_ai_per_unit": 0.0161453464,
+        "sonoma_2025_median": 0.016565819,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "2724-469-ZA",
+        "unit": "GR",
+        "product": "GENTROL POINT SOURCE ROACH CONTROL DEVICE",
+        "repo_lbs_ai_per_unit": 0.00199790094,
+        "sonoma_2025_median": 0.002034725,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "279-3612-AA",
+        "unit": "OZ",
+        "product": "SCION INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.00273039775,
+        "sonoma_2025_median": 0.0039183102,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "432-1363-AA",
+        "unit": "ML",
+        "product": "TEMPO SC ULTRA INSECTICIDE",
+        "repo_lbs_ai_per_unit": 0.000274287433,
+        "sonoma_2025_median": 0.00026818182,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "56228-61-AA",
+        "unit": "OZ",
+        "product": "GAS CARTRIDGE",
+        "repo_lbs_ai_per_unit": 0.0524590125453,
+        "sonoma_2025_median": 0.050625,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "5785-17-AA-1015",
+        "unit": "OZ",
+        "product": "CHLOR-O-PIC",
+        "repo_lbs_ai_per_unit": 0.0675171106,
+        "sonoma_2025_median": 0.0603125,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "7173-304-AA",
+        "unit": "GR",
+        "product": "CANNON SOFT BAIT",
+        "repo_lbs_ai_per_unit": 2.20464816e-07,
+        "sonoma_2025_median": 4.784689e-07,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "7173-313-AA",
+        "unit": "OZ",
+        "product": "IGI CARBON DIOXIDE",
+        "repo_lbs_ai_per_unit": 0.0654438314,
+        "sonoma_2025_median": 0.0624375,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      },
+      {
+        "reg_no": "89459-51-AA",
+        "unit": "OZ",
+        "product": "LAMBDA 9.7 CS",
+        "repo_lbs_ai_per_unit": 0.00667239537,
+        "sonoma_2025_median": 0.006596,
+        "used_in_sonoma_2026_or_late_filed_applications": false
+      }
+    ],
+    "repo_note": "Repo rate tables are unchanged. Their agreement with Sonoma state pounds is shown in year_2025."
+  }
+}

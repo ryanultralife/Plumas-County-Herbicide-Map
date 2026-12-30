@@ -60,6 +60,7 @@ def batches(name, table, const, fields, detail, check, conflict=""):
                 assert r[c] == const[c], c
             assert check(r), r["app_id"]
             assert r["owner"], r["app_id"]
+            assert r["amount"] == "" or r["active_ingredient"], f"pounds without ingredient: {r['app_id']}"
             line = "\t".join(clean(r[c]) for c, _ in fields + detail)
             lines.append(line)
             size += len(line) + 1

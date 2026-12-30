@@ -54,6 +54,8 @@ def main():
                 reasons["adjuvant_no_active_ingredient"] += 1
             elif r["rate_basis"] == "no_rate":
                 reasons["no_conversion_available"] += 1
+            elif r["rate_basis"] == "inconsistent_observed_rate":
+                reasons["inconsistent_observed_rate"] += 1
             else:
                 reasons["other"] += 1
     by_month = []
@@ -76,7 +78,7 @@ def main():
         "coverage": {
             "application_dates": {"start": dates[0], "end": dates[-1]},
             "months": [b["month"] for b in by_month],
-            "note": f"Permit use reports with application dates from {dates[0]} through {dates[-1]}. December is partial."
+            "note": 'Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.'
         },
         "totals": {
             "rows": len(rows),
@@ -119,14 +121,17 @@ def main():
             "not_yet_accepted_not_in_summary": {k: monthly["not_yet_accepted"][k] for k in ("rows", "lbs_ai", "rows_without_amount", "applications_reported", "months_covered")},
             "left_out": {k: v for k, v in monthly["left_out"].items() if k not in ("summary_accepted", "summary_not_yet_accepted")},
         },
+        "unresolved_ingredients": summary.get("unresolved_ingredients", {}),
         "method": {
             "rows": "Each row is one product line on a permit use report.",
+            "ingredients": "Each row names the heaviest active ingredient for its registration.",
             "pounds": "Pounds are the sum of every active ingredient in each product, using the repo rate tables first and, where those have no rate, the median rate seen for the same product and unit in Sonoma CDPR PUR.",
             "placement": "Every row is placed at the centroid of its reported section. These are section centroids, not field locations.",
             "rounding": "Pounds are rounded to two decimals.",
         },
         "caveats": [
             "These 2026 reports are not on the map yet.",
+            'Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.',
             "Lines that are not yet accepted, and rejected lines with no accepted report for the same operator and period, are included and labeled by status.",
             "35 reported amounts are kept on their rows but left out of the pounds because the rate per acre is far above the county's 2025 reports for the same product.",
             "Monthly summary reports are shown separately and are not part of the application total.",

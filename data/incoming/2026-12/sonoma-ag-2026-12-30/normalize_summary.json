@@ -72,9 +72,9 @@
     "loaded_by_decision": {
       "load_accepted": {
         "rows": 64596,
-        "lbs_ai": 2404348.23,
-        "rows_with_amount": 47366,
-        "rows_without_amount": 17230,
+        "lbs_ai": 2404335.67,
+        "rows_with_amount": 47359,
+        "rows_without_amount": 17237,
         "section_centroid": 64596,
         "amount_withheld": 31,
         "lbs_withheld": 29777.38
@@ -109,9 +109,9 @@
     },
     "loaded_total": {
       "rows": 66342,
-      "lbs_ai": 2422755.76,
-      "rows_with_amount": 48705,
-      "rows_without_amount": 17637,
+      "lbs_ai": 2422743.2,
+      "rows_with_amount": 48698,
+      "rows_without_amount": 17644,
       "section_centroid": 66342,
       "amount_withheld": 35,
       "lbs_withheld": 37075.36
@@ -122,10 +122,11 @@
     "rate_basis": {
       "adjuvant_no_active_ingredient": 17295,
       "dpr2025": 38610,
-      "cdpr2025_sonoma_observed": 6252,
+      "cdpr2025_sonoma_observed": 6246,
       "no_rate": 312,
-      "cdpr2020_2024_sonoma_observed": 239,
+      "cdpr2020_2024_sonoma_observed": 238,
       "dpr2025+all_ai": 3622,
+      "inconsistent_observed_rate": 7,
       "county_export_ai": 12
     }
   },
@@ -140,6 +141,197 @@
       "superseded_by_accepted_report": 13,
       "zero_use": 740
     }
+  },
+  "unresolved_ingredients": {
+    "2026_applications": [],
+    "2026_monthly_summaries": 0
+  },
+  "inconsistent_observed_rates": {
+    "rule": "An observed registration-unit rate is blanked when any state observation differs from the median by more than 5%.",
+    "pairs": [
+      {
+        "reg_no": "100-1306-ZA",
+        "unit": "ML",
+        "product": "OPTIGARD FLEX LIQUID",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 2,
+        "min_lbs_ai_per_unit": 0.0010046512,
+        "median_lbs_ai_per_unit": 0.0026623256,
+        "max_lbs_ai_per_unit": 0.00432,
+        "max_deviation_pct": 62.26,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "1021-1199-AA",
+        "unit": "GA",
+        "product": "PYROCIDE FOGGING FORMULA 7067 FOR ULV MOSQUITO ADULTICIDING",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 31,
+        "min_lbs_ai_per_unit": 2.1,
+        "median_lbs_ai_per_unit": 7.3803259,
+        "max_lbs_ai_per_unit": 7.3806552,
+        "max_deviation_pct": 71.55,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "1021-1815-AA",
+        "unit": "OZ",
+        "product": "EVERCIDE ESFENVALERATE 6.4% CS",
+        "basis": "cdpr2025_sonoma_observed",
+        "observations": 12,
+        "min_lbs_ai_per_unit": 0.0042453333,
+        "median_lbs_ai_per_unit": 0.0042542151,
+        "max_lbs_ai_per_unit": 0.016,
+        "max_deviation_pct": 276.1,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 1
+      },
+      {
+        "reg_no": "2724-304-AA-50809",
+        "unit": "OZ",
+        "product": "ZOECON GENCOR 5E",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 5,
+        "min_lbs_ai_per_unit": 0.0394857,
+        "median_lbs_ai_per_unit": 0.0395076,
+        "max_lbs_ai_per_unit": 0.042115385,
+        "max_deviation_pct": 6.6,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "275-18-AA",
+        "unit": "LB",
+        "product": "DIPEL BIOLOGICAL INSECTICIDE WETTABLE POWDER",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 4,
+        "min_lbs_ai_per_unit": 0.032,
+        "median_lbs_ai_per_unit": 0.032,
+        "max_lbs_ai_per_unit": 0.237,
+        "max_deviation_pct": 640.62,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "279-3177-ZC",
+        "unit": "ML",
+        "product": "BASELINE INSECTICIDE",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 5,
+        "min_lbs_ai_per_unit": 0.0003744,
+        "median_lbs_ai_per_unit": 0.00053352,
+        "max_lbs_ai_per_unit": 0.000533988,
+        "max_deviation_pct": 29.82,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "36029-24-AA",
+        "unit": "GR",
+        "product": "GOPHER GETTER TYPE 2 BAIT BY WILCO",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 33,
+        "min_lbs_ai_per_unit": 1.1e-07,
+        "median_lbs_ai_per_unit": 1.1e-07,
+        "max_lbs_ai_per_unit": 1.1666667e-07,
+        "max_deviation_pct": 6.06,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "524-537-ZA",
+        "unit": "OZ",
+        "product": "ROUNDUP WEATHERMAX HERBICIDE",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 34,
+        "min_lbs_ai_per_unit": 0.0305,
+        "median_lbs_ai_per_unit": 0.04311165,
+        "max_lbs_ai_per_unit": 0.04311175,
+        "max_deviation_pct": 29.25,
+        "application_rows_2026": 1,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "53575-54-AA",
+        "unit": "PT",
+        "product": "ISOMATE VMB",
+        "basis": "cdpr2025_sonoma_observed",
+        "observations": 14,
+        "min_lbs_ai_per_unit": 0.0,
+        "median_lbs_ai_per_unit": 0.90561802,
+        "max_lbs_ai_per_unit": 0.906178,
+        "max_deviation_pct": 100.0,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "56336-57-AA",
+        "unit": "OZ",
+        "product": "CHECKMATE VMB-XL",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 84,
+        "min_lbs_ai_per_unit": 0.0053810132,
+        "median_lbs_ai_per_unit": 0.00538125,
+        "max_lbs_ai_per_unit": 0.0057713729,
+        "max_deviation_pct": 7.25,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "56336-82-AA",
+        "unit": "OZ",
+        "product": "CELADA VMB 180",
+        "basis": "cdpr2025_sonoma_observed",
+        "observations": 23,
+        "min_lbs_ai_per_unit": 0.0060357478,
+        "median_lbs_ai_per_unit": 0.0060360972,
+        "max_lbs_ai_per_unit": 0.0063563539,
+        "max_deviation_pct": 5.31,
+        "application_rows_2026": 6,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "62577-15-AA-89459",
+        "unit": "GR",
+        "product": "ECOPCO WP-X WATER SOLUBLE POUCHES",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 14,
+        "min_lbs_ai_per_unit": 0.0001328125,
+        "median_lbs_ai_per_unit": 0.00018551587,
+        "max_lbs_ai_per_unit": 0.00035416667,
+        "max_deviation_pct": 90.91,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "8033-114-AA-279",
+        "unit": "OZ",
+        "product": "ENDZONE INSECTICIDE STICKER",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 43,
+        "min_lbs_ai_per_unit": 0.0022,
+        "median_lbs_ai_per_unit": 0.00275,
+        "max_lbs_ai_per_unit": 0.0055,
+        "max_deviation_pct": 100.0,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "8033-36-AA-70506",
+        "unit": "GR",
+        "product": "ASSAIL 30SG INSECTICIDE",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 2,
+        "min_lbs_ai_per_unit": 0.0006,
+        "median_lbs_ai_per_unit": 0.00065,
+        "max_lbs_ai_per_unit": 0.0007,
+        "max_deviation_pct": 7.69,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      }
+    ]
   },
   "late_filed": {
     "2020": {

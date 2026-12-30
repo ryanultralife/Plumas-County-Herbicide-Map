@@ -12,12 +12,13 @@ No committed file here holds an operator, permittee, license or applicator name,
 - `normalize_sonoma_ag.py` reads `PURs 2026.xlsx` and `MSPURs 2026.xlsx` and writes the 2026 rows, the monthly summary and the decision counts.
 - `late_filed_sonoma.py` applies the Madera late-filing tests to the 2020-2025 permit reports.
 - `make_load_sql.py` writes the guarded insert batches, the checks and the undo SQL outside git.
+- `test_rates.py` applies the conversion rates to state Sonoma records and writes `rate-test.json`.
 - `build_card_and_outliers.py` writes `card_data.json` and `outliers_for_county.md`.
 - `normalize_summary.json`, `line-decisions.json`, `sonoma-2026-monthly-summary.json`, `amount-withheld.csv`, `card_data.json`, `outliers_for_county.md`.
 
 ## 2026 permit use reports
 
-`PURs 2026.xlsx` has 68,429 lines. Application dates run from 2026-01-01 through 2026-12-23.
+`PURs 2026.xlsx` has 68,429 lines. Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.
 
 | Decision | Lines | Treatment |
 | --- | ---: | --- |
@@ -31,16 +32,16 @@ No committed file here holds an operator, permittee, license or applicator name,
 | Draft | 708 | Not loaded |
 | Incomplete or error | 246 | Not loaded |
 
-Loaded: 66,342 rows, 2,422,755.76 lb of active ingredient. 48,705 rows have pounds and 17,637 do not: 17,290 adjuvant-only, 312 with no conversion rate, and 35 whose amount is withheld. Every loaded row is on the centroid of its reported section, labeled `section-centroid`.
+Loaded: 66,342 rows, 2,422,743.20 lb of active ingredient. 48,698 rows have pounds and 17,644 do not: 17,290 adjuvant-only, 312 with no conversion rate, 7 with inconsistent observed rates, and 35 whose amount is withheld. Every loaded row is on the centroid of its reported section, labeled `section-centroid`.
 
 | Status group | Rows | Pounds |
 | --- | ---: | ---: |
-| Accepted | 64,596 | 2,404,348.23 |
+| Accepted | 64,596 | 2,404,335.67 |
 | Not yet accepted | 984 | 12,737.67 |
 | Rejected, no accepted report | 684 | 5,667.97 |
 | Unsettled commodity repeat | 78 | 1.89 |
 
-The 78 unsettled lines are included. Without them the total is 66,264 rows and 2,422,753.87 lb.
+The 78 unsettled lines are included. Without them the total is 66,264 rows and 2,422,741.31 lb.
 
 A sample of the OK/SUB lines and the REJ/DPR lines was read line by line. Each sampled line has a date, a section, a product, a quantity and a unit, like an accepted line.
 
@@ -59,7 +60,45 @@ The earlier overlap check counted 820 repeated accepted lines. That count used a
 
 Pounds are the sum of every active ingredient. Adjuvant-only rows stay blank. Product weight is not used.
 
-Rates come from the repo `dpr-ai-rates.csv` tables where those tables have the registration and unit. Where they do not, the median all-ingredient rate seen for the same registration and unit in Sonoma CDPR PUR is used, labeled `cdpr2025_sonoma_observed` or `cdpr2020_2024_sonoma_observed`. That fallback is not a repo rate table. It covers 6,491 loaded rows. 312 loaded rows still have no rate and stay blank. If the batch must use repo rate tables only, those 6,491 rows should be blanked before loading.
+Rates come from the repo `dpr-ai-rates.csv` tables where those tables have the registration and unit. Where they do not, the median all-ingredient rate seen for the same registration and unit in Sonoma CDPR PUR is used, labeled `cdpr2025_sonoma_observed` or `cdpr2020_2024_sonoma_observed`. These are product-composition rates of the same kind as the Madera rates. 6,484 loaded rows use them, after 7 of the original 6,491 rows were blanked for inconsistent rates. 312 loaded rows have no rate and stay blank.
+
+The named ingredient is the heaviest active ingredient for the registration, taken from the state product chemistry table and state use records. Every prepared row with pounds has an ingredient, including the late-filed rows and monthly summaries.
+
+### Rate test
+
+All rates were applied to the state 2025 Sonoma records, as for Madera. Details are in `rate-test.json`.
+
+| State 2025 records | Rows | Calculated lb | State lb | Difference lb |
+| --- | ---: | ---: | ---: | ---: |
+| All converted, repo and observed | 70,548 | 2,429,867.29 | 2,429,866.18 | +1.11 |
+| Repo rates | 59,849 | 2,235,854.52 | 2,235,853.00 | +1.52 |
+| Observed rates only | 10,699 | 194,012.77 | 194,013.18 | -0.41 |
+| All state records, including blanked and no-amount rows | 94,625 | 2,429,867.29 | 2,429,888.21 | -20.91 |
+
+Most observed 2025 rates were derived from these same records. The fallback rates from 2020-2024, applied to 17,742 state records from those years, give 581,262.81 lb against 581,262.78 lb in the state data.
+
+An observed rate is blanked when any state observation for the same registration and unit differs from its median by more than 5%. Of 2,142 observed pairs, 14 were blanked. No replacement amount is estimated.
+
+| Registration | Unit | Product | Minimum | Median | Maximum | 2026 application rows | 2026 monthly summary rows |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 100-1306-ZA | ML | OPTIGARD FLEX LIQUID | 0.00100465 | 0.00266233 | 0.00432 | 0 | 0 |
+| 1021-1199-AA | GA | PYROCIDE FOGGING FORMULA 7067 FOR ULV MOSQUITO ADULTICIDING | 2.1 | 7.38033 | 7.38066 | 0 | 0 |
+| 1021-1815-AA | OZ | EVERCIDE ESFENVALERATE 6.4% CS | 0.00424533 | 0.00425422 | 0.016 | 0 | 1 |
+| 2724-304-AA-50809 | OZ | ZOECON GENCOR 5E | 0.0394857 | 0.0395076 | 0.0421154 | 0 | 0 |
+| 275-18-AA | LB | DIPEL BIOLOGICAL INSECTICIDE WETTABLE POWDER | 0.032 | 0.032 | 0.237 | 0 | 0 |
+| 279-3177-ZC | ML | BASELINE INSECTICIDE | 0.0003744 | 0.00053352 | 0.000533988 | 0 | 0 |
+| 36029-24-AA | GR | GOPHER GETTER TYPE 2 BAIT BY WILCO | 1.1e-07 | 1.1e-07 | 1.16667e-07 | 0 | 0 |
+| 524-537-ZA | OZ | ROUNDUP WEATHERMAX HERBICIDE | 0.0305 | 0.0431117 | 0.0431117 | 1 | 0 |
+| 53575-54-AA | PT | ISOMATE VMB | 0 | 0.905618 | 0.906178 | 0 | 0 |
+| 56336-57-AA | OZ | CHECKMATE VMB-XL | 0.00538101 | 0.00538125 | 0.00577137 | 0 | 0 |
+| 56336-82-AA | OZ | CELADA VMB 180 | 0.00603575 | 0.0060361 | 0.00635635 | 6 | 0 |
+| 62577-15-AA-89459 | GR | ECOPCO WP-X WATER SOLUBLE POUCHES | 0.000132813 | 0.000185516 | 0.000354167 | 0 | 0 |
+| 8033-114-AA-279 | OZ | ENDZONE INSECTICIDE STICKER | 0.0022 | 0.00275 | 0.0055 | 0 | 0 |
+| 8033-36-AA-70506 | GR | ASSAIL 30SG INSECTICIDE | 0.0006 | 0.00065 | 0.0007 | 0 | 0 |
+
+Rates above are lb of active ingredient per unit. No late-filed pending row uses a blanked pair.
+
+The repo tables were also compared with Sonoma state records. 55 of 1,689 repo pairs have a Sonoma observation more than 5% from the median; most are non-agricultural products. Only two appear in the Sonoma 2026 or late-filed application rows: Pyganic Crop Protection EC 1.4 II (1021-1771-AA, OZ) and Dipel Pro DF (73049-39-ZA, OZ). Repo rates were kept unchanged. The pairs are listed in `rate-test.json`.
 
 ## Amounts to check
 
@@ -75,7 +114,7 @@ PureSpray Green 340 gallons on 4.84 acres and Roundup PowerMax 3 248.64 gallons 
 
 `MSPURs 2026.xlsx` has 13,057 lines, covering January through December 2026. December has 23 lines.
 
-Accepted summaries: 11,139 rows, 90,815.70 lb, January through November. These are a countywide summary only. They are never placed as points and never added to application totals or map totals.
+Accepted summaries: 11,139 rows, 90,815.58 lb, January through November. These are a countywide summary only. They are never placed as points and never added to application totals or map totals.
 
 Not yet accepted, with no accepted summary for the same operator and month: 1,031 rows, 9,307.08 lb, January through December. They are kept separate and are not in the accepted summary.
 
@@ -94,6 +133,8 @@ Held, not in the pending SQL:
 
 ## Load
 
+The CDPR input directory must also contain `CHEMICAL_2023.txt` and `PROD_CHEM_2023.txt`, copied from the CDPR 2023 lookup tables, for active-ingredient names.
+
 The 2026 rows are a new source, `cpra-sonoma-ag`, in `public.applications`. The first batch stops if that source already has rows. Each insert uses `on conflict (app_id) do nothing`. No existing row is changed and no aggregate is rebuilt.
 
 `owner` is `49` plus the two-digit year plus the permit, as in CDPR. Those ids are only in the git-ignored load input and in the SQL written outside the repo.
@@ -104,4 +145,4 @@ These 2026 rows are replaced when the state publishes 2026 pesticide use.
 
 The log entry waits for the map rebuild that picks these rows up.
 
-**Confidence: high** for the accepted 2026 lines and the section placement. **Moderate** for the not-yet-accepted and rejected lines, the commodity repeats, and the late-filed lines. **Moderate** for pounds that use the Sonoma CDPR observed rates rather than a repo rate table.
+**Confidence: high** for the accepted 2026 lines and the section placement. **Moderate** for the not-yet-accepted and rejected lines, the commodity repeats, and the late-filed lines. **High** for pounds converted with tested rates; the observed pairs with inconsistent rates are blank.
