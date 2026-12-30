@@ -27,7 +27,7 @@ A spread of application pages was read first. The handwriting is readable, so al
 
 File: `pa_lancaster_county_park_facility_spray_records_2026.csv`, SHA-256 `f7c745ad554c7b2955bdf1956c1376221bba01188655587a8912961fe8533486`.
 
-The Pennsylvania page lists these rows, and the Pennsylvania record count is 9,224. Earlier years are not transcribed.
+The Pennsylvania page and map show these rows, and the Pennsylvania record count is 9,224. Earlier years are not transcribed.
 
 ## City of Albuquerque park pesticide application forms, 2026 pilot
 
