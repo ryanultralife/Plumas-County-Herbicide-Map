@@ -92,6 +92,7 @@ test('homepage hooks stay small and the summary stays out of map totals', () => 
   assert.match(html, /Madera2026\.mount/);
   assert.match(html, /Madera2026\.syncLink/);
   assert.match(html, /Madera2026\.load/);
+  assert.match(html, /Madera2026\.afterRender/);
   assert.match(counting, /temporary Madera County 2026 pesticide-use summary is outside map totals/i);
   assert.match(workflow, /js\/madera-2026\.test\.mjs/);
   const loads = ingest.loads || ingest;

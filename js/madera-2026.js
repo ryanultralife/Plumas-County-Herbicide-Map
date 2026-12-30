@@ -5,6 +5,8 @@
   var DATA_URL = 'data/madera-2026.json';
   var cached = null;
   var pending = null;
+  var pendingReveal = false;
+  var renderGen = 0;
   var REASON_LABEL = {
     adjuvant_no_active_ingredient: 'adjuvant or spreader lines with no active ingredient',
     no_conversion_available: 'rows with no conversion to pounds',
@@ -156,26 +158,38 @@
     }
   }
 
-  function scrollToCard() {
+  function revealCard() {
+    var card = root.document && root.document.getElementById('madera2026Card');
+    var view = root.document && root.document.getElementById('dataview');
+    if (!card || !view) return false;
+    expandCard(card);
+    var top = card.getBoundingClientRect().top - view.getBoundingClientRect().top + view.scrollTop - 8;
+    view.scrollTop = top > 0 ? top : 0;
+    pendingReveal = false;
+    return true;
+  }
+
+  function afterRender() {
+    renderGen += 1;
+    if (pendingReveal) revealCard();
+  }
+
+  function scrollToCard(startGen) {
     var tries = 0;
     function go() {
-      var card = root.document && root.document.getElementById('madera2026Card');
-      var view = root.document && root.document.getElementById('dataview');
-      if (card && view) {
-        expandCard(card);
-        var top = card.getBoundingClientRect().top - view.getBoundingClientRect().top + view.scrollTop - 8;
-        view.scrollTop = top > 0 ? top : 0;
-        return;
-      }
+      if (!pendingReveal) return;
+      if (renderGen > startGen && revealCard()) return;
       if (tries++ < 50) setTimeout(go, 100);
     }
-    go();
+    setTimeout(go, 100);
   }
 
   function openSummary() {
+    pendingReveal = true;
+    var startGen = renderGen;
     if (typeof root.show === 'function') root.show('data');
     else if (typeof show === 'function') show('data');
-    scrollToCard();
+    scrollToCard(startGen);
   }
 
   function openFromCounty() {
@@ -196,6 +210,7 @@
     slot.innerHTML = d ? html(d) : '';
     if (d && typeof root.collapsifyCards === 'function') root.collapsifyCards(wrap || slot.parentNode);
     else if (d && typeof collapsifyCards === 'function') collapsifyCards(wrap || slot.parentNode);
+    afterRender();
   }
 
   function mount(wrap) {
@@ -249,6 +264,7 @@
     openSummary: openSummary,
     openFromCounty: openFromCounty,
     countyPanelHtml: countyPanelHtml,
+    afterRender: afterRender,
     otherLast: otherLast,
     wholeLbs: wholeLbs
   };

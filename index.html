@@ -2165,6 +2165,7 @@ function renderData(){
     if(window.TimberTrends) TimberTrends.mount(wrap);
     if(window.Madera2026) Madera2026.mount(wrap);
     collapsifyCards(wrap);
+    if(window.Madera2026) Madera2026.afterRender();
   }).catch(function(){wrap.innerHTML='<p style="color:#a00;padding:24px 0">Data unavailable. Try reloading.</p>';});
 }
 function renderDataHtml(){
