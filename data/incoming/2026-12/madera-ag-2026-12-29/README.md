@@ -13,7 +13,8 @@
 No existing application row was changed. `map_agg`, `juris_agg` and `app_samples` were not refreshed and
 `CELLS_KEY` is unchanged, so `map_totals()` stays at 43,933 cells, 20,041,309 rows and 952,227,036 lb. The 92,274
 located rows join the map at the rebuild that follows the statewide repair. Until then the earlier Madera years sit
-on the old approximate section points, a median 4.8 km from the CDPR centroids used here.
+on the old approximate section points, a median 4.8 km from the CDPR centroids used here. This load has no
+`data/ingest_log.json` entry yet; it is logged when that rebuild puts the rows on the map.
 
 The statewide repair covers CDPR PUR rows for 2020-2025 and earlier county sources, and each apply or undo step is
 limited to one source and year, so these rows under their own source are outside it. The public map reads only the
@@ -80,7 +81,9 @@ The rules are those of `../ca1-county-ag-2026/README.md`.
 
 The next map rebuild picks up the 2026 rows. Insert the 833 late-filed `insert` rows from
 `staging.pending_applications` into `public.applications` with `on conflict (app_id) do nothing` before that
-rebuild. The 2026 rows must be replaced when 2026 CDPR PUR is published.
+rebuild. Once the rebuild is live, add the Madera entry to `data/ingest_log.json` with `build/log_ingest.py`
+(`--county Madera --kind applications --request ca-madera-ag-pesticide-use-roster`). The 2026 rows must be replaced
+when 2026 CDPR PUR is published.
 
 **Confidence: high** for the 2026 accepted lines and for the CDPR matching; **moderate** for the late-filed lines and
 for the lines that are not yet accepted.

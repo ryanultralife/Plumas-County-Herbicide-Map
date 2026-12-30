@@ -12,15 +12,46 @@ const data = JSON.parse(read('../data/fee_requests.json'));
 const tracker = JSON.parse(read('../data/records_requests.json')).requests;
 const byId = new Map(tracker.map(r => [r.id, r]));
 
+/* A pin marked partial_release may stay after other records from the same request were loaded,
+   because the fee still holds back the part named in its records field. */
+function pinAllowed(pin, status) {
+  if (pin.partial_release === true && (status === 'ingested' || status === 'published')) return true;
+  return !['ingested', 'published', 'drafted'].includes(status);
+}
+
 test('every pin matches a request in the tracker that still has no records on the site', () => {
   for (const a of data.agencies) {
     const row = byId.get(a.request_id);
     assert.ok(row, a.request_id + ' is not in data/records_requests.json');
     assert.equal(row.sent, a.requested, a.request_id + ' requested date');
-    assert.ok(!['ingested', 'published', 'drafted'].includes(row.status), a.request_id + ' is ' + row.status + ': remove the pin');
+    assert.ok(pinAllowed(a, row.status), a.request_id + ' is ' + row.status + ': remove the pin');
+    if ('partial_release' in a) {
+      assert.equal(a.partial_release, true, a.request_id + ' partial_release must be true');
+      assert.ok(a.followup, a.request_id + ' partial_release needs a followup saying what was released');
+    }
     assert.ok(a.quoted >= a.requested, a.request_id + ' quoted before it was asked');
   }
   assert.equal(new Set(data.agencies.map(a => a.request_id)).size, data.agencies.length, 'one pin per request');
+});
+
+test('only a pin marked partial_release may stay on a loaded request', () => {
+  assert.equal(pinAllowed({}, 'ingested'), false);
+  assert.equal(pinAllowed({}, 'published'), false);
+  assert.equal(pinAllowed({ partial_release: 'true' }, 'ingested'), false);
+  assert.equal(pinAllowed({ partial_release: true }, 'ingested'), true);
+  assert.equal(pinAllowed({ partial_release: true }, 'published'), true);
+  assert.equal(pinAllowed({ partial_release: true }, 'drafted'), false);
+  assert.equal(pinAllowed({}, 'delivered'), true);
+});
+
+test('the partial_release marker does not change what a pin shows', () => {
+  for (const a of data.agencies.filter(x => x.partial_release)) {
+    const plain = { ...a };
+    delete plain.partial_release;
+    assert.equal(Fee.popupHtml(a), Fee.popupHtml(plain));
+    assert.equal(Fee.listHtml([a], true), Fee.listHtml([plain], true));
+    assert.equal(Fee.forState({ agencies: [a] }, a.state).length, 1);
+  }
 });
 
 test('pins are complete, in the United States, and name no person or contact', () => {

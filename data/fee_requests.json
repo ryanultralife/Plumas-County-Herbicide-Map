@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-27",
   "about": "Agencies that answered a SprayMap records request by asking for a fee. Each one is a pin at the agency's home town, not a spray site, with a short note on why its records aren't on the map. Only fees stated in the agency's own reply are listed. request_id matches data/records_requests.json. Remove a pin when the records arrive or the agency drops the fee. Town coordinates: GeoNames (geonames.org), CC BY 4.0.",
   "agencies": [
     {
@@ -99,6 +99,21 @@
       "records": "spray records for its sites",
       "note": "The agency estimated $363, paid before it starts, so they aren't on the map.",
       "followup": "SprayMap has since asked for a smaller set."
+    },
+    {
+      "request_id": "fort-collins-city-herbicide",
+      "agency": "City of Fort Collins, Natural Areas",
+      "state": "CO",
+      "city": "Fort Collins",
+      "lat": 40.58526,
+      "lon": -105.08442,
+      "requested": "2026-12-18",
+      "quoted": "2026-12-23",
+      "figure": "$4,137",
+      "records": "Natural Areas spray records",
+      "note": "The City estimated $4,137 for the Natural Areas records, paid before it starts, so they aren't on the map.",
+      "followup": "The City released other records at no charge.",
+      "partial_release": true
     },
     {
       "request_id": "sd-aberdeen-city-herbicide",

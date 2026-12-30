@@ -382,17 +382,6 @@
       "staging_source_id": 195
     },
     {
-      "date": "2026-12-29",
-      "counties": [
-        "Madera"
-      ],
-      "kind": "applications",
-      "source": "Madera County Agricultural Commissioner pesticide use reports",
-      "summary": "100,431 2026 use rows with 6,574,599.22 lb of active ingredient, loaded as cpra-madera-ag. 92,274 have section locations and 8,157 are unmapped countywide. They appear on the map at the next map rebuild. 400,371 lines from 2022-2025 already in CDPR PUR were skipped, and 833 late-filed rows are staged for a later load.",
-      "rows": 100431,
-      "request_id": "ca-madera-ag-pesticide-use-roster"
-    },
-    {
       "date": "2026-12-28",
       "counties": [
         "San Diego"
