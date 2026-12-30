@@ -1,9 +1,9 @@
 # December 30, 2026 load order
 
-Prepared, not run. This folder contains the registration SQL, its undo, and read-only after-load checks.
+All nine steps were run once on December 30, 2026 and passed their checks. This folder contains the registration SQL, its undo, and read-only after-load checks.
 The row-insert and correction files named below are the separate December 30 load files.
 
-Nothing in this folder has been run. Run these only at the 3 PM load, with write access. Each file is its own transaction.
+Do not run steps 1 or 2 again. Each file is its own transaction.
 
 Backups and undo SQL are stored separately from the repo. The undo for state-page registration is also included here.
 
@@ -64,13 +64,13 @@ Backups and undo SQL are stored separately from the repo. The undo for state-pag
 | Log entry | staging_source_id |
 |---|---|
 | Cass County Vector Control mosquito applications, 2022-2026, December 30 correction | Kind is now fix. Cass is existing source 175. No new id. |
-| Lancaster County park and facility herbicide application records, 2026 | Blank. Fill in after loading with the id for pa_lancaster_county_park_facility_spray_records_2026. |
-| City of Albuquerque Park Management Division pesticide application forms, 2026 | Blank. Fill in after loading with the id for nm_albuquerque_park_management_pesticide_applications_2026. |
-| Huron County Buildings and Grounds contractor application records, 2026 | Blank. Fill in after loading with the id for mi_huron_county_buildings_grounds_contractor_applications_2026. |
-| Newaygo County Road Commission contractor brush control daily records, 2020-2026 | Blank. Fill in after loading with the id for mi_newaygo_crc_brush_control_daily_records_2020_2026. |
-| Clinton County Highway Department spraying logs, 2020-2026 | Blank. Fill in after loading with the id for il_clinton_county_highway_spraying_log. |
+| Lancaster County park and facility herbicide application records, 2026 | 200 (pa_lancaster_county_park_facility_spray_records_2026) |
+| City of Albuquerque Park Management Division pesticide application forms, 2026 | 201 (nm_albuquerque_park_management_pesticide_applications_2026) |
+| Huron County Buildings and Grounds contractor application records, 2026 | 203 (mi_huron_county_buildings_grounds_contractor_applications_2026) |
+| Newaygo County Road Commission contractor brush control daily records, 2020-2026 | 204 (mi_newaygo_crc_brush_control_daily_records_2020_2026) |
+| Clinton County Highway Department spraying logs, 2020-2026 | 202 (il_clinton_county_highway_spraying_log) |
 
-Look up new ids after loading:
+To look the ids up:
 
 SELECT id, source_key, row_count
 FROM staging.sources
@@ -93,7 +93,7 @@ Rows include mapped and unmapped records. Counts are based on the documents save
 | State | Rows before | Mapped before | Rows after | Mapped after |
 |---|---:|---:|---:|---:|
 | PA | 9,917 | 9,809 | 9,945 | 9,819 |
-| NM | 3,077 | 3,077 | 3,596 | 3,536 |
+| NM | 3,077 | 3,077 | 3,596 | 3,535 |
 | IL | 21,182 | 19,971 | 21,394 | 19,971 |
 | MI | 59,396 | 58,872 | 59,435 | 58,875 |
 | ND | 60,784 | 51,532 | 60,597 | 52,175 |

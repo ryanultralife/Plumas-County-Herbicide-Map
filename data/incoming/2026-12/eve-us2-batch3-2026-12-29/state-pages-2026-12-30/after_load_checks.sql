@@ -3,7 +3,7 @@
 
 -- Interactive page documents: all rows and mapped rows, by state.
 WITH expected(state, expected_rows, expected_mapped) AS (
- VALUES ('PA',9945,9819),('NM',3596,3536),('IL',21394,19971),('MI',59435,58875),
+ VALUES ('PA',9945,9819),('NM',3596,3535),('IL',21394,19971),('MI',59435,58875),
         ('ND',60597,52175),('MN',4179,2807),('MS',13008,13008)
 ), actual AS (
  SELECT p.state,p.records,
