@@ -31,8 +31,8 @@ The Pennsylvania page and map show these rows, and the Pennsylvania record count
 
 ## City of Albuquerque park pesticide application forms, 2026
 
-57 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 37 are clear and 20 are partly clear. 48 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 9 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 2,980.
+65 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 41 are clear and 24 are partly clear. 56 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 9 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 2,988.
 
-Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-35; 4-2026.pdf: 1, 30, 60, 90; 5-2026.pdf: 1, 26, 52; 6-2026.pdf: 1, 13; 7-2026.pdf: 1, 17, 34; 8-2026.pdf: 1, 20; 9-2026.pdf: 1, 40, 80; 11-2026.pdf: 1, 20, 40.
+Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-43; 4-2026.pdf: 1, 30, 60, 90; 5-2026.pdf: 1, 26, 52; 6-2026.pdf: 1, 13; 7-2026.pdf: 1, 17, 34; 8-2026.pdf: 1, 20; 9-2026.pdf: 1, 40, 80; 11-2026.pdf: 1, 20, 40.
 
-File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `5e39cbaf143e98f8665ea1e95a083724762290402f497ebeec2617b350560bb3`.
+File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `5d102e6c95b81b7c82811ed48aee7eceea9833f52cd43f8d3f78282b3d98e671`.
