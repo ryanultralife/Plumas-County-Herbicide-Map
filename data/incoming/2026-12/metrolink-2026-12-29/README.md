@@ -6,17 +6,18 @@ seasonal pre- and post-emergent spray logs, one 2026 product use record, 14 prod
 data sheets, contract MS289-22 and one invoice. Metrolink is still reviewing task orders for herbicide
 application, so this release is partial.
 
-**No rows were added to `public.applications`.** Everything here is in staging.
+92 March 2026 rows were added to `public.applications` as unmapped countywide rows. No existing application row
+was changed, no aggregate was refreshed and `CELLS_KEY` is unchanged. Everything else is in staging.
 
-## What is staged
+## What is loaded
 
 | Table | Rows | Content |
 |---|---|---|
-| `staging.pending_applications` | 92 | March 2026 pre-emergent product lines, source `cpra-metrolink`, 6,182.53 lb active ingredient |
+| `public.applications` | 92 | March 2026 pre-emergent product lines, source `cpra-metrolink`, 6,182.53 lb active ingredient |
 | `staging.spray_log_detail` | 517 | Spray log entries, 2022-2026, in gallons of spray mix (551,815 gal) |
 | `staging.planned_use` | 1 | Vegetation control scope of contract MS289-22 |
 | `staging.contract_costs` | 4 | Lines of Quality Sprayers invoice 15083, $17,400 |
-| `staging.contractor_use` | 92 | Private contractor records for the 92 product lines (not committed) |
+| `staging.contractor_use` | 92 | Private contractor records linked to the 92 product rows (not committed) |
 
 ## 2026 pre-emergent product record
 
@@ -44,14 +45,15 @@ spreadsheet formula, gallons of spray mix times a fixed rate: 1.2 oz Roundup, 0.
 - The Valley segment of 2026-03-26 includes two loads the tracker lists under River. Both are in
   Los Angeles County.
 
-These rows are held in `staging.pending_applications` for loading after the statewide repair. The set
-is large (about 6,200 lb), the amounts are formula-derived, and two segments cross a county line.
-Those eight rows have a blank county and the hold reason
-`awaiting_statewide_repair_and_county_split`; the candidate counties are in `details`. Acres are kept
-in `details` only, so the four products of one segment do not repeat the same acreage.
+These rows are in `public.applications` as `cpra-metrolink`, loaded the same way as the Moreno Valley 2026
+rows. Each row's `project` says the amount was calculated by the contractor from mix volume. Activity is 40
+(rights of way). Acres are left blank on the rows, so the four products of one segment do not repeat the same
+acreage; the tracker acres stay in `metrolink-2026-inserted-rows.csv`. The paused centroid repair covers PUR
+2020-2025 and other named sources, so these unmapped 2026 rows do not affect it. The copies that were in
+`staging.pending_applications` were removed.
 
-When 2026 CDPR PUR arrives, check these rows against the contractor's countywide rows and replace them
-where PUR covers the same use.
+**Replace these rows when 2026 CDPR PUR arrives** wherever PUR covers the same use, since they will be part of
+the contractor's countywide rows.
 
 ## Spray logs
 
@@ -82,7 +84,7 @@ One undated off-track line with no quantity is left out. Empty template sheets a
 
 - The two master trackers do not repeat any yearly report. `Copy of Metrolink Weed Sprayer Tracker
   MASTER.XLSX` covers fall 2025 only. `Metrolink ON TRACK weed Spraying pre 2026 MASTER.XLSX` is the
-  load-level log behind `2026 pre.xlsx`; each of its 96 entries is linked to the pending rows of its
+  load-level log behind `2026 pre.xlsx`; each of its 96 entries is linked to the application rows of its
   segment and is not counted again.
 - `2023 Pre Snapshot.xlsx` summarizes the 2023 daily logs (2,475 acres against 2,515 in the logs; the
   40-acre difference is on 2023-04-16). Only the daily logs are used.
@@ -97,10 +99,30 @@ One undated off-track line with no quantity is left out. Empty template sheets a
 
 ## Counties
 
-Counties are inferred from the subdivision and mileposts. On the Ventura Subdivision the boundary is
-taken at MP 445.2, where a 2023 log changes from "Ventura Co" to "LA Co". On the San Gabriel
-Subdivision it is taken near MP 37 between Claremont and Montclair. Segments that cross a boundary are
-marked with both counties. No coordinates are derived from mileposts.
+Counties come from the subdivision and mileposts. Only the Ventura and San Gabriel subdivisions cross a county
+line. `county-boundaries.csv` gives where each crosses it, found by intersecting the BTS North American Rail
+Network lines with Census TIGERweb county boundaries and measuring along the track from stations whose
+mileposts are on the Caltrans California rail schematics:
+
+- Ventura Subdivision: about MP 442.1, between Simi Valley (438.1) and Chatsworth (445.5).
+- San Gabriel Subdivision: about MP 33.75, between Claremont (33.1) and Montclair (34.3).
+
+Two 2026 segments cross a line. Each is assigned to the county holding most of its mileage, and the other
+county is noted in `project` and `other_county`:
+
+| Segment | Assigned to | Other county |
+|---|---|---|
+| Ventura MP 426.39-451, 2026-03-10 | Ventura (15.71 mi) | Los Angeles (8.90 mi) |
+| San Gabriel MP 27.8-47.16, 2026-03-12 | San Bernardino (13.41 mi) | Los Angeles (5.95 mi) |
+
+Spray log entries that cross a line keep both counties. No coordinates are derived from mileposts.
+
+### Public view
+
+The site has no public view for these logs. The Caltrans work-order layer is specific to Caltrans districts
+and needs a point for each order, and `staging.spray_log_detail` has no public reader. A simple view would
+export the logs to a JSON file and show them as a table by campaign and subdivision, or place them on the
+rail lines by milepost in a new map layer kept outside application totals.
 
 ## Reference material
 
@@ -116,7 +138,7 @@ marked with both counties. No coordinates are derived from mileposts.
 - 2026 product amounts: medium. They come from the contractor's own formulas rather than measured
   quantities.
 - Spray log gallons and acres: high. Native spreadsheets.
-- County assignment: medium near the two county boundaries, high elsewhere.
+- County assignment: high. Boundary mileposts are approximate to within a few tenths of a mile.
 
 ## Privacy
 
@@ -130,4 +152,4 @@ python3 normalize_metrolink.py
 python3 load_records.py > load.sql
 ```
 
-`load_records.py` replaces only this batch's staging rows.
+`load_records.py` inserts missing application rows and replaces only this batch's staging rows.
