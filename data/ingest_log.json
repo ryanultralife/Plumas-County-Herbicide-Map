@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "about": "One row per data load that changed what the public site shows, newest first. Feeds the California 'new data' bubble on the map (index.html loadIngestLog) and the recent-additions list on state pages. Append with build/log_ingest.py after every load; 'date' is the day the data went live on the site. A missing 'state' field means California. Numbers come from the load itself or the records-request tracker, never estimates. Started 2026-09-23 with that week's loads only; earlier loads are in git history and data/records_requests.json.",
   "kinds": {
     "applications": "New pesticide-use rows on the map",
@@ -12,6 +12,45 @@
     "fix": "A correction or filled-in field on rows already on the map"
   },
   "loads": [
+    {
+      "date": "2026-12-30",
+      "kind": "applications",
+      "source": "Cass County Vector Control mosquito applications, 2022-2026",
+      "summary": "830 existing mosquito applications are now mapped at approximate site locations. 643 are in Cass County, North Dakota, and 187 on the Minnesota side of the Red River are assigned to Clay County, Minnesota. These are corrections to applications already recorded, not new applications.",
+      "counties": [],
+      "state": [
+        "ND",
+        "MN"
+      ],
+      "rows": 830,
+      "unit": "applications",
+      "link": "/states/north-dakota/",
+      "request_id": "nd-cass-county-herbicide"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "applications",
+      "source": "Lancaster County park and facility herbicide application records, 2026",
+      "summary": "28 product rows transcribed from 25 handwritten 2026 application records. 10 are mapped at approximate locations for named parks, trails or a county facility; 18 are unmapped.",
+      "counties": [],
+      "state": "PA",
+      "rows": 28,
+      "unit": "product rows",
+      "link": "/states/pennsylvania/",
+      "request_id": "pa-lancaster-county-herbicide"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "applications",
+      "source": "City of Albuquerque Park Management Division pesticide application forms, 2026",
+      "summary": "25 handwritten 2026 pesticide application forms, a pilot sample. 19 are mapped at approximate locations for named parks or facilities; 6 are unmapped.",
+      "counties": [],
+      "state": "NM",
+      "rows": 25,
+      "unit": "applications",
+      "link": "/states/new-mexico/",
+      "request_id": "albuquerque-nm-city-herbicide"
+    },
     {
       "date": "2026-12-29",
       "counties": [
