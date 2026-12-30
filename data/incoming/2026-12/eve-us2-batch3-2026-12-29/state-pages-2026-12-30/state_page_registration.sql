@@ -146,7 +146,7 @@ SELECT * FROM jsonb_to_recordset($config$[
   "st": "MI",
   "rows": 35,
   "mapped": 0,
-  "label": "Newaygo County Road Commission brush control daily records (gallons recorded per day; not totaled)",
+  "label": "Newaygo County Road Commission brush control daily records (gallons are total diluted spray mixture per day, not product; not totaled)",
   "kind": "treated",
   "class": "herbicide",
   "coarse": true,
@@ -158,7 +158,7 @@ SELECT * FROM jsonb_to_recordset($config$[
    "Date": "application_date",
    "Product as recorded": "product_names_public",
    "Public area": "location_as_written",
-   "Gallons as recorded (not totaled)": "gallons_as_recorded",
+   "Gallons of diluted spray mixture (not totaled)": "gallons_as_recorded",
    "Location basis": "location"
   },
   "field_list": [

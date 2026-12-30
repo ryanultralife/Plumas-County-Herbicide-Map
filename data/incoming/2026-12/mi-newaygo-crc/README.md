@@ -33,7 +33,8 @@ both would have been kept and flagged; none did.
 Spray days by year: 2020: 8, 2021: 7, 2022: 3, 2023: 6, 2025: 4, 2026: 7. There are no 2024 records in this release.
 
 - One row is one spray day. A day that names several townships stays one row.
-- Gallons are kept as recorded on each day. **No gallon or pound totals are computed or published.**
+- Gallons are the **total diluted spray mixture**, not the amount of herbicide product. The road commission confirmed this on 2026-12-30 for the August 30 and 31, 2020 entries (9,000 and 8,000 gallons), which were the days we asked about. All 29 workbooks use the same form, with the same "gallons applied" column and product rates given per 100 gallons of water, so the other days are read the same way.
+- **No pounds are derived from these gallons, and no gallon or pound totals are computed or published.**
 - The products listed on each workbook are the products on hand for that week. They are not tied to a day, so the chemical field is blank.
 - All rows are unmapped. The records name townships or the county, or refer to color-coded maps that were not released.
 - Crew names and certification numbers are not stored.

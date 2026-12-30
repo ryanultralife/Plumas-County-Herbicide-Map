@@ -122,7 +122,7 @@ Every registered source also shows the standard date, county, product, activity 
   Excluded: `amount_as_recorded`, `confidence`, `date_as_recorded`, `form_position`, `note`, `source_file`, `source_page`, `transcription`, `weather_as_recorded`.
 - **MI — `mi_huron_county_buildings_grounds_contractor_applications_2026`**: 'Date' → `application_date`, 'Product as recorded' → `product`, 'Target' → `target_checked`, 'Public place' → `location`, 'Amount as recorded' → `total_applied_as_recorded`, 'Unit as recorded' → `unit_as_recorded`, 'Location basis' → `location_basis`.
   Excluded: `active_ingredient`, `confidence`, `epa_reg_no`, `kind`, `location_as_written`, `location_status`, `note`, `service_checked`, `source_page`, `time_in`, `time_out`.
-- **MI — `mi_newaygo_crc_brush_control_daily_records_2020_2026`**: 'Date' → `application_date`, 'Product as recorded' → `product_names_public`, 'Public area' → `location_as_written`, 'Gallons as recorded (not totaled)' → `gallons_as_recorded`, 'Location basis' → `location`.
+- **MI — `mi_newaygo_crc_brush_control_daily_records_2020_2026`**: 'Date' → `application_date`, 'Product as recorded' → `product_names_public`, 'Public area' → `location_as_written`, 'Gallons of diluted spray mixture (not totaled)' → `gallons_as_recorded`, 'Location basis' → `location`.
   Excluded: `copies_found`, `gallons_note`, `location_status`, `products_listed_on_record`, `record_id`, `record_kind`, `request_id`, `source_files`, `time_as_recorded`, `year`.
 
 Clinton's location_as_recorded is public as 'Roads as recorded'. Before loading, landmarks that may identify a person were replaced with [landmark withheld] in 23 records; public road names remain. Eight of those records also use the same marker in their notes.
@@ -134,7 +134,7 @@ Clinton and Newaygo have no mapped records. The existing interactive page lists 
 
 ### Amounts
 
-All five sources have NULL acres. The page totals only the acres field. Extra fields are displayed as individual text values; js/state-app.js does not sum them or convert them to pounds. Newaygo gallons are kept per day. Clinton exposes no amount field. Huron shows its recorded number and recorded unit separately, including one product amount that the form itself records in pounds. Albuquerque keeps each amount and unit as recorded.
+All five sources have NULL acres. The page totals only the acres field. Extra fields are displayed as individual text values; js/state-app.js does not sum them or convert them to pounds. Newaygo gallons are total diluted spray mixture, kept per day. Clinton exposes no amount field. Huron shows its recorded number and recorded unit separately, including one product amount that the form itself records in pounds. Albuquerque keeps each amount and unit as recorded.
 
 ### Repository privacy review
 

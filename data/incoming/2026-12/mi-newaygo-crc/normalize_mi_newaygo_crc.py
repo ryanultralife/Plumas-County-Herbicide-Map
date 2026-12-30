@@ -10,7 +10,9 @@ and the repeats are dropped. A blank copy of a date (printed on the weekly form 
 filled in) is not counted as a record. If two filled copies of one date disagreed, both would be kept
 and flagged; none did.
 
-Gallons are kept as recorded on each day. No gallon or pound totals are computed.
+Gallons are the total diluted spray mixture, not the amount of herbicide product. The road commission
+confirmed this on 2026-12-30 for August 30 and 31, 2020. Every other day uses the same form and the same
+'gallons applied' column, so it is read the same way. No gallon or pound totals are computed.
 Crew names and certification numbers are not stored.
 """
 import csv, datetime, glob, hashlib, json, os, re, sys
@@ -19,6 +21,8 @@ import openpyxl
 HERE = os.path.dirname(os.path.abspath(__file__))
 REQUEST = 'mi-newaygo-county-road-commission-herbicide'
 SOURCE_KEY = 'mi_newaygo_crc_brush_control_daily_records_2020_2026'
+CONFIRMED_MIX_DAYS = {'2020-08-30', '2020-08-31'}
+NOTE = 'gallons of total diluted spray mixture, not product; '
 DAYS = ['SUN', 'MON', 'TUES', 'WED', 'THUR', 'FRI', 'SAT']
 
 
@@ -116,7 +120,9 @@ def main():
             'year': o['date'][:4],
             'record_kind': kind,
             'gallons_as_recorded': o['gallons'],
-            'gallons_note': 'gallons as recorded on the daily record; not summed',
+            'gallons_note': '' if kind != 'spray day' else NOTE + (
+                'confirmed by the road commission for this day; not summed' if o['date'] in CONFIRMED_MIX_DAYS
+                else 'read from the same form the road commission confirmed for 2020-08-30 and 2020-08-31; not summed'),
             'time_as_recorded': o['time'],
             'location_as_written': o['location'],
             'products_listed_on_record': '; '.join(products[o['file']]),
@@ -155,7 +161,7 @@ def main():
 -- {n} spray days after removing repeated day entries. All unmapped. Prepared for the December 30 daily batch. NOT RUN.
 -- Run only at the scheduled batch, with write access. No database writes have been made.
 -- Safe to run twice: the source and the rows are inserted only when missing.
--- Gallons are stored as recorded on each day. No gallon or pound totals are computed.
+-- Gallons are the total diluted spray mixture, not product. No gallon or pound totals are computed.
 BEGIN;
 
 INSERT INTO staging.sources (source_key, name, sha256, row_count, notes)
