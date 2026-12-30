@@ -93,7 +93,7 @@ Rows include mapped and unmapped records. Counts are based on the documents save
 | State | Rows before | Mapped before | Rows after | Mapped after |
 |---|---:|---:|---:|---:|
 | PA | 9,917 | 9,809 | 9,945 | 9,819 |
-| NM | 3,077 | 3,077 | 3,609 | 3,548 |
+| NM | 3,077 | 3,077 | 3,596 | 3,536 |
 | IL | 21,182 | 19,971 | 21,394 | 19,971 |
 | MI | 59,396 | 58,872 | 59,435 | 58,875 |
 | ND | 60,784 | 51,532 | 60,597 | 52,175 |
@@ -103,7 +103,7 @@ Rows include mapped and unmapped records. Counts are based on the documents save
 | New source | Rows | Mapped |
 |---|---:|---:|
 | Lancaster 2026 | 28 | 10 |
-| Albuquerque 2026 | 532 | 471 |
+| Albuquerque 2026 | 519 | 458 |
 | Clinton IL | 212 | 0 |
 | Huron MI | 4 | 3 |
 | Newaygo MI | 35 | 0 |

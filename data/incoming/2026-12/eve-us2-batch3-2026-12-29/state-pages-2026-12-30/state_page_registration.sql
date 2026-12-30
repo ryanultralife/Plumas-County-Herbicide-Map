@@ -14,7 +14,7 @@ SELECT * FROM jsonb_to_recordset($config$[
   "st": "PA",
   "rows": 28,
   "mapped": 10,
-  "label": "Lancaster County park and facility herbicide applications, 2026 (handwriting confidence: 18 high, 10 medium)",
+  "label": "Lancaster County park and facility herbicide applications, 2026 (handwriting confidence: 19 high, 9 medium)",
   "kind": "treated",
   "class": "herbicide",
   "coarse": true,
@@ -40,14 +40,14 @@ SELECT * FROM jsonb_to_recordset($config$[
    "location_basis",
    "places_as_recorded"
   ],
-  "fingerprint": "c2171e61070d3179c7aad31ee6f55dd6"
+  "fingerprint": "69398cbe0ad83770d00290f06fff2e18"
  },
  {
   "source_key": "nm_albuquerque_park_management_pesticide_applications_2026",
   "st": "NM",
-  "rows": 532,
-  "mapped": 471,
-  "label": "Albuquerque park pesticide applications, 2026 (357 clear, 175 partly clear)",
+  "rows": 519,
+  "mapped": 458,
+  "label": "Albuquerque park pesticide applications, 2026 (349 clear, 170 partly clear)",
   "kind": "treated",
   "class": "unknown",
   "coarse": true,
@@ -75,7 +75,7 @@ SELECT * FROM jsonb_to_recordset($config$[
    "product_as_recorded",
    "total_amount_applied_as_recorded"
   ],
-  "fingerprint": "2fd5da3e1ba518f7bb92a3f80831950d"
+  "fingerprint": "fce45e28c49838c06bedcdfe023c8d1d"
  },
  {
   "source_key": "il_clinton_county_highway_spraying_log",

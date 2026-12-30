@@ -43,10 +43,10 @@
       "date": "2026-12-30",
       "kind": "applications",
       "source": "City of Albuquerque Park Management Division pesticide application forms, 2026",
-      "summary": "532 handwritten 2026 pesticide application forms, including the initial 25-form pilot. 471 are mapped at approximate locations for named parks or facilities; 61 are unmapped.",
+      "summary": "519 handwritten 2026 pesticide application forms loaded, from 532 transcribed forms. 13 forms that do not say whether spraying was completed are kept in the CSV and are not loaded. 458 are mapped at approximate locations for named parks or facilities; 61 are unmapped.",
       "counties": [],
       "state": "NM",
-      "rows": 532,
+      "rows": 519,
       "unit": "applications",
       "link": "/states/new-mexico/",
       "request_id": "albuquerque-nm-city-herbicide"

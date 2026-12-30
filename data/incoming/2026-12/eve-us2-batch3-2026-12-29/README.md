@@ -25,16 +25,16 @@ A spread of application pages was read first. The handwriting is readable, so al
 - Two forms give a date range and do not write the year. The year is taken from the 2026 records file.
 - Amounts are recorded as written, in ounces or gallons of product. No acres are recorded, so acres are blank.
 
-File: `pa_lancaster_county_park_facility_spray_records_2026.csv`, SHA-256 `f7c745ad554c7b2955bdf1956c1376221bba01188655587a8912961fe8533486`.
+File: `pa_lancaster_county_park_facility_spray_records_2026.csv`, SHA-256 `1c2d4fdf7b805e6887dc1e4864a78ee03505ec332835654cb68911b0725c0f4c`.
 
 The Pennsylvania page and map show these rows, and the Pennsylvania record count is 9,224. Earlier years are not transcribed.
 
 ## City of Albuquerque park pesticide application forms, 2026
 
-532 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 357 are clear and 175 are partly clear. 471 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 61 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 3,455.
+532 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. In the CSV, 353 are clear and 179 are partly clear. 470 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 62 are unmapped because the named place was not located or is a trail or channel segment. 13 forms do not say whether spraying was completed, and they show no applied amount and no completed time. They stay in the CSV with the note "The form does not say whether spraying was completed." They are left out of the load file, so they are not in the application count or the mapped count. The load has 519 forms: 349 clear, 170 partly clear, 458 mapped and 61 unmapped. Held out of the load: 3-2026.pdf page 44; 4-2026.pdf pages 1, 108 and 113; 6-2026.pdf pages 9, 11, 18 and 26; 7-2026.pdf pages 1 and 28; 8-2026.pdf page 22; 9-2026.pdf page 54; 11-2026.pdf page 15. No 2026 form was marked void or said it was not sprayed. Applicator names and license numbers are not stored. The New Mexico record count after this load is 3,442.
 
 Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-48; 4-2026.pdf: 1-114; 5-2026.pdf: 1-78; 6-2026.pdf: 1-26; 7-2026.pdf: 1-51; 8-2026.pdf: 1-39; 9-2026.pdf: 1-113; 11-2026.pdf: 1-61.
 
 SKM_C551i26122810130.pdf (46 pages) is a separate scan of handwritten City of Albuquerque Park Management Division pesticide application forms, mostly or entirely from June 2020. All 46 pages were reviewed. Pages other than 39 and 40 are dated between June 2 and June 30, 2020. The date on page 39 is illegible, and the date area on page 40 is cut off by the scan. No separate June 2020 monthly file was included in this release. Nothing from this scan was added to the 2026 CSV.
 
-File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `7887d0cb1b366c8349b09c4f43f855afd0e63e7265ec61658d9e79913eb31547`.
+File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `a542b2c9f3758b9069e808f1f890d92e666ef5edd9609cc4947a20104bc13895`.

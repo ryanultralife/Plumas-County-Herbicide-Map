@@ -3,7 +3,7 @@
 
 -- Interactive page documents: all rows and mapped rows, by state.
 WITH expected(state, expected_rows, expected_mapped) AS (
- VALUES ('PA',9945,9819),('NM',3609,3548),('IL',21394,19971),('MI',59435,58875),
+ VALUES ('PA',9945,9819),('NM',3596,3536),('IL',21394,19971),('MI',59435,58875),
         ('ND',60597,52175),('MN',4179,2807),('MS',13008,13008)
 ), actual AS (
  SELECT p.state,p.records,
@@ -22,7 +22,7 @@ ORDER BY e.state;
 WITH expected(state,source_key,expected_rows,expected_mapped) AS (
  VALUES
  ('PA','pa_lancaster_county_park_facility_spray_records_2026',28,10),
- ('NM','nm_albuquerque_park_management_pesticide_applications_2026',532,471),
+ ('NM','nm_albuquerque_park_management_pesticide_applications_2026',519,458),
  ('IL','il_clinton_county_highway_spraying_log',212,0),
  ('MI','mi_huron_county_buildings_grounds_contractor_applications_2026',4,3),
  ('MI','mi_newaygo_crc_brush_control_daily_records_2020_2026',35,0),
