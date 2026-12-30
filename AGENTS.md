@@ -18,12 +18,15 @@ about 100 builds in one afternoon. So:
 
 ### If you need a test copy
 
-Push your commit to a branch whose name starts with `preview/`:
+Push a new commit to a branch whose name starts with `preview/`:
 
-    git push origin HEAD:preview/short-name
+    git switch -c preview/short-name
+    git commit --allow-empty -m "Test copy"
+    git push origin preview/short-name
 
-Vercel builds that one and its address shows on the commit. Each later push to that branch builds again, so
-push only when you want a new copy. Delete the branch when you are done.
+The commit has to be new: Vercel skips one that is already on another branch. It builds in under a minute
+and the address shows on the commit. Each later push to that branch builds again, so push only when you
+want a new copy. Open your pull request from your ordinary branch, and delete the preview branch when done.
 
 ### If it can't wait
 
