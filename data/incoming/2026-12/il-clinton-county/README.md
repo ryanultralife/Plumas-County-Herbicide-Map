@@ -52,4 +52,4 @@ Five fields on five forms remain unclear because more than one reading is plausi
 | `il_clinton_county_highway_spraying_log.csv` | 212 form rows, newest first |
 | `clinton_il_spraying_log_pending_insert.sql` | pending insert into `staging.sources` and `staging.state_records`, guarded against running twice, with a count check. Not run |
 
-The Illinois page lists these 212 rows as prepared, not mapped, and its shared label still says 71 of the 212 are partly clear; the current count is 74. Each CSV and SQL row records its legibility in raw_props: 138 are clear (high confidence) and 74 are partly clear (medium confidence). The Illinois map image is unchanged, because none of the rows is mapped. The ingest log entry is dated 2026-12-30. Its staging source id is filled in after the load.
+The Illinois page lists these 212 rows as prepared, not mapped. Each CSV and SQL row records its legibility in raw_props: 138 are clear (high confidence) and 74 are partly clear (medium confidence). The Illinois map image is unchanged, because none of the rows is mapped. The ingest log entry is dated 2026-12-30. Its staging source id is filled in after the load.

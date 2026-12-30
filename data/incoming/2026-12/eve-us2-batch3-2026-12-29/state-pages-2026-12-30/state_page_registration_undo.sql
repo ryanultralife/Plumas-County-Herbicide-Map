@@ -81,7 +81,7 @@ SELECT * FROM jsonb_to_recordset($config$[
   "st": "IL",
   "rows": 212,
   "mapped": 0,
-  "label": "Clinton County, Illinois highway spraying log (141 clear, 71 partly clear; no amounts recorded)",
+  "label": "Clinton County, Illinois highway spraying log (138 clear, 74 partly clear; no amounts recorded)",
   "kind": "treated",
   "class": "herbicide",
   "coarse": true,
@@ -105,7 +105,7 @@ SELECT * FROM jsonb_to_recordset($config$[
    "mix_as_recorded",
    "target_as_recorded"
   ],
-  "fingerprint": "6230021dd72dec94b40fd9a9bf9f340d"
+  "fingerprint": "b059ec6a7e4677af3140ed898d8d52cc"
  },
  {
   "source_key": "mi_huron_county_buildings_grounds_contractor_applications_2026",
@@ -167,7 +167,7 @@ SELECT * FROM jsonb_to_recordset($config$[
    "location_as_written",
    "product_names_public"
   ],
-  "fingerprint": "3ce8107dbb5dbf43813763bd0f0204e3"
+  "fingerprint": "f5c0d9d8a3f9ccca170b045bde051d3e"
  }
 ]$config$::jsonb) AS x(
  source_key text, st text, rows int, mapped int, label text, kind text, class text,

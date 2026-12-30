@@ -84,7 +84,7 @@ SELECT
    AND staging.state_page_extra(raw_props,fields)->>'Legibility (handwriting transcription confidence)' IN ('high','medium')) AS lancaster_legibility,
  EXISTS (SELECT 1 FROM staging.state_page_payload p,jsonb_array_elements(p.payload::jsonb->'sources') s
    WHERE p.state='IL' AND s->>'key'='il_clinton_county_highway_spraying_log'
-     AND s->>'label' LIKE '%71 partly clear%') AS clinton_label_visible;
+     AND s->>'label' LIKE '%74 partly clear%') AS clinton_label_visible;
 
 -- Mississippi: no 749.09 acres in stored records, the public view, or page documents.
 WITH src AS (
@@ -194,7 +194,7 @@ WITH c AS (
 )
 SELECT rows,rows_with_roads,withheld_rows,published_rows,fingerprint,
  coalesce(rows=212 AND rows_with_roads=211 AND withheld_rows=23 AND published_rows=212
-          AND fingerprint='6230021dd72dec94b40fd9a9bf9f340d',false) AS passed
+          AND fingerprint='b059ec6a7e4677af3140ed898d8d52cc',false) AS passed
 FROM checks;
 
 -- Albuquerque: four verified public-park addresses retained; one unverified address withheld.
