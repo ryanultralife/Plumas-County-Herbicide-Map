@@ -1,0 +1,131 @@
+{
+  "request_id": "metrolink-row-herbicide",
+  "release_documents": {
+    "product use record": 1,
+    "spray log": 52,
+    "product label or safety data sheet": 14,
+    "contract": 1,
+    "invoice": 1,
+    "acreage summary": 1
+  },
+  "applications_inserted": 0,
+  "pending_applications": {
+    "source": "cpra-metrolink",
+    "rows": 92,
+    "lbs_ai": 6182.53,
+    "amount_withheld": 2,
+    "by_product": {
+      "ROUNDUP PRO CONCENTRATE HERBICIDE": {
+        "rows": 23,
+        "product_oz": 141360.0,
+        "lbs_ai": 5534.82
+      },
+      "ESPLANADE 200 SC": {
+        "rows": 23,
+        "product_oz": 11580.0,
+        "lbs_ai": 150.74
+      },
+      "OUST XP HERBICIDE": {
+        "rows": 23,
+        "product_oz": 10602.0,
+        "lbs_ai": 496.97
+      },
+      "LI 700": {
+        "rows": 23,
+        "product_oz": 45600.0,
+        "lbs_ai": 0.0
+      }
+    },
+    "by_county": {
+      "Los Angeles": {
+        "rows": 48,
+        "lbs_ai": 2856.29
+      },
+      "Los Angeles / Ventura": {
+        "rows": 4,
+        "lbs_ai": 420.04
+      },
+      "Los Angeles / San Bernardino": {
+        "rows": 4,
+        "lbs_ai": 504.05
+      },
+      "San Bernardino": {
+        "rows": 12,
+        "lbs_ai": 588.06
+      },
+      "Riverside": {
+        "rows": 8,
+        "lbs_ai": 525.05
+      },
+      "Orange": {
+        "rows": 16,
+        "lbs_ai": 1289.03
+      }
+    }
+  },
+  "spray_logs": {
+    "2022-post": {
+      "logs": 22,
+      "mix_gallons": 32800.0,
+      "acres": 820.0,
+      "first": "2022-10-17",
+      "last": "2022-12-02"
+    },
+    "2023-post": {
+      "logs": 40,
+      "mix_gallons": 52800.0,
+      "acres": 1320.0,
+      "first": "2023-10-02",
+      "last": "2023-10-20"
+    },
+    "2023-pre": {
+      "logs": 70,
+      "mix_gallons": 100600.0,
+      "acres": 2515.0,
+      "first": "2023-03-27",
+      "last": "2023-04-29"
+    },
+    "2024-pre": {
+      "logs": 60,
+      "mix_gallons": 86400.0,
+      "acres": 2160.0,
+      "first": "2024-03-19",
+      "last": "2024-04-26"
+    },
+    "2025-fall": {
+      "logs": 23,
+      "mix_gallons": 27600.0,
+      "acres": 690.0,
+      "first": "2025-09-29",
+      "last": "2025-10-07"
+    },
+    "2025-pre": {
+      "logs": 86,
+      "mix_gallons": 104200.0,
+      "acres": 2605.0,
+      "first": "2025-03-18",
+      "last": "2025-05-02"
+    },
+    "2026-offtrack": {
+      "logs": 102,
+      "mix_gallons": 5115.0,
+      "acres": 60.27,
+      "first": "2026-04-06",
+      "last": "2026-04-17"
+    },
+    "2026-post": {
+      "logs": 18,
+      "mix_gallons": 26100.0,
+      "acres": 652.5,
+      "first": "2026-10-13",
+      "last": "2026-10-20"
+    },
+    "2026-pre": {
+      "logs": 96,
+      "mix_gallons": 116200.0,
+      "acres": 2935.0,
+      "first": "2026-03-09",
+      "last": "2026-03-30"
+    }
+  }
+}
