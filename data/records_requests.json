@@ -24949,7 +24949,7 @@
       "received": "2026-12-30",
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r-6148355410359514122). Copy: records-requests/outbox/2026-12-29-pge/03-ca-butte-ag-pesticide-use-roster.txt. Omitted or limited to avoid overlap: roster obtained or still pending from an earlier request. Earlier tracker rows: butte. California request; send before January 1, 2027. [march 2026-12-29 late morning] Sent by email from spraymapca on 2026-12-29 (10:24 AM PT); Gmail message 1a2c30c628a105b5, thread 1a2bffce5dea25af, draft r-6148355410359514122. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County Agricultural Commissioner released pesticide use reports and monthly summaries from 2020 to present and pest control recommendation files through a secure file service requiring sign-in. Available until 2027-01-06. Download pending; not yet on the map. Status sent -> delivered. [tracker 2026-12-30] 2026-12-30: Reply sent from spraymapca (12:30 PM PT): Thank-you for making the pesticide use reports and recommendations available through the secure file service. Gmail message 1a2c8a595a4bfa69, thread 1a2c89fd5b40c8ec. Status stays delivered."
+      "notes": "[2026-12-28] New request prepared for the 2026-12-29 send run, for all operators and applicators, including rights-of-way and utility work. Deliberate exception to the once-a-year practice for record types not covered before. Unsent Gmail draft saved and labeled Records Requests (Gmail draft ID r-6148355410359514122). Copy: records-requests/outbox/2026-12-29-pge/03-ca-butte-ag-pesticide-use-roster.txt. Omitted or limited to avoid overlap: roster obtained or still pending from an earlier request. Earlier tracker rows: butte. California request; send before January 1, 2027. [march 2026-12-29 late morning] Sent by email from spraymapca on 2026-12-29 (10:24 AM PT); Gmail message 1a2c30c628a105b5, thread 1a2bffce5dea25af, draft r-6148355410359514122. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County Agricultural Commissioner released pesticide use reports and monthly summaries from 2020 to present and pest control recommendation files through a secure file service requiring sign-in. Available until 2027-01-06. Download pending; not yet on the map. Status sent -> delivered. [tracker 2026-12-30] 2026-12-30: Reply sent from spraymapca (12:30 PM PT): Thank-you for making the pesticide use reports and recommendations available through the secure file service. Gmail message 1a2c8a595a4bfa69, thread 1a2c89fd5b40c8ec. Status stays delivered. [march 2026-12-30 2:44 PM PT send-only run] Clarification reply sent from spraymapca on 2026-12-30 about 2:51 PM PT, as SprayMap Lead prepared it: 38 2022 amounts that differ from the state, three 2022 acreage entries, a 2026 gallons entry that may be ounces, and whether records before December 14, 2021 exist. Gmail message 1a2c92636fa30a23, thread 1a2c89fd5b40c8ec, draft r-9035064538639546268. Labeled Label_2. Status stays delivered."
     },
     {
       "id": "ca-calaveras-ag-pesticide-use-roster",
@@ -30601,12 +30601,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 9 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Sent to the office-level clerk or records address published on the official city site (https://www.cityofcalabasas.com/home/showpublisheddocument/34503/639034592960730000); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-5278496398313829891. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-9am/17-ca-calabasas-city.txt. [march 2026-12-30 11:46 AM PT send-only run] Sent by email from spraymapca on 2026-12-30; Gmail message 1a2c881a6d4965c3, thread 1a2c7ed4e135c906, draft r-5278496398313829891. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: Delivery failure: the City Clerk group accepts messages only from its organization or allowed senders. No retry sent. Status stays sent. [2026-12-30 bounce correction run] The original new records request, sent 2026-12-30 only to the City Clerk office address, was rejected (550 5.7.133): that group accepts messages only from its own organization or allowed senders. This was a sender restriction, not a nonexistent address. No other delivered copy, earlier request or portal filing was found. The original address was not reused. Corrected request prepared as a new message with the original clean text, to the city's general information address. The California Secretary of State's 2026 roster publishes the City of Calabasas general information email address. Addressed to the City Clerk's Office. Source: https://admin.cdn.sos.ca.gov/ca-roster/2026/complete-roster.pdf. MX confirmed 2026-12-30. Unsent Gmail draft r-7932297161639018791. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. Corrected request drafted, not sent. Status sent -> drafted. Copy: records-requests/outbox/2026-12-30-retries/23-ca-calabasas-city.txt."
+      "notes": "[2026-12-30 9 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Sent to the office-level clerk or records address published on the official city site (https://www.cityofcalabasas.com/home/showpublisheddocument/34503/639034592960730000); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-5278496398313829891. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-9am/17-ca-calabasas-city.txt. [march 2026-12-30 11:46 AM PT send-only run] Sent by email from spraymapca on 2026-12-30; Gmail message 1a2c881a6d4965c3, thread 1a2c7ed4e135c906, draft r-5278496398313829891. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: Delivery failure: the City Clerk group accepts messages only from its organization or allowed senders. No retry sent. Status stays sent. [2026-12-30 bounce correction run] The original new records request, sent 2026-12-30 only to the City Clerk office address, was rejected (550 5.7.133): that group accepts messages only from its own organization or allowed senders. This was a sender restriction, not a nonexistent address. No other delivered copy, earlier request or portal filing was found. The original address was not reused. Corrected request prepared as a new message with the original clean text, to the city's general information address. The California Secretary of State's 2026 roster publishes the City of Calabasas general information email address. Addressed to the City Clerk's Office. Source: https://admin.cdn.sos.ca.gov/ca-roster/2026/complete-roster.pdf. MX confirmed 2026-12-30. Unsent Gmail draft r-7932297161639018791. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. Corrected request drafted, not sent. Status sent -> drafted. Copy: records-requests/outbox/2026-12-30-retries/23-ca-calabasas-city.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9275c7e54bde, thread 1a2c8b26698b4332, draft r-7932297161639018791. Status drafted -> sent."
     },
     {
       "id": "ca-american-canyon-city-herbicide",
@@ -30937,12 +30937,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": "",
       "effect": null,
-      "notes": "[2026-12-30 9 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Sent to the office-level clerk or records address published on the official town site (https://www.townofrossca.gov/administration/page/answers-frequently-asked-questions); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r6207236167419644447. Updated in place with the clean text, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-9am/41-ca-ross-town.txt. [march 2026-12-30 11:46 AM PT send-only run] Sent by email from spraymapca on 2026-12-30; Gmail message 1a2c88280bc0f508, thread 1a2c7edf6e710303, draft r6207236167419644447. Status drafted -> sent. Delivery Status Notification (Failure) received 2026-12-30 about 11:52 AM PT: address not found for the published Town Clerk address. Bounce recorded; no retry sent this run. [2026-12-30 retry run] Confirmed that the original request sent 2026-12-30 to the published Town Clerk office address bounced: delivery failure 550 5.1.1, user unknown. Corrected request prepared as a new message with the original clean text, to the town's separate Planning office address; the bounced address was not reused. Addressed to an office-level email address. The official town website publishes this office-level Planning address. The original Town Clerk address bounced; the original request text is addressed to the Town Clerk's Office. Source: https://www.townofrossca.gov/planning. MX confirmed 2026-12-30. Unsent Gmail draft r-3135934113447010583. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. Corrected request drafted, not sent. Status sent -> drafted. Copy: records-requests/outbox/2026-12-30-retries/17-ca-ross-town.txt."
+      "notes": "[2026-12-30 9 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Sent to the office-level clerk or records address published on the official town site (https://www.townofrossca.gov/administration/page/answers-frequently-asked-questions); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r6207236167419644447. Updated in place with the clean text, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-9am/41-ca-ross-town.txt. [march 2026-12-30 11:46 AM PT send-only run] Sent by email from spraymapca on 2026-12-30; Gmail message 1a2c88280bc0f508, thread 1a2c7edf6e710303, draft r6207236167419644447. Status drafted -> sent. Delivery Status Notification (Failure) received 2026-12-30 about 11:52 AM PT: address not found for the published Town Clerk address. Bounce recorded; no retry sent this run. [2026-12-30 retry run] Confirmed that the original request sent 2026-12-30 to the published Town Clerk office address bounced: delivery failure 550 5.1.1, user unknown. Corrected request prepared as a new message with the original clean text, to the town's separate Planning office address; the bounced address was not reused. Addressed to an office-level email address. The official town website publishes this office-level Planning address. The original Town Clerk address bounced; the original request text is addressed to the Town Clerk's Office. Source: https://www.townofrossca.gov/planning. MX confirmed 2026-12-30. Unsent Gmail draft r-3135934113447010583. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. Corrected request drafted, not sent. Status sent -> drafted. Copy: records-requests/outbox/2026-12-30-retries/17-ca-ross-town.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9274ed336aee, thread 1a2c8a4e362e70e8, draft r-3135934113447010583. Status drafted -> sent."
     },
     {
       "id": "ca-belvedere-city-herbicide",
@@ -31497,12 +31497,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.fresnowestmosquito.com/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r1573339811156433062. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/26-ca-fresno-westside-mad.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.fresnowestmosquito.com/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r1573339811156433062. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/26-ca-fresno-westside-mad.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c92641e100361, thread 1a2c898b45a8672e, draft r1573339811156433062. Status drafted -> sent."
     },
     {
       "id": "ca-kern-mvcd-pesticide",
@@ -31511,12 +31511,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.kernmosquito.com/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-5594639746424572930. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/27-ca-kern-mvcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.kernmosquito.com/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-5594639746424572930. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/27-ca-kern-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c92649476a85b, thread 1a2c898b88c6c925, draft r-5594639746424572930. Status drafted -> sent."
     },
     {
       "id": "ca-kings-mad-pesticide",
@@ -31525,12 +31525,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.kingsmosquito.net/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r3907565148621734859. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/28-ca-kings-mad.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.kingsmosquito.net/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r3907565148621734859. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/28-ca-kings-mad.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926527aee5fd, thread 1a2c898bd98d66fa, draft r3907565148621734859. Status drafted -> sent."
     },
     {
       "id": "ca-tulare-mad-pesticide",
@@ -31539,12 +31539,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.tularemosquito.com/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r1761698557477191515. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/29-ca-tulare-mad.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.tularemosquito.com/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r1761698557477191515. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/29-ca-tulare-mad.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9265ae88ebdc, thread 1a2c898c0979103a, draft r1761698557477191515. Status drafted -> sent."
     },
     {
       "id": "ca-greater-la-county-vcd-pesticide",
@@ -31553,12 +31553,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.glacvcd.org/contact-us); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r3633500653914618775. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/30-ca-greater-la-county-vcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.glacvcd.org/contact-us); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r3633500653914618775. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/30-ca-greater-la-county-vcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c92665adce5e3, thread 1a2c898c7025cb13, draft r3633500653914618775. Status drafted -> sent."
     },
     {
       "id": "ca-northwest-mvcd-pesticide",
@@ -31567,12 +31567,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.northwestmvcd.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r5433100350309964323. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/31-ca-northwest-mvcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.northwestmvcd.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r5433100350309964323. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/31-ca-northwest-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9266d0017ac3, thread 1a2c898cc8234227, draft r5433100350309964323. Status drafted -> sent."
     },
     {
       "id": "ca-west-valley-mvcd-pesticide",
@@ -31581,12 +31581,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.wvmvcd.org/contact-us); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-7680365808895366000. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/32-ca-west-valley-mvcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.wvmvcd.org/contact-us); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-7680365808895366000. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/32-ca-west-valley-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9267434138b2, thread 1a2c898d1c34a6ca, draft r-7680365808895366000. Status drafted -> sent."
     },
     {
       "id": "ca-coachella-valley-mvcd-pesticide",
@@ -31595,12 +31595,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.cvmosquito.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r8107362871158885829. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/33-ca-coachella-valley-mvcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.cvmosquito.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r8107362871158885829. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/33-ca-coachella-valley-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9267ff7d3b63, thread 1a2c898d5bd53264, draft r8107362871158885829. Status drafted -> sent."
     },
     {
       "id": "ca-compton-creek-mad-pesticide",
@@ -31609,12 +31609,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.comptoncreekmad.org/transparency.html); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r2799945530094133514. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/34-ca-compton-creek-mad.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.comptoncreekmad.org/transparency.html); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r2799945530094133514. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/34-ca-compton-creek-mad.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9268641a34f2, thread 1a2c898d8edf1ba6, draft r2799945530094133514. Status drafted -> sent."
     },
     {
       "id": "ca-santa-barbara-mvmd-pesticide",
@@ -31623,12 +31623,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.mvmdistrict.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r5248580588116109546. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/35-ca-santa-barbara-mvmd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.mvmdistrict.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r5248580588116109546. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/35-ca-santa-barbara-mvmd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9268eee955db, thread 1a2c898ddddc0f9c, draft r5248580588116109546. Status drafted -> sent."
     },
     {
       "id": "ca-orange-county-mvcd-pesticide",
@@ -31637,12 +31637,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.ocvector.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-8699519030068246389. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/36-ca-orange-county-mvcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.ocvector.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-8699519030068246389. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/36-ca-orange-county-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926999cad319, thread 1a2c898e0cd1143e, draft r-8699519030068246389. Status drafted -> sent."
     },
     {
       "id": "ca-san-gabriel-valley-mvcd-pesticide",
@@ -31651,12 +31651,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.sgvmosquito.org/public-records-request); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-1209219141742487918. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/37-ca-san-gabriel-valley-mvcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.sgvmosquito.org/public-records-request); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-1209219141742487918. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/37-ca-san-gabriel-valley-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926a1462d2e6, thread 1a2c898ebbc2143c, draft r-1209219141742487918. Status drafted -> sent."
     },
     {
       "id": "ca-glenn-county-mvcd-pesticide",
@@ -31665,12 +31665,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://glennmosquito.specialdistrict.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-3054852451951660732. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/38-ca-glenn-county-mvcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://glennmosquito.specialdistrict.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-3054852451951660732. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/38-ca-glenn-county-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926abd3544ad, thread 1a2c898ed8da0c08, draft r-3054852451951660732. Status drafted -> sent."
     },
     {
       "id": "ca-tehama-county-mvcd-pesticide",
@@ -31679,12 +31679,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://tcmvcd.specialdistrict.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-3503344631908641315. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/39-ca-tehama-county-mvcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://tcmvcd.specialdistrict.org/district-transparency); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-3503344631908641315. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/39-ca-tehama-county-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926b5c781dfc, thread 1a2c898f1bdb4d93, draft r-3503344631908641315. Status drafted -> sent."
     },
     {
       "id": "ca-colusa-mad-pesticide",
@@ -31693,12 +31693,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.colusamosquitoabatementdistrict.com/contact-us); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-6479954680964644432. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/40-ca-colusa-mad.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://www.colusamosquitoabatementdistrict.com/contact-us); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-6479954680964644432. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/40-ca-colusa-mad.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926ba700951f, thread 1a2c898f2aebc651, draft r-6479954680964644432. Status drafted -> sent."
     },
     {
       "id": "ca-placer-mvcd-pesticide",
@@ -31707,12 +31707,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://placermosquito.org/agendas-meetings/); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-6820223397344048000. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/41-ca-placer-mvcd.txt."
+      "notes": "[2026-12-30 midday sweep] New request prepared, not sent. New special-district request (mosquito and vector control districts had no rows in the tracker). Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Sent to the office-level district address published on the official district site (https://placermosquito.org/agendas-meetings/); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Unsent Gmail draft r-6820223397344048000. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-midday/41-ca-placer-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926c46340587, thread 1a2c898f9ed6e9a7, draft r-6820223397344048000. Status drafted -> sent."
     },
     {
       "id": "ca-marin-county-nextrequest-26-1919",
@@ -31735,12 +31735,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. Butte Local Agency Formation Commission publishes this role-based district manager address. Source: https://www.buttelafco.org/durham-mosquito-abatement. MX confirmed 2026-12-30. Unsent Gmail draft r-2196806362465331011. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/01-ca-durham-mad.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. Butte Local Agency Formation Commission publishes this role-based district manager address. Source: https://www.buttelafco.org/durham-mosquito-abatement. MX confirmed 2026-12-30. Unsent Gmail draft r-2196806362465331011. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/01-ca-durham-mad.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926cf1c72b8c, thread 1a2c8a498ee5908d, draft r-2196806362465331011. Status drafted -> sent."
     },
     {
       "id": "ca-pine-grove-mad-pesticide",
@@ -31749,12 +31749,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this district-named general contact address. Source: https://www.pinegrovemosquitoabatement.com/. MX confirmed 2026-12-30. Unsent Gmail draft r-1947668591777515341. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/02-ca-pine-grove-mad.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this district-named general contact address. Source: https://www.pinegrovemosquitoabatement.com/. MX confirmed 2026-12-30. Unsent Gmail draft r-1947668591777515341. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/02-ca-pine-grove-mad.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926d6386e416, thread 1a2c8a49b2be0dc6, draft r-1947668591777515341. Status drafted -> sent."
     },
     {
       "id": "ca-sacramento-yolo-mvcd-pesticide",
@@ -31763,12 +31763,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://www.fightthebite.net/. MX confirmed 2026-12-30. Unsent Gmail draft r7767405508493726547. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/03-ca-sacramento-yolo-mvcd.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://www.fightthebite.net/. MX confirmed 2026-12-30. Unsent Gmail draft r7767405508493726547. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/03-ca-sacramento-yolo-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926dd0d03a04, thread 1a2c8a49e27f7a9a, draft r7767405508493726547. Status drafted -> sent."
     },
     {
       "id": "ca-shasta-mvcd-pesticide",
@@ -31777,12 +31777,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://shastamosquito.org/how_do_i/contact_us.php. MX confirmed 2026-12-30. Unsent Gmail draft r-1767844191109122957. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/04-ca-shasta-mvcd.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://shastamosquito.org/how_do_i/contact_us.php. MX confirmed 2026-12-30. Unsent Gmail draft r-1767844191109122957. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/04-ca-shasta-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926e663e8fa2, thread 1a2c8a4a26f80412, draft r-1767844191109122957. Status drafted -> sent."
     },
     {
       "id": "ca-turlock-mad-pesticide",
@@ -31791,12 +31791,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://www.turlockmosquito.org/contact-us. MX confirmed 2026-12-30. Unsent Gmail draft r-473253385816627713. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/05-ca-turlock-mad.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://www.turlockmosquito.org/contact-us. MX confirmed 2026-12-30. Unsent Gmail draft r-473253385816627713. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/05-ca-turlock-mad.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926f19c5d123, thread 1a2c8a4ab15d4929, draft r-473253385816627713. Status drafted -> sent."
     },
     {
       "id": "ca-fresno-mvcd-pesticide",
@@ -31805,12 +31805,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://www.fresnomosquito.org/. MX confirmed 2026-12-30. Unsent Gmail draft r-1088025557148470367. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/06-ca-fresno-mvcd.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://www.fresnomosquito.org/. MX confirmed 2026-12-30. Unsent Gmail draft r-1088025557148470367. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/06-ca-fresno-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c926f7e59350d, thread 1a2c8a4b18e3abe6, draft r-1088025557148470367. Status drafted -> sent."
     },
     {
       "id": "ca-madera-county-mvcd-pesticide",
@@ -31819,12 +31819,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://www.maderamosq.org/district-transparency. MX confirmed 2026-12-30. Unsent Gmail draft r-5256176398987212346. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/07-ca-madera-county-mvcd.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this office-level district address. Source: https://www.maderamosq.org/district-transparency. MX confirmed 2026-12-30. Unsent Gmail draft r-5256176398987212346. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/07-ca-madera-county-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c927016688a97, thread 1a2c8a4b4c663150, draft r-5256176398987212346. Status drafted -> sent."
     },
     {
       "id": "ca-west-side-mvcd-pesticide",
@@ -31833,12 +31833,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this district-named general contact address, which also appears on Kern County's page for the district. Source: https://www.westsidemosquitovcd.com/contact. MX confirmed 2026-12-30. Unsent Gmail draft r7933819617791841188. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/08-ca-west-side-mvcd.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this district-named general contact address, which also appears on Kern County's page for the district. Source: https://www.westsidemosquitovcd.com/contact. MX confirmed 2026-12-30. Unsent Gmail draft r7933819617791841188. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/08-ca-west-side-mvcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c92708dda421c, thread 1a2c8a4b9904a859, draft r7933819617791841188. Status drafted -> sent."
     },
     {
       "id": "ca-los-angeles-county-west-vcd-pesticide",
@@ -31847,12 +31847,12 @@
       "program": "Pesticide, larvicide, adulticide and herbicide application records, treatment sites and maps, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this address as its public records contact. Source: https://www.lawestvector.org/financials/. MX confirmed 2026-12-30. Unsent Gmail draft r7943195453374686891. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/09-ca-los-angeles-county-west-vcd.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for pesticide, larvicide, adulticide and herbicide application records, treatment logs, monthly use reports, IPM or vector management plans, contracts, maps and existing pesticide and herbicide water-testing results, 2020-present. Addressed to an office-level email address. The district's official website publishes this address as its public records contact. Source: https://www.lawestvector.org/financials/. MX confirmed 2026-12-30. Unsent Gmail draft r7943195453374686891. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/09-ca-los-angeles-county-west-vcd.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c92713b173cbe, thread 1a2c8a4c12a4e717, draft r7943195453374686891. Status drafted -> sent."
     },
     {
       "id": "ca-san-juan-capistrano-city-herbicide",
@@ -31861,12 +31861,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official city website publishes this office-level City Clerk's Office address on the page cited. Source: https://www.sanjuancapistrano.gov/directory.aspx. MX confirmed 2026-12-30. Unsent Gmail draft r1599654276880436477. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/10-ca-san-juan-capistrano-city.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official city website publishes this office-level City Clerk's Office address on the page cited. Source: https://www.sanjuancapistrano.gov/directory.aspx. MX confirmed 2026-12-30. Unsent Gmail draft r1599654276880436477. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/10-ca-san-juan-capistrano-city.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9271bbe6f940, thread 1a2c8a4c3df2d531, draft r1599654276880436477. Status drafted -> sent."
     },
     {
       "id": "ca-san-anselmo-town-herbicide",
@@ -31875,12 +31875,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official town website publishes this office-level Town Clerk's Office address on the page cited. Source: https://www.sananselmo.gov/directory.aspx. MX confirmed 2026-12-30. Unsent Gmail draft r-4659475361265291220. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/11-ca-san-anselmo-town.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official town website publishes this office-level Town Clerk's Office address on the page cited. Source: https://www.sananselmo.gov/directory.aspx. MX confirmed 2026-12-30. Unsent Gmail draft r-4659475361265291220. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/11-ca-san-anselmo-town.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9272338cf6bd, thread 1a2c8a4c9a4fd183, draft r-4659475361265291220. Status drafted -> sent."
     },
     {
       "id": "ca-sausalito-city-herbicide",
@@ -31889,12 +31889,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's own published meeting document, held on its meeting-document service, publishes this office-level City Clerk's Office address. Source: https://granicus_production_attachments.s3.amazonaws.com/sausalito/5671b268b10a9fdecdc02b5054b74ab90.pdf. MX confirmed 2026-12-30. Unsent Gmail draft r4251672779362319261. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/12-ca-sausalito-city.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's own published meeting document, held on its meeting-document service, publishes this office-level City Clerk's Office address. Source: https://granicus_production_attachments.s3.amazonaws.com/sausalito/5671b268b10a9fdecdc02b5054b74ab90.pdf. MX confirmed 2026-12-30. Unsent Gmail draft r4251672779362319261. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/12-ca-sausalito-city.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9272d284d2d5, thread 1a2c8a4ca533d473, draft r4251672779362319261. Status drafted -> sent."
     },
     {
       "id": "ca-south-el-monte-city-herbicide",
@@ -31903,12 +31903,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official city website publishes this office-level City Clerk's Office address on the page cited. Source: https://www.cityofsouthelmonte.org/162/City-Clerks-Office. MX confirmed 2026-12-30. Unsent Gmail draft r-6213128374432161251. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/13-ca-south-el-monte-city.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official city website publishes this office-level City Clerk's Office address on the page cited. Source: https://www.cityofsouthelmonte.org/162/City-Clerks-Office. MX confirmed 2026-12-30. Unsent Gmail draft r-6213128374432161251. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/13-ca-south-el-monte-city.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c927355e794b6, thread 1a2c8a4d2d27f968, draft r-6213128374432161251. Status drafted -> sent."
     },
     {
       "id": "ca-goleta-city-herbicide",
@@ -31917,12 +31917,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. Santa Barbara County Local Agency Formation Commission publishes this general City Hall address. Addressed to the City Clerk. Source: https://www.sblafco.org/city-of-goleta. MX confirmed 2026-12-30. Unsent Gmail draft r-4146948408030825435. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/14-ca-goleta-city.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. Santa Barbara County Local Agency Formation Commission publishes this general City Hall address. Addressed to the City Clerk. Source: https://www.sblafco.org/city-of-goleta. MX confirmed 2026-12-30. Unsent Gmail draft r-4146948408030825435. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/14-ca-goleta-city.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9273da8e4a48, thread 1a2c8a4d64aa38fd, draft r-4146948408030825435. Status drafted -> sent. Undeliverable notice received 2026-12-30 about 2:52 PM PT from the city mail server: the city hall address forwards to a staff mailbox that is full and could not accept the message. Bounce recorded; no retry sent this run."
     },
     {
       "id": "ca-calistoga-city-herbicide",
@@ -31931,12 +31931,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official city website publishes this general City Hall address. Addressed to the City Clerk. Source: https://www.calistogaca.gov/Government. MX confirmed 2026-12-30. Unsent Gmail draft r8756882691070490365. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/15-ca-calistoga-city.txt."
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official city website publishes this general City Hall address. Addressed to the City Clerk. Source: https://www.calistogaca.gov/Government. MX confirmed 2026-12-30. Unsent Gmail draft r8756882691070490365. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/15-ca-calistoga-city.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c92745fc09d08, thread 1a2c8a4da1caf4b5, draft r8756882691070490365. Status drafted -> sent. Delivery Status Notification (Failure) received 2026-12-30 about 2:52 PM PT: address not found for the published city hall address. Bounce recorded; no retry sent this run."
     },
     {
       "id": "ca-agoura-hills-city-herbicide",
@@ -31973,12 +31973,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-30",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 second retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official city website lists this office-level City Clerk's Office address. Source: https://www.antiochca.gov/m/directory. MX confirmed 2026-12-30. Unsent Gmail draft r3924432529393498795. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/19-ca-antioch-city.txt."
+      "notes": "[2026-12-30 second retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The official city website lists this office-level City Clerk's Office address. Source: https://www.antiochca.gov/m/directory. MX confirmed 2026-12-30. Unsent Gmail draft r3924432529393498795. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/19-ca-antioch-city.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c92754b706f9a, thread 1a2c8ac5daa3ae55, draft r3924432529393498795. Status drafted -> sent."
     },
     {
       "id": "ca-costa-mesa-city-herbicide",
