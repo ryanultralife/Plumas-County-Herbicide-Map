@@ -62,7 +62,9 @@ The tracker asks for pesticide and herbicide records for all operators, 2020 to 
 
 This release has permit use reports only from June 8, 2022 through July 1, 2022, and monthly summaries only for July 2022. July 2022 monthly summaries were already in the earlier release, which covers July 2022 through November 2026. No pest control adviser recommendations are in the release.
 
-Missing, for a follow-up: permit use reports from January 1, 2020 through June 7, 2022 and from July 2, 2022 to present; monthly summaries from January 2020 through June 2022 and from December 2026 to present; pest control adviser recommendations.
+Not in this release: permit use reports from January 1, 2020 through June 7, 2022 and from July 2, 2022 to present; monthly summaries from January 2020 through June 2022 and from December 2026 to present; pest control adviser recommendations.
+
+The county's cover message says earlier records aren't retained and that the state pesticide department keeps the older ones. The remaining gap is July 2, 2022 to the present, which was requested and isn't in the export. That follow-up is written and waiting to be sent.
 
 ## SQL
 
