@@ -46,4 +46,4 @@ A read-only check of the database on 2026-12-30 found no earlier Clinton County,
 | `il_clinton_county_highway_spraying_log.csv` | 212 form rows, newest first |
 | `clinton_il_spraying_log_pending_insert.sql` | pending insert into `staging.sources` and `staging.state_records`, guarded against running twice, with a count check. Not run |
 
-The Illinois page lists these 212 rows as prepared, not mapped. The Illinois map image is unchanged, because none of the rows is mapped. The ingest log entry is dated 2026-12-30. Its staging source id is filled in after the load.
+The Illinois page lists these 212 rows as prepared, not mapped, and says 71 of the 212 are partly clear. Each CSV and SQL row records its legibility in raw_props: 141 are clear (high confidence) and 71 are partly clear (medium confidence). The Illinois map image is unchanged, because none of the rows is mapped. The ingest log entry is dated 2026-12-30. Its staging source id is filled in after the load.
