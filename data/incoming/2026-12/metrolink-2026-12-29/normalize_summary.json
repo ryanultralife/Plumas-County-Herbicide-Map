@@ -8,8 +8,7 @@
     "invoice": 1,
     "acreage summary": 1
   },
-  "applications_inserted": 0,
-  "pending_applications": {
+  "applications_inserted": {
     "source": "cpra-metrolink",
     "rows": 92,
     "lbs_ai": 6182.53,
@@ -41,17 +40,13 @@
         "rows": 48,
         "lbs_ai": 2856.29
       },
-      "Los Angeles / Ventura": {
+      "Ventura": {
         "rows": 4,
         "lbs_ai": 420.04
       },
-      "Los Angeles / San Bernardino": {
-        "rows": 4,
-        "lbs_ai": 504.05
-      },
       "San Bernardino": {
-        "rows": 12,
-        "lbs_ai": 588.06
+        "rows": 16,
+        "lbs_ai": 1092.11
       },
       "Riverside": {
         "rows": 8,

@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Write the SQL that stages this batch from the CSVs in this folder.
 
-Nothing here writes public.applications. Replaces this batch's own rows in
-staging.pending_applications, staging.spray_log_detail, staging.planned_use and
-staging.contract_costs. Contractor records in staging.contractor_use are loaded
-privately and are not committed.
+Applications: inserts only missing app_id values for cpra-metrolink. It never
+updates an existing application row and does not refresh aggregates. This
+batch's former staging.pending_applications copies are removed and its private
+staging.contractor_use records are linked to the inserted rows.
+
+Staging: replaces this request's own rows in staging.spray_log_detail,
+staging.planned_use and staging.contract_costs. None feed application totals.
 
 Usage: python3 load_records.py > load.sql
 """
@@ -15,12 +18,11 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REQUEST = "metrolink-row-herbicide"
 BATCH = "metrolink-2026-12-29"
+PULLED = "2026-12-29"
+SOURCE = "cpra-metrolink"
 COLS = ("app_id", "source", "region", "date", "year", "lat", "lon", "county", "land_type", "owner",
         "product", "active_ingredient", "amount", "unit", "method", "activity", "project", "status",
-        "acres", "loc_quality", "reg_no", "product_qty", "product_unit", "source_status")
-NUMERIC = ("lat", "lon", "amount", "acres", "product_qty")
-DETAIL = ("segment", "source_row", "subdivision", "start_mp", "end_mp", "county_candidates", "mix_gallons",
-          "tracker_gallons", "tracker_acres", "reported_oz", "source_formula", "flag")
+        "acres", "loc_quality")
 
 
 def read(name):
@@ -40,30 +42,33 @@ def lit(v):
     return "'" + str(v).replace("'", "''") + "'"
 
 
-def insert(table, rows):
+def insert(table, rows, conflict=""):
     cols = list(rows[0])
     vals = ",\n".join("(" + ", ".join(lit(r[c]) for c in cols) + ")" for r in rows)
-    return f"insert into {table} ({', '.join(cols)}) values\n{vals};\n"
+    return f"insert into {table} ({', '.join(cols)}) values\n{vals}{conflict};\n"
 
 
-def pending():
-    rows = []
-    for r in read("metrolink-2026-pending-rows.csv"):
+def applications():
+    rows, links = [], []
+    for r in read("metrolink-2026-inserted-rows.csv"):
+        assert r["source"] == SOURCE and r["year"] == "2026" and r["county"]
+        assert r["loc_quality"] == "unmapped-countywide" and not r["lat"] and not r["lon"]
         row = {c: r[c] for c in COLS}
-        for c in NUMERIC:
-            row[c] = float(row[c]) if row[c] else None
         row["year"] = int(row["year"])
-        details = {k: r[k] for k in DETAIL if r[k]}
-        details["file"] = "2026 pre.xlsx"
-        details["amount_basis"] = "contractor formula: mix gallons x fixed ounces per gallon"
-        rows.append({**row, "request_id": REQUEST, "batch": BATCH, "action": "insert",
-                     "hold_reason": r["hold_reason"], "details": details})
-    return insert("staging.pending_applications", rows)
+        row["amount"] = float(row["amount"]) if row["amount"] else None
+        row["pulled"] = PULLED
+        rows.append(row)
+        links.append(f"({lit('metrolink:qsi:2026-pre:' + r['source_row'])}, {lit(r['app_id'])}, {lit(r['county'])})")
+    link = ("update staging.contractor_use c set app_id = v.app_id, county = v.county, match_basis = 'inserted_line'\n"
+            "from (values\n" + ",\n".join(links) + "\n) as v(record_id, app_id, county)\n"
+            f"where c.record_id = v.record_id and c.batch = {lit(BATCH)}\n"
+            "and c.match_basis in ('unlinked_pending_after_repair', 'inserted_line');\n")
+    return insert("public.applications", rows, "\non conflict (app_id) do nothing") + link
 
 
 def spray_logs():
     seg = defaultdict(list)
-    for r in read("metrolink-2026-pending-rows.csv"):
+    for r in read("metrolink-2026-inserted-rows.csv"):
         seg[r["segment"]].append(r["app_id"])
     rows = []
     for r in read("metrolink-spray-logs-2022-2026.csv"):
@@ -80,7 +85,7 @@ def spray_logs():
             amount=float(r["mix_gallons"]), unit="GAL_MIX",
             parse_status="adjusted: " + r["note"] if r["note"] else "clear", extraction="spreadsheet",
             source_refs=f"{r['source_file']} [{r['source_sheet']}] row {r['source_row']}",
-            link_status="pending_application_segment" if s else "no_product_quantities",
+            link_status="linked" if s else "no_product_quantities",
             operator_month_keys=[f"{REQUEST}:{s}"] if s else [],
             product_match="segment_mix" if s else None, monthly_app_ids=seg[s] if s else [],
             coverage=r["campaign"],
@@ -113,7 +118,7 @@ def main():
     parts = ["begin;\n", f"delete from staging.pending_applications where batch = {lit(BATCH)};\n"]
     for t in ("spray_log_detail", "planned_use", "contract_costs"):
         parts.append(f"delete from staging.{t} where request_id = {lit(REQUEST)};\n")
-    parts += [pending(), spray_logs(), planned(), costs(), "commit;\n"]
+    parts += [applications(), spray_logs(), planned(), costs(), "commit;\n"]
     sys.stdout.write("".join(parts))
 
 

@@ -53,6 +53,21 @@
       "request_id": "ca-city-of-moreno-valley-herbicide"
     },
     {
+      "date": "2026-12-29",
+      "counties": [
+        "Los Angeles",
+        "Orange",
+        "San Bernardino",
+        "Riverside",
+        "Ventura"
+      ],
+      "kind": "applications",
+      "source": "Metrolink right-of-way herbicide use record (Quality Sprayers, Inc.)",
+      "summary": "92 March 2026 pre-emergent use rows with 6,182.53 lb of active ingredient, loaded as cpra-metrolink. The contractor calculated the amounts from mix volume. All are unmapped countywide rows, so the map totals are unchanged. They will be replaced when 2026 CDPR PUR arrives.",
+      "rows": 92,
+      "request_id": "metrolink-row-herbicide"
+    },
+    {
       "date": "2026-12-28",
       "counties": [
         "San Diego"
