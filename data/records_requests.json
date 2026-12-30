@@ -19841,15 +19841,15 @@
       "id": "co-boulder-county-weed-program-herbicide",
       "agency": "Boulder County weed program (CO)",
       "county": "Boulder County, CO",
-      "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to present",
-      "channel": "Email",
-      "ref": null,
-      "sent": "2026-12-27",
-      "status": "awaiting_us",
+      "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to 2026-12-29; pesticide or herbicide water-testing results",
+      "channel": "GovQA portal",
+      "ref": "C000819-122926",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [tracker 2026-12-29 evening] County requires the request through its official CORA request site, https://bouldercounty.gov/records/colorado-open-records-act/. Portal filing pending. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [tracker 2026-12-29 evening] County requires the request through its official CORA request site, https://bouldercounty.gov/records/colorado-open-records-act/. Portal filing pending. Status sent -> awaiting_us. [tracker 2026-12-29] Refiled 2026-12-29 about 4:46 PM PT through Boulder County's GovQA portal (Parks and Open Space), covering 2024-01-01 to 2026-12-29 and adding water-testing results. Requester details given. Reference C000819-122926; county confirmation email received. Status awaiting_us -> sent."
     },
     {
       "id": "co-broomfield-county-weed-program-herbicide",
@@ -22289,17 +22289,17 @@
     },
     {
       "id": "az-azda-form-1080-farm-use",
-      "agency": "Arizona Department of Agriculture (AZDA), Public Information Office",
+      "agency": "Arizona Department of Agriculture (AZDA), Custodian of Records",
       "county": "Statewide, AZ",
-      "program": "Pesticide use data from Form 1080 reports (A.A.C. R3-3-404) for paraquat, atrazine, 2,4-D, dicamba and glyphosate, 2013-01-01 to 2019-12-31, by report or as yearly county totals; no grower or applicator names Added 2026-12-29: same Form 1080 chemicals extended from 2020-present.",
-      "channel": "Email",
+      "program": "Pesticide use data from Form 1080 reports (A.A.C. R3-3-404) for paraquat, atrazine, 2,4-D, dicamba and glyphosate, 2013-01-01 to present, including 2020-present, as yearly totals by county and chemical or another aggregated form; no grower or applicator names; existing pesticide and herbicide water-testing results",
+      "channel": "Email (Public Records Requests)",
       "ref": null,
-      "sent": "2026-12-27",
-      "status": "awaiting_us",
+      "sent": null,
+      "status": "drafted",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 2:40-2:50 PM PT). Address from the Department's public records form. Law cited: Arizona Public Records Law (A.R.S. § 39-121 et seq.). Asked for no charge over $25 without notice. Copy: records-requests/outbox/2026-12-27-nd-wi-state-requests/. [tracker 2026-12-27] A first copy to the address on a 2026 Department news release was returned as not found; the copy to the address on the public records form had not been returned by 2:50 PM PT. [priority-use 2026-12-29] Unsent in-thread addition prepared on the delivered Form 1080 thread: extend the same five chemicals from 2020-01-01 to the present, as yearly totals by county and chemical or whatever aggregated form exists, with no grower or applicator names. It says it should not delay the 2013-2019 request and may be logged separately. No later agency reply was found. Gmail draft r2857287029108537361. Copy: records-requests/outbox/2026-12-29-priority-use/07-az-azda-form-1080-extend-2020-present.txt. [march 2026-12-29 3:49 PM PT send-only] In-thread addition sent from spraymapca. Gmail message 1a2c43ab38c0e304, thread 1a2b9af4ce5a9dd3, draft r2857287029108537361. Status unchanged. [tracker 2026-12-29 evening] The office that received the extension message said it does not handle public records requests and directed us to the Department's Custodian of Records. No new request sent. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 2:40-2:50 PM PT). Address from the Department's public records form. Law cited: Arizona Public Records Law (A.R.S. § 39-121 et seq.). Asked for no charge over $25 without notice. Copy: records-requests/outbox/2026-12-27-nd-wi-state-requests/. [tracker 2026-12-27] A first copy to the address on a 2026 Department news release was returned as not found; the copy to the address on the public records form had not been returned by 2:50 PM PT. [priority-use 2026-12-29] Unsent in-thread addition prepared on the delivered Form 1080 thread: extend the same five chemicals from 2020-01-01 to the present, as yearly totals by county and chemical or whatever aggregated form exists, with no grower or applicator names. It says it should not delay the 2013-2019 request and may be logged separately. No later agency reply was found. Gmail draft r2857287029108537361. Copy: records-requests/outbox/2026-12-29-priority-use/07-az-azda-form-1080-extend-2020-present.txt. [march 2026-12-29 3:49 PM PT send-only] In-thread addition sent from spraymapca. Gmail message 1a2c43ab38c0e304, thread 1a2b9af4ce5a9dd3, draft r2857287029108537361. Status unchanged. [tracker 2026-12-29 evening] The office that received the extension message said it does not handle public records requests and directed us to the Department's Custodian of Records. No new request sent. Status sent -> awaiting_us. [refile 2026-12-29] The extension was sent 2026-12-29 at 3:55 PM PT. At 3:58 PM PT the Animal Services Division replied that it does not handle public records requests and said to contact the Department's Custodian of Records. The Department's contact page (https://agriculture.az.gov/contact-us) lists a Public Records Requests mailbox. Unsent standalone Gmail draft r1704360070474547632 (Label_2 / Records Requests) to the Custodian of Records asks for Form 1080 totals from 2013-01-01 to the present by county and chemical, aggregated form accepted, no grower or applicator names, plus existing water-testing results. It states that the records are not requested for a commercial purpose under A.R.S. § 39-121.03. Requester details given. No attachment. The linked PDF form has a signature line, but neither the page nor the form says the form is required. The earlier unsent fallback reply draft was deleted. This supersedes the earlier extension copy. Copy: records-requests/outbox/2026-12-29-priority-use/11-az-azda-form-1080-combined-2013-present.txt. Status stays awaiting_us until it is filed. [tracker 2026-12-29] Earlier messages went to an office that does not handle public records requests; the combined request to the Custodian of Records has not been sent. Status awaiting_us -> drafted, sent cleared. History: sent 2026-12-27, extension sent 2026-12-29 at 3:55 PM PT. Ready-to-send Gmail draft r1704360070474547632 is queued in records-requests/outbox/2026-12-29-refiles/README-b7.md. Once sent, set status to sent and set sent to that day's date."
     },
     {
       "id": "ct-deep-farm-use-2013-2019",

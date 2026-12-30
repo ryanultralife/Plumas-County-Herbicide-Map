@@ -26,10 +26,11 @@ Coverage standard: an open request covers farm use only if it names farm, agricu
 
 | File | Agency | Tracker row | Where it is |
 |---|---|---|---|
-| 07-az-azda-form-1080-extend-2020-present.txt | Arizona Department of Agriculture | az-azda-form-1080-farm-use | Unsent Gmail draft r2857287029108537361, reply on the delivered Form 1080 thread. Extends the request from 2020 to the present. |
+| 07-az-azda-form-1080-extend-2020-present.txt | Arizona Department of Agriculture | az-azda-form-1080-farm-use | SUPERSEDED by 11-az-azda-form-1080-combined-2013-present.txt. This extension was sent 2026-12-29 at 3:55 PM PT; at 3:58 PM PT the receiving office said it does not handle public records requests and directed us to the Department's Custodian of Records. |
 | 08-ct-deep-farm-use-2020-present-govqa-portal.txt | Connecticut Department of Energy and Environmental Protection, FOIA office | ct-deep-farm-use-2020-present | Portal text for GovQA, not submitted. Asks only for 2020-present private (farm) applicator restricted-use totals. It does not ask for supervisory use summaries. The portal text does not refer to the unfiled 2013-2019 farm request. |
 | 09-nh-damf-annual-use-2020-present-addition.txt | New Hampshire Department of Agriculture, Markets and Food, Division of Pesticide Control | nh-damf-pesticide-records | Unsent Gmail draft r2189648299757828464, reply on the open thread. Asks for 2020-present summaries of annual use reports under Pes 901.04, including private applicators. |
 | 10-ma-mdar-private-applicator-use-addition.txt | Massachusetts Department of Agricultural Resources | ma-mdar-pesticide-records | Unsent Gmail draft r-2040889746736034889, reply on the open thread. Asks for 2020-present annual use report totals, including private applicators, by county and chemical if held. |
+| 11-az-azda-form-1080-combined-2013-present.txt | Arizona Department of Agriculture, Custodian of Records | az-azda-form-1080-farm-use | Not queued from this folder. Do not send from this README; this is a reference copy only. The same single draft is queued only in records-requests/outbox/2026-12-29-refiles/README-b7.md. Combined request for January 1, 2013 to the present: totals by county and chemical, with no grower or applicator names, plus water-testing results. |
 
 ## Noted, not requested again
 
@@ -39,7 +40,7 @@ Coverage standard: an open request covers farm use only if it names farm, agricu
 - Minnesota MDA: sales by active ingredient through 2025 are public in the Pesticide Sales Database Search (https://www2.mda.state.mn.us/webapp/lis/chemsold_default.jsp). Statewide, not by county. No sales request added.
 - Hawaii, hi-dab-pesticides-branch-pesticide-records: the open request names restricted use pesticide use reports submitted since January 1, 2020. Every user of restricted use pesticides files those reports. County summaries by product and active ingredient are posted for 2020 through 2025 at https://dab.hawaii.gov/pi/main/rup-use-reports/. No addition.
 - Washington WSDA, wsda-pesticide-records: closed. WSDA said it does not collect routine application records. No addition.
-- Arizona, az-azda-form-1080-farm-use: the sent request stops at 2019. The unsent extension for 2020-present is draft r2857287029108537361.
+- Arizona, az-azda-form-1080-farm-use: the December 27 request stops at 2019. The extension for 2020-present was sent 2026-12-29 at 3:55 PM PT to the same office, which said it does not handle public records requests. The combined request to the Custodian of Records for 2013-present (11-az-azda-form-1080-combined-2013-present.txt) is queued only in records-requests/outbox/2026-12-29-refiles/README-b7.md, not from this folder.
 - Vermont: usage is reported by certified commercial, non-commercial and government applicators, and the published summary covers 2015-2024. The open request is fee-deferred. No addition.
 - Maine, me-bpc-pesticide-records: the open request uses the standard commercial, government and right-of-way wording. The Board's published annual summary form is for commercial applicators. A separate private-applicator annual use filing was not confirmed. No addition.
 - Maryland: the 2024 Pesticide Data Report says usage figures come from surveys conducted with USDA NASS, and that the department has no access to the raw survey responses. Surveys for the 2020 and 2022 growing seasons are published. The alternate request is fee-deferred. No addition.
@@ -59,7 +60,7 @@ Coverage standard: an open request covers farm use only if it names farm, agricu
   - dpr-26-637: PUR 2020-2024 for five counties only, Butte, Tehama, Lassen, Plumas and Sierra. 2025 was not yet public.
   - County PUR rows, including plumas-cac-pur, kern-pur-current, stanislaus-pur-current, contra-costa-pur-current, santa-barbara-pur-current, riverside-pur-current, imperial-pur-current, placer-ag-pur-2024, eldorado-ag-pur-2024 and nevada-ag-pur-2024.
 
-Not counted as covering 2020-present farm use: ny-dec-pesticide-records, ma-mdar-pesticide-records, nh-damf-pesticide-records, ct-deep-pesticide-program-records, or-oda-pesticide-records (the release was noxious weed program records), and az-azda-form-1080-farm-use (stops at 2019). The Connecticut 2020-present farm portal text is prepared, not filed.
+Not counted as covering 2020-present farm use: ny-dec-pesticide-records, ma-mdar-pesticide-records, nh-damf-pesticide-records, ct-deep-pesticide-program-records, or-oda-pesticide-records (the release was noxious weed program records), and az-azda-form-1080-farm-use (earlier messages went to an office that does not handle public records requests; combined 2013-present request not yet sent). The Connecticut 2020-present farm portal text is prepared, not filed.
 
 ## Guidance
 
