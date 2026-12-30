@@ -29,8 +29,10 @@ File: `pa_lancaster_county_park_facility_spray_records_2026.csv`, SHA-256 `f7c74
 
 The Pennsylvania page and map show these rows, and the Pennsylvania record count is 9,224. Earlier years are not transcribed.
 
-## City of Albuquerque park pesticide application forms, 2026 pilot
+## City of Albuquerque park pesticide application forms, 2026
 
-25 forms from the 2026 scans, spread across the February to November files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. 21 are clear and 4 are partly clear; none were unusable. 19 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 6 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 2,948.
+33 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 26 are clear and 7 are partly clear. 27 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 6 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 2,956.
 
-File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `7ca38514f4cfaaa3bf1b14cebba94452e393b79af6c9e5b1f5e7ebba0851f756`.
+Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-9, 16, 32; 4-2026.pdf: 1, 30, 60, 90; 5-2026.pdf: 1, 26, 52; 6-2026.pdf: 1, 13; 7-2026.pdf: 1, 17, 34; 8-2026.pdf: 1, 20; 9-2026.pdf: 1, 40, 80; 11-2026.pdf: 1, 20, 40.
+
+File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `89bed510e6603a2e35b588787956dfed3420ad42976dbbaf916a8dcc88f6e7cb`.
