@@ -26,16 +26,17 @@ All recorded gallon quantities are labeled **gallons as recorded, product or mix
 
 ## Dates and unclear entries
 
-Eight rows are marked unclear. They remain in the CSV and the prepared load, with flags.
+9 rows are marked unclear. They remain in the CSV and the prepared load, with flags.
 
-- 2026 County After Mowing page 10: location letters uncertain; tentatively transcribed as "IG".
+- 2026 State After Mowing page 4: final endpoint unclear: 47 or 48.
 - 2026 County After Mowing page 11: location partly overwritten and endpoints not resolved; wind direction unclear.
-- 2026 County After Mowing page 12: day in June overwritten and unclear; end time reads 12:30 am, inconsistent with the 10:45 am start.
+- 2026 County After Mowing page 12: day of month overwritten and unclear; end time reads 12:30 am, inconsistent with the 10:45 am start.
+- 2026 County After Mowing page 13: temperature final digit unclear, 65 or 68.
+- 2026 County Before Mowing page 5: first digit of gallons heavily overwritten; last digits are 50.
 - 2026 County Before Mowing page 17: year not written.
-- 2026 State After Mowing page 4: final endpoint unclear, 47 or 48.
-- 2026 State Before Mowing page 5: start time and wind speed overwritten and unclear.
-- 2026 State Before Mowing page 8: location partly crossed out and unclear.
-- 2026 State Before Mowing page 17: end-time suffix unclear, am or pm.
+- 2026 State Before Mowing page 5: start time overwritten and unclear; roundabout not identified.
+- 2026 State Before Mowing page 9: final digits of highway number and first endpoint overwritten and unclear.
+- 2026 State Before Mowing page 10: end time hour unclear.
 
 The four 2026 State After Mowing reports read July 13 and 14, 2026 at 400 dpi, not January.
 
@@ -45,11 +46,13 @@ The normalized application datetime is filled only when the full date and the st
 
 ## Mapped
 
-**21 mapped, 92 unmapped.** Only the 21 rows with recorded endpoints that could be located are mapped. Each mapped point is a representative point on the road centerline between those endpoints, not a confirmed spray point or road side. The location_precision field states this precision.
+**20 mapped, 93 unmapped.** Only the 20 rows with recorded endpoints that could be located are mapped. Each mapped point is a representative point on the road centerline between those endpoints, not a confirmed spray point or road side. The location_precision field states this precision.
 
-The other 92 rows remain unmapped, including 68 that identify a named road but no resolved segment between recorded endpoints. All rows retain their recorded road names and location text.
+The other 93 rows remain unmapped, including 68 that identify a named road but no resolved segment between recorded endpoints. All rows retain their recorded location text.
 
-Coordinates come from U.S. Census Bureau TIGER/Line 2025 roads, alternate road names and places. The supplemental GeoJSON and the SQL field raw_props.location_geometry contain the corresponding reference lines for the 21 mapped rows.
+Coordinates come from U.S. Census Bureau TIGER/Line 2025 roads, alternate road names and places. The supplemental GeoJSON and the SQL field raw_props.location_geometry contain the corresponding reference lines for the 20 mapped rows.
+
+2026 State Before Mowing page 2 is mapped as the continuous direct Highway 39 segment from Hollandale to the Green County boundary. The form also mentions Highway 23, which meets Highway 39 west of Hollandale; that western portion is not included. Page 5 writes only "Roundabout" for its first endpoint and is unmapped. Page 9 has an unclear highway number and endpoint and is unmapped.
 
 ## Overlap
 
@@ -57,7 +60,7 @@ Read-only database checks found no existing Iowa County, Wisconsin records for 2
 
 ## Draft question for the county
 
-Tracker id: wi-iowa-county-highway-herbicide. For the 2025 and 2026 roadside herbicide application reports, which of the preprinted products were actually applied on each job, and does the recorded gallon quantity refer to spray mix or to an individual product? Also, can you confirm the year for the May 4 County CH report (2026 County Before Mowing, page 17), the June day on 2026 County After Mowing page 12, and the unclear locations on 2026 County After Mowing pages 10 and 11 and 2026 State Before Mowing page 8?
+Tracker id: wi-iowa-county-highway-herbicide. For the 2025 and 2026 roadside herbicide application reports, which of the preprinted products were actually applied on each job, and does the recorded gallon quantity refer to spray mix or to an individual product? Also, can you confirm the year for the May 4 County CH report (2026 County Before Mowing, page 17), the June day on 2026 County After Mowing page 12, and the unclear location on 2026 County After Mowing page 11, as well as which roundabout is meant on 2026 State Before Mowing page 5, and the highway and endpoint on 2026 State Before Mowing page 9?
 
 ## Files and provenance
 

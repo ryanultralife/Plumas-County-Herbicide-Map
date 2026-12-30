@@ -130,11 +130,11 @@ SELECT * FROM jsonb_to_recordset($config$
   "source_key": "wi_iowa_county_highway_herbicide_applications_2024_2026",
   "st": "WI",
   "rows": 113,
-  "mapped": 21,
+  "mapped": 20,
   "label": "Iowa County Highway Department roadside herbicide applications, 2024-2026",
   "kind": "treated",
   "coarse": true,
-  "place": "Entries name a road or road segment in Iowa County, Wisconsin. Points represent only road segments between recorded endpoints; 92 entries are unmapped.",
+  "place": "Entries name a road or road segment in Iowa County, Wisconsin. Points represent only road segments between recorded endpoints; 93 entries are unmapped.",
   "date_key": "date_as_recorded",
   "filing_key": null,
   "method_key": null,
@@ -160,7 +160,7 @@ SELECT * FROM jsonb_to_recordset($config$
    "side_as_recorded",
    "year"
   ],
-  "fingerprint": "56b938c1b814f9754e1da71d840a48ab",
+  "fingerprint": "83cdb81f86b89f8f006b1acb7bcc0ddb",
   "class": "unknown"
  },
  {

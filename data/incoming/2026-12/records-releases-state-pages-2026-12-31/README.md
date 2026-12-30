@@ -10,7 +10,7 @@ Run state_page_registration.sql only after loading all five releases. It checks 
 | nc_durham_county_mosquito_applications_2025 | 4 | 4 | treated |
 | nc_durham_county_ulv_summary_2025 | 1 | 0 | summary |
 | il_mason_county_highway_herbicide_applications_2026 | 6 | 0 | treated |
-| wi_iowa_county_highway_herbicide_applications_2024_2026 | 113 | 21 | treated |
+| wi_iowa_county_highway_herbicide_applications_2024_2026 | 113 | 20 | treated |
 | ct_west_hartford_town_pesticide_annual_totals_2020_2025 | 47 | 0 | summary |
 
 Not loaded. Not registered. These files have not been run.
