@@ -12,7 +12,12 @@ WHERE source_key IN (
   'nc_durham_county_ulv_summary_2025',
   'il_mason_county_highway_herbicide_applications_2026',
   'wi_iowa_county_highway_herbicide_applications_2024_2026',
-  'ct_west_hartford_town_pesticide_annual_totals_2020_2025'
+  'ct_west_hartford_town_pesticide_annual_totals_2020_2025',
+  'pa_lancaster_county_park_facility_spray_records_2025',
+  'pa_lancaster_county_park_facility_spray_records_2024',
+  'pa_lancaster_county_park_facility_spray_records_2023',
+  'nm_albuquerque_park_management_pesticide_applications_2025',
+  'nm_albuquerque_park_management_pesticide_applications_2024'
 );
 
 SELECT staging.build_state_page('CO');
@@ -20,5 +25,7 @@ SELECT staging.build_state_page('CT');
 SELECT staging.build_state_page('IL');
 SELECT staging.build_state_page('NC');
 SELECT staging.build_state_page('WI');
+SELECT staging.build_state_page('NM');
+SELECT staging.build_state_page('PA');
 
 COMMIT;

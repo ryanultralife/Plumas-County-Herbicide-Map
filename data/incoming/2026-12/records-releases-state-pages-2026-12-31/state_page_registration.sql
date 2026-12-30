@@ -1,5 +1,5 @@
 -- Register the December 30, 2026 records releases for the interactive state pages.
--- Run only after the five source inserts for these releases.
+-- Run only after loading all releases listed in this file, including Lancaster and Albuquerque (steps 07 through 11).
 -- NOT RUN. One transaction. Safe to run again if the existing registration is identical.
 -- Registers sources in staging.state_page_sources with an explicit allowlist of public fields.
 
@@ -189,6 +189,175 @@ SELECT * FROM jsonb_to_recordset($config$
   ],
   "fingerprint": "1c03ea44aefa5bd2477efa747c560ffc",
   "class": "unknown"
+ },
+ {
+  "source_key": "pa_lancaster_county_park_facility_spray_records_2025",
+  "st": "PA",
+  "rows": 11,
+  "mapped": 3,
+  "label": "Lancaster County park and facility herbicide applications, 2025 (4 clear, 7 partly clear)",
+  "kind": "treated",
+  "class": "herbicide",
+  "coarse": true,
+  "place": "Each dot is an approximate location of a public park, trail or county facility.",
+  "date_key": "application_date",
+  "filing_key": "application_id",
+  "method_key": null,
+  "fields": {
+   "Date": "application_date",
+   "Through": "application_date_end",
+   "Public place": "places_as_recorded",
+   "Amount as recorded": "amount_as_recorded",
+   "Application rate as recorded": "application_rate_as_recorded",
+   "Legibility (handwriting transcription confidence)": "confidence",
+   "Location basis": "location_basis"
+  },
+  "field_list": [
+   "amount_as_recorded",
+   "application_date",
+   "application_date_end",
+   "application_rate_as_recorded",
+   "confidence",
+   "location_basis",
+   "places_as_recorded"
+  ],
+  "fingerprint": "04491d8ed2743955057facf2a65c49d0"
+ },
+ {
+  "source_key": "pa_lancaster_county_park_facility_spray_records_2024",
+  "st": "PA",
+  "rows": 30,
+  "mapped": 14,
+  "label": "Lancaster County park and facility herbicide applications, 2024 (20 clear, 10 partly clear)",
+  "kind": "treated",
+  "class": "herbicide",
+  "coarse": true,
+  "place": "Each dot is an approximate location of a public park, trail or county facility.",
+  "date_key": "application_date",
+  "filing_key": "application_id",
+  "method_key": null,
+  "fields": {
+   "Date": "application_date",
+   "Through": "application_date_end",
+   "Public place": "places_as_recorded",
+   "Amount as recorded": "amount_as_recorded",
+   "Application rate as recorded": "application_rate_as_recorded",
+   "Legibility (handwriting transcription confidence)": "confidence",
+   "Location basis": "location_basis"
+  },
+  "field_list": [
+   "amount_as_recorded",
+   "application_date",
+   "application_date_end",
+   "application_rate_as_recorded",
+   "confidence",
+   "location_basis",
+   "places_as_recorded"
+  ],
+  "fingerprint": "f487daca2d658db8ad2002796acacbf3"
+ },
+ {
+  "source_key": "pa_lancaster_county_park_facility_spray_records_2023",
+  "st": "PA",
+  "rows": 34,
+  "mapped": 15,
+  "label": "Lancaster County park and facility herbicide applications, 2023 (21 clear, 13 partly clear)",
+  "kind": "treated",
+  "class": "herbicide",
+  "coarse": true,
+  "place": "Each dot is an approximate location of a public park, trail or county facility.",
+  "date_key": "application_date",
+  "filing_key": "application_id",
+  "method_key": null,
+  "fields": {
+   "Date": "application_date",
+   "Through": "application_date_end",
+   "Public place": "places_as_recorded",
+   "Amount as recorded": "amount_as_recorded",
+   "Application rate as recorded": "application_rate_as_recorded",
+   "Legibility (handwriting transcription confidence)": "confidence",
+   "Location basis": "location_basis"
+  },
+  "field_list": [
+   "amount_as_recorded",
+   "application_date",
+   "application_date_end",
+   "application_rate_as_recorded",
+   "confidence",
+   "location_basis",
+   "places_as_recorded"
+  ],
+  "fingerprint": "a5b8cee29e0b1e83099e62a5169f1ac3"
+ },
+ {
+  "source_key": "nm_albuquerque_park_management_pesticide_applications_2025",
+  "st": "NM",
+  "rows": 107,
+  "mapped": 84,
+  "label": "Albuquerque park pesticide applications, 2025 (35 clear, 72 partly clear)",
+  "kind": "treated",
+  "class": "unknown",
+  "coarse": true,
+  "place": "Each dot is an approximate location for a city park, trail or public facility.",
+  "date_key": "application_date",
+  "filing_key": null,
+  "method_key": null,
+  "fields": {
+   "Date": "application_date",
+   "Product as recorded": "product_as_recorded",
+   "Public place": "park_as_recorded",
+   "Amount of chemical as recorded": "amount_of_chemical_as_recorded",
+   "Mix rate as recorded": "mix_rate_as_recorded",
+   "Total amount applied as recorded": "total_amount_applied_as_recorded",
+   "Legibility": "legibility",
+   "Location basis": "location"
+  },
+  "field_list": [
+   "amount_of_chemical_as_recorded",
+   "application_date",
+   "legibility",
+   "location",
+   "mix_rate_as_recorded",
+   "park_as_recorded",
+   "product_as_recorded",
+   "total_amount_applied_as_recorded"
+  ],
+  "fingerprint": "41a1724b6115b8e20917b4079ea5323e"
+ },
+ {
+  "source_key": "nm_albuquerque_park_management_pesticide_applications_2024",
+  "st": "NM",
+  "rows": 139,
+  "mapped": 99,
+  "label": "Albuquerque park pesticide applications, 2024 (78 clear, 61 partly clear)",
+  "kind": "treated",
+  "class": "unknown",
+  "coarse": true,
+  "place": "Each dot is an approximate location for a city park, trail or public facility.",
+  "date_key": "application_date",
+  "filing_key": null,
+  "method_key": null,
+  "fields": {
+   "Date": "application_date",
+   "Product as recorded": "product_as_recorded",
+   "Public place": "park_as_recorded",
+   "Amount of chemical as recorded": "amount_of_chemical_as_recorded",
+   "Mix rate as recorded": "mix_rate_as_recorded",
+   "Total amount applied as recorded": "total_amount_applied_as_recorded",
+   "Legibility": "legibility",
+   "Location basis": "location"
+  },
+  "field_list": [
+   "amount_of_chemical_as_recorded",
+   "application_date",
+   "legibility",
+   "location",
+   "mix_rate_as_recorded",
+   "park_as_recorded",
+   "product_as_recorded",
+   "total_amount_applied_as_recorded"
+  ],
+  "fingerprint": "7b1a9d0168a0b0fb376cfe472f6f992c"
  }
 ]
 $config$) AS x(
@@ -209,8 +378,8 @@ BEGIN
  END IF;
  LOCK TABLE staging.state_page_sources IN SHARE ROW EXCLUSIVE MODE;
 
- IF (SELECT count(*) FROM staging.state_page_payload WHERE state IN ('CO','CT','IL','NC','WI')) <> 5 THEN
-   RAISE EXCEPTION 'A state page document for Colorado, Connecticut, Illinois, North Carolina or Wisconsin is missing.';
+ IF (SELECT count(*) FROM staging.state_page_payload WHERE state IN ('CO','CT','IL','NC','WI','NM','PA')) <> 7 THEN
+   RAISE EXCEPTION 'A state page document for Colorado, Connecticut, Illinois, North Carolina, Wisconsin, New Mexico or Pennsylvania is missing.';
  END IF;
 
  FOR w IN SELECT * FROM _registration_wanted ORDER BY source_key LOOP
@@ -278,6 +447,14 @@ BEGIN
  IF (SELECT count(*) FROM staging.state_records WHERE source_key='co_arapahoe_county_open_spaces_pesticide_applications_2025_2026' AND raw_props->>'source_row'='2' AND raw_props->>'amount_as_recorded'='120lbs' AND raw_props->>'amount_in_totals'='no' AND raw_props->>'acres_in_totals'='no') <> 1 THEN
    RAISE EXCEPTION 'Arapahoe 120 lb Snapshot value is not excluded from totals.';
  END IF;
+ IF EXISTS (
+   SELECT 1 FROM staging.state_records
+   WHERE source_key IN ('nm_albuquerque_park_management_pesticide_applications_2024','nm_albuquerque_park_management_pesticide_applications_2025')
+     AND record_id IN ('abq2025_m05_007','abq2025_m04_007','abq2025_m04_048','abq2024_m09_005','abq2024_m08_002','abq2024_m08_008','abq2024_m07_002','abq2024_m06_002','abq2024_m03_020','abq2024_m02_002')
+ ) THEN
+   RAISE EXCEPTION 'An Albuquerque form held out of the load is present.';
+ END IF;
+
 END
 $guard$;
 
@@ -293,6 +470,8 @@ SELECT staging.build_state_page('CT');
 SELECT staging.build_state_page('IL');
 SELECT staging.build_state_page('NC');
 SELECT staging.build_state_page('WI');
+SELECT staging.build_state_page('NM');
+SELECT staging.build_state_page('PA');
 
 DO $verify$
 DECLARE w record;
@@ -307,6 +486,25 @@ BEGIN
        AND e->>'label'=w.label
    ) THEN
      RAISE EXCEPTION 'Rebuilt % page does not show the expected counts for %.', w.st, w.source_key;
+   END IF;
+ END LOOP;
+
+ -- Expected state totals after the December 30, 2026 load and these releases.
+ FOR w IN SELECT * FROM (VALUES ('NM',3842,3719),('PA',10020,9851)) AS totals(st,rows,mapped) LOOP
+   IF NOT EXISTS (
+     SELECT 1 FROM (
+       SELECT p.state,
+              coalesce(sum((s->>'rows')::bigint),0) AS rows,
+              coalesce(sum((s->>'mapped')::bigint),0) AS mapped,
+              max(p.records) AS records
+       FROM staging.state_page_payload p
+       LEFT JOIN LATERAL jsonb_array_elements(p.payload::jsonb->'sources') s ON true
+       WHERE p.state=w.st
+       GROUP BY p.state
+     ) a
+     WHERE a.rows=w.rows AND a.mapped=w.mapped AND a.records=w.mapped
+   ) THEN
+     RAISE EXCEPTION 'State % page does not show the expected % rows and % mapped.',w.st,w.rows,w.mapped;
    END IF;
  END LOOP;
 

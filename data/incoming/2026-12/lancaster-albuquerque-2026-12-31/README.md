@@ -83,6 +83,67 @@ The repeated April 2024 amount and mix-rate mistake was reading .075 as .025 and
 | NM | 3,596 | 3,536 | 246 | 183 | 3,842 | 3,719 |
 | PA | 9,945 | 9,819 | 75 | 32 | 10,020 | 9,851 |
 
+## Repeats
+
+All 331 CSV rows in the five sets were compared by date, place, product and amount, both within each set and across years, and with the prepared Lancaster 2026 (28 rows) and Albuquerque 2026 (532 rows) files. No record id occurs twice. No duplicate application was found between different years, including between the 2024 and 2025 files and the 2026 files.
+
+Read-only database checks on December 30, 2026 found none of the five source keys or record ids in staging.state_records. Lancaster County mosquito records share some dates with these forms, but they are mosquito treatments with different products; none on those dates names the same park or a similar herbicide. The December 30 Albuquerque and Lancaster 2026 sources were not yet in the database, so their prepared files were used for the comparison.
+
+Possible repeats within a single year, kept as separate forms because the images do not establish that either form is a copy:
+
+- 4-2025.pdf pages 25 and 26 (Richland Hills, 2025-04-11) have the same application details. Both rows already note a possible duplicate.
+- 3-2024.pdf pages 29 and 30 (Alameda drain trail, 2024-03-19) have nearly the same details. The wording of the area, the mix units and the second EPA entry differ slightly.
+- 4-2025.pdf pages 27 and 29 (Richland park, 2025-04-14), and pages 28 and 33 (Las Marcadas, 2025-04-14), have the same products and amounts. The second form of each pair leaves the specific area blank.
+- 3-2025.pdf pages 35 and 36 (Tingley Park, 2025-03-31) have similar details, but different EPA entries; the total on page 36 is overwritten.
+
+Other forms on the same date and at the same place differ in product, amount or area.
+
+Three forms carry a written date whose year differs from their file year: 5-2024.pdf page 6 (2025-05-22), 2-2024.pdf page 2 (2023-02-21, held out), and Lancaster 2024 page 14 (2025-04-26). None duplicates another record on its written date.
+
+## Location recheck
+
+All 223 mapped CSV rows (215 of them in the load) were checked against the place name written on the form. No mapped location changed. Each mapped row names the park, trail or facility whose approximate point it uses, allowing for spelling differences that identify the same place.
+
+- Lancaster 2023 page 9 lists Money Rocks, Greenway trail and Central. The form groups Greenway trail and Central under "Did not spray", so the point for Money Rocks stays.
+- 4-2025.pdf pages 10, 12 and 13 and 4-2024.pdf page 43 were checked on the images. Some letters are hard to read, but the names identify Montano West Park, Martineztown Park and Eisenhower Pool. Their transcriptions keep the unclear letters.
+- 4-2025.pdf pages 5 and 6 name Balloon Museum Dr. and Balloon Museum, the road beside that museum. Both stay at the museum's approximate point.
+
+## Second-reading differences
+
+Accepted means the second reading, or a correction supported by it, was used. Rejected means the second reading was not used and the first reading or the value read on the image was kept. Unclear means the field was left unclear. Amounts and units are transcribed together. Later image checks are reflected in these counts.
+
+| Field | Accepted | Rejected | Unclear | Minor or formatting | Total |
+|---|---:|---:|---:|---:|---:|
+| Dates | 10 | 12 | 2 | 1 | 25 |
+| Amounts and units | 42 | 62 | 11 | 4 | 119 |
+| Rates | 42 | 45 | 5 | 4 | 96 |
+| EPA numbers | 14 | 36 | 6 | 19 | 75 |
+| Products | 15 | 56 | 31 | 34 | 136 |
+| Places and specific areas | 40 | 44 | 22 | 6 | 112 |
+| Targets and other notes | 9 | 2 | 3 | 0 | 14 |
+| Completion status | 1 | 0 | 0 | 0 | 1 |
+| Total | 173 | 257 | 80 | 68 | 578 |
+
+| Set | Accepted | Rejected | Unclear | Minor or formatting | Total |
+|---|---:|---:|---:|---:|---:|
+| Lancaster 2025 | 7 | 0 | 5 | 5 | 17 |
+| Lancaster 2024 | 16 | 12 | 4 | 3 | 35 |
+| Lancaster 2023 | 7 | 16 | 8 | 1 | 32 |
+| Albuquerque 2025 | 74 | 89 | 59 | 17 | 239 |
+| Albuquerque 2024 | 69 | 140 | 4 | 42 | 255 |
+
+## State page registration
+
+The five sources are in ../records-releases-state-pages-2026-12-31/state_page_registration.sql with the counts below. The ten held Albuquerque forms are not included.
+
+| source_key | state | rows | mapped | fingerprint (md5) |
+|---|---|---:|---:|---|
+| pa_lancaster_county_park_facility_spray_records_2025 | PA | 11 | 3 | 04491d8ed2743955057facf2a65c49d0 |
+| pa_lancaster_county_park_facility_spray_records_2024 | PA | 30 | 14 | f487daca2d658db8ad2002796acacbf3 |
+| pa_lancaster_county_park_facility_spray_records_2023 | PA | 34 | 15 | a5b8cee29e0b1e83099e62a5169f1ac3 |
+| nm_albuquerque_park_management_pesticide_applications_2025 | NM | 107 | 84 | 41a1724b6115b8e20917b4079ea5323e |
+| nm_albuquerque_park_management_pesticide_applications_2024 | NM | 139 | 99 | 7b1a9d0168a0b0fb376cfe472f6f992c |
+
 ## Files
 
 - pa_lancaster_county_park_facility_spray_records_2025.csv
