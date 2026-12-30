@@ -1,0 +1,253 @@
+{
+  "pur_2026": {
+    "lines": 68429,
+    "decisions": {
+      "draft": 708,
+      "duplicate_resubmission": 623,
+      "duplicate_same_document_reentered": 3,
+      "incomplete_or_error": 246,
+      "load_accepted": 64596,
+      "load_not_yet_accepted": 984,
+      "load_rejected_no_accepted_report": 684,
+      "load_unsettled_repeat_commodity": 78,
+      "superseded_by_accepted_report": 507
+    },
+    "by_status": {
+      "/DFT": {
+        "draft": 9
+      },
+      "ACC/CTY": {
+        "load_accepted": 22
+      },
+      "ACC/DPR": {
+        "load_accepted": 64574,
+        "duplicate_resubmission": 580,
+        "duplicate_same_document_reentered": 3,
+        "load_unsettled_repeat_commodity": 78
+      },
+      "ERR/CTY": {
+        "incomplete_or_error": 2
+      },
+      "ERR/DFT": {
+        "draft": 106
+      },
+      "ERR/DPR": {
+        "incomplete_or_error": 47
+      },
+      "ERR/SUB": {
+        "incomplete_or_error": 124
+      },
+      "INC/CTY": {
+        "incomplete_or_error": 69
+      },
+      "INC/DFT": {
+        "draft": 514,
+        "duplicate_resubmission": 25
+      },
+      "INC/SUB": {
+        "incomplete_or_error": 4
+      },
+      "OK/CTY": {
+        "load_not_yet_accepted": 96,
+        "superseded_by_accepted_report": 21
+      },
+      "OK/DFT": {
+        "draft": 79
+      },
+      "OK/DPR": {
+        "superseded_by_accepted_report": 6,
+        "load_not_yet_accepted": 5
+      },
+      "OK/SUB": {
+        "load_not_yet_accepted": 883,
+        "superseded_by_accepted_report": 64,
+        "duplicate_resubmission": 15
+      },
+      "REJ/DPR": {
+        "superseded_by_accepted_report": 416,
+        "load_rejected_no_accepted_report": 684,
+        "duplicate_resubmission": 3
+      }
+    },
+    "loaded_by_decision": {
+      "load_accepted": {
+        "rows": 64596,
+        "lbs_ai": 2404348.23,
+        "rows_with_amount": 47366,
+        "rows_without_amount": 17230,
+        "section_centroid": 64596,
+        "amount_withheld": 31,
+        "lbs_withheld": 29777.38
+      },
+      "load_not_yet_accepted": {
+        "rows": 984,
+        "lbs_ai": 12737.67,
+        "rows_with_amount": 807,
+        "rows_without_amount": 177,
+        "section_centroid": 984,
+        "amount_withheld": 0,
+        "lbs_withheld": 0
+      },
+      "load_rejected_no_accepted_report": {
+        "rows": 684,
+        "lbs_ai": 5667.97,
+        "rows_with_amount": 454,
+        "rows_without_amount": 230,
+        "section_centroid": 684,
+        "amount_withheld": 4,
+        "lbs_withheld": 7297.99
+      },
+      "load_unsettled_repeat_commodity": {
+        "rows": 78,
+        "lbs_ai": 1.89,
+        "rows_with_amount": 78,
+        "rows_without_amount": 0,
+        "section_centroid": 78,
+        "amount_withheld": 0,
+        "lbs_withheld": 0
+      }
+    },
+    "loaded_total": {
+      "rows": 66342,
+      "lbs_ai": 2422755.76,
+      "rows_with_amount": 48705,
+      "rows_without_amount": 17637,
+      "section_centroid": 66342,
+      "amount_withheld": 35,
+      "lbs_withheld": 37075.36
+    },
+    "placement": {
+      "cdpr": 66342
+    },
+    "rate_basis": {
+      "adjuvant_no_active_ingredient": 17295,
+      "dpr2025": 38610,
+      "cdpr2025_sonoma_observed": 6252,
+      "no_rate": 312,
+      "cdpr2020_2024_sonoma_observed": 239,
+      "dpr2025+all_ai": 3622,
+      "county_export_ai": 12
+    }
+  },
+  "mspur_2026": {
+    "lines": 13057,
+    "decisions": {
+      "draft": 116,
+      "incomplete_or_error": 15,
+      "manufacturing_use_screened_out": 3,
+      "summary_accepted": 11139,
+      "summary_not_yet_accepted": 1031,
+      "superseded_by_accepted_report": 13,
+      "zero_use": 740
+    }
+  },
+  "late_filed": {
+    "2020": {
+      "county_lines": 89362,
+      "cdpr_permit_uses": 88597,
+      "matched": 88594,
+      "accepted_unmatched": 125,
+      "classes": {
+        "copy_of_matched_line": 51,
+        "qualifies_late_filed": 67,
+        "same_permit_product_qty_within_45_days": 1,
+        "unresolved_permit_has_cdpr_rows_that_month": 6
+      }
+    },
+    "2021": {
+      "county_lines": 64061,
+      "cdpr_permit_uses": 63719,
+      "matched": 63713,
+      "accepted_unmatched": 150,
+      "classes": {
+        "copy_of_matched_line": 54,
+        "qualifies_late_filed": 77,
+        "same_permit_product_qty_within_45_days": 1,
+        "unresolved_permit_has_cdpr_rows_that_month": 18
+      }
+    },
+    "2022": {
+      "county_lines": 64176,
+      "cdpr_permit_uses": 63759,
+      "matched": 63743,
+      "accepted_unmatched": 296,
+      "classes": {
+        "copy_of_matched_line": 12,
+        "qualifies_late_filed": 99,
+        "same_permit_product_qty_within_45_days": 22,
+        "unresolved_document_partly_in_cdpr": 41,
+        "unresolved_filed_within_150_days": 76,
+        "unresolved_nearby_cdpr_rows": 2,
+        "unresolved_permit_has_cdpr_rows_that_month": 44
+      }
+    },
+    "2023": {
+      "county_lines": 70682,
+      "cdpr_permit_uses": 70116,
+      "matched": 70099,
+      "accepted_unmatched": 282,
+      "classes": {
+        "copy_of_matched_line": 85,
+        "qualifies_late_filed": 90,
+        "same_permit_product_qty_within_45_days": 22,
+        "unresolved_filed_within_150_days": 57,
+        "unresolved_nearby_cdpr_rows": 3,
+        "unresolved_permit_has_cdpr_rows_that_month": 25
+      }
+    },
+    "2024": {
+      "county_lines": 82021,
+      "cdpr_permit_uses": 81698,
+      "matched": 81673,
+      "accepted_unmatched": 201,
+      "classes": {
+        "copy_of_matched_line": 9,
+        "qualifies_late_filed": 96,
+        "same_permit_product_qty_within_45_days": 6,
+        "unresolved_filed_within_150_days": 63,
+        "unresolved_nearby_cdpr_rows": 7,
+        "unresolved_permit_has_cdpr_rows_that_month": 20
+      }
+    },
+    "2025": {
+      "county_lines": 83047,
+      "cdpr_permit_uses": 82628,
+      "matched": 82627,
+      "accepted_unmatched": 13,
+      "classes": {
+        "copy_of_matched_line": 11,
+        "same_permit_product_qty_within_45_days": 1,
+        "unresolved_permit_has_cdpr_rows_that_month": 1
+      }
+    },
+    "pending_rows": 429,
+    "pending_lbs_ai": 11846.65,
+    "pending_by_year": {
+      "2020": {
+        "rows": 67,
+        "lbs_ai": 2945.28,
+        "section_centroid": 67
+      },
+      "2021": {
+        "rows": 77,
+        "lbs_ai": 1867.28,
+        "section_centroid": 77
+      },
+      "2022": {
+        "rows": 99,
+        "lbs_ai": 2064.87,
+        "section_centroid": 99
+      },
+      "2023": {
+        "rows": 90,
+        "lbs_ai": 4163.65,
+        "section_centroid": 90
+      },
+      "2024": {
+        "rows": 96,
+        "lbs_ai": 805.56,
+        "section_centroid": 96
+      }
+    }
+  }
+}

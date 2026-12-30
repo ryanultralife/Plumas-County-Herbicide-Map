@@ -1,0 +1,495 @@
+{
+  "title": "Sonoma County 2026 pesticide use (all pesticides)",
+  "county": "Sonoma",
+  "year": 2026,
+  "source": "Sonoma County Agricultural Commissioner pesticide use reports, received December 30, 2026",
+  "generated": "2026-12-30",
+  "status": "Not yet shown on the map",
+  "unit": "pounds of active ingredient",
+  "coverage": {
+    "application_dates": {
+      "start": "2026-01-01",
+      "end": "2026-12-23"
+    },
+    "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "note": "Permit use reports with application dates from 2026-01-01 through 2026-12-23. December is partial."
+  },
+  "totals": {
+    "rows": 66342,
+    "lbs_ai": 2422755.76,
+    "date_start": "2026-01-01",
+    "date_end": "2026-12-23",
+    "rows_with_amount": 48705,
+    "rows_without_amount": 17637,
+    "rows_without_amount_by_reason": {
+      "adjuvant_no_active_ingredient": 17290,
+      "no_conversion_available": 312,
+      "withheld_implausible_quantity": 35
+    }
+  },
+  "totals_by_status": {
+    "load_accepted": {
+      "rows": 64596,
+      "lbs_ai": 2404348.23,
+      "rows_without_amount": 17230
+    },
+    "load_not_yet_accepted": {
+      "rows": 984,
+      "lbs_ai": 12737.67,
+      "rows_without_amount": 177
+    },
+    "load_rejected_no_accepted_report": {
+      "rows": 684,
+      "lbs_ai": 5667.97,
+      "rows_without_amount": 230
+    },
+    "load_unsettled_repeat_commodity": {
+      "rows": 78,
+      "lbs_ai": 1.89,
+      "rows_without_amount": 0
+    }
+  },
+  "by_month": [
+    {
+      "month": "2026-01",
+      "label": "January",
+      "rows": 4326,
+      "lbs_ai": 23541.59,
+      "rows_without_amount": 1406
+    },
+    {
+      "month": "2026-02",
+      "label": "February",
+      "rows": 2254,
+      "lbs_ai": 13086.78,
+      "rows_without_amount": 611
+    },
+    {
+      "month": "2026-03",
+      "label": "March",
+      "rows": 5485,
+      "lbs_ai": 190000.26,
+      "rows_without_amount": 1341
+    },
+    {
+      "month": "2026-04",
+      "label": "April",
+      "rows": 14577,
+      "lbs_ai": 675378.42,
+      "rows_without_amount": 3555
+    },
+    {
+      "month": "2026-05",
+      "label": "May",
+      "rows": 14713,
+      "lbs_ai": 688397.49,
+      "rows_without_amount": 3896
+    },
+    {
+      "month": "2026-06",
+      "label": "June",
+      "rows": 13919,
+      "lbs_ai": 621310.63,
+      "rows_without_amount": 3754
+    },
+    {
+      "month": "2026-07",
+      "label": "July",
+      "rows": 8231,
+      "lbs_ai": 193881.1,
+      "rows_without_amount": 2464
+    },
+    {
+      "month": "2026-08",
+      "label": "August",
+      "rows": 971,
+      "lbs_ai": 11328.44,
+      "rows_without_amount": 212
+    },
+    {
+      "month": "2026-09",
+      "label": "September",
+      "rows": 741,
+      "lbs_ai": 1974.51,
+      "rows_without_amount": 157
+    },
+    {
+      "month": "2026-10",
+      "label": "October",
+      "rows": 564,
+      "lbs_ai": 2207.83,
+      "rows_without_amount": 125
+    },
+    {
+      "month": "2026-11",
+      "label": "November",
+      "rows": 429,
+      "lbs_ai": 729.97,
+      "rows_without_amount": 73
+    },
+    {
+      "month": "2026-12",
+      "label": "December",
+      "rows": 132,
+      "lbs_ai": 918.74,
+      "rows_without_amount": 43
+    }
+  ],
+  "top_products": [
+    {
+      "name": "SPECIAL ELECTRIC REFINED SUPER-ADHESIVE DUSTING  SULFUR",
+      "lbs_ai": 1100967.65,
+      "share_pct": 45.4,
+      "rows": 3848
+    },
+    {
+      "name": "WILBUR-ELLIS DUSTING SULFUR",
+      "lbs_ai": 185186.03,
+      "share_pct": 7.6,
+      "rows": 628
+    },
+    {
+      "name": "SULFUR DRY FLOWABLE",
+      "lbs_ai": 175035.91,
+      "share_pct": 7.2,
+      "rows": 5241
+    },
+    {
+      "name": "MAR VISTA RESOURCES DUSTING SULFUR",
+      "lbs_ai": 160654.35,
+      "share_pct": 6.6,
+      "rows": 339
+    },
+    {
+      "name": "PURESPRAY GREEN",
+      "lbs_ai": 145451.28,
+      "share_pct": 6.0,
+      "rows": 2158
+    },
+    {
+      "name": "MICROTHIOL DISPERSS",
+      "lbs_ai": 82799.68,
+      "share_pct": 3.4,
+      "rows": 1640
+    },
+    {
+      "name": "VISTA CLEAR SPRAY OIL II",
+      "lbs_ai": 72018.74,
+      "share_pct": 3.0,
+      "rows": 448
+    },
+    {
+      "name": "SE DUSTING SULFUR",
+      "lbs_ai": 69132.48,
+      "share_pct": 2.9,
+      "rows": 179
+    },
+    {
+      "name": "SULFUR DF",
+      "lbs_ai": 56087.56,
+      "share_pct": 2.3,
+      "rows": 1096
+    },
+    {
+      "name": "COSAVET-DF EDGE",
+      "lbs_ai": 51709.52,
+      "share_pct": 2.1,
+      "rows": 467
+    }
+  ],
+  "top_ingredients": [
+    {
+      "name": "SULFUR",
+      "lbs_ai": 1915741.64,
+      "share_pct": 79.1,
+      "rows": 13648
+    },
+    {
+      "name": "MINERAL OIL",
+      "lbs_ai": 244590.3,
+      "share_pct": 10.1,
+      "rows": 2908
+    },
+    {
+      "name": "(blank)",
+      "lbs_ai": 130695.94,
+      "share_pct": 5.4,
+      "rows": 6482
+    },
+    {
+      "name": "GLUFOSINATE-AMMONIUM",
+      "lbs_ai": 15312.44,
+      "share_pct": 0.6,
+      "rows": 1672
+    },
+    {
+      "name": "GLYPHOSATE, ISOPROPYLAMINE SALT",
+      "lbs_ai": 12503.41,
+      "share_pct": 0.5,
+      "rows": 725
+    },
+    {
+      "name": "KAOLIN",
+      "lbs_ai": 11466.75,
+      "share_pct": 0.5,
+      "rows": 74
+    },
+    {
+      "name": "HYDROGEN PEROXIDE",
+      "lbs_ai": 10614.74,
+      "share_pct": 0.4,
+      "rows": 395
+    },
+    {
+      "name": "GLYPHOSATE, POTASSIUM SALT",
+      "lbs_ai": 9759.35,
+      "share_pct": 0.4,
+      "rows": 470
+    },
+    {
+      "name": "CUPROUS OXIDE",
+      "lbs_ai": 6858.5,
+      "share_pct": 0.3,
+      "rows": 956
+    },
+    {
+      "name": "1,3-DICHLOROPROPENE",
+      "lbs_ai": 6363.77,
+      "share_pct": 0.3,
+      "rows": 4
+    }
+  ],
+  "left_out": {
+    "draft": 708,
+    "incomplete_or_error": 246,
+    "duplicate_resubmission": 623,
+    "duplicate_same_document_reentered": 3,
+    "superseded_by_accepted_report": 507,
+    "amounts_withheld_rows_kept": 35,
+    "pounds_withheld": 37075.36,
+    "note": "Left-out lines are not in the totals. Withheld amounts stay on their rows as reported, but the pounds are left out of the totals."
+  },
+  "unsettled_repeat_commodity": {
+    "rows": 78,
+    "lbs_ai": 1.89,
+    "included_in_totals": true,
+    "totals_if_excluded": {
+      "rows": 66264,
+      "lbs_ai": 2422753.87
+    },
+    "note": "Accepted lines that repeat another accepted line except for the commodity. Kept until the county says whether they are separate uses."
+  },
+  "monthly_summaries": {
+    "note": "Monthly summary reports. Countywide only, never placed as points, and never added to the application totals above.",
+    "added_to_application_total": false,
+    "months_covered": [
+      "2026-01",
+      "2026-11"
+    ],
+    "accepted": {
+      "rows": 11139,
+      "lbs_ai": 90815.7,
+      "rows_without_amount": 442,
+      "applications_reported": 181329,
+      "months_covered": [
+        "2026-01",
+        "2026-11"
+      ],
+      "by_month": [
+        {
+          "month": "2026-01",
+          "label": "January",
+          "rows": 931,
+          "lbs_ai": 7264.55,
+          "rows_without_amount": 37,
+          "applications_reported": 15167
+        },
+        {
+          "month": "2026-02",
+          "label": "February",
+          "rows": 937,
+          "lbs_ai": 6462.68,
+          "rows_without_amount": 28,
+          "applications_reported": 12030
+        },
+        {
+          "month": "2026-03",
+          "label": "March",
+          "rows": 1214,
+          "lbs_ai": 8787.77,
+          "rows_without_amount": 55,
+          "applications_reported": 18404
+        },
+        {
+          "month": "2026-04",
+          "label": "April",
+          "rows": 1158,
+          "lbs_ai": 8281.37,
+          "rows_without_amount": 43,
+          "applications_reported": 17732
+        },
+        {
+          "month": "2026-05",
+          "label": "May",
+          "rows": 1161,
+          "lbs_ai": 8818.31,
+          "rows_without_amount": 46,
+          "applications_reported": 17023
+        },
+        {
+          "month": "2026-06",
+          "label": "June",
+          "rows": 1192,
+          "lbs_ai": 13794.32,
+          "rows_without_amount": 53,
+          "applications_reported": 19770
+        },
+        {
+          "month": "2026-07",
+          "label": "July",
+          "rows": 1151,
+          "lbs_ai": 9320.55,
+          "rows_without_amount": 42,
+          "applications_reported": 18217
+        },
+        {
+          "month": "2026-08",
+          "label": "August",
+          "rows": 1164,
+          "lbs_ai": 10685.71,
+          "rows_without_amount": 50,
+          "applications_reported": 19159
+        },
+        {
+          "month": "2026-09",
+          "label": "September",
+          "rows": 1173,
+          "lbs_ai": 8370.13,
+          "rows_without_amount": 44,
+          "applications_reported": 22319
+        },
+        {
+          "month": "2026-10",
+          "label": "October",
+          "rows": 1038,
+          "lbs_ai": 8893.81,
+          "rows_without_amount": 41,
+          "applications_reported": 21390
+        },
+        {
+          "month": "2026-11",
+          "label": "November",
+          "rows": 20,
+          "lbs_ai": 136.48,
+          "rows_without_amount": 3,
+          "applications_reported": 118
+        }
+      ],
+      "top_products": [
+        {
+          "name": "VIKANE",
+          "lbs_ai": 30700.48,
+          "share_pct": 33.8,
+          "rows": 35
+        },
+        {
+          "name": "RELIANT SYSTEMIC FUNGICIDE",
+          "lbs_ai": 12224.67,
+          "share_pct": 13.5,
+          "rows": 88
+        },
+        {
+          "name": "THE FRUIT DOCTOR",
+          "lbs_ai": 4943.56,
+          "share_pct": 5.4,
+          "rows": 293
+        },
+        {
+          "name": "AQUAMASTER HERBICIDE",
+          "lbs_ai": 3051.65,
+          "share_pct": 3.4,
+          "rows": 57
+        },
+        {
+          "name": "CIVITAS TURF DEFENSE PRE-M1XED CALIFORNIA",
+          "lbs_ai": 2700.53,
+          "share_pct": 3.0,
+          "rows": 53
+        },
+        {
+          "name": "RANGER PRO HERBICIDE",
+          "lbs_ai": 1868.09,
+          "share_pct": 2.1,
+          "rows": 103
+        },
+        {
+          "name": "ROUNDUP PROMAX HERBICIDE",
+          "lbs_ai": 1632.51,
+          "share_pct": 1.8,
+          "rows": 57
+        },
+        {
+          "name": "VASTLAN",
+          "lbs_ai": 1528.51,
+          "share_pct": 1.7,
+          "rows": 49
+        },
+        {
+          "name": "VECTOMAX FG BIOLOGICAL LARVICIDE FINE GRANULE",
+          "lbs_ai": 1271.72,
+          "share_pct": 1.4,
+          "rows": 15
+        },
+        {
+          "name": "TIM-BOR PROFESSIONAL",
+          "lbs_ai": 1129.19,
+          "share_pct": 1.2,
+          "rows": 91
+        }
+      ]
+    },
+    "not_yet_accepted_not_in_summary": {
+      "rows": 1031,
+      "lbs_ai": 9307.08,
+      "rows_without_amount": 52,
+      "applications_reported": 16760,
+      "months_covered": [
+        "2026-01",
+        "2026-12"
+      ]
+    },
+    "left_out": {
+      "draft": 116,
+      "incomplete_or_error": 15,
+      "manufacturing_use_screened_out": 3,
+      "superseded_by_accepted_report": 13,
+      "zero_use": 740
+    }
+  },
+  "method": {
+    "rows": "Each row is one product line on a permit use report.",
+    "pounds": "Pounds are the sum of every active ingredient in each product, using the repo rate tables first and, where those have no rate, the median rate seen for the same product and unit in Sonoma CDPR PUR.",
+    "placement": "Every row is placed at the centroid of its reported section. These are section centroids, not field locations.",
+    "rounding": "Pounds are rounded to two decimals."
+  },
+  "caveats": [
+    "These 2026 reports are not on the map yet.",
+    "Lines that are not yet accepted, and rejected lines with no accepted report for the same operator and period, are included and labeled by status.",
+    "35 reported amounts are kept on their rows but left out of the pounds because the rate per acre is far above the county's 2025 reports for the same product.",
+    "Monthly summary reports are shown separately and are not part of the application total.",
+    "These rows are replaced when the state publishes 2026 pesticide use."
+  ]
+}
