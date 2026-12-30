@@ -49,6 +49,13 @@ test('a dot is coloured by its reported treatments first', () => {
   assert.equal(A.scopedCells(D, all)[1].top, 'insecticide');
 });
 
+test('one mix written in two orders is one product', () => {
+  const d = doc(); d.products = ['Picloram, 2,4-D', 'Glyphosate', '2,4-D, PICLORAM']; d.r.p = [0, 1, 2, -1, -1];
+  const D = A.decode(d, geo(), 0.05), T = A.totals(D, { ...all, county: 1 });
+  assert.deepEqual(plain(D.doc.products), ['2,4-D, Picloram', 'Glyphosate']);
+  assert.equal(T.prod[0], 4);
+});
+
 test('year and method filters follow the record', () => {
   const D = A.decode(doc(), geo(), 0.05);
   assert.equal(A.totals(D, { ...all, year: 2025 }).n, 4);

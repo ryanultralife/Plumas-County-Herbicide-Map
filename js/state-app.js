@@ -102,8 +102,20 @@
     if (st === 'AK' || +c.f.slice(2) >= 510) return c.n;
     return c.n + ' County';
   }
+  /* The same mix can be written in any order or case ("Picloram, 2,4-D" and "2,4-D, Picloram"): count it as one product. */
+  function mergeProducts(doc) {
+    var at = {}, names = [], to = (doc.products || []).map(function (name) {
+      var parts = name.split(', ').sort(function (a, b) { return a.toLowerCase() < b.toLowerCase() ? -1 : 1; }), key = parts.join(', ').toLowerCase();
+      if (at[key] == null) { at[key] = names.length; names.push(parts.join(', ')); }
+      return at[key];
+    });
+    doc.products = names;
+    if (doc.r && doc.r.p) doc.r.p = doc.r.p.map(function (p) { return p < 0 ? -1 : to[p]; });
+  }
+  var UNNAMED = /^(Private individual|Unknown operator)/;
   /* Turn the prepared document into cells with a county each. Cells outside the state are kept out of every count. */
   function decode(doc, geo, tol) {
+    mergeProducts(doc);
     var n = doc.la ? doc.la.length : 0, r = doc.r || {}, rows = (r.c || []).length, i;
     var D = { doc: doc, n: n, rows: rows, r: r, la: new Float64Array(n), lo: new Float64Array(n), cty: new Int16Array(n), start: new Int32Array(n + 1), outside: 0, outsideRows: 0, filings: false };
     for (i = 0; i < n; i++) { D.la[i] = doc.la[i] / 1e5; D.lo[i] = doc.lo[i] / 1e5; }
@@ -213,6 +225,8 @@
     preview = root.sessionStorage.getItem('spraymap_preview') || '';
   } catch (e) { preview = q('preview') || ''; }
 
+  if (q('preview')) try { root.history.replaceState(null, '', root.location.pathname + root.location.search.replace(/([?&])preview=[^&]*&?/, '$1').replace(/[?&]$/, '')); } catch (e) {}
+
   function $(id) { return doc.getElementById(id); }
   function script(src) { return new Promise(function (ok, no) { var s = doc.createElement('script'); s.src = src; s.onload = ok; s.onerror = function () { no(new Error(src)); }; doc.head.appendChild(s); }); }
   function json(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }); }
@@ -270,7 +284,7 @@
       '<a class="hm-inset-open" href="?tab=map" data-go="map" aria-label="Open the full interactive map"><span class="hm-ilabel"><span>Preview: places in ' + name + ' with records.</span><b>Open the map &rarr;</b></span></a></div></div>' +
       '<div class="hm-stats" aria-live="polite"><div class="hm-stat"><div class="n" id="hmMapped">&hellip;</div><div class="l">records on the map</div></div>' +
       '<div class="hm-stat"><div class="n" id="hmPlaces">&hellip;</div><div class="l">places on the map you can click</div></div>' +
-      '<div class="hm-stat"><div class="n" id="hmAcres">&hellip;</div><div class="l">acres reported treated, where the record gives acres</div></div>' +
+      '<div class="hm-stat"><div class="n" id="hmAcres">&hellip;</div><div class="l">acres reported treated. Land treated twice counts twice</div></div>' +
       '<div class="hm-stat"><div class="n" id="hmReq">&hellip;</div><div class="l">public-records requests sent to agencies in ' + name + '</div></div></div>' +
       '<p class="hm-asof" id="hmAsOf">Live totals from the map database.</p>' +
       '<div class="hm-cards"><a class="hm-card" href="?tab=map" data-go="map"><h3>The map</h3>Every record we hold with a location. Tap a dot for the product, the date and who did the work, wherever the record gives them.</a>' +
@@ -291,7 +305,7 @@
     var views = '<div id="mapview"><div id="map" role="application" aria-label="Interactive map of pesticide records across ' + name + '. Data &amp; Trends has the same figures as tables."></div>' +
       '<button type="button" id="mapStat">Loading ' + name + '&hellip;</button><a id="embedCredit" href="https://www.spraymapca.org/states/' + STATE.slug + '/" target="_blank" rel="noopener">SprayMap ' + name + '</a></div>' +
       '<div id="dataview"><div class="wrap"><div id="dataWrap"><p class="sa-wait">Loading&hellip;</p></div><div id="dataKeep"></div></div></div>' +
-      '<div id="sciview"><div class="wrap"><div class="card" id="sciScope" style="border-left:4px solid #2E5E3A"></div><div id="sciCards"><p class="sa-wait">Loading&hellip;</p></div></div></div>' +
+      '<div id="sciview"><div class="wrap"><div id="sciHead"></div><div id="sciCards"><p class="sa-wait">Loading&hellip;</p></div></div></div>' +
       '<div id="rawview"><div class="wrap"><div id="srcWrap"></div><div class="card"><h2>Records on the map</h2><p class="sub" id="rawSub"></p><div class="rawctrls"><input id="rawq" type="search" placeholder="Search product, work, operator, county&hellip;" aria-label="Search records"><select id="rawsrc" aria-label="Source"><option value="">All sources</option></select><button type="button" id="rawcsv">Download CSV</button></div>' +
       '<div id="rawcount" class="note" aria-live="polite"></div><div class="sa-scroll"><table class="rawtbl"><thead><tr id="rawhead"></tr></thead><tbody id="rawbody"></tbody></table></div><button type="button" id="rawmore" class="sa-more" hidden>Show more</button></div><div id="feeKeep"></div><section id="recent-additions" class="recent-additions" aria-labelledby="recent-additions-title" hidden></section><div id="rrWrap"></div></div></div>' +
       '<div id="ledgerview"><div class="wrap" id="ledgerWrap"><p class="sa-wait">Loading ledger&hellip;</p></div></div>';
@@ -300,7 +314,7 @@
 
     if (keep.panel) {
       var act = keep.panel.querySelector('.actions'); if (act) act.remove();
-      var card = doc.createElement('div'); card.className = 'card'; card.innerHTML = '<h2>' + name + ' at a glance</h2><p class="sub">State totals, with the U.S. Geological Survey&rsquo;s estimates of farm use. The estimates are not spray records, so they are never drawn as dots.</p>';
+      var card = doc.createElement('div'); card.className = 'card'; card.innerHTML = '<h2>' + name + ' at a glance</h2><p class="sub">State totals, with the U.S. Geological Survey&rsquo;s estimates of farm use. The estimates are not spray records, so they are never drawn as dots. These figures were worked out separately from the map, so they can count things that it leaves out, such as fertilizer and records with no location.</p>';
       if (keep.figure) card.appendChild(keep.figure);
       card.appendChild(keep.panel); $('dataKeep').appendChild(card);
     }
@@ -336,7 +350,7 @@
       if (k === tab) $(BTN[k]).setAttribute('aria-current', 'page'); else $(BTN[k]).removeAttribute('aria-current');
     });
     var v = $(views[tab]); if (v) v.scrollTop = 0;
-    if (tab === 'map' && map) root.setTimeout(function () { map.invalidateSize(true); }, 60);
+    if (tab === 'map' && map) root.setTimeout(function () { if (fitLater) { fitScope(); redraw(); } else map.invalidateSize(true); }, 30);
     if (tab === 'ledger') ledgerCode.then(function () { root.loadLedger(); });
     if (tab === 'raw') loadRequests();
     if (tab === 'sci') loadScience();
@@ -361,8 +375,11 @@
     if (map) { map.closePopup(); all = scopedCells(D, SCOPE); if (fit) fitScope(); redraw(); }
     mapStat(); render();
   }
+  var fitLater = false;   /* a hidden map has no size, so fit it when it is first shown */
   function fitScope() {
     var b = null;
+    if (!$('map').offsetWidth) { fitLater = true; return; }
+    fitLater = false; map.invalidateSize(false);
     if (SCOPE.county != null) { var c = D.counties[SCOPE.county].b; b = [[c[1], c[0]], [c[3], c[2]]]; }
     else if (STATE.box) b = STATE.box;
     if (b) map.fitBounds(b, { padding: [12, 12], animate: false });
@@ -517,6 +534,7 @@
     if (q('region') === 'coast-range' && CODE === 'OR' && !ll) map.setView([44.35, -123.65], 8, { animate: false });
     else if (ll && Math.abs(+ll[1]) <= 90 && Math.abs(+ll[2]) <= 180) map.setView([+ll[1], +ll[2]], z >= 3 && z <= 19 ? z : 11, { animate: false });
     else fitScope();
+    if (!map._loaded) map.setView([D.la[0] || 39, D.lo[0] || -96], 6, { animate: false });
     map._saZ = map.getZoom();
     redraw();
     root.addEventListener('resize', function () { map.invalidateSize(true); });
@@ -584,6 +602,7 @@
         at += j.rows.length;
         var b = box.querySelector('button'); if (b) b.remove();
         if (at < j.total && j.rows.length) { b = doc.createElement('button'); b.type = 'button'; b.className = 'sa-more'; b.textContent = 'Show more (' + fmt(j.total - at) + ' left)'; b.onclick = function () { b.disabled = true; page(); }; box.appendChild(b); }
+        var sc = pop._contentNode, y = sc ? sc.scrollTop : 0; pop.update(); if (sc) sc.scrollTop = y;
       }).catch(function () { box.innerHTML = '<span class="sa-dim">The records could not be loaded. Close this and tap the dot again.</span>'; });
     }
     page();
@@ -605,7 +624,7 @@
   function dataHtml() {
     var T = totals(D, SCOPE), w = esc(where()), h = [], src = D.doc.sources;
     h.push('<div class="card"><h2>' + w + ': what the records show</h2><p class="sub">Use the selector above to pick a county, a year or a type.</p><div class="datedbanner"><b>Public records with a location.</b> ' + fmt(T.n) + ' records' + (T.y0 ? ' (' + span(T.y0, T.y1) + ')' : '') + '. These are only the records agencies have published or sent us, so a county with few records may simply not have answered yet.</div></div>');
-    h.push('<div class="kpis"><div class="kpi"><div class="n">' + fmt(T.n) + '</div><div class="l">Records on the map</div></div><div class="kpi"><div class="n">' + fmt(T.kind.t || 0) + '</div><div class="l">Of those, reported treatments</div></div><div class="kpi"><div class="n">' + fmt(T.acres) + '</div><div class="l">Acres reported treated, where given</div></div><div class="kpi"><div class="n">' + (span(T.y0, T.y1) || '\u2014') + '</div><div class="l">Years covered</div></div></div>');
+    h.push('<div class="kpis"><div class="kpi"><div class="n">' + fmt(T.n) + '</div><div class="l">Records on the map</div></div><div class="kpi"><div class="n">' + fmt(T.kind.t || 0) + '</div><div class="l">Of those, reported treatments</div></div><div class="kpi"><div class="n">' + fmt(T.acres) + '</div><div class="l">Acres reported treated. Land treated twice counts twice</div></div><div class="kpi"><div class="n">' + (span(T.y0, T.y1) || '\u2014') + '</div><div class="l">Years covered</div></div></div>');
     if (!T.n) return h.join('') + '<div class="card" style="margin-top:16px"><h2>No records here yet</h2><p>No record on the map matches this choice.</p></div>';
     h.push('<div style="height:16px"></div>');
     var ys = Object.keys(T.year).sort(), showY = ys.length > 16 ? ys.slice(-16) : ys, early = ys.length > 16 ? ys.slice(0, -16).reduce(function (a, y) { return a + T.year[y]; }, 0) : 0;
@@ -615,9 +634,9 @@
     h.push('<div class="card"><h2>By pesticide class</h2>' + bars(CLASS_ORDER.filter(function (k) { return T.cls[k]; }).sort(function (a, b) { return T.cls[b] - T.cls[a]; }).map(function (k) { return [clsLabel(k), T.cls[k], '', CLASS_COLORS[k]]; })) + '<p class="note">Class comes from the product where it is named, and otherwise from the kind of program.</p></div>');
     h.push('<div class="card"><h2>By data source</h2>' + bars(topList(T.src, src.map(function (s) { return esc(s.label); }), 20).map(function (x) { return [x[0], x[1], '', '#4393c3']; })) + '</div>');
     h.push('<div class="card"><h2>How it was applied</h2>' + bars(Object.keys(T.method).sort(function (a, b) { return T.method[b] - T.method[a]; }).map(function (k) { return [METHOD_LABEL[k], T.method[k], '', '#6b8276']; })) + '</div>');
-    var p = topList(T.prod, D.doc.products), o = topList(T.op, D.doc.operators);
+    var p = topList(T.prod, D.doc.products), priv = 0, o = topList(T.op, D.doc.operators, 60).filter(function (x) { if (/^Private individual/.test(x[0])) priv += x[1]; return !UNNAMED.test(x[0]); }).slice(0, 15);
     h.push('<div class="card"><h2>Top products</h2>' + (p.length ? table('Product, as written in the record', p) : '<p>None of these records names a product.</p>') + (T.noProduct && p.length ? '<p class="note">' + fmt(T.noProduct) + ' of ' + fmt(T.n) + ' records do not name the product.</p>' : '') + '</div>');
-    if (o.length) h.push('<div class="card"><h2>Who did or filed the work</h2>' + table('Agency or company', o) + '<p class="note">Private people are not named.</p></div>');
+    if (o.length) h.push('<div class="card"><h2>Who did or filed the work</h2>' + table('Agency or company', o) + '<p class="note">' + (priv ? fmt(priv) + ' more were filed by or for private people. ' : '') + 'Private people are not named here.</p></div>');
     if (SCOPE.county == null) h.push('<div class="card"><h2>Top counties</h2>' + table(CODE === 'LA' ? 'Parish' : 'County', topList(T.county, D.counties.map(function (c) { return countyName(c, CODE); }))) + (D.filings ? '<p class="note">One filing can cover many places. State totals count it once; county figures count each place, so they add up to more.</p>' : '') + '</div>');
     h.push(missingHtml(T));
     return h.join('');
@@ -627,14 +646,14 @@
     miss.forEach(function (s) { li.push(fmt(s.rows - s.mapped) + ' from ' + esc(s.label) + ' have no location' + (s.kind === 'summary' ? ' because they are yearly totals' : '') + '.'); });
     if (D.outside) li.push(fmt(D.outsideRows) + ' records sit outside the state line or in the next state, so they are not drawn here.');
     if (T.noProduct && T.noProduct === T.n) li.push('No record names the product used.');
-    li.push('Pounds of active ingredient are not in these records, so this page counts records and acres. California is the only state here with pounds for every application.');
-    return '<div class="card"><h2>What is missing</h2><ul class="sa-plain">' + li.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul><p class="note">Most states do not make agencies or farms publish each application. The list of what we have asked for is under Source Data.</p></div>';
+    li.push('Pounds of active ingredient are not part of this page yet, so it counts records and acres.');
+    return '<div class="card"><h2>What is missing</h2><ul class="sa-plain">' + li.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul><p class="note">What we have asked agencies for is listed under Source Data.</p></div>';
   }
 
   /* ---------- Herbicides & Science ---------- */
   function renderSciScope() {
     var T = totals(D, SCOPE), tc = topKey(T.cls), p = topList(T.prod, D.doc.products, 3).map(function (x) { return '<b>' + esc(x[0]) + '</b>'; });
-    $('sciScope').innerHTML = '<h2>What this means for ' + esc(where()) + '</h2><p><b>' + fmt(T.n) + '</b> records on the map' + (T.y0 ? ' (' + span(T.y0, T.y1) + ')' : '') + (tc ? '. Most common class: <b>' + clsLabel(tc) + '</b>, ' + Math.round(100 * T.cls[tc] / T.n) + '% of them' : '') + (p.length ? '. Products named most: ' + p.join(', ') : '. The records do not name the products') + '.</p><p class="sub">The figures above follow the selector. The cards below are the same ones as on the California page. The chemistry applies anywhere, but the amounts and water tests in them are from Plumas County, California.</p>';
+    $('sciHead').innerHTML = '<div class="card" style="border-left:4px solid #2E5E3A"><h2>What this means for ' + esc(where()) + '</h2><p><b>' + fmt(T.n) + '</b> records on the map' + (T.y0 ? ' (' + span(T.y0, T.y1) + ')' : '') + (tc ? '. Most common class: <b>' + clsLabel(tc) + '</b>, ' + Math.round(100 * T.cls[tc] / T.n) + '% of them' : '') + (p.length ? '. Products named most: ' + p.join(', ') : '. The records do not name the products') + '.</p><p class="sub">The figures above follow the selector.</p></div><div class="datedbanner"><b>The cards below come from the California page.</b> The chemistry applies anywhere. Where they say "here", and for every amount and water test, they mean Plumas County, California.';
   }
   function loadScience() {
     if (sciLoaded) return; sciLoaded = true;
