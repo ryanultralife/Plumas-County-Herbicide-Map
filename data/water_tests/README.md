@@ -1,13 +1,15 @@
 # Water test results, not spraying
 
 Public map extract of pesticide sample results. These are monitoring results, not
-applications. They are not added to spray totals, record counts, or
-`data/ingest_log.json`.
+applications. They are not added to spray totals or record counts. The California
+extract is not written to `data/ingest_log.json`. Out-of-state water-test loads
+may be logged as `water_tests` and do not count as applications.
 
 The extract is built from the same files and parsing as
 `data/water-monitoring/load_water_monitoring.py` and from
-`data/water-monitoring/followup_monitoring_results.csv.gz` and
-`data/water-monitoring/ca_coast_monitoring_results.csv.gz`.
+`data/water-monitoring/followup_monitoring_results.csv.gz`,
+`data/water-monitoring/ca_coast_monitoring_results.csv.gz` and
+`data/water-monitoring/indiana_monitoring_results.csv.gz`.
 
 Regenerate:
 
@@ -27,4 +29,5 @@ spray map, with one line naming the area and years covered.
 indexes into `metadata.result_tables` to keep the file small; `js/water-tests.js`
 restores them on load. Drinking-water system results for the Bay Area and Southern
 California carry a seventh value: how many results that one result stands for.
-The California coverage and source notes are in `states.json`.
+The California and Indiana coverage and source notes are in `states.json`.
+`in.geojson` shows one result per chemical per sample, preferring ng/L over ug/L unless the ng/L result is held, or is unquantified while ug/L detected the chemical.

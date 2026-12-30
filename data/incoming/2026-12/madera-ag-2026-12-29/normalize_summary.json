@@ -2,11 +2,11 @@
   "inserted": {
     "source": "cpra-madera-ag",
     "rows": 100431,
-    "lbs_ai": 6615683.15,
+    "lbs_ai": 6574599.22,
     "mapped": 92274,
     "unmapped": 8157,
     "adjuvant_no_amount": 25306,
-    "ingredient_without_amount": 8,
+    "ingredient_without_amount": 10,
     "rate_basis": {
       "county_export_ai": 1375,
       "dpr2025": 99056
@@ -108,11 +108,11 @@
     },
     "madera-pur-2026": {
       "rows": 92274,
-      "lbs_ai": 6392409.96,
+      "lbs_ai": 6351326.04,
       "mapped": 92274,
       "unmapped": 0,
       "adjuvant_no_amount": 25112,
-      "ingredient_without_amount": 8,
+      "ingredient_without_amount": 10,
       "rate_basis": {
         "county_export_ai": 1346,
         "dpr2025": 90928

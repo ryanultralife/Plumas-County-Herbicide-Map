@@ -31,15 +31,15 @@ class PublicExtractTests(unittest.TestCase):
         cls.replicates = extract.usgs_replicate_lines(HERE / "iowa_usgs_field_replicate_lines.json")
 
     def test_loader_row_count_and_classification_match_readme(self):
-        self.assertEqual(len(self.rows), 50988 + 149345 + 61898)
+        self.assertEqual(len(self.rows), 50988 + 149345 + 61898 + 27480)
         counts = {"sample": 0, "qc": 0, "surrogate": 0, "non_pesticide": 0}
         for row in self.rows:
             counts[extract.classify(row, self.replicates)] += 1
-        self.assertEqual(counts["sample"], 45113 + 149345 + 61898)
+        self.assertEqual(counts["sample"], 45113 + 149345 + 61898 + 27480)
         self.assertEqual(counts["qc"], 3771)
         self.assertEqual(counts["surrogate"], 1590)
         self.assertEqual(counts["non_pesticide"], 514)
-        self.assertEqual(self.summary["classification"]["pesticide_sample_results"], 45113 + 149345 + 61898)
+        self.assertEqual(self.summary["classification"]["pesticide_sample_results"], 45113 + 149345 + 61898 + 27480)
 
     def test_shown_counts_match_summary_and_exclude_qc(self):
         for state, data in self.files.items():
@@ -119,8 +119,14 @@ class PublicExtractTests(unittest.TestCase):
         self.assertIn("public.applications", self.summary["not_written_to"])
         ingest = json.loads((ROOT / "data" / "ingest_log.json").read_text(encoding="utf-8"))
         blob = json.dumps(ingest)
-        self.assertNotIn("water_tests", blob)
         self.assertNotIn("water_monitoring_results", blob)
+        for load in ingest.get("loads", []):
+            if load.get("kind") != "water_tests":
+                continue
+            raw = load.get("state")
+            states = raw if isinstance(raw, list) else ([raw] if raw else ["CA"])
+            self.assertTrue(states, load)
+            self.assertTrue(all(str(s).upper() != "CA" for s in states), load)
 
     def test_non_pesticides_negatives_and_one_site_per_system(self):
         banned = (
@@ -226,7 +232,7 @@ class PublicExtractTests(unittest.TestCase):
         self.assertEqual(left["unknown_medium"], 97)
         self.assertEqual(left["lab_extract_medium"], 14)
         self.assertEqual(left["unit_mixup"], 1 + 5)
-        self.assertEqual(left["implausible_magnitude"], 1)
+        self.assertEqual(left["implausible_magnitude"], 1 + 28)
         media = set()
         for state in ("MN", "TX", "AL", "KS", "TN"):
             for f in self.files[state]["features"]:
@@ -287,6 +293,40 @@ class PublicExtractTests(unittest.TestCase):
         self.assertEqual(self.summary["left_off"]["neighbor_state_agency_on_border"], 11)
         tn = {f["properties"]["station_id"]: f["properties"] for f in self.files["TN"]["features"]}
         self.assertIn("state line with Virginia", tn["TDECWR_WQX-TNW000005596"]["location_note"])
+
+    def test_indiana_set(self):
+        rows = extract.load_followup_rows(extract.INDIANA_PATH)
+        self.assertEqual(len(rows), 27480)
+        self.assertEqual({r["state"] for r in rows}, {"IN"})
+        left = self.summary["left_off"]
+        self.assertEqual(left["suspected_spiked_sample"], 26)
+        self.assertEqual(left["field_blank_contamination"], 19)
+        shown = self.files["IN"]["features"]
+        self.assertEqual(len(shown), 38)
+        self.assertEqual(left["indiana_second_result_same_sample"], 1365)
+        self.assertEqual(sum(f["properties"]["n"] for f in shown), 27480 - 73 - 1365)
+        sites = {f["properties"]["station_id"]: f["properties"] for f in shown}
+        self.assertIn("state line with Illinois", sites["INSTOR_WQX-15201"]["location_note"])
+        self.assertIn("state line with Ohio", sites["INSTOR_WQX-9941"]["location_note"])
+        self.assertIn("below the quantification limit", self.files["IN"]["metadata"]["coverage"])
+        zionsville = [r for r in sites["INSTOR_WQX-2376"]["results"] if r[0] == "2026-04-14" and r[1] == "Atrazine"]
+        self.assertEqual([(r[2], r[3], r[4]) for r in zionsville], [("detect", "44", "ng/L")])
+        fallback = [r for r in sites["INSTOR_WQX-15201"]["results"] if r[0] == "2024-11-21" and r[1] == "Atrazine"]
+        self.assertEqual([(r[3], r[4]) for r in fallback], [("0.54", "ug/L")])
+        detected = [r for r in sites["INSTOR_WQX-1987"]["results"] if r[0] == "2024-05-02" and r[1] == "Atrazine"]
+        self.assertEqual([(r[2], r[3], r[4]) for r in detected], [("detect", "1.2", "ug/L")])
+        for p in sites.values():
+            self.assertEqual(p["agency"], "Indiana Department of Environmental Management")
+            seen = [(r[0], r[1]) for r in p["results"]]
+            self.assertEqual(len(seen), len(set(seen)))
+            for r in p["results"]:
+                self.assertIn(r[2], ("detect", "estimated", "non_detect"))
+                self.assertIn(r[4], ("ug/L", "ng/L"))
+                self.assertGreaterEqual(r[0], "2024-01-01")
+                if r[3] is not None:
+                    self.assertGreater(float(r[3]), 0)
+                    if r[4] == "ng/L":
+                        self.assertLess(float(r[3]), 5000)
 
 
 if __name__ == "__main__":
