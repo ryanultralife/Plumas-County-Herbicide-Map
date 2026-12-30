@@ -1,17 +1,25 @@
-STATUS: DRAFT - thank-you text only; no Gmail draft yet (this run reached its Gmail call limit before creating it); not sent
+STATUS: DRAFT - unsent Gmail draft (draft ID r3695655166146002219); not sent
 TO: Irvine Ranch Water District, District Secretary (Public Records)
 CHANNEL: Email, reply in the existing request thread (reply to the district's December 29, 2026 release message, not a new thread)
 TRACKER ROW: ca-irvine-ranch-water-district-herbicide
 PREPARED: 2026-12-30
 PUBLIC REPO: agencies are named at office level; individual staff names and personal contact details are not used.
 THANK-YOU CHECK: Sent folder and tracker checked 2026-12-30; no message to the district since the December 20, 2026 request, so no thank-you has been sent for this release.
-NOTE: The open daily data pull request lists three questions for the district about this release (the missing 2022 report and two total checks). They are not in this thank-you; send them separately or add them before sending.
-LABEL: No Gmail draft yet. When it is created, update it in place with this clean text, apply the Records Requests label and check the raw source for a google.com/url redirect.
+NOTE: This thank-you includes the three questions for the district from pull request #471 (the missing 2022 report and two total checks).
+LABEL: Records Requests label applied and verified. Draft ID r3695655166146002219. Updated in place with the same clean text after creation. Raw source checked: no google.com/url redirect.
 
 --- body ---
 
 Thank you for the records released on December 29, 2026 in response to our California Public Records Act request: the 2019 Integrated Pest Management Plan and the IPM annual reports for 2019, 2020, 2021, 2023 and 2024. We appreciate the time your office took to gather them. They are being prepared for spraymapca.org, our public, noncommercial map of reported pesticide and herbicide applications.
 
 If any further files from this request are still to come, we would be glad to receive them the same way.
+
+We also have a few questions about these records:
+
+1. We did not see the 2022 Integrated Pest Management annual report among the files. Could you please send a copy if it is available?
+
+2. In Table 3 of the 2023 report, the printed total is 6.484375 gallons, but the individual basin rows add up to 6.35938 gallons. Could you please let us know which amount is correct?
+
+3. Table 2 of the 2021 report lists 3 gallons for "Other IRWD facilities". Could you please tell us which product was used and at which facilities?
 
 SprayMap California
