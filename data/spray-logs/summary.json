@@ -7,7 +7,7 @@
       "agency": "Metrolink",
       "place": "Southern California rail lines",
       "released": "2026-12-29",
-      "source_note": "Metrolink public-records release of December 29, 2026.",
+      "source_note": "Metrolink public-records release of December 29, 2026. This release is partial.",
       "line_label": "Line",
       "totals": {
         "entries": 517,
@@ -79,7 +79,7 @@
           "last": "2026-03-30",
           "id": "2026-pre",
           "label": "March 2026 pre-emergent",
-          "note": "Product amounts for this campaign are counted in the site spray totals. The gallons and acres here are the spray-log figures and are not added again."
+          "note": "A separate contractor record for this campaign gives product amounts, which are kept in SprayMap's records. The gallons and acres here are not added to them."
         },
         {
           "entries": 102,

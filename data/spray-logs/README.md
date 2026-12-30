@@ -14,7 +14,7 @@ Required input columns, after mapping:
 |---|---|
 | `date` | Day of the log entry, `YYYY-MM-DD` |
 | `line` | Subdivision or other location group named in the source |
-| `acres` | Acres on that entry |
+| `acres` | Acres on that entry. Totals add every entry, so ground treated more than once is counted each time. |
 | `mix_gallons` | Gallons of diluted spray mix on that entry |
 
 Optional: `campaign`, a short id such as `2026-pre`. If it is missing, the generator groups the source as one campaign.

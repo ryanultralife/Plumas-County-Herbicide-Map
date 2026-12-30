@@ -5,12 +5,18 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "spray-logs"
 README = ROOT / "data" / "incoming" / "2026-12" / "metrolink-2026-12-29" / "README.md"
 SUMMARY = ROOT / "data" / "incoming" / "2026-12" / "metrolink-2026-12-29" / "normalize_summary.json"
+METROLINK_ID = "metrolink-row-2022-2026"
+MARCH_NOTE = (
+    "A separate contractor record for this campaign gives product amounts, "
+    "which are kept in SprayMap's records. The gallons and acres here are not added to them."
+)
 
 
 def parse_readme_campaigns(text):
@@ -40,17 +46,77 @@ def parse_readme_campaigns(text):
     return rows
 
 
+def source_by_id(items, source_id):
+    for item in items:
+        if item.get("id") == source_id:
+            return item
+    raise AssertionError(f"missing source {source_id}")
+
+
+def test_second_source():
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        data = root / "data" / "spray-logs"
+        data.mkdir(parents=True)
+        (root / "logs.csv").write_text(
+            "day,road,acres,gallons\n"
+            "2024-05-01,North,10,400\n"
+            "2024-05-02,South,2.5,100\n"
+            "2024-05-02,North,10,400\n",
+            encoding="utf-8",
+        )
+        (data / "sources.json").write_text(json.dumps({
+            "about": "temporary second source",
+            "sources": [{
+                "id": "county-roads-2024",
+                "title": "County roadside spray logs, 2024",
+                "agency": "Example County",
+                "source_note": "Example county spray logs.",
+                "input": "logs.csv",
+                "line_label": "Road",
+                "columns": {
+                    "date": "day",
+                    "line": "road",
+                    "acres": "acres",
+                    "mix_gallons": "gallons",
+                },
+            }],
+        }), encoding="utf-8")
+        subprocess.check_call(
+            [sys.executable, str(ROOT / "build" / "gen_spray_logs.py"), "--root", str(root)],
+            cwd=ROOT,
+        )
+        summary = json.loads((data / "summary.json").read_text(encoding="utf-8"))
+        source = source_by_id(summary["sources"], "county-roads-2024")
+        assert source["line_label"] == "Road"
+        assert source["totals"]["entries"] == 3
+        assert source["totals"]["acres"] == 22.5
+        assert source["totals"]["mix_gallons"] == 900
+        assert len(source["campaigns"]) == 1
+        assert source["campaigns"][0]["id"] == "county-roads-2024"
+        assert {row["line"] for row in source["lines"]} == {"North", "South"}
+        page = (root / "spray-logs" / "index.html").read_text(encoding="utf-8")
+        assert "By road" in page
+        assert "By line" not in page
+        with (data / "entries.csv").open(encoding="utf-8", newline="") as f:
+            entries = list(csv.DictReader(f))
+        assert len(entries) == 3
+        assert all(row["source_id"] == "county-roads-2024" for row in entries)
+        assert all(row["campaign_id"] == "county-roads-2024" for row in entries)
+
+
 def main():
     subprocess.check_call([sys.executable, str(ROOT / "build" / "gen_spray_logs.py")], cwd=ROOT)
     subprocess.check_call([sys.executable, str(ROOT / "build" / "gen_search_files.py")], cwd=ROOT)
     catalog = json.loads((DATA / "sources.json").read_text(encoding="utf-8"))
     summary = json.loads((DATA / "summary.json").read_text(encoding="utf-8"))
-    source = summary["sources"][0]
+    source = source_by_id(summary["sources"], METROLINK_ID)
+    catalog_source = source_by_id(catalog["sources"], METROLINK_ID)
     totals = source["totals"]
     readme_rows = parse_readme_campaigns(README.read_text(encoding="utf-8"))
     norm = json.loads(SUMMARY.read_text(encoding="utf-8"))["spray_logs"]
 
-    assert catalog["sources"][0]["id"] == "metrolink-row-2022-2026"
+    assert catalog_source["id"] == METROLINK_ID
     assert totals["entries"] == 517, totals
     assert totals["mix_gallons"] == 551815, totals
     assert round(sum(r["entries"] for r in readme_rows), 2) == 517
@@ -88,7 +154,7 @@ def main():
     assert line_acres == totals["acres"]
 
     with (DATA / "entries.csv").open(encoding="utf-8", newline="") as f:
-        entries = list(csv.DictReader(f))
+        entries = [row for row in csv.DictReader(f) if row["source_id"] == METROLINK_ID]
     assert len(entries) == 517
     assert list(entries[0]) == ["source_id", "campaign_id", "campaign", "date", "line", "acres", "mix_gallons"]
     assert "start_mp" not in entries[0] and "end_mp" not in entries[0]
@@ -102,10 +168,16 @@ def main():
     assert "517" in page
     assert "diluted spray" in page
     assert "not part of the spray totals" in page
+    assert "Acre totals add up every entry, so ground treated more than once is counted each time." in page
     assert "March 2026 pre-emergent" in page
-    assert "Product amounts for this campaign are counted in the site spray totals" in page
-    assert "start_mp" not in page and "milepost" in page.lower()
+    assert MARCH_NOTE in page
+    assert "This release is partial." in page
+    assert page.count("December 29, 2026") == 1
+    assert "Mileposts are not mapped" not in page
+    assert "counted in the site spray totals" not in page
+    assert "start_mp" not in page
     assert not re.search(r"\bMP\s*\d", page)
+    test_second_source()
     print("spray log totals match the README")
 
 

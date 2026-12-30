@@ -10,10 +10,10 @@ spray-logs/index.html. These figures stay out of application and spray totals.
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import html
 import json
-from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -21,6 +21,10 @@ DATA = ROOT / "data" / "spray-logs"
 PAGE = ROOT / "spray-logs" / "index.html"
 SITE = "https://www.spraymapca.org"
 REQUIRED = ("date", "line", "acres", "mix_gallons")
+
+
+def esc(value):
+    return html.escape(str(value), quote=False)
 
 
 def read_json(path):
@@ -66,8 +70,8 @@ def campaign_meta(source, campaign_id):
     return label, meta.get("note") or ""
 
 
-def load_source(source):
-    path = ROOT / source["input"]
+def load_source(source, root=ROOT):
+    path = root / source["input"]
     columns = source["columns"]
     for field in REQUIRED:
         if field not in columns:
@@ -144,8 +148,8 @@ def summarize(source, rows):
     }
 
 
-def write_entries(rows):
-    path = DATA / "entries.csv"
+def write_entries(rows, data=DATA):
+    path = data / "entries.csv"
     fields = ["source_id", "campaign_id", "campaign", "date", "line", "acres", "mix_gallons"]
     with path.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
@@ -156,20 +160,20 @@ def write_entries(rows):
 
 
 def table(headers, body_rows, total_row):
-    head = "".join(f"<th scope=\"col\">{html.escape(h)}</th>" for h in headers)
+    head = "".join(f"<th scope=\"col\">{esc(h)}</th>" for h in headers)
     body = []
     for cells, note in body_rows:
         tds = "".join(
-            f"<th scope=\"row\">{html.escape(cells[0])}</th>" if i == 0 else f"<td>{html.escape(c)}</td>"
+            f"<th scope=\"row\">{esc(cells[0])}</th>" if i == 0 else f"<td>{esc(c)}</td>"
             for i, c in enumerate(cells)
         )
         body.append(f"<tr>{tds}</tr>")
         if note:
             body.append(
-                f"<tr class=\"note-row\"><td colspan=\"{len(headers)}\">{html.escape(note)}</td></tr>"
+                f"<tr class=\"note-row\"><td colspan=\"{len(headers)}\">{esc(note)}</td></tr>"
             )
     tot = "".join(
-        f"<th scope=\"row\">{html.escape(total_row[0])}</th>" if i == 0 else f"<td>{html.escape(c)}</td>"
+        f"<th scope=\"row\">{esc(total_row[0])}</th>" if i == 0 else f"<td>{esc(c)}</td>"
         for i, c in enumerate(total_row)
     )
     return (
@@ -230,15 +234,14 @@ def source_html(summary):
             fmt_num(totals["mix_gallons"]),
         ],
     )
-    released = f" Released {fmt_day(summary['released'])}." if summary.get("released") else ""
-    place = f" {html.escape(summary['place'])}." if summary.get("place") else ""
-    return f"""<section class="card" id="{html.escape(summary['id'])}">
-<h2>{html.escape(summary['title'])}</h2>
-<p class="sub">{html.escape(summary['agency'])}.{place}{html.escape(released)}</p>
-<p>{html.escape(summary['source_note'])} {fmt_num(totals['entries'])} log entries, {fmt_num(totals['acres'])} acres, and {fmt_num(totals['mix_gallons'])} gallons of spray mix.</p>
+    place = f" {esc(summary['place'])}." if summary.get("place") else ""
+    return f"""<section class="card" id="{esc(summary['id'])}">
+<h2>{esc(summary['title'])}</h2>
+<p class="sub">{esc(summary['agency'])}.{place}</p>
+<p>{esc(summary['source_note'])} {fmt_num(totals['entries'])} log entries, {fmt_num(totals['acres'])} acres, and {fmt_num(totals['mix_gallons'])} gallons of spray mix.</p>
 <h3>By campaign</h3>
 {campaign_table}
-<h3>By {html.escape(line_label.lower())}</h3>
+<h3>By {esc(line_label.lower())}</h3>
 {line_table}
 </section>"""
 
@@ -256,15 +259,15 @@ def page_html(summaries):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Spray logs with acres and gallons of mix | SprayMap</title>
-<meta name="description" content="{html.escape(desc)}">
+<meta name="description" content="{esc(desc)}">
 <meta property="og:title" content="Spray logs with acres and gallons of mix | SprayMap">
-<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}/spray-logs/">
 <meta property="og:image" content="{SITE}/og.png?v=20m">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Spray logs with acres and gallons of mix | SprayMap">
-<meta name="twitter:description" content="{html.escape(desc)}">
+<meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{SITE}/og.png?v=20m">
 <meta property="og:site_name" content="SprayMap California">
 <link rel="canonical" href="{SITE}/spray-logs/">
@@ -318,9 +321,9 @@ footer{{margin-top:8px;font-size:13px;color:#667;line-height:1.5}}
 <main class="wrap">
 <h1>Spray logs with acres and gallons of mix</h1>
 <p class="lead">These records list acres treated and gallons of spray mix. They do not list product amounts.</p>
-<p class="banner"><b>Gallons of mix are diluted spray</b>, not product amounts and not active-ingredient amounts. These logs are not part of the spray totals on the map or in Data &amp; Trends.</p>
+<p class="banner"><b>Gallons of mix are diluted spray</b>, not product amounts and not active-ingredient amounts. These logs are not part of the spray totals on the map or in Data &amp; Trends. Acre totals add up every entry, so ground treated more than once is counted each time.</p>
 {sources}
-<p class="note">Download the log entries as <a href="/data/spray-logs/entries.csv">entries.csv</a>. Line names are the location groups written in the source. Mileposts are not mapped.</p>
+<p class="note">Download the log entries as <a href="/data/spray-logs/entries.csv">entries.csv</a>. Line names are the location groups written in the source.</p>
 <footer>
 <p><a href="/">Back to the map</a> · <a href="/?tab=raw">Source data and records requests</a> · <a href="/license/">License</a></p>
 </footer>
@@ -330,28 +333,44 @@ footer{{margin-top:8px;font-size:13px;color:#667;line-height:1.5}}
 """
 
 
-def main():
-    catalog = read_json(DATA / "sources.json")
+def generate(root=ROOT, data=None, page=None):
+    data = Path(data) if data else root / "data" / "spray-logs"
+    page = Path(page) if page else root / "spray-logs" / "index.html"
+    catalog = read_json(data / "sources.json")
     all_rows = []
     summaries = []
     for source in catalog["sources"]:
-        rows = load_source(source)
+        rows = load_source(source, root=root)
         all_rows.extend(rows)
         summaries.append(summarize(source, rows))
-    write_entries(all_rows)
+    write_entries(all_rows, data=data)
     summary = {
         "about": catalog["about"],
         "sources": summaries,
     }
-    (DATA / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
-    PAGE.parent.mkdir(parents=True, exist_ok=True)
-    PAGE.write_text(page_html(summaries), encoding="utf-8")
-    totals = summaries[0]["totals"] if len(summaries) == 1 else None
-    if totals:
+    (data / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    page.parent.mkdir(parents=True, exist_ok=True)
+    page.write_text(page_html(summaries), encoding="utf-8")
+    return summaries, all_rows
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Build the public spray-log table.")
+    parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--data-dir", type=Path)
+    parser.add_argument("--page", type=Path)
+    args = parser.parse_args(argv)
+    summaries, all_rows = generate(root=args.root, data=args.data_dir, page=args.page)
+    if len(summaries) == 1:
+        totals = summaries[0]["totals"]
         print(f"{summaries[0]['id']}: {totals['entries']} entries, {totals['acres']} acres, {totals['mix_gallons']} gallons of mix")
     else:
         print(f"{len(summaries)} sources, {len(all_rows)} entries")
-    print(f"wrote {PAGE.relative_to(ROOT)}")
+    page = args.page or (args.root / "spray-logs" / "index.html")
+    try:
+        print(f"wrote {page.relative_to(args.root)}")
+    except ValueError:
+        print(f"wrote {page}")
 
 
 if __name__ == "__main__":
