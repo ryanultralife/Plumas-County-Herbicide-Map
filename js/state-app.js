@@ -756,7 +756,7 @@
     rest = rest.length > 1 ? rest.slice(0, -1).join(', ') + ' and ' + rest[rest.length - 1] : rest[0];
     if (t < T.n) bits.push(t ? fmt(t) + ' of the ' + fmt(T.n) + ' records are reported treatments. The rest are ' + rest + '.' : 'None of these records confirms a treatment. They are ' + rest + '.');
     var top = topKey(T.county), sum = 0; Object.keys(T.county).forEach(function (k) { sum += T.county[k]; });
-    if (T.n >= 200 && D.counties.length > 4 && T.county[top] / sum >= 0.6) bits.push(Math.floor(100 * T.county[top] / sum) + '% of them are in ' + countyName(D.counties[top], CODE) + ', so the rest of the state is still thin.');
+    if (T.n >= 200 && D.counties.length > 4 && T.county[top] / sum >= 0.6) bits.push(Math.floor(100 * T.county[top] / sum) + '% of the records are in ' + countyName(D.counties[top], CODE) + ', so the rest of the state is still thin.');
     if (few) bits.push('Records here are still thin: ' + fmt(T.n) + ' with a location so far. We are asking more agencies.');
     if (bits.length) $('saLead').insertAdjacentHTML('beforeend', ' <b>' + esc(bits.join(' ')) + '</b>');
     requestRows().then(function (j) { $('hmReq').textContent = fmt(j.rows.filter(function (r) { return r.sent; }).length); }).catch(function () { $('hmReq').textContent = '\u2014'; });
