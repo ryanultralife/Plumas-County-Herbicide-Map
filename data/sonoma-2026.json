@@ -487,7 +487,7 @@
   "method": {
     "rows": "Each row is one product line on a permit use report.",
     "ingredients": "Each row names the heaviest active ingredient for its registration.",
-    "pounds": "Pounds are the sum of every active ingredient in each product, using the repo rate tables first and, where those have no rate, the median rate seen for the same product and unit in Sonoma CDPR PUR.",
+    "pounds": "Pounds are the sum of every active ingredient in each product, using standard product rates first and, where those have no rate, the median rate state records show for the same product and unit in Sonoma County.",
     "placement": "Every row is placed at the centroid of its reported section. These are section centroids, not field locations.",
     "rounding": "Pounds are rounded to two decimals."
   },

@@ -9,7 +9,7 @@
   var renderGen = 0;
   var REASON_LABEL = {
     adjuvant_no_active_ingredient: 'adjuvant or spreader lines with no active ingredient',
-    inconsistent_observed_rate: 'rows whose reported amount did not match a consistent rate for the same product',
+    inconsistent_observed_rate: 'rows for products whose state records give conflicting pounds for the same unit',
     no_conversion_available: 'rows whose reported amount could not be converted to pounds',
     withheld_implausible_quantity: 'rows whose amount was left out of the pounds because it was far above the county\'s usual rate for the same product and is being checked'
   };
@@ -104,13 +104,13 @@
   function reasonText(byReason) {
     if (!byReason) return '';
     return Object.keys(byReason).map(function (key) {
-      var label = REASON_LABEL[key] || 'rows with no pound amount';
+      var label = REASON_LABEL[key] || 'rows with no pounds shown';
       return fmt(byReason[key]) + ' ' + label;
     }).join('; ');
   }
 
   function monthTable(rows) {
-    return '<table><thead><tr><th>Month</th><th>Reported use rows</th><th>Pounds</th><th>Rows with no amount</th></tr></thead><tbody>' +
+    return '<table><thead><tr><th>Month</th><th>Reported use rows</th><th>Pounds</th><th>Rows with no pounds shown</th></tr></thead><tbody>' +
       (rows || []).map(function (row) {
         return '<tr><td>' + esc(row.label) + '</td><td>' + fmt(row.rows) + '</td><td>' + lbs(row.lbs_ai) +
           '</td><td>' + fmt(row.rows_without_amount) + '</td></tr>';
@@ -156,10 +156,10 @@
     h.push('<div class="kpi"><div class="n">' + fmt(t.rows) + '</div><div class="l">Reported use rows</div></div>');
     h.push('<div class="kpi"><div class="n">' + lbs(t.lbs_ai) + ' lb</div><div class="l">Pounds of active ingredient</div></div>');
     h.push('<div class="kpi"><div class="n">January 1 to December 23, 2026</div><div class="l">Dates covered</div></div>');
-    h.push('<div class="kpi"><div class="n">' + fmt(t.rows_without_amount) + '</div><div class="l">Rows with no amount</div></div>');
+    h.push('<div class="kpi"><div class="n">' + fmt(t.rows_without_amount) + '</div><div class="l">Rows with no pounds shown</div></div>');
     h.push('</div>');
     if (t.rows_without_amount_by_reason) {
-      h.push('<p class="note">' + fmt(t.rows_without_amount) + ' reported use rows have no pound amount: ' +
+      h.push('<p class="note">' + fmt(t.rows_without_amount) + ' reported use rows have no pounds shown: ' +
         esc(reasonText(t.rows_without_amount_by_reason)) + '.</p>');
     }
     h.push('<p class="note">The total includes reports the county has accepted (' + fmt(accepted.rows) +
@@ -184,7 +184,7 @@
     h.push('<p class="note">Each reported use row names the heaviest active ingredient in that product. Pounds add up every active ingredient in the product.</p>');
     h.push('<h3>Top products</h3>');
     h.push(namedTable(d.top_products, 'Product'));
-    h.push('<p class="note">Each row is one product line on a county use report. Pounds add up every active ingredient in each product. Where a report did not give pounds, the amount was converted using the usual rate for that product.</p>');
+    h.push('<p class="note">Each row is one product line on a county use report. Pounds add up every active ingredient in each product, using standard product rates first and, where those have no rate, the median rate state records show for the same product and unit in Sonoma County.</p>');
     h.push('</div>');
 
     h.push('<div class="card" id="sonoma2026MonthlyCard">');
@@ -199,7 +199,7 @@
     h.push('<div class="kpi"><div class="n">' + esc(monthsCovered(monthlyAccepted.months_covered || monthly.months_covered)) + '</div><div class="l">Months covered</div></div>');
     h.push('</div>');
     h.push('<p class="note">' + fmt(monthlyAccepted.rows_without_amount) +
-      ' accepted monthly summary rows have no pound amount.</p>');
+      ' accepted monthly summary rows have no pounds shown.</p>');
     if (monthlyPending.rows) {
       h.push('<p class="note">' + fmt(monthlyPending.rows) +
         ' monthly summary reports have not yet been accepted (' + lbs(monthlyPending.lbs_ai) +

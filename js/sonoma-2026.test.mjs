@@ -36,6 +36,9 @@ test('published JSON keeps the finished figures and names all pesticides', () =>
   assert.equal(data.monthly_summaries.accepted.rows, 11139);
   assert.equal(data.monthly_summaries.accepted.lbs_ai, 90815.58);
   assert.deepEqual(data.monthly_summaries.accepted.months_covered, ['2026-01', '2026-11']);
+  assert.match(data.method.pounds, /standard product rates first/);
+  assert.match(data.method.pounds, /median rate state records show for the same product and unit in Sonoma County/);
+  assert.doesNotMatch(data.method.pounds, /\brepo\b|rate tables|\bPUR\b/i);
 });
 
 test('month rows and pounds add up to the headline', () => {
@@ -61,8 +64,14 @@ test('card shows county reports, dates, incomplete later months, and no crops ta
   assert.match(card, /2,422,743\.20 lb/);
   assert.match(card, /17,644/);
   assert.match(card, /reported use rows/i);
+  assert.match(card, /Rows with no pounds shown/);
+  assert.match(card, /have no pounds shown/);
   assert.match(card, /adjuvant or spreader lines with no active ingredient/);
+  assert.match(card, /7 rows for products whose state records give conflicting pounds for the same unit/);
   assert.match(card, /could not be converted to pounds/);
+  assert.doesNotMatch(card, /Rows with no amount/);
+  assert.doesNotMatch(card, /have no pound amount/);
+  assert.doesNotMatch(card, /reported amount did not match a consistent rate/);
   assert.match(card, /has not yet accepted \(984 rows, 12,737\.67 pounds\)/);
   assert.match(card, /rejected reports with no accepted replacement \(684 rows, 5,667\.97 pounds\)/);
   assert.match(card, /35 reported amounts are left out of the pounds/);
@@ -84,6 +93,7 @@ test('monthly summaries stay in a separate section and use accepted figures', ()
   assert.match(card, /90,815\.58 lb/);
   assert.match(card, /181,329/);
   assert.match(card, /1,031 monthly summary reports have not yet been accepted/);
+  assert.match(card, /443 accepted monthly summary rows have no pounds shown/);
   assert.doesNotMatch(card, /2,513,558/);
 });
 
@@ -100,6 +110,8 @@ test('tidies doubled spaces in product names for display only', () => {
 
 test('card wording stays plain and escapes JSON text', () => {
   const card = Sonoma2026.html(data);
+  assert.match(card, /standard product rates first/);
+  assert.match(card, /median rate state records show for the same product and unit in Sonoma County/);
   assert.doesNotMatch(card, /\brepo\b|rate tables|\bPUR\b|load_accepted|load_not_yet|lbs_ai|rows_without_amount|status code/i);
   const dirty = {
     ...data,
