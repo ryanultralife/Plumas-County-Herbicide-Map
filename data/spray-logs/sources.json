@@ -1,0 +1,45 @@
+{
+  "about": "Spray logs that record acres and gallons of spray mix, with no product amounts. Each source points at a CSV of log entries. Run python3 build/gen_spray_logs.py after adding or changing a source.",
+  "format": {
+    "required_columns": ["date", "line", "acres", "mix_gallons"],
+    "optional_columns": ["campaign"],
+    "line": "Subdivision or other location group named in the source. Do not derive map points from mileposts.",
+    "mix_gallons": "Gallons of diluted spray mix, not product or active-ingredient amounts.",
+    "acres": "Acres recorded on the log entry."
+  },
+  "sources": [
+    {
+      "id": "metrolink-row-2022-2026",
+      "title": "Metrolink right-of-way spray logs, 2022–2026",
+      "agency": "Metrolink",
+      "place": "Southern California rail lines",
+      "released": "2026-12-29",
+      "source_note": "Metrolink public-records release of December 29, 2026.",
+      "input": "data/incoming/2026-12/metrolink-2026-12-29/metrolink-spray-logs-2022-2026.csv",
+      "check_readme": "data/incoming/2026-12/metrolink-2026-12-29/README.md",
+      "check_summary": "data/incoming/2026-12/metrolink-2026-12-29/normalize_summary.json",
+      "line_label": "Line",
+      "columns": {
+        "campaign": "campaign",
+        "date": "date",
+        "line": "subdivision",
+        "acres": "acres",
+        "mix_gallons": "mix_gallons"
+      },
+      "campaigns": {
+        "2022-post": { "label": "2022 post-emergent" },
+        "2023-pre": { "label": "2023 pre-emergent" },
+        "2023-post": { "label": "2023 post-emergent" },
+        "2024-pre": { "label": "2024 pre-emergent" },
+        "2025-pre": { "label": "2025 pre-emergent" },
+        "2025-fall": { "label": "Fall 2025" },
+        "2026-pre": {
+          "label": "March 2026 pre-emergent",
+          "note": "Product amounts for this campaign are counted in the site spray totals. The gallons and acres here are the spray-log figures and are not added again."
+        },
+        "2026-offtrack": { "label": "April 2026 off-track" },
+        "2026-post": { "label": "October 2026 post-emergent" }
+      }
+    }
+  ]
+}

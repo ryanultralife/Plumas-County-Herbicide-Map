@@ -1,0 +1,219 @@
+{
+  "about": "Spray logs that record acres and gallons of spray mix, with no product amounts. Each source points at a CSV of log entries. Run python3 build/gen_spray_logs.py after adding or changing a source.",
+  "sources": [
+    {
+      "id": "metrolink-row-2022-2026",
+      "title": "Metrolink right-of-way spray logs, 2022\u20132026",
+      "agency": "Metrolink",
+      "place": "Southern California rail lines",
+      "released": "2026-12-29",
+      "source_note": "Metrolink public-records release of December 29, 2026.",
+      "line_label": "Line",
+      "totals": {
+        "entries": 517,
+        "acres": 13757.77,
+        "mix_gallons": 551815.0,
+        "first": "2022-10-17",
+        "last": "2026-10-20"
+      },
+      "campaigns": [
+        {
+          "entries": 22,
+          "acres": 820.0,
+          "mix_gallons": 32800.0,
+          "first": "2022-10-17",
+          "last": "2022-12-02",
+          "id": "2022-post",
+          "label": "2022 post-emergent"
+        },
+        {
+          "entries": 70,
+          "acres": 2515.0,
+          "mix_gallons": 100600.0,
+          "first": "2023-03-27",
+          "last": "2023-04-29",
+          "id": "2023-pre",
+          "label": "2023 pre-emergent"
+        },
+        {
+          "entries": 40,
+          "acres": 1320.0,
+          "mix_gallons": 52800.0,
+          "first": "2023-10-02",
+          "last": "2023-10-20",
+          "id": "2023-post",
+          "label": "2023 post-emergent"
+        },
+        {
+          "entries": 60,
+          "acres": 2160.0,
+          "mix_gallons": 86400.0,
+          "first": "2024-03-19",
+          "last": "2024-04-26",
+          "id": "2024-pre",
+          "label": "2024 pre-emergent"
+        },
+        {
+          "entries": 86,
+          "acres": 2605.0,
+          "mix_gallons": 104200.0,
+          "first": "2025-03-18",
+          "last": "2025-05-02",
+          "id": "2025-pre",
+          "label": "2025 pre-emergent"
+        },
+        {
+          "entries": 23,
+          "acres": 690.0,
+          "mix_gallons": 27600.0,
+          "first": "2025-09-29",
+          "last": "2025-10-07",
+          "id": "2025-fall",
+          "label": "Fall 2025"
+        },
+        {
+          "entries": 96,
+          "acres": 2935.0,
+          "mix_gallons": 116200.0,
+          "first": "2026-03-09",
+          "last": "2026-03-30",
+          "id": "2026-pre",
+          "label": "March 2026 pre-emergent",
+          "note": "Product amounts for this campaign are counted in the site spray totals. The gallons and acres here are the spray-log figures and are not added again."
+        },
+        {
+          "entries": 102,
+          "acres": 60.27,
+          "mix_gallons": 5115.0,
+          "first": "2026-04-06",
+          "last": "2026-04-17",
+          "id": "2026-offtrack",
+          "label": "April 2026 off-track"
+        },
+        {
+          "entries": 18,
+          "acres": 652.5,
+          "mix_gallons": 26100.0,
+          "first": "2026-10-13",
+          "last": "2026-10-20",
+          "id": "2026-post",
+          "label": "October 2026 post-emergent"
+        }
+      ],
+      "lines": [
+        {
+          "entries": 2,
+          "acres": 23.75,
+          "mix_gallons": 950.0,
+          "first": "2023-04-13",
+          "last": "2024-03-26",
+          "line": "EMF"
+        },
+        {
+          "entries": 4,
+          "acres": 120.0,
+          "mix_gallons": 4800.0,
+          "first": "2022-12-02",
+          "last": "2025-03-25",
+          "line": "Montalvo"
+        },
+        {
+          "entries": 5,
+          "acres": 170.0,
+          "mix_gallons": 6800.0,
+          "first": "2023-04-17",
+          "last": "2026-03-19",
+          "line": "Olive"
+        },
+        {
+          "entries": 2,
+          "acres": 80.0,
+          "mix_gallons": 3200.0,
+          "first": "2022-11-18",
+          "last": "2023-10-16",
+          "line": "Olive/Orange"
+        },
+        {
+          "entries": 71,
+          "acres": 2515.0,
+          "mix_gallons": 100600.0,
+          "first": "2022-11-18",
+          "last": "2026-03-22",
+          "line": "Orange"
+        },
+        {
+          "entries": 4,
+          "acres": 160.0,
+          "mix_gallons": 6400.0,
+          "first": "2026-03-28",
+          "last": "2026-03-28",
+          "line": "Pasadena"
+        },
+        {
+          "entries": 29,
+          "acres": 937.5,
+          "mix_gallons": 37500.0,
+          "first": "2022-11-17",
+          "last": "2026-03-30",
+          "line": "Perris Valley"
+        },
+        {
+          "entries": 2,
+          "acres": 51.25,
+          "mix_gallons": 2050.0,
+          "first": "2023-04-13",
+          "last": "2023-04-13",
+          "line": "Rialto"
+        },
+        {
+          "entries": 37,
+          "acres": 1017.45,
+          "mix_gallons": 40800.0,
+          "first": "2023-04-18",
+          "last": "2026-10-13",
+          "line": "River"
+        },
+        {
+          "entries": 1,
+          "acres": 5.0,
+          "mix_gallons": 200.0,
+          "first": "2026-03-30",
+          "last": "2026-03-30",
+          "line": "Riverside"
+        },
+        {
+          "entries": 130,
+          "acres": 3289.8,
+          "mix_gallons": 132125.0,
+          "first": "2022-10-17",
+          "last": "2026-10-17",
+          "line": "San Gabriel"
+        },
+        {
+          "entries": 165,
+          "acres": 3817.6,
+          "mix_gallons": 152905.0,
+          "first": "2022-11-14",
+          "last": "2026-10-15",
+          "line": "Valley"
+        },
+        {
+          "entries": 1,
+          "acres": 20.0,
+          "mix_gallons": 800.0,
+          "first": "2023-04-18",
+          "last": "2023-04-18",
+          "line": "Valley/River"
+        },
+        {
+          "entries": 64,
+          "acres": 1550.42,
+          "mix_gallons": 62685.0,
+          "first": "2023-03-31",
+          "last": "2026-10-20",
+          "line": "Ventura"
+        }
+      ]
+    }
+  ]
+}
