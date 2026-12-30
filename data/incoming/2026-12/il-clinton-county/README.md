@@ -1,7 +1,7 @@
 # Clinton County, Illinois: Highway Department spraying logs, 2020-2026
 
 Tracker id `il-clinton-county-herbicide`. Released by Clinton County and retrieved 2026-12-30.
-Prepared for the December 30 daily batch. **Not loaded. No database writes have been made.**
+Loaded in the December 30 daily batch as staging source 202.
 
 The release is a reply letter and two scanned spraying logs from the Clinton County Highway Department:
 
@@ -50,6 +50,6 @@ Five fields on five forms remain unclear because more than one reading is plausi
 | File | What |
 |---|---|
 | `il_clinton_county_highway_spraying_log.csv` | 212 form rows, newest first |
-| `clinton_il_spraying_log_pending_insert.sql` | pending insert into `staging.sources` and `staging.state_records`, guarded against running twice, with a count check. Not run |
+| `clinton_il_spraying_log_pending_insert.sql` | insert into `staging.sources` and `staging.state_records`, guarded against running twice, with a count check. Applied 2026-12-30 |
 
-The Illinois page lists these 212 rows as prepared, not mapped. Each CSV and SQL row records its legibility in raw_props: 138 are clear (high confidence) and 74 are partly clear (medium confidence). The Illinois map image is unchanged, because none of the rows is mapped. The ingest log entry is dated 2026-12-30. Its staging source id is filled in after the load.
+The Illinois page lists these 212 rows as unmapped. Each CSV and SQL row records its legibility in raw_props: 138 are clear (high confidence) and 74 are partly clear (medium confidence). The Illinois map image is unchanged, because none of the rows is mapped. The ingest log entry is dated 2026-12-30. The ingest log entry now records staging source id 202.

@@ -1,7 +1,7 @@
 # Huron County, Michigan: contractor application forms for county buildings and grounds, 2026
 
 Tracker id `mi-huron-county-herbicide`. Released by Huron County and retrieved 2026-12-30.
-Prepared for the December 30 daily batch. **Not loaded. No database writes have been made.**
+Loaded in the December 30 daily batch as staging source 203.
 
 The release is one 4-page scan of contractor application forms from Lee's Premium Greens for County Buildings and Grounds.
 The county said other departments were forwarded their parts, so more records may follow.
@@ -27,6 +27,6 @@ The forms were transcribed by eye. Applicator names and certification numbers ar
 |---|---|
 | `huron-county-mi-2026-applications.csv` | 4 application rows |
 | `normalize_mi_huron_county.py` | writes the CSV, the pending SQL and `normalize_summary.json` from the transcription in the script |
-| `mi_huron_county_pending_insert.sql` | pending insert into `staging.sources` and `staging.state_records`, guarded against running twice, with a count check. Not run |
+| `mi_huron_county_pending_insert.sql` | insert into `staging.sources` and `staging.state_records`, guarded against running twice, with a count check. Applied 2026-12-30 |
 
-The ingest log entry for this source is dated 2026-12-30. Its staging source id is filled in after the load.
+The ingest log entry for this source is dated 2026-12-30. The ingest log entry now records staging source id 203.

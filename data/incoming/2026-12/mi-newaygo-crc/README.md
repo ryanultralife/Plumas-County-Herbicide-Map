@@ -1,7 +1,7 @@
 # Newaygo County Road Commission, Michigan: brush control bid, invoices and contractor records
 
 Tracker id `mi-newaygo-county-road-commission-herbicide`. Released by the Newaygo County Road Commission and retrieved 2026-12-30.
-Prepared for the December 30 daily batch. **Not loaded. No database writes have been made.**
+Loaded in the December 30 daily batch as staging source 204.
 
 ## What was released
 
@@ -70,7 +70,7 @@ The bid form is blank and its estimated quantity is planned work, so it is not a
 | `newaygo-crc-no-spray-days.csv` | 12 days recorded as no spray, no work or travel; not loaded |
 | `newaygo-crc-repeated-day-entries.csv` | the 37 repeated day entries that were dropped |
 | `normalize_mi_newaygo_crc.py` | reads the unzipped workbooks and writes the CSVs, the pending SQL and `normalize_summary.json` |
-| `mi_newaygo_crc_pending_insert.sql` | pending insert into `staging.sources` and `staging.state_records`, guarded against running twice, with a count check. Not run |
+| `mi_newaygo_crc_pending_insert.sql` | insert into `staging.sources` and `staging.state_records`, guarded against running twice, with a count check. Applied 2026-12-30 |
 | `contract-costs.csv` | seven invoice totals |
 
-The ingest log entry for this source is dated 2026-12-30. Its staging source id is filled in after the load.
+The ingest log entry for this source is dated 2026-12-30. The ingest log entry now records staging source id 204.

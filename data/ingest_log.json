@@ -37,7 +37,8 @@
       "rows": 28,
       "unit": "product rows",
       "link": "/states/pennsylvania/",
-      "request_id": "pa-lancaster-county-herbicide"
+      "request_id": "pa-lancaster-county-herbicide",
+      "staging_source_id": 200
     },
     {
       "date": "2026-12-30",
@@ -49,7 +50,8 @@
       "rows": 519,
       "unit": "applications",
       "link": "/states/new-mexico/",
-      "request_id": "albuquerque-nm-city-herbicide"
+      "request_id": "albuquerque-nm-city-herbicide",
+      "staging_source_id": 201
     },
     {
       "date": "2026-12-30",
@@ -2064,7 +2066,8 @@
       "rows": 4,
       "unit": "applications",
       "link": "/states/michigan/",
-      "request_id": "mi-huron-county-herbicide"
+      "request_id": "mi-huron-county-herbicide",
+      "staging_source_id": 203
     },
     {
       "date": "2026-12-30",
@@ -2076,7 +2079,8 @@
       "rows": 35,
       "unit": "spray days",
       "link": "/states/michigan/",
-      "request_id": "mi-newaygo-county-road-commission-herbicide"
+      "request_id": "mi-newaygo-county-road-commission-herbicide",
+      "staging_source_id": 204
     },
     {
       "date": "2026-12-30",
@@ -2090,7 +2094,8 @@
       "rows": 212,
       "unit": "applications",
       "link": "/states/illinois/",
-      "request_id": "il-clinton-county-herbicide"
+      "request_id": "il-clinton-county-herbicide",
+      "staging_source_id": 202
     }
   ]
 }

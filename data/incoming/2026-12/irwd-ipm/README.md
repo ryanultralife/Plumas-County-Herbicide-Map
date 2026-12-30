@@ -1,7 +1,7 @@
 # Irvine Ranch Water District IPM plan and annual reports, 2019-2024
 
 Tracker id `ca-irvine-ranch-water-district-herbicide`. Released by the Irvine Ranch Water District and retrieved 2026-12-29.
-Prepared for the December 30 daily batch. **Not loaded. No database writes have been made.**
+Loaded on December 30, 2026 into `staging.pending_applications` (batch `irwd-ipm-2026-12-30`), held outside `public.applications` and all public totals.
 
 **Caveat: the 2022 annual report is not in this release.** The 2023 report's comparison table gives only a
 Jan-Nov 2022 total of 14.34 gal. That comparison figure is kept as reference, and no 2022 application rows are made from it.
@@ -13,7 +13,7 @@ More files may follow.
 | `irwd-planned-policy-reference.csv` | 15 | IPM plan, memoranda, recommendations, comparison totals, zero-use rows, untranscribed handwritten forms |
 | `irwd-file-inventory.csv` | 6 | one row per released PDF: pages, period, SHA256, content |
 | `normalize_summary.json` | | counts by year, gallon sums by site group, checks |
-| `irwd_ipm_pending_insert.sql` | 175 | pending insert into `staging.pending_applications`, not run |
+| `irwd_ipm_pending_insert.sql` | 175 | insert into `staging.pending_applications`, applied 2026-12-30 |
 
 Script: `normalize_irwd.py`. Run it on a folder of `pdftotext -layout` text files named as in the script.
 The 2024 Appendix C-2 table (PDF pp. 199-200) is digital text; its 44 lines are written into the script and were checked against the digital text and visually.
@@ -97,4 +97,4 @@ same application is counted once. Until then the IRWD rows remain held in stagin
 ## Load
 
 `irwd_ipm_pending_insert.sql` inserts the 175 rows into `staging.pending_applications` under batch
-`irwd-ipm-2026-12-30`, held outside `public.applications` and all totals. It has not been run.
+`irwd-ipm-2026-12-30`, held outside `public.applications` and all totals. It was applied on December 30, 2026.
