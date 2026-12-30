@@ -6,6 +6,8 @@ on:
   schedule:
     - cron: '25 23 * * *'
   workflow_dispatch:
+  push:
+    branches: [claude/refresh-test]
 
 permissions:
   contents: read
