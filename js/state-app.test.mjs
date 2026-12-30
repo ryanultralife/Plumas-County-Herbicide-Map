@@ -115,3 +115,9 @@ test('every state has its page, outline and towns', () => {
     assert.ok(JSON.parse(read('data/us/towns/' + s.code.toLowerCase() + '.json')).towns.length, s.code);
   });
 });
+
+test('the daily refresh covers exactly the states that have a page', async () => {
+  const { STATES } = await import('../scripts/refresh_state_pages.mjs');
+  const files = fs.readdirSync(new URL('../data/us/counties/', import.meta.url)).map((f) => f.replace('.json', '').toUpperCase()).filter((c) => c !== 'CA').sort();
+  assert.deepEqual([...STATES].sort(), files);
+});

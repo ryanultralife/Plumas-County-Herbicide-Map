@@ -61,4 +61,7 @@ engines and readers without JavaScript see it.
 - The dots come from the database, one prepared document per state. New records from a source that is already
   listed show after that state is rebuilt. A new source stays off the pages until someone has checked it for
   private names, addresses and contacts and added it to `staging.state_page_sources`.
+- `.github/workflows/refresh-state-pages.yml` rebuilds every state once a day, before the evening publish. A
+  state that would lose more than 30% of its records keeps its old page and the run fails, so look at that
+  source before anything else.
 - Plans, permits and standing routes are never counted as spraying, and estimates are never drawn as dots.

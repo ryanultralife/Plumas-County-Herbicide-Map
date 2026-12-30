@@ -816,6 +816,7 @@
       setScope({}); render();
     }).catch(function (e) {
       if (root.console) root.console.error(e);
+      if (e && e.message === 'closed') { plain(); return; }   /* switched off in the database: show the plain page */
       var t = 'The records could not be loaded right now. Try again in a moment.';
       $('mapStat').textContent = t; $('mapStat').classList.add('msopen'); $('dataWrap').innerHTML = '<div class="card"><p>' + t + '</p></div>'; $('srcWrap').innerHTML = '<div class="card"><p>' + t + '</p></div>';
       ['hmMapped', 'hmPlaces', 'hmAcres', 'hmReq'].forEach(function (id) { $(id).textContent = '\u2014'; }); $('hmAsOf').textContent = t;
