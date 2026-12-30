@@ -1,5 +1,5 @@
 -- Register the December 30, 2026 records releases for the interactive state pages.
--- Run only after loading all releases listed in this file, including Lancaster and Albuquerque (steps 07 through 11).
+-- Run only after loading all releases listed in this file, including Lancaster and Albuquerque (steps 07 through 11) and Calhoun, Barre and LaSalle (steps 12 through 15).
 -- NOT RUN. One transaction. Safe to run again if the existing registration is identical.
 -- Registers sources in staging.state_page_sources with an explicit allowlist of public fields.
 
@@ -358,6 +358,126 @@ SELECT * FROM jsonb_to_recordset($config$
    "total_amount_applied_as_recorded"
   ],
   "fingerprint": "7b1a9d0168a0b0fb376cfe472f6f992c"
+ },
+ {
+  "source_key": "il_calhoun_county_herbicide_spot_treatments_2026",
+  "st": "IL",
+  "rows": 46,
+  "mapped": 0,
+  "label": "Calhoun County, IL herbicide spot treatments, 2026",
+  "kind": "treated",
+  "coarse": true,
+  "place": "46 dated spot treatments by county staff on numbered roads in Calhoun County, Illinois. No points are drawn.",
+  "date_key": "date",
+  "filing_key": null,
+  "method_key": null,
+  "fields": {
+   "Date": "date",
+   "Period": "period",
+   "Road as recorded": "place_as_recorded",
+   "Record type": "record_type"
+  },
+  "field_list": [
+   "date",
+   "period",
+   "place_as_recorded",
+   "record_type"
+  ],
+  "fingerprint": "fba62c6c0498b5bbf004ff511d72dcd6",
+  "class": "unknown"
+ },
+ {
+  "source_key": "il_calhoun_county_herbicide_annual_totals_2026",
+  "st": "IL",
+  "rows": 4,
+  "mapped": 0,
+  "label": "Calhoun County herbicide product quantities, by year",
+  "kind": "summary",
+  "coarse": true,
+  "place": null,
+  "date_key": null,
+  "filing_key": null,
+  "method_key": null,
+  "fields": {
+   "Period": "period",
+   "Product as recorded": "product_as_recorded",
+   "Annual product amount as recorded": "product_amount_as_written",
+   "Totals status": "totals_status"
+  },
+  "field_list": [
+   "period",
+   "product_amount_as_written",
+   "product_as_recorded",
+   "totals_status"
+  ],
+  "fingerprint": "e072516fd08f9c990b85a9cc734cae23",
+  "class": "unknown"
+ },
+ {
+  "source_key": "vt_barre_city_pesticide_applications_2023_2026",
+  "st": "VT",
+  "rows": 13,
+  "mapped": 13,
+  "label": "City of Barre, VT pesticide applications, 2023-2026",
+  "kind": "treated",
+  "coarse": true,
+  "place": "13 product rows from 6 visits. Approximate points at Hope Cemetery and City Hall Park in Barre, Vermont; not the treated extent.",
+  "date_key": "date",
+  "filing_key": "application_id",
+  "method_key": null,
+  "fields": {
+   "Date": "date",
+   "Place": "place",
+   "Product as recorded": "product_as_recorded",
+   "Amount as recorded": "product_amount",
+   "Unit": "product_amount_unit",
+   "Mix as recorded": "mix_as_recorded",
+   "Target": "target_as_recorded",
+   "Totals status": "totals_status"
+  },
+  "field_list": [
+   "date",
+   "mix_as_recorded",
+   "place",
+   "product_amount",
+   "product_amount_unit",
+   "product_as_recorded",
+   "target_as_recorded",
+   "totals_status"
+  ],
+  "fingerprint": "163d38bfb5544be69e27aa1ded003fa1",
+  "class": "unknown"
+ },
+ {
+  "source_key": "il_lasalle_county_guardrail_herbicide_2020",
+  "st": "IL",
+  "rows": 14,
+  "mapped": 0,
+  "label": "LaSalle County, IL guard rail herbicide spraying, 2020",
+  "kind": "treated",
+  "coarse": true,
+  "place": "14 rows representing 13 daily applications on guard rails along numbered county highways in LaSalle County, Illinois. No points are drawn.",
+  "date_key": "date",
+  "filing_key": "application_id",
+  "method_key": null,
+  "fields": {
+   "Date": "date",
+   "Locations as recorded": "place_as_recorded",
+   "Mix as recorded": "mix_as_recorded",
+   "Rate as recorded": "application_rate_as_recorded",
+   "Length as recorded": "length_as_recorded",
+   "Additional amount": "additional_amount_as_recorded"
+  },
+  "field_list": [
+   "additional_amount_as_recorded",
+   "application_rate_as_recorded",
+   "date",
+   "length_as_recorded",
+   "mix_as_recorded",
+   "place_as_recorded"
+  ],
+  "fingerprint": "522c5dfbfe497685f1b763962fe227ce",
+  "class": "unknown"
  }
 ]
 $config$) AS x(
@@ -378,8 +498,8 @@ BEGIN
  END IF;
  LOCK TABLE staging.state_page_sources IN SHARE ROW EXCLUSIVE MODE;
 
- IF (SELECT count(*) FROM staging.state_page_payload WHERE state IN ('CO','CT','IL','NC','WI','NM','PA')) <> 7 THEN
-   RAISE EXCEPTION 'A state page document for Colorado, Connecticut, Illinois, North Carolina, Wisconsin, New Mexico or Pennsylvania is missing.';
+ IF (SELECT count(*) FROM staging.state_page_payload WHERE state IN ('CO','CT','IL','NC','WI','NM','PA','VT')) <> 8 THEN
+   RAISE EXCEPTION 'A state page document for Colorado, Connecticut, Illinois, North Carolina, Wisconsin, New Mexico, Pennsylvania or Vermont is missing.';
  END IF;
 
  FOR w IN SELECT * FROM _registration_wanted ORDER BY source_key LOOP
@@ -455,6 +575,16 @@ BEGIN
    RAISE EXCEPTION 'An Albuquerque form held out of the load is present.';
  END IF;
 
+ IF (SELECT count(*) FROM staging.state_records WHERE source_key='il_calhoun_county_herbicide_annual_totals_2026' AND raw_props->>'counts_toward_totals'='summary' AND raw_props->>'count_as_application'='false') <> 4 THEN
+   RAISE EXCEPTION 'Calhoun annual totals are not all marked as summaries.';
+ END IF;
+ IF (SELECT count(DISTINCT raw_props->>'application_id') FROM staging.state_records WHERE source_key='vt_barre_city_pesticide_applications_2023_2026') <> 6 THEN
+   RAISE EXCEPTION 'Barre rows do not represent 6 visits.';
+ END IF;
+ IF (SELECT count(DISTINCT raw_props->>'application_id') FROM staging.state_records WHERE source_key='il_lasalle_county_guardrail_herbicide_2020') <> 13 THEN
+   RAISE EXCEPTION 'LaSalle rows do not represent 13 daily applications.';
+ END IF;
+
 END
 $guard$;
 
@@ -472,6 +602,7 @@ SELECT staging.build_state_page('NC');
 SELECT staging.build_state_page('WI');
 SELECT staging.build_state_page('NM');
 SELECT staging.build_state_page('PA');
+SELECT staging.build_state_page('VT');
 
 DO $verify$
 DECLARE w record;

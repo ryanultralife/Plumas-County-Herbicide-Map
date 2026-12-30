@@ -17,7 +17,11 @@ WHERE source_key IN (
   'pa_lancaster_county_park_facility_spray_records_2024',
   'pa_lancaster_county_park_facility_spray_records_2023',
   'nm_albuquerque_park_management_pesticide_applications_2025',
-  'nm_albuquerque_park_management_pesticide_applications_2024'
+  'nm_albuquerque_park_management_pesticide_applications_2024',
+  'il_calhoun_county_herbicide_spot_treatments_2026',
+  'il_calhoun_county_herbicide_annual_totals_2026',
+  'vt_barre_city_pesticide_applications_2023_2026',
+  'il_lasalle_county_guardrail_herbicide_2020'
 );
 
 SELECT staging.build_state_page('CO');
@@ -27,5 +31,6 @@ SELECT staging.build_state_page('NC');
 SELECT staging.build_state_page('WI');
 SELECT staging.build_state_page('NM');
 SELECT staging.build_state_page('PA');
+SELECT staging.build_state_page('VT');
 
 COMMIT;

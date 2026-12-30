@@ -1,0 +1,2 @@
+file,source_row,month,product,reg_no,product_qty,product_unit,flag,flag_years,db_ai_lbs,comparison,action
+nonag,8651,2020-06,STABILIZED DIAZINON MG8,100-524-AA,352.0,OZ,mfg_ref_sw,"2020,2021,2022,2023,2024",21.922521,matched,already in database; not loaded again

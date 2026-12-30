@@ -1,0 +1,1 @@
+ca-madera-ag-pesticide-use-roster: the two workbooks received 2026-12-30 are 2021 permit use reports (92,451 rows) and 2021 monthly summaries (7,828 rows). They do not change the approved 2026 figures (89,599 accepted individual uses, 6,181,058.77 lb; 8,084 accepted monthly summaries, 217,644.48 lb). Not prepared for loading; 2021 is already covered by CDPR PUR.
