@@ -14413,11 +14413,12 @@
       "channel": "Email (Town of East Greenwich Town Clerk)",
       "ref": null,
       "sent": "2026-12-20",
-      "status": "acknowledged",
-      "received": null,
-      "outcome": null,
-      "effect": null,
-      "notes": "[nationwide-wave-9 2026-12-20] New RI public records request drafted, not sent. Unsent Gmail draft ID: r5617506854583232644 (Label_2 / Records Requests). Official channel: Email ([official agency records email]), verified on https://www.eastgreenwichri.com/185/Town-Clerk. Copy: records-requests/outbox/2026-12-20-nationwide-wave-9/065-ri-east-greenwich-town-herbicide.txt. Law cited: Rhode Island Access to Public Records Act (R.I. Gen. Laws § 38-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 2:42-2:43 PM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency confirmed receipt. Status sent -> acknowledged."
+      "status": "delivered",
+      "received": "2026-12-30",
+      "outcome": "2026-12-30: first partial set received: a town parcel geodatabase, the 2020 fertilization and weed control bid, and SeaScape invoices and statements for lawn applications in 2025 and 2026. The town said more files will follow.",
+      "effect": "No confirmed applications: the invoices bill numbered lawn applications but name no product, amount or field. Four invoice totals are recorded as contract costs. The 2020 bid prices are planned prices and are kept separate. The parcel geodatabase has no application data. Nothing is loaded (data/incoming/2026-12/ri-east-greenwich/).",
+      "notes": "[nationwide-wave-9 2026-12-20] New RI public records request drafted, not sent. Unsent Gmail draft ID: r5617506854583232644 (Label_2 / Records Requests). Official channel: Email ([official agency records email]), verified on https://www.eastgreenwichri.com/185/Town-Clerk. Copy: records-requests/outbox/2026-12-20-nationwide-wave-9/065-ri-east-greenwich-town-herbicide.txt. Law cited: Rhode Island Access to Public Records Act (R.I. Gen. Laws § 38-2-1 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Municipal parks, roadsides, rights-of-way, drainage channels and public facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-20] Sent by email from the spraymapca mailbox on 2026-12-20 (about 2:42-2:43 PM PT); confirmed in the Sent folder. Status drafted -> sent. [inbox catch-up 2026-12-22] 2026-12-21: agency confirmed receipt. Status sent -> acknowledged. [tracker 2026-12-30] First partial set reviewed. Status acknowledged -> delivered.",
+      "updated": "2026-12-30"
     },
     {
       "id": "ri-barrington-town-herbicide",
