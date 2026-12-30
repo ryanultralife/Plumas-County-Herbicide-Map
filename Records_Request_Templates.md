@@ -7,8 +7,9 @@ response (this is also what feeds the public Transparency ledger later).
 
 Two legal tracks, depending on who holds the records:
 - **State/county records → California Public Records Act (CPRA)**, Gov. Code § 7920.000 et seq.
-  Agencies must issue a *determination* within **10 calendar days** (Gov. Code § 7922.535;
-  +14 days in unusual circumstances). Pesticide-use data, permits, and Notices of Intent
+  From January 1, 2027, agencies must issue a *determination* within **10 business days**
+  of receipt (Gov. Code § 7922.535, as amended by AB 1821, Stats. 2026, ch. 899;
+  extendable by written notice by up to 14 business days). Pesticide-use data, permits, and Notices of Intent
   are held by the **California Dept. of Pesticide Regulation (DPR)** and the **County
   Agricultural Commissioner** in each county.
 - **Federal records → Freedom of Information Act (FOIA)**, 5 U.S.C. § 552. Agencies must
@@ -51,7 +52,7 @@ project; the records will be used to inform the public about pesticide use and w
 quality, and the results will be published free of charge. If any fees apply, please
 notify us before incurring costs exceeding $25.
 
-Please confirm receipt and provide your determination within 10 days as required by
+Please confirm receipt and provide your determination within 10 business days as required by
 Gov. Code § 7922.535. We're happy to narrow or clarify scope to speed processing.
 
 Thank you,
@@ -96,7 +97,7 @@ preferred over PDF)** to this email — CSV/Excel is what allows us to map the d
 request a public-interest fee waiver as a non-commercial project that will publish the
 results free to the public; please notify us before any fees exceed $25.
 
-Please confirm receipt and provide your determination within 10 days (Gov. Code
+Please confirm receipt and provide your determination within 10 business days (Gov. Code
 § 7922.535). We can refine the scope on request.
 
 Thank you,

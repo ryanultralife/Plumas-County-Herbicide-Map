@@ -14,6 +14,9 @@ records-requests/guidance/request-wording.md, addition 9).
 Usage:  python build/gen_records_requests.py
 Writes: records-requests/letters/<rank>-<county>.md  (one per priority county)
 
+        Existing county letters are preserved and never overwritten, so regeneration
+        does not change letters that were already sent or other existing letters.
+
         python build/gen_records_requests.py --pca-template
 Writes: records-requests/templates/city-county-public-property-pca.md
         A separate template for CPRA requests to cities and counties about
@@ -97,7 +100,7 @@ permit IDs and a column of names is sufficient.
 transparency; please waive duplication fees if possible. If costs will exceed $25,
 please contact me first with an estimate.
 
-Please let me know within the 10-day statutory period (Gov. Code § 7922.535) whether
+Please let me know within the 10-business-day statutory period (Gov. Code § 7922.535) whether
 the records exist and when they will be produced. If any portion is withheld, please
 cite the specific exemption.
 
@@ -122,6 +125,7 @@ obtained per county, via a Public Records Act (CPRA) request. (See
 ## Workflow
 1. **Generate letters:** `python build/gen_records_requests.py` → `letters/*.md`
    (one per priority county, ordered by spray volume; Plumas included as home county).
+   Existing letters are preserved, including letters already sent.
 2. **Send** each letter. The recipient (verified county Ag Commissioner email or
    records portal) and the sender (spraymapca@gmail.com) are already filled in.
    Counties with no published AgComm email (e.g. Santa Barbara) use a public-records
@@ -192,7 +196,7 @@ Under the California Public Records Act (Gov. Code section 7920.000 et seq.), pl
    {pca_no}. Written pest control adviser (PCA) recommendations for pesticide use on property owned or maintained by {agency_short}, including recommendations prepared by agency staff and recommendations prepared by a contractor or pest control business, and contractor or agency work orders that contain the elements of a written recommendation, together with the name and license number of the licensed adviser shown on each record. DPR County Agricultural Commissioner letter 26-16 (September 15, 2026) explains that public-agency agricultural-use pest control decisions are PCA recommendations, which must be written (Food and Agricultural Code section 12003; 3 CCR section 6556), and that the adviser keeps a copy for one year (Food and Agricultural Code section 12004). Please provide these records for the period the agency is required to retain them and, in any case, for the past year to the present (from {past_year_start} to the present).
 If no pesticide was applied, or no such records exist, for a given area or period, a short statement saying so fully answers that part. CSV or Excel files, or scans or PDFs of recommendations and logs, are preferred.
 
-This request serves the public interest in transparency and is not for commercial use. Please advise of any direct-cost fees before they exceed $25. Under Gov. Code section 7922.535, please let us know within 10 days whether disclosable records exist and when they will be produced.
+This request serves the public interest in transparency and is not for commercial use. Please advise of any direct-cost fees before they exceed $25. Under Gov. Code section 7922.535, please let us know within 10 business days whether disclosable records exist and when they will be produced.
 
 Thank you,
 SprayMap California
@@ -218,17 +222,27 @@ def main():
         write_pca_template(start)
         return
     os.makedirs(OUT, exist_ok=True)
+    written = 0
+    skipped = 0
     for i, (county, n) in enumerate(PRIORITY, 1):
+        fn = os.path.join(OUT, f"{i:02d}-{county.lower().replace(' ','-')}.md")
+        if os.path.exists(fn):
+            skipped += 1
+            continue
         c = CONTACTS.get(county, {})
         rec = c.get("email") or "(no public email found — confirm via the county Ag Commissioner site)"
         if c.get("method"): rec += f"  ·  records method: {c['method']}"
         if c.get("source"): rec += f"  ·  source: {c['source']}"
         body = LETTER.format(county=county, code=CC[county], date=DATE, sender=SENDER,
                              recipient=rec, n=(f"{n:,}" if n else "the project's home county"))
-        fn = os.path.join(OUT, f"{i:02d}-{county.lower().replace(' ','-')}.md")
-        open(fn, "w", encoding="utf-8").write(body)
-    open(os.path.join(ROOT, "records-requests", "README.md"), "w", encoding="utf-8").write(README)
-    print(f"Wrote {len(PRIORITY)} letters to {OUT} + README")
+        with open(fn, "x", encoding="utf-8") as f:
+            f.write(body)
+        written += 1
+    readme = os.path.join(ROOT, "records-requests", "README.md")
+    if not os.path.exists(readme):
+        with open(readme, "x", encoding="utf-8") as f:
+            f.write(README)
+    print(f"Wrote {written} letters to {OUT}; preserved {skipped} existing letters")
 
 if __name__ == "__main__":
     main()
