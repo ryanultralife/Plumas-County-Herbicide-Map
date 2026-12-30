@@ -382,6 +382,30 @@
       "staging_source_id": 195
     },
     {
+      "date": "2026-12-29",
+      "kind": "applications",
+      "source": "Lancaster County mosquito adulticide and larvicide applications, 2024-2026",
+      "summary": "926 Lancaster County mosquito application rows for 2024-2026, all mapped. One duplicate larvicide row was not staged.",
+      "counties": [],
+      "state": "PA",
+      "rows": 926,
+      "unit": "applications",
+      "link": "/states/pennsylvania/",
+      "staging_source_id": 196
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "applications",
+      "source": "Grundy County pesticide spraying log, 2025-2026",
+      "summary": "17 transcribed Grundy County pesticide spraying log rows for 2025-2026. The rows have no coordinates and are not mapped.",
+      "counties": [],
+      "state": "IL",
+      "rows": 17,
+      "unit": "applications",
+      "link": "/states/illinois/",
+      "staging_source_id": 197
+    },
+    {
       "date": "2026-12-28",
       "counties": [
         "San Diego"
