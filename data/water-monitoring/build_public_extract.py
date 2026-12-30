@@ -272,15 +272,22 @@ def indiana_one_per_sample(samples: list[dict]) -> tuple[list[dict], list[dict]]
 
     IDEM measures some chemicals twice in one sample, in ng/L and in ug/L. The
     ng/L result is shown. Held rows are already gone from samples, so a ug/L
-    result is shown when its ng/L partner was held. Other datasets pass through.
+    result is shown when its ng/L partner was held. A ug/L detection is also
+    shown when the ng/L result is unquantified. Other datasets pass through.
     """
+
+    def rank(row: dict) -> int:
+        if row.get("unit") == "ng/L":
+            return 1 if row.get("detect_status") == "non_detect" else 3
+        return 2 if row.get("detect_status") in ("detect", "estimated_detect") else 0
+
     best: dict[tuple, dict] = {}
     for row in samples:
         if row.get("dataset") != INDIANA_DATASET:
             continue
         key = (row.get("sample_id"), row.get("analyte"))
         kept = best.get(key)
-        if kept is None or (kept.get("unit") != "ng/L" and row.get("unit") == "ng/L"):
+        if kept is None or rank(row) > rank(kept):
             best[key] = row
     shown, dropped = [], []
     for row in samples:

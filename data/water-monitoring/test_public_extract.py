@@ -307,6 +307,8 @@ class PublicExtractTests(unittest.TestCase):
         self.assertEqual([(r[2], r[3], r[4]) for r in zionsville], [("detect", "44", "ng/L")])
         fallback = [r for r in sites["INSTOR_WQX-15201"]["results"] if r[0] == "2024-11-21" and r[1] == "Atrazine"]
         self.assertEqual([(r[3], r[4]) for r in fallback], [("0.54", "ug/L")])
+        detected = [r for r in sites["INSTOR_WQX-1987"]["results"] if r[0] == "2024-05-02" and r[1] == "Atrazine"]
+        self.assertEqual([(r[2], r[3], r[4]) for r in detected], [("detect", "1.2", "ug/L")])
         for p in sites.values():
             self.assertEqual(p["agency"], "Indiana Department of Environmental Management")
             seen = [(r[0], r[1]) for r in p["results"]]
