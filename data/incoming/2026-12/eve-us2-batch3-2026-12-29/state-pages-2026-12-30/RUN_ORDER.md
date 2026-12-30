@@ -30,8 +30,8 @@ Backups and undo SQL are stored separately from the repo. The undo for state-pag
    - Skips a source or record id that already exists. Checks 28 rows and 10 mapped.
 
 4. albuquerque_nm_2026_pilot_insert.sql
-   - Inserts 532 forms. 471 mapped, 61 unmapped.
-   - Skips a source or record id that already exists. Checks 532 rows and 471 mapped.
+   - Inserts 519 forms. 458 mapped, 61 unmapped. 13 forms that do not say whether spraying was completed are held out.
+   - Skips a source or record id that already exists. Checks 519 rows and 458 mapped.
 
 5. clinton_il_spraying_log_pending_insert.sql
    - Use this updated copy, which has landmarks withheld. The registration rejects rows that differ from the reviewed values.
@@ -47,8 +47,8 @@ Backups and undo SQL are stored separately from the repo. The undo for state-pag
    - Skips a source or record id that already exists. Checks 35 rows and 0 mapped.
 
 8. ../../irwd-ipm/irwd_ipm_pending_insert.sql
-   - Replaces batch irwd-ipm-2026-12-30 in staging.pending_applications with 175 held rows, 30 mapped.
-   - These stay out of public totals. Checks 175 rows and 30 mapped.
+   - Replaces batch irwd-ipm-2026-12-30 in staging.pending_applications with 175 held rows, 31 mapped.
+   - These stay out of public totals. Checks 175 rows and 31 mapped.
 
 9. state_page_registration.sql
    - Last database step: run after steps 1–8.
