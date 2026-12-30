@@ -30322,6 +30322,34 @@
       "outcome": null,
       "effect": null,
       "notes": "[referrals 2026-12-30] New request drafted following the referral recorded on tx-andrews-county-herbicide, not sent or submitted. On 2026-12-30, the Andrews County Clerk wrote from the County's official domain, co.andrews.tx.us, that its office does not hold these records and directed the request to the County's office-level open records address on that same domain. The Clerk did not name a separate department. No official web page listing this address was found. The domain has mail exchange records. Unsent Gmail draft saved (Gmail draft ID r7100729462987037804; Label_2 / Records Requests), standalone email to openrecords@co.andrews.tx.us. Copy: records-requests/outbox/2026-12-30-referrals/09-tx-andrews-county-open-records.txt. Includes existing water-testing results. Asks for a fee estimate before any cost; cost limit $0; no agreement to pay. No earlier request to this office was found in the tracker, Sent or Drafts."
+    },
+    {
+      "id": "ca-murrieta-valley-unified-herbicide",
+      "agency": "Murrieta Valley Unified School District",
+      "county": "Riverside County, CA",
+      "program": "Pesticide and herbicide records for school grounds and athletic fields, including application logs, contractor records, IPM plans, Healthy Schools Act annual use reports, notices and existing testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[school districts 2026-12-30] New request drafted, not sent or submitted; to be filed by 2026-12-31. Official public records address cpra@mvusd.org published at https://www.murrieta.k12.ca.us/about-us/communication/public-records-requests; MX confirmed 2026-12-30. Unsent Gmail draft saved (Gmail draft ID r6478566744982770675; Label_2 / Records Requests). Copy: records-requests/outbox/2026-12-30-school-districts/01-ca-murrieta-valley-unified.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a fee estimate before any cost; no agreement to pay. No earlier request to this District was found in the tracker, Sent or Drafts; earlier requests to the city of the same name went to a different agency."
+    },
+    {
+      "id": "ca-menifee-union-school-district-herbicide",
+      "agency": "Menifee Union School District",
+      "county": "Riverside County, CA",
+      "program": "Pesticide and herbicide records for school grounds and athletic fields, including application logs, contractor records, IPM plans, Healthy Schools Act annual use reports, notices and existing testing results, 2020-present",
+      "channel": "Portal (Online form — Menifee Union School District)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[school districts 2026-12-30] New request drafted, not sent or submitted; to be filed by 2026-12-31. Official page https://www.menifeeusd.org/District/Department/155-Communications-Community-Engagement/3627-Public-Record-Requests.html requires exclusive use of the online form https://form.jotform.com/250615691815157. Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-30-school-districts/02-ca-menifee-union-school-district-portal.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a fee estimate before any cost; no agreement to pay. No earlier request to this District was found in the tracker, Sent or Drafts; earlier requests to the city of the same name went to a different agency."
     }
   ]
 }
