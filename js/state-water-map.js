@@ -53,12 +53,14 @@
   function loadLibs() {
     if (root.L && root.WaterTests) return Promise.resolve();
     if (libsReady) return libsReady;
-    var css = document.createElement('link');
-    css.rel = 'stylesheet';
-    css.href = '/vendor/leaflet/leaflet.css';
-    document.head.appendChild(css);
+    if (!root.SprayLeaflet) {
+      var css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = '/vendor/leaflet/leaflet.css';
+      document.head.appendChild(css);
+    }
     libsReady = Promise.all([
-      root.L ? null : addScript('/vendor/leaflet/leaflet.js'),
+      root.L ? null : (root.SprayLeaflet || addScript('/vendor/leaflet/leaflet.js')),
       root.WaterTests ? null : addScript('/js/water-tests.js')
     ]).catch(function (err) { libsReady = null; throw err; });
     return libsReady;

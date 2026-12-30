@@ -76,6 +76,7 @@
 
   function ensureLeaflet(doc) {
     if (root.L) return Promise.resolve(root.L);
+    if (root.SprayLeaflet) return root.SprayLeaflet;   /* js/state-app.js is already loading it */
     return new Promise(function (resolve, reject) {
       var css = doc.createElement('link');
       css.rel = 'stylesheet'; css.href = LEAFLET + '.css';
@@ -109,6 +110,10 @@
         '</style><div class="feebox"><h2>Records with a fee, not on the map</h2>' +
         '<p>' + swatch(18) + ' These agencies asked for a fee before releasing their spray records. Each pin marks the agency\u2019s home town, not a spray site.</p>' +
         '<div class="feemap" role="application" aria-label="Map of agencies that asked for a fee"></div>' + listHtml(list, code === 'all') + '</div>';
+      if (doc.documentElement && doc.documentElement.classList && doc.documentElement.classList.contains('sa')) {   /* state pages show the pins on their own map */
+        el.querySelector('.feemap').remove();
+        return;
+      }
       return ensureLeaflet(doc).then(function (L) {
         var map = L.map(el.querySelector('.feemap'), { scrollWheelZoom: false, zoomSnap: 0.5, attributionControl: true });
         L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, attribution: 'Tiles &copy; Esri' }).addTo(map);

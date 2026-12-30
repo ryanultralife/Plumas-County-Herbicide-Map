@@ -32,7 +32,7 @@ const counting = read('docs/counting-rules.md');
 check(pageLead(oregon).startsWith('32,112 notifications'), 'Oregon page must lead with 32,112 notifications');
 check(!/77,423 notifications/.test(oregon), 'Oregon page must not call 77,423 work areas notifications');
 check(!/the map counts each work area as a record/.test(oregon), 'Oregon note must not count work areas as records');
-check(oregon.includes('oregon_count_totals'), 'Oregon page must load distinct notification totals');
+check(/Statewide a filing counts once/.test(read('js/state-app.js')), 'State pages must count each filing once');
 check(oregonMap.includes('notifications_mapped'), 'Oregon map stats must be able to show distinct notifications');
 
 check(pageLead(washington).startsWith('2,035 applications'), 'Washington page must lead with 2,035 applications');
