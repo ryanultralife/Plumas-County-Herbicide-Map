@@ -520,7 +520,7 @@
       var wantWater = q('layer') === 'water-tests', loadWater = function () { loadWater = null;
       script('/js/drinking-water-sources.js').catch(function () {}).then(function () { return script('/js/water-tests.js'); }).then(function () { root.WaterTests.fill(wg, map, CODE); }).catch(function () {}); };
       map.on('overlayadd', function (e) { if (e.layer === wg && loadWater) loadWater(); });
-      if (wantWater) wg.addTo(map);   /* otherwise off at first, so it does not cover the spray records */
+      if (wantWater) { wg.addTo(map); loadWater(); }   /* otherwise off at first, so it does not cover the spray records */
     }
     if (root.FeePins) { var fg = L.layerGroup(); root.FeePins.fill(fg, CODE).then(function () { if (fg.getLayers().length) { ctl.addOverlay(fg, '<b>$</b> Agencies that asked for a fee'); if (!EMBED) fg.addTo(map); } }); }
     var ctl = L.control.layers({ 'Streets (Esri)': streets, Topographic: topo, Satellite: sat }, over, { collapsed: true }).addTo(map);
