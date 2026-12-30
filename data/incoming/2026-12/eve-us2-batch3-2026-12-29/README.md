@@ -31,8 +31,8 @@ The Pennsylvania page and map show these rows, and the Pennsylvania record count
 
 ## City of Albuquerque park pesticide application forms, 2026
 
-474 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 312 are clear and 162 are partly clear. 414 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 60 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 3,397.
+482 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 318 are clear and 164 are partly clear. 421 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 61 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 3,405.
 
-Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-48; 4-2026.pdf: 1-114; 5-2026.pdf: 1-78; 6-2026.pdf: 1-26; 7-2026.pdf: 1-51; 8-2026.pdf: 1-39; 9-2026.pdf: 1-113; 11-2026.pdf: 1, 20, 40.
+Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-48; 4-2026.pdf: 1-114; 5-2026.pdf: 1-78; 6-2026.pdf: 1-26; 7-2026.pdf: 1-51; 8-2026.pdf: 1-39; 9-2026.pdf: 1-113; 11-2026.pdf: 1-9, 20, 40.
 
-File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `b4dc9f78ac62f8043428f170667bff9c79c84761d6de7496d408a95316abdcb4`.
+File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `4739a1ca6e164221049dea3d404b7d7142a8c35c6eb000d59188744dd91386da`.
