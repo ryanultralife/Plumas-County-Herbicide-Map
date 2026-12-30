@@ -23,11 +23,11 @@ $patterns = @(".gitattributes",
               "data")
 foreach ($p in $patterns) { if (Test-Path $p) { git add -- $p } }
 
-# 4. Commit + push to main (which also updates the published site)
+# 4. Commit + push to main (the site itself updates at the evening publish; see AGENTS.md)
 if (git diff --cached --quiet) {
     Write-Host "Nothing new to publish."
 } else {
     git commit -m $msg
     git push origin main
-    Write-Host "Published: $msg"
+    Write-Host "Pushed to main, live after the evening publish: $msg"
 }
