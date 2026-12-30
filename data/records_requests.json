@@ -19841,15 +19841,15 @@
       "id": "co-boulder-county-weed-program-herbicide",
       "agency": "Boulder County weed program (CO)",
       "county": "Boulder County, CO",
-      "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to present",
-      "channel": "Email",
-      "ref": null,
-      "sent": "2026-12-27",
-      "status": "awaiting_us",
+      "program": "County weed program: spray records for roadsides, parks and other public land, yearly summary or state report, maps or GIS of treated areas, 2024-01-01 to 2026-12-29; pesticide or herbicide water-testing results",
+      "channel": "GovQA portal",
+      "ref": "C000819-122926",
+      "sent": "2026-12-29",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [tracker 2026-12-29 evening] County requires the request through its official CORA request site, https://bouldercounty.gov/records/colorado-open-records-act/. Portal filing pending. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [tracker 2026-12-29 evening] County requires the request through its official CORA request site, https://bouldercounty.gov/records/colorado-open-records-act/. Portal filing pending. Status sent -> awaiting_us. [tracker 2026-12-29] Refiled 2026-12-29 about 4:46 PM PT through Boulder County's GovQA portal (Parks and Open Space), covering 2024-01-01 to 2026-12-29 and adding water-testing results. Requester details given. Reference C000819-122926; county confirmation email received. Status awaiting_us -> sent."
     },
     {
       "id": "co-broomfield-county-weed-program-herbicide",
