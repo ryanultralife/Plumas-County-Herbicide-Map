@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://www.spraymapca.org'
-PUBLIC = ('index.html', 'license/index.html', 'partners/index.html')
+PUBLIC = ('index.html', 'license/index.html', 'partners/index.html', 'spray-logs/index.html')
 PUBLIC_DIRS = ('states', 'chemicals')
 START, END = '<!-- search:start (build/gen_search_files.py) -->', '<!-- search:end -->'
 COUNTER = ('<script>(function(){try{if(new URLSearchParams(location.search).get("embed")==="1")return;}catch(e){}'
@@ -91,7 +91,7 @@ def stamp(p):
 def last_changed():
     """Date each page's own content last changed. Commits that only restamp pages carry [restamp] and are skipped."""
     seen, day = {}, None
-    log = subprocess.run(['git', 'log', '--invert-grep', '--grep=[restamp]', '--fixed-strings', '--format=@%cs', '--name-only', '--', 'index.html', *PUBLIC_DIRS, 'license', 'partners'],
+    log = subprocess.run(['git', 'log', '--invert-grep', '--grep=[restamp]', '--fixed-strings', '--format=@%cs', '--name-only', '--', 'index.html', *PUBLIC_DIRS, 'license', 'partners', 'spray-logs'],
                          cwd=ROOT, capture_output=True, text=True).stdout
     for line in log.splitlines():
         if line.startswith('@'):
@@ -129,6 +129,7 @@ Please credit: Source: SprayMap (spraymapca.org), compiled from public records. 
 - [All chemicals as a CSV]({SITE}/chemicals/data/all-chemicals-california.csv): California applications by year, 2020 to 2025
 - [All state maps]({SITE}/states/): spray records and maps for each state
 - [California live map]({SITE}/): what was reported near a town or in a county
+- [Spray logs with acres and gallons of mix]({SITE}/spray-logs/): logs that record acres and gallons of diluted spray mix, with no product amounts. These figures are not part of the spray totals.
 - [License]({SITE}/license/)
 
 ## How to read the numbers

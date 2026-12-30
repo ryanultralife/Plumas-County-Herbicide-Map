@@ -112,7 +112,8 @@
       "figure": "$4,137",
       "records": "Natural Areas spray records",
       "note": "The City estimated $4,137 for the Natural Areas records, paid before it starts, so they aren't on the map.",
-      "followup": "The City released other records at no charge."
+      "followup": "The City released other records at no charge.",
+      "partial_release": true
     },
     {
       "request_id": "sd-aberdeen-city-herbicide",

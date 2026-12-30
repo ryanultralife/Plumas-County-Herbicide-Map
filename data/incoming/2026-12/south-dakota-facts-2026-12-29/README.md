@@ -72,3 +72,33 @@ Removed rows are listed in `../sparse-states-nh-md-az-ky-2026-12-29/screening-du
 | 194 ky_usfs_facts_chem_completed_pre2020 | 1,129 | 879 |
 
 State records after screening: NH 606, MD 260, AZ 2,854, KY 1,500, SD 4,522.
+
+## Acreage threshold
+
+A completed chemical row is treated as an acreage mismatch when the reported acres accomplished are at least 10, and at least 5 times the site units, unless GIS acres support the reported acres. GIS acres support the reported acres when GIS acres are greater than zero and the reported acres divided by GIS acres are under 3.
+
+South Dakota left 30 such rows out of the load, plus the flea-dust row, which is listed separately.
+
+The same rule was applied to Arizona source 193. Four rows meet it and are listed as candidates in `../eve-us-corrections-2026-12-29/az-acreage-mismatch-candidates.csv`. Those four rows are still loaded in source 193. The Arizona page and map were not changed.
+
+| Object id | Year | Name | Reported acres | Site units | GIS acres |
+|---|---:|---|---:|---:|---:|
+| 7847585 | 2009 | ADOT HWY 377 HERBICIDE SPRAY | 19 | 0.1 | 0 |
+| 7860327 | 2009 | ADOT HWY 277 HERBICIDE SPRAY | 14 | 0.1 | 0 |
+| 3368933 | 2011 | DOLL BABY TRAILHEAD | 100 | 7 | 6.955 |
+| 1473797 | 2012 | WINDY HILL REC SITE | 42 | 5.6 | 5.6 |
+
+## Questions for the source
+
+Nebraska National Forests and Grasslands, offices: https://www.fs.usda.gov/r02/nebraska/offices
+
+1. For FACTS objectid 59046, WALL FLEA DUST CONTROL, FY2008, Wall Ranger District, which acreage is correct: 10,350 acres accomplished, or 1,600 site units? Was this a pesticide application?
+2. For WALL HOARY CRESS CONTROL, FY2008, objectids 2298274 and 4124958, which acreage is correct: 1,545 acres, or 9.2 site units?
+3. For FR CANADA THISTLE CONTROL, FY2008, objectids 440121 and 5401566, which acreage is correct: 525 acres, or 3 site units?
+
+Tonto National Forest, offices: https://www.fs.usda.gov/r03/tonto/offices
+
+4. For objectid 3368933, DOLL BABY TRAILHEAD, FY2011, which acreage is correct: 100 acres, or 7 site units and 6.955 GIS acres?
+5. For objectid 1473797, WINDY HILL REC SITE, FY2012, which acreage is correct: 42 acres, or 5.6 site units and 5.6 GIS acres?
+
+The two ADOT highway rows, objectids 7847585 and 7860327, are not asked here. Their site units are 0.1 and GIS acres are 0. In this Arizona source, 0.1 is a common site size, and 522 of 526 rows with site units 0.1 have reported acres of 0.5 or less. These two report 19 and 14 acres, and a polygon is present even though GIS acres are 0. The 0.1 value does not look like a placeholder, so these two remain acreage-mismatch candidates.

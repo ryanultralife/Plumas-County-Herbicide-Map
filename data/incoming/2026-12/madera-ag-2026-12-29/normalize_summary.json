@@ -1,0 +1,122 @@
+{
+  "inserted": {
+    "source": "cpra-madera-ag",
+    "rows": 100431,
+    "lbs_ai": 6574599.22,
+    "mapped": 92274,
+    "unmapped": 8157,
+    "adjuvant_no_amount": 25306,
+    "ingredient_without_amount": 10,
+    "rate_basis": {
+      "county_export_ai": 1375,
+      "dpr2025": 99056
+    },
+    "sections": 709
+  },
+  "pending_after_repair": {
+    "source": "cpra-madera-ag-late-filed",
+    "rows": 833,
+    "lbs_ai": 17261.39,
+    "mapped": 752,
+    "unmapped": 81,
+    "adjuvant_no_amount": 201,
+    "ingredient_without_amount": 0,
+    "rate_basis": {
+      "county_export_ai": 5,
+      "dpr2025": 828
+    }
+  },
+  "files": {
+    "madera-mspur-2022": {
+      "rows": 27,
+      "lbs_ai": 145.48,
+      "mapped": 0,
+      "unmapped": 27,
+      "adjuvant_no_amount": 0,
+      "ingredient_without_amount": 0,
+      "rate_basis": {
+        "dpr2025": 27
+      }
+    },
+    "madera-mspur-2023": {
+      "rows": 54,
+      "lbs_ai": 607.93,
+      "mapped": 0,
+      "unmapped": 54,
+      "adjuvant_no_amount": 0,
+      "ingredient_without_amount": 0,
+      "rate_basis": {
+        "dpr2025": 54
+      }
+    },
+    "madera-mspur-2026": {
+      "rows": 8157,
+      "lbs_ai": 223273.18,
+      "mapped": 0,
+      "unmapped": 8157,
+      "adjuvant_no_amount": 194,
+      "ingredient_without_amount": 0,
+      "rate_basis": {
+        "county_export_ai": 29,
+        "dpr2025": 8128
+      }
+    },
+    "madera-pur-2022": {
+      "rows": 300,
+      "lbs_ai": 5873.51,
+      "mapped": 300,
+      "unmapped": 0,
+      "adjuvant_no_amount": 82,
+      "ingredient_without_amount": 0,
+      "rate_basis": {
+        "county_export_ai": 5,
+        "dpr2025": 295
+      }
+    },
+    "madera-pur-2023": {
+      "rows": 103,
+      "lbs_ai": 3448.67,
+      "mapped": 103,
+      "unmapped": 0,
+      "adjuvant_no_amount": 17,
+      "ingredient_without_amount": 0,
+      "rate_basis": {
+        "dpr2025": 103
+      }
+    },
+    "madera-pur-2024": {
+      "rows": 320,
+      "lbs_ai": 3789.14,
+      "mapped": 320,
+      "unmapped": 0,
+      "adjuvant_no_amount": 96,
+      "ingredient_without_amount": 0,
+      "rate_basis": {
+        "dpr2025": 320
+      }
+    },
+    "madera-pur-2025": {
+      "rows": 29,
+      "lbs_ai": 3396.66,
+      "mapped": 29,
+      "unmapped": 0,
+      "adjuvant_no_amount": 6,
+      "ingredient_without_amount": 0,
+      "rate_basis": {
+        "dpr2025": 29
+      }
+    },
+    "madera-pur-2026": {
+      "rows": 92274,
+      "lbs_ai": 6351326.04,
+      "mapped": 92274,
+      "unmapped": 0,
+      "adjuvant_no_amount": 25112,
+      "ingredient_without_amount": 10,
+      "rate_basis": {
+        "county_export_ai": 1346,
+        "dpr2025": 90928
+      }
+    }
+  }
+}

@@ -94,3 +94,7 @@ No estimate was calculated from these figures. They are not mapped, so the Wisco
 1. `ia-hancock-county-roadside-herbicide`: The 2026 Weed Commissioner's Report lists Premier 90 as 106.70 gallons. The brush log lists 7.1 gallons and the ditch log lists 99.6 quarts. 7.1 + 99.6 = 106.7, as if the quarts were added as gallons. Is the annual 106.70 gallons that combination? This was not asked before. The earlier Premier 90 question asked whether that line is the nonionic surfactant.
 
 The Adams tank figures and the Other product, the Hancock 12% MSM60 figure, and the Will County 6,850 amount were already asked.
+
+## Adams County corrections, December 29 evening
+
+See `../eve-us-corrections-2026-12-29/README.md`. October 7 is recorded with the county wording "48 oz 2-4-D at 48 acre". October 8 is 48 oz an acre 2,4-D. The product entered as Other is AD Spray 90 surfactant.

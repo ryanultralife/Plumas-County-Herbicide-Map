@@ -1,0 +1,5 @@
+state_abbr,source_key,objectid,year,name,activity,acres_accomplished,site_nbr_of_units,gis_acres,admin_forest,admin_district,reason
+AZ,az_usfs_facts_chem_completed_pre2020,1473797,2012,WINDY HILL REC SITE,Invasives - Pesticide Application,42.0,5.6,5.6,12,06,reported acres 42.0 are 7.5 times site units 5.6; GIS acres do not support the larger figure
+AZ,az_usfs_facts_chem_completed_pre2020,3368933,2011,DOLL BABY TRAILHEAD,Invasives - Pesticide Application,100.0,7.0,6.955,12,04,reported acres 100.0 are 14.3 times site units 7.0; GIS acres do not support the larger figure
+AZ,az_usfs_facts_chem_completed_pre2020,7847585,2009,ADOT HWY 377 HERBICIDE SPRAY,Invasives - Pesticide Application,19.0,0.1,0.0,01,02,reported acres 19.0 are 190.0 times site units 0.1; GIS acres do not support the larger figure
+AZ,az_usfs_facts_chem_completed_pre2020,7860327,2009,ADOT HWY 277 HERBICIDE SPRAY,Invasives - Pesticide Application,14.0,0.1,0.0,01,02,reported acres 14.0 are 140.0 times site units 0.1; GIS acres do not support the larger figure
