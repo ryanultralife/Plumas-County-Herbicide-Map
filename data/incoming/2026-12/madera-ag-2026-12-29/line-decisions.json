@@ -1,0 +1,77 @@
+{
+ "madera-mspur-2022": {
+  "lines": 8124,
+  "pre2026_zero_use": 436,
+  "in_dpr_pur": 7612,
+  "pre2026_draft": 49,
+  "STAGE_AFTER_REPAIR": 27
+ },
+ "madera-mspur-2023": {
+  "lines": 8095,
+  "pre2026_zero_use": 473,
+  "in_dpr_pur": 7548,
+  "pre2026_draft": 15,
+  "STAGE_AFTER_REPAIR": 54,
+  "pre2026_unresolved": 4,
+  "pre2026_incomplete_or_error": 1
+ },
+ "madera-mspur-2024": {
+  "lines": 8997,
+  "in_dpr_pur": 8275,
+  "pre2026_zero_use": 707,
+  "pre2026_unresolved": 8,
+  "pre2026_draft": 7
+ },
+ "madera-mspur-2025": {
+  "lines": 9100,
+  "pre2026_zero_use": 621,
+  "in_dpr_pur": 8413,
+  "pre2026_draft": 66
+ },
+ "madera-mspur-2026": {
+  "lines": 8863,
+  "LOAD": 8157,
+  "zero_use": 589,
+  "draft": 107,
+  "incomplete_or_error": 2,
+  "superseded_by_accepted_report": 8
+ },
+ "madera-pur-2022": {
+  "lines": 89405,
+  "in_dpr_pur": 89066,
+  "pre2026_draft": 35,
+  "pre2026_incomplete_or_error": 2,
+  "STAGE_AFTER_REPAIR": 300,
+  "pre2026_unresolved": 2
+ },
+ "madera-pur-2023": {
+  "lines": 88161,
+  "in_dpr_pur": 87973,
+  "pre2026_draft": 56,
+  "STAGE_AFTER_REPAIR": 103,
+  "pre2026_unresolved": 29
+ },
+ "madera-pur-2024": {
+  "lines": 93380,
+  "in_dpr_pur": 93016,
+  "pre2026_vlt_status": 1,
+  "pre2026_unresolved": 40,
+  "STAGE_AFTER_REPAIR": 320,
+  "pre2026_incomplete_or_error": 3
+ },
+ "madera-pur-2025": {
+  "lines": 98537,
+  "in_dpr_pur": 98468,
+  "pre2026_vlt_status": 1,
+  "pre2026_unresolved": 1,
+  "pre2026_draft": 38,
+  "STAGE_AFTER_REPAIR": 29
+ },
+ "madera-pur-2026": {
+  "lines": 92605,
+  "LOAD": 92274,
+  "superseded_by_accepted_report": 153,
+  "draft": 100,
+  "incomplete_or_error": 78
+ }
+}
