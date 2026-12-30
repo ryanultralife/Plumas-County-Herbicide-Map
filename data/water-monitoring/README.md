@@ -182,7 +182,7 @@ Drinking water covers active community water systems and active facilities in th
 
 | Dataset | Sites shown | Rows | Rows shown | Dates |
 |---|---:|---:|---:|---|
-| in_idem_fixed_station_wqp | 38 | 27,480 | 27,407 | 2024-01-03 to 2026-05-26 |
+| in_idem_fixed_station_wqp | 38 | 27,480 | 26,042 | 2024-01-03 to 2026-05-26 |
 
 The set covers the 2024, 2025 and 2026 Fixed Station Monitoring projects, which test pesticides at about 40 sites across Indiana. It includes 35 pesticides and breakdown products. Desethylatrazine is fetched by name because the portal files it outside the pesticide type. Site names come from IDEM's location descriptions followed by the station code.
 
@@ -190,7 +190,8 @@ The set covers the 2024, 2025 and 2026 Fixed Station Monitoring projects, which 
 
 - IDEM records every unquantified result as "Present Below Quantification Limit" with no value. It has used only this condition since at least 2010, and nearly all field blanks carry it, so these 22,787 results are treated as non-detects. The source condition stays in `qualifier`.
 - Values flagged J above their detection limit are shown as estimated detections.
-- Atrazine and simazine are often measured twice in one sample, once in ug/L and once in ng/L. Both results are kept as reported.
+- 1,375 times a chemical was measured twice in one sample: atrazine, simazine, desethylatrazine and deisopropylatrazine in ug/L and in ng/L. IDEM's monitoring plan lists these under two lab methods, EPA 525.3 and the more sensitive EPA 540. Both results stay in the table. The public map shows one per chemical per sample: the ng/L result, or the ug/L result when the ng/L result is held. This leaves 1,365 ug/L results off the map and uses the ug/L fallback 8 times. The rule applies only to this dataset, in `indiana_one_per_sample` in `build_public_extract.py`.
+- The Indiana page and its popups say that Indiana reports results it could not measure as below the quantification limit and that they are shown as not detected.
 - Excluded: 13,142 QC rows. Left out of scope: 4,118 fish-tissue results and 19,404 results from the 2024 Blue River and Indian Creek special project and the 2025 Marion County Public Health Department project, to keep the set near 30,000 rows. 2,248 results from three Lake Michigan water-utility intake sites are also left out, in line with not publishing intake locations.
 
 ### Held off the map

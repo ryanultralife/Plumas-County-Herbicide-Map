@@ -45,6 +45,7 @@
     "name": "Indiana",
     "bounds": [37.7, 41.8, -88.2, -84.7],
     "map": {"lat": 39.9, "lon": -86.3, "z": 7},
+    "coverage": "Indiana reports results it could not measure as below the quantification limit; we show them as not detected.",
     "attribution": "Source: Indiana Department of Environmental Management fixed station monitoring, through the Water Quality Portal."
   }
 }

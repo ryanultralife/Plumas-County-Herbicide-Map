@@ -54,6 +54,7 @@ SUMMARY_PATH = HERE / "public_extract_summary.json"
 FOLLOWUP_PATH = HERE / "followup_monitoring_results.csv.gz"
 CA_COAST_PATH = HERE / "ca_coast_monitoring_results.csv.gz"
 INDIANA_PATH = HERE / "indiana_monitoring_results.csv.gz"
+INDIANA_DATASET = "in_idem_fixed_station_wqp"
 SDWIS_DATASET = "ca_bay_socal_sdwis"
 SDWIS_NOTE = (
     "Approximate system location: the center of this water system's service area, "
@@ -264,6 +265,30 @@ def hold_reason(row: dict) -> str | None:
         return None
     m = re.search(r"(?:^|; )hold=([a-z_]+)", row.get("qa_note") or "")
     return m.group(1) if m else None
+
+
+def indiana_one_per_sample(samples: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Show one Indiana result per chemical per sample.
+
+    IDEM measures some chemicals twice in one sample, in ng/L and in ug/L. The
+    ng/L result is shown. Held rows are already gone from samples, so a ug/L
+    result is shown when its ng/L partner was held. Other datasets pass through.
+    """
+    best: dict[tuple, dict] = {}
+    for row in samples:
+        if row.get("dataset") != INDIANA_DATASET:
+            continue
+        key = (row.get("sample_id"), row.get("analyte"))
+        kept = best.get(key)
+        if kept is None or (kept.get("unit") != "ng/L" and row.get("unit") == "ng/L"):
+            best[key] = row
+    shown, dropped = [], []
+    for row in samples:
+        if row.get("dataset") == INDIANA_DATASET and best[(row.get("sample_id"), row.get("analyte"))] is not row:
+            dropped.append(row)
+        else:
+            shown.append(row)
+    return shown, dropped
 
 
 def usgs_replicate_lines(path: Path) -> set[int]:
@@ -561,6 +586,10 @@ def build(out_dir: Path, replicate_path: Path, chem_stations: Path) -> dict:
             left_off_by_source[row.get("dataset") or ""] += 1
             continue
         samples.append(row)
+    samples, second_results = indiana_one_per_sample(samples)
+    for row in second_results:
+        left_off["indiana_second_result_same_sample"] += 1
+        left_off_by_source[row["dataset"]] += 1
 
     sites: dict[tuple, dict] = {}
     by_station: dict[tuple, tuple] = {}

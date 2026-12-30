@@ -28,4 +28,5 @@ spray map, with one line naming the area and years covered.
 indexes into `metadata.result_tables` to keep the file small; `js/water-tests.js`
 restores them on load. Drinking-water system results for the Bay Area and Southern
 California carry a seventh value: how many results that one result stands for.
-The California coverage and source notes and the Indiana source note are in `states.json`.
+The California and Indiana coverage and source notes are in `states.json`.
+`in.geojson` shows one result per chemical per sample, preferring ng/L over ug/L.

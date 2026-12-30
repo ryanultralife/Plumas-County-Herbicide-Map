@@ -42,7 +42,7 @@
     },
     "IN": {
       "sites": 38,
-      "results": 27407
+      "results": 26042
     }
   },
   "left_off": {
@@ -62,6 +62,7 @@
     "placeholder_coordinates": 209,
     "field_blank_contamination": 19,
     "suspected_spiked_sample": 26,
+    "indiana_second_result_same_sample": 1365,
     "no_coordinates": 52,
     "no_coordinates_CA": 52,
     "nid_impossible_latitude_held": 2,
@@ -89,7 +90,7 @@
     "ca_r8_ceden": 43,
     "ca_r9_ceden": 500,
     "ca_r9_surf": 10,
-    "in_idem_fixed_station_wqp": 73,
+    "in_idem_fixed_station_wqp": 1438,
     "cvrwqcb_pra279_passive": 10,
     "nid_aquatic_pesticide": 2,
     "ceden_plumas_pesticides": 6,

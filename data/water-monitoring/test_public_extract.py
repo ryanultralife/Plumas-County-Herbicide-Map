@@ -297,12 +297,20 @@ class PublicExtractTests(unittest.TestCase):
         self.assertEqual(left["field_blank_contamination"], 19)
         shown = self.files["IN"]["features"]
         self.assertEqual(len(shown), 38)
-        self.assertEqual(sum(f["properties"]["n"] for f in shown), 27480 - 73)
+        self.assertEqual(left["indiana_second_result_same_sample"], 1365)
+        self.assertEqual(sum(f["properties"]["n"] for f in shown), 27480 - 73 - 1365)
         sites = {f["properties"]["station_id"]: f["properties"] for f in shown}
         self.assertIn("state line with Illinois", sites["INSTOR_WQX-15201"]["location_note"])
         self.assertIn("state line with Ohio", sites["INSTOR_WQX-9941"]["location_note"])
+        self.assertIn("below the quantification limit", self.files["IN"]["metadata"]["coverage"])
+        zionsville = [r for r in sites["INSTOR_WQX-2376"]["results"] if r[0] == "2026-04-14" and r[1] == "Atrazine"]
+        self.assertEqual([(r[2], r[3], r[4]) for r in zionsville], [("detect", "44", "ng/L")])
+        fallback = [r for r in sites["INSTOR_WQX-15201"]["results"] if r[0] == "2024-11-21" and r[1] == "Atrazine"]
+        self.assertEqual([(r[3], r[4]) for r in fallback], [("0.54", "ug/L")])
         for p in sites.values():
             self.assertEqual(p["agency"], "Indiana Department of Environmental Management")
+            seen = [(r[0], r[1]) for r in p["results"]]
+            self.assertEqual(len(seen), len(set(seen)))
             for r in p["results"]:
                 self.assertIn(r[2], ("detect", "estimated", "non_detect"))
                 self.assertIn(r[4], ("ug/L", "ng/L"))
