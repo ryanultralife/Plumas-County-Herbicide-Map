@@ -10,6 +10,7 @@ obtained per county, via a Public Records Act (CPRA) request. (See
 ## Workflow
 1. **Generate letters:** `python build/gen_records_requests.py` → `letters/*.md`
    (one per priority county, ordered by spray volume; Plumas included as home county).
+   Existing letters and this README are preserved, including letters already sent.
 2. **Send** each letter. The recipient (verified county Ag Commissioner email or
    records portal) and the sender (spraymapca@gmail.com) are already filled in.
    Counties with no published AgComm email (e.g. Santa Barbara) use a public-records

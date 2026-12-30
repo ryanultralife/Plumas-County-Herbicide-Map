@@ -21,7 +21,7 @@ Preferred format: a machine-readable file (CSV or Excel); a column of operator/p
 
 This request serves the public interest in government transparency; please waive duplication fees if possible. If costs will exceed $25, please contact me first with an estimate.
 
-Please let me know within the 10-day period (Gov. Code section 7922.535) whether the records exist and when they will be produced.
+Please let me know within the 10-business-day period (Gov. Code section 7922.535) whether the records exist and when they will be produced.
 
 Thank you,
 SprayMap California
