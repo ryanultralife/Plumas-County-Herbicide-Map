@@ -31,8 +31,8 @@ The Pennsylvania page and map show these rows, and the Pennsylvania record count
 
 ## City of Albuquerque park pesticide application forms, 2026
 
-271 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 178 are clear and 93 are partly clear. 232 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 39 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 3,194.
+279 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 179 are clear and 100 are partly clear. 240 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 39 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 3,202.
 
-Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-48; 4-2026.pdf: 1-114; 5-2026.pdf: 1-78; 6-2026.pdf: 1-18; 7-2026.pdf: 1, 17, 34; 8-2026.pdf: 1, 20; 9-2026.pdf: 1, 40, 80; 11-2026.pdf: 1, 20, 40.
+Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-48; 4-2026.pdf: 1-114; 5-2026.pdf: 1-78; 6-2026.pdf: 1-26; 7-2026.pdf: 1, 17, 34; 8-2026.pdf: 1, 20; 9-2026.pdf: 1, 40, 80; 11-2026.pdf: 1, 20, 40.
 
-File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `62b64cba7cad21bf1ff87c60bb681315ffeeda01d4e1de9e6675b53c33413c35`.
+File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `b22c04fafd94751553ec0b9972b592786b94af8c48972069a7ecd311883f1fbd`.
