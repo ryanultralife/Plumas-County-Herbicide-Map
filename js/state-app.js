@@ -291,7 +291,7 @@
       '<div class="hm-cards"><a class="hm-card" href="?tab=map" data-go="map"><h3>The map</h3>Every record we hold with a location. Tap a dot for the product, the date and who did the work, wherever the record gives them.</a>' +
       '<a class="hm-card" href="/states/"><h3>All 50 states</h3>Open any other state&rsquo;s map. Use the States button any time to jump.</a>' +
       '<a class="hm-card" href="/partners/"><h3>Partners</h3>Organizations that work with SprayMap. See who is listed and how to partner.</a>' +
-      '<a class="hm-card" href="?tab=sci" data-go="sci"><h3>Herbicides &amp; science</h3>What common herbicides are, what the research says, and what is not well studied.</a>' +
+      '<a class="hm-card" href="?tab=sci" data-go="sci"><h3>Herbicides &amp; science</h3>The products named in these records, farm-use maps for common herbicides, and where to read the research.</a>' +
       '<a class="hm-card" href="?tab=data" data-go="data"><h3>Data &amp; trends</h3>Totals by year, county, pesticide class, product and operator, plus federal farm-use estimates.</a>' +
       '<a class="hm-card" href="?tab=raw" data-go="raw"><h3>Source data &amp; records requests</h3>Where every number comes from, the downloads, and what we have asked agencies for.</a>' +
       '<a class="hm-card" href="?tab=ledger" data-go="ledger"><h3>Transparency</h3>Who runs SprayMap and how every dollar is spent.</a>' +
@@ -668,12 +668,13 @@
   /* ---------- Herbicides & Science ---------- */
   function renderSciScope() {
     var T = totals(D, SCOPE), tc = topKey(T.cls), p = topList(T.prod, D.doc.products, 3).map(function (x) { return '<b>' + esc(x[0]) + '</b>'; });
-    $('sciHead').innerHTML = '<div class="card" style="border-left:4px solid #2E5E3A"><h2>What this means for ' + esc(where()) + '</h2><p><b>' + fmt(T.n) + '</b> records on the map' + (T.y0 ? ' (' + span(T.y0, T.y1) + ')' : '') + (tc ? '. Most common class: <b>' + clsLabel(tc) + '</b>, ' + Math.round(100 * T.cls[tc] / T.n) + '% of them' : '') + (p.length ? '. Products named most: ' + p.join(', ') : '. The records do not name the products') + '.</p><p class="sub">The figures above follow the selector.</p></div><div class="datedbanner"><b>The cards below come from the California page.</b> The chemistry applies anywhere. Where they say "here", and for every amount and water test, they mean Plumas County, California.';
+    $('sciHead').innerHTML = '<div class="card" style="border-left:4px solid #2E5E3A"><h2>What this means for ' + esc(where()) + '</h2><p><b>' + fmt(T.n) + '</b> records on the map' + (T.y0 ? ' (' + span(T.y0, T.y1) + ')' : '') + (tc ? '. Most common class: <b>' + clsLabel(tc) + '</b>, ' + Math.round(100 * T.cls[tc] / T.n) + '% of them' : '') + (p.length ? '. Products named most: ' + p.join(', ') : '. The records do not name the products') + '.</p><p class="sub">The figures above follow the selector.</p></div>';
   }
   function loadScience() {
     if (sciLoaded) return; sciLoaded = true;
-    fetch('/data/science-cards.html').then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) { $('sciCards').innerHTML = t; root.collapsifyCards($('sciview')); })
-      .catch(function () { sciLoaded = false; $('sciCards').innerHTML = '<div class="card"><p>These cards could not be loaded. <a href="/?tab=sci">Read them on the California page</a>.</p></div>'; });
+    var links = keep.chem ? [].slice.call(keep.chem.querySelectorAll('a[href]')).map(function (x) { return '<li><a href="' + esc(x.getAttribute('href')) + '">' + esc(x.textContent) + '</a></li>'; }).join('') : '';
+    $('sciCards').innerHTML = (links ? '<div class="card"><h2>Common herbicides in ' + esc(STATE.name) + '</h2><p>Each has its own map of farm use by county. The figures are USGS estimates, not spray records.</p><ul class="sa-plain">' + links + '</ul></div>' : '') +
+      '<div class="card"><h2>What the research says</h2><p>The research and water-test cards were written for Plumas County, California, and stay on <a href="/?tab=sci">the California page</a>.</p></div>';
   }
 
   /* ---------- Source Data ---------- */
@@ -756,7 +757,7 @@
     rest = rest.length > 1 ? rest.slice(0, -1).join(', ') + ' and ' + rest[rest.length - 1] : rest[0];
     if (t < T.n) bits.push(t ? fmt(t) + ' of the ' + fmt(T.n) + ' records are reported treatments. The rest are ' + rest + '.' : 'None of these records confirms a treatment. They are ' + rest + '.');
     var top = topKey(T.county), sum = 0; Object.keys(T.county).forEach(function (k) { sum += T.county[k]; });
-    if (T.n >= 200 && D.counties.length > 4 && T.county[top] / sum >= 0.6) bits.push(Math.floor(100 * T.county[top] / sum) + '% of them are in ' + countyName(D.counties[top], CODE) + ', so the rest of the state is still thin.');
+    if (T.n >= 200 && D.counties.length > 4 && T.county[top] / sum >= 0.6) bits.push(Math.floor(100 * T.county[top] / sum) + '% of the records are in ' + countyName(D.counties[top], CODE) + ', so the rest of the state is still thin.');
     if (few) bits.push('Records here are still thin: ' + fmt(T.n) + ' with a location so far. We are asking more agencies.');
     if (bits.length) $('saLead').insertAdjacentHTML('beforeend', ' <b>' + esc(bits.join(' ')) + '</b>');
     requestRows().then(function (j) { $('hmReq').textContent = fmt(j.rows.filter(function (r) { return r.sent; }).length); }).catch(function () { $('hmReq').textContent = '\u2014'; });
@@ -816,6 +817,7 @@
       setScope({}); render();
     }).catch(function (e) {
       if (root.console) root.console.error(e);
+      if (e && e.message === 'closed') { plain(); return; }   /* switched off in the database: show the plain page */
       var t = 'The records could not be loaded right now. Try again in a moment.';
       $('mapStat').textContent = t; $('mapStat').classList.add('msopen'); $('dataWrap').innerHTML = '<div class="card"><p>' + t + '</p></div>'; $('srcWrap').innerHTML = '<div class="card"><p>' + t + '</p></div>';
       ['hmMapped', 'hmPlaces', 'hmAcres', 'hmReq'].forEach(function (id) { $(id).textContent = '\u2014'; }); $('hmAsOf').textContent = t;

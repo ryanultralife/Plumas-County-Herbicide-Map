@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Copy the parts of the California page that every state page shares.
 
-The state pages (js/state-app.js) use the same look, the same Transparency tab and the same
-science cards as index.html. index.html stays the one place to edit them. After changing its
-styles, its ledger or donate code, or its science cards, run:
+The state pages (js/state-app.js) use the same look and the same Transparency tab as index.html.
+index.html stays the one place to edit them. After changing its styles or its ledger or donate
+code, run:
 
     python3 build/gen_state_app.py          write the shared copies
     python3 build/gen_state_app.py --check  fail if a copy is out of date
@@ -26,17 +26,9 @@ def shared(html):
     ledger = html[a:b].strip().replace("fetch('data/ledger.json'", "fetch('/data/ledger.json'")
     if re.search(r"fetch\('data/", ledger):
         raise SystemExit('a relative data path is left in the ledger block')
-    a = html.index('</div>', html.index('id="sciScope"')) + len('</div>')
-    b = html.index('<div id="workview">')
-    sci = html[a:b].strip()
-    if not sci.endswith('</div></div>'):
-        raise SystemExit('the science view does not end where expected')
-    sci = sci[:-len('</div></div>')]
-    sci = re.sub(r'href="(?=data/)', 'href="/', sci)
     return {
         'css/site-tabs.css': '/* %s */\n%s\n' % (NOTE, css.strip()),
         'js/ledger-donate.js': '/* %s */\n%s\n' % (NOTE, ledger),
-        'data/science-cards.html': '<!-- %s -->\n%s\n' % (NOTE, sci),
     }
 
 

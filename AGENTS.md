@@ -56,9 +56,13 @@ Every page in `states/<state>/` loads `js/state-app.js`, which gives it the Cali
 clickable dots. Keep that one script line in each page's `<head>`, and keep the plain page under it: search
 engines and readers without JavaScript see it.
 
-- The look, the Transparency tab and the science cards are copies of `index.html`. After changing any of
+- The look and the Transparency tab are copies of `index.html`. After changing any of
   those there, run `python3 build/gen_state_app.py`. The `Application counts` check fails until you do.
 - The dots come from the database, one prepared document per state. New records from a source that is already
   listed show after that state is rebuilt. A new source stays off the pages until someone has checked it for
   private names, addresses and contacts and added it to `staging.state_page_sources`.
+- `.github/workflows/refresh-state-pages.yml` rebuilds every state once a day, before the evening publish. A
+  state that would lose more than 30% of its records keeps its old page and the run fails, so look at that
+  source before anything else.
+- The research and water-test cards stay on the California page. The state pages link to them and do not repeat them.
 - Plans, permits and standing routes are never counted as spraying, and estimates are never drawn as dots.

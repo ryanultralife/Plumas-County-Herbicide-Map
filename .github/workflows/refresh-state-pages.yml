@@ -1,0 +1,26 @@
+name: Refresh the state pages
+
+# Rebuilds each state page's prepared records once a day, before the evening publish. It builds nothing on
+# Vercel: the pages read the result from the database.
+on:
+  schedule:
+    - cron: '25 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh-state-pages
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node scripts/refresh_state_pages.mjs
