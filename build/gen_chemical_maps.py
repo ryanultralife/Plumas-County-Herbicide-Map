@@ -551,12 +551,105 @@ STATE_FIGURES_SECTION = (
     "</section>"
 )
 
+FIGURES_ONLY_SECTION = (
+    '<section class="state-figures" id="state-figures">'
+    "<h2>Figures published by the state</h2>"
+    '<p class="lead-note">These figures are published by the state as sales, reported use, or surveys. '
+    "They are not spray totals.</p>"
+    '<div id="state-figures-body"><p class="note">Loading the state figures.</p></div>'
+    "</section>"
+)
+
 
 def state_figures_relpath(slug, state_slug):
     path = ROOT / "data" / "state_figures" / slug / f"{state_slug}.json"
     if path.is_file():
         return f"/data/state_figures/{slug}/{state_slug}.json"
     return ""
+
+
+def figures_only_pages():
+    index_path = ROOT / "data" / "state_figures" / "index.json"
+    if not index_path.is_file():
+        return []
+    payload = json.loads(index_path.read_text())
+    out = []
+    for item in payload.get("files", []):
+        page = ROOT / "states" / item["state"] / "chemicals" / item["chemical"] / "index.html"
+        if not page.is_file():
+            out.append(item)
+            continue
+        text = page.read_text(encoding="utf-8")
+        if 'data-source="state-figures"' in text:
+            out.append(item)
+    return out
+
+
+def figures_only_html(item):
+    slug = item["chemical"]
+    state_slug = item["state"]
+    chem_name = CHEM_BY_SLUG[slug][1]
+    state_name = STATE_NAMES[item["state_abbr"]]
+    figures_path = "/" + item["path"]
+    data = json.loads((ROOT / item["path"]).read_text())
+    years = []
+    county_names = set()
+    for kind in data.get("kinds", {}).values():
+        for entry in kind.get("statewide") or []:
+            years.append(int(entry["year"]))
+        county_names.update((kind.get("counties") or {}).keys())
+    year_label = f"{min(years)}–{max(years)}" if years and min(years) != max(years) else (str(years[0]) if years else "")
+    switch = []
+    for other, name, _ in CHEMS:
+        other_page = ROOT / "states" / state_slug / "chemicals" / other / "index.html"
+        other_figures = ROOT / "data" / "state_figures" / other / f"{state_slug}.json"
+        if other != slug and not other_page.is_file() and not other_figures.is_file():
+            continue
+        if other == slug:
+            switch.append(f'<li><span class="here">{html_escape(name)}</span></li>')
+        elif other_page.is_file() or other_figures.is_file():
+            switch.append(f'<li><a href="/states/{state_slug}/chemicals/{other}/">{html_escape(name)}</a></li>')
+    lookup = lookup_block() if county_names else ""
+    desc = (
+        f"{chem_name} figures for {state_name} published by the state"
+        + (f", {year_label}" if year_label else "")
+        + ". These are sales, reported use, or survey figures. They are not spray totals."
+    )
+    image = f"/states/maps/{item['state_abbr'].lower()}.png"
+    return page_html(
+        title=f"{chem_name} figures, {state_name} | SprayMap",
+        description=desc,
+        canonical=f"/states/{state_slug}/chemicals/{slug}/",
+        image=image,
+        image_alt=f"{state_name} public herbicide and pesticide map by SprayMap",
+        h1=f"{chem_name} in {state_name}",
+        sub="Figures published by the state. These are sales, reported use, or survey figures. They are not spray totals.",
+        svg="",
+        panel=(
+            f'<div class="chem-switch"><h2>Switch chemical</h2><ul>{"".join(switch)}</ul></div>'
+            + lookup
+            + f'<div class="actions"><a class="btn primary" href="/states/{state_slug}/">{html_escape(state_name)} state map</a>'
+            + f'<a class="btn secondary" href="/chemicals/{slug}/">National {html_escape(chem_name)} map</a></div>'
+            + '<p class="note">These figures come from state records. They are not spray totals.</p>'
+        ),
+        legend="",
+        source_note="Sources are linked beside each figure.",
+        extra_head=(
+            f'<div id="chem-page" data-chem="{slug}" data-scope="state" data-state="{item["state_abbr"]}" '
+            f'data-source="state-figures" data-state-figures="{figures_path}" hidden></div>'
+        ),
+        after_layout=FIGURES_ONLY_SECTION,
+        show_map=False,
+    )
+
+
+def write_figures_only_pages():
+    written = []
+    for item in figures_only_pages():
+        path = ROOT / "states" / item["state"] / "chemicals" / item["chemical"] / "index.html"
+        write_html(path, figures_only_html(item))
+        written.append(item)
+    return written
 
 
 def usgs_note_with_state_figures(latest_year):
@@ -570,7 +663,7 @@ def usgs_note_with_state_figures(latest_year):
     )
 
 
-def page_html(*, title, description, canonical, image, image_alt, h1, sub, svg, panel, source_note, extra_head="", legend="", usgs_note="", after_layout=""):
+def page_html(*, title, description, canonical, image, image_alt, h1, sub, svg, panel, source_note, extra_head="", legend="", usgs_note="", after_layout="", show_map=True):
     img_url = SITE + image
     can_url = SITE + canonical
     return f"""<!DOCTYPE html>
@@ -602,10 +695,7 @@ def page_html(*, title, description, canonical, image, image_alt, h1, sub, svg, 
 <h1>{h1}</h1><p class="sub">{sub}</p>
 {usgs_note}
 <div id="county-banner" class="county-banner" hidden></div>
-<div class="layout">
-<figure class="map">{svg}<div class="hint">Click a county or use the lookup. Add ?county=Name to highlight it.</div>
-{legend}
-</figure>
+{('<div class="layout figures-only">' if not show_map else '<div class="layout"><figure class="map">' + svg + '<div class="hint">Click a county or use the lookup. Add ?county=Name to highlight it.</div>' + legend + '</figure>')}
 <aside class="panel">
 {panel}
 </aside></div>
@@ -785,6 +875,10 @@ def main():
     available_by_state = defaultdict(set)
     for abbr, slug in live_state:
         available_by_state[abbr].add(slug)
+    figures_index = ROOT / "data" / "state_figures" / "index.json"
+    if figures_index.is_file():
+        for item in json.loads(figures_index.read_text()).get("files", []):
+            available_by_state[item["state_abbr"]].add(item["chemical"])
 
     print("rendering", len(live_state), "state pages,", len(live_ca), "CA pages, 8 national")
 
@@ -1044,7 +1138,7 @@ def main():
         "generated": "2026-12-29",
         "kg_to_lb": KG_TO_LB,
         "usgs_years": {"final": [2013, 2014, 2015, 2016, 2017], "preliminary": [2018, 2019], "paraquat_glufosinate_end": 2018},
-        "skip_rule": f"State-chemical pages are omitted when there are no county rows or the high estimate (USGS) or reported pounds (California) is under {MIN_HIGH_LB} lb.",
+        "skip_rule": f"USGS state-chemical map pages are omitted when there are no county rows or the high estimate is under {MIN_HIGH_LB} lb. A figures-only page is still published when the state has newer published figures for that chemical.",
         "reconcile_farm_use_estimates": {
             "compared_state_years": recon["compared"],
             "mismatches": len(recon["mismatches"]),
@@ -1057,6 +1151,25 @@ def main():
         "california": ca_index,
         "page_count": len(pages),
     }
+    for item in write_figures_only_pages():
+        data = json.loads((ROOT / item["path"]).read_text())
+        years = []
+        for kind in data.get("kinds", {}).values():
+            years.extend(int(entry["year"]) for entry in kind.get("statewide") or [])
+        year_label = f"{min(years)}-{max(years)}" if years and min(years) != max(years) else (str(years[0]) if years else "")
+        pages.append({
+            "url": f"{SITE}/states/{item['state']}/chemicals/{item['chemical']}/",
+            "chem": item["chemical"], "scope": "state", "state": item["state_abbr"],
+            "place": STATE_NAMES[item["state_abbr"]],
+            "years": year_label,
+            "source": "State-published figures, not USGS estimates and not spray totals",
+            "latest_year": max(years) if years else None,
+            "figures_only": True,
+        })
+        skipped[:] = [row for row in skipped if not (row.get("state") == item["state_abbr"] and row.get("chem") == item["chemical"])]
+    index["pages"] = pages
+    index["skipped"] = skipped
+    index["page_count"] = len(pages)
     (ROOT / "data" / "chemical_links_index.json").write_text(json.dumps(index, separators=(",", ":"), ensure_ascii=False) + "\n")
     print("pages", len(pages), "skipped", len(skipped))
     print("index bytes", (ROOT / "data" / "chemical_links_index.json").stat().st_size)

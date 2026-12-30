@@ -32,9 +32,16 @@ def section_for(slug: str) -> str:
     abbr = SLUG_TO_ABBR.get(slug)
     links = []
     if abbr in ("AK", "HI") or not abbr:
-        note = "USGS county estimates used on these chemical maps cover the 48 contiguous states. Open a national chemical map."
+        live = {p["chem"] for p in INDEX["pages"] if p.get("state") == abbr}
+        if abbr == "HI" and live:
+            note = "Hawaii pages for atrazine, paraquat, and simazine show figures published by the state. The other chemicals open the national maps."
+        else:
+            note = "USGS county estimates used on these chemical maps cover the 48 contiguous states. Open a national chemical map."
         for chem, name in CHEM_NAMES.items():
-            links.append(f'<li><a href="/chemicals/{chem}/">{name}</a></li>')
+            if chem in live:
+                links.append(f'<li><a href="/states/{slug}/chemicals/{chem}/">{name}</a></li>')
+            else:
+                links.append(f'<li><a href="/chemicals/{chem}/">{name}</a></li>')
     elif abbr == "CA":
         note = "California chemical maps use CDPR reported use."
         for chem, name in CHEM_NAMES.items():

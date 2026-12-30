@@ -332,7 +332,15 @@
   function fmtAmount(n) {
     var x = Number(n);
     if (!isFinite(x)) return '';
-    return x.toLocaleString('en-US', { maximumFractionDigits: 2 });
+    if (x > 0 && x < 1) return 'less than 1';
+    return Math.round(x).toLocaleString('en-US');
+  }
+
+  function amountText(entry) {
+    var amount = fmtAmount(entry.amount);
+    var basis = basisLabel(entry);
+    if (amount === 'less than 1') return 'less than 1 ' + basis;
+    return amount + ' ' + basis;
   }
 
   function hasAmount(entry) {
@@ -374,6 +382,11 @@
     groups.forEach(function (group) {
       group.entries.sort(function (a, b) { return Number(b.year) - Number(a.year); });
     });
+    groups.sort(function (a, b) {
+      var ay = a.entries.length ? Number(a.entries[0].year) : 0;
+      var by = b.entries.length ? Number(b.entries[0].year) : 0;
+      return by - ay;
+    });
     return groups;
   }
 
@@ -399,6 +412,29 @@
     return out;
   }
 
+  function sharedCaveats(entries) {
+    if (!entries || !entries.length) return [];
+    var shared = (entries[0].caveats || []).slice();
+    entries.forEach(function (entry) {
+      var have = entry.caveats || [];
+      shared = shared.filter(function (caveat) { return have.indexOf(caveat) >= 0; });
+    });
+    return shared;
+  }
+
+  function extraCaveats(entry, shared) {
+    return (entry && entry.caveats || []).filter(function (caveat) {
+      return shared.indexOf(caveat) < 0;
+    });
+  }
+
+  function caveatList(caveats) {
+    if (!caveats.length) return '';
+    var html = '<ul class="caveats">';
+    caveats.forEach(function (caveat) { html += '<li>' + htmlEscape(caveat) + '</li>'; });
+    return html + '</ul>';
+  }
+
   function sourceHtml(entry) {
     if (!entry) return '';
     var name = htmlEscape(entry.source_name || 'State source');
@@ -422,28 +458,31 @@
       var note = entry.note || 'This figure was not published. It is missing, not zero.';
       return '<li><strong>' + year + place + ':</strong> ' + htmlEscape(note) + '</li>';
     }
-    return '<li><strong>' + year + place + ':</strong> ' + htmlEscape(fmtAmount(entry.amount)) +
-      ' ' + htmlEscape(basisLabel(entry)) + '</li>';
+    return '<li><strong>' + year + place + ':</strong> ' + htmlEscape(amountText(entry)) + '</li>';
+  }
+
+  function figureLineWithCaveats(entry, placeLabel, shared) {
+    var html = figureLine(entry, placeLabel);
+    var extra = extraCaveats(entry, shared);
+    if (extra.length) html += '<li class="year-caveats">' + htmlEscape(extra.join(' ')) + '</li>';
+    return html;
   }
 
   function renderGroup(group, placeLabel) {
     var lead = newestAmountEntry(group.entries);
     var html = '<div class="figure-group">';
     html += '<p class="unit-basis">' + htmlEscape(basisLabel(group.entries[0] || group)) + '</p>';
+    var shared = sharedCaveats(group.entries);
     if (lead) {
       html += '<p class="figure-lead"><strong>' + htmlEscape(lead.year) +
         (placeLabel ? ' · ' + htmlEscape(placeLabel) : '') + ':</strong> ' +
-        htmlEscape(fmtAmount(lead.amount)) + ' ' + htmlEscape(basisLabel(lead)) + '</p>';
+        htmlEscape(amountText(lead)) + '</p>';
       html += '<p class="figure-source">Source: ' + sourceHtml(lead) + '</p>';
+      html += caveatList(shared.concat(extraCaveats(lead, shared)));
     } else if (group.entries.length) {
       html += '<p class="figure-lead">' + htmlEscape(group.entries[0].note || 'This figure was not published. It is missing, not zero.') + '</p>';
       html += '<p class="figure-source">Source: ' + sourceHtml(group.entries[0]) + '</p>';
-    }
-    var caveats = uniqueCaveats(group.entries);
-    if (caveats.length) {
-      html += '<ul class="caveats">';
-      caveats.forEach(function (caveat) { html += '<li>' + htmlEscape(caveat) + '</li>'; });
-      html += '</ul>';
+      html += caveatList(shared.concat(extraCaveats(group.entries[0], shared)));
     }
     var newerNotes = [];
     var earlier = [];
@@ -454,13 +493,13 @@
     });
     if (newerNotes.length) {
       html += '<ul class="newer-notes">';
-      newerNotes.forEach(function (entry) { html += figureLine(entry, placeLabel); });
+      newerNotes.forEach(function (entry) { html += figureLineWithCaveats(entry, placeLabel, shared); });
       html += '</ul>';
     }
     if (earlier.length) {
       html += '<details class="earlier-years"><summary>Earlier years</summary><ul>';
       earlier.forEach(function (entry) {
-        html += figureLine(entry, placeLabel);
+        html += figureLineWithCaveats(entry, placeLabel, shared);
         if (lead && entry.source_url && entry.source_url !== lead.source_url) {
           html += '<li class="figure-source">Source: ' + sourceHtml(entry) + '</li>';
         }
@@ -551,6 +590,66 @@
     body.innerHTML = stateFiguresHtml(stateFigures, selectedCounty);
   }
 
+  function figureCountyNames(data) {
+    var names = {};
+    Object.keys((data && data.kinds) || {}).forEach(function (kind) {
+      Object.keys((data.kinds[kind].counties) || {}).forEach(function (name) { names[name] = 1; });
+    });
+    return Object.keys(names).sort();
+  }
+
+  function applyFiguresCounty(query, push) {
+    var box = document.getElementById('county-hit');
+    var input = document.getElementById('county-input');
+    var select = document.getElementById('county-select');
+    if (!query) {
+      selectedCounty = '';
+      if (box) box.innerHTML = '';
+      renderStateFigures();
+      return;
+    }
+    var names = figureCountyNames(stateFigures);
+    var match = countyKeyMatch(names.reduce(function (acc, name) { acc[name] = 1; return acc; }, {}), query);
+    selectedCounty = match || String(query).replace(/ County$/i, '');
+    if (input) input.value = selectedCounty;
+    if (select && match) select.value = match;
+    if (box) {
+      box.innerHTML = match
+        ? '<div class="hit"><strong>' + htmlEscape(countyPlaceName(match)) + '</strong><div>Figures for this county are in the section below.</div></div>'
+        : '<p class="miss">No county matched that name. Missing is not zero.</p>';
+    }
+    renderStateFigures();
+    if (push && root.history && root.history.replaceState) {
+      var url = new URL(root.location.href);
+      url.searchParams.set('county', selectedCounty);
+      root.history.replaceState({}, '', url.pathname + url.search);
+    }
+  }
+
+  function startFiguresOnly() {
+    var select = document.getElementById('county-select');
+    var input = document.getElementById('county-input');
+    var names = figureCountyNames(stateFigures);
+    if (select) {
+      var html = '<option value="">Look up a county</option>';
+      names.forEach(function (name) {
+        html += '<option value="' + htmlEscape(name) + '">' + htmlEscape(countyPlaceName(name)) + '</option>';
+      });
+      select.innerHTML = html;
+      select.addEventListener('change', function () {
+        applyFiguresCounty(select.value, true);
+      });
+    }
+    var form = document.getElementById('county-form');
+    if (form) form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      applyFiguresCounty(input && input.value, true);
+    });
+    var initial = qs('county');
+    if (initial) applyFiguresCounty(initial, false);
+    else renderStateFigures();
+  }
+
   function loadStateFigures() {
     var page = document.getElementById('chem-page');
     var path = page && page.getAttribute('data-state-figures');
@@ -565,7 +664,8 @@
       return r.json();
     }).then(function (data) {
       stateFigures = data;
-      renderStateFigures();
+      if (page.getAttribute('data-source') === 'state-figures') startFiguresOnly();
+      else renderStateFigures();
     }).catch(function () {
       if (body) body.innerHTML = '<p class="note">The state figures could not be loaded.</p>';
     });
@@ -574,6 +674,8 @@
   function boot() {
     if (!document.getElementById('chem-page')) return;
     loadStateFigures();
+    var meta = pageMeta();
+    if (meta && meta.source === 'state-figures') return;
     fetch('/data/chemical_links_index.json').then(function (r) {
       if (!r.ok) throw new Error('index ' + r.status);
       return r.json();
@@ -596,6 +698,7 @@
     covers2020: covers2020,
     newerRecordsLine: newerRecordsLine,
     stateFiguresHtml: stateFiguresHtml,
-    countyKeyMatch: countyKeyMatch
+    countyKeyMatch: countyKeyMatch,
+    fmtAmount: fmtAmount
   };
 })(typeof window !== 'undefined' ? window : this);
