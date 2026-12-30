@@ -1,0 +1,39 @@
+name: Publish the site
+
+# Owner's rule, 2026-12-29: one publish each evening, urgent fixes right away. See AGENTS.md.
+on:
+  schedule:
+    # 5:10 PM Pacific is 00:10 UTC in summer and 01:10 UTC in winter. The later runs are only a safety net
+    # for a late or missed start: scripts/publish.sh does nothing before 5 PM or once that evening is done.
+    - cron: '10 0-4 * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: Why can't this wait for the evening publish?
+        required: true
+
+permissions:
+  contents: write
+  statuses: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # On a push, run only when the merge commit's title starts with [urgent].
+    if: github.event_name != 'push' || startsWith(github.event.head_commit.message, '[urgent]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+      - run: scripts/publish.sh ${{ github.event_name == 'schedule' && 'evening' || 'urgent' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
