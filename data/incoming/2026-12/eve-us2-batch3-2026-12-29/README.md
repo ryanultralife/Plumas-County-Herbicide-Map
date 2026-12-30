@@ -25,10 +25,12 @@ A spread of application pages was read first. The handwriting is readable, so al
 - Two forms give a date range and do not write the year. The year is taken from the 2026 records file.
 - Amounts are recorded as written, in ounces or gallons of product. No acres are recorded, so acres are blank.
 
-File: `pa_lancaster_county_park_facility_spray_records_2026.csv`, SHA-256 `19c5c32fc9dfbbfbc3af711d29130d53567afb655f8401f5a56078db79f35224`.
+File: `pa_lancaster_county_park_facility_spray_records_2026.csv`, SHA-256 `f7c745ad554c7b2955bdf1956c1376221bba01188655587a8912961fe8533486`.
 
 The Pennsylvania page lists these rows, and the Pennsylvania record count is 9,224. Earlier years are not transcribed.
 
 ## City of Albuquerque park pesticide application forms, 2026 pilot
 
 25 forms from the 2026 scans, spread across the February to November files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. 21 are clear and 4 are partly clear; none were unusable. 19 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 6 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 2,948.
+
+File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `7ca38514f4cfaaa3bf1b14cebba94452e393b79af6c9e5b1f5e7ebba0851f756`.
