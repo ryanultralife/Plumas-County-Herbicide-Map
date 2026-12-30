@@ -12,8 +12,7 @@ Prepared, not sent and not submitted. Nothing in this folder has been sent or fi
 - Each email goes to an office-level address published by the agency or, where the agency's own site could not be read, by the county Local Agency Formation Commission. Source in each file header. MX was confirmed for every email domain on 2026-12-30.
 - The tracker, Sent and Drafts were checked. No earlier request was found for the new agencies.
 - All 16 Gmail drafts were updated in place with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain.
-
-## Requests
+- A later correction run added corrected requests for Calabasas and Vista after their original emails were rejected by sender restrictions on the City Clerk groups. Both reuse the original clean text. No other delivered copy was found for either city.
 
 | File | Agency | County | Tracker row | Where it is |
 |---|---|---|---|---|
@@ -39,6 +38,8 @@ Prepared, not sent and not submitted. Nothing in this folder has been sent or fi
 | 20-ca-costa-mesa-city-portal.txt | City of Costa Mesa (CA), City Clerk's Office | Orange | ca-costa-mesa-city-herbicide | Form text prepared, not submitted: https://www.costamesaca.gov/government/departments-and-divisions/city-clerk/make-a-public-records-request/online-public-records-request |
 | 21-ca-ione-city-portal.txt | City of Ione (CA), City Clerk's Office | Amador | ca-ione-city-herbicide | Form text prepared, not submitted: https://www.ione.ca.gov/email-contact/node/321/field_email |
 | 22-ca-sutter-yuba-mvcd-portal.txt | Sutter-Yuba Mosquito and Vector Control District (CA) | Sutter and Yuba Counties | ca-sutter-yuba-mvcd-pesticide | Form text prepared, not submitted: https://sutter-yubamvcd.org/contact-information/mosquito-questions/ |
+| 23-ca-calabasas-city.txt | City of Calabasas (CA), City Clerk's Office | Los Angeles | ca-calabasas-city-herbicide | Unsent Gmail draft r-7932297161639018791; updated in place; labeled Records Requests; checked, no redirect |
+| 24-ca-vista-city-portal.txt | City of Vista (CA), City Clerk's Office | San Diego | ca-vista-city-herbicide | Form text prepared, not submitted: https://www.vista.gov/city-hall/city-clerk/public-records-request |
 
 ## Form requirements
 
@@ -47,6 +48,7 @@ Prepared, not sent and not submitted. Nothing in this folder has been sent or fi
 - Costa Mesa: https://www.costamesaca.gov/government/departments-and-divisions/city-clerk/make-a-public-records-request/online-public-records-request — Page 1 asks for name, mailing address, email and phone; none of these fields was visibly marked required. Page 2 of the form was not viewed, so any further requirements, including a signature, identification, residency, certification or a human check, are unknown. Check page 2 before submitting. Payment: the city charges direct copying costs.
 - Ione: https://www.ione.ca.gov/email-contact/node/321/field_email — Form fields: name, email, subject and message. Use the subject and the body below as the message. Human check: the form uses reCAPTCHA. No signature, identification, residency, payment or certification field was reported.
 - Sutter-Yuba Mosquito and Vector Control District: https://sutter-yubamvcd.org/contact-information/mosquito-questions/ — Required: name, email and question. Paste the body below into the question field. No signature, identification, residency, payment or certification field was reported.
+- Vista: https://www.vista.gov/city-hall/city-clerk/public-records-request — Use the Public Records Request form linked on this page. The form fields were unreadable, so requirements are unknown, including any signature, ID, residency, payment or certification. Check before submitting.
 
 ## Still skipped
 
