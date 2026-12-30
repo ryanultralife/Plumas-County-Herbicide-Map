@@ -29,4 +29,4 @@ Applied to Arizona source 193, four rows meet that rule:
 
 Three other rows have reported acres at least 5 times the site units, but GIS acres support the reported acres, so they stay: 3642077, 7750286 and 7750377.
 
-The four candidate rows are listed in `az-acreage-mismatch-candidates.csv`. They are still in source 193. The database removal did not run, so the staged CSV and the Arizona page and map were left unchanged.
+The four candidate rows are listed in `az-acreage-mismatch-candidates.csv`. They are still loaded in source 193. The staged CSV and the Arizona page and map were left unchanged.

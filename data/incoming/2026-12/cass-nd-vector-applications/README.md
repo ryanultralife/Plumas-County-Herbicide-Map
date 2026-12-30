@@ -41,7 +41,7 @@ The sheet has no latitude or longitude. Location is a numeric site code and PLSS
 
 Rows with a valid Cass County PLSS section (section 1 through 36) are placed at the centre of that one-square-mile section and labeled approximate section-level locations. Where the source 78 backup has a section coordinate that falls inside Cass County, that coordinate is reused. Source 77 is city and rural adulticide spray areas, not PLSS sections, so it does not supply section centres. Remaining Cass sections use the centroid of the BLM National PLSS section polygon. Where a source 78 coordinate falls outside the Census TIGER Cass County boundary and the BLM centroid falls inside, the BLM centroid is used.
 
-Mapped: 10,130 rows in 250 sections. Of those, 8,230 rows reuse a source 78 section coordinate and 1,900 use a BLM PLSS centroid. All 250 mapped points fall inside Cass County.
+Mapped: 10,131 rows in 250 sections. Of those, 8,230 rows reuse a source 78 section coordinate and 1,901 use a BLM PLSS centroid. All 250 mapped points fall inside Cass County.
 
 Unmapped: 10,649 rows.
 
@@ -82,10 +82,10 @@ After this change, source 175 is:
 
 | State | Rows | Mapped | Unmapped |
 |---|---:|---:|---:|
-| North Dakota, Cass County | 19,192 | 10,130 | 9,062 |
+| North Dakota, Cass County | 19,192 | 10,131 | 9,061 |
 | Minnesota, Clay County | 1,587 | 1,587 | 0 |
 
-North Dakota mapped records are 50,400. Minnesota mapped records are 2,211. State record totals are unchanged: North Dakota 59,634 and Minnesota 3,565.
+North Dakota mapped records are 50,401. Minnesota mapped records are 2,211. State record totals are unchanged: North Dakota 59,634 and Minnesota 3,565.
 
 Some of those sections are only partly inside Moorhead. Dilworth reports that it does its own mosquito spraying. The section centres are in Clay County, Minnesota, and the rows are staged as Clay County rather than assigned to a city.
 
