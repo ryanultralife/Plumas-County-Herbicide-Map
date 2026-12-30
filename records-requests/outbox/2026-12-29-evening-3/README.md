@@ -12,6 +12,8 @@ Requester details are included in an emailed request only when the agency asks f
 
 Label check: all 18 Gmail drafts carry the Records Requests label. Stored snippets and raw source were checked, and none contain a google.com/url redirect.
 
+Willows, Lindsay, Atwater, Selma, La Habra Heights and Taft were prepared as plain emails because the California Public Records Act does not require a form.
+
 ## Drafts
 
 | File | Agency | Tracker row | Where it is |
@@ -40,10 +42,10 @@ Label check: all 18 Gmail drafts carry the Records Requests label. Stored snippe
 | File | Agency | Tracker row | Where it is |
 |---|---|---|---|
 | 19-blm-nv-elko-district-foia-portal.txt | Bureau of Land Management, Nevada State Office FOIA, Elko District Office records | blm-nv-elko-district-foia | Portal text prepared, not submitted |
+| 20-fl-indian-river-county-portal.txt | Indian River County (FL), public records, JustFOIA portal | fl-indian-river-county-herbicide | Portal text prepared, not submitted |
 
 ## Not drafted as email
 
-- Indian River County, Florida: the official public records page lists the JustFOIA portal, phone, mail and in person. No email route was listed, so no email draft was prepared.
 - Florida Department of Agriculture and Consumer Services (fl-fdacs-pesticide-records): the Public Records Requests page and the Contact Us page do not list a direct public-records email. The existing portal text and tracker row were left unchanged.
 - Bradbury, California: the records form has a signature line and a fee agreement, and the city policy says requests are submitted on that form. Not drafted.
 - Stanton, California: the public records request form has a signature line. Not drafted.

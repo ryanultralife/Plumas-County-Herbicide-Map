@@ -28964,6 +28964,20 @@
       "outcome": null,
       "effect": null,
       "notes": "[2026-12-29 evening third batch] Portal text prepared, not submitted. BLM accepts FOIA requests electronically only through the FOIA Request Form or FOIA.gov, so this is not an email draft. No earlier BLM FOIA covering the Elko District was found. Existing BLM rows cover BLM California, the Carson City District Bug Fire work, and BLM Alaska. Copy: records-requests/outbox/2026-12-29-evening-3/19-blm-nv-elko-district-foia-portal.txt."
+    },
+    {
+      "id": "fl-indian-river-county-herbicide",
+      "agency": "Indian River County (FL), public records, JustFOIA portal",
+      "county": "Indian River County, FL",
+      "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
+      "channel": "JustFOIA portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2026-12-29 evening third batch] Portal text prepared, not submitted. The county public records page lists the JustFOIA portal https://indianriver.justfoia.com/publicportal/, phone, mail and in person, and lists no email route, so this is not an email draft. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-29-evening-3/20-fl-indian-river-county-portal.txt."
     }
   ]
 }
