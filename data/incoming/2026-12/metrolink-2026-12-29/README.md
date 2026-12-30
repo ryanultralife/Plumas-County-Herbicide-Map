@@ -119,10 +119,10 @@ Spray log entries that cross a line keep both counties. No coordinates are deriv
 
 ### Public view
 
-The site has no public view for these logs. The Caltrans work-order layer is specific to Caltrans districts
-and needs a point for each order, and `staging.spray_log_detail` has no public reader. A simple view would
-export the logs to a JSON file and show them as a table by campaign and subdivision, or place them on the
-rail lines by milepost in a new map layer kept outside application totals.
+The logs are on [/spray-logs/](https://www.spraymapca.org/spray-logs/), as a table of acres and gallons of
+spray mix by campaign and by line. The format and generator are in `data/spray-logs/`. These gallons and
+acres stay out of application totals and spray totals. Mileposts are not mapped. The March 2026
+pre-emergent product amounts remain the 92 `cpra-metrolink` rows in `public.applications`.
 
 ## Reference material
 
