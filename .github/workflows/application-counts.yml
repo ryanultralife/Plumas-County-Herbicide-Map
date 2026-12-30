@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Counting tests
-        run: node --test js/oregon-map.test.mjs scripts/check_application_counts.test.mjs
+        run: node --test js/oregon-map.test.mjs scripts/check_application_counts.test.mjs js/ingest-log.test.mjs && python3 build/test_log_ingest.py
       - name: Water test extract and map layer
         run: python3 data/water-monitoring/test_public_extract.py && node --test js/water-tests.test.mjs js/visitor-geo.test.mjs js/home-inset.test.mjs js/planned-use.test.mjs js/caltrans-work-orders.test.mjs js/chemical-map.test.mjs middleware.test.mjs
       - name: Chemical pages and search files

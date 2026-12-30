@@ -119,8 +119,14 @@ class PublicExtractTests(unittest.TestCase):
         self.assertIn("public.applications", self.summary["not_written_to"])
         ingest = json.loads((ROOT / "data" / "ingest_log.json").read_text(encoding="utf-8"))
         blob = json.dumps(ingest)
-        self.assertNotIn("water_tests", blob)
         self.assertNotIn("water_monitoring_results", blob)
+        for load in ingest.get("loads", []):
+            if load.get("kind") != "water_tests":
+                continue
+            raw = load.get("state")
+            states = raw if isinstance(raw, list) else ([raw] if raw else ["CA"])
+            self.assertTrue(states, load)
+            self.assertTrue(all(str(s).upper() != "CA" for s in states), load)
 
     def test_non_pesticides_negatives_and_one_site_per_system(self):
         banned = (

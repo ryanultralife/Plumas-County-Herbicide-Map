@@ -1,8 +1,9 @@
 # Water test results, not spraying
 
 Public map extract of pesticide sample results. These are monitoring results, not
-applications. They are not added to spray totals, record counts, or
-`data/ingest_log.json`.
+applications. They are not added to spray totals or record counts. The California
+extract is not written to `data/ingest_log.json`. Out-of-state water-test loads
+may be logged as `water_tests` and do not count as applications.
 
 The extract is built from the same files and parsing as
 `data/water-monitoring/load_water_monitoring.py` and from

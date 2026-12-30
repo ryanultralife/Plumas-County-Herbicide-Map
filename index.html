@@ -1007,6 +1007,14 @@ function _nbDay(d){ var dt=_rrDate(d); return dt?dt.toLocaleDateString('en-US',{
 function loadIngestLog(){ if(INGEST) return Promise.resolve(INGEST); if(INGEST_P) return INGEST_P;
   INGEST_P=fetch('data/ingest_log.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){INGEST=j;return j;}).catch(function(){INGEST_P=null;return null;});
   return INGEST_P; }
+function _nbIsCalifornia(l){ /* missing state means California; multi-state loads are not California loads */
+  var s=l&&l.state, i;
+  if(s==null||s==='') return true;
+  if(Object.prototype.toString.call(s)==='[object Array]'){
+    if(!s.length) return true;
+    for(i=0;i<s.length;i++) if(String(s[i]).toUpperCase()!=='CA') return false;
+    return true; }
+  return String(s).toUpperCase()==='CA'; }
 function _nbInScope(counties){
   if(SCOPE.county) return counties.indexOf(SCOPE.county)>=0;
   if(SCOPE.region) return counties.some(function(c){return COUNTY_REGION[c]===SCOPE.region;});
@@ -1021,7 +1029,7 @@ function renderNewBubble(){
   var b=document.getElementById('newBubble'); if(!b) return;
   loadIngestLog().then(function(j){
     if(!j||!j.loads){ b.style.display='none'; return; }
-    var rows=j.loads.filter(function(l){return _nbInScope(l.counties||[]);});
+    var rows=j.loads.filter(function(l){return _nbIsCalifornia(l)&&_nbInScope(l.counties||[]);});
     var area=_nbArea(), txt, fresh=false;
     if(rows.length){
       var l=rows[0]; fresh=_nbAge(l.date)<7;
@@ -1038,7 +1046,7 @@ function renderNewBubble(){
   }); }
 function renderNewPanel(){
   var p=document.getElementById('newPanel'); if(!p||!INGEST) return;
-  var area=_nbArea(), rows=INGEST.loads.filter(function(l){return _nbInScope(l.counties||[]);}).slice(0,8);
+  var area=_nbArea(), rows=INGEST.loads.filter(function(l){return _nbIsCalifornia(l)&&_nbInScope(l.counties||[]);}).slice(0,8);
   var h='<button class="nbClose" type="button" aria-label="Close" onclick="toggleNewPanel(false)">&times;</button><h3>New data &middot; '+_esc(area)+'</h3>';
   if(!rows.length) h+='<p class="nbMeta" style="margin:4px 0">Nothing loaded for this area since the log started (Sep 2026).</p>';
   rows.forEach(function(l){
