@@ -41,7 +41,7 @@ test('permits stay apart from plans, and only treatments add acres', () => {
   const D = A.decode(doc(), geo(), 0.05), T = A.totals(D, all);
   assert.deepEqual(plain(T.kind), { p: 1, t: 4, e: 1 });
   assert.equal(T.acres, 5);
-  assert.deepEqual(A.scopedCells(D, all).map((c) => c.t), [0, 4, 0]);
+  assert.deepEqual(plain(A.scopedCells(D, all).map((c) => c.t)), [0, 4, 0]);
 });
 
 test('a dot is coloured by its reported treatments first', () => {
