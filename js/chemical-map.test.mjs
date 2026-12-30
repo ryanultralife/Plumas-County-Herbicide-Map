@@ -65,10 +65,19 @@ test('newer-records line uses program years and ranks chemical and farm-use requ
   sandbox.window = sandbox;
   vm.runInNewContext(src, sandbox);
   const requests = JSON.parse(fs.readFileSync(path.join(root, 'data/records_requests.json'), 'utf8')).requests;
-  const az = requests.find((r) => r.id === 'az-azda-form-1080-farm-use');
   const ct = requests.find((r) => r.id === 'ct-deep-farm-use-2013-2019');
-  // Arizona's original request ended in 2019; the December 29 addition extended it.
-  const azOriginal = { ...az, program: az.program.split(/\.? ?Added 2026-12-29:/)[0], notes: 'Asked in 2026 about 2013-2019' };
+  // Fixed fixtures: the Arizona assertions must not depend on the live tracker row.
+  const az = {
+    id: 'az-azda-form-1080-farm-use',
+    agency: 'Arizona Department of Agriculture (AZDA), Custodian of Records',
+    county: 'Statewide, AZ',
+    program: 'Pesticide use data from Form 1080 reports for atrazine, 2013-01-01 to present, including 2020-present',
+    status: 'sent',
+    sent: '2026-12-29',
+    notes: 'Asked about 2013-present'
+  };
+  const azOriginal = { ...az, sent: '2026-12-27', program: 'Pesticide use data from Form 1080 reports for atrazine, 2013-01-01 to 2019-12-31', notes: 'Asked in 2026 about 2013-2019' };
+  const azDrafted = { ...az, status: 'drafted', sent: null };
   assert.equal(sandbox.ChemicalMap.covers2020(azOriginal), false);
   assert.equal(sandbox.ChemicalMap.covers2020(az), true);
   assert.equal(sandbox.ChemicalMap.covers2020(ct), false);
@@ -77,11 +86,14 @@ test('newer-records line uses program years and ranks chemical and farm-use requ
     notes: 'Asked in 2026 about 2013-2019'
   }), true);
 
-  const azLine = sandbox.ChemicalMap.newerRecordsLine(requests, 'AZ', 'atrazine');
+  const azLine = sandbox.ChemicalMap.newerRecordsLine([az], 'AZ', 'atrazine');
   assert.match(azLine, /Arizona Department of Agriculture/);
-  const azOriginalLine = sandbox.ChemicalMap.newerRecordsLine(requests.map((r) => r === az ? azOriginal : r), 'AZ', 'atrazine');
+  const azOriginalLine = sandbox.ChemicalMap.newerRecordsLine([azOriginal], 'AZ', 'atrazine');
   assert.doesNotMatch(azOriginalLine, /Arizona Department of Agriculture/);
   assert.match(azLine, /^SprayMap has asked these agencies for newer pesticide records: /);
+  const azDraftedLine = sandbox.ChemicalMap.newerRecordsLine([azDrafted], 'AZ', 'atrazine');
+  assert.doesNotMatch(azDraftedLine, /Arizona Department of Agriculture/);
+  assert.equal(azDraftedLine, 'No newer county-level figures are published.');
 
   const ctLine = sandbox.ChemicalMap.newerRecordsLine(requests, 'CT', 'atrazine');
   assert.doesNotMatch(ctLine, /Connecticut Department of Energy and Environmental Protection/);
