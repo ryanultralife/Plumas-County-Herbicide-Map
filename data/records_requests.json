@@ -6829,7 +6829,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Alabama public records request drafted, not sent. Official channel: Online web form (ADAI Public Records page). The ADAI website (https://agi.alabama.gov/) links a \"Public Records\" page at https://agi.alabama.gov/public-records/, which provides an online form (name, email and message fields) for contacting the department about public records. Portal-ready copy prepared, not submitted. The ADAI Public Records page form has a 2,000-character message limit; if the request text does not fit, paste a condensed version listing the five numbered items and ask the department how to receive the full request. Copy: records-requests/outbox/2026-12-18-nationwide-50state/070-al-adai-pesticide-records-portal.txt. Law cited: Alabama Open Records Act, Ala. Code § 36-12-40 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Alabama residency nuance: since October 1, 2024, Alabama limits public records access to Alabama residents (Ala. Code § 36-12-43) and agencies may require proof of residency; an Alabama-resident requester or local partner may be needed."
+      "notes": "[nationwide-50state 2026-12-18] New Alabama public records request drafted, not sent. Official channel: Online web form (ADAI Public Records page). The ADAI website (https://agi.alabama.gov/) links a \"Public Records\" page at https://agi.alabama.gov/public-records/, which provides an online form (name, email and message fields) for contacting the department about public records. Portal-ready copy prepared, not submitted. The ADAI Public Records page form has a 2,000-character message limit; if the request text does not fit, paste a condensed version listing the five numbered items and ask the department how to receive the full request. Copy: records-requests/outbox/2026-12-18-nationwide-50state/070-al-adai-pesticide-records-portal.txt. Law cited: Alabama Open Records Act, Ala. Code § 36-12-40 et seq.. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, 2020-present, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Alabama residency nuance: since October 1, 2024, Alabama limits public records access to Alabama residents (Ala. Code § 36-12-43) and agencies may require proof of residency; an Alabama-resident requester or local partner may be needed. [follow-up 2026-12-30] ADEM pointed to the ADAI website on 2026-12-30. No duplicate request prepared. Hold this existing unsent portal text: Alabama limits public records access to Alabama residents (Ala. Code §§ 36-12-40 and 36-12-43, as amended effective October 1, 2024), and agencies may require proof of residency. The ADAI public records page https://agi.alabama.gov/public-records/ did not state that out-of-state requesters are accepted, and ADEM's reply did not say so either. Status stays drafted."
     },
     {
       "id": "al-aldot-roadside",
@@ -8647,9 +8647,9 @@
       "sent": "2026-12-29",
       "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "2026-12-30: City of Norwalk closed request 26-1272 on 2026-12-30 because the City Clerk does not maintain the records, and suggested WPCA or Recreation & Parks without confirming either held them. Separate portal requests prepared for both departments in rows ct-norwalk-wpca-herbicide and ct-norwalk-recreation-parks-herbicide; neither submitted.",
       "effect": null,
-      "notes": "[nationwide-wave-4 2026-12-19] New CT public records request drafted, not submitted. Official channel: Portal (https://cityofnorwalkct.nextrequest.com/), verified on https://norwalkct.gov/3656/FOI---Freedom-of-Information. Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/020-ct-norwalk-city-herbicide.txt. Law cited: Connecticut Freedom of Information Act (Conn. Gen. Stat. § 1-200 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, recreation areas, public works roadsides and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [tracker 2026-12-30] 2026-12-29: Acknowledgement or portal confirmation received, reference 26-1272. Filing date recorded from this portal confirmation. Status drafted -> acknowledged. [tracker 2026-12-30] 2026-12-30: City acknowledged portal request 26-1272. Status stays acknowledged. [tracker 2026-12-30] 2026-12-30: City closed 26-1272 because the City Clerk does not maintain the records; suggested the Water Pollution Control Authority or the Recreation and Parks Department. Status acknowledged -> refused."
+      "notes": "[nationwide-wave-4 2026-12-19] New CT public records request drafted, not submitted. Official channel: Portal (https://cityofnorwalkct.nextrequest.com/), verified on https://norwalkct.gov/3656/FOI---Freedom-of-Information. Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/020-ct-norwalk-city-herbicide.txt. Law cited: Connecticut Freedom of Information Act (Conn. Gen. Stat. § 1-200 et seq.). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, recreation areas, public works roadsides and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [tracker 2026-12-30] 2026-12-29: Acknowledgement or portal confirmation received, reference 26-1272. Filing date recorded from this portal confirmation. Status drafted -> acknowledged. [tracker 2026-12-30] 2026-12-30: City acknowledged portal request 26-1272. Status stays acknowledged. [tracker 2026-12-30] 2026-12-30: City closed 26-1272 because the City Clerk does not maintain the records; suggested the Water Pollution Control Authority or the Recreation and Parks Department. Status acknowledged -> refused. [follow-up 2026-12-30] City of Norwalk closed request 26-1272 on 2026-12-30 because the City Clerk does not maintain the records, and suggested WPCA or Recreation & Parks without confirming either held them. Separate portal requests prepared for both departments in rows ct-norwalk-wpca-herbicide and ct-norwalk-recreation-parks-herbicide; neither submitted. No records were provided. Status stays refused."
     },
     {
       "id": "ok-oklahoma-county-herbicide",
@@ -20141,9 +20141,9 @@
       "sent": "2026-12-27",
       "status": "awaiting_us",
       "received": null,
-      "outcome": null,
+      "outcome": "2026-12-30: Phillips County asked on 2026-12-30 for its Public Records Request form to be completed and returned. Skipped after reading the form: it requires a signature affirming no pecuniary gain, says photocopy charges must be paid when requested, and says copies must be picked up in person. No reply drafted. Copy: records-requests/outbox/2026-12-30-referrals/03-co-phillips-county-skipped.txt.",
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [tracker 2026-12-30] 2026-12-30: County asked for its Public Records Request form to be completed and returned (https://phillipscounty.colorado.gov/sites/g/files/lrnvjt1351/files/CORA-request.pdf). Form not submitted. Status sent -> awaiting_us."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (12:16-12:26 PM PT). Address from the Colorado Department of Agriculture's county contacts sheet. Law cited: Colorado Open Records Act (C.R.S. 24-72-201 et seq.). Copy: records-requests/outbox/2026-12-27-weed-programs/. [tracker 2026-12-30] 2026-12-30: County asked for its Public Records Request form to be completed and returned (https://phillipscounty.colorado.gov/sites/g/files/lrnvjt1351/files/CORA-request.pdf). Form not submitted. Status sent -> awaiting_us. [follow-up 2026-12-30] Phillips County asked on 2026-12-30 for its Public Records Request form to be completed and returned. Skipped after reading the form: it requires a signature affirming no pecuniary gain, says photocopy charges must be paid when requested, and says copies must be picked up in person. No reply drafted. Copy: records-requests/outbox/2026-12-30-referrals/03-co-phillips-county-skipped.txt. No records were provided. Status stays awaiting_us."
     },
     {
       "id": "co-pitkin-county-weed-program-herbicide",
@@ -22799,11 +22799,11 @@
       "channel": "Email",
       "ref": null,
       "sent": "2026-12-28",
-      "status": "acknowledged",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "2026-12-30: ADEM replied on 2026-12-30 only with the link https://agi.alabama.gov/, which is the Alabama Department of Agriculture and Industries (ADAI). The earlier note's identification of this link as the Alabama Geospatial Information Office was incorrect. No new request prepared. Alabama limits public records access to Alabama residents (Ala. Code §§ 36-12-40 and 36-12-43, as amended effective October 1, 2024), and agencies may require proof of residency. The ADAI public records page https://agi.alabama.gov/public-records/ did not state that out-of-state requesters are accepted, and ADEM's reply did not say so either. An earlier unsent ADAI draft already exists in row al-adai-pesticide-records; it was left unchanged.",
       "effect": null,
-      "notes": "[area-gaps 2026-12-28] New request drafted, not sent. Unsent Gmail draft saved (Gmail draft ID r1348330760222497916; Label_2 / Records Requests). Address or portal verified on the agency's own website. Copy: records-requests/outbox/2026-12-28-area-gaps/40-al-adem-pesticide-monitoring-permits.txt. Scope: herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and any GIS of treated areas, January 1, 2020 to present. Electronic copies preferred; fee notice requested before charges exceed $25. No earlier request to this agency was found in this tracker or the spraymapca mailbox. [march 2026-12-28 evening] Sent by email from spraymapca on 2026-12-28 (6:31 PM PT); Gmail message 1a2bfa3832f0f242, draft r1348330760222497916. Requester details given. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: Department replied with a link to the Alabama Geospatial Information Office website (https://agi.alabama.gov/), without attaching records. Status sent -> acknowledged."
+      "notes": "[area-gaps 2026-12-28] New request drafted, not sent. Unsent Gmail draft saved (Gmail draft ID r1348330760222497916; Label_2 / Records Requests). Address or portal verified on the agency's own website. Copy: records-requests/outbox/2026-12-28-area-gaps/40-al-adem-pesticide-monitoring-permits.txt. Scope: herbicide and pesticide application records or logs with locations, products and amounts, IPM or vegetation policy, contracts, and any GIS of treated areas, January 1, 2020 to present. Electronic copies preferred; fee notice requested before charges exceed $25. No earlier request to this agency was found in this tracker or the spraymapca mailbox. [march 2026-12-28 evening] Sent by email from spraymapca on 2026-12-28 (6:31 PM PT); Gmail message 1a2bfa3832f0f242, draft r1348330760222497916. Requester details given. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: Department replied with a link to the Alabama Geospatial Information Office website (https://agi.alabama.gov/), without attaching records. Status sent -> acknowledged. [follow-up 2026-12-30] ADEM replied on 2026-12-30 only with the link https://agi.alabama.gov/, which is the Alabama Department of Agriculture and Industries (ADAI). The earlier note's identification of this link as the Alabama Geospatial Information Office was incorrect. No new request prepared. Alabama limits public records access to Alabama residents (Ala. Code §§ 36-12-40 and 36-12-43, as amended effective October 1, 2024), and agencies may require proof of residency. The ADAI public records page https://agi.alabama.gov/public-records/ did not state that out-of-state requesters are accepted, and ADEM's reply did not say so either. An earlier unsent ADAI draft already exists in row al-adai-pesticide-records; it was left unchanged. No records were provided. Status acknowledged -> refused."
     },
     {
       "id": "al-usace-mobile-district-aquatic-herbicide",
@@ -23179,9 +23179,9 @@
       "sent": "2026-12-28",
       "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "2026-12-30: Andrews County Clerk said on 2026-12-30 that its office does not hold these records and to send the request to the County open records address. Email request to that address drafted in row tx-andrews-county-open-records-herbicide; not sent.",
       "effect": null,
-      "notes": "[march 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:40 PM PT); Gmail message 1a2bfac0f7963272. Requester details given. No earlier tracker row for this county was found on main; one row added. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County Clerk said its office does not hold these records and referred to the County open records office. Status sent -> refused."
+      "notes": "[march 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:40 PM PT); Gmail message 1a2bfac0f7963272. Requester details given. No earlier tracker row for this county was found on main; one row added. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County Clerk said its office does not hold these records and referred to the County open records office. Status sent -> refused. [follow-up 2026-12-30] Andrews County Clerk said on 2026-12-30 that its office does not hold these records and to send the request to the County open records address. Email request to that address drafted in row tx-andrews-county-open-records-herbicide; not sent. No records were provided. Status stays refused."
     },
     {
       "id": "ks-brown-county-weed-herbicide",
@@ -25797,9 +25797,9 @@
       "sent": "2026-12-29",
       "status": "awaiting_us",
       "received": null,
-      "outcome": null,
+      "outcome": "2026-12-30: Walla Walla County said on 2026-12-30 that all public records requests must go through its public records portal. Portal-ready resubmission prepared, including existing water-testing results; not submitted. The filer must review the portal's conditional terms about lists of individuals. Copy: records-requests/outbox/2026-12-30-referrals/02-wa-walla-walla-county-road-department-portal.txt.",
       "effect": null,
-      "notes": "[referrals 2026-12-29] New request drafted, not sent, as a follow-up to a referral: On 2026-12-28 the Walla Walla County Weed Board replied that it does not spray and that the County Road Department keeps its own records. (see wa-walla-walla-county-weed-program-herbicide). Unsent Gmail draft ID: r-6119939153438463394 (Label_2 / Records Requests). Copy: records-requests/outbox/2026-12-29-referrals/04-wa-walla-walla-county-road-department.txt. Scope: January 1, 2020 to present, kept broad, with daily or per-application records, the underlying export with product and amount, contractor logs, and maps or GIS files included. No earlier request to this department was found in this tracker, the spraymapca Sent folder or Drafts. Fee estimate requested before any fees exceed $25; no fees agreed in advance. Batch notes: records-requests/outbox/2026-12-29-referrals/README.md. [march 2026-12-29 late morning, part 2] Sent by email from spraymapca on 2026-12-29 (10:40 AM PT); Gmail message 1a2c31b07262e6f9, thread 1a2c087db910f078, draft r-6119939153438463394. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County said all public records requests must go through its public records portal and that its email domain is changing to wwcowa.gov. Portal submission pending. Status sent -> awaiting_us."
+      "notes": "[referrals 2026-12-29] New request drafted, not sent, as a follow-up to a referral: On 2026-12-28 the Walla Walla County Weed Board replied that it does not spray and that the County Road Department keeps its own records. (see wa-walla-walla-county-weed-program-herbicide). Unsent Gmail draft ID: r-6119939153438463394 (Label_2 / Records Requests). Copy: records-requests/outbox/2026-12-29-referrals/04-wa-walla-walla-county-road-department.txt. Scope: January 1, 2020 to present, kept broad, with daily or per-application records, the underlying export with product and amount, contractor logs, and maps or GIS files included. No earlier request to this department was found in this tracker, the spraymapca Sent folder or Drafts. Fee estimate requested before any fees exceed $25; no fees agreed in advance. Batch notes: records-requests/outbox/2026-12-29-referrals/README.md. [march 2026-12-29 late morning, part 2] Sent by email from spraymapca on 2026-12-29 (10:40 AM PT); Gmail message 1a2c31b07262e6f9, thread 1a2c087db910f078, draft r-6119939153438463394. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County said all public records requests must go through its public records portal and that its email domain is changing to wwcowa.gov. Portal submission pending. Status sent -> awaiting_us. [follow-up 2026-12-30] Walla Walla County said on 2026-12-30 that all public records requests must go through its public records portal. Portal-ready resubmission prepared, including existing water-testing results; not submitted. The filer must review the portal's conditional terms about lists of individuals. Copy: records-requests/outbox/2026-12-30-referrals/02-wa-walla-walla-county-road-department-portal.txt. No records were provided. Status stays awaiting_us."
     },
     {
       "id": "mn-kanabec-county-highway-herbicide",
@@ -26985,11 +26985,11 @@
       "channel": "Email",
       "ref": null,
       "sent": "2026-12-29",
-      "status": "sent",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "2026-12-30: Pennington County Highway Department said on 2026-12-30 to contact the Pennington County Auditor's Office for open records. Contact-form text prepared for the Auditor's Office in row sd-pennington-county-auditor-herbicide; not submitted.",
       "effect": null,
-      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r8574314630640223826, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/53-sd-pennington-county-highway.txt. [march 2026-12-29 8:53 PM PT send-only] Sent by email from spraymapca on 2026-12-29 (8:59 PM PT); Gmail message 1a2c551b9df323e8, thread 1a2c3596702e0f3a, draft r8574314630640223826. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: Highway Department directed open records requests to the Pennington County Auditor's Office. Referral left for a separate request; none sent in this review. Status stays sent."
+      "notes": "[2026-12-29 midday batch 1 rework] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r8574314630640223826, labeled Records Requests. Copy: records-requests/outbox/2026-12-29-midday/53-sd-pennington-county-highway.txt. [march 2026-12-29 8:53 PM PT send-only] Sent by email from spraymapca on 2026-12-29 (8:59 PM PT); Gmail message 1a2c551b9df323e8, thread 1a2c3596702e0f3a, draft r8574314630640223826. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: Highway Department directed open records requests to the Pennington County Auditor's Office. Referral left for a separate request; none sent in this review. Status stays sent. [follow-up 2026-12-30] Pennington County Highway Department said on 2026-12-30 to contact the Pennington County Auditor's Office for open records. Contact-form text prepared for the Auditor's Office in row sd-pennington-county-auditor-herbicide; not submitted. No records were provided. Status sent -> refused."
     },
     {
       "id": "sd-davison-county-highway-herbicide",
@@ -28693,11 +28693,11 @@
       "channel": "Email",
       "ref": null,
       "sent": "2026-12-29",
-      "status": "sent",
+      "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "2026-12-30: Platte County Clerk said on 2026-12-30 that the request needed to go to the \"City of Platte County\" and linked to the Platte City, Missouri website. Email request to the Platte City Clerk drafted in row mo-platte-city-clerk-herbicide; not sent.",
       "effect": null,
-      "notes": "[2026-12-29 evening second half] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-6468631436210883962. The Gmail draft carries the Records Requests label and was checked for redirect links. Copy: records-requests/outbox/2026-12-29-evening-2/18-mo-platte-county-clerk.txt. [march 2026-12-29 7:46 PM PT send-only] Sent by email from spraymapca on 2026-12-29 (7:55 PM PT); Gmail message 1a2c516702734dc5, thread 1a2c46e9e2b4cd41, draft r-6468631436210883962. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County Clerk said the request needs to go to Platte City and linked to that city's staff page. Referral left for a separate request; none sent in this review. Status stays sent."
+      "notes": "[2026-12-29 evening second half] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-6468631436210883962. The Gmail draft carries the Records Requests label and was checked for redirect links. Copy: records-requests/outbox/2026-12-29-evening-2/18-mo-platte-county-clerk.txt. [march 2026-12-29 7:46 PM PT send-only] Sent by email from spraymapca on 2026-12-29 (7:55 PM PT); Gmail message 1a2c516702734dc5, thread 1a2c46e9e2b4cd41, draft r-6468631436210883962. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County Clerk said the request needs to go to Platte City and linked to that city's staff page. Referral left for a separate request; none sent in this review. Status stays sent. [follow-up 2026-12-30] Platte County Clerk said on 2026-12-30 that the request needed to go to the \"City of Platte County\" and linked to the Platte City, Missouri website. Email request to the Platte City Clerk drafted in row mo-platte-city-clerk-herbicide; not sent. No records were provided. Status sent -> refused."
     },
     {
       "id": "il-village-of-lisle-herbicide",
@@ -29325,9 +29325,9 @@
       "sent": "2026-12-29",
       "status": "refused",
       "received": null,
-      "outcome": null,
+      "outcome": "2026-12-30: Hardee County Board of County Commissioners said on 2026-12-30 that it is not the keeper of these records and to contact the Hardee County Health Department. Email request to the Florida Department of Health in Hardee drafted in row fl-hardee-county-health-herbicide; not sent.",
       "effect": null,
-      "notes": "[2026-12-29 evening third batch] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-6644893944724174749. The Gmail draft carries the Records Requests label and was checked for redirect links. Copy: records-requests/outbox/2026-12-29-evening-3/15-fl-hardee-county.txt. [march 2026-12-29 7:46 PM PT send-only] Sent by email from spraymapca on 2026-12-29 (7:55 PM PT); Gmail message 1a2c516567bac1cd, thread 1a2c4847dc6261ee, draft r-6644893944724174749. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County Board office said it does not keep these records and referred to the Hardee County Health Department. Status sent -> refused."
+      "notes": "[2026-12-29 evening third batch] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Unsent Gmail draft r-6644893944724174749. The Gmail draft carries the Records Requests label and was checked for redirect links. Copy: records-requests/outbox/2026-12-29-evening-3/15-fl-hardee-county.txt. [march 2026-12-29 7:46 PM PT send-only] Sent by email from spraymapca on 2026-12-29 (7:55 PM PT); Gmail message 1a2c516567bac1cd, thread 1a2c4847dc6261ee, draft r-6644893944724174749. Status drafted -> sent. [tracker 2026-12-30] 2026-12-30: County Board office said it does not keep these records and referred to the Hardee County Health Department. Status sent -> refused. [follow-up 2026-12-30] Hardee County Board of County Commissioners said on 2026-12-30 that it is not the keeper of these records and to contact the Hardee County Health Department. Email request to the Florida Department of Health in Hardee drafted in row fl-hardee-county-health-herbicide; not sent. No records were provided. Status stays refused."
     },
     {
       "id": "fl-washington-county-herbicide",
@@ -30238,6 +30238,90 @@
       "outcome": null,
       "effect": null,
       "notes": "[2026-12-30 morning sweep] New request prepared, not sent. Unsent Gmail draft r-1090661384340913017, labeled Records Requests; checked for google.com/url redirects, none found. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Address: the office-level clerk or records address published on the official city site (https://www.cityofshastalake.gov/Directory.aspx?DID=32); the California Public Records Act does not require a form. MX confirmed 2026-12-30. Copy: records-requests/outbox/2026-12-30-morning/59-ca-shasta-lake-city.txt."
+    },
+    {
+      "id": "sd-pennington-county-auditor-herbicide",
+      "agency": "Pennington County Auditor's Office",
+      "county": "Pennington County, SD",
+      "program": "Herbicide and pesticide application records, IPM or vegetation policies, contracts, GIS and existing water-testing results, 2020-present",
+      "channel": "Online contact form",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[referrals 2026-12-30] New request drafted following the referral recorded on sd-pennington-county-highway-herbicide, not sent or submitted. On 2026-12-30, the Pennington County Highway Department said to contact the Pennington County Auditor's Office for open records. The Auditor's official contact page says its form is the way to email the Auditor's Office. The only email address published there is an elections mailbox, which is not used. Portal-ready text prepared for https://www.pennco.org/services/auditor/contact_us.php; not submitted. Copy: records-requests/outbox/2026-12-30-referrals/04-sd-pennington-county-auditor-portal.txt. Includes existing water-testing results. Asks for a fee estimate before any cost; cost limit $0; no agreement to pay. No earlier request to this office was found in the tracker, Sent or Drafts."
+    },
+    {
+      "id": "mo-platte-city-clerk-herbicide",
+      "agency": "City of Platte City (MO), City Clerk",
+      "county": "Platte County, MO",
+      "program": "Herbicide and pesticide application records, IPM or vegetation policies, contracts, GIS and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[referrals 2026-12-30] New request drafted following the referral recorded on mo-platte-county-clerk-herbicide, not sent or submitted. On 2026-12-30, the Platte County Clerk replied that the request needed to go to the \"City of Platte County\" and linked to the Platte City, Missouri website. No office named \"City of Platte County\" is identified by that link. Platte City's official open records page, https://www.plattecity.org/pview.aspx?id=16922&catid=0, says requests go to the City Clerk and that the City's form is optional. The City Clerk's office email is published on https://www.plattecity.org/. Unsent Gmail draft saved (Gmail draft ID r9068184652255761624; Label_2 / Records Requests), standalone email to cityclerk@plattecity.org. Copy: records-requests/outbox/2026-12-30-referrals/05-mo-platte-city-clerk.txt. Includes existing water-testing results. Asks for a fee estimate before any cost; cost limit $0; no agreement to pay. No earlier request to this office was found in the tracker, Sent or Drafts."
+    },
+    {
+      "id": "fl-hardee-county-health-herbicide",
+      "agency": "Florida Department of Health in Hardee",
+      "county": "Hardee County, FL",
+      "program": "Herbicide and pesticide application records, IPM or vegetation policies, contracts, GIS and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[referrals 2026-12-30] New request drafted following the referral recorded on fl-hardee-county-herbicide, not sent or submitted. On 2026-12-30, the Hardee County Board of County Commissioners said it is not the keeper of these records and named the Hardee County Health Department. The official page https://hardee.floridahealth.gov/location/florida-department-of-health-in-hardee/ publishes the department's general office email. Unsent Gmail draft saved (Gmail draft ID r-6502512119583657364; Label_2 / Records Requests), standalone email to HardeeCHD@FLhealth.gov. Copy: records-requests/outbox/2026-12-30-referrals/06-fl-hardee-county-health.txt. Includes existing water-testing results. Asks for a fee estimate before any cost; cost limit $0; no agreement to pay. No earlier request to this office was found in the tracker, Sent or Drafts."
+    },
+    {
+      "id": "ct-norwalk-wpca-herbicide",
+      "agency": "City of Norwalk (CT), Water Pollution Control Authority",
+      "county": "Fairfield County, CT",
+      "program": "Herbicide and pesticide application records, IPM or vegetation policies, contracts, GIS and existing water-testing results, 2020-present",
+      "channel": "Portal (NextRequest — City of Norwalk)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[referrals 2026-12-30] New request drafted following the referral recorded on ct-norwalk-city-herbicide, not sent or submitted. On 2026-12-30, the City of Norwalk closed request 26-1272 because the City Clerk does not maintain the records; it suggested WPCA or Recreation & Parks without confirming either held records. The City of Norwalk FOI page https://norwalkct.gov/3656/FOI---Freedom-of-Information directs FOI requests to https://cityofnorwalkct.nextrequest.com/. The portal asks for a separate request to each department when more than one department is involved. Portal-ready text prepared for https://cityofnorwalkct.nextrequest.com/requests/new; not submitted. Copy: records-requests/outbox/2026-12-30-referrals/07-ct-norwalk-wpca-portal.txt. Includes existing water-testing results. Asks for a fee estimate before any cost; cost limit $0; no agreement to pay. No earlier request to this office was found in the tracker, Sent or Drafts."
+    },
+    {
+      "id": "ct-norwalk-recreation-parks-herbicide",
+      "agency": "City of Norwalk (CT), Recreation and Parks Department",
+      "county": "Fairfield County, CT",
+      "program": "Herbicide and pesticide application records, IPM or vegetation policies, contracts, GIS and existing water-testing results, 2020-present",
+      "channel": "Portal (NextRequest — City of Norwalk)",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[referrals 2026-12-30] New request drafted following the referral recorded on ct-norwalk-city-herbicide, not sent or submitted. On 2026-12-30, the City of Norwalk closed request 26-1272 because the City Clerk does not maintain the records; it suggested WPCA or Recreation & Parks without confirming either held records. The City of Norwalk FOI page https://norwalkct.gov/3656/FOI---Freedom-of-Information directs FOI requests to https://cityofnorwalkct.nextrequest.com/. The portal asks for a separate request to each department when more than one department is involved. Portal-ready text prepared for https://cityofnorwalkct.nextrequest.com/requests/new; not submitted. Copy: records-requests/outbox/2026-12-30-referrals/08-ct-norwalk-recreation-parks-portal.txt. Includes existing water-testing results. Asks for a fee estimate before any cost; cost limit $0; no agreement to pay. No earlier request to this office was found in the tracker, Sent or Drafts."
+    },
+    {
+      "id": "tx-andrews-county-open-records-herbicide",
+      "agency": "Andrews County (TX), open records contact designated by the County Clerk",
+      "county": "Andrews County, TX",
+      "program": "Herbicide and pesticide application records, IPM or vegetation policies, contracts, GIS and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[referrals 2026-12-30] New request drafted following the referral recorded on tx-andrews-county-herbicide, not sent or submitted. On 2026-12-30, the Andrews County Clerk wrote from the County's official domain, co.andrews.tx.us, that its office does not hold these records and directed the request to the County's office-level open records address on that same domain. The Clerk did not name a separate department. No official web page listing this address was found. The domain has mail exchange records. Unsent Gmail draft saved (Gmail draft ID r7100729462987037804; Label_2 / Records Requests), standalone email to openrecords@co.andrews.tx.us. Copy: records-requests/outbox/2026-12-30-referrals/09-tx-andrews-county-open-records.txt. Includes existing water-testing results. Asks for a fee estimate before any cost; cost limit $0; no agreement to pay. No earlier request to this office was found in the tracker, Sent or Drafts."
     }
   ]
 }
