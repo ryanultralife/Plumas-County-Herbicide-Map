@@ -1,0 +1,46 @@
+{
+  "rows_by_year": {
+    "2019": 6,
+    "2020": 58,
+    "2021": 40,
+    "2023": 27,
+    "2024": 44
+  },
+  "gallons_by_year_site_group": {
+    "2019": {
+      "Other IRWD facilities (reservoir)": 0.72,
+      "San Joaquin Marsh": 0.046875,
+      "NTS basin": 1.203125
+    },
+    "2020": {
+      "San Joaquin Marsh": 3.85,
+      "NTS basin": 9.6,
+      "Other IRWD facilities (reservoir)": 2.25
+    },
+    "2021": {
+      "NTS basin": 14.41,
+      "Other IRWD facilities": 3.0
+    },
+    "2023": {
+      "NTS basin": 6.35938,
+      "San Joaquin Marsh": 5.891
+    },
+    "2024": {
+      "NTS basin": 4.703125,
+      "San Joaquin Marsh": 12.671875,
+      "Recycled Water Reservoir Sites (Other IRWD facilities)": 19.5
+    }
+  },
+  "mapped_rows": 0,
+  "rows_held_out_of_totals": 1,
+  "pounds_derived": 0,
+  "checks": {
+    "2020_table_d_total": "9.60",
+    "2020_table_d_rows": 53,
+    "2021_table_3_total": "14.41",
+    "2021_table_3_rows": 39,
+    "2023_table_3_total": "6.484375",
+    "2023_zero_rows": 14,
+    "2024_c2_rows": 44
+  }
+}
