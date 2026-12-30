@@ -68,7 +68,7 @@ test('newer-records line uses program years and ranks chemical and farm-use requ
   const az = requests.find((r) => r.id === 'az-azda-form-1080-farm-use');
   const ct = requests.find((r) => r.id === 'ct-deep-farm-use-2013-2019');
   // Arizona's original request ended in 2019; the December 29 addition extended it.
-  const azOriginal = { ...az, program: az.program.split('. Added ')[0], notes: 'Asked in 2026 about 2013-2019' };
+  const azOriginal = { ...az, program: az.program.split(/\.? ?Added 2026-12-29:/)[0], notes: 'Asked in 2026 about 2013-2019' };
   assert.equal(sandbox.ChemicalMap.covers2020(azOriginal), false);
   assert.equal(sandbox.ChemicalMap.covers2020(az), true);
   assert.equal(sandbox.ChemicalMap.covers2020(ct), false);
