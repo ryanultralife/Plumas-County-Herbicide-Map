@@ -31,8 +31,8 @@ The Pennsylvania page and map show these rows, and the Pennsylvania record count
 
 ## City of Albuquerque park pesticide application forms, 2026
 
-94 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 52 are clear and 42 are partly clear. 79 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 15 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 3,017.
+102 forms from the 2026 scans, out of 532 pages in the February to November monthly files, are transcribed in nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv, one row per form. The first 25 are the pilot sample spread across the monthly files. 59 are clear and 43 are partly clear. 87 rows are placed at an approximate point for a named park or facility (OpenStreetMap). 15 are unmapped because the named place was not located or is a trail or channel segment. Applicator names and license numbers are not stored. The New Mexico record count is 3,025.
 
-Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-48; 4-2026.pdf: 1-25, 30, 60, 90; 5-2026.pdf: 1, 26, 52; 6-2026.pdf: 1, 13; 7-2026.pdf: 1, 17, 34; 8-2026.pdf: 1, 20; 9-2026.pdf: 1, 40, 80; 11-2026.pdf: 1, 20, 40.
+Transcribed pages (PDF page numbers): 2-2026.pdf: 1-2; 3-2026.pdf: 1-48; 4-2026.pdf: 1-34, 60, 90; 5-2026.pdf: 1, 26, 52; 6-2026.pdf: 1, 13; 7-2026.pdf: 1, 17, 34; 8-2026.pdf: 1, 20; 9-2026.pdf: 1, 40, 80; 11-2026.pdf: 1, 20, 40.
 
-File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `df65148ea23d88b187806b57f07a67975f116c624b0d26d4d5230d6ef6b6d1ee`.
+File: `nm_albuquerque_park_management_pesticide_applications_2026_pilot.csv`, SHA-256 `030a885c4b1cb9978e879d402790bfb6f25f3f394a438d1f4bf5e63c9a60495b`.
