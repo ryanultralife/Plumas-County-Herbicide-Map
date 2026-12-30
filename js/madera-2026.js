@@ -54,12 +54,13 @@
     var t = d.totals || {};
     return shared.html(d, {
       cardId: 'madera2026Card',
+      monthlyCardId: 'madera2026MonthlyCard',
       county: 'Madera',
-      pendingLabel: 'reports not fully accepted',
+      pendingLabel: 'individual-use rows not fully accepted',
+      rejectedLabel: 'individual-use rows from rejected reports with no accepted replacement',
       banner: 'Accepted reports cover ' + shared.esc(shared.dateRange(t.date_start, t.date_end)) +
         '. The most recent months may be incomplete.',
-      earlierTotalNote: 'The total shown earlier on this card included those rows.',
-      monthlyIncludedNote: 'Monthly summary reports are part of this total.',
+      earlierTotalNote: 'The total shown earlier on this card, 100,431 rows and 6,574,599.22 lb, included the reports that were not accepted and the monthly summaries.',
       extraNote: 'These pounds use a corrected method, so they aren\'t directly comparable with earlier years on the map.'
     });
   }
@@ -85,6 +86,7 @@
     var view = root.document && root.document.getElementById('dataview');
     if (!card || !view) return false;
     expandCard(card);
+    expandCard(root.document.getElementById('madera2026MonthlyCard'));
     var top = card.getBoundingClientRect().top - view.getBoundingClientRect().top + view.scrollTop - 8;
     view.scrollTop = top > 0 ? top : 0;
     pendingReveal = false;
