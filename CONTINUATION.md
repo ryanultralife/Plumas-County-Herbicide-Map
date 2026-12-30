@@ -6,7 +6,7 @@ _Snapshot: **2026-12-13**. `main` tip **`2bc6fc4`** (#102). Deploys via Vercel f
 A single static **`index.html`** (Leaflet + tabs) backed by **Supabase Postgres**, mapping California's reported pesticide use. Spine = **Plumas + the Northern Sierra** (Butte, Tehama, Lassen, Plumas, Sierra); statewide context around it. Run by the **Plumas Grassroots Collective**, a **registered CA nonprofit** (state filing + EIN, July 2026). Transparency is the point: name the operators, show pounds/acres, and publish the org's own spending. The site **deliberately makes no 501(c)(3) / tax-deductible claim**.
 
 ## Live
-- **Launched 2026-07-10** at **`spraymapca.org`** (canonical; `www` is the production host, apex 308s to it). Vercel project `plumas-county-herbicide-map`, auto-deploys from `main`.
+- **Launched 2026-07-10** at **`spraymapca.org`** (canonical; `www` is the production host, apex 308s to it). Vercel project `plumas-county-herbicide-map`. **Since 2026-12-29 a merge to `main` no longer publishes by itself:** the site publishes once each evening, about 5:10 PM Pacific. See `AGENTS.md`.
 - **Vercel Web Analytics** is wired (PR #2). It only collects once Analytics is enabled in the Vercel dashboard; verify that.
 - Live totals read from the public `rpc/map_totals` on 2026-12-13: **16,714,325** mapped applications, **38,683** map cells, **816,317,045** lb. Operator names cover **87.6%** of 16,719,586 applications statewide (`data/operator_coverage.json`; 29 of 58 counties at 90% or better, 27 below 80%).
 
@@ -25,9 +25,10 @@ The database connection string is held outside the repo; it is a secret and is n
 **Client cache key.** `index.html` on `main` has **`CELLS_KEY='map_agg:v21-approx:n,lbs,acres,c,ai,src,owners,meth,n_approx'`** (#79). Bump it whenever `map_agg`'s *data* changes, not only its columns (the built-in revalidation compares row **count** only, so a coordinate-only change can slip through). The page asks for `n_approx`; while the live view lacks it the request 400s and the loader falls back to the previous column set (v20), so the map works but draws no "approximate" rings. After the Caltrans D3 load and the `map_agg` swap below, the live view will match the key. Any later application-row load needs a new key.
 
 ## Standing rules
+- **Publishing (owner's rule, 2026-12-29).** The site publishes once each evening. No automatic test copies. Urgent fixes and on-purpose previews have their own paths, in `AGENTS.md`.
 - Never destructively mutate the shared database; never duplicate data (dedup by `app_id`, upsert on `operator_id`). The Transparency page stays honest: every ledger entry ties to a real receipt, and no tax-exempt claim until it exists.
 - **Agency records correspondence** (new requests, 10-day follow-ups, clarifications, thank-yous) is sent automatically from the project mailbox without owner review, and the tracker is kept current.
-- **Data-only PRs** (normalizers, incoming files, `data/records_requests.json`, README, summaries) are merged when checks are green. Merge only when `mergeStateStatus` is CLEAN and Vercel is SUCCESS; recheck right before merging.
+- **Data-only PRs** (normalizers, incoming files, `data/records_requests.json`, README, summaries) are merged when checks are green. Merge only when `mergeStateStatus` is CLEAN and the `Application counts` check is green; recheck right before merging. Vercel no longer reports on PRs or on `main`, so do not wait for it.
 - **Code and UI PRs** (`index.html`, `middleware.js`, `api/`, `supabase/`, anything outside `data/` and `records-requests/`) need the repository owner's sign-off.
 - **Replies to people** (partners, volunteers, the public, grant funders, decisions) stay drafts for the owner or a named teammate to send.
 - Portal filings are completed in a browser; anything needing a signature, money, or a secret goes to the owner.
