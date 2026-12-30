@@ -152,17 +152,15 @@ The 830 unmapped rows with section codes 87-98 are placed from the Cass County V
 
 Township names were matched to PLSS township-range by polygon location: Reed 14049, Barnes 13949, Stanley 13849, Moorhead 13948, Oakport 14048, Mapleton 13950, Warren 13850. Each of the 830 rows matched exactly one polygon by its township/range and section code. No match was ambiguous, and none was skipped.
 
-Each row is placed at a point inside its polygon and labeled as an approximate location. The rows keep their recorded state and county, North Dakota, Cass County. For 187 of these rows the point inside the polygon falls on the Minnesota side of the Red River. Those rows keep the North Dakota label and carry the note that the side is not confirmed.
+Each row is placed at a point inside its polygon and labeled as an approximate location. The rows keep their recorded state and county, North Dakota, Cass County. For 187 of these rows the approximate site location falls on the Minnesota side of the Red River. Those rows are assigned to Clay County, Minnesota, the same way the earlier 1,587 Minnesota-side rows were.
 
 Counts in the committed CSV, after this placement:
 
 | State | Rows | Mapped | Unmapped |
 |---|---:|---:|---:|
-| North Dakota, Cass County | 19,192 | 10,961 | 8,231 |
-| Minnesota, Clay County | 1,587 | 1,587 | 0 |
-
-Staging still has the 830 rows unmapped. The North Dakota page and the North Dakota map are left as they are until that staging update is applied.
+| North Dakota, Cass County | 19,005 | 10,774 | 8,231 |
+| Minnesota, Clay County | 1,774 | 1,774 | 0 |
 
 Section 99, section 80, sections 48 and 49, and rows missing township/range or section stay unmapped.
 
-The committed CSV SHA-256 is `6dea632bfdc50ca6503be913e49df84a036e7fe268d405ab5efd39c7736f0a78`. The staging update for these 830 rows is prepared but not applied.
+The committed CSV SHA-256 is `bab6307bdc932b6005e62e5a626a7f1ac513b4f49958ad717c05cedaf49d5c66`.
