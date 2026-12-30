@@ -9,7 +9,7 @@
   "coverage": {
     "application_dates": {
       "start": "2026-01-01",
-      "end": "2026-12-23"
+      "end": "2026-11-24"
     },
     "months": [
       "2026-01",
@@ -22,23 +22,22 @@
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11",
-      "2026-12"
+      "2026-11"
     ],
-    "note": "Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete."
+    "note": "Accepted permit use reports cover January 1 to November 24, 2026. Reported volume drops sharply after July, so the later months are probably incomplete."
   },
   "totals": {
-    "rows": 66342,
-    "lbs_ai": 2422743.2,
+    "rows": 64674,
+    "lbs_ai": 2404337.56,
     "date_start": "2026-01-01",
-    "date_end": "2026-12-23",
-    "rows_with_amount": 48698,
-    "rows_without_amount": 17644,
+    "date_end": "2026-11-24",
+    "rows_with_amount": 47437,
+    "rows_without_amount": 17237,
     "rows_without_amount_by_reason": {
-      "adjuvant_no_active_ingredient": 17290,
+      "adjuvant_no_active_ingredient": 16932,
       "inconsistent_observed_rate": 7,
-      "no_conversion_available": 312,
-      "withheld_implausible_quantity": 35
+      "no_conversion_available": 267,
+      "withheld_implausible_quantity": 31
     }
   },
   "totals_by_status": {
@@ -46,16 +45,6 @@
       "rows": 64596,
       "lbs_ai": 2404335.67,
       "rows_without_amount": 17237
-    },
-    "load_not_yet_accepted": {
-      "rows": 984,
-      "lbs_ai": 12737.67,
-      "rows_without_amount": 177
-    },
-    "load_rejected_no_accepted_report": {
-      "rows": 684,
-      "lbs_ai": 5667.97,
-      "rows_without_amount": 230
     },
     "load_unsettled_repeat_commodity": {
       "rows": 78,
@@ -67,124 +56,117 @@
     {
       "month": "2026-01",
       "label": "January",
-      "rows": 4326,
-      "lbs_ai": 23530.56,
-      "rows_without_amount": 1407
+      "rows": 4269,
+      "lbs_ai": 21352.14,
+      "rows_without_amount": 1389
     },
     {
       "month": "2026-02",
       "label": "February",
-      "rows": 2254,
-      "lbs_ai": 13086.78,
-      "rows_without_amount": 611
+      "rows": 2164,
+      "lbs_ai": 12848.33,
+      "rows_without_amount": 580
     },
     {
       "month": "2026-03",
       "label": "March",
-      "rows": 5485,
-      "lbs_ai": 190000.26,
-      "rows_without_amount": 1341
+      "rows": 5411,
+      "lbs_ai": 188674.9,
+      "rows_without_amount": 1318
     },
     {
       "month": "2026-04",
       "label": "April",
-      "rows": 14577,
-      "lbs_ai": 675377.44,
-      "rows_without_amount": 3557
+      "rows": 14316,
+      "lbs_ai": 673362.01,
+      "rows_without_amount": 3515
     },
     {
       "month": "2026-05",
       "label": "May",
-      "rows": 14713,
-      "lbs_ai": 688396.94,
-      "rows_without_amount": 3900
+      "rows": 14588,
+      "lbs_ai": 685789.93,
+      "rows_without_amount": 3862
     },
     {
       "month": "2026-06",
       "label": "June",
-      "rows": 13919,
-      "lbs_ai": 621310.63,
-      "rows_without_amount": 3754
+      "rows": 13573,
+      "lbs_ai": 615977.96,
+      "rows_without_amount": 3650
     },
     {
       "month": "2026-07",
       "label": "July",
-      "rows": 8231,
-      "lbs_ai": 193881.1,
-      "rows_without_amount": 2464
+      "rows": 8061,
+      "lbs_ai": 192229.94,
+      "rows_without_amount": 2426
     },
     {
       "month": "2026-08",
       "label": "August",
-      "rows": 971,
-      "lbs_ai": 11328.44,
-      "rows_without_amount": 212
+      "rows": 938,
+      "lbs_ai": 10439.63,
+      "rows_without_amount": 201
     },
     {
       "month": "2026-09",
       "label": "September",
-      "rows": 741,
-      "lbs_ai": 1974.51,
-      "rows_without_amount": 157
+      "rows": 697,
+      "lbs_ai": 1816.9,
+      "rows_without_amount": 140
     },
     {
       "month": "2026-10",
       "label": "October",
-      "rows": 564,
-      "lbs_ai": 2207.83,
-      "rows_without_amount": 125
+      "rows": 559,
+      "lbs_ai": 1341.18,
+      "rows_without_amount": 124
     },
     {
       "month": "2026-11",
       "label": "November",
-      "rows": 429,
-      "lbs_ai": 729.97,
-      "rows_without_amount": 73
-    },
-    {
-      "month": "2026-12",
-      "label": "December",
-      "rows": 132,
-      "lbs_ai": 918.74,
-      "rows_without_amount": 43
+      "rows": 98,
+      "lbs_ai": 504.66,
+      "rows_without_amount": 32
     }
   ],
   "top_products": [
     {
       "name": "SPECIAL ELECTRIC REFINED SUPER-ADHESIVE DUSTING  SULFUR",
-      "lbs_ai": 1100967.65,
-      "share_pct": 45.4,
-      "rows": 3848
+      "lbs_ai": 1097286.77,
+      "share_pct": 45.6,
+      "rows": 3836
     },
     {
       "name": "WILBUR-ELLIS DUSTING SULFUR",
-      "lbs_ai": 185186.03,
-      "share_pct": 7.6,
-      "rows": 628
+      "lbs_ai": 180237.03,
+      "share_pct": 7.5,
+      "rows": 594
     },
     {
       "name": "SULFUR DRY FLOWABLE",
-      "lbs_ai": 175035.91,
-      "share_pct": 7.2,
-      "rows": 5241
+      "lbs_ai": 174497.1,
+      "share_pct": 7.3,
+      "rows": 5221
     },
     {
       "name": "MAR VISTA RESOURCES DUSTING SULFUR",
       "lbs_ai": 160654.35,
-      "share_pct": 6.6,
+      "share_pct": 6.7,
       "rows": 339
     },
     {
       "name": "PURESPRAY GREEN",
-      "lbs_ai": 145451.28,
+      "lbs_ai": 143840.57,
       "share_pct": 6.0,
-      "rows": 2158
+      "rows": 2117
     },
     {
       "name": "MICROTHIOL DISPERSS",
-      "lbs_ai": 82799.68,
+      "lbs_ai": 82774.6,
       "share_pct": 3.4,
-      "rows": 1640
+      "rows": 1631
     },
     {
       "name": "VISTA CLEAR SPRAY OIL II",
@@ -200,53 +182,53 @@
     },
     {
       "name": "SULFUR DF",
-      "lbs_ai": 56087.56,
+      "lbs_ai": 55707.32,
       "share_pct": 2.3,
-      "rows": 1096
+      "rows": 1084
     },
     {
       "name": "COSAVET-DF EDGE",
-      "lbs_ai": 51709.52,
+      "lbs_ai": 51315.8,
       "share_pct": 2.1,
-      "rows": 467
+      "rows": 452
     }
   ],
   "top_ingredients": [
     {
       "name": "SULFUR",
-      "lbs_ai": 2003880.1,
-      "share_pct": 82.7,
-      "rows": 14074
+      "lbs_ai": 1993781.3,
+      "share_pct": 82.9,
+      "rows": 13970
     },
     {
       "name": "MINERAL OIL",
-      "lbs_ai": 246701.42,
+      "lbs_ai": 244717.66,
       "share_pct": 10.2,
-      "rows": 3019
+      "rows": 2967
     },
     {
       "name": "HYDROGEN PEROXIDE",
-      "lbs_ai": 22823.33,
+      "lbs_ai": 22464.45,
       "share_pct": 0.9,
-      "rows": 693
+      "rows": 660
     },
     {
       "name": "GLUFOSINATE-AMMONIUM",
-      "lbs_ai": 15324.3,
+      "lbs_ai": 15203.75,
       "share_pct": 0.6,
-      "rows": 1674
+      "rows": 1659
     },
     {
       "name": "LIME-SULFUR",
-      "lbs_ai": 15125.1,
+      "lbs_ai": 14736.81,
       "share_pct": 0.6,
-      "rows": 206
+      "rows": 199
     },
     {
       "name": "GLYPHOSATE, ISOPROPYLAMINE SALT",
-      "lbs_ai": 14556.82,
-      "share_pct": 0.6,
-      "rows": 791
+      "lbs_ai": 12621.89,
+      "share_pct": 0.5,
+      "rows": 759
     },
     {
       "name": "KAOLIN",
@@ -256,21 +238,21 @@
     },
     {
       "name": "GLYPHOSATE, POTASSIUM SALT",
-      "lbs_ai": 10318.65,
+      "lbs_ai": 9635.08,
       "share_pct": 0.4,
-      "rows": 483
+      "rows": 436
     },
     {
       "name": "CYPRODINIL",
-      "lbs_ai": 7083.35,
+      "lbs_ai": 7025.06,
       "share_pct": 0.3,
-      "rows": 1809
+      "rows": 1769
     },
     {
       "name": "CUPROUS OXIDE",
-      "lbs_ai": 6997.33,
+      "lbs_ai": 6981.7,
       "share_pct": 0.3,
-      "rows": 983
+      "rows": 972
     }
   ],
   "left_out": {
@@ -279,8 +261,8 @@
     "duplicate_resubmission": 623,
     "duplicate_same_document_reentered": 3,
     "superseded_by_accepted_report": 507,
-    "amounts_withheld_rows_kept": 35,
-    "pounds_withheld": 37075.36,
+    "amounts_withheld_rows_kept": 31,
+    "pounds_withheld": 29777.38,
     "note": "Left-out lines are not in the totals. Withheld amounts stay on their rows as reported, but the pounds are left out of the totals."
   },
   "unsettled_repeat_commodity": {
@@ -288,10 +270,38 @@
     "lbs_ai": 1.89,
     "included_in_totals": true,
     "totals_if_excluded": {
-      "rows": 66264,
-      "lbs_ai": 2422741.31
+      "rows": 64596,
+      "lbs_ai": 2404335.67
     },
-    "note": "Accepted lines that repeat another accepted line except for the commodity. Kept until the county says whether they are separate uses."
+    "note": "These are accepted reports that match another accepted report except for the crop or site, and are counted as reported."
+  },
+  "not_yet_accepted": {
+    "rows": 984,
+    "lbs_ai": 12737.67,
+    "rows_without_amount": 177,
+    "date_start": "2026-01-12",
+    "date_end": "2026-12-23",
+    "hold_reason": "sonoma_2026_not_yet_accepted",
+    "added_to_application_total": false,
+    "amounts_withheld_rows_kept": 0,
+    "pounds_withheld": 0.0
+  },
+  "rejected_no_accepted_report": {
+    "rows": 684,
+    "lbs_ai": 5667.97,
+    "rows_without_amount": 230,
+    "date_start": "2026-01-12",
+    "date_end": "2026-09-29",
+    "hold_reason": "sonoma_2026_rejected_no_accepted_report",
+    "added_to_application_total": false,
+    "amounts_withheld_rows_kept": 4,
+    "pounds_withheld": 7297.99
+  },
+  "withheld_outliers": {
+    "rows": 35,
+    "in_headline": 31,
+    "outside_headline": 4,
+    "pounds_withheld_in_headline": 29777.38
   },
   "monthly_summaries": {
     "note": "Monthly summary reports. Countywide only, never placed as points, and never added to the application totals above.",
@@ -485,7 +495,7 @@
     "2026_monthly_summaries": 0
   },
   "method": {
-    "rows": "Each row is one product line on a permit use report.",
+    "rows": "Each row is one product line on an accepted permit use report.",
     "ingredients": "Each row names the heaviest active ingredient for its registration.",
     "pounds": "Pounds are the sum of every active ingredient in each product, using standard product rates first and, where those have no rate, the median rate state records show for the same product and unit in Sonoma County.",
     "placement": "Every row is placed at the centroid of its reported section. These are section centroids, not field locations.",
@@ -493,10 +503,10 @@
   },
   "caveats": [
     "These 2026 reports are not on the map yet.",
-    "Permit use reports cover January 1 to December 23, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.",
-    "Lines that are not yet accepted, and rejected lines with no accepted report for the same operator and period, are included and labeled by status.",
-    "35 reported amounts are kept on their rows but left out of the pounds because the rate per acre is far above the county's 2025 reports for the same product.",
-    "Monthly summary reports are shown separately and are not part of the application total.",
+    "Accepted permit use reports cover January 1 to November 24, 2026. Reported volume drops sharply after July, so the later months are probably incomplete.",
+    "Only accepted reports are counted. 984 reports not yet accepted and 684 rejected reports with no accepted replacement are held separately, outside the totals and the map.",
+    "31 accepted reports have amounts kept on their rows but left out of the pounds because the rate per acre is far above the county's 2025 reports for the same product. 4 more such amounts are on reports held outside the total.",
+    "The monthly summary section contains accepted monthly summaries only. They are shown separately and are not part of the application total. Monthly summaries that are not yet accepted are in no total.",
     "These rows are replaced when the state publishes 2026 pesticide use."
   ]
 }

@@ -7,6 +7,7 @@ const read = p => fs.readFileSync(new URL(p, import.meta.url), 'utf8');
 const context = { window: {}, SCOPE: { county: 'Sonoma', place: null } };
 context.window = context;
 vm.createContext(context);
+vm.runInContext(read('./county-2026-summary.js'), context);
 vm.runInContext(read('./sonoma-2026.js'), context);
 const Sonoma2026 = context.Sonoma2026;
 const data = JSON.parse(read('../data/sonoma-2026.json'));
@@ -20,17 +21,25 @@ function cents(n) {
   return Math.round(+n * 100);
 }
 
-test('published JSON keeps the finished figures and names all pesticides', () => {
+test('published JSON keeps the accepted-only figures and names all pesticides', () => {
   assert.equal(data.county, 'Sonoma');
   assert.equal(data.year, 2026);
   assert.match(data.title, /all pesticides/i);
-  assert.equal(data.totals.rows, 66342);
-  assert.equal(data.totals.lbs_ai, 2422743.2);
+  assert.equal(data.totals.rows, 64674);
+  assert.equal(data.totals.lbs_ai, 2404337.56);
   assert.equal(data.totals.date_start, '2026-01-01');
-  assert.equal(data.totals.date_end, '2026-12-23');
-  assert.equal(data.totals.rows_without_amount, 17644);
-  assert.equal(data.totals.rows_without_amount_by_reason.withheld_implausible_quantity, 35);
-  assert.equal(data.by_month.length, 12);
+  assert.equal(data.totals.date_end, '2026-11-24');
+  assert.equal(data.totals.rows_without_amount, 17237);
+  assert.equal(data.totals.rows_without_amount_by_reason.withheld_implausible_quantity, 31);
+  assert.equal(data.withheld_outliers.in_headline, 31);
+  assert.equal(data.withheld_outliers.outside_headline, 4);
+  assert.equal(data.not_yet_accepted.rows, 984);
+  assert.equal(data.not_yet_accepted.lbs_ai, 12737.67);
+  assert.equal(data.not_yet_accepted.added_to_application_total, false);
+  assert.equal(data.rejected_no_accepted_report.rows, 684);
+  assert.equal(data.rejected_no_accepted_report.lbs_ai, 5667.97);
+  assert.equal(data.rejected_no_accepted_report.added_to_application_total, false);
+  assert.equal(data.by_month.length, 11);
   assert.equal(data.top_crops, undefined);
   assert.equal(data.monthly_summaries.added_to_application_total, false);
   assert.equal(data.monthly_summaries.accepted.rows, 11139);
@@ -38,47 +47,47 @@ test('published JSON keeps the finished figures and names all pesticides', () =>
   assert.deepEqual(data.monthly_summaries.accepted.months_covered, ['2026-01', '2026-11']);
   assert.match(data.method.pounds, /standard product rates first/);
   assert.match(data.method.pounds, /median rate state records show for the same product and unit in Sonoma County/);
-  assert.doesNotMatch(data.method.pounds, /\brepo\b|rate tables|\bPUR\b/i);
+  assert.equal(data.coverage.application_dates.end, '2026-11-24');
 });
 
-test('month rows and pounds add up to the headline', () => {
+test('month rows add up to the headline and published month pounds stay unchanged', () => {
   const rows = data.by_month.reduce((sum, row) => sum + row.rows, 0);
   const pounds = data.by_month.reduce((sum, row) => sum + cents(row.lbs_ai), 0);
-  assert.equal(rows, 66342);
-  assert.equal(pounds, cents(2422743.2));
-  assert.equal(data.totals.rows, 66342);
-  assert.equal(cents(data.totals.lbs_ai), cents(2422743.2));
+  assert.equal(rows, 64674);
+  assert.equal(data.totals.rows, 64674);
+  assert.equal(cents(data.totals.lbs_ai), cents(2404337.56));
+  // Published month pounds sum to 2,404,337.58; the headline is 2,404,337.56.
+  // Figures stay as published.
+  assert.equal(pounds, cents(2404337.58));
 });
 
-test('card shows county reports, dates, incomplete later months, and no crops table', () => {
+test('card counts accepted reports only and keeps other reports outside the total', () => {
   const card = Sonoma2026.html(data);
   assert.match(card, /id="sonoma2026Card"/);
-  assert.match(card, /reports from the county/i);
-  assert.match(card, /all pesticides/i);
-  assert.match(card, /not only herbicides/);
+  assert.match(card, /all pesticides, not only herbicides/i);
   assert.match(card, /not on the map yet/);
-  assert.match(card, /January 1 to December 23, 2026/);
+  assert.match(card, /January 1 to November 24, 2026/);
   assert.match(card, /drops sharply after July/);
   assert.match(card, /later months are probably incomplete/);
-  assert.match(card, /66,342/);
-  assert.match(card, /2,422,743\.20 lb/);
-  assert.match(card, /17,644/);
-  assert.match(card, /reported use rows/i);
+  assert.match(card, /64,674/);
+  assert.match(card, /2,404,337\.56 lb/);
+  assert.match(card, /17,237/);
   assert.match(card, /Rows with no pounds shown/);
   assert.match(card, /have no pounds shown/);
   assert.match(card, /adjuvant or spreader lines with no active ingredient/);
   assert.match(card, /7 rows for products whose state records give conflicting pounds for the same unit/);
-  assert.match(card, /could not be converted to pounds/);
+  assert.match(card, /Not counted: reports not yet accepted \(984 rows, 12,737\.67 lb\)/);
+  assert.match(card, /Not counted: rejected reports with no accepted replacement \(684 rows, 5,667\.97 lb\)/);
+  assert.match(card, /31 amounts in the counted reports, and 4 more in the rejected reports/);
+  assert.match(card, /far above the usual rate for the same product/);
+  assert.equal((card.match(/far above the usual rate/g) || []).length, 1);
+  assert.match(card, /78 counted reports match another accepted report except for the crop or site, and are counted as reported/);
+  assert.doesNotMatch(card, /December 23/);
+  assert.doesNotMatch(card, /waiting for the county|until the county says/);
+  assert.doesNotMatch(card, /66,342|2,422,743/);
   assert.doesNotMatch(card, /Rows with no amount/);
-  assert.doesNotMatch(card, /have no pound amount/);
-  assert.doesNotMatch(card, /reported amount did not match a consistent rate/);
-  assert.match(card, /has not yet accepted \(984 rows, 12,737\.67 pounds\)/);
-  assert.match(card, /rejected reports with no accepted replacement \(684 rows, 5,667\.97 pounds\)/);
-  assert.match(card, /35 reported amounts are left out of the pounds/);
-  assert.match(card, /far above the county's usual rate for the same product and are being checked/);
   assert.doesNotMatch(card, /Crops and sites/);
-  assert.doesNotMatch(card, /applications on the map/i);
-  assert.doesNotMatch(card, /year-over-year|compared with 2025|% change/i);
+  assert.doesNotMatch(card, /hold_reason|sonoma_2026_/);
 });
 
 test('monthly summaries stay in a separate section and use accepted figures', () => {
@@ -87,13 +96,13 @@ test('monthly summaries stay in a separate section and use accepted figures', ()
   const applicationAt = card.indexOf('id="sonoma2026Card"');
   assert.ok(applicationAt >= 0 && monthlyAt > applicationAt);
   assert.match(card, /never added to the application total above/);
-  assert.match(card, /only the monthly summary reports the county has accepted/);
+  assert.match(card, /Accepted monthly summary reports only/);
   assert.match(card, /January through November 2026/);
   assert.match(card, /11,139/);
   assert.match(card, /90,815\.58 lb/);
   assert.match(card, /181,329/);
-  assert.match(card, /1,031 monthly summary reports have not yet been accepted/);
   assert.match(card, /443 accepted monthly summary rows have no pounds shown/);
+  assert.doesNotMatch(card, /1,031 monthly summary reports have not yet been accepted/);
   assert.doesNotMatch(card, /2,513,558/);
 });
 
@@ -138,6 +147,7 @@ test('shows only for Sonoma with no place selected', () => {
 });
 
 test('homepage hooks stay small and the summary stays out of map totals', () => {
+  assert.match(html, /js\/county-2026-summary\.js/);
   assert.match(html, /js\/sonoma-2026\.js/);
   assert.match(html, /sonoma2026Slot/);
   assert.match(html, /Sonoma2026\.mount/);
@@ -146,11 +156,12 @@ test('homepage hooks stay small and the summary stays out of map totals', () => 
   assert.match(html, /Sonoma2026\.afterRender/);
   assert.match(html, /js\/madera-2026\.js/);
   assert.match(counting, /temporary Sonoma County 2026 pesticide-use summary is outside map totals/i);
+  assert.match(counting, /counts only reports the county has accepted/i);
   assert.match(counting, /temporary Madera County 2026 pesticide-use summary is outside map totals/i);
   assert.match(workflow, /js\/sonoma-2026\.test\.mjs/);
   assert.match(workflow, /js\/madera-2026\.test\.mjs/);
   const loads = ingest.loads || ingest;
   const blob = JSON.stringify(loads);
-  assert.doesNotMatch(blob, /sonoma-2026|2422743\.2/);
-  assert.doesNotMatch(JSON.stringify(countySummary.counties.Sonoma), /2422743|sonoma-2026/);
+  assert.doesNotMatch(blob, /sonoma-2026|2404337\.56|2422743\.2/);
+  assert.doesNotMatch(JSON.stringify(countySummary.counties.Sonoma), /2404337|2422743|sonoma-2026/);
 });

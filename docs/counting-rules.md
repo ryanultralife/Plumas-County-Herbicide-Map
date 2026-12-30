@@ -13,7 +13,7 @@ A record that covers several places is still one application, notification, or p
 - California PUR pounds: one application row stores the sum of every active-ingredient weight on that application (`lbs_chm_used`). The named ingredient is the heaviest one, and that name sets the chemical class. A known ingredient with no weight keeps its name and leaves the amount blank. Adjuvant-only rows stay blank. Product weight is never used. County reports converted with a CDPR rate use the same all-ingredient sum. Other sources keep the active-ingredient amounts they reported.
 - USGS figures are county pesticide-use estimates in pounds. Keep them out of application counts.
 - The temporary Madera County 2026 pesticide-use summary is outside map totals.
-- The temporary Sonoma County 2026 pesticide-use summary is outside map totals.
+- The temporary Sonoma County 2026 pesticide-use summary is outside map totals and counts only reports the county has accepted.
 - Spray logs that record acres and gallons of spray mix, with no product amounts, stay out of application totals and spray totals. Gallons of mix are diluted spray, not product or active-ingredient amounts. Acre totals on those logs add every entry, so ground treated more than once is counted each time.
 
 ## New-data log
