@@ -31,6 +31,8 @@ jobs:
         run: node --test js/madera-2026.test.mjs
       - name: PLSS centroid and PUR collapse tests
         run: python3 scraper/test_plss.py && python3 scraper/test_pur.py && python3 scraper/test_classify.py
+      - name: State pages with California's tabs
+        run: node --test js/state-app.test.mjs
       - name: Published counting rules
         run: node scripts/check_application_counts.mjs
       - name: Live database totals

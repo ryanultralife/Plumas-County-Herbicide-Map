@@ -49,3 +49,20 @@ Open `https://www.spraymapca.org/publish.json`. `main_commit` is the commit the 
 `.github/workflows/publish.yml`. The publish switches `main` on in `vercel.json` for a minute or two and
 then off again, so two short "Publishing" commits an evening are normal. Do not deploy with the Vercel
 command line, the Vercel dashboard or a deploy hook. Only the owner changes this rule.
+
+## State pages: one page for all of them
+
+Every page in `states/<state>/` loads `js/state-app.js`, which gives it the California page's tabs, map and
+clickable dots. Keep that one script line in each page's `<head>`, and keep the plain page under it: search
+engines and readers without JavaScript see it.
+
+- The look and the Transparency tab are copies of `index.html`. After changing any of
+  those there, run `python3 build/gen_state_app.py`. The `Application counts` check fails until you do.
+- The dots come from the database, one prepared document per state. New records from a source that is already
+  listed show after that state is rebuilt. A new source stays off the pages until someone has checked it for
+  private names, addresses and contacts and added it to `staging.state_page_sources`.
+- `.github/workflows/refresh-state-pages.yml` rebuilds every state once a day, before the evening publish. A
+  state that would lose more than 30% of its records keeps its old page and the run fails, so look at that
+  source before anything else.
+- The research and water-test cards stay on the California page. The state pages link to them and do not repeat them.
+- Plans, permits and standing routes are never counted as spraying, and estimates are never drawn as dots.

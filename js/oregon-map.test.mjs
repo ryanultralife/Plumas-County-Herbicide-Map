@@ -133,20 +133,16 @@ test('embed snippet reflects the current Oregon view', () => {
   assert.match(html, /title="SprayMap Oregon Coast Range"/);
 });
 
-test('Oregon page wires the live map, switcher, and preserved metadata', () => {
+test('Oregon page loads the shared state map, switcher, and preserved metadata', () => {
   const html = fs.readFileSync(path.join(root, '..', 'states', 'oregon', 'index.html'), 'utf8');
   assert.match(html, /rel="canonical" href="https:\/\/www\.spraymapca\.org\/states\/oregon\/"/);
   assert.match(html, /og:image" content="https:\/\/www\.spraymapca\.org\/states\/maps\/or-v2\.png"/);
   assert.match(html, /src="\/js\/us-states\.js"/);
   assert.match(html, /src="\/js\/state-switcher\.js"/);
   assert.match(html, /data-state-switcher="open"/);
-  assert.match(html, /vendor\/leaflet\/leaflet\.js/);
-  assert.match(html, /vendor\/leaflet\/leaflet\.css/);
-  assert.match(html, /oregon_map_agg/);
-  assert.match(html, /oregon_count_totals/);
+  assert.match(html, /<script src="\/js\/state-app\.js" data-state="OR"><\/script>/);
   assert.match(html, /32,112 notifications/);
   assert.doesNotMatch(html, /the map counts each work area as a record/);
-  assert.match(html, /L\.canvas\(/);
   assert.match(html, /9\.34M lbs/);
   assert.match(html, /Sources: USGS PNSP/);
   assert.match(html, /https:\/\/www\.spraymapca\.org\/states\/oregon\//);
@@ -171,6 +167,8 @@ test('Oregon iframe embedding is not blocked by site headers', () => {
 });
 
 test('embed hides the page panels that would push the map out of view', () => {
-  const page = fs.readFileSync(new URL('../states/oregon/index.html', import.meta.url), 'utf8');
-  assert.match(page, /html\.embed \[data-farm-use\],html\.embed \[data-fee-pins\]\{display:none!important\}/);
+  const css = fs.readFileSync(new URL('../css/site-tabs.css', import.meta.url), 'utf8');
+  const app = fs.readFileSync(new URL('./state-app.js', import.meta.url), 'utf8');
+  assert.match(css, /html\.embed #nav,html\.embed #donateBubble,html\.embed #newBubble,html\.embed #homeview\{display:none!important\}/);
+  assert.match(app, /if \(EMBED\) html\.classList\.add\('embed'\)/);
 });

@@ -1,0 +1,86 @@
+/* Loaded by js/state-app.js on the state pages, after css/site-tabs.css (a copy of the California
+   page's styles). Only what the state pages add or need to undo from their plain version. */
+html.sa body{margin:0;padding:0;background:#f4f6f4;color:#222;font-family:Arial,Helvetica,sans-serif;line-height:normal}
+html.sa #stateApp a:not([class]){color:#0050b3}
+/* The plain page has dark cards of its own: keep that look out of the tabs. */
+html.sa #stateApp .card{color:#222;border-width:0;overflow:visible}
+html.sa #homeview,html.sa #mapview{display:none}
+html.sa #homeview h1{font-size:34px;line-height:1.15;margin:0 0 12px}
+html.sa .wrap{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+#mapview .legend{font-size:12px;max-width:250px}
+#mapStat{position:absolute;left:50%;transform:translateX(-50%);top:8px;z-index:900;background:rgba(255,255,255,.93);border:0;border-radius:8px;padding:5px 12px;font:13px Arial;color:#1d3f27;box-shadow:0 1px 5px rgba(0,0,0,.3);white-space:nowrap;max-width:calc(100% - 120px)}
+#mapStat.msopen .msi::before{content:"\25be"}
+#mapStat .msfull{white-space:normal}
+#scopebar select{max-width:170px}
+html.sa.embed #scopebar .sl,html.sa.embed #saReset,html.sa.embed #scopeNote{display:none}
+.sa-wait{color:#777;font-size:14px}
+.sa-dim{color:#6b6b6b;font-size:12px}
+.sa-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rawtbl td.sa-wrap{white-space:normal;min-width:130px;max-width:300px}
+.rawtbl th button{all:unset;cursor:pointer;font:bold 12px Arial;color:#fff}
+.rawtbl th button:focus-visible{outline:2px solid #fd8d3c}
+.sa-open,.sa-more{border:1px solid #2E5E3A;background:#fff;color:#2E5E3A;border-radius:6px;font:bold 12px Arial;padding:5px 9px;cursor:pointer}
+.sa-more{display:block;margin:10px 0 0;padding:8px 12px}
+.sa-more[hidden]{display:none}
+.sa-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.sa-plain{margin:6px 0 0 18px;padding:0;font-size:14px;line-height:1.5}
+.sa-tag{display:inline-block;background:#eef3ee;color:#1d3f27;border-radius:4px;font-size:11px;padding:1px 5px}
+.bar .bl{text-transform:none}
+.bar .bl::first-letter{text-transform:uppercase}
+.lgh{all:unset;cursor:pointer;display:block;font:12px Arial}
+.lgh:focus-visible{outline:3px solid #fd8d3c}
+.sa-hollow{background:rgba(63,127,224,.15)!important;border:2px dashed #3f7fe0;box-sizing:border-box}
+.sa-water{background:transparent!important;border:2px solid #1e63c7;box-sizing:border-box}
+/* the box that opens on a dot */
+.sa-pop{font:13px/1.45 Arial,Helvetica,sans-serif;color:#222}
+.sa-pop .sa-ac{color:#1a6b1a}
+.sa-pop .sa-loc{font-size:11px;color:#555;margin:2px 0}
+.sa-pop .sa-warn{font-size:11.5px;color:#8a3c00;margin:3px 0}
+.sa-pop .sa-ul{list-style:none;margin:0;padding:0}
+.sa-pop .sa-dk{color:#1a3a5c}
+.sa-recs{border-top:1px solid #ddd;margin-top:6px;padding-top:6px}
+.sa-rows{list-style:none;margin:4px 0 0;padding:0}
+.sa-rows li{border-top:1px solid #eee;padding:5px 0}
+.sa-rows li:first-child{border-top:0}
+.sa-links{font-size:12px;margin-top:6px;border-top:1px solid #eee;padding-top:6px}
+html.sa .leaflet-popup-content{margin:12px 14px}
+/* the plain page's own panels, now inside the tabs: light instead of dark */
+html.sa .layout{display:block}
+html.sa figure.map{background:#fff;border:1px solid #dde5dd;margin:0 0 12px}
+html.sa .panel .actions{display:none}
+html.sa .panel{background:#fff;border:0;padding:0;color:#222}
+html.sa .panel .stat{border-color:#e3e9e3}
+html.sa .panel .stat .k,html.sa .panel .top3 h2{color:#2E5E3A!important}
+html.sa .panel .stat .n,html.sa .panel .note,html.sa .panel .sources{color:#666}
+html.sa .panel .top3{border-color:#e3e9e3}
+html.sa .panel .top3 li span:last-child{color:#1d3f27}
+html.sa .recent-additions,html.sa .chem-maps,html.sa .fubox,html.sa .feebox,html.sa .ncbox,html.sa .wt-section{background:#fff;border:0;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);padding:14px;margin:0 0 16px;color:#222}
+html.sa .chem-maps{margin-top:18px}
+html.sa .recent-additions h2,html.sa .chem-maps h2,html.sa .fubox h2,html.sa .feebox h2,html.sa .wt-section h2{font-size:17px;color:#1d3f27}
+html.sa .recent-additions .lead,html.sa .recent-additions .meta,html.sa .recent-additions .when,html.sa .chem-maps p,html.sa .fubox p,html.sa .feebox p,html.sa .wt-section p,html.sa .ncbox p{color:#555}
+html.sa .chem-maps a{background:#f4f7f4;border-color:#cdd8cd;color:#1d3f27}
+html.sa .fucard,html.sa .nctotals li{background:#f7faf7!important;border-color:#dde5dd!important;color:#222}
+html.sa .fubox *,html.sa .ncbox *{border-color:#dde5dd}
+html.sa .fubox h3,html.sa .fubox th,html.sa .fubox td,html.sa .ncbox th,html.sa .ncbox td,html.sa .ncbox summary,html.sa .ncbox li,html.sa .ncbox b,html.sa .ncbox strong,html.sa .ncbox span{color:#222}
+html.sa .fucard th,html.sa .fucard td{background:transparent;border:0}
+html.sa .ncbox th,html.sa .ncbox td{background:#fff!important}
+html.sa .fubox .none td,html.sa .fubox .none th{color:#777}
+html.sa .ncbox{padding:0}
+html.sa .wt-toggle{background:#f4f7f4;border-color:#cdd8cd;color:#1d3f27}
+html.sa .wt-section .leaflet-popup-content-wrapper,html.sa .feemap .leaflet-popup-content-wrapper,html.sa .wt-section .leaflet-popup-tip,html.sa .feemap .leaflet-popup-tip{background:#fff;color:#222}
+@media(max-width:820px){html.sa #homeview h1{font-size:27px}}
+@media(max-width:600px){
+  #nav{overflow-x:auto;scrollbar-width:none}
+  #nav::-webkit-scrollbar{display:none}
+  #nav a.navx{padding:0 8px}
+  #nav button{padding:0 2px}
+  #scopebar{gap:6px;padding:4px 8px}
+  #scopebar select{max-width:none;flex:1 1 28%;min-width:0}
+  #scopebar button{display:none}
+  #scopebar #placeResults button,#scopebar #shareBtn,#scopebar #saReset{display:block;flex:1 1 40%}
+  #scopebar .sn{display:none}
+  .kpi .n{font-size:19px}
+  .bar .bl{flex-basis:38%}
+  .bar .bv{flex-basis:62px}
+}
+@media(max-width:420px){html.sa #homeview h1{font-size:24px}}
