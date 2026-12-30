@@ -32,13 +32,15 @@ When an agency says another department or agency holds the records, check whethe
 
 ## Timing
 
-No new California requests on or after January 1, 2027.
+New requests continue in every state, mixed within each batch, with thinly covered states brought up gradually.
+
+California timing: from January 1, 2027, under Gov. Code section 7922.535 as amended by AB 1821 (Stats. 2026, ch. 899), California agencies have 10 business days from receipt to respond, extendable by written notice by up to 14 business days. Before following up on a California request, wait until the 10 business days have fully passed or, where the agency gave written notice of an extension, until its stated date has passed.
 
 ## Follow-up checks
 
 Before drafting a routine follow-up on an unanswered request, check all of the following. If any check fails, do not draft the follow-up.
 
-1. **Wait at least 10 business days from our latest sent message in the thread, or longer if the state's deadline is longer.** Count business days only, excluding weekends and legal holidays. If we wrote again in the thread after the original request, the wait starts from that later message, not from the original send date. If the state's statutory response deadline is longer than 10 business days, wait until that deadline has passed. Texas's 10 business days (Tex. Gov't Code § 552.221(d)) is treated as its deadline.
+1. **Wait at least 10 business days from our latest sent message in the thread, or longer if the state's deadline is longer.** Count business days only, excluding weekends and legal holidays. If we wrote again in the thread after the original request, the wait starts from that later message, not from the original send date. If the state's statutory response deadline is longer than 10 business days, wait until that deadline has passed. Texas's 10 business days (Tex. Gov't Code § 552.221(d)) is treated as its deadline. For California, from January 1, 2027, under Gov. Code section 7922.535 as amended by AB 1821 (Stats. 2026, ch. 899), wait until the 10 business days from receipt have fully passed or, where the agency gave written notice of an extension (up to 14 business days), until its stated date has passed.
 2. **Skip states whose records law is limited to in-state residents or citizens.** A follow-up is not drafted where the law limits access to residents or citizens of that state.
 3. **Confirm the agency has not replied, including in a separate thread.** Search the mailbox since the request was sent by the agency's email domain and by the agency's name, and check portal notification senders (for example NextRequest, JustFOIA and GovQA) and the spam folder, before treating the request as unanswered.
 4. **Cap routine follow-ups at about 40 per day, oldest first.** Routine follow-ups on unanswered requests are limited to about 40 a day, taking the oldest requests first. Answers to agencies that wrote to us are not capped.
