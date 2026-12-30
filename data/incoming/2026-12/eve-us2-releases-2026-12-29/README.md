@@ -24,7 +24,7 @@ Staged by year: 2020: 557; 2021: 479; 2022: 1,578; 2023: 659; 2024: 2,827; 2025:
 - A duplicate copy is a point at the same location with the same attributes. In the 2020-2022 layer the GPS accuracy field may differ between copies. Copies are listed in `ms-mfc-features-not-staged.csv`. Points at the same location with different dates or attributes are kept, because they can be separate visits or spots.
 - Points with no treatment date are in layers named as treated, but nothing records that they were treated. They are not staged. The 473 undated points in the 2024-2025 layer are one block between the 2025 and 2024 records, and all of them also have no spot size.
 - One 2026 point has the treatment date 1970-01-01 and no chemical or spot size. It is not staged.
-- Acres: the 2020-2022 layer records area in square metres, converted at 4,046.8564224 m2 per acre, with the square metres kept. The 2023 layer records acres. The 2024-2025 and 2026 layers record spot size (.01, .05, .1, .25, .5), read as acres. Nothing in the release confirms that unit. See "Spot size units, 2024-2026" below. Acres are filled on all 10,574 staged rows and sum to 1,949.391. No product quantities are recorded.
+- Acres: the 2020-2022 layer records area in square metres, converted at 4,046.8564224 m2 per acre, with the square metres kept. The 2023 layer records acres. Acres are filled on the 3,273 staged rows for 2020-2023 and sum to 1,200.301. The 7,301 staged rows from the 2024-2025 and 2026 layers keep their values (.01, .05, .1, .25, .5) as spot size as recorded, in `raw_props.spot_size_as_recorded`. Their acres are blank, and these values are excluded from all acre totals until the agency confirms the unit. See "Spot size units, 2024-2026" below. No product quantities are recorded.
 - Chemicals are recorded only in the 2024-2025 and 2026 layers: glyphosate, imazapyr, glyphosate plus imazapyr (including the value GandI_Combo), or Other. Five staged points are kudzu, the rest cogongrass.
 - County is assigned from the point location using Census county boundaries.
 - No point is within 50 m of a Camp Shelby cogongrass treatment centroid in source 76, so the loads do not overlap.
@@ -123,11 +123,11 @@ Nothing in the release confirms that the unit of the 2024–2026 spot sizes is a
 | Layer | Rows | 25th percentile | Median | 75th percentile | Mean | 0.01 or less | Over 0.01 to 0.5 | Over 0.5 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2023 (acres) | 659 | 0.1 | 0.2 | 0.25 | 0.390 | 0.0% | 91.0% | 9.0% |
-| 2024 (spot size) | 2,827 | 0.01 | 0.05 | 0.1 | 0.085 | 48.8% | 51.2% | 0.0% |
-| 2025 (spot size) | 3,937 | 0.01 | 0.05 | 0.1 | 0.116 | 42.7% | 57.3% | 0.0% |
-| 2026 (spot size) | 537 | 0.05 | 0.1 | 0.1 | 0.102 | 3.0% | 97.0% | 0.0% |
-| 2024–2026 combined (spot size) | 7,301 | 0.01 | 0.05 | 0.1 | 0.103 | 42.2% | 57.8% | 0.0% |
+| 2024 (spot size as recorded) | 2,827 | 0.01 | 0.05 | 0.1 | 0.085 | 48.8% | 51.2% | 0.0% |
+| 2025 (spot size as recorded) | 3,937 | 0.01 | 0.05 | 0.1 | 0.116 | 42.7% | 57.3% | 0.0% |
+| 2026 (spot size as recorded) | 537 | 0.05 | 0.1 | 0.1 | 0.102 | 3.0% | 97.0% | 0.0% |
+| 2024–2026 combined (spot size as recorded) | 7,301 | 0.01 | 0.05 | 0.1 | 0.103 | 42.2% | 57.8% | 0.0% |
 
 Both distributions consist mostly of small fractional values. In 2023, 600 of 659 rows (91.0%) are 0.5 acres or less, and the most common values are 0.1 (275), 0.25 (181) and 0.2 (83). All 7,301 rows from 2024–2026 use one of five values: .01, .05, .1, .25 and .5. The later values are smaller: the 2024–2026 median is 0.05, compared with 0.2 in 2023, and 3,079 later rows (42.2%) are 0.01. No 2023 row is 0.01 or less, and 59 rows from 2023 (9.0%) are over 0.5.
 
-The later values are consistent with acres for small treatment spots, but this similarity does not confirm the unit. The acres on the 2024–2026 rows remain as loaded, read as acres, and should be treated as unconfirmed until the Mississippi Forestry Commission states the unit.
+The similarity between the distributions does not confirm the unit. Until the Mississippi Forestry Commission confirms the unit, the 2024–2026 values are shown as spot size as recorded. The acres field on these rows is blank, and the values are excluded from every acre total.
