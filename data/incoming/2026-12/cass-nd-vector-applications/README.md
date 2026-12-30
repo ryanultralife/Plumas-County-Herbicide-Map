@@ -41,7 +41,7 @@ The sheet has no latitude or longitude. Location is a numeric site code and PLSS
 
 Rows with a valid Cass County PLSS section (section 1 through 36) are placed at the centre of that one-square-mile section and labeled approximate section-level locations. Where the source 78 backup has a section coordinate that falls inside Cass County, that coordinate is reused. Source 77 is city and rural adulticide spray areas, not PLSS sections, so it does not supply section centres. Remaining Cass sections use the centroid of the BLM National PLSS section polygon. Where a source 78 coordinate falls outside the Census TIGER Cass County boundary and the BLM centroid falls inside, the BLM centroid is used.
 
-Mapped: 10,130 rows in 250 sections. Of those, 8,230 rows reuse a source 78 section coordinate and 1,900 use a BLM PLSS centroid. All 250 mapped points fall inside Cass County.
+Mapped: 10,131 rows in 250 sections. Of those, 8,230 rows reuse a source 78 section coordinate and 1,901 use a BLM PLSS centroid. All 250 mapped points fall inside Cass County.
 
 Unmapped: 10,649 rows.
 
@@ -82,10 +82,10 @@ After this change, source 175 is:
 
 | State | Rows | Mapped | Unmapped |
 |---|---:|---:|---:|
-| North Dakota, Cass County | 19,192 | 10,130 | 9,062 |
+| North Dakota, Cass County | 19,192 | 10,131 | 9,061 |
 | Minnesota, Clay County | 1,587 | 1,587 | 0 |
 
-North Dakota mapped records are 50,400. Minnesota mapped records are 2,211. State record totals are unchanged: North Dakota 59,634 and Minnesota 3,565.
+North Dakota mapped records are 50,401. Minnesota mapped records are 2,211. State record totals are unchanged: North Dakota 59,634 and Minnesota 3,565.
 
 Some of those sections are only partly inside Moorhead. Dilworth reports that it does its own mosquito spraying. The section centres are in Clay County, Minnesota, and the rows are staged as Clay County rather than assigned to a city.
 
@@ -132,3 +132,16 @@ Great Smoky Mountains National Park historic hemlock treatment locations. Datase
    - `OBJECTID` 47527, `GlobalID` 380f36a2-0da0-436f-8ad8-7a6a28ecb08e, year 2017, latitude 36.052013, longitude -82.725402
    - `OBJECTID` 47528, `GlobalID` b2403af5-71de-42c4-99f6-e152f1a4d10c, year 2017, latitude 36.053941, longitude -82.723015
    - `OBJECTID` 47529, `GlobalID` 0fc95049-c237-454e-aa40-c02ba8f815b3, year 2017, latitude 36.054442, longitude -82.722333
+
+## County corrections, December 29 evening
+
+Cass County Vector Control explained the section codes and two records.
+
+- Sections 87-98 are a new 2026 site structure, not PLSS sections. Those rows stay unmapped. The county pointed to https://services3.arcgis.com/FfaYFAGw35NpRJTp/arcgis/rest/services/AtvSectionsBeta/FeatureServer.
+- Section 99 covers sites that span multiple sections, such as an interstate ditch. Those sites were later changed to the 87-98 codes. Section 99 rows stay unmapped.
+- Section 80 is an error. Those rows stay unmapped.
+- Sections 48 and 49 are still under investigation. Those rows stay unmapped.
+- Record 41265 is 366 bricks applied over 1.66 acres, at 220 bricks per acre. Acres are now 1.66. The recorded value 366 is kept as the briquet count.
+- Record 199798 should have section code 18, not 48. It is placed at the centre of section 13948-18, the same approximate point used for the other rows in that section. That section straddles the Red River, and the side is not confirmed.
+
+The staged CSV SHA-256 is `b972ec70a5852008d70940ac042b57d1e388eaadc5aaf760d616919e9aa3bb3a`. The source metadata hash remains the raw workbook hash.
