@@ -1,20 +1,14 @@
 {
-  "date": "2026-12-30",
-  "ceiling": 437,
-  "target": 437,
-  "emails_sent": 206,
-  "new_emails_sent": 206,
-  "replies_sent": 80,
-  "replies_carried_over": 0,
-  "total_sent_today": 286,
-  "rolling_24h_sent": 437,
-  "portals_filed": 26,
-  "partner_emails": 24,
-  "bounced_emails": 7,
+  "date": "2026-12-31",
+  "ceiling": 197,
+  "target": 197,
+  "emails_sent": 6,
+  "total_sent_today": 6,
+  "rolling_24h_sent": 232,
+  "portals_filed": 11,
   "limit_hit": false,
   "limit_message": "",
-  "records_emails": 182,
-  "note": "Counts for 2026-12-30 Pacific Time through the 5:48 PM PT full run. Day ceiling 437. At the 4:47 PM PT send-only run the recorded total was 284: 204 new emails and 80 replies, with rolling 24 hours about 435. Before this run sent, Sent held 435 messages in the rolling 24 hours, leaving room for 2 under the ceiling of 437. This run sent 2 new records requests and no replies: City of Ripon CA and City of Scotts Valley CA, both from the December 30 3 PM queue. Today's total is 286: 206 new emails and 80 replies. Rolling 24 hours is recorded as 437 after those two sends. Partner emails today remain 24. Two partner drafts remain queued: The Watershed Institute and Fox-Wolf Watershed Alliance. No portals filed this run. Portals filed stays 26. No Gmail sending limit. Replies carried over stays 0. Priority newer-use items were already sent or filed earlier, except Connecticut DEEP farm-use 2020-present, which is recorded as already covered by the broad Connecticut DEEP filing and was not filed separately. No eligible portal filing remained outside filed.jsonl and outcomes.jsonl.",
+  "note": "Counts for 2026-12-31 Pacific Time at the 9:52 AM PT full run. Day ceiling 197, chosen earlier today and not a round number. Sent held 6 messages dated today PT: 4 are replies recorded in the tracker at 8:23 AM PT (New Jersey DEP, Nassau County, City of Quincy IL, Norwalk Recreation and Parks), and 2 more went out between 9 and 10 AM PT and were not split into new versus reply here. Rolling 24 hours in Sent was 232, above the ceiling of 197, so this run sent no email. No Gmail sending-limit message was found in the alert search before this run's Gmail search quota was used up. Portals filed today before this run: 11. This run filed no new portals. Recent portal texts were already filed, held, skipped, or covered by residency, signature or fee rules. Connecticut DEEP farm-use 2020-present remains recorded as already covered by the broad Connecticut DEEP filing. Partner-email count for today was not recounted. Replies carried over were not recounted.",
   "history": [
     {
       "date": "2026-12-28",
@@ -36,6 +30,18 @@
     {
       "date": "2026-12-30",
       "note": "1:51 PM PT full run: 141 new, 63 replies, 204 total; rolling 24h recorded 436."
+    },
+    {
+      "date": "2026-12-30",
+      "ceiling": 437,
+      "new_emails_sent": 206,
+      "replies_sent": 80,
+      "total_sent_today": 286,
+      "rolling_24h_sent": 437,
+      "portals_filed": 26,
+      "partner_emails": 24,
+      "limit_hit": false,
+      "replies_carried_over": 0
     }
   ]
 }

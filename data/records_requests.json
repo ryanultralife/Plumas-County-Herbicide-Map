@@ -14651,13 +14651,13 @@
       "county": "Multi-County (Trinity River Basin), TX",
       "program": "Water supply watersheds, reservoirs, aqueducts, drainage/river corridors, aquatic weed-control, rights-of-way and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present",
       "channel": "Email (Trinity River Authority of Texas)",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "PIR-2026-245",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-10 2026-12-20] New TX public records request drafted, not sent. Previously staged Gmail draft was sent and bounced. Official channel: Email (RecordsRequest@trinityra.org), verified on https://www.trinityra.org/news_center/open_records_request.php. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/007-tx-trinity-river-authority-herbicide.txt. Law cited: Texas Public Information Act (Tex. Gov't Code Ch. 552). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Water supply watersheds, reservoirs, aqueducts, drainage/river corridors, aquatic weed-control, rights-of-way and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [attempted 2026-12-20] Emailed from the spraymapca mailbox on 2026-12-20 (about 6:57 PM PT). [bounce 2026-12-20] Undeliverable notice received at about 6:57 PM PT: the message to the Trinity River Authority records mailbox (RecordsRequest@trinityra.org) was rejected because the sender is not on the recipient's accepted senders list (550 5.7.129). Status remains drafted; an alternate verified email address or the authority's online records request portal is needed."
+      "notes": "[nationwide-wave-10 2026-12-20] New TX public records request drafted, not sent. Previously staged Gmail draft was sent and bounced. Official channel: Email (RecordsRequest@trinityra.org), verified on https://www.trinityra.org/news_center/open_records_request.php. Copy: records-requests/outbox/2026-12-20-nationwide-wave-10/007-tx-trinity-river-authority-herbicide.txt. Law cited: Texas Public Information Act (Tex. Gov't Code Ch. 552). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Water supply watersheds, reservoirs, aqueducts, drainage/river corridors, aquatic weed-control, rights-of-way and facilities pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [attempted 2026-12-20] Emailed from the spraymapca mailbox on 2026-12-20 (about 6:57 PM PT). [bounce 2026-12-20] Undeliverable notice received at about 6:57 PM PT: the message to the Trinity River Authority records mailbox (RecordsRequest@trinityra.org) was rejected because the sender is not on the recipient's accepted senders list (550 5.7.129). Status remains drafted; an alternate verified email address or the authority's online records request portal is needed. [march 2026-12-31 9:52 AM PT full run] Filed through the Trinity River Authority JustFOIA portal on 2026-12-31; confirmation PIR-2026-245. Status drafted -> sent."
     },
     {
       "id": "tx-tceq-herbicide-records",
@@ -17612,7 +17612,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[ca-cities-wave-3 2026-12-23] Skipped, not prepared: the City of Murrieta guide IB-119, How to Request Public Records (https://www.murrietaca.gov/DocumentCenter/View/14793/IB-119-How-to-Request-Public-Records), says a first-time requester must click Create Account before submitting. The drafting rules skip channels that need a new account. No request text prepared. Batch notes: records-requests/outbox/2026-12-23-ca-cities-wave-3/README.md. [portal 2026-12-23] Not filed yet: portal account needed. Status stays drafted. [portal 2026-12-23] Submitted 2026-12-23 via official portal (GovQA), ref W009074-122326; requester details given. Status drafted -> sent. [review 2026-12-31] The City's records page publishes the City Clerk's office email (CityClerk@MurrietaCA.gov), and its FAQ says the web form is encouraged but not required. The existing portal account is also usable. No new request prepared because this request was already submitted on 2026-12-23 as W009074-122326 and covers pesticide applications in City parks and street rights-of-way. Status stays sent."
+      "notes": "[ca-cities-wave-3 2026-12-23] Skipped, not prepared: the City of Murrieta guide IB-119, How to Request Public Records (https://www.murrietaca.gov/DocumentCenter/View/14793/IB-119-How-to-Request-Public-Records), says a first-time requester must click Create Account before submitting. The drafting rules skip channels that need a new account. No request text prepared. Batch notes: records-requests/outbox/2026-12-23-ca-cities-wave-3/README.md. [portal 2026-12-23] Not filed yet: portal account needed. Status stays drafted. [portal 2026-12-23] Submitted 2026-12-23 via official portal (GovQA), ref W009074-122326; requester details given. Status drafted -> sent. [review 2026-12-31] The City's records page publishes the City Clerk's office email (CityClerk@MurrietaCA.gov), and its FAQ says the web form is encouraged but not required. The existing portal account is also usable. No new request prepared because this request was already submitted on 2026-12-23 as W009074-122326 and covers pesticide applications in City parks and street rights-of-way. Status stays sent. [march 2026-12-31 9:52 AM PT full run] Water-testing amendment sent on the GovQA request W009074-122326 on 2026-12-31 at 9:31 AM PT; the portal said the message was sent. Status stays sent."
     },
     {
       "id": "city-of-pacifica-pca",
@@ -17948,7 +17948,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[ca-cities-wave-4 2026-12-24] New CPRA request drafted, not submitted. Official channel: NextRequest portal (https://cityofmenifeeca.nextrequest.com/). The City of Menifee Public Records page (https://www.cityofmenifee.us/124/Public-Records) says a public records request can be submitted by selecting the Public Records Requests button, which links the City's NextRequest portal. Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-morning/08-city-of-menifee-pca-portal.txt. No earlier request to this City was found in this tracker, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Riverside County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-morning/README.md. [portal 2026-12-24] Submitted as a guest on the City NextRequest portal on 2026-12-24 as #26-1301. The confirmation email received 2026-12-24 confirms #26-1301. Status drafted -> sent. [review 2026-12-31] Outbox copy marked as submitted under #26-1301; do not submit again. Its body is preserved as prepared before submission. The body lacks a separate water-testing item and refers to fees above $25 rather than a $0 cost limit and an estimate before any cost. Status stays sent."
+      "notes": "[ca-cities-wave-4 2026-12-24] New CPRA request drafted, not submitted. Official channel: NextRequest portal (https://cityofmenifeeca.nextrequest.com/). The City of Menifee Public Records page (https://www.cityofmenifee.us/124/Public-Records) says a public records request can be submitted by selecting the Public Records Requests button, which links the City's NextRequest portal. Portal-ready text with field values prepared, not submitted. The portal form's own requirements were not inspected in this run; if submitting requires creating an account, agreeing to terms, a signature, ID, payment or a prove-you're-human check, stop and note it. Copy: records-requests/outbox/2026-12-24-morning/08-city-of-menifee-pca-portal.txt. No earlier request to this City was found in this tracker, so this is a new request, not a follow-up. Consolidated request covering City public works and streets, parks and recreation, water and utilities, and any golf courses operated by the City. Items 1-4 (January 1, 2020 to present): application logs with locations, monthly use reports to the Riverside County agricultural commissioner, the IPM policy and annual reports, and contracts or work orders. Item 5 asks for written pest control adviser (PCA) recommendations for pesticide use on City property, including contractor work orders with recommendation elements, and the licensed adviser's name and license number, for the period the agency must retain them and in any case December 24, 2025 to present. Basis: DPR CAC letter 26-16 (2026-09-15). Template: records-requests/templates/city-county-public-property-pca.md. Batch notes: records-requests/outbox/2026-12-24-morning/README.md. [portal 2026-12-24] Submitted as a guest on the City NextRequest portal on 2026-12-24 as #26-1301. The confirmation email received 2026-12-24 confirms #26-1301. Status drafted -> sent. [review 2026-12-31] Outbox copy marked as submitted under #26-1301; do not submit again. Its body is preserved as prepared before submission. The body lacks a separate water-testing item and refers to fees above $25 rather than a $0 cost limit and an estimate before any cost. Status stays sent. [march 2026-12-31 9:52 AM PT full run] Water-testing amendment posted to the NextRequest timeline for request 26-1301 on 2026-12-31 at 9:29 AM PT; the portal said the message was sent. Status stays sent."
     },
     {
       "id": "city-of-compton-pca",
@@ -34185,12 +34185,12 @@
       "program": "All existing pesticide and herbicide records for city property, and existing water-testing results, 2020-present",
       "channel": "Online form (city webform)",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request prepared, not sent or submitted. Online form text prepared for https://www.mtshastaca.gov/administration/page/public-record-requests; not submitted. The City's page says to use its online form, or to submit a request in person or as a printed PDF at City Hall; no office-level records or clerk email is published. On an archived copy of the form dated 2026-04-02, the only required field is Email, and the records field is limited to 255 characters, so a short version of the request is given for that field. No signature, identification, residency, payment or fee-agreement field was found. Copy: records-requests/outbox/2026-12-31-north/09-ca-mt-shasta-city-portal.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 north] New request prepared, not sent or submitted. Online form text prepared for https://www.mtshastaca.gov/administration/page/public-record-requests; not submitted. The City's page says to use its online form, or to submit a request in person or as a printed PDF at City Hall; no office-level records or clerk email is published. On an archived copy of the form dated 2026-04-02, the only required field is Email, and the records field is limited to 255 characters, so a short version of the request is given for that field. No signature, identification, residency, payment or fee-agreement field was found. Copy: records-requests/outbox/2026-12-31-north/09-ca-mt-shasta-city-portal.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 9:52 AM PT full run] Filed through the City of Mt. Shasta public records web form on 2026-12-31. The confirmation page said a new submission was added; no reference number was shown. Status drafted -> sent."
     },
     {
       "id": "dc-doee-pesticide-use-reports",
@@ -34198,13 +34198,13 @@
       "county": "District of Columbia",
       "program": "Annual records of pesticide applications submitted by applicators under D.C. Code section 8-437, yearly totals by chemical for paraquat and all restricted-use pesticides, dealer restricted-use pesticide sales records, and existing water-testing results, 2019-present",
       "channel": "DC FOIA Center portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "R004627-123126",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[statewide figures 2026-12-31] New request prepared, not submitted. Portal-ready text for the DC FOIA Center (https://myfoiadc.govqa.us/WEBAPP/_rs/SupportHome.aspx), linked from https://doee.dc.gov/page/open-government-and-foia-doee. DOEE's FOIA page says requests may be submitted online, by mail, fax or email; the only email address listed for DOEE FOIA requests belongs to an individual staff member, so the portal is the office-level route. Copy: records-requests/outbox/2026-12-31-paraquat/01-dc-doee-pesticide-use-reports-portal.txt. Law cited: District of Columbia Freedom of Information Act, D.C. Code sections 2-531 through 2-539. D.C. Code section 8-437 requires pesticide applicators to submit annual records of applications to the Department; no published summary was found. No earlier request to this agency was found in this tracker or the spraymapca mailbox. Fee estimate requested before any cost; cost limit $0; no agreement to pay. Before filing, stop if the portal form requires a signature, ID, residency, payment, certification or acceptance of terms."
+      "notes": "[statewide figures 2026-12-31] New request prepared, not submitted. Portal-ready text for the DC FOIA Center (https://myfoiadc.govqa.us/WEBAPP/_rs/SupportHome.aspx), linked from https://doee.dc.gov/page/open-government-and-foia-doee. DOEE's FOIA page says requests may be submitted online, by mail, fax or email; the only email address listed for DOEE FOIA requests belongs to an individual staff member, so the portal is the office-level route. Copy: records-requests/outbox/2026-12-31-paraquat/01-dc-doee-pesticide-use-reports-portal.txt. Law cited: District of Columbia Freedom of Information Act, D.C. Code sections 2-531 through 2-539. D.C. Code section 8-437 requires pesticide applicators to submit annual records of applications to the Department; no published summary was found. No earlier request to this agency was found in this tracker or the spraymapca mailbox. Fee estimate requested before any cost; cost limit $0; no agreement to pay. Before filing, stop if the portal form requires a signature, ID, residency, payment, certification or acceptance of terms. [march 2026-12-31 9:52 AM PT full run] Filed through the DC FOIA Center portal on 2026-12-31; confirmation R004627-123126, assigned to the Department of Energy and Environment. Status drafted -> sent."
     },
     {
       "id": "ca-red-bluff-city-herbicide",
@@ -34366,13 +34366,13 @@
       "county": "Jackson County, OR (BLM Medford District)",
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "FOIA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "3443416",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 national backfill] New request drafted, not sent or submitted. Portal-ready text prepared, not submitted. Official channel: FOIA portal (https://www.foia.gov/; alternative DOI FOIA Public Access Link). Copy: records-requests/outbox/2026-12-31-national-backfill/10-us-blm-medford-district-foia-portal.txt. Law cited: federal Freedom of Information Act, 5 U.S.C. section 552. Fee estimate requested before any cost; cost limit $0; no agreement to pay. The form fields could not all be checked automatically. Before filing, stop and do not submit if the form requires a signature, ID, residency, payment, certification or acceptance of terms."
+      "notes": "[2026-12-31 national backfill] New request drafted, not sent or submitted. Portal-ready text prepared, not submitted. Official channel: FOIA portal (https://www.foia.gov/; alternative DOI FOIA Public Access Link). Copy: records-requests/outbox/2026-12-31-national-backfill/10-us-blm-medford-district-foia-portal.txt. Law cited: federal Freedom of Information Act, 5 U.S.C. section 552. Fee estimate requested before any cost; cost limit $0; no agreement to pay. The form fields could not all be checked automatically. Before filing, stop and do not submit if the form requires a signature, ID, residency, payment, certification or acceptance of terms. [march 2026-12-31 9:52 AM PT full run] Filed on FOIA.gov on 2026-12-31; confirmation 3443416. Status drafted -> sent."
     },
     {
       "id": "us-blm-montana-dakotas-dillon-foia",
@@ -34380,13 +34380,13 @@
       "county": "Beaverhead and Madison counties, MT (BLM Dillon Field Office)",
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "FOIA portal",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "3443421",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 national backfill] New request drafted, not sent or submitted. Portal-ready text prepared, not submitted. Official channel: FOIA portal (https://www.foia.gov/; alternative DOI FOIA Public Access Link). Copy: records-requests/outbox/2026-12-31-national-backfill/11-us-blm-dillon-field-office-foia-portal.txt. Law cited: federal Freedom of Information Act, 5 U.S.C. section 552. Fee estimate requested before any cost; cost limit $0; no agreement to pay. The form fields could not all be checked automatically. Before filing, stop and do not submit if the form requires a signature, ID, residency, payment, certification or acceptance of terms."
+      "notes": "[2026-12-31 national backfill] New request drafted, not sent or submitted. Portal-ready text prepared, not submitted. Official channel: FOIA portal (https://www.foia.gov/; alternative DOI FOIA Public Access Link). Copy: records-requests/outbox/2026-12-31-national-backfill/11-us-blm-dillon-field-office-foia-portal.txt. Law cited: federal Freedom of Information Act, 5 U.S.C. section 552. Fee estimate requested before any cost; cost limit $0; no agreement to pay. The form fields could not all be checked automatically. Before filing, stop and do not submit if the form requires a signature, ID, residency, payment, certification or acceptance of terms. [march 2026-12-31 9:52 AM PT full run] Filed on FOIA.gov on 2026-12-31; confirmation 3443421. Status drafted -> sent."
     },
     {
       "id": "or-talent-city-herbicide",
