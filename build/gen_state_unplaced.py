@@ -10,6 +10,27 @@ Usage
   python3 build/gen_state_unplaced.py
   python3 build/gen_state_unplaced.py --out data/state_unplaced.json
 
+Use-type mapping for the per-state unplaced detail (other states)
+  kind planned                                   planned or proposed treatments
+  kind permit                                    permitted treatment areas
+  activity mentions right-of-way, right of way
+    or roadside                                  rights-of-way
+  activity mentions mosquito                     public health and mosquito control
+  source key matches usfs_facts, doi_fuels,
+    blm_ or ferns                                forestry and federal land
+  source key matches roadside, _row_, row_spray,
+    highway, tollway, roads_, public_works_application,
+    road_commission, crc_ or jj_spraying         rights-of-way
+  source key matches mosquito, vector, tick,
+    lamprey or black_fly                         public health and mosquito control
+  source key matches structural                  structural pest control
+  source key matches parks, park_, knotweed
+    or lancaster_county_park                     parks and landscape maintenance
+  source key matches aquatic                     aquatic and water areas
+  otherwise                                      other public grounds and facilities
+Pounds count only rows that store an amount in lb. NYC Local Law 37 rows store pounds of
+product, not active ingredient; those are kept apart as product_lbs. Nothing is converted.
+
 Do not run this against production from an automated change unless the owner
 asks for a refresh. The map note can read the live document without this file.
 """

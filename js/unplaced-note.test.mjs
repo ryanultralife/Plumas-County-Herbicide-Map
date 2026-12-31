@@ -38,9 +38,9 @@ test('Marin unplaced count is rows minus mapped from the shipped county summary'
   assert.equal(marin.rows - marin.mapped, 49737);
   const info = N.fromCountySummary(summary, { county: 'Marin' });
   assert.equal(info.unplaced, 49737);
-  assert.equal(info.lbs, null);
-  assert.match(N.leadText(info), /49,737 more records in Marin County aren't on the map\./);
-  assert.doesNotMatch(N.leadText(info), / lb/);
+  assert.equal(info.lbs, 433115.34);
+  assert.match(N.leadText(info), /49,737 more records/);
+  assert.match(N.leadText(info), /433,115 lb/);
   const html = N.noteHtml(info, { href: '?tab=raw&county=Marin', linkText: 'See this county in Source Data' });
   assert.match(html, /49,737 more records/);
   assert.match(html, /href="\?tab=raw&amp;county=Marin"/);
@@ -51,11 +51,11 @@ test('Los Angeles unplaced count matches the shipped county summary', () => {
   const la = summary.counties['Los Angeles'];
   const info = N.fromCountySummary(summary, { county: 'Los Angeles' });
   assert.equal(info.unplaced, la.rows - la.mapped + (la.held_rows || 0));
-  assert.equal(info.unplaced, 663727);
-  assert.match(N.fmtInt(info.unplaced), /663,727/);
+  assert.equal(info.unplaced, 663775);
+  assert.match(N.fmtInt(info.unplaced), /663,775/);
 });
 
-test('statewide California totals add the county rows and keep pounds off until unmapped pounds exist', () => {
+test('statewide California totals add the county rows and include stored unmapped pounds', () => {
   let rows = 0, mapped = 0, held = 0;
   Object.values(summary.counties).forEach((c) => {
     rows += c.rows;
@@ -66,7 +66,7 @@ test('statewide California totals add the county rows and keep pounds off until 
   assert.equal(info.rows, rows);
   assert.equal(info.mapped, mapped);
   assert.equal(info.unplaced, rows - mapped + held);
-  assert.equal(info.lbs, null);
+  assert.equal(Math.round(info.lbs * 100) / 100, 91339678.05);
   assert.equal(summary.db_rows_total, rows);
 });
 
