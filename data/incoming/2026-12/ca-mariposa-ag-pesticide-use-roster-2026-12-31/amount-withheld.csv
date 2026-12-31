@@ -1,0 +1,5 @@
+file,source_row,date,reg_no,product_qty,product_unit,reason
+ag,354,05/21/2024,42750-122-AA,10.0,OZ,County workbook says 10 ounces; corresponding CDPR PUR row says 10 gallons
+ag,355,06/04/2024,42750-122-AA,10.0,OZ,County workbook says 10 ounces; corresponding CDPR PUR row says 10 gallons
+nonag,2688,04/01/2026,12455-95-AA,1650.0,OZ,"1,650 ounces of rodent bait, far above this operator's other Fastrac reports"
+nonag,5192,07/01/2026,524-343-ZF,1728.0,PT,"1,728 pints (216 gallons) across 3 applications is the largest Aquamaster quantity in either workbook"

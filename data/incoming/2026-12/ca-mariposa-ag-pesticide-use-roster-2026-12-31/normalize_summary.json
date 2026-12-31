@@ -1,0 +1,95 @@
+{
+  "total_workbook_rows": 11687,
+  "comparison": {
+    "matched": 7560,
+    "new": 1150,
+    "undecided": 2977
+  },
+  "permit_use_reports": {
+    "source": "cpra-mariposa-ag-pur",
+    "rows": 60,
+    "lbs_ai": 276.801627,
+    "mapped": 60,
+    "unmapped": 0,
+    "blank_amount": 7,
+    "blank_amount_with_ingredient": 0,
+    "rate_basis": {
+      "dpr2025": 59,
+      "dpr2025/from_GA": 1
+    },
+    "owner_withheld": 38,
+    "owner_blank": 0
+  },
+  "monthly_summaries": {
+    "source": "cpra-mariposa-ag-mspur",
+    "rows": 1012,
+    "lbs_ai": 2220.619419,
+    "mapped": 0,
+    "unmapped": 1012,
+    "blank_amount": 66,
+    "blank_amount_with_ingredient": 0,
+    "rate_basis": {
+      "dpr2025": 1005,
+      "dpr2025/from_GA": 2,
+      "dpr2025+all_ai": 4,
+      "dpr2024_product_table": 1
+    },
+    "owner_withheld": 1,
+    "owner_blank": 5
+  },
+  "held_not_accepted": {
+    "by_status": {
+      "OK/SUB": {
+        "rows": 59,
+        "lbs_ai": 20.921542,
+        "rows_without_pounds": 4,
+        "by_file": {
+          "ag": 0,
+          "nonag": 59
+        }
+      },
+      "OK/CTY": {
+        "rows": 13,
+        "lbs_ai": 9.643027,
+        "rows_without_pounds": 0,
+        "by_file": {
+          "ag": 1,
+          "nonag": 12
+        }
+      }
+    },
+    "rows": 72,
+    "lbs_ai": 30.564569
+  },
+  "held_awaiting_county": {
+    "file": "mariposa-2026-held-awaiting-county.csv",
+    "rows": 10,
+    "known_lbs_ai": 21.405812,
+    "rows_without_pounds": 2,
+    "by_reason": {
+      "aquamaster_unit": {
+        "rows": 1,
+        "known_lbs_ai": 0.0,
+        "rows_without_pounds": 1
+      },
+      "fastrac_unit": {
+        "rows": 1,
+        "known_lbs_ai": 0.0,
+        "rows_without_pounds": 1
+      },
+      "possible_repeated_documents": {
+        "rows": 8,
+        "known_lbs_ai": 21.405812,
+        "rows_without_pounds": 0
+      }
+    },
+    "note": "Pounds are for reference only and are excluded from prepared totals. The possible repeated documents contain four pairs of repeated values; both copies are included in this reference sum."
+  },
+  "placement_2026_agricultural": {
+    "cdpr": 61
+  },
+  "planned_documents": 6,
+  "planned_recommendations": 8,
+  "planned_product_lines": 40,
+  "load_row_count_for_sql_check": 1072
+}

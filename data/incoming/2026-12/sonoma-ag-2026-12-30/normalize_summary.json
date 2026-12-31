@@ -1,0 +1,465 @@
+{
+  "pur_2026": {
+    "lines": 68429,
+    "decisions": {
+      "draft": 708,
+      "duplicate_resubmission": 623,
+      "duplicate_same_document_reentered": 3,
+      "incomplete_or_error": 246,
+      "load_accepted": 64596,
+      "load_not_yet_accepted": 984,
+      "load_rejected_no_accepted_report": 684,
+      "load_unsettled_repeat_commodity": 78,
+      "superseded_by_accepted_report": 507
+    },
+    "by_status": {
+      "/DFT": {
+        "draft": 9
+      },
+      "ACC/CTY": {
+        "load_accepted": 22
+      },
+      "ACC/DPR": {
+        "load_accepted": 64574,
+        "duplicate_resubmission": 580,
+        "duplicate_same_document_reentered": 3,
+        "load_unsettled_repeat_commodity": 78
+      },
+      "ERR/CTY": {
+        "incomplete_or_error": 2
+      },
+      "ERR/DFT": {
+        "draft": 106
+      },
+      "ERR/DPR": {
+        "incomplete_or_error": 47
+      },
+      "ERR/SUB": {
+        "incomplete_or_error": 124
+      },
+      "INC/CTY": {
+        "incomplete_or_error": 69
+      },
+      "INC/DFT": {
+        "draft": 514,
+        "duplicate_resubmission": 25
+      },
+      "INC/SUB": {
+        "incomplete_or_error": 4
+      },
+      "OK/CTY": {
+        "load_not_yet_accepted": 96,
+        "superseded_by_accepted_report": 21
+      },
+      "OK/DFT": {
+        "draft": 79
+      },
+      "OK/DPR": {
+        "superseded_by_accepted_report": 6,
+        "load_not_yet_accepted": 5
+      },
+      "OK/SUB": {
+        "load_not_yet_accepted": 883,
+        "superseded_by_accepted_report": 64,
+        "duplicate_resubmission": 15
+      },
+      "REJ/DPR": {
+        "superseded_by_accepted_report": 416,
+        "load_rejected_no_accepted_report": 684,
+        "duplicate_resubmission": 3
+      }
+    },
+    "loaded_by_decision": {
+      "load_accepted": {
+        "rows": 64596,
+        "lbs_ai": 2404335.67,
+        "rows_with_amount": 47359,
+        "rows_without_amount": 17237,
+        "section_centroid": 64596,
+        "amount_withheld": 31,
+        "lbs_withheld": 29777.38
+      },
+      "load_not_yet_accepted": {
+        "rows": 984,
+        "lbs_ai": 12737.67,
+        "rows_with_amount": 807,
+        "rows_without_amount": 177,
+        "section_centroid": 984,
+        "amount_withheld": 0,
+        "lbs_withheld": 0
+      },
+      "load_rejected_no_accepted_report": {
+        "rows": 684,
+        "lbs_ai": 5667.97,
+        "rows_with_amount": 454,
+        "rows_without_amount": 230,
+        "section_centroid": 684,
+        "amount_withheld": 4,
+        "lbs_withheld": 7297.99
+      },
+      "load_unsettled_repeat_commodity": {
+        "rows": 78,
+        "lbs_ai": 1.89,
+        "rows_with_amount": 78,
+        "rows_without_amount": 0,
+        "section_centroid": 78,
+        "amount_withheld": 0,
+        "lbs_withheld": 0
+      }
+    },
+    "loaded_total": {
+      "rows": 64674,
+      "lbs_ai": 2404337.56,
+      "rows_with_amount": 47437,
+      "rows_without_amount": 17237,
+      "section_centroid": 64674,
+      "amount_withheld": 31,
+      "lbs_withheld": 29777.38
+    },
+    "held_outside_total": {
+      "load_not_yet_accepted": {
+        "rows": 984,
+        "lbs_ai": 12737.67,
+        "rows_with_amount": 807,
+        "rows_without_amount": 177,
+        "section_centroid": 984,
+        "amount_withheld": 0,
+        "lbs_withheld": 0
+      },
+      "load_rejected_no_accepted_report": {
+        "rows": 684,
+        "lbs_ai": 5667.97,
+        "rows_with_amount": 454,
+        "rows_without_amount": 230,
+        "section_centroid": 684,
+        "amount_withheld": 4,
+        "lbs_withheld": 7297.99
+      }
+    },
+    "placement": {
+      "cdpr": 64674
+    },
+    "rate_basis": {
+      "adjuvant_no_active_ingredient": 16937,
+      "dpr2025": 37821,
+      "cdpr2025_sonoma_observed": 5900,
+      "no_rate": 267,
+      "cdpr2020_2024_sonoma_observed": 204,
+      "dpr2025+all_ai": 3527,
+      "inconsistent_observed_rate": 7,
+      "county_export_ai": 11
+    }
+  },
+  "mspur_2026": {
+    "lines": 13057,
+    "decisions": {
+      "draft": 116,
+      "incomplete_or_error": 15,
+      "manufacturing_use_screened_out": 3,
+      "summary_accepted": 11139,
+      "summary_not_yet_accepted": 1031,
+      "superseded_by_accepted_report": 13,
+      "zero_use": 740
+    }
+  },
+  "unresolved_ingredients": {
+    "2026_applications": [],
+    "2026_monthly_summaries": 0
+  },
+  "inconsistent_observed_rates": {
+    "rule": "An observed registration-unit rate is blanked when any state observation differs from the median by more than 5%.",
+    "pairs": [
+      {
+        "reg_no": "100-1306-ZA",
+        "unit": "ML",
+        "product": "OPTIGARD FLEX LIQUID",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 2,
+        "min_lbs_ai_per_unit": 0.0010046512,
+        "median_lbs_ai_per_unit": 0.0026623256,
+        "max_lbs_ai_per_unit": 0.00432,
+        "max_deviation_pct": 62.26,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "1021-1199-AA",
+        "unit": "GA",
+        "product": "PYROCIDE FOGGING FORMULA 7067 FOR ULV MOSQUITO ADULTICIDING",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 31,
+        "min_lbs_ai_per_unit": 2.1,
+        "median_lbs_ai_per_unit": 7.3803259,
+        "max_lbs_ai_per_unit": 7.3806552,
+        "max_deviation_pct": 71.55,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "1021-1815-AA",
+        "unit": "OZ",
+        "product": "EVERCIDE ESFENVALERATE 6.4% CS",
+        "basis": "cdpr2025_sonoma_observed",
+        "observations": 12,
+        "min_lbs_ai_per_unit": 0.0042453333,
+        "median_lbs_ai_per_unit": 0.0042542151,
+        "max_lbs_ai_per_unit": 0.016,
+        "max_deviation_pct": 276.1,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 1
+      },
+      {
+        "reg_no": "2724-304-AA-50809",
+        "unit": "OZ",
+        "product": "ZOECON GENCOR 5E",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 5,
+        "min_lbs_ai_per_unit": 0.0394857,
+        "median_lbs_ai_per_unit": 0.0395076,
+        "max_lbs_ai_per_unit": 0.042115385,
+        "max_deviation_pct": 6.6,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "275-18-AA",
+        "unit": "LB",
+        "product": "DIPEL BIOLOGICAL INSECTICIDE WETTABLE POWDER",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 4,
+        "min_lbs_ai_per_unit": 0.032,
+        "median_lbs_ai_per_unit": 0.032,
+        "max_lbs_ai_per_unit": 0.237,
+        "max_deviation_pct": 640.62,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "279-3177-ZC",
+        "unit": "ML",
+        "product": "BASELINE INSECTICIDE",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 5,
+        "min_lbs_ai_per_unit": 0.0003744,
+        "median_lbs_ai_per_unit": 0.00053352,
+        "max_lbs_ai_per_unit": 0.000533988,
+        "max_deviation_pct": 29.82,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "36029-24-AA",
+        "unit": "GR",
+        "product": "GOPHER GETTER TYPE 2 BAIT BY WILCO",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 33,
+        "min_lbs_ai_per_unit": 1.1e-07,
+        "median_lbs_ai_per_unit": 1.1e-07,
+        "max_lbs_ai_per_unit": 1.1666667e-07,
+        "max_deviation_pct": 6.06,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "524-537-ZA",
+        "unit": "OZ",
+        "product": "ROUNDUP WEATHERMAX HERBICIDE",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 34,
+        "min_lbs_ai_per_unit": 0.0305,
+        "median_lbs_ai_per_unit": 0.04311165,
+        "max_lbs_ai_per_unit": 0.04311175,
+        "max_deviation_pct": 29.25,
+        "application_rows_2026": 1,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "53575-54-AA",
+        "unit": "PT",
+        "product": "ISOMATE VMB",
+        "basis": "cdpr2025_sonoma_observed",
+        "observations": 14,
+        "min_lbs_ai_per_unit": 0.0,
+        "median_lbs_ai_per_unit": 0.90561802,
+        "max_lbs_ai_per_unit": 0.906178,
+        "max_deviation_pct": 100.0,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "56336-57-AA",
+        "unit": "OZ",
+        "product": "CHECKMATE VMB-XL",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 84,
+        "min_lbs_ai_per_unit": 0.0053810132,
+        "median_lbs_ai_per_unit": 0.00538125,
+        "max_lbs_ai_per_unit": 0.0057713729,
+        "max_deviation_pct": 7.25,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "56336-82-AA",
+        "unit": "OZ",
+        "product": "CELADA VMB 180",
+        "basis": "cdpr2025_sonoma_observed",
+        "observations": 23,
+        "min_lbs_ai_per_unit": 0.0060357478,
+        "median_lbs_ai_per_unit": 0.0060360972,
+        "max_lbs_ai_per_unit": 0.0063563539,
+        "max_deviation_pct": 5.31,
+        "application_rows_2026": 6,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "62577-15-AA-89459",
+        "unit": "GR",
+        "product": "ECOPCO WP-X WATER SOLUBLE POUCHES",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 14,
+        "min_lbs_ai_per_unit": 0.0001328125,
+        "median_lbs_ai_per_unit": 0.00018551587,
+        "max_lbs_ai_per_unit": 0.00035416667,
+        "max_deviation_pct": 90.91,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "8033-114-AA-279",
+        "unit": "OZ",
+        "product": "ENDZONE INSECTICIDE STICKER",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 43,
+        "min_lbs_ai_per_unit": 0.0022,
+        "median_lbs_ai_per_unit": 0.00275,
+        "max_lbs_ai_per_unit": 0.0055,
+        "max_deviation_pct": 100.0,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      },
+      {
+        "reg_no": "8033-36-AA-70506",
+        "unit": "GR",
+        "product": "ASSAIL 30SG INSECTICIDE",
+        "basis": "cdpr2020_2024_sonoma_observed",
+        "observations": 2,
+        "min_lbs_ai_per_unit": 0.0006,
+        "median_lbs_ai_per_unit": 0.00065,
+        "max_lbs_ai_per_unit": 0.0007,
+        "max_deviation_pct": 7.69,
+        "application_rows_2026": 0,
+        "monthly_summary_rows_2026": 0
+      }
+    ]
+  },
+  "late_filed": {
+    "2020": {
+      "county_lines": 89362,
+      "cdpr_permit_uses": 88597,
+      "matched": 88594,
+      "accepted_unmatched": 125,
+      "classes": {
+        "copy_of_matched_line": 51,
+        "qualifies_late_filed": 67,
+        "same_permit_product_qty_within_45_days": 1,
+        "unresolved_permit_has_cdpr_rows_that_month": 6
+      }
+    },
+    "2021": {
+      "county_lines": 64061,
+      "cdpr_permit_uses": 63719,
+      "matched": 63713,
+      "accepted_unmatched": 150,
+      "classes": {
+        "copy_of_matched_line": 54,
+        "qualifies_late_filed": 77,
+        "same_permit_product_qty_within_45_days": 1,
+        "unresolved_permit_has_cdpr_rows_that_month": 18
+      }
+    },
+    "2022": {
+      "county_lines": 64176,
+      "cdpr_permit_uses": 63759,
+      "matched": 63743,
+      "accepted_unmatched": 296,
+      "classes": {
+        "copy_of_matched_line": 12,
+        "qualifies_late_filed": 99,
+        "same_permit_product_qty_within_45_days": 22,
+        "unresolved_document_partly_in_cdpr": 41,
+        "unresolved_filed_within_150_days": 76,
+        "unresolved_nearby_cdpr_rows": 2,
+        "unresolved_permit_has_cdpr_rows_that_month": 44
+      }
+    },
+    "2023": {
+      "county_lines": 70682,
+      "cdpr_permit_uses": 70116,
+      "matched": 70099,
+      "accepted_unmatched": 282,
+      "classes": {
+        "copy_of_matched_line": 85,
+        "qualifies_late_filed": 90,
+        "same_permit_product_qty_within_45_days": 22,
+        "unresolved_filed_within_150_days": 57,
+        "unresolved_nearby_cdpr_rows": 3,
+        "unresolved_permit_has_cdpr_rows_that_month": 25
+      }
+    },
+    "2024": {
+      "county_lines": 82021,
+      "cdpr_permit_uses": 81698,
+      "matched": 81673,
+      "accepted_unmatched": 201,
+      "classes": {
+        "copy_of_matched_line": 9,
+        "qualifies_late_filed": 96,
+        "same_permit_product_qty_within_45_days": 6,
+        "unresolved_filed_within_150_days": 63,
+        "unresolved_nearby_cdpr_rows": 7,
+        "unresolved_permit_has_cdpr_rows_that_month": 20
+      }
+    },
+    "2025": {
+      "county_lines": 83047,
+      "cdpr_permit_uses": 82628,
+      "matched": 82627,
+      "accepted_unmatched": 13,
+      "classes": {
+        "copy_of_matched_line": 11,
+        "same_permit_product_qty_within_45_days": 1,
+        "unresolved_permit_has_cdpr_rows_that_month": 1
+      }
+    },
+    "pending_rows": 429,
+    "pending_lbs_ai": 11846.65,
+    "pending_by_year": {
+      "2020": {
+        "rows": 67,
+        "lbs_ai": 2945.28,
+        "section_centroid": 67
+      },
+      "2021": {
+        "rows": 77,
+        "lbs_ai": 1867.28,
+        "section_centroid": 77
+      },
+      "2022": {
+        "rows": 99,
+        "lbs_ai": 2064.87,
+        "section_centroid": 99
+      },
+      "2023": {
+        "rows": 90,
+        "lbs_ai": 4163.65,
+        "section_centroid": 90
+      },
+      "2024": {
+        "rows": 96,
+        "lbs_ai": 805.56,
+        "section_centroid": 96
+      }
+    }
+  }
+}

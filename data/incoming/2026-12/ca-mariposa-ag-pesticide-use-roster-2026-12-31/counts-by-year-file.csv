@@ -1,0 +1,17 @@
+year,file,rows,product_lines,no_product_lines,matched,new,undecided,ready_to_load,record_type,held_not_accepted,held_awaiting_county,ready_lbs_ai,mapped
+2019,ag,0,0,0,0,0,0,0,permit_use_report,0,0,0.0,0
+2019,nonag,256,236,20,0,0,256,0,monthly_summary,0,0,0.0,0
+2020,ag,472,472,0,472,0,0,0,permit_use_report,0,0,0.0,0
+2020,nonag,1316,1046,270,1046,0,270,0,monthly_summary,0,0,0.0,0
+2021,ag,174,174,0,174,0,0,0,permit_use_report,0,0,0.0,0
+2021,nonag,1401,1047,354,1047,0,354,0,monthly_summary,0,0,0.0,0
+2022,ag,156,156,0,156,0,0,0,permit_use_report,0,0,0.0,0
+2022,nonag,1449,1060,389,1060,0,389,0,monthly_summary,0,0,0.0,0
+2023,ag,102,102,0,102,0,0,0,permit_use_report,0,0,0.0,0
+2023,nonag,1525,1104,421,1104,0,421,0,monthly_summary,0,0,0.0,0
+2024,ag,93,93,0,91,0,2,0,permit_use_report,0,0,0.0,0
+2024,nonag,1512,1081,431,1081,0,431,0,monthly_summary,0,0,0.0,0
+2025,ag,62,62,0,62,0,0,0,permit_use_report,0,0,0.0,0
+2025,nonag,1625,1151,474,1149,0,476,0,monthly_summary,0,0,0.0,0
+2026,ag,61,61,0,0,61,0,60,permit_use_report,1,0,276.801627,60
+2026,nonag,1483,1109,374,16,1089,378,1012,monthly_summary,71,10,2220.619419,0

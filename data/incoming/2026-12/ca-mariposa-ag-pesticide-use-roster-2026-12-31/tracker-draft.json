@@ -1,0 +1,19 @@
+{
+  "draft": true,
+  "id": "ca-mariposa-ag-pesticide-use-roster",
+  "ref": "26-1793",
+  "before_load": {
+    "set": {
+      "status": "delivered",
+      "received": "2026-12-30",
+      "outcome": "Two pesticide-use workbooks and six adviser recommendation PDFs received; prepared, not loaded."
+    },
+    "append_note": "[tracker 2026-12-30] 2026-12-30: Received two pesticide-use workbooks and six adviser recommendation PDFs for request 26-1793. The workbooks contain 11,687 rows: 7,560 match existing database rows, 1,150 are new and 2,977 are undecided. Prepared, not loaded: 60 accepted 2026 individual permit use reports (276.80 lb active ingredient, 60 at section centers) and, separately, 1,012 accepted 2026 non-agricultural monthly summaries (2,220.62 lb, unmapped). 72 not-yet-accepted rows (30.56 lb) and, separately, 10 rows awaiting county answers (21.41 lb known active ingredient across eight lines, two more lines with blank pounds) are held outside the load and totals. The six PDFs are planned-use recommendations and are kept separate. The permit use reports are to be stored on 2026-12-31 and will appear on the map only after a later rebuild."
+  },
+  "after_load": {
+    "set": {
+      "status": "ingested"
+    },
+    "append_note": "[tracker] Stored 60 accepted Mariposa 2026 permit use reports as cpra-mariposa-ag-pur and, separately, 1,012 accepted monthly summaries as cpra-mariposa-ag-mspur. The permit use reports appear on the map only after a later rebuild. Held rows, unaccepted reports and undecided rows were not loaded."
+  }
+}

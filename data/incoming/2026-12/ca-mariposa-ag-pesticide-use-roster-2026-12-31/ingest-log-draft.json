@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "add_when": "Do not add until the later map rebuild is live and the site shows these rows. Storing the rows on 2026-12-31 does not put them on the map. The mapped permit use reports appear on the map only at that rebuild.",
+  "entries": [
+    {
+      "date": null,
+      "kind": "applications",
+      "counties": [
+        "Mariposa"
+      ],
+      "source": "Mariposa County Agricultural Commissioner permit use reports, 2026",
+      "rows": 60,
+      "unit": "applications",
+      "lbs_ai": 276.801627,
+      "summary": "60 accepted Mariposa County 2026 permit use reports, 276.80 lb of active ingredient; 60 placed at section centers.",
+      "request_id": "ca-mariposa-ag-pesticide-use-roster"
+    },
+    {
+      "date": null,
+      "kind": "other",
+      "counties": [
+        "Mariposa"
+      ],
+      "source": "Mariposa County Agricultural Commissioner non-agricultural monthly pesticide use summaries, 2026",
+      "rows": 1012,
+      "unit": "monthly summary lines",
+      "lbs_ai": 2220.619419,
+      "summary": "1,012 accepted Mariposa County 2026 non-agricultural monthly pesticide-use summary lines, 2,220.62 lb of active ingredient, none mapped and counted separately from individual permit use reports.",
+      "request_id": "ca-mariposa-ag-pesticide-use-roster"
+    }
+  ],
+  "planned_storage_date": "2026-12-31",
+  "date_note": "Set date to the day each entry goes live on the site.",
+  "map_note": "The live map_agg reads from the table public._map_next_stage, so refreshing map_agg alone will not add these rows: the later rebuild must first update _map_next_stage from public.applications, then refresh the aggregates."
+}

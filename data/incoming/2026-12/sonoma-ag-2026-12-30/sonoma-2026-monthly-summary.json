@@ -1,0 +1,328 @@
+{
+ "note": "Monthly summary reports of non-agricultural and licensed-operator use. Countywide only, never placed as points, and never added to application totals or map totals.",
+ "accepted": {
+  "rows": 11139,
+  "lbs_ai": 90815.58,
+  "rows_without_amount": 443,
+  "applications_reported": 181329,
+  "months_covered": [
+   "2026-01",
+   "2026-11"
+  ],
+  "by_month": [
+   {
+    "month": "2026-01",
+    "label": "January",
+    "rows": 931,
+    "lbs_ai": 7264.55,
+    "rows_without_amount": 37,
+    "applications_reported": 15167
+   },
+   {
+    "month": "2026-02",
+    "label": "February",
+    "rows": 937,
+    "lbs_ai": 6462.68,
+    "rows_without_amount": 28,
+    "applications_reported": 12030
+   },
+   {
+    "month": "2026-03",
+    "label": "March",
+    "rows": 1214,
+    "lbs_ai": 8787.77,
+    "rows_without_amount": 55,
+    "applications_reported": 18404
+   },
+   {
+    "month": "2026-04",
+    "label": "April",
+    "rows": 1158,
+    "lbs_ai": 8281.26,
+    "rows_without_amount": 44,
+    "applications_reported": 17732
+   },
+   {
+    "month": "2026-05",
+    "label": "May",
+    "rows": 1161,
+    "lbs_ai": 8818.31,
+    "rows_without_amount": 46,
+    "applications_reported": 17023
+   },
+   {
+    "month": "2026-06",
+    "label": "June",
+    "rows": 1192,
+    "lbs_ai": 13794.32,
+    "rows_without_amount": 53,
+    "applications_reported": 19770
+   },
+   {
+    "month": "2026-07",
+    "label": "July",
+    "rows": 1151,
+    "lbs_ai": 9320.55,
+    "rows_without_amount": 42,
+    "applications_reported": 18217
+   },
+   {
+    "month": "2026-08",
+    "label": "August",
+    "rows": 1164,
+    "lbs_ai": 10685.71,
+    "rows_without_amount": 50,
+    "applications_reported": 19159
+   },
+   {
+    "month": "2026-09",
+    "label": "September",
+    "rows": 1173,
+    "lbs_ai": 8370.13,
+    "rows_without_amount": 44,
+    "applications_reported": 22319
+   },
+   {
+    "month": "2026-10",
+    "label": "October",
+    "rows": 1038,
+    "lbs_ai": 8893.81,
+    "rows_without_amount": 41,
+    "applications_reported": 21390
+   },
+   {
+    "month": "2026-11",
+    "label": "November",
+    "rows": 20,
+    "lbs_ai": 136.48,
+    "rows_without_amount": 3,
+    "applications_reported": 118
+   }
+  ],
+  "top_products": [
+   {
+    "name": "VIKANE",
+    "lbs_ai": 30700.48,
+    "share_pct": 33.8,
+    "rows": 35
+   },
+   {
+    "name": "RELIANT SYSTEMIC FUNGICIDE",
+    "lbs_ai": 12224.67,
+    "share_pct": 13.5,
+    "rows": 88
+   },
+   {
+    "name": "THE FRUIT DOCTOR",
+    "lbs_ai": 4943.56,
+    "share_pct": 5.4,
+    "rows": 293
+   },
+   {
+    "name": "AQUAMASTER HERBICIDE",
+    "lbs_ai": 3051.65,
+    "share_pct": 3.4,
+    "rows": 57
+   },
+   {
+    "name": "CIVITAS TURF DEFENSE PRE-M1XED CALIFORNIA",
+    "lbs_ai": 2700.53,
+    "share_pct": 3.0,
+    "rows": 53
+   },
+   {
+    "name": "RANGER PRO HERBICIDE",
+    "lbs_ai": 1868.09,
+    "share_pct": 2.1,
+    "rows": 103
+   },
+   {
+    "name": "ROUNDUP PROMAX HERBICIDE",
+    "lbs_ai": 1632.51,
+    "share_pct": 1.8,
+    "rows": 57
+   },
+   {
+    "name": "VASTLAN",
+    "lbs_ai": 1528.51,
+    "share_pct": 1.7,
+    "rows": 49
+   },
+   {
+    "name": "VECTOMAX FG BIOLOGICAL LARVICIDE FINE GRANULE",
+    "lbs_ai": 1271.72,
+    "share_pct": 1.4,
+    "rows": 15
+   },
+   {
+    "name": "TIM-BOR PROFESSIONAL",
+    "lbs_ai": 1129.19,
+    "share_pct": 1.2,
+    "rows": 91
+   }
+  ]
+ },
+ "not_yet_accepted": {
+  "rows": 1031,
+  "lbs_ai": 9307.08,
+  "rows_without_amount": 52,
+  "applications_reported": 16760,
+  "months_covered": [
+   "2026-01",
+   "2026-12"
+  ],
+  "by_month": [
+   {
+    "month": "2026-01",
+    "label": "January",
+    "rows": 2,
+    "lbs_ai": 18.69,
+    "rows_without_amount": 0,
+    "applications_reported": 46
+   },
+   {
+    "month": "2026-04",
+    "label": "April",
+    "rows": 5,
+    "lbs_ai": 0.05,
+    "rows_without_amount": 0,
+    "applications_reported": 0
+   },
+   {
+    "month": "2026-05",
+    "label": "May",
+    "rows": 10,
+    "lbs_ai": 5.81,
+    "rows_without_amount": 1,
+    "applications_reported": 17
+   },
+   {
+    "month": "2026-06",
+    "label": "June",
+    "rows": 14,
+    "lbs_ai": 0.42,
+    "rows_without_amount": 0,
+    "applications_reported": 72
+   },
+   {
+    "month": "2026-07",
+    "label": "July",
+    "rows": 4,
+    "lbs_ai": 1038.33,
+    "rows_without_amount": 0,
+    "applications_reported": 0
+   },
+   {
+    "month": "2026-08",
+    "label": "August",
+    "rows": 9,
+    "lbs_ai": 38.67,
+    "rows_without_amount": 1,
+    "applications_reported": 40
+   },
+   {
+    "month": "2026-09",
+    "label": "September",
+    "rows": 20,
+    "lbs_ai": 663.26,
+    "rows_without_amount": 3,
+    "applications_reported": 144
+   },
+   {
+    "month": "2026-10",
+    "label": "October",
+    "rows": 62,
+    "lbs_ai": 739.51,
+    "rows_without_amount": 8,
+    "applications_reported": 1020
+   },
+   {
+    "month": "2026-11",
+    "label": "November",
+    "rows": 886,
+    "lbs_ai": 6677.05,
+    "rows_without_amount": 38,
+    "applications_reported": 15377
+   },
+   {
+    "month": "2026-12",
+    "label": "December",
+    "rows": 19,
+    "lbs_ai": 125.28,
+    "rows_without_amount": 1,
+    "applications_reported": 44
+   }
+  ],
+  "top_products": [
+   {
+    "name": "VIKANE",
+    "lbs_ai": 4307.37,
+    "share_pct": 46.3,
+    "rows": 6
+   },
+   {
+    "name": "RELIANT SYSTEMIC FUNGICIDE",
+    "lbs_ai": 1178.52,
+    "share_pct": 12.7,
+    "rows": 12
+   },
+   {
+    "name": "AQUAMASTER HERBICIDE",
+    "lbs_ai": 864.39,
+    "share_pct": 9.3,
+    "rows": 5
+   },
+   {
+    "name": "VASTLAN",
+    "lbs_ai": 323.91,
+    "share_pct": 3.5,
+    "rows": 5
+   },
+   {
+    "name": "T.A.P",
+    "lbs_ai": 281.25,
+    "share_pct": 3.0,
+    "rows": 1
+   },
+   {
+    "name": "THE FRUIT DOCTOR",
+    "lbs_ai": 273.7,
+    "share_pct": 2.9,
+    "rows": 26
+   },
+   {
+    "name": "ROUNDUP PROMAX HERBICIDE",
+    "lbs_ai": 211.96,
+    "share_pct": 2.3,
+    "rows": 3
+   },
+   {
+    "name": "IGI CARBON DIOXIDE",
+    "lbs_ai": 201.8,
+    "share_pct": 2.2,
+    "rows": 1
+   },
+   {
+    "name": "CIVITAS TURF DEFENSE PRE-M1XED CALIFORNIA",
+    "lbs_ai": 191.75,
+    "share_pct": 2.1,
+    "rows": 4
+   },
+   {
+    "name": "FENDONA CS CONTROLLED RELEASE INSECTICIDE",
+    "lbs_ai": 150.59,
+    "share_pct": 1.6,
+    "rows": 5
+   }
+  ]
+ },
+ "left_out": {
+  "draft": 116,
+  "incomplete_or_error": 15,
+  "manufacturing_use_screened_out": 3,
+  "summary_accepted": 11139,
+  "summary_not_yet_accepted": 1031,
+  "superseded_by_accepted_report": 13,
+  "zero_use": 740
+ }
+}

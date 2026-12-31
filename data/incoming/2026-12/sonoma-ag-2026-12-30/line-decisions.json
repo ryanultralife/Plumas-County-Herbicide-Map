@@ -1,0 +1,68 @@
+{
+ "pur_2026": {
+  "/DFT": {
+   "draft": 9
+  },
+  "ACC/CTY": {
+   "load_accepted": 22
+  },
+  "ACC/DPR": {
+   "load_accepted": 64574,
+   "duplicate_resubmission": 580,
+   "duplicate_same_document_reentered": 3,
+   "load_unsettled_repeat_commodity": 78
+  },
+  "ERR/CTY": {
+   "incomplete_or_error": 2
+  },
+  "ERR/DFT": {
+   "draft": 106
+  },
+  "ERR/DPR": {
+   "incomplete_or_error": 47
+  },
+  "ERR/SUB": {
+   "incomplete_or_error": 124
+  },
+  "INC/CTY": {
+   "incomplete_or_error": 69
+  },
+  "INC/DFT": {
+   "draft": 514,
+   "duplicate_resubmission": 25
+  },
+  "INC/SUB": {
+   "incomplete_or_error": 4
+  },
+  "OK/CTY": {
+   "load_not_yet_accepted": 96,
+   "superseded_by_accepted_report": 21
+  },
+  "OK/DFT": {
+   "draft": 79
+  },
+  "OK/DPR": {
+   "superseded_by_accepted_report": 6,
+   "load_not_yet_accepted": 5
+  },
+  "OK/SUB": {
+   "load_not_yet_accepted": 883,
+   "superseded_by_accepted_report": 64,
+   "duplicate_resubmission": 15
+  },
+  "REJ/DPR": {
+   "superseded_by_accepted_report": 416,
+   "load_rejected_no_accepted_report": 684,
+   "duplicate_resubmission": 3
+  }
+ },
+ "mspur_2026": {
+  "draft": 116,
+  "incomplete_or_error": 15,
+  "manufacturing_use_screened_out": 3,
+  "summary_accepted": 11139,
+  "summary_not_yet_accepted": 1031,
+  "superseded_by_accepted_report": 13,
+  "zero_use": 740
+ }
+}

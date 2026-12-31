@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "about": "One row per data load that changed what the public site shows, newest first. Feeds the California 'new data' bubble on the map (index.html loadIngestLog) and the recent-additions list on state pages. Append with build/log_ingest.py after every load; 'date' is the day the data went live on the site. A missing 'state' field means California. Numbers come from the load itself or the records-request tracker, never estimates. Started 2026-09-23 with that week's loads only; earlier loads are in git history and data/records_requests.json.",
   "kinds": {
     "applications": "New pesticide-use rows on the map",
@@ -12,6 +12,299 @@
     "fix": "A correction or filled-in field on rows already on the map"
   },
   "loads": [
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Metrolink (SCRRA) right-of-way herbicide applications, 2026",
+      "summary": "112 additional 2026 Metrolink right-of-way herbicide applications (2,813.79 lb active ingredient; Metrolink 2026 public total 204 rows, 8,996.32 lb). 478 historical 2022-2025 rows and 2 suspected date-error rows stored separately in staging.",
+      "counties": [
+        "Los Angeles",
+        "Orange",
+        "Riverside",
+        "San Bernardino",
+        "Ventura"
+      ],
+      "rows": 112,
+      "unit": "applications",
+      "request_id": "metrolink-row-herbicide"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Arapahoe County Open Spaces pesticide application records, 2025-2026",
+      "summary": "266 Open Spaces pesticide application entries (493 product rows) at county parks, open spaces and trails, February 25, 2025 to December 2, 2026. Not mapped. One 120 lb Snapshot entry is held out of totals.",
+      "counties": [],
+      "state": "CO",
+      "rows": 266,
+      "unit": "applications",
+      "link": "/states/colorado/",
+      "staging_source_id": 205
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Durham County, NC mosquito control applications, 2025",
+      "summary": "4 completed mosquito and tick barrier treatments along the S Ellerbee Creek Trail on August 26, September 16, October 9 and October 21, 2025. The 4 barrier records share 1 approximate point on the trail, not exact spray locations. No amounts or acres were reported.",
+      "counties": [
+        "Durham"
+      ],
+      "state": "NC",
+      "rows": 4,
+      "unit": "applications",
+      "link": "/states/north-carolina/",
+      "staging_source_id": 207
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "other",
+      "source": "Durham County, NC ULV mosquito spraying summary, fall 2025",
+      "summary": "1 summary record of ULV mosquito spraying with RemoaTri in the Trinity Park area in fall 2025. Not mapped; the number of applications is unknown.",
+      "counties": [
+        "Durham"
+      ],
+      "state": "NC",
+      "rows": 1,
+      "unit": "summary records",
+      "link": "/states/north-carolina/",
+      "staging_source_id": 206
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Mason County, IL highway herbicide applications, July 2026",
+      "summary": "6 daily herbicide application records by the Mason County Highway Department, July 9 to July 16, 2026, using Roundup Powermax 3 around traffic control devices on county highways. Not mapped. No quantity is reported for individual days. The annual footer value of 7.8 Gallons is excluded from totals.",
+      "counties": [
+        "Mason"
+      ],
+      "state": "IL",
+      "rows": 6,
+      "unit": "applications",
+      "link": "/states/illinois/",
+      "staging_source_id": 208
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Iowa County Highway Department (Wisconsin) roadside herbicide application records, 2024-2026",
+      "summary": "113 roadside herbicide application reports in Iowa County, Wisconsin: 31 in 2024, 23 in 2025, 58 in 2026 and 1 with no year written. 20 mapped to road segments between recorded endpoints; 93 unmapped. No applied product is marked and no pounds are reported.",
+      "counties": [
+        "Iowa"
+      ],
+      "state": "WI",
+      "rows": 113,
+      "unit": "applications",
+      "link": "/states/wisconsin/",
+      "staging_source_id": 209
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "other",
+      "source": "Town of West Hartford, CT annual pesticide product totals, 2020-2025",
+      "summary": "47 yearly product totals from six annual pesticide reports, 2020-2025, released by the Town of West Hartford Department of Public Works. These are yearly totals, not individual applications, and none are mapped. Amounts are products before diluting; product pounds are not active-ingredient pounds. One 2024 amount is retained as written and excluded from totals.",
+      "counties": [],
+      "state": "CT",
+      "rows": 47,
+      "unit": "annual total rows",
+      "link": "/states/connecticut/",
+      "staging_source_id": 210
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Lancaster County, PA park and facility herbicide application records, 2025",
+      "summary": "11 park and facility herbicide application records for Lancaster County, Pennsylvania, in 2025; 3 mapped.",
+      "counties": [
+        "Lancaster"
+      ],
+      "state": "PA",
+      "rows": 11,
+      "unit": "applications",
+      "link": "/states/pennsylvania/",
+      "staging_source_id": 211
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Lancaster County, PA park and facility herbicide application records, 2024",
+      "summary": "30 park and facility herbicide application records for Lancaster County, Pennsylvania, in 2024; 14 mapped.",
+      "counties": [
+        "Lancaster"
+      ],
+      "state": "PA",
+      "rows": 30,
+      "unit": "applications",
+      "link": "/states/pennsylvania/",
+      "staging_source_id": 212
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Lancaster County, PA park and facility herbicide application records, 2023",
+      "summary": "34 park and facility herbicide application records for Lancaster County, Pennsylvania, in 2023; 15 mapped.",
+      "counties": [
+        "Lancaster"
+      ],
+      "state": "PA",
+      "rows": 34,
+      "unit": "applications",
+      "link": "/states/pennsylvania/",
+      "staging_source_id": 213
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "City of Albuquerque Park Management Division pesticide application forms, 2025",
+      "summary": "104 loaded pesticide application forms from the City of Albuquerque Park Management Division for 2025; 82 mapped. 3 unconfirmed-completion forms and 3 duplicate forms are held out of the load.",
+      "counties": [
+        "Bernalillo"
+      ],
+      "state": "NM",
+      "rows": 104,
+      "unit": "applications",
+      "link": "/states/new-mexico/",
+      "staging_source_id": 214
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "City of Albuquerque Park Management Division pesticide application forms, 2024",
+      "summary": "139 loaded pesticide application forms from the City of Albuquerque Park Management Division 2024 files (137 dated 2024, 1 dated 2025, 1 dated 2021); 99 mapped. 7 unconfirmed-completion forms are held out of the load.",
+      "counties": [
+        "Bernalillo"
+      ],
+      "state": "NM",
+      "rows": 139,
+      "unit": "applications",
+      "link": "/states/new-mexico/",
+      "staging_source_id": 215
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Calhoun County, IL herbicide spot treatments, 2026",
+      "summary": "46 dated records of herbicide spot treatments by Calhoun County staff, May 20 to October 1, 2026, covering 35 dates. 25 repeated spreadsheet rows are held and not loaded. None are mapped.",
+      "counties": [
+        "Calhoun"
+      ],
+      "state": "IL",
+      "rows": 46,
+      "unit": "applications",
+      "link": "/states/illinois/",
+      "request_id": "il-calhoun-county-herbicide",
+      "staging_source_id": 216
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "other",
+      "source": "Calhoun County herbicide product quantities, by year",
+      "summary": "4 approximate annual product quantities for Calhoun County, Illinois, in 2026: Crossroad 40 gal, Radar LV 15 Gal, Bullzeye 50 Gal and Tordon RTU 30 gal. These are yearly totals, not individual applications, and none are mapped.",
+      "counties": [
+        "Calhoun"
+      ],
+      "state": "IL",
+      "rows": 4,
+      "unit": "annual total rows",
+      "link": "/states/illinois/",
+      "request_id": "il-calhoun-county-herbicide",
+      "staging_source_id": 217
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "City of Barre, VT pesticide applications, 2023-2026",
+      "summary": "13 product rows from 6 visits at Hope Cemetery and City Hall Park in Barre, Vermont, May 19, 2023 to June 6, 2026. Count 6 visits, not 13 applications. All 13 product rows are mapped approximately to the named public place. Oversized values and areas recorded as 3999996 sqft are excluded from totals.",
+      "counties": [
+        "Washington"
+      ],
+      "state": "VT",
+      "rows": 6,
+      "unit": "visits",
+      "link": "/states/vermont/",
+      "request_id": "vt-barre-city-herbicide",
+      "staging_source_id": 218
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "LaSalle County, IL guard rail herbicide spraying, 2020",
+      "summary": "14 rows representing 13 daily applications of guard rail herbicide in LaSalle County, Illinois, from June 3 to June 24, 2020 (11 daily handwritten sheets and 3 additional dated groups from the county summary table). Not mapped. Subtotal for clear gallon entries: 1,575 gallons (1,125 gal explicitly labeled mix, 450 gal labeled gallons).",
+      "counties": [
+        "LaSalle"
+      ],
+      "state": "IL",
+      "rows": 13,
+      "unit": "daily applications",
+      "link": "/states/illinois/",
+      "request_id": "il-lasalle-county-highway-engineer-herbicide",
+      "staging_source_id": 219
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Charleston County mosquito control treatments, 2024-2026",
+      "summary": "5,625 recorded mosquito treatments. 143 of the 5,625 points are approximate mosquito zone centers, marked approximate in the data. Reported treated acres are cumulative.",
+      "counties": [
+        "Charleston"
+      ],
+      "state": "SC",
+      "rows": 5625,
+      "unit": "treatments",
+      "link": "/states/south-carolina/",
+      "staging_source_id": 220
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Forest Service completed chemical treatments before FY2020, South Carolina",
+      "summary": "1,663 completed Forest Service chemical treatments from fiscal years 2005 through 2019; 531 mapped.",
+      "counties": [],
+      "state": "SC",
+      "rows": 1663,
+      "unit": "treatments",
+      "link": "/states/south-carolina/",
+      "staging_source_id": 221
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Forest Service additional completed chemical treatments, FY2020-FY2025, South Carolina",
+      "summary": "212 completed Forest Service chemical treatments in South Carolina not already on the map; 187 mapped. 16 hemlock woolly adelgid treatments are labeled insecticide.",
+      "counties": [],
+      "state": "SC",
+      "rows": 212,
+      "unit": "treatments",
+      "link": "/states/south-carolina/",
+      "staging_source_id": 222
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "applications",
+      "source": "Bureau of Land Management chemical weed treatment, Harding County, South Dakota, 2019",
+      "summary": "1 completed chemical treatment, 190 acres, mapped at a representative point inside the treated area.",
+      "counties": [
+        "Harding"
+      ],
+      "state": "SD",
+      "rows": 1,
+      "unit": "treatments",
+      "link": "/states/south-dakota/",
+      "staging_source_id": 223
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "other",
+      "source": "City of Quincy, IL annual pesticide reports (2022-2025)",
+      "summary": "4 confirmed annual product summary rows for the City of Quincy, Illinois: 2022 Perm-X UL 4+4 (69 gal, 38.4054 lb active ingredient: 19.2027 lb permethrin and 19.2027 lb piperonyl butoxide) and 2023-2025 Fastrac All-Weather Blox (1, 4 and 4 lb; 0.0001, 0.0004 and 0.0004 lb bromethalin). Annual totals only, not individual applications; approximate city-wide area, not mapped to points. 9 unconfirmed quantities and repeated 10,250-acre figures are held.",
+      "counties": [
+        "Adams"
+      ],
+      "state": "IL",
+      "rows": 4,
+      "unit": "annual total rows",
+      "link": "/states/illinois/",
+      "request_id": "il-city-of-quincy-herbicide",
+      "staging_source_id": 224
+    },
     {
       "date": "2026-12-30",
       "kind": "fix",
@@ -220,6 +513,47 @@
       "unit": "applications",
       "link": "/states/vermont/",
       "staging_source_id": 186
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "applications",
+      "source": "Huron County Buildings and Grounds contractor application records, 2026",
+      "summary": "4 contractor application forms for county buildings and grounds, April to July 2026: 3 herbicide applications and 1 grub insecticide application. Amounts are as handwritten, in pounds or gallons. 3 forms give 250 E Huron Ave, the Huron County Building in Bad Axe, and are mapped at an approximate address point; the May 26 form gives no location and is not mapped.",
+      "counties": [],
+      "state": "MI",
+      "rows": 4,
+      "unit": "applications",
+      "link": "/states/michigan/",
+      "request_id": "mi-huron-county-herbicide",
+      "staging_source_id": 203
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "applications",
+      "source": "Newaygo County Road Commission contractor brush control daily records, 2020-2026",
+      "summary": "35 roadside brush control spray days from contractor daily records for 2020-2023, 2025 and 2026, after removing repeated day entries. Gallons are the total diluted spray mixture for each day, not the amount of herbicide product, and are not summed. The rows are not mapped.",
+      "counties": [],
+      "state": "MI",
+      "rows": 35,
+      "unit": "spray days",
+      "link": "/states/michigan/",
+      "request_id": "mi-newaygo-county-road-commission-herbicide",
+      "staging_source_id": 204
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "applications",
+      "source": "Clinton County Highway Department spraying logs, 2020-2026",
+      "summary": "212 handwritten spraying-log forms from 2020 to 2026, one row per form. The forms list the date, mix, target and roads, and do not record a product amount. 138 forms are clear and 74 are partly clear. The rows are not mapped.",
+      "counties": [
+        "Clinton"
+      ],
+      "state": "IL",
+      "rows": 212,
+      "unit": "applications",
+      "link": "/states/illinois/",
+      "request_id": "il-clinton-county-herbicide",
+      "staging_source_id": 202
     },
     {
       "date": "2026-12-29",
@@ -2055,47 +2389,6 @@
       "source": "Sacramento County Agricultural Commissioner",
       "summary": "County permit roster. Mapped applications with a named operator went from 63.4% to 99.9% (151,318 of 151,501).",
       "request_id": "sacramento"
-    },
-    {
-      "date": "2026-12-30",
-      "kind": "applications",
-      "source": "Huron County Buildings and Grounds contractor application records, 2026",
-      "summary": "4 contractor application forms for county buildings and grounds, April to July 2026: 3 herbicide applications and 1 grub insecticide application. Amounts are as handwritten, in pounds or gallons. 3 forms give 250 E Huron Ave, the Huron County Building in Bad Axe, and are mapped at an approximate address point; the May 26 form gives no location and is not mapped.",
-      "counties": [],
-      "state": "MI",
-      "rows": 4,
-      "unit": "applications",
-      "link": "/states/michigan/",
-      "request_id": "mi-huron-county-herbicide",
-      "staging_source_id": 203
-    },
-    {
-      "date": "2026-12-30",
-      "kind": "applications",
-      "source": "Newaygo County Road Commission contractor brush control daily records, 2020-2026",
-      "summary": "35 roadside brush control spray days from contractor daily records for 2020-2023, 2025 and 2026, after removing repeated day entries. Gallons are the total diluted spray mixture for each day, not the amount of herbicide product, and are not summed. The rows are not mapped.",
-      "counties": [],
-      "state": "MI",
-      "rows": 35,
-      "unit": "spray days",
-      "link": "/states/michigan/",
-      "request_id": "mi-newaygo-county-road-commission-herbicide",
-      "staging_source_id": 204
-    },
-    {
-      "date": "2026-12-30",
-      "kind": "applications",
-      "source": "Clinton County Highway Department spraying logs, 2020-2026",
-      "summary": "212 handwritten spraying-log forms from 2020 to 2026, one row per form. The forms list the date, mix, target and roads, and do not record a product amount. 138 forms are clear and 74 are partly clear. The rows are not mapped.",
-      "counties": [
-        "Clinton"
-      ],
-      "state": "IL",
-      "rows": 212,
-      "unit": "applications",
-      "link": "/states/illinois/",
-      "request_id": "il-clinton-county-herbicide",
-      "staging_source_id": 202
     }
   ]
 }

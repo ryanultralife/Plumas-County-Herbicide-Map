@@ -1,0 +1,1 @@
+il-winnebago-county-highway-herbicide: checked 7 files (111 pages) received 2026-12-30. The 2019, 2021 and 2023 bid invitations, three safety data sheets and the response letter contain no record of completed spraying. Notes only; 0 rows prepared.

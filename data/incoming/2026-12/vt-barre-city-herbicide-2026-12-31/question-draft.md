@@ -1,0 +1,1 @@
+For the TruGreen work orders at Hope Cemetery, what are the correct treated areas in the SQFT column? The July 3, 2023 lawn work order and the September 1, 2023 Talstar entry record 3999996 sqft, and the property area is recorded as 9680000 sqft.
