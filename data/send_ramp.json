@@ -1,20 +1,18 @@
 {
-  "date": "2026-12-30",
-  "ceiling": 437,
-  "target": 437,
-  "emails_sent": 175,
-  "new_emails_sent": 175,
-  "replies_sent": 64,
-  "replies_carried_over": 0,
-  "total_sent_today": 239,
-  "rolling_24h_sent": 426,
-  "portals_filed": 26,
-  "partner_emails": 0,
-  "bounced_emails": 3,
+  "date": "2026-12-31",
+  "ceiling": 197,
+  "target": 197,
+  "emails_sent": 92,
+  "new_emails_sent": 63,
+  "replies_sent": 29,
+  "total_sent_today": 92,
+  "rolling_24h_sent": 175,
+  "portals_filed": 19,
+  "partner_emails": 10,
   "limit_hit": false,
   "limit_message": "",
-  "records_emails": 175,
-  "note": "Counts for 2026-12-30 Pacific Time through the 2:44 PM PT send-only run. Day ceiling 437. The 1:51 PM PT full run recorded 204 emails today: 141 new emails and 63 replies. A Sent count at 2:44 PM PT found 204 messages dated today, matching, and 391 in the 24 hours before 2:44 PM PT; the earlier 436 figure included mail from yesterday afternoon that has since left the window. This run sent 34 new California records requests and 1 reply. New requests: the remaining 16 midday mosquito and vector control district drafts in records-requests/outbox/2026-12-30-midday/ and the 18 email drafts in records-requests/outbox/2026-12-30-retries/ (including corrected requests to the Town of Ross and the City of Calabasas). Reply: Butte County Agricultural Commissioner clarification (2022 amounts and acres that differ from the state, a gallons entry, and records before December 14, 2021). Today's total is 239: 175 new emails and 64 replies. Rolling 24 hours is about 426 against the ceiling of 437. Two bounces this run: City of Calistoga city hall address not found, and City of Goleta city hall address forwards to a full staff mailbox. No retries sent. No portals filed this run; portals filed stays 26. Partner emails today: 0; no partner outreach drafts were queued, and the queued partner messages are replies, which stay drafts. No Gmail sending limit. Concord NH reply draft left unsent: the City will not transmit records electronically to out-of-state data-collection requesters.",
+  "records_emails": 39,
+  "note": "Counts for 2026-12-31 Pacific Time through the 2:46 PM PT send-only run. Day ceiling 197. Before this run, today's total was 78: 49 new emails and 29 replies, and rolling 24 hours was 161, leaving room for 36 under the ceiling. This run sent 14 new records requests from the December 31 noon queue, across 14 states: City of Rayne LA, Town of West Greenwich RI, City of Wilsonville OR, Village of Carpentersville IL, Town of Stow MA, Tioga County NY, City of Gahanna OH, Hernando County FL, Bourbon County KS, City of Ammon ID, Grimes County TX, City of Marshalltown IA, Town of Williamston NC, and Town of Fairfield ME. No replies were sent. Today's total is 92: 63 new emails and 29 replies. Rolling 24 hours after sending is approximately 175, derived by adding 14 to the pre-send count of 161; a fresh Sent count was not available after this run reached its Gmail search limit. Partner emails today remain 10, short of 24. Prepared partner emails and attachment corrections were being assembled separately and were not sent by this run. Replies carried over stays 40. No portals filed this run. Portals filed stays 19. No Gmail sending limit or account warning was seen on the sends.",
   "history": [
     {
       "date": "2026-12-28",
@@ -36,6 +34,75 @@
     {
       "date": "2026-12-30",
       "note": "1:51 PM PT full run: 141 new, 63 replies, 204 total; rolling 24h recorded 436."
+    },
+    {
+      "date": "2026-12-30",
+      "ceiling": 437,
+      "new_emails_sent": 206,
+      "replies_sent": 80,
+      "total_sent_today": 286,
+      "rolling_24h_sent": 437,
+      "portals_filed": 26,
+      "partner_emails": 24,
+      "limit_hit": false,
+      "replies_carried_over": 0
+    },
+    {
+      "date": "2026-12-31",
+      "ceiling": 197,
+      "new_emails_sent": 30,
+      "replies_sent": 26,
+      "total_sent_today": 56,
+      "rolling_24h_sent": 166,
+      "portals_filed": 19,
+      "partner_emails": 3,
+      "limit_hit": false,
+      "note": "2026-12-31 12:51 PM PT send-only run totals (PR #525)."
+    },
+    {
+      "date": "2026-12-31",
+      "ceiling": 197,
+      "new_emails_sent": 49,
+      "replies_sent": 29,
+      "total_sent_today": 78,
+      "rolling_24h_sent": 161,
+      "portals_filed": 19,
+      "partner_emails": 10,
+      "limit_hit": false,
+      "replies_carried_over": 40,
+      "bounces": 4,
+      "note": "2026-12-31 1:52 PM PT full run totals."
+    },
+    {
+      "date": "2026-12-31",
+      "ceiling": 197,
+      "new_emails_sent": 63,
+      "replies_sent": 29,
+      "total_sent_today": 92,
+      "rolling_24h_sent": 175,
+      "portals_filed": 19,
+      "partner_emails": 10,
+      "limit_hit": false,
+      "replies_carried_over": 40,
+      "note": "2026-12-31 2:46 PM PT send-only run totals."
     }
-  ]
+  ],
+  "replies_carried_over": 40,
+  "bounces": 4,
+  "bounce_details": [
+    "Sun River Watershed Group",
+    "City of Goleta",
+    "City of Calistoga",
+    "Salt Ponds Coalition: first message bounced because the address was not found; retried once using the alternate address on the organization's own contact page."
+  ],
+  "this_run": {
+    "run": "2026-12-31 2:46 PM PT send-only run",
+    "total_sent": 14,
+    "new_records_requests": 14,
+    "partner_emails": 0,
+    "replies_sent": 0,
+    "rolling_24h_before": 161,
+    "rolling_24h_after_derived": 175,
+    "portals_filed": 0
+  }
 }
