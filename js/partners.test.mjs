@@ -16,8 +16,8 @@ test('committed partners.json lists only consented organizations with required f
   const data = JSON.parse(fs.readFileSync(path.join(repo, 'data', 'partners.json'), 'utf8'));
   assert.equal(Array.isArray(data), true);
   const listed = Partners.listedPartners(data);
-  assert.equal(listed.length, 6);
-  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe,poison-free-malibu,epic,nature-rights-council,no-poison-california');
+  assert.equal(listed.length, 7);
+  assert.equal(listed.map((p) => p.slug).join(','), 'coast-range-association,protect-tahoe,poison-free-malibu,epic,nature-rights-council,no-poison-california,battle-creek-alliance');
   for (const entry of data) {
     assert.equal(typeof entry.listed, 'boolean', entry.slug || entry.name || 'entry');
     if (entry.listed) {
@@ -72,6 +72,8 @@ test('committed partners.json lists only consented organizations with required f
   assert.equal(listed[5].map_url, 'https://www.spraymapca.org/');
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'no-poison-california.png')), true);
   assert.equal(fs.existsSync(path.join(repo, 'images', 'partners', 'no-poison-california-on-dark.png')), true);
+  assert.equal(listed[6].url, 'http://www.thebattlecreekalliance.org/');
+  assert.equal(listed[6].map_url, 'https://www.spraymapca.org/?tab=map&layer=watersheds&scale=huc8&huc=18020153');
 });
 
 test('listedPartners keeps only consented http(s) entries', () => {
