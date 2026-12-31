@@ -40,6 +40,10 @@ Held out of the load:
 
 4-2025.pdf pages 26, 29 and 33 are rewritten duplicates of pages 25, 27 and 28. Date, place, products, times and total amount applied agree. The three later pages stay in the CSV as held duplicates and are left out of the load; pages 25, 27 and 28 are loaded.
 
+- abq2025_m04_026 (4-2025.pdf page 26): held out of the load and totals; kept abq2025_m04_025 (4-2025.pdf page 25). Reason: rewritten copy of the earlier page, with the same date, place, products, times and total amount applied.
+- abq2025_m04_029 (4-2025.pdf page 29): held out of the load and totals; kept abq2025_m04_027 (4-2025.pdf page 27). Reason: rewritten copy of the earlier page, with the same date, place, products, times and total amount applied.
+- abq2025_m04_033 (4-2025.pdf page 33): held out of the load and totals; kept abq2025_m04_028 (4-2025.pdf page 28). Reason: rewritten copy of the earlier page, with the same date, place, products, times and total amount applied.
+
 The load has 104 forms: 32 clear, 72 partly clear, 82 mapped and 22 unmapped.
 
 May 2025 page 5 reads Eisenhower pool. The point for Eisenhower Pool is kept.
@@ -73,6 +77,8 @@ Kept in the load:
 The held forms stay in the CSV with application_status "not explicitly stated; no applied amount and no completed time" and the note "The form does not say whether spraying was completed."
 
 The load has 139 forms: 78 clear, 61 partly clear, 99 mapped and 40 unmapped. By application year, the 139 loaded forms from the 2024 files are 137 from 2024, 1 from 2025 and 1 from 2021 (3-2024.pdf page 43, dated 2021-03-25).
+
+- abq2024_m03_043 (3-2024.pdf page 43): loaded and counted in 2021. Reason: the sheet is dated March 25, 2021. It is the kept copy; abq2021_m03_077 (3-2021.pdf page 77), the same sheet, is to be held out when the 2021 file loads to avoid counting it twice.
 
 The repeated April 2024 amount and mix-rate mistake was reading .075 as .025 and 7.5 oz as 2.5 oz. That reading is corrected to .075 and 7.5 oz where the image supports it. The same .025 / 2.5 oz mistake was not found in the 2025 rows.
 
