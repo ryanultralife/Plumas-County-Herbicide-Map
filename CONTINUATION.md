@@ -428,3 +428,19 @@ Facebook Sharing Debugger / X Card Validator to refresh what they show.
 - Not mapped yet: **Stallion Fire** (2026-NVTMFX-030698, 40,691 ac): KOLO's account says NDOW will use indaziflam there too, and
   Protect Nevada says BLM's 2026-10-05 rehabilitation decision covers up to 81,544 ac across Bug and Stallion. Also BLM's 2023
   aerial treatment of the 2019 Baccarat Fire scar (3,200 ac) and 400 ac on Dry Valley Road (BLM release 2023-10-13).
+
+## Daily map rebuild (2026-12-31)
+- **One map rebuild per day** after the daily data writes, before the evening site publish (see `AGENTS.md`).
+- **Tool:** `scripts/daily_map_rebuild.py` with its version-controlled exclusions config `scripts/map_rebuild_holds.json`.
+  - `exclude_sources` lists sources stored in `public.applications` that must stay off `public.map_agg` (currently `cpra-madera-ag` and `cpra-mariposa-ag-pur`).
+  - `frozen_staged_sources` lists sources with unapplied paused-repair edits in `public.applications` (currently `pur` and `cpra-nevada-ag`); the script preserves their current staged cells from `public._map_next_stage` while rebuilding all other sources live from `public.applications`. Once the statewide repair finishes, empty `frozen_staged_sources` and the script switches automatically to a full single-pass rebuild from `public.applications`.
+  - `staged_cell_deltas` holds idempotent, anonymized cell-level deletions for frozen sources (tracked in `staging.map_rebuild_applied_deltas` so re-runs never double-apply).
+  - Optional `staging.map_held_app_ids` (`app_id text primary key`) is also honored automatically when present.
+- **Daily run order:**
+  1. Complete the daily data writes to `public.applications`.
+  2. Preview the rebuild read-only and verify before/after totals and per-source deltas:
+     `DBURL=... python3 scripts/daily_map_rebuild.py --dry-run`
+  3. Apply the rebuild (stages `public._map_next_stage`, swaps `public.map_agg` atomically, and keeps `anon` select grant):
+     `DBURL=... python3 scripts/daily_map_rebuild.py --apply`
+  4. Verify `SELECT * FROM public.map_totals();` matches the dry-run after totals.
+  5. Bump `CELLS_KEY` in `index.html` when map data changes so browsers refresh IndexedDB cache, then let the evening publish ship.
