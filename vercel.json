@@ -4,7 +4,7 @@
     "deploymentEnabled": {
       "**": false,
       "preview/**": true,
-      "main": true
+      "main": false
     }
   },
   "headers": [
