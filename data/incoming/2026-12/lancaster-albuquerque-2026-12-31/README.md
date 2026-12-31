@@ -38,7 +38,9 @@ Held out of the load:
 
 3-2025.pdf page 17 has a blank total amount applied, but time completed is written as 10:07 AM, so it stays in the load.
 
-The load has 107 forms: 35 clear, 72 partly clear, 84 mapped and 23 unmapped.
+4-2025.pdf pages 26, 29 and 33 are rewritten duplicates of pages 25, 27 and 28. Date, place, products, times and total amount applied agree. The three later pages stay in the CSV as held duplicates and are left out of the load; pages 25, 27 and 28 are loaded.
+
+The load has 104 forms: 32 clear, 72 partly clear, 82 mapped and 22 unmapped.
 
 May 2025 page 5 reads Eisenhower pool. The point for Eisenhower Pool is kept.
 
@@ -70,7 +72,7 @@ Kept in the load:
 
 The held forms stay in the CSV with application_status "not explicitly stated; no applied amount and no completed time" and the note "The form does not say whether spraying was completed."
 
-The load has 139 forms: 78 clear, 61 partly clear, 99 mapped and 40 unmapped.
+The load has 139 forms: 78 clear, 61 partly clear, 99 mapped and 40 unmapped. By application year, the 139 loaded forms from the 2024 files are 137 from 2024, 1 from 2025 and 1 from 2021 (3-2024.pdf page 43, dated 2021-03-25).
 
 The repeated April 2024 amount and mix-rate mistake was reading .075 as .025 and 7.5 oz as 2.5 oz. That reading is corrected to .075 and 7.5 oz where the image supports it. The same .025 / 2.5 oz mistake was not found in the 2025 rows.
 
@@ -80,25 +82,25 @@ The repeated April 2024 amount and mix-rate mistake was reading .075 as .025 and
 
 | State | Rows before | Mapped before | Rows added | Mapped added | Rows after | Mapped after |
 |---|---:|---:|---:|---:|---:|---:|
-| NM | 3,596 | 3,535 | 246 | 183 | 3,842 | 3,718 |
+| NM | 3,596 | 3,535 | 243 | 181 | 3,839 | 3,716 |
 | PA | 9,945 | 9,819 | 75 | 32 | 10,020 | 9,851 |
 
 ## Repeats
 
-All 331 CSV rows in the five sets were compared by date, place, product and amount, both within each set and across years, and with the prepared Lancaster 2026 (28 rows) and Albuquerque 2026 (532 rows) files. No record id occurs twice. No duplicate application was found between different years, including between the 2024 and 2025 files and the 2026 files.
+All 331 CSV rows in the five sets were compared by date, place, product and amount, both within each set and across years, and with the prepared Lancaster 2026 (28 rows) and Albuquerque 2026 (532 rows) files. No record id occurs twice. No duplicate application was found between different years among these five sets and the 2026 files. The 2024 file does contain a form whose sheet also appears in the prepared 2021 data: 3-2024.pdf page 43 and 3-2021.pdf page 77.
 
 Read-only database checks on December 30, 2026 found none of the five source keys or record ids in staging.state_records. Lancaster County mosquito records share some dates with these forms, but they are mosquito treatments with different products; none on those dates names the same park or a similar herbicide. The December 30 Albuquerque and Lancaster 2026 sources were not yet in the database, so their prepared files were used for the comparison.
 
+Rewritten copies loaded once, using the earlier page: 4-2025.pdf pages 25 and 26 (Richland Hills, 2025-04-11), pages 27 and 29 (Richland park, 2025-04-14), and pages 28 and 33 (Las Marcadas, 2025-04-14). Date, place, products, times and total amount applied agree within each pair. Pages 26, 29 and 33 are held out of the load.
+
 Possible repeats within a single year, kept as separate forms because the images do not establish that either form is a copy:
 
-- 4-2025.pdf pages 25 and 26 (Richland Hills, 2025-04-11) have the same application details. Both rows already note a possible duplicate.
 - 3-2024.pdf pages 29 and 30 (Alameda drain trail, 2024-03-19) have nearly the same details. The wording of the area, the mix units and the second EPA entry differ slightly.
-- 4-2025.pdf pages 27 and 29 (Richland park, 2025-04-14), and pages 28 and 33 (Las Marcadas, 2025-04-14), have the same products and amounts. The second form of each pair leaves the specific area blank.
 - 3-2025.pdf pages 35 and 36 (Tingley Park, 2025-03-31) have similar details, but different EPA entries; the total on page 36 is overwritten.
 
 Other forms on the same date and at the same place differ in product, amount or area.
 
-Three forms carry a written date whose year differs from their file year: 5-2024.pdf page 6 (2025-05-22), 2-2024.pdf page 2 (2023-02-21, held out), and Lancaster 2024 page 14 (2025-04-26). None duplicates another record on its written date.
+Four forms carry a written date whose year differs from their file year: 5-2024.pdf page 6 (2025-05-22), 2-2024.pdf page 2 (2023-02-21, held out), 3-2024.pdf page 43 (2021-03-25), and Lancaster 2024 page 14 (2025-04-26). The 2024 file loads 3-2024.pdf page 43 once, with year 2021; the copy in 3-2021.pdf page 77 is to be held. The other three do not duplicate another record on their written dates.
 
 ## Location recheck
 
@@ -134,15 +136,15 @@ Accepted means the second reading, or a correction supported by it, was used. Re
 
 ## State page registration
 
-The five sources are in ../records-releases-state-pages-2026-12-31/state_page_registration.sql with the counts below. The ten held Albuquerque forms are not included.
+The five sources are in ../records-releases-state-pages-2026-12-31/state_page_registration.sql with the counts below. The thirteen held Albuquerque forms are not included.
 
 | source_key | state | rows | mapped | fingerprint (md5) |
 |---|---|---:|---:|---|
 | pa_lancaster_county_park_facility_spray_records_2025 | PA | 11 | 3 | 04491d8ed2743955057facf2a65c49d0 |
 | pa_lancaster_county_park_facility_spray_records_2024 | PA | 30 | 14 | f487daca2d658db8ad2002796acacbf3 |
 | pa_lancaster_county_park_facility_spray_records_2023 | PA | 34 | 15 | a5b8cee29e0b1e83099e62a5169f1ac3 |
-| nm_albuquerque_park_management_pesticide_applications_2025 | NM | 107 | 84 | 41a1724b6115b8e20917b4079ea5323e |
-| nm_albuquerque_park_management_pesticide_applications_2024 | NM | 139 | 99 | 7b1a9d0168a0b0fb376cfe472f6f992c |
+| nm_albuquerque_park_management_pesticide_applications_2025 | NM | 104 | 82 | 302a85182c54a68c40177ff008ab656f |
+| nm_albuquerque_park_management_pesticide_applications_2024 | NM | 139 | 99 | 5fbfd2bd1493fa62f48f44051d0418d3 |
 
 ## Files
 

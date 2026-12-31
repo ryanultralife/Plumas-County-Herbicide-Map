@@ -292,9 +292,9 @@ SELECT * FROM jsonb_to_recordset($config$
  {
   "source_key": "nm_albuquerque_park_management_pesticide_applications_2025",
   "st": "NM",
-  "rows": 107,
-  "mapped": 84,
-  "label": "Albuquerque park pesticide applications, 2025 (35 clear, 72 partly clear)",
+  "rows": 104,
+  "mapped": 82,
+  "label": "Albuquerque park pesticide applications, 2025 (32 clear, 72 partly clear)",
   "kind": "treated",
   "class": "unknown",
   "coarse": true,
@@ -322,7 +322,7 @@ SELECT * FROM jsonb_to_recordset($config$
    "product_as_recorded",
    "total_amount_applied_as_recorded"
   ],
-  "fingerprint": "41a1724b6115b8e20917b4079ea5323e"
+  "fingerprint": "302a85182c54a68c40177ff008ab656f"
  },
  {
   "source_key": "nm_albuquerque_park_management_pesticide_applications_2024",
@@ -357,7 +357,7 @@ SELECT * FROM jsonb_to_recordset($config$
    "product_as_recorded",
    "total_amount_applied_as_recorded"
   ],
-  "fingerprint": "7b1a9d0168a0b0fb376cfe472f6f992c"
+  "fingerprint": "5fbfd2bd1493fa62f48f44051d0418d3"
  },
  {
   "source_key": "il_calhoun_county_herbicide_spot_treatments_2026",
@@ -570,7 +570,7 @@ BEGIN
  IF EXISTS (
    SELECT 1 FROM staging.state_records
    WHERE source_key IN ('nm_albuquerque_park_management_pesticide_applications_2024','nm_albuquerque_park_management_pesticide_applications_2025')
-     AND record_id IN ('abq2025_m05_007','abq2025_m04_007','abq2025_m04_048','abq2024_m09_005','abq2024_m08_002','abq2024_m08_008','abq2024_m07_002','abq2024_m06_002','abq2024_m03_020','abq2024_m02_002')
+     AND record_id IN ('abq2025_m05_007','abq2025_m04_007','abq2025_m04_048','abq2024_m09_005','abq2024_m08_002','abq2024_m08_008','abq2024_m07_002','abq2024_m06_002','abq2024_m03_020','abq2024_m02_002','abq2025_m04_026','abq2025_m04_029','abq2025_m04_033')
  ) THEN
    RAISE EXCEPTION 'An Albuquerque form held out of the load is present.';
  END IF;
@@ -621,7 +621,7 @@ BEGIN
  END LOOP;
 
  -- Expected state totals after the December 30, 2026 load and these releases.
- FOR w IN SELECT * FROM (VALUES ('NM',3842,3718),('PA',10020,9851)) AS totals(st,rows,mapped) LOOP
+ FOR w IN SELECT * FROM (VALUES ('NM',3839,3716),('PA',10020,9851)) AS totals(st,rows,mapped) LOOP
    IF NOT EXISTS (
      SELECT 1 FROM (
        SELECT p.state,
