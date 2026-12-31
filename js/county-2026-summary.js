@@ -7,6 +7,8 @@
     adjuvant_no_active_ingredient: 'adjuvant or spreader lines with no active ingredient',
     inconsistent_observed_rate: 'rows for products whose state records give conflicting pounds for the same unit',
     no_conversion_available: 'rows whose reported amount could not be converted to pounds',
+    withheld_county_zero: 'accepted rows where the county conversion is zero for a nonzero amount used, left as pounds unknown',
+    withheld_county_conversion_conflict: 'accepted row where the county conversion differs greatly from state records, left as pounds unknown',
     withheld_implausible_quantity: 'accepted rows whose amounts are left out of the pounds'
   };
   var MONTH_NAME = {
@@ -196,6 +198,9 @@
     }
     h.push(outsideLine(pendingLabel, pending));
     h.push(outsideLine(rejectedLabel, rejected));
+    if (d.county === 'Sonoma') {
+      h.push(outsideLine('late-filed rows from 2020 to 2024', d.late_filed));
+    }
     if (opts.earlierTotalNote) {
       h.push('<p class="note">' + esc(opts.earlierTotalNote) + '</p>');
     }
@@ -222,6 +227,9 @@
     }
     if (d.method && d.method.pounds) {
       h.push('<p class="note">' + esc(d.method.pounds) + '</p>');
+    }
+    if (d.source_revision) {
+      h.push('<p class="note">' + esc(d.source_revision) + '</p>');
     }
     h.push('</div>');
 
