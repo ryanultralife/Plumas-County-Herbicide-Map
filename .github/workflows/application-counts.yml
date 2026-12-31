@@ -20,7 +20,7 @@ jobs:
       - name: Water test extract and map layer
         run: python3 data/water-monitoring/test_public_extract.py && node --test js/water-tests.test.mjs js/visitor-geo.test.mjs js/home-inset.test.mjs js/planned-use.test.mjs js/caltrans-work-orders.test.mjs js/chemical-map.test.mjs middleware.test.mjs
       - name: Chemical pages and search files
-        run: node --test js/chemical-pages.test.mjs
+        run: node --test js/chemical-pages.test.mjs js/unplaced-note.test.mjs
       - name: Partner list and homepage strip
         run: node --test js/partners.test.mjs
       - name: Spray logs with acres and gallons of mix

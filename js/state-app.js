@@ -308,7 +308,7 @@
       '<span class="sl">Type:</span><select id="scopeMethod" aria-label="How it was applied"><option value="">All</option><option value="aerial">By air</option><option value="ground">From the ground</option><option value="unknown">Not reported</option></select>' +
       '<button type="button" id="saReset">Statewide</button><button type="button" id="shareBtn" title="Copy a link that opens this exact view">&#128279; Share</button><button type="button" id="embedBtn" title="Copy HTML that puts this map on another site">Embed</button><span id="scopeNote" class="sn"></span></div>';
     var views = '<div id="mapview"><div id="map" role="application" aria-label="Interactive map of pesticide records across ' + name + '. Data &amp; Trends has the same figures as tables."></div>' +
-      '<button type="button" id="mapStat">Loading ' + name + '&hellip;</button><a id="embedCredit" href="https://www.spraymapca.org/states/' + STATE.slug + '/" target="_blank" rel="noopener">SprayMap ' + name + '</a></div>' +
+      '<button type="button" id="mapStat">Loading ' + name + '&hellip;</button><aside id="unplacedNote" class="unplaced-note" hidden aria-live="polite"></aside><a id="embedCredit" href="https://www.spraymapca.org/states/' + STATE.slug + '/" target="_blank" rel="noopener">SprayMap ' + name + '</a></div>' +
       '<div id="dataview"><div class="wrap"><div id="dataWrap"><p class="sa-wait">Loading&hellip;</p></div><div id="dataKeep"></div></div></div>' +
       '<div id="sciview"><div class="wrap"><div id="sciHead"></div><div id="sciCards"><p class="sa-wait">Loading&hellip;</p></div></div></div>' +
       '<div id="rawview"><div class="wrap"><div id="srcWrap"></div><div class="card"><h2>Records on the map</h2><p class="sub" id="rawSub"></p><div class="rawctrls"><input id="rawq" type="search" placeholder="Search product, work, operator, county&hellip;" aria-label="Search records"><select id="rawsrc" aria-label="Source"><option value="">All sources</option></select><button type="button" id="rawcsv">Download CSV</button></div>' +
@@ -581,6 +581,10 @@
     var T = totals(D, SCOPE), more = map && all.length > limit() ? ' \u00b7 zoom in to see every dot' : '';
     el.innerHTML = '<span class="msi"></span><span class="msfull"> <b>' + fmt(T.n) + '</b> record' + (T.n === 1 ? '' : 's') + ' \u00b7 <b>' + fmt(T.places) + '</b> places \u00b7 ' + esc(SCOPE.county != null ? where() : 'statewide') + (SCOPE.src ? ' \u00b7 ' + esc(srcNames()) : '') + (SCOPE.method ? ' \u00b7 ' + METHOD_LABEL[SCOPE.method].toLowerCase() : '') + (T.y0 ? ' \u00b7 ' + span(T.y0, T.y1) : '') + more + '</span>';
     $('scopeNote').textContent = where();
+    if (root.UnplacedNote) {
+      var countyNote = SCOPE.county != null ? 'These figures are for all of ' + STATE.name + '. A county view still draws only the records that have a location.' : '';
+      root.UnplacedNote.mountState(D.doc, { place: STATE.name, countyNote: countyNote, href: '?tab=raw', linkText: 'See the sources' });
+    }
   }
   function srcNames() { return D.doc.sources.filter(function (s, i) { return SCOPE.src[i]; }).map(function (s) { return s.label; }).join(', '); }
 
@@ -813,7 +817,7 @@
     if (!root.SprayPartners) script('/js/partners.js').catch(function () {});
     var tab = String(q('tab') || '').toLowerCase(), deep = ['county', 'year', 'method', 'll', 'layer', 'region', 'embed'].some(function (k) { return q(k) != null; });
     show(BTN[tab] ? tab : deep ? 'map' : 'home');
-    Promise.all([loadDoc(), json('/data/us/counties/' + CODE.toLowerCase() + '.json'), leaflet]).then(function (a) {
+    Promise.all([loadDoc(), json('/data/us/counties/' + CODE.toLowerCase() + '.json'), leaflet, script('/js/unplaced-note.js').catch(function () {})]).then(function (a) {
       GEO = a[1]; D = decode(a[0], GEO, CODE === 'OR' || CODE === 'WA' ? 0.006 : 0.05); STATE.box = stateBox();
       root._saData = D;
       applyLinks(); wireScope(); buildMap(); homeStats();

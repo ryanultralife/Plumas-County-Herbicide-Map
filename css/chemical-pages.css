@@ -46,6 +46,16 @@ footer{margin-top:28px;font-size:13px;color:#8b949e;border-top:1px solid #1f2a3d
 .newer{margin:0 0 16px;padding:12px 14px;border-radius:10px;border:1px solid #30363d;background:#111a2b;color:#c9d1d9;font-size:14px}
 .county-banner{margin:0 0 16px;padding:12px 14px;border-radius:10px;border:1px solid #e3b341;background:#1a1608;color:#e6edf3}
 .county-banner strong{color:#e3b341}
+.unplaced-note{margin:0 0 16px;padding:10px 12px;border-radius:10px;border:1px solid #3d4d3f;background:#122016;color:#e8f0e9;font-size:13px;line-height:1.45}
+.unplaced-note[hidden]{display:none}
+.unplaced-note .unplaced-lead{margin:0;font-weight:700;color:#f3f7f3}
+.unplaced-note .unplaced-more{margin:6px 0 0}
+.unplaced-note .unplaced-more summary{cursor:pointer;color:#f3f7f3;font-weight:700}
+.unplaced-note .unplaced-more p,.unplaced-note .unplaced-more ul{margin:6px 0 0;color:#d5e0d6}
+.unplaced-note .unplaced-more ul{padding-left:18px}
+.unplaced-note a{color:#8ec8ff}
+.unplaced-note a:focus-visible,.unplaced-note summary:focus-visible{outline:3px solid #fd8d3c;outline-offset:2px}
+@media(max-width:560px){.unplaced-note{font-size:12px;padding:8px 10px}}
 .state-figures{margin:20px 0 0;padding:16px 18px;background:#111a2b;border:1px solid #1f2a3d;border-radius:12px}
 .state-figures h2{font-size:22px;margin:0 0 8px}
 .state-figures .lead-note,.state-figures .note,.state-figures .place-label,.state-figures .figure-source,.state-figures .unit-basis{font-size:14px;color:#c9d1d9;margin:0 0 10px}

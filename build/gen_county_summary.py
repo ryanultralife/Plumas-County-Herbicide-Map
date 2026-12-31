@@ -18,8 +18,23 @@ Rules kept here: amounts stay in the unit the agency reported. Nothing is conver
 between units, and pounds of active ingredient are only shown where the source reports
 them (unit "lbs"). No number is estimated.
 
+Unplaced reasons, added without changing the existing fields
+  no_location  unmapped rows whose source is PUR, whose loc_quality is
+               unmapped-countywide, or whose land_type is a non-farm class
+               (roadside, municipal, utility, railroad, special_district, other)
+  unmatched    other loaded rows with no map point
+  held         held_rows already stored on the county
+  unmapped_lbs / unmapped_amounts  pounds and other amounts on unmapped rows only,
+               and only when the unit is stored. Amounts on mapped rows are left out.
+
+The extra columns come from public.applications (loc_quality, land_type, amount, unit).
+If a saved --db-json file lacks those columns, the older grouping still builds.
+
 Usage
   python3 build/gen_county_summary.py --db-json groups.json [--boundaries census.geojson]
+
+Save groups.json with the SQL in DB_SQL. Do not run that query from an automated
+change unless the owner asks; this file can be rebuilt later from a saved result.
 """
 import argparse, csv, json, os, re, subprocess, sys, datetime
 from collections import Counter, defaultdict
@@ -29,12 +44,26 @@ INC = os.path.join(ROOT, 'data', 'incoming', '2026-12')
 
 DB_SQL = """
 select county, source, (lat is not null and lon is not null) mapped, coalesce(unit,'') unit,
+       coalesce(loc_quality,'') loc_quality, coalesce(land_type,'') land_type,
+       count(*) n, round(sum(coalesce(amount,0))::numeric,2) amt, min(year) y0, max(year) y1,
+       min(to_date(nullif(date,''),'MM/DD/YYYY')) d0, max(to_date(nullif(date,''),'MM/DD/YYYY')) d1,
+       round(sum(coalesce(acres,0))::numeric,1) acres
+from applications where year between 2020 and 2026
+group by 1,2,3,4,5,6 order by 1,2,3,4,5,6
+""".strip()
+
+# Older saved query results without loc_quality / land_type still load.
+DB_SQL_LEGACY = """
+select county, source, (lat is not null and lon is not null) mapped, coalesce(unit,'') unit,
        count(*) n, round(sum(coalesce(amount,0))::numeric,2) amt, min(year) y0, max(year) y1,
        min(to_date(nullif(date,''),'MM/DD/YYYY')) d0, max(to_date(nullif(date,''),'MM/DD/YYYY')) d1,
        round(sum(coalesce(acres,0))::numeric,1) acres
 from applications where year between 2020 and 2026
 group by 1,2,3,4 order by 1,2,3,4
 """.strip()
+
+PUR_SOURCES = {'pur', 'pur-cac-alameda', 'pur-cac-stanislaus', 'pur-cac-plumas'}
+NO_LOCATION_LAND = {'roadside', 'municipal', 'utility', 'railroad', 'special_district', 'other'}
 
 SOURCE_LABELS = {
     'pur': 'CDPR Pesticide Use Reports (PUR)',
@@ -81,6 +110,18 @@ def load_db(args):
     return json.loads(out)
 
 
+def unplaced_reason(row):
+    """Classify one unmapped group. Existing columns only; nothing is estimated."""
+    source = row.get('source') or ''
+    loc = str(row.get('loc_quality') or '').strip().lower()
+    land = str(row.get('land_type') or '').strip().lower()
+    if source in PUR_SOURCES or loc == 'unmapped-countywide' or land in NO_LOCATION_LAND:
+        return 'no_location'
+    if not loc and not land and source in PUR_SOURCES:
+        return 'no_location'
+    return 'unmatched'
+
+
 def add_amount(lst, unit, amount, rows):
     for a in lst:
         if a['unit'] == unit:
@@ -108,10 +149,14 @@ def build(db_rows):
         key = r['source']
         s = grp[c].setdefault(key, {'id': key, 'label': SOURCE_LABELS.get(key, key), 'status': 'loaded',
                                     'rows': 0, 'mapped': 0, 'unmapped': 0, 'y0': None, 'y1': None,
-                                    'd0': None, 'd1': None, 'amounts': [], 'acres': 0.0})
+                                    'd0': None, 'd1': None, 'amounts': [], 'unmapped_amounts': [],
+                                    'unplaced_reasons': {'no_location': 0, 'unmatched': 0, 'held': 0},
+                                    'acres': 0.0})
         n = int(r['n'])
         s['rows'] += n
         s['mapped' if r['mapped'] else 'unmapped'] += n
+        if not r['mapped']:
+            s['unplaced_reasons'][unplaced_reason(r)] += n
         s['y0'] = r['y0'] if s['y0'] is None else min(s['y0'], r['y0'])
         s['y1'] = r['y1'] if s['y1'] is None else max(s['y1'], r['y1'])
         if r.get('d0'):
@@ -122,6 +167,8 @@ def build(db_rows):
         unit = r['unit']
         if unit:
             add_amount(s['amounts'], unit, float(r['amt'] or 0), n)
+            if not r['mapped']:
+                add_amount(s['unmapped_amounts'], unit, float(r['amt'] or 0), n)
         elif key == 'pur':
             add_amount(s['amounts'], '(no amount reported)', 0.0, n)
     for c, srcs in grp.items():
@@ -130,6 +177,11 @@ def build(db_rows):
             if not s['acres']:
                 del s['acres']
             s['amounts'].sort(key=lambda a: -a['rows'])
+            s['unmapped_amounts'].sort(key=lambda a: -a['rows'])
+            if not s['unmapped_amounts']:
+                del s['unmapped_amounts']
+            if not s['unmapped']:
+                del s['unplaced_reasons']
             counties[c]['sources'].append(s)
             counties[c]['rows'] += s['rows']
             counties[c]['mapped'] += s['mapped']
@@ -266,6 +318,24 @@ def build(db_rows):
 
     for c, v in counties.items():
         v['held_rows'] = sum(h['rows'] for h in v['held'] if not h['id'].startswith('sacramento-dot-2021'))
+        reasons = {'no_location': 0, 'unmatched': 0, 'held': v['held_rows']}
+        unmapped_amounts = []
+        lbs = 0.0
+        lbs_found = False
+        for s in v['sources']:
+            for k in ('no_location', 'unmatched'):
+                reasons[k] += (s.get('unplaced_reasons') or {}).get(k, 0)
+            for a in s.get('unmapped_amounts') or []:
+                add_amount(unmapped_amounts, a['unit'], a['amount'], a['rows'])
+                if a['unit'] == 'lbs':
+                    lbs += a['amount']
+                    lbs_found = True
+        v['unplaced_reasons'] = reasons
+        if unmapped_amounts:
+            unmapped_amounts.sort(key=lambda a: -a['rows'])
+            v['unmapped_amounts'] = unmapped_amounts
+        if lbs_found:
+            v['unmapped_lbs'] = r2(lbs)
         if c in skipped25:
             v['pur2025_note'] = 'PUR 2025 rows for this county were left out of the statewide extract because county data is used instead.'
         v['sources'].sort(key=lambda s: -s['rows'])
