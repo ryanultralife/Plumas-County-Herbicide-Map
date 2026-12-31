@@ -34193,6 +34193,20 @@
       "notes": "[2026-12-31 north] New request prepared, not sent or submitted. Online form text prepared for https://www.mtshastaca.gov/administration/page/public-record-requests; not submitted. The City's page says to use its online form, or to submit a request in person or as a printed PDF at City Hall; no office-level records or clerk email is published. On an archived copy of the form dated 2026-04-02, the only required field is Email, and the records field is limited to 255 characters, so a short version of the request is given for that field. No signature, identification, residency, payment or fee-agreement field was found. Copy: records-requests/outbox/2026-12-31-north/09-ca-mt-shasta-city-portal.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
     },
     {
+      "id": "dc-doee-pesticide-use-reports",
+      "agency": "District of Columbia Department of Energy and Environment (DOEE), FOIA Officer",
+      "county": "District of Columbia",
+      "program": "Annual records of pesticide applications submitted by applicators under D.C. Code section 8-437, yearly totals by chemical for paraquat and all restricted-use pesticides, dealer restricted-use pesticide sales records, and existing water-testing results, 2019-present",
+      "channel": "DC FOIA Center portal",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[statewide figures 2026-12-31] New request prepared, not submitted. Portal-ready text for the DC FOIA Center (https://myfoiadc.govqa.us/WEBAPP/_rs/SupportHome.aspx), linked from https://doee.dc.gov/page/open-government-and-foia-doee. DOEE's FOIA page says requests may be submitted online, by mail, fax or email; the only email address listed for DOEE FOIA requests belongs to an individual staff member, so the portal is the office-level route. Copy: records-requests/outbox/2026-12-31-paraquat/01-dc-doee-pesticide-use-reports-portal.txt. Law cited: District of Columbia Freedom of Information Act, D.C. Code sections 2-531 through 2-539. D.C. Code section 8-437 requires pesticide applicators to submit annual records of applications to the Department; no published summary was found. No earlier request to this agency was found in this tracker or the spraymapca mailbox. Fee estimate requested before any cost; cost limit $0; no agreement to pay. Before filing, stop if the portal form requires a signature, ID, residency, payment, certification or acceptance of terms."
+    },
+    {
       "id": "ca-red-bluff-city-herbicide",
       "agency": "City of Red Bluff, Office of the City Clerk",
       "county": "Tehama County, CA",
@@ -34218,7 +34232,7 @@
       "received": null,
       "outcome": "held",
       "effect": null,
-      "notes": "[2026-12-31 north] HOLD - not sent or submitted. Still held after review on 2026-12-31. Both records forms published by the City (https://www.corning.org/documents/public-records-request/ and https://www.corning.org/documents/public-records-request-form/) are flat PDFs with no fillable fields; no online records request form was found. The form requires all requests to be submitted in writing on this form and delivered to the City Clerk's Office at City Hall. It asks the requester to fill out the form completely, including lines for name, phone number, email and address. It also states that all fees involved must be paid in the City's Finance Department prior to the release of documents. No signature, identification, residency or sworn-statement line was found. No form-ready text was prepared, and no email was drafted."
+      "notes": "[2026-12-31 north] HOLD - not sent or submitted. Still held after review on 2026-12-31. Both records forms published by the City (https://www.corning.org/documents/public-records-request/ and https://www.corning.org/documents/public-records-request-form/) are flat PDFs with no fillable fields; no online records request form was found. The form requires all requests to be submitted in writing on this form and delivered to the City Clerk's Office at City Hall. It asks the requester to fill out the form completely, including lines for name, phone number, email and address. It also states that all fees involved must be paid in the City's Finance Department prior to the release of documents. No signature, identification, residency or sworn-statement line was found. No form-ready text was prepared, and no email was drafted. Skipped because the form requires fees paid before release, a phone number and an address, plus delivery to the City Clerk's Office."
     }
   ]
 }
