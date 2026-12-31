@@ -655,7 +655,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-23 (records-requests/outbox/2026-09-23/09) as a Gmail draft, unsent. Fills the federal-land hole: PUR does not cover federal applicators on federal land, and FACTS chemical records held so far run FY2023+ only for R5 (about 2,042 rows). Region-wide and separate from 2026-FS-R5-05799-F (Plumas only). FOIA acknowledgement 2026-09-24 assigned 2026-FS-R5-07596-F (matched to this region-wide request per the 2026-09-30 data-asks run; exact send date not confirmed in this intake). [tracker note 2026-10-20] [2026-12-31 Battle Creek] Amendment drafted, not sent: unsent Gmail draft reply in the email thread of this request (draft ID r-3627074589977875688), labeled Records Requests, asking to add Lassen National Forest spray records for fiscal years before FY2023. The request covers FY2023 to present. Copy: records-requests/outbox/2026-12-31-battle-creek/05-us-forest-service-r5-lassen-pre-fy2023-amendment.txt. Status unchanged."
+      "notes": "Drafted 2026-09-23 (records-requests/outbox/2026-09-23/09) as a Gmail draft, unsent. Fills the federal-land hole: PUR does not cover federal applicators on federal land, and FACTS chemical records held so far run FY2023+ only for R5 (about 2,042 rows). Region-wide and separate from 2026-FS-R5-05799-F (Plumas only). FOIA acknowledgement 2026-09-24 assigned 2026-FS-R5-07596-F (matched to this region-wide request per the 2026-09-30 data-asks run; exact send date not confirmed in this intake). [tracker note 2026-10-20] [2026-12-31 Battle Creek] Amendment drafted, not sent: unsent Gmail draft reply in the email thread of this request (draft ID r-3627074589977875688), labeled Records Requests, asking to add Lassen National Forest spray records for fiscal years before FY2023. The request covers FY2023 to present. Copy: records-requests/outbox/2026-12-31-battle-creek/05-us-forest-service-r5-lassen-pre-fy2023-amendment.txt. Status unchanged. [march 2026-12-31 12:51 PM PT send-only run] Reply sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde39992f250d, thread 1a0d17cb44e0e4ff, draft r-3627074589977875688. Status stays acknowledged."
     },
     {
       "id": "usfs-r5-working-forests",
@@ -865,7 +865,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/02). Raw lake-intake testing for herbicides and any Tahoe Keys test monitoring at intakes. To the TWSA inbox (drinktahoetap@ivgid.org). Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08. [sweep 2026-12-08] 10-day follow-up drafted 2026-12-08 as an in-thread Gmail draft, unsent (records-requests/outbox/2026-12-08-followups/01-twsa-followup.txt). No reply found in the spraymapca mailbox as of 2026-12-08. The Association is a private body, so the follow-up does not cite a Public Records Act deadline. [tracker 2026-12-11] Follow-up sent 2026-12-11 by email in-thread from the spraymapca inbox. No reply yet. Next follow-up 2026-12-21 if there is still no reply. [sweep 2026-12-21 morning] No reply in the thread as of 2026-12-21. Second follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-21-morning/02-twsa-second-followup.txt). Draft ID r6216034824101049849. Status stays sent. [review 2026-12-31] No reply from the Association found in the spraymapca mailbox across all mail, including portal notices, spam and trash. The 2026-12-21 Gmail draft was not found in the mailbox and was not sent. New informal follow-up drafted as an unsent in-thread Gmail draft to the original recipient (Gmail draft ID r5434178169506078700; records-requests/outbox/2026-12-31-twsa-followup/01-twsa-followup.txt). Latest sent message remains 2026-12-11. Status stays sent."
+      "notes": "Drafted 2026-09-23 (outbox 2026-09-23-tahoe-water/02). Raw lake-intake testing for herbicides and any Tahoe Keys test monitoring at intakes. To the TWSA inbox (drinktahoetap@ivgid.org). Sent by email 2026-11-28 (12:22 PM PT) from the spraymapca inbox. 10-day follow-up due 2026-12-08. [sweep 2026-12-08] 10-day follow-up drafted 2026-12-08 as an in-thread Gmail draft, unsent (records-requests/outbox/2026-12-08-followups/01-twsa-followup.txt). No reply found in the spraymapca mailbox as of 2026-12-08. The Association is a private body, so the follow-up does not cite a Public Records Act deadline. [tracker 2026-12-11] Follow-up sent 2026-12-11 by email in-thread from the spraymapca inbox. No reply yet. Next follow-up 2026-12-21 if there is still no reply. [sweep 2026-12-21 morning] No reply in the thread as of 2026-12-21. Second follow-up drafted as an unsent in-thread Gmail draft (records-requests/outbox/2026-12-21-morning/02-twsa-second-followup.txt). Draft ID r6216034824101049849. Status stays sent. [review 2026-12-31] No reply from the Association found in the spraymapca mailbox across all mail, including portal notices, spam and trash. The 2026-12-21 Gmail draft was not found in the mailbox and was not sent. New informal follow-up drafted as an unsent in-thread Gmail draft to the original recipient (Gmail draft ID r5434178169506078700; records-requests/outbox/2026-12-31-twsa-followup/01-twsa-followup.txt). Latest sent message remains 2026-12-11. Status stays sent. [march 2026-12-31 12:51 PM PT send-only run] Reply sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde3a952c7106, thread 1a223d2e189ed9dc, draft r5434178169506078700. Status stays sent."
     },
     {
       "id": "cvrwqcb-r5-tahoe-counties",
@@ -2433,7 +2433,7 @@
       "received": null,
       "outcome": "Acknowledged 2026-12-14; the County took a 14-day extension under Gov. Code § 7922.535, response extended to 2026-12-28.",
       "effect": null,
-      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-899). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/22-yuba-ag-sites-portal.txt. Official channel: https://yubacountyca.nextrequest.com/requests/new — department \"AG. Commissioner\". The Agricultural Commissioner's page routes public records requests to the county NextRequest portal and lists no department inbox, the same channel as our earlier request #26-894. Not a duplicate: #26-894 asks for the operator name roster only and is still open; no site or location records were requested. Yuba's mapped share is 79.4%. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-899, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/55-yuba-ag-sites-followup.txt). Draft ID r2249924884370829562. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [sweep 2026-12-14 midday] 2026-12-14 (about 11:07 AM PT): the County posted a message on NextRequest #26-899 taking a 14-day extension under Gov. Code section 7922.535 because of the volume of records and the need to collect them from other offices, extending the response period to 2026-12-28. Status sent -> acknowledged. [tracker 2026-12-14] 2026-12-14 (about 11:07 AM PT): Yuba County posted on NextRequest #26-899 that it requires a 14-day extension under Gov. Code § 7922.535, citing the volume of records and collection from separate offices; response extended to 2026-12-28. No records produced yet. [2026-12-31 noon sweep] Follow-up review: more than 10 business days have passed since our December 14, 2026 follow-up, and the written extension to December 28, 2026 has passed. A mailbox search, including spam, trash and portal notices, found no later message from Yuba County about #26-899 and no records. The County did reply on December 14, 2026 with its extension notice, so no routine follow-up on an unanswered request was drafted. Status stays acknowledged. [2026-12-31] Follow-up drafted Dec 31, 2026 as an unsent Gmail draft to the NextRequest requester-notes reply address for request #26-899, after the extension to 2026-12-28 passed with no records received; it also asks to add existing pesticide and herbicide water-testing results to the same request. Draft ID r-5672156655172049344."
+      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-899). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w3/22-yuba-ag-sites-portal.txt. Official channel: https://yubacountyca.nextrequest.com/requests/new — department \"AG. Commissioner\". The Agricultural Commissioner's page routes public records requests to the county NextRequest portal and lists no department inbox, the same channel as our earlier request #26-894. Not a duplicate: #26-894 asks for the operator name roster only and is still open; no site or location records were requested. Yuba's mapped share is 79.4%. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-899, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/55-yuba-ag-sites-followup.txt). Draft ID r2249924884370829562. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [sweep 2026-12-14 midday] 2026-12-14 (about 11:07 AM PT): the County posted a message on NextRequest #26-899 taking a 14-day extension under Gov. Code section 7922.535 because of the volume of records and the need to collect them from other offices, extending the response period to 2026-12-28. Status sent -> acknowledged. [tracker 2026-12-14] 2026-12-14 (about 11:07 AM PT): Yuba County posted on NextRequest #26-899 that it requires a 14-day extension under Gov. Code § 7922.535, citing the volume of records and collection from separate offices; response extended to 2026-12-28. No records produced yet. [2026-12-31 noon sweep] Follow-up review: more than 10 business days have passed since our December 14, 2026 follow-up, and the written extension to December 28, 2026 has passed. A mailbox search, including spam, trash and portal notices, found no later message from Yuba County about #26-899 and no records. The County did reply on December 14, 2026 with its extension notice, so no routine follow-up on an unanswered request was drafted. Status stays acknowledged. [2026-12-31] Follow-up drafted Dec 31, 2026 as an unsent Gmail draft to the NextRequest requester-notes reply address for request #26-899, after the extension to 2026-12-28 passed with no records received; it also asks to add existing pesticide and herbicide water-testing results to the same request. Draft ID r-5672156655172049344. [march 2026-12-31 12:51 PM PT send-only run] Reply sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde38de9e50cf, thread 1a275f447036466c, draft r-5672156655172049344. Status stays acknowledged."
     },
     {
       "id": "yuba-pw-roadside",
@@ -2629,7 +2629,7 @@
       "received": "2026-12-26",
       "outcome": "Loaded 464 mapped herbicide applications (144.72 lb AI, 2020-01-29 to 2026-09-30) from Ag Dept - DPW spray record as source cpra-shasta-ag-dpw. Loaded 2026-12-28 from the MSPUR workbooks: 30 2026 Shasta County Dept of Ag rows (56.19 lb AI) and 12 2026 Redding Spray Service rows (539.60 lb AI), all unmapped countywide (data/incoming/2026-12/ca2-agency-mspur-2026/). 243 Dept Ag and 44 Redding Spray Service lines from 2022-2025 match CDPR PUR; 15 2026 Dept Ag lines that include use already in the DPW spray record were skipped. The two remaining portal PDFs are not loaded: they are the FY 2026-27 weed eradication agreement with the Ag Department (3 pages) and the Redding Spray Service vegetation contract (95 pages, with spray-area maps), which hold no application records.",
       "effect": "464 mapped spray-log rows (144.72 lb AI) plus 42 unmapped 2026 monthly rows (595.79 lb AI). Separately, 196 contract-scope rows (planned use, table only) were added outside application totals. Separately, 5 reference cost figures in data/reference/contract_costs.json; not evidence of spraying",
-      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-2510). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w4/06-shasta-pw-roadside-portal.txt. Official channel: https://shastacountyca.nextrequest.com/requests/new — department \"Public Works\". Shasta County takes public records requests through its NextRequest portal (https://www.shastacounty.gov/community/page/public-records-requests), which lists a Public Works department. The Roadside Maintenance page describes contract weed spraying on county roads each growing season. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-2510, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/65-shasta-pw-roadside-followup.txt). Draft ID r-4390842198995029053. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [tracker 2026-12-15] 2026-12-14 (about 5:08 PM PT): the County of Shasta posted a message on NextRequest #26-2510 saying it is searching for the requested records and exercising a 14-day extension under Gov. Code section 7922.535(c)(1)-(3), citing voluminous records and the need to compile or extract electronic data. It anticipates providing a determination and, if applicable, an estimate of production on or before 2026-12-28. No records yet. Status sent -> acknowledged. [tracker 2026-12-27] 2026-12-26: the County released five files under request #26-2510, from its Agriculture Department; Public Works may add more. Links valid until 2027-01-26. Not yet downloaded or reviewed. Status acknowledged -> delivered. [sent 2026-12-27] Thank-you sent to the request's own reply address (about 12:44 PM PT), asking the County to email the three released spreadsheets as attachments. Status stays delivered. [intake 2026-12-28] 2026-12-26 12:00 PM PT: 26-2510: the two MSPUR files are monthly summaries and cannot be filtered to Public Works applications; Public Works is continuing its search and anticipates any additional records within one month. [intake 2026-12-28] 2026-12-28 12:19 PM PT: 26-2510: Shasta County emailed the three spreadsheets previously released through NextRequest. Saved outside git; normalization and loading pending. [intake 2026-12-28] CSV export committed: data/incoming/2026-12/shasta/shasta-26-2510-ag-mspurs-2020-2026.csv, data/incoming/2026-12/shasta/shasta-26-2510-redding-spray-service-mspurs-2020-2026.csv; staff submission fields and the search-criteria sheet were omitted. [load 2026-12-28] Normalized Ag Dept - DPW spray record 2020-2026 (264 raw application rows + 101-site lookup table) with data/incoming/2026-12/normalize_shasta_26_2510.py; stripped staff names/initials, comments, and street numbers; excluded 15 manual/adjuvant-only rows and 228 pure adjuvant entries. Loaded 464 mapped herbicide rows (144.72 lb AI; 29 gps-utm, 35 approx-plss-section, 24 low-multi-patch-utm, 376 low-road-midpoint) as cpra-shasta-ag-dpw. Both MSPUR workbooks (Shasta Dept Ag 288 rows, Redding Spray Service 56 rows) are county-wide monthly summaries with no coordinates and 2022-2025 Shasta Dept Ag rows duplicate existing unmapped DPR PUR 45224500001-45254500001, so neither MSPUR was double-loaded. Two additional PDFs listed on NextRequest #26-2510 remain undownloaded. [data 2026-12-28] Normalized Exhibit A of the Redding Spray Service vegetation contract as 196 contract-scope rows (187 road segments, 9 area-spraying sites) in data/incoming/2026-12/planned-use-2026-12-28/shasta-contract-scope.csv and loaded them to staging.planned_use. Planned use, not confirmed application; no coordinates; application totals unchanged. [data 2026-12-28] Added 5 cost figures from this release to data/incoming/2026-12/extra-records-2026-12-28/contract-costs.csv and staging.contract_costs, grouped by cost basis. [2026-12-31 Battle Creek] Amendment drafted, not sent: unsent Gmail draft reply in the NextRequest #26-2510 thread (draft ID r-7380156402619970309), labeled Records Requests, asking to add roadside spraying records before 2020, complaint and no-spray list records, any agreement or permit allowing the Resource Conservation District of Tehama County to spray Shasta County roads, and existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-31-battle-creek/02-ca-shasta-county-public-works-amendment.txt. Status unchanged."
+      "notes": "Filed/Sent 2026-12-04 via NextRequest portal (ref 26-2510). Follow-up 2026-12-14 if no 10-day determination. Portal-ready copy prepared 2026-12-04: records-requests/outbox/2026-12-04-statewide-w4/06-shasta-pw-roadside-portal.txt. Official channel: https://shastacountyca.nextrequest.com/requests/new — department \"Public Works\". Shasta County takes public records requests through its NextRequest portal (https://www.shastacounty.gov/community/page/public-records-requests), which lists a Public Works department. The Roadside Maintenance page describes contract weed spraying on county roads each growing season. Signed SprayMap California. 10-day determination under Gov. Code § 7922.535 due 10 days after filing. [sweep 2026-12-14] 10-day follow-up drafted as an unsent Gmail draft replying to the NextRequest requester-notes address for request #26-2510, so it posts to the portal thread when sent (records-requests/outbox/2026-12-14-followups/65-shasta-pw-roadside-followup.txt). Draft ID r-4390842198995029053. [sweep 2026-12-14 follow-up] 10-day follow-up sent 2026-12-14 by email from the spraymapca inbox, in the same thread as the December 4 request. Next follow-up 2026-12-24 if there is still no acknowledgement or determination. [tracker 2026-12-15] 2026-12-14 (about 5:08 PM PT): the County of Shasta posted a message on NextRequest #26-2510 saying it is searching for the requested records and exercising a 14-day extension under Gov. Code section 7922.535(c)(1)-(3), citing voluminous records and the need to compile or extract electronic data. It anticipates providing a determination and, if applicable, an estimate of production on or before 2026-12-28. No records yet. Status sent -> acknowledged. [tracker 2026-12-27] 2026-12-26: the County released five files under request #26-2510, from its Agriculture Department; Public Works may add more. Links valid until 2027-01-26. Not yet downloaded or reviewed. Status acknowledged -> delivered. [sent 2026-12-27] Thank-you sent to the request's own reply address (about 12:44 PM PT), asking the County to email the three released spreadsheets as attachments. Status stays delivered. [intake 2026-12-28] 2026-12-26 12:00 PM PT: 26-2510: the two MSPUR files are monthly summaries and cannot be filtered to Public Works applications; Public Works is continuing its search and anticipates any additional records within one month. [intake 2026-12-28] 2026-12-28 12:19 PM PT: 26-2510: Shasta County emailed the three spreadsheets previously released through NextRequest. Saved outside git; normalization and loading pending. [intake 2026-12-28] CSV export committed: data/incoming/2026-12/shasta/shasta-26-2510-ag-mspurs-2020-2026.csv, data/incoming/2026-12/shasta/shasta-26-2510-redding-spray-service-mspurs-2020-2026.csv; staff submission fields and the search-criteria sheet were omitted. [load 2026-12-28] Normalized Ag Dept - DPW spray record 2020-2026 (264 raw application rows + 101-site lookup table) with data/incoming/2026-12/normalize_shasta_26_2510.py; stripped staff names/initials, comments, and street numbers; excluded 15 manual/adjuvant-only rows and 228 pure adjuvant entries. Loaded 464 mapped herbicide rows (144.72 lb AI; 29 gps-utm, 35 approx-plss-section, 24 low-multi-patch-utm, 376 low-road-midpoint) as cpra-shasta-ag-dpw. Both MSPUR workbooks (Shasta Dept Ag 288 rows, Redding Spray Service 56 rows) are county-wide monthly summaries with no coordinates and 2022-2025 Shasta Dept Ag rows duplicate existing unmapped DPR PUR 45224500001-45254500001, so neither MSPUR was double-loaded. Two additional PDFs listed on NextRequest #26-2510 remain undownloaded. [data 2026-12-28] Normalized Exhibit A of the Redding Spray Service vegetation contract as 196 contract-scope rows (187 road segments, 9 area-spraying sites) in data/incoming/2026-12/planned-use-2026-12-28/shasta-contract-scope.csv and loaded them to staging.planned_use. Planned use, not confirmed application; no coordinates; application totals unchanged. [data 2026-12-28] Added 5 cost figures from this release to data/incoming/2026-12/extra-records-2026-12-28/contract-costs.csv and staging.contract_costs, grouped by cost basis. [2026-12-31 Battle Creek] Amendment drafted, not sent: unsent Gmail draft reply in the NextRequest #26-2510 thread (draft ID r-7380156402619970309), labeled Records Requests, asking to add roadside spraying records before 2020, complaint and no-spray list records, any agreement or permit allowing the Resource Conservation District of Tehama County to spray Shasta County roads, and existing pesticide and herbicide water-testing results. Copy: records-requests/outbox/2026-12-31-battle-creek/02-ca-shasta-county-public-works-amendment.txt. Status unchanged. [march 2026-12-31 12:51 PM PT send-only run] Reply sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde39399ee895, thread 1a2b3ec3b270e61e, draft r-7380156402619970309. Status stays ingested."
     },
     {
       "id": "acid-canal-herbicide",
@@ -29416,7 +29416,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "Sent by email from the spraymapca inbox on 2026-12-27 (8:59 PM PT) to the Forest Service FOIA Service Center. Gmail message 1a2bb0480eb0a9d6. Subject: FOIA request - national: chemicals used, contractors and contracts for Forest Service pesticide treatments, October 1, 2024 to present. Scope: all National Forest System regions, from October 1, 2024 to the date of the search. Asks for annual pesticide use reports for each national forest or grassland and regional and national summaries; a FACTS export or report linking completed pesticide treatments to the chemical or product, amount, and contractor, cooperator, partner or Forest Service crew; approved Pesticide-Use Proposals (FS-2100-2); daily spray logs and pesticide application records, including those contractors, cooperators, counties, weed districts, permit holders and other partners gave the Forest Service; and a list of contracts, task orders, agreements and grants that paid for pesticide or herbicide application. Asks the office to start with the reports, FACTS links and contract list, and welcomes a rolling release by region. States that it is separate from pending California requests 2026-FS-R5-05799-F (Plumas National Forest) and 2026-FS-R5-07596-F (Region 5), and from Plumas cost request 2027-FS-WO-01817-F. Requests a fee waiver and an estimate before any fee work. No acknowledgement was found in the mailbox as of 2026-12-29. Mark Twain National Forest is in the Eastern Region and is within all National Forest System regions for this period. No separate Mark Twain National Forest FOIA was prepared. [2026-12-31 national backfill] Amendment drafted, not sent: unsent Gmail draft reply in the same thread (draft ID r-5551308883078819241), labeled Records Requests, asking to add existing pesticide and herbicide water-testing results (sample date, location, analyte, result, units and detection limit, as a spreadsheet) to this existing request. It states that it is not a new request and keeps the original fee terms. No tracking number had been received as of 2026-12-31. Copy: records-requests/outbox/2026-12-31-national-backfill/12-us-forest-service-national-water-testing-amendment.txt."
+      "notes": "Sent by email from the spraymapca inbox on 2026-12-27 (8:59 PM PT) to the Forest Service FOIA Service Center. Gmail message 1a2bb0480eb0a9d6. Subject: FOIA request - national: chemicals used, contractors and contracts for Forest Service pesticide treatments, October 1, 2024 to present. Scope: all National Forest System regions, from October 1, 2024 to the date of the search. Asks for annual pesticide use reports for each national forest or grassland and regional and national summaries; a FACTS export or report linking completed pesticide treatments to the chemical or product, amount, and contractor, cooperator, partner or Forest Service crew; approved Pesticide-Use Proposals (FS-2100-2); daily spray logs and pesticide application records, including those contractors, cooperators, counties, weed districts, permit holders and other partners gave the Forest Service; and a list of contracts, task orders, agreements and grants that paid for pesticide or herbicide application. Asks the office to start with the reports, FACTS links and contract list, and welcomes a rolling release by region. States that it is separate from pending California requests 2026-FS-R5-05799-F (Plumas National Forest) and 2026-FS-R5-07596-F (Region 5), and from Plumas cost request 2027-FS-WO-01817-F. Requests a fee waiver and an estimate before any fee work. No acknowledgement was found in the mailbox as of 2026-12-29. Mark Twain National Forest is in the Eastern Region and is within all National Forest System regions for this period. No separate Mark Twain National Forest FOIA was prepared. [2026-12-31 national backfill] Amendment drafted, not sent: unsent Gmail draft reply in the same thread (draft ID r-5551308883078819241), labeled Records Requests, asking to add existing pesticide and herbicide water-testing results (sample date, location, analyte, result, units and detection limit, as a spreadsheet) to this existing request. It states that it is not a new request and keeps the original fee terms. No tracking number had been received as of 2026-12-31. Copy: records-requests/outbox/2026-12-31-national-backfill/12-us-forest-service-national-water-testing-amendment.txt. [march 2026-12-31 12:51 PM PT send-only run] Reply sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde39e01b1f78, thread 1a2bb0480eb0a9d6, draft r-5551308883078819241. Status stays sent."
     },
     {
       "id": "ca-sunnyvale-city-herbicide",
@@ -31917,12 +31917,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. Santa Barbara County Local Agency Formation Commission publishes this general City Hall address. Addressed to the City Clerk. Source: https://www.sblafco.org/city-of-goleta. MX confirmed 2026-12-30. Unsent Gmail draft r-4146948408030825435. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/14-ca-goleta-city.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9273da8e4a48, thread 1a2c8a4d64aa38fd, draft r-4146948408030825435. Status drafted -> sent. Undeliverable notice received 2026-12-30 about 2:52 PM PT from the city mail server: the city hall address forwards to a staff mailbox that is full and could not accept the message. Bounce recorded; no retry sent this run. [2026-12-30 bounce correction run] The original email, sent 2026-12-30 to cityhall@cityofgoleta.org, failed at 2:52 PM PT because that address forwards to a staff mailbox that is full (554 5.2.2, mailbox full). The notice describes a permanent quota exception and also says to try resending later. The original address came from the county Local Agency Formation Commission. No delivered copy, earlier request or duplicate draft was found. The original address was not reused. The City of Goleta publishes the office-level City Clerk's Office group address cityclerkgroup@cityofgoleta.gov in its 2026 City Council agendas, chiefly for correspondence about meetings. The official records page does not list this address. The City Clerk page lists only an individual's email, which was not used. MX confirmed 2026-12-30: cityofgoleta-gov.mail.protection.outlook.com. The city's designated online form is another option: https://www.cityofgoleta.org/your-city/city-clerk/recognition-policy-and-requests/public-records-request-form. Use only one of these routes. Source: https://www.cityofgoleta.org/home/showpublisheddocument/34396. Corrected request drafted as a new unsent Gmail draft r8189480640639592863, from the original clean text. Updated in place once after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. Corrected request drafted, not sent. Status sent -> drafted. Copy: records-requests/outbox/2026-12-30-bounces/02-ca-goleta-city.txt"
+      "notes": "[2026-12-30 retry run] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. Santa Barbara County Local Agency Formation Commission publishes this general City Hall address. Addressed to the City Clerk. Source: https://www.sblafco.org/city-of-goleta. MX confirmed 2026-12-30. Unsent Gmail draft r-4146948408030825435. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-retries/14-ca-goleta-city.txt. [march 2026-12-30 2:44 PM PT send-only run] Sent by email from spraymapca on 2026-12-30 about 2:51 PM PT; Gmail message 1a2c9273da8e4a48, thread 1a2c8a4d64aa38fd, draft r-4146948408030825435. Status drafted -> sent. Undeliverable notice received 2026-12-30 about 2:52 PM PT from the city mail server: the city hall address forwards to a staff mailbox that is full and could not accept the message. Bounce recorded; no retry sent this run. [2026-12-30 bounce correction run] The original email, sent 2026-12-30 to cityhall@cityofgoleta.org, failed at 2:52 PM PT because that address forwards to a staff mailbox that is full (554 5.2.2, mailbox full). The notice describes a permanent quota exception and also says to try resending later. The original address came from the county Local Agency Formation Commission. No delivered copy, earlier request or duplicate draft was found. The original address was not reused. The City of Goleta publishes the office-level City Clerk's Office group address cityclerkgroup@cityofgoleta.gov in its 2026 City Council agendas, chiefly for correspondence about meetings. The official records page does not list this address. The City Clerk page lists only an individual's email, which was not used. MX confirmed 2026-12-30: cityofgoleta-gov.mail.protection.outlook.com. The city's designated online form is another option: https://www.cityofgoleta.org/your-city/city-clerk/recognition-policy-and-requests/public-records-request-form. Use only one of these routes. Source: https://www.cityofgoleta.org/home/showpublisheddocument/34396. Corrected request drafted as a new unsent Gmail draft r8189480640639592863, from the original clean text. Updated in place once after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. Corrected request drafted, not sent. Status sent -> drafted. Copy: records-requests/outbox/2026-12-30-bounces/02-ca-goleta-city.txt [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde3cc30ef63e, thread 1a2c9eb1ca314cc9, draft r8189480640639592863. Status drafted -> sent."
     },
     {
       "id": "ca-calistoga-city-herbicide",
@@ -32477,12 +32477,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 6 PM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's public records request page publishes this office-level City Hall address. The California Public Records Act does not require a form, so a plain email is used. Source: https://www.bradburyca.gov/government/city_clerk/public_records_request.php. MX confirmed 2026-12-30. Unsent Gmail draft r5385408908957592489. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-6pm/13-ca-bradbury-city.txt."
+      "notes": "[2026-12-30 6 PM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's public records request page publishes this office-level City Hall address. The California Public Records Act does not require a form, so a plain email is used. Source: https://www.bradburyca.gov/government/city_clerk/public_records_request.php. MX confirmed 2026-12-30. Unsent Gmail draft r5385408908957592489. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-6pm/13-ca-bradbury-city.txt. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde493e47b99e, thread 1a2c9de088c0c34c, draft r5385408908957592489. Status drafted -> sent."
     },
     {
       "id": "wa-oak-harbor-city-herbicide",
@@ -32631,12 +32631,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 6 PM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's official City Clerk page publishes this office-level Clerk's Office address and links that office to public records requests. The California Public Records Act does not require a form, so a plain email is used. Source: https://www.carsonca.gov/government/elected_officials/city_clerk. MX confirmed 2026-12-30. Unsent Gmail draft r7266908527548709097. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-6pm/24-ca-carson-city.txt."
+      "notes": "[2026-12-30 6 PM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's official City Clerk page publishes this office-level Clerk's Office address and links that office to public records requests. The California Public Records Act does not require a form, so a plain email is used. Source: https://www.carsonca.gov/government/elected_officials/city_clerk. MX confirmed 2026-12-30. Unsent Gmail draft r7266908527548709097. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-6pm/24-ca-carson-city.txt. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde48dc06abb9, thread 1a2c9de6cfc66299, draft r7266908527548709097. Status drafted -> sent."
     },
     {
       "id": "wa-sequim-city-herbicide",
@@ -33121,12 +33121,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The City Clerk publishes this email for public records requests; the California Public Records Act does not require a form. Source: https://cityofsoledad.gov/departments/departments/city_clerkgovernment/city_clerk/public_records_request.php. MX confirmed 2026-12-31. Unsent Gmail draft r-2647893222837324257. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-6am/20-ca-soledad-city.txt."
+      "notes": "[2026-12-31 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The City Clerk publishes this email for public records requests; the California Public Records Act does not require a form. Source: https://cityofsoledad.gov/departments/departments/city_clerkgovernment/city_clerk/public_records_request.php. MX confirmed 2026-12-31. Unsent Gmail draft r-2647893222837324257. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-6am/20-ca-soledad-city.txt. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde4871191671, thread 1a2cc765a6fa4c74, draft r-2647893222837324257. Status drafted -> sent."
     },
     {
       "id": "wa-langley-city-herbicide",
@@ -33331,12 +33331,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's website identifies the City Clerk as maintaining official records. Source: https://www.fortbraggca.gov/departments/city_clerk/index.php. MX confirmed 2026-12-31. Unsent Gmail draft r8917250740576147180. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-6am/35-ca-fort-bragg-city.txt."
+      "notes": "[2026-12-31 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's website identifies the City Clerk as maintaining official records. Source: https://www.fortbraggca.gov/departments/city_clerk/index.php. MX confirmed 2026-12-31. Unsent Gmail draft r8917250740576147180. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-6am/35-ca-fort-bragg-city.txt. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde47f3bf6c57, thread 1a2cc76b2d990b4a, draft r8917250740576147180. Status drafted -> sent."
     },
     {
       "id": "wa-port-orchard-city-herbicide",
@@ -33765,12 +33765,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r2427501596217407430); not sent. Official channel: Email (marinrcd@marinrcd.org). Address or channel source: https://www.marinrcd.org/contact-us. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/04-ca-marin-rcd-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r2427501596217407430); not sent. Official channel: Email (marinrcd@marinrcd.org). Address or channel source: https://www.marinrcd.org/contact-us. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/04-ca-marin-rcd-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde41fc259089, thread 1a2cc86107fd7e02, draft r2427501596217407430. Status drafted -> sent."
     },
     {
       "id": "ca-marin-county-office-of-education-herbicide",
@@ -33779,12 +33779,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r2385926294475866118); not sent. Official channel: Email (mcoerecords@marinschools.org). Address or channel source: https://www.marinschools.org/public-records-request2. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/05-ca-marin-county-office-of-education-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r2385926294475866118); not sent. Official channel: Email (mcoerecords@marinschools.org). Address or channel source: https://www.marinschools.org/public-records-request2. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/05-ca-marin-county-office-of-education-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde424c1a7b0a, thread 1a2cc8639d12cda7, draft r2385926294475866118. Status drafted -> sent."
     },
     {
       "id": "ca-north-marin-water-district-herbicide",
@@ -33793,12 +33793,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-2876439531680676396); not sent. Official channel: Email (info@nmwd.com). Address or channel source: https://nmwd.com/contact/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/06-ca-north-marin-water-district-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-2876439531680676396); not sent. Official channel: Email (info@nmwd.com). Address or channel source: https://nmwd.com/contact/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/06-ca-north-marin-water-district-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde42bfd7f96c, thread 1a2cc8653ada2798, draft r-2876439531680676396. Status drafted -> sent."
     },
     {
       "id": "ca-bolinas-cpud-herbicide",
@@ -33807,12 +33807,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-4506695124061449241); not sent. Official channel: Email (bcpud@bcpud.org). Address or channel source: https://bcpud.org/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/08-ca-bolinas-cpud-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-4506695124061449241); not sent. Official channel: Email (bcpud@bcpud.org). Address or channel source: https://bcpud.org/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/08-ca-bolinas-cpud-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde4328250b22, thread 1a2cc866d712f595, draft r-4506695124061449241. Status drafted -> sent."
     },
     {
       "id": "ca-stinson-beach-cwd-herbicide",
@@ -33821,12 +33821,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-1820984959705306355); not sent. Official channel: Email (info@stinsonwater.org). Address or channel source: https://www.stinsonwater.org/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/09-ca-stinson-beach-cwd-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-1820984959705306355); not sent. Official channel: Email (info@stinsonwater.org). Address or channel source: https://www.stinsonwater.org/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/09-ca-stinson-beach-cwd-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde4396a50e83, thread 1a2cc8689345a194, draft r-1820984959705306355. Status drafted -> sent."
     },
     {
       "id": "ca-inverness-pud-herbicide",
@@ -33835,12 +33835,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r4575666567054280964); not sent. Official channel: Email (admin@invernesspud.org). Address or channel source: https://www.invernesspud.org/files/baf337366/Prop.+218+Public+Hearing+Notice+-+Proposed+Water+Rates+Increase+11.18.2025.pdf. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/10-ca-inverness-pud-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r4575666567054280964); not sent. Official channel: Email (admin@invernesspud.org). Address or channel source: https://www.invernesspud.org/files/baf337366/Prop.+218+Public+Hearing+Notice+-+Proposed+Water+Rates+Increase+11.18.2025.pdf. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/10-ca-inverness-pud-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde44ec25da9c, thread 1a2cc86a80dcab05, draft r4575666567054280964. Status drafted -> sent."
     },
     {
       "id": "ca-golden-gate-bridge-district-herbicide",
@@ -33849,12 +33849,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-6403888582155900367); not sent. Official channel: Email (districtsecretary@goldengate.org). Address or channel source: https://www.goldengate.org/contact/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/12-ca-golden-gate-bridge-district-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-6403888582155900367); not sent. Official channel: Email (districtsecretary@goldengate.org). Address or channel source: https://www.goldengate.org/contact/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/12-ca-golden-gate-bridge-district-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde45596d0245, thread 1a2cc86c3759228c, draft r-6403888582155900367. Status drafted -> sent."
     },
     {
       "id": "ca-cdfw-herbicide",
@@ -33905,12 +33905,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r8430348627164923822); not sent. Official channel: Email (cpra@losrios.edu). Address or channel source: https://employees.losrios.edu/training/compliance-and-safety/california-public-records-act-requests. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/25-ca-los-rios-ccd-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r8430348627164923822); not sent. Official channel: Email (cpra@losrios.edu). Address or channel source: https://employees.losrios.edu/training/compliance-and-safety/california-public-records-act-requests. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/25-ca-los-rios-ccd-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde460300271b, thread 1a2cc86f705be4fa, draft r8430348627164923822. Status drafted -> sent."
     },
     {
       "id": "fl-okeechobee-county-herbicide",
@@ -33961,12 +33961,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r5931009905069317710); not sent. Official channel: Email (cityclerk@ci.fortuna.ca.us). Address or channel source: https://www.friendlyfortuna.com/your_government/city_clerk/voter_election_information.php. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/35-ca-fortuna-city-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r5931009905069317710); not sent. Official channel: Email (cityclerk@ci.fortuna.ca.us). Address or channel source: https://www.friendlyfortuna.com/your_government/city_clerk/voter_election_information.php. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/35-ca-fortuna-city-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde466c4e825b, thread 1a2cc873d791a071, draft r5931009905069317710. Status drafted -> sent."
     },
     {
       "id": "ca-grass-valley-city-herbicide",
@@ -33975,12 +33975,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-260846077568488278); not sent. Official channel: Email (info@grassvalleyca.gov). Address or channel source: https://www.grassvalleyca.gov/government. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/54-ca-grass-valley-city-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-260846077568488278); not sent. Official channel: Email (info@grassvalleyca.gov). Address or channel source: https://www.grassvalleyca.gov/government. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/54-ca-grass-valley-city-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde46d7056494, thread 1a2cc8754f76452a, draft r-260846077568488278. Status drafted -> sent."
     },
     {
       "id": "ca-nevada-city-herbicide",
@@ -33989,12 +33989,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-6504179932477232008); not sent. Official channel: Email (general@nevadacityca.gov). Address or channel source: https://www.nevadacityca.gov/m/directory. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/55-ca-nevada-city-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-6504179932477232008); not sent. Official channel: Email (general@nevadacityca.gov). Address or channel source: https://www.nevadacityca.gov/m/directory. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/55-ca-nevada-city-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde472fee4ab1, thread 1a2cc8771663eff7, draft r-6504179932477232008. Status drafted -> sent."
     },
     {
       "id": "us-blm-new-mexico-foia",
@@ -34045,12 +34045,12 @@
       "program": "All existing pesticide and herbicide records and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r8916753728117058753); not sent. Official channel: Email (pra@ucsc.edu). Address or channel source: https://infopractices.ucsc.edu/public-records/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/83-ca-ucsc-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay."
+      "notes": "[2026-12-31 backfill] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r8916753728117058753); not sent. Official channel: Email (pra@ucsc.edu). Address or channel source: https://infopractices.ucsc.edu/public-records/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-backfill/83-ca-ucsc-herbicide.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Fee estimate requested before any cost; cost limit $0; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde479fdb62b3, thread 1a2cc878aa6f2f8c, draft r8916753728117058753. Status drafted -> sent."
     },
     {
       "id": "wa-olympia-city-herbicide",
@@ -34073,12 +34073,12 @@
       "program": "All existing pesticide and herbicide records for county roads, rights-of-way and other department property, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-8756352519385190339); not sent. Addressed to Tehama County Public Works (department office email). The department publishes this office-level email on its contact page. No separate records address was found. Source: https://tcpw.ca.gov/contact/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/01-ca-tehama-county-public-works.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-8756352519385190339); not sent. Addressed to Tehama County Public Works (department office email). The department publishes this office-level email on its contact page. No separate records address was found. Source: https://tcpw.ca.gov/contact/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/01-ca-tehama-county-public-works.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde3d8b3c7c7e, thread 1a2cd1bb9a7c70c2, draft r-8756352519385190339. Status drafted -> sent."
     },
     {
       "id": "ca-dunsmuir-city-herbicide",
@@ -34087,12 +34087,12 @@
       "program": "All existing pesticide and herbicide records for city property, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-1261479590058211394); not sent. Addressed to City of Dunsmuir, Office of the City Clerk. The City Clerk page gives this office-level address in its instructions for requesting records. Source: https://dunsmuirca.gov/city-clerk. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/02-ca-dunsmuir-city.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-1261479590058211394); not sent. Addressed to City of Dunsmuir, Office of the City Clerk. The City Clerk page gives this office-level address in its instructions for requesting records. Source: https://dunsmuirca.gov/city-clerk. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/02-ca-dunsmuir-city.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde3dfcd19d44, thread 1a2cd1bbe4d85abb, draft r-1261479590058211394. Status drafted -> sent."
     },
     {
       "id": "ca-montague-city-herbicide",
@@ -34101,12 +34101,12 @@
       "program": "All existing pesticide and herbicide records for city property, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r3109183325206533919); not sent. Addressed to City of Montague, City Clerk's Office. The City Clerk's Office page publishes this office-level email. Source: https://cityofmontagueca.gov/city-clerks-office/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/03-ca-montague-city.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r3109183325206533919); not sent. Addressed to City of Montague, City Clerk's Office. The City Clerk's Office page publishes this office-level email. Source: https://cityofmontagueca.gov/city-clerks-office/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/03-ca-montague-city.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde3e4a351cba, thread 1a2cd1bc4bfe6f70, draft r3109183325206533919. Status drafted -> sent."
     },
     {
       "id": "ca-siskiyou-rcd-herbicide",
@@ -34115,12 +34115,12 @@
       "program": "All existing pesticide and herbicide records for district projects and property, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r8012611990827084325); not sent. Addressed to Siskiyou Resource Conservation District (district office email). The district publishes this office-level email on its website. Source: https://www.siskiyourcd.com/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/04-ca-siskiyou-rcd.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r8012611990827084325); not sent. Addressed to Siskiyou Resource Conservation District (district office email). The district publishes this office-level email on its website. Source: https://www.siskiyourcd.com/. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/04-ca-siskiyou-rcd.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde3ea7b2585b, thread 1a2cd1bcade35fc7, draft r8012611990827084325. Status drafted -> sent."
     },
     {
       "id": "ca-montague-water-conservation-district-herbicide",
@@ -34129,12 +34129,12 @@
       "program": "All existing pesticide and herbicide records for district canals, reservoir and property, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-7398050382924622459); not sent. Addressed to Montague Water Conservation District (district office email). The district publishes this office-level email on its contact page. Source: https://www.montaguewaterconservationdistrict.com/contact. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/05-ca-montague-water-conservation-district.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-7398050382924622459); not sent. Addressed to Montague Water Conservation District (district office email). The district publishes this office-level email on its contact page. Source: https://www.montaguewaterconservationdistrict.com/contact. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/05-ca-montague-water-conservation-district.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde4001fe2468, thread 1a2cd1bfe0d38e3c, draft r-7398050382924622459. Status drafted -> sent."
     },
     {
       "id": "ca-grenada-irrigation-district-herbicide",
@@ -34143,12 +34143,12 @@
       "program": "All existing pesticide and herbicide records for district ditches and property, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-1772490197702935699); not sent. Addressed to Grenada Irrigation District (district contact email). The district lists this email as its contact information on its District Transparency page. Source: https://grenadairrigation.specialdistrict.org/district-transparency. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/06-ca-grenada-irrigation-district.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-1772490197702935699); not sent. Addressed to Grenada Irrigation District (district contact email). The district lists this email as its contact information on its District Transparency page. Source: https://grenadairrigation.specialdistrict.org/district-transparency. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/06-ca-grenada-irrigation-district.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde407d64572a, thread 1a2cd1c05b5684ac, draft r-1772490197702935699. Status drafted -> sent."
     },
     {
       "id": "ca-lake-shastina-csd-herbicide",
@@ -34157,12 +34157,12 @@
       "program": "All existing pesticide and herbicide records for district water facilities, parks and property, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r7719048809292623053); not sent. Addressed to Lake Shastina Community Services District (general manager office email). The district's staff page lists this role-based office email for the general manager. No separate records address was found. Source: https://www.lakeshastinacsd.gov/staff. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/07-ca-lake-shastina-csd.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r7719048809292623053); not sent. Addressed to Lake Shastina Community Services District (general manager office email). The district's staff page lists this role-based office email for the general manager. No separate records address was found. Source: https://www.lakeshastinacsd.gov/staff. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/07-ca-lake-shastina-csd.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde40cb34efc1, thread 1a2cd1c0bea80b97, draft r7719048809292623053. Status drafted -> sent."
     },
     {
       "id": "ca-cvrwqcb-redding-timberland-herbicide",
@@ -34171,12 +34171,12 @@
       "program": "Timberland waiver herbicide and pesticide records, notices, monitoring and existing water-testing results, Shasta, Tehama and Siskiyou counties, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-7028333276047721701); not sent. Addressed to Central Valley Regional Water Quality Control Board, Redding office (public records inbox). The Regional Board's Public Records Center page lists this office records inbox for the Redding office, which normally handles Shasta, Tehama and Siskiyou counties. Source: https://www.waterboards.ca.gov/rwqcb5/resources/public_records. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/08-ca-central-valley-rwqcb-redding-timberland.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. Earlier correspondence with this office (rows cvrwqcb-r5-nps and cvrwqcb-r5-all-stations) concerned Plumas County surface-water monitoring, and the November 28, 2026 request sent to this office for Placer, Nevada, El Dorado and Alpine counties was redirected to the Rancho Cordova office (row cvrwqcb-r5s-tahoe-counties). No earlier request to this office for timberland waiver herbicide records in Shasta, Tehama or Siskiyou counties was found in the tracker, the outbox, Sent or Drafts."
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r-7028333276047721701); not sent. Addressed to Central Valley Regional Water Quality Control Board, Redding office (public records inbox). The Regional Board's Public Records Center page lists this office records inbox for the Redding office, which normally handles Shasta, Tehama and Siskiyou counties. Source: https://www.waterboards.ca.gov/rwqcb5/resources/public_records. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/08-ca-central-valley-rwqcb-redding-timberland.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. Earlier correspondence with this office (rows cvrwqcb-r5-nps and cvrwqcb-r5-all-stations) concerned Plumas County surface-water monitoring, and the November 28, 2026 request sent to this office for Placer, Nevada, El Dorado and Alpine counties was redirected to the Rancho Cordova office (row cvrwqcb-r5s-tahoe-counties). No earlier request to this office for timberland waiver herbicide records in Shasta, Tehama or Siskiyou counties was found in the tracker, the outbox, Sent or Drafts. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde41385c6573, thread 1a2cd1c110fa6d03, draft r-7028333276047721701. Status drafted -> sent."
     },
     {
       "id": "ca-mt-shasta-city-herbicide",
@@ -34213,12 +34213,12 @@
       "program": "All existing pesticide and herbicide records for city property, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r8234452576408485769); not sent. Addressed to the City Clerk's published address; the City Clerk page lists this contact as responsible for public records requests. Source: https://www.cityofredbluff.org/government/city_clerk.php. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/10-ca-red-bluff-city.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r8234452576408485769); not sent. Addressed to the City Clerk's published address; the City Clerk page lists this contact as responsible for public records requests. Source: https://www.cityofredbluff.org/government/city_clerk.php. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/10-ca-red-bluff-city.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde419a9d6345, thread 1a2cd2300af288c1, draft r8234452576408485769. Status drafted -> sent."
     },
     {
       "id": "ca-corning-city-herbicide",
@@ -35011,12 +35011,12 @@
       "program": "All existing herbicide and pesticide records for district projects, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 Battle Creek] New request drafted, not sent. Unsent Gmail draft (draft ID r5646398037414285100), labeled Records Requests. Addressed to the district office email published on its contact page: https://www.westernshastarcd.org/contact-us. MX confirmed 2026-12-31. No records portal or form found. No earlier request found in the tracker or the mailbox. Copy: records-requests/outbox/2026-12-31-battle-creek/03-ca-western-shasta-rcd.txt. Law cited: California Public Records Act, Gov. Code section 7920.000 et seq. Fee estimate requested before any cost; no agreement to pay."
+      "notes": "[2026-12-31 Battle Creek] New request drafted, not sent. Unsent Gmail draft (draft ID r5646398037414285100), labeled Records Requests. Addressed to the district office email published on its contact page: https://www.westernshastarcd.org/contact-us. MX confirmed 2026-12-31. No records portal or form found. No earlier request found in the tracker or the mailbox. Copy: records-requests/outbox/2026-12-31-battle-creek/03-ca-western-shasta-rcd.txt. Law cited: California Public Records Act, Gov. Code section 7920.000 et seq. Fee estimate requested before any cost; no agreement to pay. [march 2026-12-31 12:51 PM PT send-only run] Sent by email from spraymapca on 2026-12-31; Gmail message 1a2cde3d3c729f6f, thread 1a2cdc75161267cb, draft r5646398037414285100. Status drafted -> sent."
     },
     {
       "id": "us-bureau-of-reclamation-battle-creek-foia",
