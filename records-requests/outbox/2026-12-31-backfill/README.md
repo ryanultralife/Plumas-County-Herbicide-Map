@@ -127,3 +127,7 @@ Approved: 5 (Gmail drafts today: 2; queued for a later day: 0; portal texts: 3).
 - College of Marin: held. The College public records procedure describes delivery by mail or in person to the Superintendent/President's Office. No office-level email was verified.
 
 Nothing in this folder has been sent or submitted.
+
+## Update: USACE Jacksonville
+
+The USACE Jacksonville request (29-us-usace-jacksonville-okeechobee-foia-portal.txt) became an email draft to the district FOIA mailbox, FOIA-SAJ@usace.army.mil. Gmail draft id: r-5551968139141456741. It has not been sent. Use this email draft only; do not also file the earlier portal text.
