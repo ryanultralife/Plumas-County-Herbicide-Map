@@ -1,0 +1,686 @@
+{
+  "updated": "2026-12-31",
+  "about": "Records requests for which an agency stated a fee, rate or deposit that SprayMap has not paid. Update or remove an entry when the quoted records are received or the fee is paid or withdrawn.",
+  "quotes": [
+    {
+      "request_id": "ak-dec-pesticide-control-records",
+      "state": "AK",
+      "agency": "Alaska Department of Environmental Conservation",
+      "amount": "$6,736.60",
+      "quote_date": "2026-12-28",
+      "notes": [
+        "This is a preliminary estimate for part of the request."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "az-navajo-county-herbicide",
+      "state": "AZ",
+      "agency": "Navajo County",
+      "amount": "$8",
+      "quote_date": "2026-12-28",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "fid-canal-herbicide",
+      "state": "CA",
+      "agency": "Fresno Irrigation District",
+      "amount": "$16",
+      "quote_date": "2026-12-21",
+      "notes": [
+        "This quote is for mailing the records on a thumb drive.",
+        "SprayMap has asked for a download instead."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "ca-madera-ag-pesticide-use-roster",
+      "state": "CA",
+      "agency": "Madera County Agricultural Commissioner",
+      "amount": "$96.04 per hour",
+      "quote_date": "2026-12-29",
+      "source": [
+        "data/records_requests.json",
+        "agency email dated 2026-12-29"
+      ],
+      "notes": [
+        "The County estimated 16 hours to retrieve written pest control adviser recommendations for soil fumigations. It provided other records at no charge."
+      ]
+    },
+    {
+      "request_id": "sid-canal-herbicide",
+      "state": "CA",
+      "agency": "Solano Irrigation District",
+      "amount": "approximately $200",
+      "quote_date": "2026-12-24",
+      "notes": [
+        "The District requested a $200 initial deposit."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "co-archuleta-county-weed-program-herbicide",
+      "state": "CO",
+      "agency": "Archuleta County weed program",
+      "amount": "$40 per hour after the first free hour",
+      "quote_date": "2026-12-28",
+      "notes": [
+        "The County estimated up to 5 hours of work."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "fort-collins-city-herbicide",
+      "state": "CO",
+      "agency": "City of Fort Collins, Natural Areas",
+      "amount": "$4,137",
+      "quote_date": "2026-12-23",
+      "notes": [
+        "This quote is for Natural Areas records. The City released other records at no charge."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "co-el-paso-county-herbicide",
+      "state": "CO",
+      "agency": "El Paso County",
+      "amount": "$354",
+      "quote_date": "2026-12-28",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "co-larimer-county-weed-program-herbicide",
+      "state": "CO",
+      "agency": "Larimer County weed program",
+      "amount": "$640",
+      "quote_date": "2026-12-30",
+      "notes": [
+        "The County also requested a deposit."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "co-logan-county-weed-program-herbicide",
+      "state": "CO",
+      "agency": "Logan County Pest Control District",
+      "amount": "$600 to $870",
+      "quote_date": "2026-12-28",
+      "notes": [
+        "The District requested a $600 deposit or a narrowed request. Physical copies would add $0.25 per page."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "co-metro-water-recovery-herbicide",
+      "state": "CO",
+      "agency": "Metro Water Recovery",
+      "amount": "$363",
+      "quote_date": "2026-12-23",
+      "notes": [
+        "SprayMap has since narrowed the request."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "ct-deep-farm-use-2013-2019",
+      "state": "CT",
+      "agency": "Connecticut Department of Energy and Environmental Protection",
+      "amount": "$0.25 per page",
+      "quote_date": "2026-12-29",
+      "notes": [
+        "This is the copying rate. The Department requires prepayment above $10."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "fl-lee-county-hyacinth-control-herbicide",
+      "state": "FL",
+      "agency": "Lee County Hyacinth Control District",
+      "amount": "more than $25",
+      "quote_date": "2026-12-20",
+      "notes": [
+        "SprayMap narrowed the request to an existing export of 2025 and 2026 aquatic plant treatments."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "fl-swfwmd-herbicide",
+      "state": "FL",
+      "agency": "Southwest Florida Water Management District",
+      "amount": "more than $25",
+      "quote_date": "2026-12-29",
+      "notes": [
+        "The District described a special service charge above $25 and did not give a specific total."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "atlanta-ga-city-herbicide",
+      "state": "GA",
+      "agency": "City of Atlanta, Department of Parks and Recreation",
+      "amount": "$1,417.24",
+      "quote_date": "2026-12-22",
+      "notes": [
+        "The Department provided one planning document at no charge. SprayMap has since narrowed the request."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "hi-honolulu-dpr-parks-herbicide",
+      "state": "HI",
+      "agency": "City and County of Honolulu, Department of Parks and Recreation",
+      "amount": "$580",
+      "quote_date": "2026-12-22",
+      "notes": [
+        "SprayMap narrowed the request to 2026 logs and the policy."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "hi-hawaii-county-parks-herbicide",
+      "state": "HI",
+      "agency": "County of Hawaii, Department of Parks and Recreation",
+      "amount": "$2,513.51",
+      "quote_date": "2026-12-23",
+      "notes": [
+        "The estimate covers the first increment; the County estimated $1,263.51 as prepayment."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "ia-clinton-county-secondary-roads-herbicide",
+      "state": "IA",
+      "agency": "Clinton County Secondary Roads Department",
+      "amount": "$220.18 to $354.34",
+      "quote_date": "2026-12-30",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "ia-floyd-county-roadside-herbicide",
+      "state": "IA",
+      "agency": "Floyd County Engineer",
+      "amount": "$105",
+      "quote_date": "2026-12-29",
+      "source": [
+        "data/records_requests.json",
+        "agency email dated 2026-12-29"
+      ],
+      "notes": [
+        "This is an estimate for labor only; copying fees may be additional."
+      ]
+    },
+    {
+      "request_id": "ia-iowa-dot-roadside",
+      "state": "IA",
+      "agency": "Iowa Department of Transportation",
+      "amount": "$1,320",
+      "quote_date": "2026-12-30",
+      "notes": [
+        "This estimate is for about 40 hours of work."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "isda-pesticide-records",
+      "state": "ID",
+      "agency": "Idaho State Department of Agriculture",
+      "amount": "$5,509.05",
+      "quote_date": "2026-12-28",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "ks-barber-county-weed-herbicide",
+      "state": "KS",
+      "agency": "Barber County Weed Department",
+      "amount": "$3,800 to $4,000",
+      "quote_date": "2026-12-29",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "ks-lenexa-city-herbicide",
+      "state": "KS",
+      "agency": "City of Lenexa",
+      "amount": "$192",
+      "quote_date": "2026-12-31",
+      "reference": "CITY-611-2026",
+      "notes": [
+        "The City requested a $100 deposit before starting work."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "ks-topeka-city-herbicide",
+      "state": "KS",
+      "agency": "City of Topeka",
+      "amount": "$25 per hour",
+      "quote_date": "2026-12-29",
+      "source": [
+        "data/records_requests.json",
+        "agency email dated 2026-12-29"
+      ],
+      "notes": [
+        "The City estimated 250 to 400 hours for additional records. It provided some readily available records earlier."
+      ]
+    },
+    {
+      "request_id": "wichita-ks-city-herbicide",
+      "state": "KS",
+      "agency": "City of Wichita",
+      "amount": "$120",
+      "quote_date": "2026-12-29",
+      "notes": [
+        "This $120 quote is for the Stormwater division. The City separately estimated $50 for Street Maintenance on the same date."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "ks-kiowa-county-weed-herbicide",
+      "state": "KS",
+      "agency": "Kiowa County Noxious Weed Department",
+      "amount": "$1,045",
+      "quote_date": "2026-12-29",
+      "source": [
+        "data/records_requests.json",
+        "agency email dated 2026-12-29"
+      ]
+    },
+    {
+      "request_id": "ks-pottawatomie-county-weed-herbicide",
+      "state": "KS",
+      "agency": "Pottawatomie County Weed Department",
+      "amount": "at least $2,800",
+      "quote_date": "2026-12-31",
+      "notes": [
+        "This quote is for the original request: about 80 hours at $35 an hour.",
+        "On 2026-12-31, SprayMap decided to narrow this request to county glyphosate sales totals."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "ks-riley-county-weed-herbicide",
+      "state": "KS",
+      "agency": "Riley County Noxious Weed/Hazardous Waste Department",
+      "amount": "$3,163.20",
+      "quote_date": "2026-12-29",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "ks-sedgwick-county-herbicide",
+      "state": "KS",
+      "agency": "Sedgwick County",
+      "amount": "$814.68",
+      "quote_date": "2026-12-30",
+      "notes": [
+        "This estimate covers three years of records."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "la-bossier-parish-herbicide",
+      "state": "LA",
+      "agency": "Bossier Parish Police Jury",
+      "amount": "$30.50",
+      "quote_date": "2026-12-30",
+      "notes": [
+        "This quote is for electronic copies."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "md-mda-pesticide-regulation-alt",
+      "state": "MD",
+      "agency": "Maryland Department of Agriculture",
+      "amount": "$250 to $500",
+      "quote_date": "2026-12-22",
+      "notes": [
+        "The first two hours are free."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "bangor-me-city-herbicide",
+      "state": "ME",
+      "agency": "City of Bangor",
+      "amount": "$50",
+      "quote_date": "2026-12-23",
+      "notes": [
+        "SprayMap narrowed the request to 2025 and 2026 records and the policy."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "mi-muskegon-county-road-commission-herbicide",
+      "state": "MI",
+      "agency": "Muskegon County Road Commission",
+      "amount": "$40.41",
+      "quote_date": "2026-12-30",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "mn-brown-county-highway-herbicide",
+      "state": "MN",
+      "agency": "Brown County Highway Department",
+      "amount": "$250.32",
+      "quote_date": "2026-12-30",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "mn-dnr-herbicide-records",
+      "state": "MN",
+      "agency": "Minnesota Department of Natural Resources",
+      "amount": "more than $24,000",
+      "quote_date": "2026-12-23",
+      "notes": [
+        "The preliminary estimate covers one division. SprayMap has since narrowed the request."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "mo-cape-girardeau-county-herbicide",
+      "state": "MO",
+      "agency": "Cape Girardeau County Highway Department",
+      "amount": "$365",
+      "quote_date": "2026-12-30",
+      "notes": [
+        "This $365 quote is for researching purchases. The Department separately estimated about $200 to research other records."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "mo-carroll-county-herbicide",
+      "state": "MO",
+      "agency": "Carroll County Clerk",
+      "amount": "$57.21",
+      "quote_date": "2026-12-29",
+      "source": [
+        "data/records_requests.json",
+        "agency email dated 2026-12-29"
+      ]
+    },
+    {
+      "request_id": "mo-cedar-county-herbicide",
+      "state": "MO",
+      "agency": "Cedar County Clerk",
+      "amount": "$144",
+      "quote_date": "2026-12-29",
+      "quote_type": "deposit",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "mo-chesterfield-city-herbicide",
+      "state": "MO",
+      "agency": "City of Chesterfield",
+      "amount": "$291.75",
+      "quote_date": "2026-12-22",
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "mo-clay-county-herbicide",
+      "state": "MO",
+      "agency": "Clay County",
+      "amount": "$224",
+      "quote_date": "2026-12-22",
+      "notes": [
+        "This quote is for park records; road records were estimated at more than $25. The County released its pest control contracts at no charge."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "mt-yellowstone-county-weed-herbicide",
+      "state": "MT",
+      "agency": "Yellowstone County Weed District",
+      "amount": "$1,850",
+      "quote_date": "2026-12-28",
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "nd-bismarck-parks-district-herbicide",
+      "state": "ND",
+      "agency": "Bismarck Parks and Recreation District",
+      "amount": "$125",
+      "quote_date": "2026-12-21",
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "nd-bowman-county-weed-board-herbicide",
+      "state": "ND",
+      "agency": "Bowman County Weed Board",
+      "amount": "$25 per hour after the first free hour",
+      "quote_date": "2026-12-29",
+      "source": [
+        "data/records_requests.json",
+        "agency email dated 2026-12-29"
+      ],
+      "notes": [
+        "The County estimated about 9 hours to scan paper records."
+      ]
+    },
+    {
+      "request_id": "nd-williston-city-herbicide",
+      "state": "ND",
+      "agency": "City of Williston",
+      "amount": "$25 an hour after the first hour",
+      "quote_date": "2026-12-21",
+      "notes": [
+        "The City estimated 3 to 4 hours of work. SprayMap narrowed the request to fit the first free hour."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "nh-concord-city-herbicide",
+      "state": "NH",
+      "agency": "City of Concord",
+      "amount": "$0.25 per page",
+      "quote_date": "2026-12-28",
+      "notes": [
+        "This rate is for copies. The City also offered in-person review at City Hall."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "trpa",
+      "state": "NV",
+      "agency": "Tahoe Regional Planning Agency",
+      "amount": "$466",
+      "quote_date": "2026-12-17",
+      "also_states": [
+        "CA"
+      ],
+      "quote_type": "deposit",
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "eugene-city-herbicide",
+      "state": "OR",
+      "agency": "City of Eugene",
+      "amount": "$4,435.20",
+      "quote_date": "2026-12-28",
+      "notes": [
+        "The total combines $3,714.48 for Maintenance/Parks & Open Spaces and $720.72 for Wastewater."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "or-springfield-city-herbicide",
+      "state": "OR",
+      "agency": "City of Springfield",
+      "amount": "$1,901.05",
+      "quote_date": "2026-12-24",
+      "notes": [
+        "The City also requested a $100 deposit before starting work."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "or-jackson-county-herbicide",
+      "state": "OR",
+      "agency": "Jackson County Roads and Parks",
+      "amount": "$1,085 to $1,200",
+      "quote_date": "2026-12-23",
+      "notes": [
+        "This is the initial quote. SprayMap narrowed the request; on 2026-12-28 the County estimated approximately $375 for the narrowed request."
+      ],
+      "source": [
+        "data/fee_requests.json",
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "ri-providence-water-herbicide",
+      "state": "RI",
+      "agency": "Providence Water",
+      "amount": "$90",
+      "quote_date": "2026-12-22",
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "sd-aberdeen-city-herbicide",
+      "state": "SD",
+      "agency": "City of Aberdeen",
+      "amount": "$30 an hour",
+      "quote_date": "2026-12-22",
+      "notes": [
+        "The City expected the cost to exceed $25. The hourly rate has a one-hour minimum."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "vt-vaafm-pesticide-records",
+      "state": "VT",
+      "agency": "Vermont Agency of Agriculture, Food & Markets",
+      "amount": "more than $25",
+      "quote_date": "2026-12-28",
+      "notes": [
+        "The Agency described the cost as well above $25 and did not give a specific total."
+      ],
+      "source": [
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "vtrans-roadside",
+      "state": "VT",
+      "agency": "Vermont Agency of Transportation",
+      "amount": "$9,666",
+      "quote_date": "2026-12-21",
+      "notes": [
+        "This is the initial quote. SprayMap narrowed the request; on 2026-12-29 the Agency estimated $810 for the narrowed request."
+      ],
+      "source": [
+        "data/fee_requests.json",
+        "data/records_requests.json"
+      ]
+    },
+    {
+      "request_id": "vt-anr-fpr-forestry-herbicide",
+      "state": "VT",
+      "agency": "Vermont Department of Forests, Parks and Recreation",
+      "amount": "more than $1,500",
+      "quote_date": "2026-12-23",
+      "notes": [
+        "The Department said the records would likely cost more than $1,500."
+      ],
+      "source": [
+        "data/fee_requests.json"
+      ]
+    },
+    {
+      "request_id": "wy-sheridan-county-weed-pest-herbicide",
+      "state": "WY",
+      "agency": "Sheridan County Weed & Pest Control District",
+      "amount": "$2,365",
+      "quote_date": "2026-12-31",
+      "source": [
+        "data/records_requests.json"
+      ]
+    }
+  ]
+}

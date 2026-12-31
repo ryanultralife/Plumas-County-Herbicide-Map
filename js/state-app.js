@@ -737,7 +737,22 @@
     return requests;
   }
   var RR = { drafted: ['Written, not sent', '#9a9a9a'], sent: ['Sent, waiting', '#6b8276'], acknowledged: ['Acknowledged', '#3f7fe0'], awaiting_us: ['Needs our action', '#e0883b'], delivered: ['Records received', '#3fae5a'], ingested: ['On the site', '#2E5E3A'], refused: ['Refused', '#c8513f'], self_serve: ['Public already', '#5a9aa8'], published: ['Published', '#5a9aa8'] };
+  function showRecordsFees() {
+    var anchor = $('rrWrap'), code = CODE;
+    if (EMBED || !anchor) return;
+    if (root.RecordsFees) { root.RecordsFees.mount(doc, anchor, code); return; }
+    var existing = doc.querySelector('script[data-records-fees]');
+    var pending = existing || doc.createElement('script');
+    pending.addEventListener('load', function () { if (root.RecordsFees) root.RecordsFees.mount(doc, anchor, code); });
+    if (!existing) {
+      pending.src = '/js/records-fees.js';
+      pending.setAttribute('data-records-fees', '');
+      pending.onerror = function () { pending.remove(); };
+      doc.head.appendChild(pending);
+    }
+  }
   function loadRequests() {
+    showRecordsFees();
     if (reqLoaded) return; reqLoaded = true;
     $('rrWrap').innerHTML = '<div class="card"><p class="sa-wait">Loading records requests&hellip;</p></div>';
     requestRows().then(function (j) {

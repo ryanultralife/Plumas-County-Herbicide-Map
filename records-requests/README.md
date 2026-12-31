@@ -41,6 +41,14 @@ California map, their state page and `/states/`, with a short note on why their 
 - `lat`/`lon` is the agency's home town (GeoNames), never a spray site.
 - Check with `node --test js/fee-pins.test.mjs`.
 
+## Quoted fees list (data/records_fees.json)
+
+`data/records_fees.json` is the list shown beside the records requests on every state page, including California.
+It does not need coordinates or add map pins. Record only the agency, the amount and the date of the agency's quote,
+with a committed source or the date of the agency email. Leave out entries whose amount or date is unknown.
+Use neutral wording and no staff names or contact details. Update or remove an entry when those records arrive or
+the fee is paid or withdrawn. Check with `node --test js/records-fees.test.mjs`.
+
 ## Request wording and referrals
 
 Before preparing records requests, see `records-requests/guidance/request-wording.md` for wording to add where it fits, keeping each request broad, and `records-requests/guidance/who-holds-what.csv` for what agencies said they hold or whom they referred us to.
