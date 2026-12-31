@@ -34191,6 +34191,34 @@
       "outcome": null,
       "effect": null,
       "notes": "[2026-12-31 north] New request prepared, not sent or submitted. Online form text prepared for https://www.mtshastaca.gov/administration/page/public-record-requests; not submitted. The City's page says to use its online form, or to submit a request in person or as a printed PDF at City Hall; no office-level records or clerk email is published. On an archived copy of the form dated 2026-04-02, the only required field is Email, and the records field is limited to 255 characters, so a short version of the request is given for that field. No signature, identification, residency, payment or fee-agreement field was found. Copy: records-requests/outbox/2026-12-31-north/09-ca-mt-shasta-city-portal.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+    },
+    {
+      "id": "ca-red-bluff-city-herbicide",
+      "agency": "City of Red Bluff, Office of the City Clerk",
+      "county": "Tehama County, CA",
+      "program": "All existing pesticide and herbicide records for city property, and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2026-12-31 north] New request drafted, not sent or submitted. Unsent Gmail draft (draft ID r8234452576408485769); not sent. Addressed to the City Clerk's published address; the City Clerk page lists this contact as responsible for public records requests. Source: https://www.cityofredbluff.org/government/city_clerk.php. MX confirmed 2026-12-31. Updated in place with clean text, labeled Records Requests, and checked for redirects. Copy: records-requests/outbox/2026-12-31-north/10-ca-red-bluff-city.txt. Law cited: California Public Records Act, Gov. Code sections 7920.000 and 7922.530. Asks for a response within 10 business days. Fee estimate requested before any cost; no agreement to pay."
+    },
+    {
+      "id": "ca-corning-city-herbicide",
+      "agency": "City of Corning, City Clerk's Office",
+      "county": "Tehama County, CA",
+      "program": "All existing pesticide and herbicide records for city property, and existing water-testing results, 2020-present",
+      "channel": "City records form (paper)",
+      "ref": null,
+      "sent": null,
+      "status": "awaiting_us",
+      "received": null,
+      "outcome": "held",
+      "effect": null,
+      "notes": "[2026-12-31 north] HOLD - not sent or submitted. Still held after review on 2026-12-31. Both records forms published by the City (https://www.corning.org/documents/public-records-request/ and https://www.corning.org/documents/public-records-request-form/) are flat PDFs with no fillable fields; no online records request form was found. The form requires all requests to be submitted in writing on this form and delivered to the City Clerk's Office at City Hall. It asks the requester to fill out the form completely, including lines for name, phone number, email and address. It also states that all fees involved must be paid in the City's Finance Department prior to the release of documents. No signature, identification, residency or sworn-statement line was found. No form-ready text was prepared, and no email was drafted."
     }
   ]
 }

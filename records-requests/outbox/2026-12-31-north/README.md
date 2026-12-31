@@ -13,6 +13,7 @@ Prepared, not sent and not submitted. Each request asks for all existing herbici
 | 07-ca-lake-shastina-csd.txt | Lake Shastina Community Services District (Shasta Valley) | ca-lake-shastina-csd-herbicide | Unsent Gmail draft r7719048809292623053, labeled Records Requests |
 | 08-ca-central-valley-rwqcb-redding-timberland.txt | Central Valley Regional Water Quality Control Board, Redding office | ca-cvrwqcb-redding-timberland-herbicide | Unsent Gmail draft r-7028333276047721701, labeled Records Requests |
 | 09-ca-mt-shasta-city-portal.txt | City of Mt. Shasta | ca-mt-shasta-city-herbicide | Online form text for https://www.mtshastaca.gov/administration/page/public-record-requests; not submitted |
+| 10-ca-red-bluff-city.txt | City of Red Bluff, Office of the City Clerk | ca-red-bluff-city-herbicide | Unsent Gmail draft r8234452576408485769, labeled Records Requests; addressed to the City Clerk's published address |
 
 Each email draft was updated in place with the same clean text after creation, labeled Records Requests, and checked: no google.com/url redirects remain. MX records were confirmed for each email domain on 2026-12-31.
 
@@ -23,8 +24,7 @@ Each email draft was updated in place with the same clean text after creation, l
 
 ## Held
 
-- City of Red Bluff: the City Clerk page lists only named staff addresses as responsible for public records requests. No office-level clerk or records email was found. The City's records form has no signature line.
-- City of Corning: the City Council page lists the City Clerk only with a named staff address. No office-level clerk or records email was found. The City's records form says requests must be submitted on that form and delivered to the City Clerk's Office.
+- City of Corning: Still held after review on 2026-12-31. Both records forms published by the City (https://www.corning.org/documents/public-records-request/ and https://www.corning.org/documents/public-records-request-form/) are flat PDFs with no fillable fields; no online records request form was found. The form requires all requests to be submitted in writing on this form and delivered to the City Clerk's Office at City Hall. It asks the requester to fill out the form completely, including lines for name, phone number, email and address. It also states that all fees involved must be paid in the City's Finance Department prior to the release of documents. No signature, identification, residency or sworn-statement line was found. No form-ready text was prepared, and no email was drafted.
 - Scott Valley Irrigation District (Scott Valley): no district website or office-level email was found. The only email found is a named individual's address in state environmental filings, which is not used.
 - Big Springs Irrigation District (Shasta Valley): no district website or office-level email was found.
 - Callahan Water District (Scott Valley): no district website or office-level email was found. The only email found is a named individual's address in a state environmental filing, which is not used.
