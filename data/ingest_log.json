@@ -218,7 +218,7 @@
       ],
       "state": "VT",
       "rows": 6,
-      "unit": "visits (13 product rows from 6 visits)",
+      "unit": "visits",
       "link": "/states/vermont/",
       "request_id": "vt-barre-city-herbicide",
       "staging_source_id": 218
@@ -233,7 +233,7 @@
       ],
       "state": "IL",
       "rows": 13,
-      "unit": "daily applications (14 rows, 13 daily applications)",
+      "unit": "daily applications",
       "link": "/states/illinois/",
       "request_id": "il-lasalle-county-highway-engineer-herbicide",
       "staging_source_id": 219
