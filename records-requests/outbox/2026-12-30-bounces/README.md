@@ -13,5 +13,10 @@ The tracker, Sent and Drafts were checked, and no delivered copy or duplicate co
 | 01-ca-canyon-lake-city-portal.txt | City of Canyon Lake (CA) | Riverside | ca-canyon-lake-city-herbicide | Portal text prepared, not submitted: https://canyonlakeca.nextrequest.com/requests/new |
 | 02-ca-goleta-city.txt | City of Goleta (CA) | Santa Barbara | ca-goleta-city-herbicide | Unsent Gmail draft r8189480640639592863 to the City Clerk's Office group; updated in place; labeled Records Requests; checked, no redirect |
 | 03-ca-calistoga-city-form.txt | City of Calistoga (CA) | Napa | ca-calistoga-city-herbicide | Form text prepared, on hold because the form has a signature line; not submitted |
+| 04-nm-bernalillo-county-portal.txt | Bernalillo County (NM), Legal Department IPRA Unit | Bernalillo | nm-bernalillo-county-herbicide | Portal text prepared, on hold until required requester details are added; not submitted: https://bernco.justfoia.com/publicportal |
+
+## Bernalillo County
+
+- Bernalillo County (NM): the December 19, 2026 email to the County Transparency address bounced (554 5.4.14). The corrected text uses the original clean text and is for the County JustFOIA portal, which receives requests for the Legal Department IPRA Unit. It is on hold until the requester details required for a written New Mexico request are added. No Gmail draft was created for this correction.
 
 Nothing in this folder has been sent or submitted.
