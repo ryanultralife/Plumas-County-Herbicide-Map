@@ -2,17 +2,17 @@
   "date": "2026-12-31",
   "ceiling": 197,
   "target": 197,
-  "emails_sent": 56,
-  "new_emails_sent": 30,
-  "replies_sent": 26,
-  "total_sent_today": 56,
-  "rolling_24h_sent": 166,
+  "emails_sent": 78,
+  "new_emails_sent": 49,
+  "replies_sent": 29,
+  "total_sent_today": 78,
+  "rolling_24h_sent": 161,
   "portals_filed": 19,
-  "partner_emails": 3,
+  "partner_emails": 10,
   "limit_hit": false,
   "limit_message": "",
-  "records_emails": 27,
-  "note": "Counts for 2026-12-31 Pacific Time through the 12:51 PM PT send-only run. Day ceiling 197, chosen on the first Dec 31 march check. Before this run, Sent held 131 messages in the rolling 24 hours, and 21 messages had been sent today PT: 1 new partner email and 20 replies. This run sent 35 emails: 27 new California records requests, 2 new partner emails (The Watershed Institute and Fox-Wolf Watershed Alliance), and 6 replies (Yuba County 26-899 follow-up, Shasta County Public Works amendment, Forest Service Region 5 amendment, Forest Service national water-testing amendment, Tahoe Water Suppliers Association follow-up, and CAL FIRE R029431-122326 amendment). Today's total is 56: 30 new emails and 26 replies. Rolling 24 hours is 166 after those sends, leaving about 31 under the ceiling. Partner emails today are 3, short of 24, because the remaining partner drafts are inbound partner replies kept as drafts, plus a leftover Sun River Watershed Group draft whose email was already sent on Dec 30. No portals filed this send-only run. Portal filings recorded for Dec 31 in the portal filing log: 19. No Gmail sending limit. Concord NH cleanup reply left unsent because the City will not send electronic copies to out-of-state data-collection requesters. Replies carried over were not recounted this run.",
+  "records_emails": 39,
+  "note": "Counts for 2026-12-31 Pacific Time through the 1:52 PM PT full run. Day ceiling 197. At 1:56 PM PT, rolling 24 hours was 148 and today was 56. Immediately before sending at 2:07 PM PT, rolling 24 hours was 139 as older messages aged out, and today remained 56. This run sent 22 emails: 12 new records requests to states outside California, 7 partner emails to six organizations (including one alternate-address retry), and 3 replies and clarifications. Today's total is 78: 49 new emails and 29 replies. Rolling 24 hours after sending is approximately 161, derived by adding 22 to the pre-send count; a fresh count was unavailable because this run reached its Gmail search limit. Partner emails today are 10, including the retry, covering nine distinct organizations, short of 24. Replies carried over: 40, comprising 16 Gmail reply drafts (one Concord NH reply held because the city will not send electronic copies, plus partner replies) and 24 queued clarification questions. The seven partner emails and the Marin County clarification were sent without their intended attachments; no corrective follow-ups were sent. This run filed no portals. Portal filings recorded for Dec 31 in the portal filing log: 19. A separate screenshot shows a Bureau of Reclamation FOIA submission on Dec 31 that is absent from that log and is not included in this portal count. Bounces: three found in the preceding day at the start, plus the Salt Ponds Coalition bounce in this run. No Gmail sending limit or account warning.",
   "history": [
     {
       "date": "2026-12-28",
@@ -46,6 +46,50 @@
       "partner_emails": 24,
       "limit_hit": false,
       "replies_carried_over": 0
+    },
+    {
+      "date": "2026-12-31",
+      "ceiling": 197,
+      "new_emails_sent": 30,
+      "replies_sent": 26,
+      "total_sent_today": 56,
+      "rolling_24h_sent": 166,
+      "portals_filed": 19,
+      "partner_emails": 3,
+      "limit_hit": false,
+      "note": "2026-12-31 12:51 PM PT send-only run totals (PR #525)."
+    },
+    {
+      "date": "2026-12-31",
+      "ceiling": 197,
+      "new_emails_sent": 49,
+      "replies_sent": 29,
+      "total_sent_today": 78,
+      "rolling_24h_sent": 161,
+      "portals_filed": 19,
+      "partner_emails": 10,
+      "limit_hit": false,
+      "replies_carried_over": 40,
+      "bounces": 4,
+      "note": "2026-12-31 1:52 PM PT full run totals."
     }
-  ]
+  ],
+  "replies_carried_over": 40,
+  "bounces": 4,
+  "bounce_details": [
+    "Sun River Watershed Group",
+    "City of Goleta",
+    "City of Calistoga",
+    "Salt Ponds Coalition: first message bounced because the address was not found; retried once using the alternate address on the organization's own contact page."
+  ],
+  "this_run": {
+    "run": "2026-12-31 1:52 PM PT full run",
+    "total_sent": 22,
+    "new_records_requests": 12,
+    "partner_emails": 7,
+    "replies_sent": 3,
+    "rolling_24h_before": 139,
+    "rolling_24h_after_derived": 161,
+    "portals_filed": 0
+  }
 }
