@@ -8,19 +8,20 @@ const ctx = {};
 vm.runInNewContext(read('js/unplaced-note.js'), ctx);
 const N = ctx.UnplacedNote;
 const summary = JSON.parse(read('data/county_summary.json'));
+const states = JSON.parse(read('data/state_unplaced.json'));
 
 test('formats whole-record counts with thousands separators', () => {
   assert.equal(N.fmtInt(0), '0');
-  assert.equal(N.fmtInt(49), '49');
   assert.equal(N.fmtInt(49737), '49,737');
-  assert.equal(N.fmtInt(4345984), '4,345,984');
+  assert.equal(N.fmtInt(52756), '52,756');
 });
 
-test('formats pounds only from a real number', () => {
-  assert.equal(N.fmtLbs(null), '');
-  assert.equal(N.fmtLbs(undefined), '');
-  assert.equal(N.fmtLbs(12.5), '12.5 lb');
-  assert.equal(N.fmtLbs(1483.93), '1,484 lb');
+test('formats pounds with thousands separators and 2 decimals, or says pounds not reported', () => {
+  assert.equal(N.fmtLbs(null), 'pounds not reported');
+  assert.equal(N.fmtLbs(undefined), 'pounds not reported');
+  assert.equal(N.fmtLbs(12.5), '12.50 lb');
+  assert.equal(N.fmtLbs(433115.34), '433,115.34 lb');
+  assert.equal(N.fmtLbs(495365.09), '495,365.09 lb');
 });
 
 test('hides the note when nothing is unplaced', () => {
@@ -29,92 +30,70 @@ test('hides the note when nothing is unplaced', () => {
   assert.equal(N.hideWhenZero(3), false);
   assert.equal(N.fromCounty({ rows: 10, mapped: 10, unmapped: 0, held_rows: 0 }, 'Sierra County'), null);
   assert.equal(N.noteHtml(null), '');
-  assert.equal(N.leadText({ unplaced: 0, place: 'Marin County' }), '');
-  assert.equal(N.fromStateDoc({ sources: [{ rows: 5, mapped: 5, kind: 'treated' }] }, { place: 'Alaska' }), null);
+  assert.equal(N.fromStateDetail(states.states.AK, { place: 'Alaska' }), null);
 });
 
-test('Marin unplaced count is rows minus mapped from the shipped county summary', () => {
-  const marin = summary.counties.Marin;
-  assert.equal(marin.rows - marin.mapped, 49737);
+test('Marin 2020-2025 popover figures match the committed county summary', () => {
+  const marin = summary.counties.Marin.unplaced_detail;
+  assert.equal(marin.total.rows, 52756);
+  assert.equal(marin.total.lbs, 495365.09);
+  assert.equal(marin.placed.rows, 3019);
+  assert.equal(marin.placed.lbs, 62249.75);
+  assert.equal(marin.unplaced.rows, 49737);
+  assert.equal(marin.unplaced.lbs, 433115.34);
+  assert.equal(marin.unplaced_by_reason.no_location.rows, 49737);
+  const byType = Object.fromEntries(marin.unplaced_by_use_type.map((u) => [u.use_type, u]));
+  assert.equal(byType.structural_pest_control.rows, 34989);
+  assert.equal(byType.structural_pest_control.lbs, 154582.68);
+  assert.equal(byType.landscape_maintenance.rows, 12003);
+  assert.equal(byType.landscape_maintenance.lbs, 156016.63);
+  assert.equal(byType.public_health.rows, 1143);
+  assert.equal(byType.public_health.lbs, 7426.27);
+  assert.equal(byType.rights_of_way.rows, 818);
+  assert.equal(byType.rights_of_way.lbs, 20949.04);
+
   const info = N.fromCountySummary(summary, { county: 'Marin' });
-  assert.equal(info.unplaced, 49737);
-  assert.equal(info.lbs, 433115.34);
-  assert.match(N.leadText(info), /49,737 more records/);
-  assert.match(N.leadText(info), /433,115 lb/);
+  assert.equal(info.total.rows, 52756);
+  assert.equal(info.placed.rows, 3019);
+  assert.equal(info.unplaced.rows, 49737);
+  assert.equal(info.unplaced.lbs, 433115.34);
   const html = N.noteHtml(info, { href: '?tab=raw&county=Marin', linkText: 'See this county in Source Data' });
-  assert.match(html, /49,737 more records/);
+  assert.match(html, /49,737 not on the map/);
+  assert.match(html, /52,756 records, 495,365\.09 lb/);
+  assert.match(html, /3,019 records, 62,249\.75 lb/);
+  assert.match(html, /49,737 records, 433,115\.34 lb/);
+  assert.match(html, /Structural pest control: 34,989 records, 154,582\.68 lb/);
+  assert.match(html, /Landscape maintenance: 12,003 records, 156,016\.63 lb/);
+  assert.match(html, /Public health: 1,143 records, 7,426\.27 lb/);
+  assert.match(html, /Rights-of-way: 818 records, 20,949\.04 lb/);
+  assert.match(html, /MARIN\/SONOMA MOSQUITO/);
+  assert.match(html, /private operators, not named here/);
   assert.match(html, /href="\?tab=raw&amp;county=Marin"/);
-  assert.match(html, /no field location/);
+  assert.match(html, /aria-haspopup="dialog"/);
 });
 
-test('Los Angeles unplaced count matches the shipped county summary', () => {
+test('Los Angeles unplaced count matches the committed county summary', () => {
   const la = summary.counties['Los Angeles'];
   const info = N.fromCountySummary(summary, { county: 'Los Angeles' });
-  assert.equal(info.unplaced, la.rows - la.mapped + (la.held_rows || 0));
-  assert.equal(info.unplaced, 663775);
-  assert.match(N.fmtInt(info.unplaced), /663,775/);
+  assert.equal(info.unplaced.rows, la.unplaced_detail.unplaced.rows);
+  assert.equal(info.unplaced.rows, 663775);
+  assert.equal(N.fmtInt(info.unplaced.rows), '663,775');
 });
 
-test('statewide California totals add the county rows and include stored unmapped pounds', () => {
-  let rows = 0, mapped = 0, held = 0;
-  Object.values(summary.counties).forEach((c) => {
-    rows += c.rows;
-    mapped += c.mapped;
-    held += c.held_rows || 0;
-  });
+test('statewide California totals come from unplaced_detail_statewide', () => {
   const info = N.fromCountySummary(summary, {});
-  assert.equal(info.rows, rows);
-  assert.equal(info.mapped, mapped);
-  assert.equal(info.unplaced, rows - mapped + held);
-  assert.equal(Math.round(info.lbs * 100) / 100, 91339678.05);
-  assert.equal(summary.db_rows_total, rows);
+  assert.equal(info.total.rows, summary.unplaced_detail_statewide.total.rows);
+  assert.equal(info.unplaced.rows, summary.unplaced_detail_statewide.unplaced.rows);
+  assert.equal(info.held_rows, summary.unplaced_detail_statewide.held_rows);
+  assert.equal(summary.db_rows_total, info.total.rows);
 });
 
-test('held rows count as unplaced and show in the reason list', () => {
-  const info = N.fromCounty({
-    rows: 10, mapped: 8, unmapped: 2, held_rows: 3,
-    sources: [{ id: 'pur', mapped: 8, unmapped: 2 }]
-  }, 'Butte County');
-  assert.equal(info.unplaced, 5);
-  assert.equal(info.reasons.held, 3);
-  assert.equal(info.reasons.no_location, 2);
-  assert.match(N.reasonLines(info).join(' '), /3 are held/);
-});
-
-test('shows pounds only when unmapped pounds are stored', () => {
-  const withLbs = N.fromCounty({
-    rows: 4, mapped: 1, unmapped: 3, unmapped_lbs: 12.5,
-    sources: [{ id: 'pur', mapped: 1, unmapped: 3 }]
-  }, 'Marin County');
-  assert.equal(withLbs.lbs, 12.5);
-  assert.match(N.leadText(withLbs), /12\.5 lb/);
-  const fromAmounts = N.fromCounty({
-    rows: 4, mapped: 1, unmapped: 3,
-    unmapped_amounts: [{ unit: 'lbs', amount: 9, rows: 3 }],
-    sources: [{ id: 'cpra-butte-pw', mapped: 0, unmapped: 3 }]
-  }, 'Butte County');
-  assert.equal(fromAmounts.lbs, 9);
-});
-
-test('state documents hide the note at zero and break down missing locations', () => {
-  const info = N.fromStateDoc({
-    sources: [
-      { rows: 10, mapped: 10, kind: 'treated' },
-      { rows: 4, mapped: 0, kind: 'summary' },
-      { rows: 8, mapped: 5, kind: 'treated' }
-    ]
-  }, { place: 'Nevada' });
-  assert.equal(info.unplaced, 7);
-  assert.equal(info.reasons.no_location, 4);
-  assert.equal(info.reasons.unmatched, 3);
-  assert.equal(info.lbs, null);
-  assert.match(N.noteHtml(info), /7 more records in Nevada/);
-});
-
-test('column rules send monthly and PUR rows with no point to no location', () => {
-  assert.equal(N.reasonFromColumns({ mapped: true, source: 'pur' }), 'mapped');
-  assert.equal(N.reasonFromColumns({ mapped: false, source: 'pur' }), 'no_location');
-  assert.equal(N.reasonFromColumns({ mapped: false, loc_quality: 'unmapped-countywide', source: 'cpra-x' }), 'no_location');
-  assert.equal(N.reasonFromColumns({ mapped: false, land_type: 'roadside', source: 'facts' }), 'no_location');
-  assert.equal(N.reasonFromColumns({ mapped: false, land_type: 'ag', source: 'facts' }), 'unmatched');
+test('Nevada detail uses the committed state file and hides pounds when they are missing', () => {
+  const info = N.fromStateDetail(states.states.NV, { place: 'Nevada' });
+  assert.equal(info.unplaced.rows, 74);
+  assert.equal(info.unplaced.lbs, 6080.25);
+  const html = N.noteHtml(info, { href: '?tab=raw', linkText: 'See the sources' });
+  assert.match(html, /74 not on the map/);
+  assert.match(html, /Rights-of-way: 43 records, pounds not reported/);
+  assert.match(html, /Washoe County \(NV\) Roads Division/);
 });

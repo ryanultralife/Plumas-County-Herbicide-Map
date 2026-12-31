@@ -583,7 +583,8 @@
     $('scopeNote').textContent = where();
     if (root.UnplacedNote) {
       var countyNote = SCOPE.county != null ? 'These figures are for all of ' + STATE.name + '. A county view still draws only the records that have a location.' : '';
-      root.UnplacedNote.mountState(D.doc, { place: STATE.name, countyNote: countyNote, href: '?tab=raw', linkText: 'See the sources' });
+      var detail = root._saUnplaced && root._saUnplaced.states && root._saUnplaced.states[CODE];
+      root.UnplacedNote.mountState(detail || D.doc, { place: STATE.name, countyNote: countyNote, href: '?tab=raw', linkText: 'See the sources' });
     }
   }
   function srcNames() { return D.doc.sources.filter(function (s, i) { return SCOPE.src[i]; }).map(function (s) { return s.label; }).join(', '); }
@@ -817,8 +818,9 @@
     if (!root.SprayPartners) script('/js/partners.js').catch(function () {});
     var tab = String(q('tab') || '').toLowerCase(), deep = ['county', 'year', 'method', 'll', 'layer', 'region', 'embed'].some(function (k) { return q(k) != null; });
     show(BTN[tab] ? tab : deep ? 'map' : 'home');
-    Promise.all([loadDoc(), json('/data/us/counties/' + CODE.toLowerCase() + '.json'), leaflet, script('/js/unplaced-note.js').catch(function () {})]).then(function (a) {
+    Promise.all([loadDoc(), json('/data/us/counties/' + CODE.toLowerCase() + '.json'), leaflet, script('/js/unplaced-note.js').catch(function () {}), json('/data/state_unplaced.json').catch(function () { return null; })]).then(function (a) {
       GEO = a[1]; D = decode(a[0], GEO, CODE === 'OR' || CODE === 'WA' ? 0.006 : 0.05); STATE.box = stateBox();
+      root._saUnplaced = a[4];
       root._saData = D;
       applyLinks(); wireScope(); buildMap(); homeStats();
       setScope({}); render();

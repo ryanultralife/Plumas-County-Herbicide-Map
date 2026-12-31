@@ -98,5 +98,8 @@ test('homepage hooks stay small and the summary stays out of map totals', () => 
   const loads = ingest.loads || ingest;
   const blob = JSON.stringify(loads);
   assert.doesNotMatch(blob, /madera-2026|6574599\.22/);
-  assert.doesNotMatch(JSON.stringify(countySummary.counties.Madera), /6574599|madera-2026/);
+  assert.doesNotMatch(JSON.stringify(countySummary.counties.Madera), /madera-2026/);
+  const maderaAg = (countySummary.counties.Madera.sources || []).find((s) => s.id === 'cpra-madera-ag');
+  assert.ok(maderaAg, 'loaded Madera 2026 county rows stay in the county summary');
+  assert.equal(maderaAg.rows, 100431);
 });

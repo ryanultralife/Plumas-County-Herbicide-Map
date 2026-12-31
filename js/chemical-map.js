@@ -699,14 +699,11 @@
       } else if (info) {
         info.countyNote = 'These figures are for every recorded use in the county, not only this chemical. The live map draws only the records that have a location.';
       }
-      var html = root.UnplacedNote.noteHtml(info, {
+      root.UnplacedNote.render(info, {
         href: county ? '/?tab=map&county=' + encodeURIComponent(county) : '/?tab=map',
-        linkText: county ? 'Open this county on the live map' : 'Open the California live map'
+        linkText: county ? 'Open this county on the live map' : 'Open the California live map',
+        mapview: host.parentNode
       });
-      host.hidden = !html;
-      host.innerHTML = html || '';
-      var more = host.querySelector('.unplaced-more');
-      if (more && root.matchMedia && root.matchMedia('(min-width:561px)').matches) more.open = true;
     }
     function ready() {
       if (countySummary) { paint(countySummary); return; }
