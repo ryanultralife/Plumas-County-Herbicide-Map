@@ -6367,7 +6367,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-50state 2026-12-18] New Vermont public records request drafted, not sent. Official channel: Email (VAAFM Records Requests contact). The VAAFM Public Information & Public Records page (https://agriculture.vermont.gov/public-information-public-records) lists a Records Requests contact and states that records requests can be made by mail, email or phone directly to the Agency of Agriculture. The published records contact is an individual staff address, used only as the draft recipient and redacted here. Unsent Gmail draft saved (Gmail draft ID r-4361296336762687989). Copy: records-requests/outbox/2026-12-18-nationwide-50state/037-vt-vaafm-pesticide-records.txt. Law cited: Vermont Public Records Act, 1 V.S.A. §§ 315-320. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [intake 2026-12-28] 2026-12-28 6:17 AM PT: Vermont Agency of Agriculture estimates the cost well above the $25 limit and asks whether to proceed; no amount given. Status sent -> awaiting_us. [cleanup 2026-12-29] fee_deferred: fee, deposit or prepayment requested; deferred under the standing fee rule. No payment agreed. Status stays awaiting_us. [sweep 2026-12-29] 2026-12-28: fee_deferred: agency estimates work will cost significantly more than $25. No payment agreed. Status stays awaiting_us."
+      "notes": "[nationwide-50state 2026-12-18] New Vermont public records request drafted, not sent. Official channel: Email (VAAFM Records Requests contact). The VAAFM Public Information & Public Records page (https://agriculture.vermont.gov/public-information-public-records) lists a Records Requests contact and states that records requests can be made by mail, email or phone directly to the Agency of Agriculture. The published records contact is an individual staff address, used only as the draft recipient and redacted here. Unsent Gmail draft saved (Gmail draft ID r-4361296336762687989). Copy: records-requests/outbox/2026-12-18-nationwide-50state/037-vt-vaafm-pesticide-records.txt. Law cited: Vermont Public Records Act, 1 V.S.A. §§ 315-320. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide use, applicator, right-of-way and public agency application records, inspection logs and database extracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-18] Sent from spraymapca mailbox. [intake 2026-12-28] 2026-12-28 6:17 AM PT: Vermont Agency of Agriculture estimates the cost well above the $25 limit and asks whether to proceed; no amount given. Status sent -> awaiting_us. [cleanup 2026-12-29] fee_deferred: fee, deposit or prepayment requested; deferred under the standing fee rule. No payment agreed. Status stays awaiting_us. [sweep 2026-12-29] 2026-12-28: fee_deferred: agency estimates work will cost significantly more than $25. No payment agreed. Status stays awaiting_us. [2026-12-31 pm gaps] Unsent reply drafted in the original thread, Gmail draft r-8601633665986657118. The reply says we are still interested, asks to keep the request open, and asks for a written fee estimate before any cost. It does not agree to pay or change the scope. Whether to proceed at the greater cost remains undecided. fee_deferred remains. Status stays awaiting_us. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. Copy: records-requests/outbox/2026-12-31-pm-gaps/01-vt-vaafm-reply.txt."
     },
     {
       "id": "vtrans-roadside",
@@ -8747,7 +8747,7 @@
       "received": "2026-12-23",
       "outcome": "Not loaded: the 1,079 closed investigation cases for 2020-2026 are not application records.",
       "effect": "County and county-year tables of 1,079 closed pesticide cases in data/nc/pesticide_cases.json; not application records",
-      "notes": "[nationwide-wave-4 2026-12-19] New NC public records request drafted, not sent. Official channel: Email ([official agency records email]), verified on https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/pesticide/contacts. Individual staff email redacted in public repo. Unsent Gmail draft saved (Gmail draft ID r-8273095187339092654). Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/027-nc-ncdacs-pesticide-records.txt. Law cited: North Carolina Public Records Law (N.C.G.S. Ch. 132). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide regulatory records, commercial/right-of-way/aquatic application reports, aerial/special permits, enforcement summaries and pesticide incident reports, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 12:36 PM PT or 2:23 PM PT); confirmed in the Sent folder. Status drafted -> sent. [tracker 2026-12-23] 2026-12-23: NCDA&CS released a workbook of closed pesticide investigations and citizen inquiries since 2020. Received 2026-12-23; normalization pending. These are investigation/inquiry records, likely for documentation rather than mapping. Status sent -> delivered. [sweep 2026-12-23 evening] A thank-you for the release was found in the spraymapca Sent folder, so none was drafted. [data 2026-12-28] Normalized the case aggregates to 97 counties plus separate multi-county (5) and not-reported (1) buckets and loaded them to staging.nc_pesticide_cases."
+      "notes": "[nationwide-wave-4 2026-12-19] New NC public records request drafted, not sent. Official channel: Email ([official agency records email]), verified on https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/pesticide/contacts. Individual staff email redacted in public repo. Unsent Gmail draft saved (Gmail draft ID r-8273095187339092654). Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/027-nc-ncdacs-pesticide-records.txt. Law cited: North Carolina Public Records Law (N.C.G.S. Ch. 132). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: Statewide pesticide regulatory records, commercial/right-of-way/aquatic application reports, aerial/special permits, enforcement summaries and pesticide incident reports, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 12:36 PM PT or 2:23 PM PT); confirmed in the Sent folder. Status drafted -> sent. [tracker 2026-12-23] 2026-12-23: NCDA&CS released a workbook of closed pesticide investigations and citizen inquiries since 2020. Received 2026-12-23; normalization pending. These are investigation/inquiry records, likely for documentation rather than mapping. Status sent -> delivered. [sweep 2026-12-23 evening] A thank-you for the release was found in the spraymapca Sent folder, so none was drafted. [data 2026-12-28] Normalized the case aggregates to 97 counties plus separate multi-county (5) and not-reported (1) buckets and loaded them to staging.nc_pesticide_cases. [2026-12-31 pm gaps] Unsent reply drafted in the December 23, 2026 release thread, Gmail draft r3630432949397403027. It thanks the agency for the 1,079 closed cases and asks where newer pesticide use or application records are kept or who holds them, including restricted-use pesticide dealer sales records, applicator use records, yearly summaries and existing use or sales totals by county and chemical, and whether those records can be added to this request or should go to another office. Fee estimate requested before any cost; no payment agreed. An earlier thank-you was sent 2026-12-23; this reply asks additional questions. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. Copy: records-requests/outbox/2026-12-31-pm-gaps/05-nc-ncdacs-reply.txt."
     },
     {
       "id": "nc-forest-service-herbicide",
@@ -35045,6 +35045,48 @@
       "outcome": null,
       "effect": null,
       "notes": "[tracker 2026-12-31] 2026-12-31: Portal confirmed submission of request 26-1050. (Incoming Gmail message 1a2cd8e080675ff1.) Status sent -> acknowledged."
+    },
+    {
+      "id": "fl-brevard-mosquito-control-pesticide-records",
+      "agency": "Brevard County Mosquito Control (FL), County Public Records Coordinator",
+      "county": "Brevard County, FL",
+      "program": "Adulticide and larvicide application logs, including spraying after the December 30, 2026 flooding, and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2026-12-31 pm gaps] New request prepared, not sent or submitted. Brevard County's official public records page lists Mosquito Control among the departments whose records are handled by the County Attorney's Office and publishes an office-level email for public records requests. Source: https://www.brevardfl.gov/PublicRecordsRequest. MX confirmed 2026-12-31. Unsent Gmail draft r5211735629368147286. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, outbox, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-pm-gaps/02-fl-brevard-mosquito-control.txt."
+    },
+    {
+      "id": "ca-calleguas-mwd-herbicide",
+      "agency": "Calleguas Municipal Water District (CA), Public Records",
+      "county": "Ventura County, CA",
+      "program": "Herbicide and pesticide application records for canals, reservoirs, facilities and rights-of-way, and existing surface-water and groundwater testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2026-12-31 pm gaps] New request prepared, not sent or submitted. The district publishes an office-level email for questions about Public Records Act requests on its request information page, alongside an online form. This is a plain email request. Source: https://www.calleguas.com/transparency/request-information/. MX confirmed 2026-12-31. Unsent Gmail draft r6013577333120968215. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. The district's form page says it gives written notice of charges and produces records after payment of those charges, with no charge below $50 within a year. Submitting an emailed request does not require agreeing to fees; this request asks for an estimate before any cost and agrees to no payment. No earlier request found in the tracker, outbox, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-pm-gaps/03-ca-calleguas-mwd.txt."
+    },
+    {
+      "id": "ca-united-water-conservation-district-herbicide",
+      "agency": "United Water Conservation District (CA), Public Records",
+      "county": "Ventura County, CA",
+      "program": "Herbicide and pesticide application records for canals, reservoirs, facilities and rights-of-way, and existing surface-water and groundwater testing results, 2020-present",
+      "channel": "Online form",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2026-12-31 pm gaps] New request prepared, not sent or submitted. The district directs public records requests to the online form on its Connect page. No published records email was verified on the district website. Source: https://www.unitedwater.org/connect/#prr. Form fields load with JavaScript and were not checked; stop before submitting if any excluded requirement appears. No earlier request found in the tracker, outbox, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-pm-gaps/04-ca-united-water-conservation-district-portal.txt."
     }
   ]
 }
