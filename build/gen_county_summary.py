@@ -445,6 +445,16 @@ def build(db_rows):
         for c, v in counties.items():
             if c in DETAIL.get('counties', {}):
                 v['unplaced_detail'] = DETAIL['counties'][c]
+                # The Madera county source is summed before rounding in the detail.
+                # Use that same database sum so the source entry does not lose 0.01 lb
+                # by rounding each location group first. This replaces the value; it adds nothing.
+                for s in v['sources']:
+                    if c == 'Madera' and s['id'] == 'cpra-madera-ag':
+                        for d in v['unplaced_detail'].get('sources', []):
+                            if d['id'] == s['id'] and d['total']['rows'] == s['rows'] and d['total']['lbs'] is not None:
+                                for a in s['amounts']:
+                                    if a['unit'] == 'lbs':
+                                        a['amount'] = d['total']['lbs']
         if DETAIL.get('statewide'):
             out['unplaced_detail_statewide'] = DETAIL['statewide']
         out['unplaced_detail_note'] = (
