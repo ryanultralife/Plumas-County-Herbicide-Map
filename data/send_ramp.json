@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-30",
-  "ceiling": 437,
-  "target": 437,
-  "emails_sent": 206,
-  "new_emails_sent": 206,
-  "replies_sent": 80,
+  "date": "2026-12-31",
+  "ceiling": 188,
+  "target": 188,
+  "emails_sent": 0,
+  "new_emails_sent": 0,
+  "replies_sent": 0,
   "replies_carried_over": 0,
-  "total_sent_today": 286,
-  "rolling_24h_sent": 437,
-  "portals_filed": 26,
-  "partner_emails": 24,
-  "bounced_emails": 7,
+  "total_sent_today": 0,
+  "rolling_24h_sent": 287,
+  "portals_filed": 6,
+  "partner_emails": 0,
+  "bounced_emails": 0,
   "limit_hit": false,
   "limit_message": "",
-  "records_emails": 182,
-  "note": "Counts for 2026-12-30 Pacific Time through the 5:48 PM PT full run. Day ceiling 437. At the 4:47 PM PT send-only run the recorded total was 284: 204 new emails and 80 replies, with rolling 24 hours about 435. Before this run sent, Sent held 435 messages in the rolling 24 hours, leaving room for 2 under the ceiling of 437. This run sent 2 new records requests and no replies: City of Ripon CA and City of Scotts Valley CA, both from the December 30 3 PM queue. Today's total is 286: 206 new emails and 80 replies. Rolling 24 hours is recorded as 437 after those two sends. Partner emails today remain 24. Two partner drafts remain queued: The Watershed Institute and Fox-Wolf Watershed Alliance. No portals filed this run. Portals filed stays 26. No Gmail sending limit. Replies carried over stays 0. Priority newer-use items were already sent or filed earlier, except Connecticut DEEP farm-use 2020-present, which is recorded as already covered by the broad Connecticut DEEP filing and was not filed separately. No eligible portal filing remained outside filed.jsonl and outcomes.jsonl.",
+  "records_emails": 0,
+  "note": "First run of 2026-12-31 Pacific Time, the 6:50 AM PT send-only run. Day ceiling chosen as 188. Sent held 287 messages in the rolling 24 hours, which is already above the ceiling, so this run sent no email. Today's email total is 0: 0 new emails and 0 replies. Tracker rows with sent dated 2026-12-31: 0. Partner emails today: 0. This run filed no portals. The shared portal filing log lists 6 filings dated 2026-12-31 by other work, so portals filed today is recorded as 6. Replies carried over were not recounted because nothing was sent. No Gmail sending-limit message was seen by this run. Bounces were not recounted because nothing was sent.",
   "history": [
     {
       "date": "2026-12-28",
@@ -36,6 +36,18 @@
     {
       "date": "2026-12-30",
       "note": "1:51 PM PT full run: 141 new, 63 replies, 204 total; rolling 24h recorded 436."
+    },
+    {
+      "date": "2026-12-30",
+      "ceiling": 437,
+      "new_emails_sent": 206,
+      "replies_sent": 80,
+      "total_sent_today": 286,
+      "rolling_24h_sent": 437,
+      "portals_filed": 26,
+      "partner_emails": 24,
+      "limit_hit": false,
+      "replies_carried_over": 0
     }
   ]
 }
