@@ -2,17 +2,17 @@
   "date": "2026-12-31",
   "ceiling": 197,
   "target": 197,
-  "emails_sent": 154,
-  "new_emails_sent": 110,
+  "emails_sent": 169,
+  "new_emails_sent": 125,
   "replies_sent": 44,
-  "total_sent_today": 154,
-  "rolling_24h_sent": 155,
+  "total_sent_today": 169,
+  "rolling_24h_sent": 169,
   "portals_filed": 22,
   "partner_emails": 10,
   "limit_hit": false,
   "limit_message": "",
   "records_emails": 39,
-  "note": "Counts for 2026-12-31 Pacific Time through the 5:53 PM PT full run. Day ceiling 197. Before this run, the previous tracker recorded 133 emails. Another tool or person sent one reply to Battle Creek Alliance at 6:00 PM PT, bringing the starting count to 134: 90 new emails and 44 replies. This run sent 20 new records requests and no replies: Town of Narragansett (RI), Town of Ledyard (CT), City of Aberdeen (MD), Potter County (TX), Town of Newmarket (NH), Dodge County Highway Department (NE), Town of Waterbury (VT), Town of Nunda (NY), U.S. Army Corps of Engineers (US), Colorado Department of Public Health and Environment (CO), City of Kingman (AZ), Orangeburg County (SC), City of The Dalles (OR), Port of Seattle (WA), Craven County (NC), City of Stoughton (WI), Antrim County (MI), Borough of West Chester (PA), Whiteside County (IL), City of Quitman (GA). Sending stopped before the 21st planned request because the sending tool required owner approval; the remaining drafts were left unsent. Partner and map-link emails were not sent and wait for the daily rebuild and evening publish. Today's total is 154: 110 new emails and 44 replies. Gmail Sent count for the rolling 24 hours after sending is 155. Partner emails today remain 10. Replies carried over stays 40. No portals filed by this email run; portals filed stays at the previous count of 19. No Gmail sending limit or account warning was seen during this run. Follow-up: three portal requests filed between 6:02 and 6:05 PM PT were added to the portal count, from 19 to 22: Delaware DNREC, United Water Conservation District, and City of Bozeman. This follow-up sent no email.",
+  "note": "Counts for 2026-12-31 Pacific Time through the 7:51 PM PT send-only run. Day ceiling 197. Before this run the tracker recorded 154 emails: 110 new and 44 replies. This run sent 15 new records requests and no replies: City of Cocoa (FL), City of Freeport (FL), City of Niagara Falls (NY), City of Hilliard (OH), City of North Adams (MA), City of Dahlonega (GA), City of New Iberia (LA), City of Newberry (SC), City of Tukwila (WA), City of Mount Vernon (IL), Ray County (MO), City of Torrington (CT), City of Titusville (PA), Town of Youngtown (AZ), City of Troy (OH). Today's total is 169: 125 new emails and 44 replies. Gmail Sent listed 154 messages newer than 1 day before this run; adding these 15 gives about 169. Partner emails today remain 10. The corrective attachment replies and the 14 prepared new partner emails were not sent, because the December 31 evening publish is not done. Live and committed publish.json still say evening 2026-12-30, published December 30 at 10:12 PM PT. The state-page refresh completed about 7:51 PM PT, but map-link emails wait until that evening's publish is done. Replies carried over stays 40. No portals filed by this send-only run; portals filed stays 22. No Gmail sending limit or account warning was seen. The stale Battle Creek duplicate draft r4942683508376994755 was already gone, and no Battle Creek draft remained.",
   "history": [
     {
       "date": "2026-12-28",
@@ -125,6 +125,19 @@
       "replies_carried_over": 40,
       "bounces": 4,
       "note": "2026-12-31 5:53 PM PT full run totals."
+    },
+    {
+      "date": "2026-12-31",
+      "ceiling": 197,
+      "new_emails_sent": 110,
+      "replies_sent": 44,
+      "total_sent_today": 154,
+      "rolling_24h_sent": 155,
+      "portals_filed": 22,
+      "partner_emails": 10,
+      "limit_hit": false,
+      "replies_carried_over": 40,
+      "note": "Totals recorded through the 5:53 PM PT full run, before the 7:51 PM PT send-only run."
     }
   ],
   "replies_carried_over": 40,
@@ -136,14 +149,14 @@
     "Salt Ponds Coalition: first message bounced because the address was not found; retried once using the alternate address on the organization's own contact page."
   ],
   "this_run": {
-    "run": "2026-12-31 5:53 PM PT full run",
-    "total_sent": 20,
-    "new_records_requests": 20,
+    "run": "2026-12-31 7:51 PM PT send-only run",
+    "total_sent": 15,
+    "new_records_requests": 15,
     "partner_emails": 0,
     "replies_sent": 0,
-    "rolling_24h_before": 135,
-    "rolling_24h_after_derived": 155,
+    "rolling_24h_before_listed": 154,
+    "rolling_24h_after_derived": 169,
     "portals_filed": 0,
-    "replies_since_previous_ramp": 1
+    "corrective_and_partner_batch": "held; December 31 evening publish not done"
   }
 }
