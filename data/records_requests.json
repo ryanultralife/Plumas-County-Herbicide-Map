@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "about": "Public-records paper trail for SprayMap California. One row per request to a public agency: what we asked, when, what came back, and whether it is on the site yet. Agencies are named at office level; individual staff are not published. Dates are day-precise where confirmed from the spraymapca inbox, month-precise (YYYY-MM) where reconstructed. 'sent'/'acknowledged' rows with no reply after 30 days are shown as follow-up due. Maintained by the monthly data-asks task; humans commit.",
   "status_legend": {
     "drafted": "letter written, not yet sent",
@@ -35115,6 +35115,76 @@
       "outcome": null,
       "effect": null,
       "notes": "[march 2026-12-31 4:54 PM PT send-only] Sent by email from spraymapca on 2026-12-31 (about 5:01 PM PT); Gmail message 1a2cec45f7a41a84. No earlier tracker row was found for this agency. Gmail draft r-3080523803618963835."
+    },
+    {
+      "id": "nv-ely-city-herbicide",
+      "agency": "City of Ely (NV), City Clerk's Office",
+      "county": "White Pine County, NV",
+      "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2027-01-01 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The City of Ely contact page lists the City Clerk office email. Source: https://www.cityofelynv.gov/contact-us/ MX confirmed 2027-01-01. Unsent Gmail draft r454115835407992979. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2027-01-01-6am/01-nv-ely-city.txt."
+    },
+    {
+      "id": "nv-caliente-city-herbicide",
+      "agency": "City of Caliente (NV), City Clerk's Office",
+      "county": "Lincoln County, NV",
+      "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2027-01-01 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The City of Caliente staff page publishes the City Clerk office email. Source: https://www.cityofcaliente.com/staff/ MX confirmed 2027-01-01. Unsent Gmail draft r-4457388039299990813. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2027-01-01-6am/02-nv-caliente-city.txt."
+    },
+    {
+      "id": "ia-glenwood-city-herbicide",
+      "agency": "City of Glenwood (IA), City Clerk's Office",
+      "county": "Mills County, IA",
+      "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2027-01-01 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The City of Glenwood open records page says written requests are not limited to the form and can be emailed to the City Clerk office address. Source: https://cityofglenwoodia.gov/openrecords MX confirmed 2027-01-01. Unsent Gmail draft r-1511226623556088600. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2027-01-01-6am/03-ia-glenwood-city.txt."
+    },
+    {
+      "id": "ne-beatrice-city-herbicide",
+      "agency": "City of Beatrice (NE), City Clerk's Office",
+      "county": "Gage County, NE",
+      "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2027-01-01 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The City of Beatrice public records page says a request can be submitted to the City Clerk's Office or via email and lists the City Clerk office address. Source: https://www.beatrice.ne.gov/news/posts/public-records-requests-your-rights-and-how-it-works/ MX confirmed 2027-01-01. Unsent Gmail draft r277026409085939440. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2027-01-01-6am/04-ne-beatrice-city.txt."
+    },
+    {
+      "id": "ne-mccook-city-herbicide",
+      "agency": "City of McCook (NE), City Clerk / Treasurer's Office",
+      "county": "Red Willow County, NE",
+      "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
+      "channel": "Email",
+      "ref": null,
+      "sent": null,
+      "status": "drafted",
+      "received": null,
+      "outcome": null,
+      "effect": null,
+      "notes": "[2027-01-01 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The City of McCook offices page lists the City Clerk / Treasurer office email. Source: https://www.cityofmccook.com/80/City-Offices MX confirmed 2027-01-01. Unsent Gmail draft r-5116099058600719463. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2027-01-01-6am/05-ne-mccook-city.txt."
     }
   ]
 }
