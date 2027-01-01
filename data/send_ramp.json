@@ -2,17 +2,17 @@
   "date": "2026-12-31",
   "ceiling": 197,
   "target": 197,
-  "emails_sent": 92,
-  "new_emails_sent": 63,
-  "replies_sent": 29,
-  "total_sent_today": 92,
-  "rolling_24h_sent": 175,
+  "emails_sent": 110,
+  "new_emails_sent": 74,
+  "replies_sent": 36,
+  "total_sent_today": 110,
+  "rolling_24h_sent": 158,
   "portals_filed": 19,
   "partner_emails": 10,
   "limit_hit": false,
   "limit_message": "",
   "records_emails": 39,
-  "note": "Counts for 2026-12-31 Pacific Time through the 2:46 PM PT send-only run. Day ceiling 197. Before this run, today's total was 78: 49 new emails and 29 replies, and rolling 24 hours was 161, leaving room for 36 under the ceiling. This run sent 14 new records requests from the December 31 noon queue, across 14 states: City of Rayne LA, Town of West Greenwich RI, City of Wilsonville OR, Village of Carpentersville IL, Town of Stow MA, Tioga County NY, City of Gahanna OH, Hernando County FL, Bourbon County KS, City of Ammon ID, Grimes County TX, City of Marshalltown IA, Town of Williamston NC, and Town of Fairfield ME. No replies were sent. Today's total is 92: 63 new emails and 29 replies. Rolling 24 hours after sending is approximately 175, derived by adding 14 to the pre-send count of 161; a fresh Sent count was not available after this run reached its Gmail search limit. Partner emails today remain 10, short of 24. Prepared partner emails and attachment corrections were being assembled separately and were not sent by this run. Replies carried over stays 40. No portals filed this run. Portals filed stays 19. No Gmail sending limit or account warning was seen on the sends.",
+  "note": "Counts for 2026-12-31 Pacific Time through the 3:50 PM PT send-only run. Day ceiling 197. Before this run, today's Sent count was 92: 63 new emails and 29 replies. A fresh Sent count at 3:50 PM PT found 140 messages in the rolling 24 hours, not the earlier derived 175, leaving room for 57 under the ceiling. This run sent 11 new records requests and 7 replies. New requests: Black Hawk County Engineer IA, Sarpy County Engineer NE, Duplin County NC, Henry County GA, City of Middleton WI, Clearwater County Road ID, Blanco County TX, Portage County OH, Road Commission of Kalamazoo County MI, Calhoun County Road Department MI, and Town of Sahuarita AZ. Replies: NCDA&CS, Vermont Agency of Agriculture, San Luis Obispo County Public Works, LADWP, City of Des Plaines, Sutter County Agricultural Commissioner, and City of West Sacramento. City of Cody WY was not sent because the send approval expired; its draft remains unsent. Concord NH reply draft was left unsent because an earlier run held it after the City declined electronic copies for out-of-state data-collection requesters. Partner and map-link emails were not sent; those wait until after 5:15 PM PT. Today's total is 110: 74 new emails and 36 replies. Rolling 24 hours after sending is about 158, from the pre-send count of 140 plus 18. Partner emails today remain 10, short of 24, reserved for evening runs after the daily rebuild. Replies carried over stays 40. No portals filed this send-only run. Portals filed stays 19. No Gmail sending limit or account warning was seen.",
   "history": [
     {
       "date": "2026-12-28",
@@ -85,6 +85,19 @@
       "limit_hit": false,
       "replies_carried_over": 40,
       "note": "2026-12-31 2:46 PM PT send-only run totals."
+    },
+    {
+      "date": "2026-12-31",
+      "ceiling": 197,
+      "new_emails_sent": 74,
+      "replies_sent": 36,
+      "total_sent_today": 110,
+      "rolling_24h_sent": 158,
+      "portals_filed": 19,
+      "partner_emails": 10,
+      "limit_hit": false,
+      "replies_carried_over": 40,
+      "note": "2026-12-31 3:50 PM PT send-only run totals."
     }
   ],
   "replies_carried_over": 40,
@@ -96,13 +109,14 @@
     "Salt Ponds Coalition: first message bounced because the address was not found; retried once using the alternate address on the organization's own contact page."
   ],
   "this_run": {
-    "run": "2026-12-31 2:46 PM PT send-only run",
-    "total_sent": 14,
-    "new_records_requests": 14,
+    "run": "2026-12-31 3:50 PM PT send-only run",
+    "total_sent": 18,
+    "new_records_requests": 11,
     "partner_emails": 0,
-    "replies_sent": 0,
-    "rolling_24h_before": 161,
-    "rolling_24h_after_derived": 175,
-    "portals_filed": 0
+    "replies_sent": 7,
+    "rolling_24h_before": 140,
+    "rolling_24h_after_derived": 158,
+    "portals_filed": 0,
+    "not_sent": "City of Cody WY draft r6458783294408931818, approval expired"
   }
 }
