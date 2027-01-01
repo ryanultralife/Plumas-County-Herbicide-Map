@@ -9223,7 +9223,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-4 2026-12-19] New DE public records request drafted, not submitted. Official channel: Portal (https://dnrec-de.nextrequest.com/), verified on https://dnrec.delaware.gov/foia/. Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/061-de-dnrec-parks-mosquito-herbicide.txt. Law cited: Delaware Freedom of Information Act (29 Del. C. Ch. 100). Delaware FOIA caveat: 29 Del. C. \u00a7 10003 refers to citizens of Delaware, though agencies routinely respond to electronic public-interest requests. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, mosquito control and shoreline/invasive-plant herbicide and pesticide application logs, contracts, IPM policies and GIS treatment layers, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-31] Submitted 2026-12-31 at 6:02 PM PT via NextRequest, ref 26-1317. Status drafted -> sent."
+      "notes": "[nationwide-wave-4 2026-12-19] New DE public records request drafted, not submitted. Official channel: Portal (https://dnrec-de.nextrequest.com/), verified on https://dnrec.delaware.gov/foia/. Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/061-de-dnrec-parks-mosquito-herbicide.txt. Law cited: Delaware Freedom of Information Act (29 Del. C. Ch. 100). Delaware FOIA caveat: 29 Del. C. \u00a7 10003 refers to citizens of Delaware, though agencies routinely respond to electronic public-interest requests. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, mosquito control and shoreline/invasive-plant herbicide and pesticide application logs, contracts, IPM policies and GIS treatment layers, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-31] Submitted 2026-12-31 at 6:02 PM PT via NextRequest, ref 26-1317. Status drafted -> sent. [sweep 2027-01-01 8 AM] 2027-01-01: NextRequest confirmed submission of request 26-1317; DNREC will respond within 15 business days, with the due date extended by the 2027-01-01 and 2027-01-18 closures. (Incoming Gmail message 1a2cefc485179b25.) Status stays sent."
     },
     {
       "id": "de-dover-city-herbicide",
@@ -20827,13 +20827,13 @@
       "county": "Statewide, WA",
       "program": "Spray records or logs for research farms and research and extension centers: date, place, product, amount. Any survey, summary or estimate of paraquat use in Washington, by crop or county. From 2024-01-01 (farm logs), 2015-01-01 (estimates).",
       "channel": "Email",
-      "ref": null,
+      "ref": "26-1083",
       "sent": "2026-12-27",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 1:20 PM PT). Address from the university's records policy page. Law cited: Washington Public Records Act (RCW 42.56). Asked for no charge over $25 without notice. Copy: records-requests/outbox/2026-12-27-wa-tx-il-area-requests/."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 1:20 PM PT). Address from the university's records policy page. Law cited: Washington Public Records Act (RCW 42.56). Asked for no charge over $25 without notice. Copy: records-requests/outbox/2026-12-27-wa-tx-il-area-requests/. [sweep 2027-01-01 8 AM] 2027-01-01: University entered the request in its NextRequest portal as request 26-1083 and will send a formal acknowledgment with an estimated completion date. (Incoming Gmail message 1a2d0042e9da934e.) Status sent -> acknowledged."
     },
     {
       "id": "tx-tceq-atrazine-test-results",
@@ -21617,7 +21617,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 2:40-2:50 PM PT). Address from the North Dakota Department of Agriculture's 2026 weed directory. Law cited: North Dakota Open Records Law (N.D.C.C. \u00a7 44-04-18 et seq.). Asked for no charge over $25 without notice. Copy: records-requests/outbox/2026-12-27-nd-wi-state-requests/."
+      "notes": "[sent 2026-12-27] Sent by email from spraymapca (about 2:40-2:50 PM PT). Address from the North Dakota Department of Agriculture's 2026 weed directory. Law cited: North Dakota Open Records Law (N.D.C.C. \u00a7 44-04-18 et seq.). Asked for no charge over $25 without notice. Copy: records-requests/outbox/2026-12-27-nd-wi-state-requests/. [sweep 2027-01-01 8 AM] 2027-01-01: The addressed contact replied that he does not spray for the county weed board. (Incoming Gmail message 1a2cf200b8a13e88.) Reply sent from the project mailbox (about 8:30 AM PT) asking who sprays for the Weed Board or which office keeps its spray records; Gmail message 1a2d20c43f7bff22. Status stays sent."
     },
     {
       "id": "nd-traill-county-weed-board-herbicide",
@@ -24399,11 +24399,11 @@
       "channel": "Email",
       "ref": null,
       "sent": "2026-12-28",
-      "status": "sent",
+      "status": "refused",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[catch-up 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:55 PM PT); Gmail message 1a2bfb919b8db690. Address source: https://www.txcourts.gov/media/1460591/2025-county-clerk-offices.pdf. One row added. Status -> sent."
+      "notes": "[catch-up 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:55 PM PT); Gmail message 1a2bfb919b8db690. Address source: https://www.txcourts.gov/media/1460591/2025-county-clerk-offices.pdf. One row added. Status -> sent. [sweep 2027-01-01 8 AM] 2027-01-01: County Judge answered that Donley County maintains no records responsive to the request: no log, policy, contract or map exists. He offered to hire someone to research past herbicide use and provide a cost estimate. (Incoming Gmail message 1a2d1e0a3166d93f.) Reply sent from the project mailbox (about 8:30 AM PT) declining any paid research or cost estimate and asking, at no cost, for any herbicide purchase invoices or receipts from 2020-present already on file; Gmail message 1a2d20c3c6b4552c. Status sent -> refused."
     },
     {
       "id": "ks-smith-county-weed-herbicide",
@@ -32140,13 +32140,13 @@
       "county": "Park County, WY",
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
-      "ref": null,
+      "ref": "27-1",
       "sent": "2026-12-31",
-      "status": "sent",
+      "status": "acknowledged",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-30 3 PM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's Public Records Policy lists this office-level records address, beside its NextRequest portal, as a public records contact. Source: https://www.codywy.gov/DocumentCenter/View/6481/Public-Records-Policy. MX confirmed 2026-12-30. Unsent Gmail draft r6458783294408931818. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-3pm/09-wy-cody-city.txt. [march 2026-12-31 4:54 PM PT send-only] Sent by email from spraymapca on 2026-12-31 (about 5:01 PM PT); Gmail message 1a2cec48a906ddb5. Status drafted -> sent."
+      "notes": "[2026-12-30 3 PM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's Public Records Policy lists this office-level records address, beside its NextRequest portal, as a public records contact. Source: https://www.codywy.gov/DocumentCenter/View/6481/Public-Records-Policy. MX confirmed 2026-12-30. Unsent Gmail draft r6458783294408931818. Updated in place once with the same clean text after creation, labeled Records Requests, and checked for google.com/url redirects; none remain. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-30-3pm/09-wy-cody-city.txt. [march 2026-12-31 4:54 PM PT send-only] Sent by email from spraymapca on 2026-12-31 (about 5:01 PM PT); Gmail message 1a2cec48a906ddb5. Status drafted -> sent. [sweep 2027-01-01 8 AM] 2027-01-01: City replied that all public records requests must be submitted through its NextRequest portal. (Incoming Gmail message 1a2cec4994e44231.) Resubmitted the same request text on the City's NextRequest portal on 2027-01-01 (about 8:40 AM PT); request 27-1. Requester details given. Status sent -> acknowledged."
     },
     {
       "id": "ca-ripon-city-herbicide",
@@ -33434,7 +33434,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's website identifies the City Clerk as responsible for maintaining official city records and publishes this office email. Source: https://www.torringtonct.gov/229/City-Clerks-Office. MX confirmed 2026-12-31. Unsent Gmail draft r-5844119270935432695. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-6am/42-ct-torrington-city.txt."
+      "notes": "[2026-12-31 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's website identifies the City Clerk as responsible for maintaining official city records and publishes this office email. Source: https://www.torringtonct.gov/229/City-Clerks-Office. MX confirmed 2026-12-31. Unsent Gmail draft r-5844119270935432695. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-6am/42-ct-torrington-city.txt. [sweep 2027-01-01 8 AM] 2027-01-01: Delivery delayed: the City's mail server did not accept connections; Gmail is retrying for up to 67 more hours. (Incoming Gmail message 1a2d0491e5b955bc.) Status stays drafted."
     },
     {
       "id": "il-woodridge-village-herbicide",
@@ -34862,7 +34862,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The village's page identifies the Village Clerk as its Freedom of Information Law Officer and publishes the office email. Source: https://larchmontny.gov/departments/village_clerk/foil.php. MX confirmed 2026-12-31. Unsent Gmail draft r3852411093206860006. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/31-ny-larchmont-village.txt. [march 2027-01-01 6:56 AM PT send-only] Sent by email from spraymapca on 2027-01-01 at about 7:02 AM PT; Gmail message 1a2d1c5b33745844. Status drafted -> sent."
+      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The village's page identifies the Village Clerk as its Freedom of Information Law Officer and publishes the office email. Source: https://larchmontny.gov/departments/village_clerk/foil.php. MX confirmed 2026-12-31. Unsent Gmail draft r3852411093206860006. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/31-ny-larchmont-village.txt. [march 2027-01-01 6:56 AM PT send-only] Sent by email from spraymapca on 2027-01-01 at about 7:02 AM PT; Gmail message 1a2d1c5b33745844. Status drafted -> sent. [sweep 2027-01-01 8 AM] 2027-01-01: Two automatic replies: the Village Clerk inbox is monitored and replies may be delayed, and the Village Administrator was out 2026-12-31 with Village offices closed 2027-01-01. (Incoming Gmail messages 1a2d1c5e4e35f6d1 and 1a2d1c5e5d3bee4b.) Status stays sent."
     },
     {
       "id": "ny-lyons-falls-village-herbicide",
@@ -35100,7 +35100,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[march 2026-12-31 4:54 PM PT send-only] Sent by email from spraymapca on 2026-12-31 (about 5:01 PM PT); Gmail message 1a2cec4571ac47d0. No earlier tracker row was found for this agency. Gmail draft r-6363908383148846809."
+      "notes": "[march 2026-12-31 4:54 PM PT send-only] Sent by email from spraymapca on 2026-12-31 (about 5:01 PM PT); Gmail message 1a2cec4571ac47d0. No earlier tracker row was found for this agency. Gmail draft r-6363908383148846809. [sweep 2027-01-01 8 AM] 2027-01-01: Automatic reply: City Clerk out of the office until 2027-01-04. (Incoming Gmail message 1a2cec48de840e40.) Status stays sent."
     },
     {
       "id": "me-alfred-town-herbicide",
@@ -35170,7 +35170,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2027-01-01 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The City of Beatrice public records page says a request can be submitted to the City Clerk's Office or via email and lists the City Clerk office address. Source: https://www.beatrice.ne.gov/news/posts/public-records-requests-your-rights-and-how-it-works/ MX confirmed 2027-01-01. Unsent Gmail draft r277026409085939440. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2027-01-01-6am/04-ne-beatrice-city.txt."
+      "notes": "[2027-01-01 6 AM sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The City of Beatrice public records page says a request can be submitted to the City Clerk's Office or via email and lists the City Clerk office address. Source: https://www.beatrice.ne.gov/news/posts/public-records-requests-your-rights-and-how-it-works/ MX confirmed 2027-01-01. Unsent Gmail draft r277026409085939440. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2027-01-01-6am/04-ne-beatrice-city.txt. [sweep 2027-01-01 8 AM] 2027-01-01: Delivery failed: the City Clerk address does not exist (550 5.1.1). A working office-level address is needed before the request can reach the City. (Incoming Gmail message 1a2d1fa9a0ffbbe0.) Status stays drafted."
     },
     {
       "id": "ne-mccook-city-herbicide",
