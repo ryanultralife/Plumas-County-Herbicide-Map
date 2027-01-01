@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "about": "Public-records paper trail for SprayMap California. One row per request to a public agency: what we asked, when, what came back, and whether it is on the site yet. Agencies are named at office level; individual staff are not published. Dates are day-precise where confirmed from the spraymapca inbox, month-precise (YYYY-MM) where reconstructed. 'sent'/'acknowledged' rows with no reply after 30 days are shown as follow-up due. Maintained by the monthly data-asks task; humans commit.",
   "status_legend": {
     "drafted": "letter written, not yet sent",
@@ -8439,7 +8439,7 @@
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-4 2026-12-19] New NH public records request drafted, not sent. Official channel: Email (cityclerk@concordnh.gov), verified on https://www.concordnh.gov/314/City-Clerk. Unsent Gmail draft saved (Gmail draft ID r968866328026078092). Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/005-nh-concord-city-herbicide.txt. Law cited: New Hampshire Right-to-Know Law (N.H. RSA Ch. 91-A). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, trails, general services roadsides, medians and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 12:36 PM PT or 2:23 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-28] 2026-12-28 7:23 AM PT: City will not transmit responses electronically to out-of-state data collection organizations; offers in-person review at City Hall, or copies at $0.25 per page. Status sent -> awaiting_us. [cleanup 2026-12-29] Unsent reply draft r-449471818787873470 registered for review (Label_2 / Records Requests). Not sent. [march 2026-12-29 late morning] fee_deferred. Reply draft r-449471818787873470 not sent: the City said on 2026-12-28 it will not transmit responses electronically to out-of-state data-collection requesters and offers in-person review at City Hall or copies at $0.25 per page. Draft left in place. Status unchanged."
+      "notes": "[nationwide-wave-4 2026-12-19] New NH public records request drafted, not sent. Official channel: Email (cityclerk@concordnh.gov), verified on https://www.concordnh.gov/314/City-Clerk. Unsent Gmail draft saved (Gmail draft ID r968866328026078092). Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/005-nh-concord-city-herbicide.txt. Law cited: New Hampshire Right-to-Know Law (N.H. RSA Ch. 91-A). No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: City parks, trails, general services roadsides, medians and stormwater pesticide and herbicide application records, IPM policy and contracts, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [sent 2026-12-19] Sent by email from the spraymapca mailbox on 2026-12-19 (about 12:36 PM PT or 2:23 PM PT); confirmed in the Sent folder. Status drafted -> sent. [intake 2026-12-28] 2026-12-28 7:23 AM PT: City will not transmit responses electronically to out-of-state data collection organizations; offers in-person review at City Hall, or copies at $0.25 per page. Status sent -> awaiting_us. [cleanup 2026-12-29] Unsent reply draft r-449471818787873470 registered for review (Label_2 / Records Requests). Not sent. [march 2026-12-29 late morning] fee_deferred. Reply draft r-449471818787873470 not sent: the City said on 2026-12-28 it will not transmit responses electronically to out-of-state data-collection requesters and offers in-person review at City Hall or copies at $0.25 per page. Draft left in place. Status unchanged. [march 2027-01-01 6:56 AM PT send-only] Reply draft r-449471818787873470 was sent on 2027-01-01 at about 7:02 AM PT; Gmail message 1a2d1c57fff3c491. This draft had been left unsent on 2026-12-29 because the City said it would not transmit responses electronically to out-of-state data-collection requesters and offered in-person review or copies at $0.25 per page (fee_deferred). The sent reply asks for electronic copies and an estimate before any cost, and does not agree to pay. Status left awaiting_us."
     },
     {
       "id": "nh-portsmouth-city-herbicide",
@@ -23983,7 +23983,7 @@
       "received": "2026-12-30",
       "outcome": null,
       "effect": null,
-      "notes": "[catch-up 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:53 PM PT); Gmail message 1a2bfb7fc523cc02. Address source: https://stc.mo.gov/wp-content/uploads/sites/5/2026/12/Clerks.pdf. One row added. Status -> sent. [tracker 2026-12-29] midday sweep 2026-12-29: County GIS Department said it has no GIS files of areas treated by the County; asked whether other departments hold non-GIS application records. Status sent -> acknowledged. [tracker 2026-12-29 evening] County GIS Department said it forwarded the request to County departments, which will respond individually with cost and timeline. Status stays acknowledged. [tracker 2026-12-30] 2026-12-30: County Parks and Building and Grounds departments said they have no application records, spray logs, policies or contracts, although grounds are sprayed by County staff or hired services. Highway Department response pending at that time. Status stays acknowledged. [tracker 2026-12-30] 2026-12-30: County Highway Department described annual herbicide spraying around telephone pedestals and road signs, purchasing about 20 gallons of Buccaneer and 8 gallons of Crossbow each year. No spray logs are kept. It estimated $365.00 to research purchases and about $200.00 to research the foreman's records. fee_deferred for further research; no payment agreed. Status stays acknowledged.\n[tracker 2026-12-30] Records released 2026-12-30. Status -> delivered. [2026-12-30] Cape Girardeau County, Missouri, reported by email that its Highway Department usually purchases about 20 gallons of Buccaneer and about 8 gallons of Crossbow each year. These are general yearly purchasing estimates, not measured amounts applied. The county keeps no spray logs. This is not application data: 0 application rows, none mapped. Nothing loaded. Files: data/incoming/2026-12/mo-cape-girardeau-county-herbicide-2026-12-31/."
+      "notes": "[catch-up 2026-12-28 evening] New request sent by email from spraymapca on 2026-12-28 (6:53 PM PT); Gmail message 1a2bfb7fc523cc02. Address source: https://stc.mo.gov/wp-content/uploads/sites/5/2026/12/Clerks.pdf. One row added. Status -> sent. [tracker 2026-12-29] midday sweep 2026-12-29: County GIS Department said it has no GIS files of areas treated by the County; asked whether other departments hold non-GIS application records. Status sent -> acknowledged. [tracker 2026-12-29 evening] County GIS Department said it forwarded the request to County departments, which will respond individually with cost and timeline. Status stays acknowledged. [tracker 2026-12-30] 2026-12-30: County Parks and Building and Grounds departments said they have no application records, spray logs, policies or contracts, although grounds are sprayed by County staff or hired services. Highway Department response pending at that time. Status stays acknowledged. [tracker 2026-12-30] 2026-12-30: County Highway Department described annual herbicide spraying around telephone pedestals and road signs, purchasing about 20 gallons of Buccaneer and 8 gallons of Crossbow each year. No spray logs are kept. It estimated $365.00 to research purchases and about $200.00 to research the foreman's records. fee_deferred for further research; no payment agreed. Status stays acknowledged.\n[tracker 2026-12-30] Records released 2026-12-30. Status -> delivered. [2026-12-30] Cape Girardeau County, Missouri, reported by email that its Highway Department usually purchases about 20 gallons of Buccaneer and about 8 gallons of Crossbow each year. These are general yearly purchasing estimates, not measured amounts applied. The county keeps no spray logs. This is not application data: 0 application rows, none mapped. Nothing loaded. Files: data/incoming/2026-12/mo-cape-girardeau-county-herbicide-2026-12-31/. [march 2027-01-01 6:56 AM PT send-only] Thank-you reply sent on 2027-01-01 at about 7:02 AM PT to the Highway Department response; Gmail message 1a2d1c5864474304. The reply says SprayMap is not asking the County to do the additional research and does not agree to pay any fees. Status stays delivered."
     },
     {
       "id": "il-dewitt-county-herbicide",
@@ -34633,12 +34633,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2027-01-01",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The town's public records page identifies the Town Clerk as Records Access Officer, publishes the office email, and allows requests by electronic mail. Source: https://www.brewster-ma.gov/630/Access-to-Public-Information-Public-Reco. MX confirmed 2026-12-31. Unsent Gmail draft r-3782503222873831348. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/15-ma-brewster-town.txt."
+      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The town's public records page identifies the Town Clerk as Records Access Officer, publishes the office email, and allows requests by electronic mail. Source: https://www.brewster-ma.gov/630/Access-to-Public-Information-Public-Reco. MX confirmed 2026-12-31. Unsent Gmail draft r-3782503222873831348. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/15-ma-brewster-town.txt. [march 2027-01-01 6:56 AM PT send-only] Sent by email from spraymapca on 2027-01-01 at about 7:02 AM PT; Gmail message 1a2d1c59fcef1265. Status drafted -> sent."
     },
     {
       "id": "wa-tukwila-city-herbicide",
@@ -34675,12 +34675,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2027-01-01",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The village's FOIA page says requests can be emailed in plain text to the Village Clerk at this office address. Source: https://richmond-il.com/foia-freedom-of-information-act/. MX confirmed 2026-12-31. Unsent Gmail draft r9015692900059809655. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/18-il-richmond-village.txt."
+      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The village's FOIA page says requests can be emailed in plain text to the Village Clerk at this office address. Source: https://richmond-il.com/foia-freedom-of-information-act/. MX confirmed 2026-12-31. Unsent Gmail draft r9015692900059809655. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/18-il-richmond-village.txt. [march 2027-01-01 6:56 AM PT send-only] Sent by email from spraymapca on 2027-01-01 at about 7:02 AM PT; Gmail message 1a2d1c5aad3ae31b. Status drafted -> sent."
     },
     {
       "id": "fl-newberry-city-herbicide",
@@ -34731,12 +34731,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2027-01-01",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's website says records requests may be emailed to the City Clerk at this address. Source: https://www.chattahoocheefl.gov/resources.php. MX confirmed 2026-12-31. Unsent Gmail draft r1169513542454851427. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/22-fl-chattahoochee-city.txt."
+      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's website says records requests may be emailed to the City Clerk at this address. Source: https://www.chattahoocheefl.gov/resources.php. MX confirmed 2026-12-31. Unsent Gmail draft r1169513542454851427. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/22-fl-chattahoochee-city.txt. [march 2027-01-01 6:56 AM PT send-only] Sent by email from spraymapca on 2027-01-01 at about 7:02 AM PT; Gmail message 1a2d1c5b975154f5. Status drafted -> sent."
     },
     {
       "id": "nc-williamston-town-herbicide",
@@ -34815,12 +34815,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2027-01-01",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's website directs people seeking city documents to contact its Records Custodian at this public records address. Source: https://coconutcreek.gov/government/city-directory/city-clerk. MX confirmed 2026-12-31. Unsent Gmail draft r-301759398603376122. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/28-fl-coconut-creek-city.txt."
+      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The city's website directs people seeking city documents to contact its Records Custodian at this public records address. Source: https://coconutcreek.gov/government/city-directory/city-clerk. MX confirmed 2026-12-31. Unsent Gmail draft r-301759398603376122. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/28-fl-coconut-creek-city.txt. [march 2027-01-01 6:56 AM PT send-only] Sent by email from spraymapca on 2027-01-01 at about 7:02 AM PT; Gmail message 1a2d1c59661ec71f. Status drafted -> sent."
     },
     {
       "id": "oh-hilliard-city-herbicide",
@@ -34857,12 +34857,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2027-01-01",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The village's page identifies the Village Clerk as its Freedom of Information Law Officer and publishes the office email. Source: https://larchmontny.gov/departments/village_clerk/foil.php. MX confirmed 2026-12-31. Unsent Gmail draft r3852411093206860006. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/31-ny-larchmont-village.txt."
+      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The village's page identifies the Village Clerk as its Freedom of Information Law Officer and publishes the office email. Source: https://larchmontny.gov/departments/village_clerk/foil.php. MX confirmed 2026-12-31. Unsent Gmail draft r3852411093206860006. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/31-ny-larchmont-village.txt. [march 2027-01-01 6:56 AM PT send-only] Sent by email from spraymapca on 2027-01-01 at about 7:02 AM PT; Gmail message 1a2d1c5b33745844. Status drafted -> sent."
     },
     {
       "id": "ny-lyons-falls-village-herbicide",
@@ -34871,12 +34871,12 @@
       "program": "Herbicide and pesticide application records, roads, parks, water and public golf, and existing water-testing results, 2020-present",
       "channel": "Email",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2027-01-01",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The village's FOIL page says to submit written requests to its Records Access Officer, by email or otherwise, and publishes this clerk office email. Source: https://lyonsfallsny.gov/foil-requests/. MX confirmed 2026-12-31. Unsent Gmail draft r-8786108186512891381. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/32-ny-lyons-falls-village.txt."
+      "notes": "[2026-12-31 noon sweep] New request prepared, not sent. Broad request for herbicide and pesticide application records on roads, parks, water facilities, public golf courses and other public property, 2020-present, including existing pesticide and herbicide water-testing results. Addressed to an office-level email address. The village's FOIL page says to submit written requests to its Records Access Officer, by email or otherwise, and publishes this clerk office email. Source: https://lyonsfallsny.gov/foil-requests/. MX confirmed 2026-12-31. Unsent Gmail draft r-8786108186512891381. Updated in place with clean text. Labeled Records Requests and checked: no google.com/url redirects. Ready for review before sending. No earlier request found in the tracker, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-noon/32-ny-lyons-falls-village.txt. [march 2027-01-01 6:56 AM PT send-only] Sent by email from spraymapca on 2027-01-01 at about 7:02 AM PT; Gmail message 1a2d1c58f9cbfe6a. Status drafted -> sent."
     },
     {
       "id": "ny-niagara-falls-city-herbicide",

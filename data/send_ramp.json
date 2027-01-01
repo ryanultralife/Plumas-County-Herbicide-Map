@@ -1,18 +1,19 @@
 {
-  "date": "2026-12-31",
-  "ceiling": 197,
-  "target": 197,
-  "emails_sent": 154,
-  "new_emails_sent": 110,
-  "replies_sent": 44,
-  "total_sent_today": 154,
-  "rolling_24h_sent": 155,
-  "portals_filed": 22,
-  "partner_emails": 10,
+  "date": "2027-01-01",
+  "ceiling": 196,
+  "target": 196,
+  "emails_sent": 8,
+  "new_emails_sent": 6,
+  "replies_sent": 2,
+  "total_sent_today": 8,
+  "rolling_24h_sent": 192,
+  "portals_filed": 0,
+  "partner_emails": 0,
   "limit_hit": false,
   "limit_message": "",
-  "records_emails": 39,
-  "note": "Counts for 2026-12-31 Pacific Time through the 5:53 PM PT full run. Day ceiling 197. Before this run, the previous tracker recorded 133 emails. Another tool or person sent one reply to Battle Creek Alliance at 6:00 PM PT, bringing the starting count to 134: 90 new emails and 44 replies. This run sent 20 new records requests and no replies: Town of Narragansett (RI), Town of Ledyard (CT), City of Aberdeen (MD), Potter County (TX), Town of Newmarket (NH), Dodge County Highway Department (NE), Town of Waterbury (VT), Town of Nunda (NY), U.S. Army Corps of Engineers (US), Colorado Department of Public Health and Environment (CO), City of Kingman (AZ), Orangeburg County (SC), City of The Dalles (OR), Port of Seattle (WA), Craven County (NC), City of Stoughton (WI), Antrim County (MI), Borough of West Chester (PA), Whiteside County (IL), City of Quitman (GA). Sending stopped before the 21st planned request because the sending tool required owner approval; the remaining drafts were left unsent. Partner and map-link emails were not sent and wait for the daily rebuild and evening publish. Today's total is 154: 110 new emails and 44 replies. Gmail Sent count for the rolling 24 hours after sending is 155. Partner emails today remain 10. Replies carried over stays 40. No portals filed by this email run; portals filed stays at the previous count of 19. No Gmail sending limit or account warning was seen during this run. Follow-up: three portal requests filed between 6:02 and 6:05 PM PT were added to the portal count, from 19 to 22: Delaware DNREC, United Water Conservation District, and City of Bozeman. This follow-up sent no email.",
+  "replies_carried_over": 40,
+  "bounces": 0,
+  "note": "2027-01-01 6:56 AM PT send-only run. First run of the day picked ceiling 196. Before sending, Gmail Sent held 184 messages in the rolling 24 hours, all from December 31 PT, and none yet on January 1 PT. This run sent 6 new records requests (Village of Lyons Falls NY, City of Coconut Creek FL, Town of Brewster MA, Village of Richmond IL, Village of Larchmont NY, City of Chattahoochee FL) and 2 replies (City of Concord NH, Cape Girardeau County MO). Partner and map-link emails wait until after the evening rebuild. No portals filed on this send-only run. Rolling 24 hours after sending is about 192 of ceiling 196. The Concord NH reply had been left unsent on December 29 as fee_deferred; it was sent this run and is noted on that tracker row. No Gmail sending limit or account warning was seen. Six partner drafts from December 31 evening remain unsent for an evening run: Friends of the Shiawassee River, Milwaukee Riverkeeper, Presumpscot Regional Land Trust, Clean Ocean Action, Ozark Society, James River Basin Partnership.",
   "history": [
     {
       "date": "2026-12-28",
@@ -125,25 +126,30 @@
       "replies_carried_over": 40,
       "bounces": 4,
       "note": "2026-12-31 5:53 PM PT full run totals."
+    },
+    {
+      "date": "2026-12-31",
+      "ceiling": 197,
+      "new_emails_sent": 133,
+      "replies_sent": 51,
+      "total_sent_today": 184,
+      "rolling_24h_sent": 184,
+      "portals_filed": 22,
+      "partner_emails": 18,
+      "limit_hit": false,
+      "replies_carried_over": 40,
+      "bounces": 4,
+      "note": "End of 2026-12-31 Pacific Time, reconstructed from Gmail Sent (184 messages that PT day) and the 8:51 PM PT send-only run note. Main still showed 154 because the 7:51 PM tracker PR #539 was not merged. Evening sends after 5:53 PM PT included 15 new records requests at 7:51 PM, 7 corrective replies and 8 new partner emails at about 8:55 PM."
     }
   ],
-  "replies_carried_over": 40,
-  "bounces": 4,
-  "bounce_details": [
-    "Sun River Watershed Group",
-    "City of Goleta",
-    "City of Calistoga",
-    "Salt Ponds Coalition: first message bounced because the address was not found; retried once using the alternate address on the organization's own contact page."
-  ],
   "this_run": {
-    "run": "2026-12-31 5:53 PM PT full run",
-    "total_sent": 20,
-    "new_records_requests": 20,
+    "run": "2027-01-01 6:56 AM PT send-only run",
+    "total_sent": 8,
+    "new_records_requests": 6,
     "partner_emails": 0,
-    "replies_sent": 0,
-    "rolling_24h_before": 135,
-    "rolling_24h_after_derived": 155,
-    "portals_filed": 0,
-    "replies_since_previous_ramp": 1
+    "replies_sent": 2,
+    "rolling_24h_before": 184,
+    "rolling_24h_after_derived": 192,
+    "portals_filed": 0
   }
 }
