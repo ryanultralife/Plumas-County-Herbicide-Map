@@ -90,6 +90,19 @@ test('records requests find their state', () => {
   assert.equal(A.requestState({ county: 'Butte', id: 'butte-county-ag' }, names), '');
 });
 
+test('base=topo chooses Topographic and a missing base keeps Satellite', () => {
+  assert.equal(A.parseBase('topo'), 'topo');
+  assert.equal(A.parseBase('Topographic'), 'topo');
+  assert.equal(A.parseBase('streets'), 'streets');
+  assert.equal(A.parseBase('sat'), 'sat');
+  assert.equal(A.parseBase(''), '');
+  assert.equal(A.parseBase(null), '');
+  assert.equal(A.parseBase('nope'), '');
+  const app = read('js/state-app.js');
+  assert.match(app, /currentBase = askedBase \|\| 'sat'/);
+  assert.match(app, /if \(onMap && currentBase && currentBase !== 'sat'\) p\.push\('base=' \+ currentBase\)/);
+});
+
 test('downloads cannot run spreadsheet formulas', () => {
   assert.equal(A.csvCell('=1+1'), "'=1+1");
   assert.equal(A.csvCell('-83.1'), '-83.1');

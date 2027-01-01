@@ -16,6 +16,7 @@ test('query parser applies Oregon defaults and safe fallbacks', () => {
   assert.equal(blank.embed, false);
   assert.equal(blank.layer, 'all');
   assert.equal(blank.region, '');
+  assert.equal(blank.base, '');
   assert.equal(blank.view.lat, 44.0);
   assert.equal(blank.view.lon, -120.5);
   assert.equal(blank.view.z, 7);
@@ -24,6 +25,16 @@ test('query parser applies Oregon defaults and safe fallbacks', () => {
   assert.equal(coast.embed, true);
   assert.equal(coast.layer, 'aerial');
   assert.equal(coast.region, 'coast-range');
+  assert.equal(coast.base, '');
+
+  const topo = Map.parseQuery('?region=coast-range&embed=1&base=topo');
+  assert.equal(topo.embed, true);
+  assert.equal(topo.region, 'coast-range');
+  assert.equal(topo.base, 'topo');
+  assert.equal(Map.parseBase('Topographic'), 'topo');
+  assert.equal(Map.parseBase('streets'), 'streets');
+  assert.equal(Map.parseBase('satellite'), 'sat');
+  assert.equal(Map.parseBase('nope'), '');
   assert.equal(coast.view.lat, 44.35);
   assert.equal(coast.view.lon, -123.65);
   assert.equal(coast.view.z, 8);
@@ -130,7 +141,18 @@ test('embed snippet reflects the current Oregon view', () => {
   assert.match(html, /ll=44\.3500,-123\.6500/);
   assert.match(html, /z=8/);
   assert.match(html, /embed=1/);
+  assert.doesNotMatch(html, /base=/);
   assert.match(html, /title="SprayMap Oregon Coast Range"/);
+
+  const topoHtml = Map.embedSnippet({
+    origin: 'https://www.spraymapca.org',
+    pathname: '/states/oregon/',
+    region: 'coast-range',
+    base: 'topo',
+  });
+  assert.match(topoHtml, /region=coast-range/);
+  assert.match(topoHtml, /base=topo/);
+  assert.match(topoHtml, /embed=1/);
 });
 
 test('Oregon page loads the shared state map, switcher, and preserved metadata', () => {
@@ -171,4 +193,9 @@ test('embed hides the page panels that would push the map out of view', () => {
   const app = fs.readFileSync(new URL('./state-app.js', import.meta.url), 'utf8');
   assert.match(css, /html\.embed #nav,html\.embed #donateBubble,html\.embed #newBubble,html\.embed #homeview\{display:none!important\}/);
   assert.match(app, /if \(EMBED\) html\.classList\.add\('embed'\)/);
+  assert.match(app, /parseBase\(q\('base'\)\)/);
+  assert.match(app, /layers: \[startLayer\]/);
+  const home = fs.readFileSync(path.join(root, '..', 'index.html'), 'utf8');
+  assert.match(home, /DEEPLINK&&DEEPLINK\.base==='topo'/);
+  assert.match(home, /layers:\[startBase\]/);
 });

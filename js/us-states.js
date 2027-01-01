@@ -164,7 +164,7 @@
 
   function hasCaliforniaDeepLink(search) {
     var q = queryMap(search);
-    var keys = ['tab', 'county', 'region', 'place', 'll', 'method', 'donate', 'embed'];
+    var keys = ['tab', 'county', 'region', 'place', 'll', 'method', 'donate', 'embed', 'base'];
     for (var i = 0; i < keys.length; i++) {
       if (Object.prototype.hasOwnProperty.call(q, keys[i])) return true;
     }

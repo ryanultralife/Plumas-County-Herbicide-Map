@@ -204,7 +204,15 @@
     if (/^[=+@\t\r]/.test(x) || (/^-/.test(x) && isNaN(+x))) x = "'" + x;   /* spreadsheet formula guard */
     return /[",\n]/.test(x) ? '"' + x.replace(/"/g, '""') + '"' : x;
   }
-  root.StateApp = { parseQuery: parseQuery, countyAt: countyAt, boxCounties: boxCounties, countyName: countyName, decode: decode, cellKey: cellKey, scopedCells: scopedCells, totals: totals, requestState: requestState, csvCell: csvCell, dateText: dateText, radius: radius };
+  /* Starting base layer from ?base=. Empty means Satellite, the map default. */
+  function parseBase(raw) {
+    var v = String(raw == null ? '' : raw).trim().toLowerCase();
+    if (v === 'topo' || v === 'topographic' || v === 'opentopo' || v === 'opentopomap') return 'topo';
+    if (v === 'streets' || v === 'street' || v === 'esri') return 'streets';
+    if (v === 'sat' || v === 'satellite' || v === 'imagery') return 'sat';
+    return '';
+  }
+  root.StateApp = { parseQuery: parseQuery, parseBase: parseBase, countyAt: countyAt, boxCounties: boxCounties, countyName: countyName, decode: decode, cellKey: cellKey, scopedCells: scopedCells, totals: totals, requestState: requestState, csvCell: csvCell, dateText: dateText, radius: radius };
 
   var doc = root.document, me = doc && doc.currentScript, CODE = me && me.getAttribute('data-state');
   if (!CODE) return;
@@ -242,7 +250,7 @@
   var leaflet = root.SprayLeaflet = root.L ? Promise.resolve(root.L) : script('/vendor/leaflet/leaflet.js').then(function () { return root.L; });
 
   var STATE, D = null, GEO = null, TOWNS = null, SCOPE = { county: null, year: null, method: null, src: null };
-  var map = null, all = [], shown = [], layers = {}, popupOpen = false, group, canvas;
+  var map = null, all = [], shown = [], layers = {}, popupOpen = false, group, canvas, currentBase = 'sat';
 
   /* names the copied Transparency code expects */
   root.SB_URL = SB; root.SB_KEY = KEY;
@@ -416,6 +424,7 @@
     if (SCOPE.method) p.push('method=' + SCOPE.method);
     if (q('layer') && SCOPE.src) p.push('layer=' + encodeURIComponent(q('layer')));
     if (onMap && map) { var c = map.getCenter(); p.push('ll=' + c.lat.toFixed(4) + ',' + c.lng.toFixed(4), 'z=' + Math.round(map.getZoom())); }
+    if (onMap && currentBase && currentBase !== 'sat') p.push('base=' + currentBase);
     if (embed) p.push('embed=1');
     return p.length ? '?' + p.join('&') : '';
   }
@@ -499,7 +508,13 @@
     var topo = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', { maxZoom: 17, attribution: '&copy; OpenTopoMap (CC-BY-SA), OpenStreetMap' });
     var streets = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', { maxZoom: 19, attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, &copy; OpenStreetMap contributors' });
     var sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', { maxZoom: 19, attribution: 'Esri' });
-    map = L.map('map', { center: [39, -96], zoom: 6, preferCanvas: true, layers: [sat] });
+    var askedBase = parseBase(q('base'));
+    currentBase = askedBase || 'sat';
+    var startLayer = currentBase === 'topo' ? topo : currentBase === 'streets' ? streets : sat;
+    map = L.map('map', { center: [39, -96], zoom: 6, preferCanvas: true, layers: [startLayer] });
+    map.on('baselayerchange', function (e) {
+      currentBase = e.layer === topo ? 'topo' : e.layer === streets ? 'streets' : 'sat';
+    });
     root._saMap = map;
     try { map.dragging._draggable.options.clickTolerance = 22; } catch (e) {}
     canvas = L.canvas({ padding: 0.5, tolerance: root.innerWidth < 600 ? 14 : 6 });
@@ -811,7 +826,7 @@
     shell();
     ledgerCode = script('/js/ledger-donate.js').then(function () { if (q('donate') != null) donate(false); });
     if (!root.SprayPartners) script('/js/partners.js').catch(function () {});
-    var tab = String(q('tab') || '').toLowerCase(), deep = ['county', 'year', 'method', 'll', 'layer', 'region', 'embed'].some(function (k) { return q(k) != null; });
+    var tab = String(q('tab') || '').toLowerCase(), deep = ['county', 'year', 'method', 'll', 'layer', 'region', 'embed', 'base'].some(function (k) { return q(k) != null; });
     show(BTN[tab] ? tab : deep ? 'map' : 'home');
     Promise.all([loadDoc(), json('/data/us/counties/' + CODE.toLowerCase() + '.json'), leaflet]).then(function (a) {
       GEO = a[1]; D = decode(a[0], GEO, CODE === 'OR' || CODE === 'WA' ? 0.006 : 0.05); STATE.box = stateBox();

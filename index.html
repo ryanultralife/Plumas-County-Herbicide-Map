@@ -283,7 +283,7 @@ html.embed #embedBtn{display:none}
 (function(){try{var q=new URLSearchParams(location.search),h=(location.hash&&location.hash.indexOf('=')>0)?new URLSearchParams(location.hash.slice(1)):new URLSearchParams('');
  function g(k){var v=q.get(k);return v==null?h.get(k):v;}
  if((g('embed')||'')==='1') document.documentElement.classList.add('embed');
- var t=(g('tab')||'').toLowerCase(), deep=['county','region','ll','method','donate','place','embed','layer'].some(function(k){return g(k)!=null;});
+ var t=(g('tab')||'').toLowerCase(), deep=['county','region','ll','method','donate','place','embed','layer','base'].some(function(k){return g(k)!=null;});
  if(!document.documentElement.classList.contains('embed')&&(t==='home'||(!t&&!deep))){document.getElementById('homeview').style.display='block';document.getElementById('bhome').classList.add('active');document.getElementById('bmap').classList.remove('active');window._curTab='home';}
 }catch(e){}})();</script>
 <div id="scopebar"><span class="sl">Showing:</span><select id="scopeRegion" onchange="onScopeRegion(this.value)" aria-label="Region"><option value="">All California</option></select><span class="placewrap"><input id="placeSearch" type="search" inputmode="search" placeholder="Place, e.g. Lake Tahoe" aria-label="Search for a place" autocomplete="off" spellcheck="false"><div id="placeResults" role="listbox"></div></span><select id="scopeCounty" onchange="onScopeCounty(this.value)" aria-label="County"><option value="">All counties</option></select><span class="sl">Type:</span><select id="scopeMethod" onchange="onScopeMethod(this.value)" aria-label="Application type" title="How it was applied, from the California pesticide-use report: aerial, ground, fumigation, or other. Not reported means that field was left blank."><option value="">All</option><option value="aerial">Aerial</option><option value="ground">Ground</option><option value="fumigation">Fumigation</option><option value="other">Other</option><option value="unknown">Not reported</option></select><button type="button" onclick="onScopeRegion('')">Statewide</button><button type="button" id="shareBtn" onclick="shareView()" title="Copy a link that opens this exact view">&#128279; Share</button><button type="button" id="embedBtn" onclick="embedView()" title="Copy HTML that puts this map on another site">Embed</button><span id="scopeNote" class="sn">Statewide — all 58 counties</span></div><div id="mapview"><div id="map" role="application" aria-label="Interactive map of reported pesticide applications across California. Use the Data & Trends tab for the same figures in table form."></div><div id="mapStat" style="position:absolute;left:50%;transform:translateX(-50%);top:8px;z-index:1500;background:rgba(255,255,255,.93);border-radius:8px;padding:5px 12px;font:13px Arial;color:#1d3f27;box-shadow:0 1px 5px rgba(0,0,0,.3);white-space:nowrap">Loading…</div><a id="embedCredit" href="/" target="_blank" rel="noopener">SprayMap California</a></div>
@@ -490,7 +490,7 @@ html.embed #embedBtn{display:none}
 <div id="rawview"><div class="wrap"><div class="card" style="border-left:4px solid #2E5E3A"><h2>Spray logs with acres and gallons of mix</h2><p class="sub">Some records list acres and gallons of spray mix, and do not list product amounts.</p><p>Gallons of mix are diluted spray, not product or active-ingredient amounts. These logs are not part of the spray totals. <a href="/spray-logs/">Open the spray-log table</a>.</p></div><div class="datedbanner"><b>Source data &mdash; record sample.</b> A reviewable sample of the <b>largest reported applications</b> (top 80 per county by amount) for the area chosen in the selector above, drawn live from the project database. The complete dataset is 12M+ records. For the five Northern Sierra counties (Butte, Tehama, Lassen, Plumas, Sierra) the data now runs <b>through 2024</b>, obtained directly from CDPR by public-records request; the rest of California is the statewide Pesticide Use Reports (2020&ndash;2023); coverage is updated as new public-records / FOIA responses arrive. The paper trail of every request &mdash; who we asked, when, and what came back &mdash; is at the bottom of this page.</div><div class="rawctrls"><input id="rawq" type="search" placeholder="Search ingredient, product, applicator, county…" oninput="rawApply()"><select id="rawsrc" onchange="rawApply()"><option value="">All sources</option><option value="pur">Private — CA PUR</option><option value="facts">Federal — USFS FACTS</option></select><button type="button" onclick="rawCSV()">Download CSV</button></div><div id="rawcount" class="note"></div><div style="overflow:auto;max-height:none"><table class="rawtbl"><thead><tr id="rawhead"></tr></thead><tbody id="rawbody"></tbody></table></div><div id="rrWrap"></div></div></div>
 <div id="ledgerview"><div class="wrap" id="ledgerWrap"><p style="color:#777;padding:20px 0">Loading ledger…</p></div></div>
 <script>
-var map=null, CELLS=null, JURIS=null, OVERLAYS=null;
+var map=null, CELLS=null, JURIS=null, OVERLAYS=null, BASEMAP={sat:null,topo:null,streets:null};
 var SB_URL='https://aykhwsermojstiyrfcnv.supabase.co';
 var SB_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF5a2h3c2VybW9qc3RpeXJmY252Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzNTU3MDIsImV4cCI6MjA5NzkzMTcwMn0.XPBmdHPv0CswsHFynPwhjj3DatzlWIXY2DSPGJOz_WQ';
 var SCOPE={region:null,county:'Plumas',method:null,place:null};  /* default to Plumas to keep the first render small; user can widen */
@@ -550,7 +550,14 @@ var PLACES=[
 function placeSlug(name){return String(name||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 var PLACE_BY={};
 PLACES.forEach(function(p){p.slug=placeSlug(p.name);PLACE_BY[p.slug]=p;});
-/* Shareable deep links: ?county=Plumas | ?region=northern-sierra | ?place=lake-tahoe | ?method=aerial | ?ll=40.05,-120.95&z=12 | ?embed=1 | ?tab=sci|data|raw|ledger | ?donate=1 (also accepted in the #hash). Invalid values fall back safely. */
+/* Shareable deep links: ?county=Plumas | ?region=northern-sierra | ?place=lake-tahoe | ?method=aerial | ?ll=40.05,-120.95&z=12 | ?embed=1 | ?base=topo|streets|sat | ?tab=sci|data|raw|ledger | ?donate=1 (also accepted in the #hash). Invalid values fall back safely. Without base, the map starts on Satellite. */
+function parseBase(raw){
+  var v=String(raw==null?'':raw).trim().toLowerCase();
+  if(v==='topo'||v==='topographic'||v==='opentopo'||v==='opentopomap') return 'topo';
+  if(v==='streets'||v==='street'||v==='esri') return 'streets';
+  if(v==='sat'||v==='satellite'||v==='imagery') return 'sat';
+  return '';
+}
 var DEEPLINK=(function(){
   try{
     var q=new URLSearchParams(location.search);
@@ -563,6 +570,7 @@ var DEEPLINK=(function(){
     if({home:1,map:1,data:1,sci:1,raw:1,ledger:1}[tab])out.tab=tab;
     if(g('donate')==='1'||(g('tab')||'').toLowerCase()==='donate')out.donate=true;
     if((g('embed')||'')==='1'){out.embed=true;out.donate=false;document.documentElement.classList.add('embed');}  /* embeds: no donate or sign-up prompt */
+    var askedBase=parseBase(g('base')); if(askedBase) out.base=askedBase;
     var layer=(g('layer')||'').toLowerCase(); if(layer==='water-tests'||layer==='planned-use'||layer==='caltrans'||layer==='watersheds'||layer==='drinking-water'||layer==='timber-harvest'){out.layer=layer; if(!out.tab) out.tab='map'; if(!out.county&&!out.region){SCOPE.county=null;SCOPE.region=null;}}
     if((g('view')||'').toLowerCase()==='timber'){out.viewTimber=true; if(!out.tab) out.tab='data';}
     var ll=(g('ll')||'').split(','), z=parseInt(g('z'),10);
@@ -610,6 +618,8 @@ function pageQuery(opts){
   else if(SCOPE.region) ps.push('region='+encodeURIComponent(SCOPE.region));
   if(SCOPE.method) ps.push('method='+encodeURIComponent(SCOPE.method));
   if(opts.ll&&map){var c=map.getCenter();ps.push('ll='+c.lat.toFixed(4)+','+c.lng.toFixed(4));ps.push('z='+map.getZoom());}
+  if(map&&BASEMAP.topo&&map.hasLayer(BASEMAP.topo)) ps.push('base=topo');
+  else if(map&&BASEMAP.streets&&map.hasLayer(BASEMAP.streets)) ps.push('base=streets');
   if(opts.tab){var t=window._curTab||'map'; if(t!=='map'&&t!=='home') ps.push('tab='+t);}
   if(opts.embed) ps.push('embed=1');
   return ps.length?'?'+ps.join('&'):'';
@@ -1392,7 +1402,9 @@ function buildMap(){
      World Street Map (same server as Satellite). Variable kept as 'carto' to keep the diff small. */
   var carto=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, &copy; OpenStreetMap contributors'});
   var sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{attribution:'Esri'});
-  map=L.map('map',{center:[37.6,-119.6],zoom:6,preferCanvas:true,layers:[sat]});
+  BASEMAP={sat:sat,topo:topo,streets:carto};
+  var startBase=(DEEPLINK&&DEEPLINK.base==='topo')?topo:(DEEPLINK&&DEEPLINK.base==='streets')?carto:sat;
+  map=L.map('map',{center:[37.6,-119.6],zoom:6,preferCanvas:true,layers:[startBase]});
   /* A finger that slides a few pixels was counted as a drag (threshold 3px), and the
      canvas then discards the click. 22px still pans when someone means to pan. */
   try{ if(map.dragging&&map.dragging._draggable) map.dragging._draggable.options.clickTolerance=22; }catch(e){}
