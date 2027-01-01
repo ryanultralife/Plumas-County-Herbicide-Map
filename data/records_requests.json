@@ -4402,12 +4402,12 @@
       "program": "Parks, public works, street and drainage right-of-way pesticide/herbicide application logs, IPM policy and contracts on City property, 2020-present",
       "channel": "Smartsheet web form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[western-wave-1 2026-12-18] New Montana public records request drafted, not sent. Official channel: Smartsheet web form https://app.smartsheet.com/b/form/f02a394ba3824c4ca42fb3b2e3d2d4dc. The City of Bozeman Records Request page (https://www.bozemanmt.gov/departments/administration/city-clerk/records-request) embeds the City's records request form (https://app.smartsheet.com/b/form/f02a394ba3824c4ca42fb3b2e3d2d4dc). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/26-mt-city-of-bozeman-portal.txt. Law cited: Montana Public Records Act, MCA Title 2, Chapter 6, Part 10 (\u00a7 2-6-1001 et seq.); Art. II, \u00a7 9 Mont. Const. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md. [portal 2026-12-24 evening] Skipped, not submitted: the form requires agreeing to pay the fees associated with the request (fee_deferred). Status stays drafted."
+      "notes": "[western-wave-1 2026-12-18] New Montana public records request drafted, not sent. Official channel: Smartsheet web form https://app.smartsheet.com/b/form/f02a394ba3824c4ca42fb3b2e3d2d4dc. The City of Bozeman Records Request page (https://www.bozemanmt.gov/departments/administration/city-clerk/records-request) embeds the City's records request form (https://app.smartsheet.com/b/form/f02a394ba3824c4ca42fb3b2e3d2d4dc). Portal-ready text prepared, not submitted. Copy: records-requests/outbox/2026-12-18-western-wave-1/26-mt-city-of-bozeman-portal.txt. Law cited: Montana Public Records Act, MCA Title 2, Chapter 6, Part 10 (\u00a7 2-6-1001 et seq.); Art. II, \u00a7 9 Mont. Const. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: parks and recreation, public works, street, right-of-way and drainage pesticide/herbicide application logs, IPM policy and contracts, January 1, 2020 to present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. Batch notes: records-requests/outbox/2026-12-18-western-wave-1/README.md. [portal 2026-12-24 evening] Skipped, not submitted: the form requires agreeing to pay the fees associated with the request (fee_deferred). Status stays drafted. [portal 2026-12-31] Submitted 2026-12-31 at 6:05 PM PT via Smartsheet; confirmation shown, no number. Selected \"Not Agree\" on the fee agreement offered by the form. This supersedes the 2026-12-24 skip (fee_deferred). Status drafted -> sent."
     },
     {
       "id": "denver-city-herbicide",
@@ -9217,13 +9217,13 @@
       "county": "Statewide, DE",
       "program": "State parks, wildlife areas, mosquito control and shoreline/invasive-plant herbicide and pesticide application logs, contracts, IPM policies and GIS treatment layers, 2020-present",
       "channel": "Portal (NextRequest \u2014 DE DNREC)",
-      "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "ref": "26-1317",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[nationwide-wave-4 2026-12-19] New DE public records request drafted, not submitted. Official channel: Portal (https://dnrec-de.nextrequest.com/), verified on https://dnrec.delaware.gov/foia/. Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/061-de-dnrec-parks-mosquito-herbicide.txt. Law cited: Delaware Freedom of Information Act (29 Del. C. Ch. 100). Delaware FOIA caveat: 29 Del. C. \u00a7 10003 refers to citizens of Delaware, though agencies routinely respond to electronic public-interest requests. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, mosquito control and shoreline/invasive-plant herbicide and pesticide application logs, contracts, IPM policies and GIS treatment layers, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25."
+      "notes": "[nationwide-wave-4 2026-12-19] New DE public records request drafted, not submitted. Official channel: Portal (https://dnrec-de.nextrequest.com/), verified on https://dnrec.delaware.gov/foia/. Copy: records-requests/outbox/2026-12-19-nationwide-wave-4/061-de-dnrec-parks-mosquito-herbicide.txt. Law cited: Delaware Freedom of Information Act (29 Del. C. Ch. 100). Delaware FOIA caveat: 29 Del. C. \u00a7 10003 refers to citizens of Delaware, though agencies routinely respond to electronic public-interest requests. No earlier request to this agency was found in this tracker or the spraymapca mailbox, so this is a new request, not a follow-up. Scope: State parks, wildlife areas, mosquito control and shoreline/invasive-plant herbicide and pesticide application logs, contracts, IPM policies and GIS treatment layers, 2020-present. Electronic CSV, Excel, GIS or PDF preferred; public-interest, non-commercial fee waiver requested with notice before fees exceed $25. [portal 2026-12-31] Submitted 2026-12-31 at 6:02 PM PT via NextRequest, ref 26-1317. Status drafted -> sent."
     },
     {
       "id": "de-dover-city-herbicide",
@@ -35081,12 +35081,12 @@
       "program": "Herbicide and pesticide application records for canals, reservoirs, facilities and rights-of-way, and existing surface-water and groundwater testing results, 2020-present",
       "channel": "Online form",
       "ref": null,
-      "sent": null,
-      "status": "drafted",
+      "sent": "2026-12-31",
+      "status": "sent",
       "received": null,
       "outcome": null,
       "effect": null,
-      "notes": "[2026-12-31 pm gaps] New request prepared, not sent or submitted. The district directs public records requests to the online form on its Connect page. No published records email was verified on the district website. Source: https://www.unitedwater.org/connect/#prr. Form fields load with JavaScript and were not checked; stop before submitting if any excluded requirement appears. No earlier request found in the tracker, outbox, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-pm-gaps/04-ca-united-water-conservation-district-portal.txt."
+      "notes": "[2026-12-31 pm gaps] New request prepared, not sent or submitted. The district directs public records requests to the online form on its Connect page. No published records email was verified on the district website. Source: https://www.unitedwater.org/connect/#prr. Form fields load with JavaScript and were not checked; stop before submitting if any excluded requirement appears. No earlier request found in the tracker, outbox, Sent or Drafts. Copy: records-requests/outbox/2026-12-31-pm-gaps/04-ca-united-water-conservation-district-portal.txt. [portal 2026-12-31] Submitted 2026-12-31 at 6:03 PM PT via the district online form; confirmation shown, no number. The form had no email field, so the district has only a phone number for contact. Status drafted -> sent."
     },
     {
       "id": "ak-dillingham-city-herbicide",
