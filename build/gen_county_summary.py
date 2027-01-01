@@ -18,8 +18,66 @@ Rules kept here: amounts stay in the unit the agency reported. Nothing is conver
 between units, and pounds of active ingredient are only shown where the source reports
 them (unit "lbs"). No number is estimated.
 
+Unplaced reasons, added without changing the existing fields
+  no_location  unmapped rows whose source is PUR, whose loc_quality is
+               unmapped-countywide, or whose land_type is a non-farm class
+               (roadside, municipal, utility, railroad, special_district, other)
+  unmatched    other loaded rows with no map point
+  held         held_rows already stored on the county
+  unmapped_lbs / unmapped_amounts  pounds and other amounts on unmapped rows only,
+               and only when the unit is stored. Amounts on mapped rows are left out.
+
+The extra columns come from public.applications (loc_quality, land_type, amount, unit).
+If a saved --db-json file lacks those columns, the older grouping still builds.
+
 Usage
   python3 build/gen_county_summary.py --db-json groups.json [--boundaries census.geojson]
+
+When groups.json is an object, db_groups is the DB_SQL result and california holds the
+unplaced-records detail (pounds on placed and unplaced rows, unplaced rows by reason and
+by use type, and public operators among unplaced rows). Those fields are copied onto each
+county as unplaced_detail, and california.statewide is copied to the top level as
+unplaced_detail_statewide. A plain list is still read as the DB_SQL result alone.
+
+Use-type mapping for unplaced_detail.unplaced_by_use_type (California)
+The PUR site code is stored in applications.activity. Checked in this order:
+  1. Written site names: PUBLIC HEALTH -> public health; LANDSCAPE MAIN, LANDSCAPE/PARK,
+     30 LANDSCAPE MAIN -> landscape maintenance; VERTEBRATE CTRL -> vertebrate pest control;
+     RIGHTS OF WAY, Right of Way Maintenance -> rights-of-way;
+     COMMERCIAL STORAGES OR WAREHOUSES -> other non-farm.
+  2. Numeric site codes:
+       10, 11                         structural pest control
+       30                             landscape maintenance
+       40                             rights-of-way
+       50                             public health
+       80                             vertebrate pest control
+       60, 100                        regulatory pest control
+       90, 91                         fumigation (commodity or other)
+       99                             research commodity
+       63000, 63001, 63002, 68002     residential
+       65000, 65011, 65012, 65014, 65015, 65021, 65026, 65029,
+       65503, 65505, 65510, 99505     water areas and water systems
+       151-156 (nurseries), 60000, 61000, 61001, 61006, 61007, 61008,
+       66000, 66002, and other commodity codes 1000-59999
+                                      farm use without a field location
+       30000, 30005                   forestry
+       64500, 67000-67003, 67009, 68010, 69000, 71000, 72000, 74000,
+       77000, 77004                   other non-farm
+  3. land_type when no site code decides it: roadside, railroad, utility -> rights-of-way;
+     ag, rangeland -> farm use without a field location; forestry -> forestry.
+  4. cpra-caltrans sources -> rights-of-way.
+  5. land_type other, municipal, special_district, federal -> other non-farm.
+  6. Anything else, including site codes -1 and 999999 -> use type not recorded.
+Held records: caltrans-d10 and caltrans-d11 -> rights-of-way; ocwd and
+fmfcd-herbicide-unplaced -> water areas and water systems; otherwise not recorded.
+
+Pounds in unplaced_detail count only rows whose stored unit is "lbs" and whose amount is
+not null. Other rows are counted in lbs_unknown_rows. Nothing is converted or estimated.
+Operators are named only when the name is a public body (government, district, public
+university, school district, public utility). Private operators are counted without names.
+
+Save groups.json with the SQL in DB_SQL. Do not run that query from an automated
+change unless the owner asks; this file can be rebuilt later from a saved result.
 """
 import argparse, csv, json, os, re, subprocess, sys, datetime
 from collections import Counter, defaultdict
@@ -29,12 +87,26 @@ INC = os.path.join(ROOT, 'data', 'incoming', '2026-12')
 
 DB_SQL = """
 select county, source, (lat is not null and lon is not null) mapped, coalesce(unit,'') unit,
+       coalesce(loc_quality,'') loc_quality, coalesce(land_type,'') land_type,
+       count(*) n, round(sum(coalesce(amount,0))::numeric,2) amt, min(year) y0, max(year) y1,
+       min(to_date(nullif(date,''),'MM/DD/YYYY')) d0, max(to_date(nullif(date,''),'MM/DD/YYYY')) d1,
+       round(sum(coalesce(acres,0))::numeric,1) acres
+from applications where year between 2020 and 2026
+group by 1,2,3,4,5,6 order by 1,2,3,4,5,6
+""".strip()
+
+# Older saved query results without loc_quality / land_type still load.
+DB_SQL_LEGACY = """
+select county, source, (lat is not null and lon is not null) mapped, coalesce(unit,'') unit,
        count(*) n, round(sum(coalesce(amount,0))::numeric,2) amt, min(year) y0, max(year) y1,
        min(to_date(nullif(date,''),'MM/DD/YYYY')) d0, max(to_date(nullif(date,''),'MM/DD/YYYY')) d1,
        round(sum(coalesce(acres,0))::numeric,1) acres
 from applications where year between 2020 and 2026
 group by 1,2,3,4 order by 1,2,3,4
 """.strip()
+
+PUR_SOURCES = {'pur', 'pur-cac-alameda', 'pur-cac-stanislaus', 'pur-cac-plumas'}
+NO_LOCATION_LAND = {'roadside', 'municipal', 'utility', 'railroad', 'special_district', 'other'}
 
 SOURCE_LABELS = {
     'pur': 'CDPR Pesticide Use Reports (PUR)',
@@ -43,6 +115,46 @@ SOURCE_LABELS = {
     'pur-cac-plumas': 'Plumas County Agricultural Commissioner use reports',
     'facts': 'USDA Forest Service FACTS chemical treatments',
     'cpra-caltrans-d3': 'Caltrans District 3 roadside herbicide work orders (records request R056711)',
+    'cpra-alpine-ag': 'Alpine County monthly summary use reports from the El Dorado County Agricultural Commissioner (CPRA)',
+    'cpra-amador-pw': 'Amador County Transportation and Public Works pesticide use reports (CPRA)',
+    'cpra-butte-pw': 'Butte County Public Works pesticide use reports (CPRA)',
+    'cpra-caltrans-d12': 'Caltrans District 12 roadside herbicide work orders (records request R056701)',
+    'cpra-colusa-ag': 'Colusa County Department of Agriculture use reports (CPRA)',
+    'cpra-el-dorado-ag': 'El Dorado County Agricultural Commissioner use reports (CPRA)',
+    'cpra-fmfcd': 'Fresno Metropolitan Flood Control District Pesticide Use Report forms (records request)',
+    'cpra-glenn-pw': 'Glenn County Public Works Agency pesticide use reports (CPRA)',
+    'cpra-kings-pw': 'Kings County Public Works pesticide use reports (CPRA)',
+    'cpra-madera-ag': 'Madera County Agricultural Commissioner use reports',
+    'cpra-mariposa-pw': 'Mariposa County Department of Public Works pesticide use reports (CPRA)',
+    'cpra-metrolink': 'Metrolink (Southern California Regional Rail Authority) right-of-way spray reports',
+    'cpra-midpen': 'Midpeninsula Regional Open Space District pesticide use reports (CPRA)',
+    'cpra-moreno-valley-mariposa': 'Mariposa Landscapes monthly use log for the City of Moreno Valley (PRA1221-162)',
+    'cpra-moreno-valley-parks': 'City of Moreno Valley Parks monthly use reports (PRA1221-162)',
+    'cpra-nctd': 'North County Transit District (NCTD) contractor pesticide use (records request NC-42000)',
+    'cpra-nevada-ag': 'Nevada County Agricultural Commissioner use reports (CPRA)',
+    'cpra-nevada-ag-2026-12-29': 'Nevada County Agricultural Commissioner use reports, expanded release C008653-121426',
+    'cpra-paradise-pw': 'Town of Paradise pesticide use reports (CPRA)',
+    'cpra-placer-ag': 'Placer County Agricultural Commissioner use reports (CPRA)',
+    'cpra-rcfcwcd': 'Riverside County Flood Control and Water Conservation District pesticide use reports (CPRA)',
+    'cpra-redding-parks': 'City of Redding parks monthly use rows (PRR-2026-802)',
+    'cpra-redding-reu': 'City of Redding / Redding Electric Utility (PRR-2026-732)',
+    'cpra-sac-dot': 'Sacramento County Department of Transportation pesticide use reports (CPRA)',
+    'cpra-sac-dwr': 'Sacramento County Department of Water Resources pesticide use reports (CPRA)',
+    'cpra-san-mateo-ag': 'San Mateo County Agriculture/Weights & Measures monthly summary use reports (CPRA)',
+    'cpra-santa-cruz-ag': 'Santa Cruz County Agricultural Commissioner use reports (CPRA)',
+    'cpra-sbcwd': 'San Benito County Water District contractor use reports (CPRA)',
+    'cpra-sd-dpw': 'County of San Diego Department of Public Works (Roadside Vegetation Management Program) pesticide use reports (CPRA)',
+    'cpra-sf-environment': 'San Francisco Environment Department integrated pest management records (CPRA)',
+    'cpra-shasta-ag': 'Shasta County Department of Agriculture monthly summaries (records request #26-2510)',
+    'cpra-shasta-ag-dpw': 'Shasta County Department of Public Works spray logs (records request #26-2510)',
+    'cpra-shasta-redding-spray': 'Redding Spray Service monthly summaries for Shasta County Public Works (records request #26-2510)',
+    'cpra-sj-pw': 'San Joaquin County Department of Public Works pesticide use reports (CPRA)',
+    'cpra-solano-pw': 'Solano County Public Works pesticide use records (CPRA)',
+    'cpra-stanislaus-pw': 'Stanislaus County Department of Public Works pesticide use reports (CPRA)',
+    'cpra-ukiah': 'City of Ukiah pesticide use records (PRA #26-261)',
+    'cpra-yolo-ag': 'Yolo County Department of Agriculture roadside weed control use reports (CPRA)',
+    'cpra-yolo-county-ag': 'Yolo County Department of Agriculture use reports (CPRA)',
+    'cpra-yuba-water': 'Yuba Water Agency pesticide use reports (CPRA)',
 }
 
 # Received datasets that are now in the database: they are counted from the database rows above,
@@ -68,10 +180,18 @@ def r2(v):
     return round(v + 0.0, 2)
 
 
+DETAIL = None
+
+
 def load_db(args):
+    global DETAIL
     if args.db_json:
         with open(args.db_json, encoding='utf-8') as fh:
-            return json.load(fh)
+            data = json.load(fh)
+        if isinstance(data, dict):
+            DETAIL = data.get('california')
+            return data['db_groups']
+        return data
     url = os.environ.get('DATABASE_URL')
     if not url:
         sys.exit('Need --db-json FILE (saved result of DB_SQL) or DATABASE_URL for a read-only query.')
@@ -79,6 +199,18 @@ def load_db(args):
                           "select coalesce(json_agg(t), '[]'::json) from (" + DB_SQL + ") t"],
                          check=True, capture_output=True, text=True).stdout
     return json.loads(out)
+
+
+def unplaced_reason(row):
+    """Classify one unmapped group. Existing columns only; nothing is estimated."""
+    source = row.get('source') or ''
+    loc = str(row.get('loc_quality') or '').strip().lower()
+    land = str(row.get('land_type') or '').strip().lower()
+    if source in PUR_SOURCES or loc == 'unmapped-countywide' or land in NO_LOCATION_LAND:
+        return 'no_location'
+    if not loc and not land and source in PUR_SOURCES:
+        return 'no_location'
+    return 'unmatched'
 
 
 def add_amount(lst, unit, amount, rows):
@@ -108,10 +240,14 @@ def build(db_rows):
         key = r['source']
         s = grp[c].setdefault(key, {'id': key, 'label': SOURCE_LABELS.get(key, key), 'status': 'loaded',
                                     'rows': 0, 'mapped': 0, 'unmapped': 0, 'y0': None, 'y1': None,
-                                    'd0': None, 'd1': None, 'amounts': [], 'acres': 0.0})
+                                    'd0': None, 'd1': None, 'amounts': [], 'unmapped_amounts': [],
+                                    'unplaced_reasons': {'no_location': 0, 'unmatched': 0, 'held': 0},
+                                    'acres': 0.0})
         n = int(r['n'])
         s['rows'] += n
         s['mapped' if r['mapped'] else 'unmapped'] += n
+        if not r['mapped']:
+            s['unplaced_reasons'][unplaced_reason(r)] += n
         s['y0'] = r['y0'] if s['y0'] is None else min(s['y0'], r['y0'])
         s['y1'] = r['y1'] if s['y1'] is None else max(s['y1'], r['y1'])
         if r.get('d0'):
@@ -122,6 +258,8 @@ def build(db_rows):
         unit = r['unit']
         if unit:
             add_amount(s['amounts'], unit, float(r['amt'] or 0), n)
+            if not r['mapped']:
+                add_amount(s['unmapped_amounts'], unit, float(r['amt'] or 0), n)
         elif key == 'pur':
             add_amount(s['amounts'], '(no amount reported)', 0.0, n)
     for c, srcs in grp.items():
@@ -130,6 +268,11 @@ def build(db_rows):
             if not s['acres']:
                 del s['acres']
             s['amounts'].sort(key=lambda a: -a['rows'])
+            s['unmapped_amounts'].sort(key=lambda a: -a['rows'])
+            if not s['unmapped_amounts']:
+                del s['unmapped_amounts']
+            if not s['unmapped']:
+                del s['unplaced_reasons']
             counties[c]['sources'].append(s)
             counties[c]['rows'] += s['rows']
             counties[c]['mapped'] += s['mapped']
@@ -266,6 +409,24 @@ def build(db_rows):
 
     for c, v in counties.items():
         v['held_rows'] = sum(h['rows'] for h in v['held'] if not h['id'].startswith('sacramento-dot-2021'))
+        reasons = {'no_location': 0, 'unmatched': 0, 'held': v['held_rows']}
+        unmapped_amounts = []
+        lbs = 0.0
+        lbs_found = False
+        for s in v['sources']:
+            for k in ('no_location', 'unmatched'):
+                reasons[k] += (s.get('unplaced_reasons') or {}).get(k, 0)
+            for a in s.get('unmapped_amounts') or []:
+                add_amount(unmapped_amounts, a['unit'], a['amount'], a['rows'])
+                if a['unit'] == 'lbs':
+                    lbs += a['amount']
+                    lbs_found = True
+        v['unplaced_reasons'] = reasons
+        if unmapped_amounts:
+            unmapped_amounts.sort(key=lambda a: -a['rows'])
+            v['unmapped_amounts'] = unmapped_amounts
+        if lbs_found:
+            v['unmapped_lbs'] = r2(lbs)
         if c in skipped25:
             v['pur2025_note'] = 'PUR 2025 rows for this county were left out of the statewide extract because county data is used instead.'
         v['sources'].sort(key=lambda s: -s['rows'])
@@ -280,6 +441,28 @@ def build(db_rows):
         'statewide_requests': statewide,
         'counties': counties,
     }
+    if DETAIL:
+        for c, v in counties.items():
+            if c in DETAIL.get('counties', {}):
+                v['unplaced_detail'] = DETAIL['counties'][c]
+                # The Madera county source is summed before rounding in the detail.
+                # Use that same database sum so the source entry does not lose 0.01 lb
+                # by rounding each location group first. This replaces the value; it adds nothing.
+                for s in v['sources']:
+                    if c == 'Madera' and s['id'] == 'cpra-madera-ag':
+                        for d in v['unplaced_detail'].get('sources', []):
+                            if d['id'] == s['id'] and d['total']['rows'] == s['rows'] and d['total']['lbs'] is not None:
+                                for a in s['amounts']:
+                                    if a['unit'] == 'lbs':
+                                        a['amount'] = d['total']['lbs']
+        if DETAIL.get('statewide'):
+            out['unplaced_detail_statewide'] = DETAIL['statewide']
+        out['unplaced_detail_note'] = (
+            'unplaced_detail gives total, placed and unplaced rows with pounds of active ingredient where the '
+            'row stores pounds (unit lbs and an amount), unplaced rows by reason and by use type, and the public '
+            'operators named on unplaced rows. lbs is null when no row in that group stores pounds. '
+            'lbs_unknown_rows counts rows with no stored pounds. Private operators are counted without names. '
+            'Nothing is estimated.')
     return out
 
 

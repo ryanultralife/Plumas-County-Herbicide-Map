@@ -98,5 +98,81 @@ test('homepage hooks stay small and the summary stays out of map totals', () => 
   const loads = ingest.loads || ingest;
   const blob = JSON.stringify(loads);
   assert.doesNotMatch(blob, /madera-2026|6574599\.22/);
-  assert.doesNotMatch(JSON.stringify(countySummary.counties.Madera), /6574599|madera-2026/);
+  assert.doesNotMatch(JSON.stringify(countySummary.counties.Madera), /madera-2026/);
+  const maderaAg = (countySummary.counties.Madera.sources || []).find((s) => s.id === 'cpra-madera-ag');
+  assert.ok(maderaAg, 'loaded Madera 2026 county rows stay in the county summary');
+  assert.equal(maderaAg.rows, 100431);
+});
+
+test('Madera county summary counts the loaded 2026 county rows once and adds no card or pending rows', () => {
+  const county = countySummary.counties.Madera;
+  const sum = (items, f) => items.reduce((n, item) => n + f(item), 0);
+  const lbs = (s) => sum((s.amounts || []).filter((a) => a.unit === 'lbs'), (a) => a.amount);
+  const cents = (n) => Math.round(n * 100);
+
+  // Loaded public.applications rows, source cpra-madera-ag: 100,431 rows, 6,574,599.219142 lb.
+  assert.deepEqual(county.sources.map((s) => s.id).sort(), ['cpra-madera-ag', 'facts', 'pur']);
+  const madera = county.sources.find((s) => s.id === 'cpra-madera-ag');
+  const pur = county.sources.find((s) => s.id === 'pur');
+  const facts = county.sources.find((s) => s.id === 'facts');
+  assert.equal(madera.status, 'loaded');
+  assert.equal(madera.rows, 100431);
+  assert.equal(madera.mapped, 92274);
+  assert.equal(madera.unmapped, 8157);
+  assert.equal(madera.y0, 2026);
+  assert.equal(madera.y1, 2026);
+  assert.deepEqual(madera.amounts, [{ unit: 'lbs', amount: 6574599.22, rows: 100431 }]);
+  assert.deepEqual(madera.unmapped_amounts, [{ unit: 'lbs', amount: 223273.18, rows: 8157 }]);
+
+  // Statewide PUR for Madera covers 2020-2025 only.
+  assert.equal(pur.rows, 607400);
+  assert.equal(pur.y0, 2020);
+  assert.equal(pur.y1, 2025);
+  assert.equal(lbs(pur), 47567319.48);
+  assert.equal(facts.rows, 163);
+  assert.equal(lbs(facts), 0);
+
+  // County totals are the three loaded sources once each. The temporary card describes
+  // the same 2026 rows and is not added again.
+  assert.equal(county.rows, 707994);
+  assert.equal(county.rows, 607400 + 100431 + 163);
+  assert.equal(county.mapped, 653304);
+  assert.equal(county.unmapped, 54690);
+  for (const k of ['rows', 'mapped', 'unmapped']) {
+    assert.equal(county[k], sum(county.sources, (s) => s[k]), k);
+  }
+  assert.equal(county.rows - (pur.rows + facts.rows), madera.rows);
+  assert.notEqual(county.rows, sum(county.sources, (s) => s.rows) + data.totals.rows);
+
+  // The 833 late-filed 2022-2025 rows remain outside the loaded data and the county summary.
+  assert.equal(county.held_rows, 0);
+  assert.deepEqual(county.held, []);
+  assert.doesNotMatch(JSON.stringify(county), /madera-2026|cpra-madera-ag-late-filed|county-2026-summary/);
+
+  const detail = county.unplaced_detail;
+  assert.deepEqual(detail.sources.map((s) => s.id).sort(), ['cpra-madera-ag', 'facts', 'pur']);
+  const dm = detail.sources.find((s) => s.id === 'cpra-madera-ag');
+  assert.equal(dm.total.rows, 100431);
+  assert.equal(dm.total.lbs, 6574599.22);
+  assert.equal(dm.total.lbs_known_rows, 75115);
+  assert.equal(dm.total.lbs_unknown_rows, 25316);
+  assert.equal(dm.placed.rows, 92274);
+  assert.equal(dm.placed.lbs, 6351326.04);
+  assert.equal(dm.unplaced.rows, 8157);
+  assert.equal(dm.unplaced.lbs, 223273.18);
+  assert.equal(detail.total.rows, 707994);
+  assert.equal(cents(detail.total.lbs), cents(47567319.48) + cents(6574599.22));
+  assert.equal(cents(detail.total.lbs), sum(detail.sources, (s) => cents(s.total.lbs || 0)));
+  assert.equal(cents(detail.placed.lbs) + cents(detail.unplaced.lbs), cents(detail.total.lbs));
+  assert.equal(cents(county.unmapped_lbs), cents(2000242.02) + cents(223273.18));
+
+  for (const [name, c] of Object.entries(countySummary.counties)) {
+    const ids = c.sources.map((s) => s.id);
+    assert.equal(ids.filter((id) => id === 'cpra-madera-ag').length, name === 'Madera' ? 1 : 0, name);
+    assert.equal(ids.includes('cpra-madera-ag-late-filed'), false, name);
+  }
+  assert.equal(countySummary.db_rows_total, sum(Object.values(countySummary.counties), (c) => c.rows));
+
+  const generator = read('../build/gen_county_summary.py');
+  assert.doesNotMatch(generator, /madera-2026|county-2026-summary|pending_applications|late-filed/);
 });

@@ -141,6 +141,7 @@
       if (box) box.innerHTML = '';
       selectedCounty = '';
       renderStateFigures();
+      showUnplacedNote();
       return;
     }
     if (!hit) {
@@ -149,6 +150,7 @@
       if (box) box.innerHTML = '<p class="miss">No county matched that name. Missing is not zero.</p>';
       selectedCounty = '';
       renderStateFigures();
+      showUnplacedNote();
       return;
     }
     highlight(hit.fips);
@@ -159,6 +161,7 @@
     if (select) select.value = hit.fips;
     selectedCounty = hit.name.replace(/ County$/i, '');
     renderStateFigures();
+    showUnplacedNote();
     if (push && root.history && root.history.replaceState) {
       var url = new URL(root.location.href);
       url.searchParams.set('county', selectedCounty);
@@ -218,6 +221,7 @@
       if (input) input.value = entry.name.replace(/ County$/i, '');
       apply(entries, meta, entry.name, entry.state, true);
     });
+    showUnplacedNote();
   }
 
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -648,6 +652,7 @@
     var initial = qs('county');
     if (initial) applyFiguresCounty(initial, false);
     else renderStateFigures();
+    showUnplacedNote();
   }
 
   function loadStateFigures() {
@@ -669,6 +674,51 @@
     }).catch(function () {
       if (body) body.innerHTML = '<p class="note">The state figures could not be loaded.</p>';
     });
+  }
+
+  var countySummary = null;
+  function showUnplacedNote() {
+    var meta = pageMeta();
+    if (!meta || meta.source !== 'cdpr' || meta.scope !== 'california') return;
+    function paint(sum) {
+      if (!root.UnplacedNote || !sum) return;
+      var host = document.getElementById('unplacedNote');
+      if (!host) {
+        host = document.createElement('aside');
+        host.id = 'unplacedNote';
+        host.className = 'unplaced-note';
+        host.setAttribute('aria-live', 'polite');
+        var banner = document.getElementById('county-banner');
+        if (banner && banner.parentNode) banner.parentNode.insertBefore(host, banner.nextSibling);
+        else document.body.insertBefore(host, document.body.firstChild);
+      }
+      var county = selectedCounty || '';
+      var info = root.UnplacedNote.fromCountySummary(sum, county ? { county: county } : {});
+      if (info && !county) {
+        info.countyNote = 'This chemical page counts reported use, including records with no field location. The live map draws only the records that have a location.';
+      } else if (info) {
+        info.countyNote = 'These figures are for every recorded use in the county, not only this chemical. The live map draws only the records that have a location.';
+      }
+      root.UnplacedNote.render(info, {
+        href: county ? '/?tab=map&county=' + encodeURIComponent(county) : '/?tab=map',
+        linkText: county ? 'Open this county on the live map' : 'Open the California live map',
+        mapview: host.parentNode
+      });
+    }
+    function ready() {
+      if (countySummary) { paint(countySummary); return; }
+      fetch('/data/county_summary.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (sum) {
+        countySummary = sum;
+        paint(sum);
+      }).catch(function () {});
+    }
+    if (root.UnplacedNote) ready();
+    else {
+      var s = document.createElement('script');
+      s.src = '/js/unplaced-note.js';
+      s.onload = ready;
+      document.head.appendChild(s);
+    }
   }
 
   function boot() {
