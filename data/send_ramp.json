@@ -2,17 +2,17 @@
   "date": "2026-12-31",
   "ceiling": 197,
   "target": 197,
-  "emails_sent": 133,
-  "new_emails_sent": 90,
-  "replies_sent": 43,
-  "total_sent_today": 133,
-  "rolling_24h_sent": 136,
+  "emails_sent": 154,
+  "new_emails_sent": 110,
+  "replies_sent": 44,
+  "total_sent_today": 154,
+  "rolling_24h_sent": 155,
   "portals_filed": 19,
   "partner_emails": 10,
   "limit_hit": false,
   "limit_message": "",
   "records_emails": 39,
-  "note": "Counts for 2026-12-31 Pacific Time through the 4:54 PM PT send-only run. Day ceiling 197. The 3:50 PM PT run left today's total at 110: 74 new emails and 36 replies. Seven replies went out at about 4:24 PM PT and were logged on tracker rows but not in this file: Mississippi Forestry Commission, Jackson County IL, City of Conroe, Clean Water Services, Nassau County, Fresno County Agricultural Commissioner, and Cole County. That brought today's total to 117: 74 new and 43 replies. A Sent count covering the rolling 24 hours before this run found 120 messages. This run sent 16 new records requests and no replies: Calleguas Municipal Water District CA, Brevard County Mosquito Control FL, Beaverhead County MT, City of Dillingham AK, Town of Alfred ME, Wheeler County NE, City of Kokomo IN, Town of Starksboro VT, City of Denham Springs LA, Dallas County IA, City of Cody WY, Buffalo County Highway Department NE, Williamsburg County SC, Escambia County FL, Montcalm County MI, and Clarion County PA. Partner and map-link emails were not sent; those wait until after 5:15 PM PT. Today's total is 133: 90 new emails and 43 replies. Rolling 24 hours after sending is about 136. Partner emails today remain 10, short of 24, reserved for evening runs after the daily rebuild. Replies carried over stays 40. No portals filed this send-only run. Portals filed stays 19. No Gmail sending limit or account warning was seen. Concord NH reply draft was left unsent because an earlier run held it.",
+  "note": "Counts for 2026-12-31 Pacific Time through the 5:53 PM PT full run. Day ceiling 197. Before this run, the previous tracker recorded 133 emails. Another tool or person sent one reply to Battle Creek Alliance at 6:00 PM PT, bringing the starting count to 134: 90 new emails and 44 replies. This run sent 20 new records requests and no replies: Town of Narragansett (RI), Town of Ledyard (CT), City of Aberdeen (MD), Potter County (TX), Town of Newmarket (NH), Dodge County Highway Department (NE), Town of Waterbury (VT), Town of Nunda (NY), U.S. Army Corps of Engineers (US), Colorado Department of Public Health and Environment (CO), City of Kingman (AZ), Orangeburg County (SC), City of The Dalles (OR), Port of Seattle (WA), Craven County (NC), City of Stoughton (WI), Antrim County (MI), Borough of West Chester (PA), Whiteside County (IL), City of Quitman (GA). Sending stopped before the 21st planned request because the sending tool required owner approval; the remaining drafts were left unsent. Partner and map-link emails were not sent and wait for the daily rebuild and evening publish. Today's total is 154: 110 new emails and 44 replies. Gmail Sent count for the rolling 24 hours after sending is 155. Partner emails today remain 10. Replies carried over stays 40. No portals filed by this email run; portals filed stays at the previous count of 19. No Gmail sending limit or account warning was seen during this run.",
   "history": [
     {
       "date": "2026-12-28",
@@ -111,6 +111,20 @@
       "limit_hit": false,
       "replies_carried_over": 40,
       "note": "2026-12-31 4:54 PM PT send-only run totals."
+    },
+    {
+      "date": "2026-12-31",
+      "ceiling": 197,
+      "new_emails_sent": 110,
+      "replies_sent": 44,
+      "total_sent_today": 154,
+      "rolling_24h_sent": 155,
+      "portals_filed": 19,
+      "partner_emails": 10,
+      "limit_hit": false,
+      "replies_carried_over": 40,
+      "bounces": 4,
+      "note": "2026-12-31 5:53 PM PT full run totals."
     }
   ],
   "replies_carried_over": 40,
@@ -122,14 +136,14 @@
     "Salt Ponds Coalition: first message bounced because the address was not found; retried once using the alternate address on the organization's own contact page."
   ],
   "this_run": {
-    "run": "2026-12-31 4:54 PM PT send-only run",
-    "total_sent": 16,
-    "new_records_requests": 16,
+    "run": "2026-12-31 5:53 PM PT full run",
+    "total_sent": 20,
+    "new_records_requests": 20,
     "partner_emails": 0,
     "replies_sent": 0,
-    "rolling_24h_before": 120,
-    "rolling_24h_after_derived": 136,
+    "rolling_24h_before": 135,
+    "rolling_24h_after_derived": 155,
     "portals_filed": 0,
-    "replies_since_previous_ramp": 7
+    "replies_since_previous_ramp": 1
   }
 }
