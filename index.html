@@ -2778,7 +2778,22 @@ function _rrFmt(s){ if(!s) return '&mdash;'; var dt=_rrDate(s); if(!dt) return _
 var RR_LABEL={drafted:'Drafted',sent:'Sent',acknowledged:'Acknowledged',awaiting_us:'Needs our action',delivered:'Delivered',ingested:'On the site',refused:'Refused',self_serve:'Self-serve',published:'Published'};
 var RR_COLOR={drafted:'#9a9a9a',sent:'#6b8276',acknowledged:'#3f7fe0',awaiting_us:'#e0883b',delivered:'#3fae5a',ingested:'#2E5E3A',refused:'#c8513f',self_serve:'#5a9aa8',published:'#5a9aa8',followup:'#c8513f'};
 var RR_RANK={followup:0,awaiting_us:1,delivered:2,acknowledged:3,sent:4,drafted:5,ingested:6,self_serve:7,published:7,refused:8};
+function showCaliforniaRecordsFees(){
+  var root=window, doc=document, anchor=document.getElementById('rrWrap'), code='CA';
+  if(!anchor || document.documentElement.classList.contains('embed') || /(?:^|[?&#])embed=1(?:&|$)/.test(location.search+location.hash)) return;
+  if (root.RecordsFees) { root.RecordsFees.mount(doc, anchor, code); return; }
+  var existing = doc.querySelector('script[data-records-fees]');
+  var pending = existing || doc.createElement('script');
+  pending.addEventListener('load', function () { if (root.RecordsFees) root.RecordsFees.mount(doc, anchor, code); });
+  if (!existing) {
+    pending.src = '/js/records-fees.js';
+    pending.setAttribute('data-records-fees', '');
+    pending.onerror = function () { pending.remove(); };
+    doc.head.appendChild(pending);
+  }
+}
 function renderRecordsRequests(){
+  showCaliforniaRecordsFees();
   var el=document.getElementById('rrWrap'); if(!el) return;
   if(!el.getAttribute('data-init')){ el.setAttribute('data-init','1'); el.innerHTML='<div class="card"><p style="color:#777;margin:0">Loading records-request log&hellip;</p></div>'; }
   loadRecordsRequests().then(function(j){
