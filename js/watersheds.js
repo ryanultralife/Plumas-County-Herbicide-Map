@@ -135,7 +135,7 @@
           color: on ? '#111111' : '#4d6b52',
           weight: on ? 4 : 0.8,
           fillColor: colorFor(+p.lbs || 0, peak),
-          fillOpacity: p.lbs ? 0.55 : 0.12
+          fillOpacity: p.lbs ? 0.3 : 0.12
         };
       },
       onEachFeature: function (feat, lyr) {
@@ -196,6 +196,15 @@
         };
         div.appendChild(btn);
       });
+      var key = root.document.createElement('div');
+      key.className = 'watershed-color-key';
+      key.style.cssText = 'max-width:230px;margin:4px 2px;line-height:1.35';
+      key.innerHTML = '<details><summary style="cursor:pointer"><b>What the watershed shading means</b></summary>' +
+        'Total pounds of all pesticide active ingredients, on a logarithmic scale.' +
+        '<div style="height:12px;margin-top:4px;background:linear-gradient(to right,rgb(255,230,140),rgb(185,50,30))"></div>' +
+        '<div style="display:flex;justify-content:space-between"><span>Fewer pounds</span><span>More pounds</span></div></details>';
+      key.querySelector('details').open = !map || map.getSize().x >= 520;
+      div.appendChild(key);
       root.L.DomEvent.disableClickPropagation(div);
       return div;
     };
