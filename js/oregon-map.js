@@ -47,6 +47,14 @@
     return out;
   }
 
+  function parseBase(raw) {
+    var v = String(raw == null ? '' : raw).trim().toLowerCase();
+    if (v === 'topo' || v === 'topographic' || v === 'opentopo' || v === 'opentopomap') return 'topo';
+    if (v === 'streets' || v === 'street' || v === 'esri') return 'streets';
+    if (v === 'sat' || v === 'satellite' || v === 'imagery') return 'sat';
+    return '';
+  }
+
   function parseQuery(search) {
     var q = parseSearch(search);
     var layer = String(q.layer || 'all').trim().toLowerCase();
@@ -69,6 +77,7 @@
       embed: q.embed === '1',
       region: region,
       layer: layer,
+      base: parseBase(q.base),
       ll: ll,
       view: view,
     };
@@ -219,6 +228,8 @@
       ps.push('ll=' + Number(opts.ll.lat).toFixed(4) + ',' + Number(opts.ll.lon).toFixed(4));
       ps.push('z=' + clampZoom(opts.z, 7));
     }
+    var base = parseBase(opts.base);
+    if (base && base !== 'sat') ps.push('base=' + base);
     if (opts.embed) ps.push('embed=1');
     return ps.length ? '?' + ps.join('&') : '';
   }
@@ -232,6 +243,7 @@
       layer: opts.layer,
       ll: opts.ll,
       z: opts.z,
+      base: opts.base,
       embed: true,
     });
     var title = opts.region === 'coast-range'
@@ -258,6 +270,7 @@
     SRC_USFS: SRC_USFS,
     SRC_BLM: SRC_BLM,
     parseQuery: parseQuery,
+    parseBase: parseBase,
     parseLl: parseLl,
     matchesLayer: matchesLayer,
     radiusFor: radiusFor,

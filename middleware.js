@@ -20,7 +20,7 @@ const AI_READER = /(?:ChatGPT|Claude|Perplexity|MistralAI|Cohere|DuckAssist|Gemi
 const CRAWLER = /bot|crawl|spider|slurp|facebookexternalhit|facebot|twitterbot|linkedinbot|embedly|preview|googlebot|bingbot|duckduckbot|applebot|yandex|baidu|semrush|ahrefs|dotbot|petalbot/i;
 
 const COOKIE = 'spraymap_state';
-const CA_DEEP = ['tab', 'county', 'region', 'place', 'll', 'method', 'donate', 'embed', 'layer'];
+const CA_DEEP = ['tab', 'county', 'region', 'place', 'll', 'method', 'donate', 'embed', 'layer', 'base'];
 
 const SLUG_BY_CODE = {
   AL: 'alabama', AK: 'alaska', AZ: 'arizona', AR: 'arkansas', CA: 'california',

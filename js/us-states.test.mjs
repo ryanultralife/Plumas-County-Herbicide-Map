@@ -55,6 +55,7 @@ test('bare home and California deep links are distinguished', () => {
   assert.equal(States.isBareHome('?state=ca'), true);
   assert.equal(States.isBareHome('?tab=map'), false);
   assert.equal(States.hasCaliforniaDeepLink('?county=Plumas'), true);
+  assert.equal(States.hasCaliforniaDeepLink('?base=topo'), true);
   assert.equal(States.hasCaliforniaDeepLink('?state=tx'), false);
   assert.equal(States.currentFromPath('/').code, 'CA');
   assert.equal(States.currentFromPath('/states/texas/').code, 'TX');
